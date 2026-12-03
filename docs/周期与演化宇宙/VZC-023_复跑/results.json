@@ -1,0 +1,308 @@
+{
+  "real": {
+    "archive_sha256": "8b14fdc9e0d0bbead85575069aeea75991b9839a0ac2601f3f5b0b6b77b5094b",
+    "november_txt_sha256": "20df9fc55b894fd8695540e5060e0ed74dc0c6c7ad596d4a97113932e2483511",
+    "month_rows": 41019,
+    "month_distinct_call_id": 22684,
+    "month_distinct_vru_line_and_call_id": 41019,
+    "arrival_window_local": [
+      "1999-11-01 10:00:00",
+      "1999-11-01 11:00:00"
+    ],
+    "PS_records_before_phantom_exclusion": 145,
+    "PS_phantom_excluded": 0,
+    "PS_arrivals": 145,
+    "PS_direct_to_agent": 5,
+    "served_queue_wait": {
+      "n": 118,
+      "mean_s": 87.254,
+      "min_s": 0,
+      "p50_s": 79,
+      "p90_s": 173,
+      "max_s": 334
+    },
+    "served_after_queue_wait": {
+      "n": 113,
+      "mean_s": 91.115,
+      "min_s": 3,
+      "p50_s": 92,
+      "p90_s": 173,
+      "max_s": 334
+    },
+    "abandoned_queue_wait": {
+      "n": 27,
+      "mean_s": 53.889,
+      "min_s": 9,
+      "p50_s": 50,
+      "p90_s": 100,
+      "max_s": 194
+    },
+    "all_time_to_queue_exit_or_direct_service": {
+      "n": 145,
+      "mean_s": 81.041,
+      "min_s": 0,
+      "p50_s": 69,
+      "p90_s": 167,
+      "max_s": 334
+    },
+    "served_wait_using_service_start_and_direct_zero": {
+      "n": 118,
+      "mean_s": 86.297,
+      "min_s": 0,
+      "p50_s": 79,
+      "p90_s": 173,
+      "max_s": 333
+    },
+    "logged_service_duration": {
+      "n": 118,
+      "mean_s": 179.254,
+      "min_s": 17,
+      "p50_s": 124,
+      "p90_s": 361,
+      "max_s": 1093
+    },
+    "queue_exit_to_service_start_s": {
+      "-13": 1,
+      "-2": 14,
+      "-1": 72,
+      "0": 26
+    },
+    "vru_exit_to_direct_service_start_s": {
+      "-2": 3,
+      "-1": 1,
+      "0": 1
+    },
+    "terminal_events_at_or_after_window_end": {
+      "service_started": 1,
+      "service_completed": 6,
+      "abandoned": 0
+    },
+    "by_priority_code": {
+      "0": {
+        "served": 5,
+        "abandoned": 0,
+        "served_queue_wait_p50_s": 0,
+        "served_queue_wait_p90_s": 0
+      },
+      "1": {
+        "served": 38,
+        "abandoned": 14,
+        "served_queue_wait_p50_s": 125,
+        "served_queue_wait_p90_s": 199
+      },
+      "2": {
+        "served": 75,
+        "abandoned": 13,
+        "served_queue_wait_p50_s": 53,
+        "served_queue_wait_p90_s": 129
+      }
+    },
+    "arrival_bins_15_min": [
+      {
+        "start_local": "10:00:00",
+        "PS": 34,
+        "non_IN": 49,
+        "all_types": 49
+      },
+      {
+        "start_local": "10:15:00",
+        "PS": 38,
+        "non_IN": 49,
+        "all_types": 51
+      },
+      {
+        "start_local": "10:30:00",
+        "PS": 42,
+        "non_IN": 52,
+        "all_types": 53
+      },
+      {
+        "start_local": "10:45:00",
+        "PS": 31,
+        "non_IN": 45,
+        "all_types": 45
+      }
+    ],
+    "outcomes_by_time_since_arrival": [
+      {
+        "elapsed_s": 60,
+        "served_by_queue_clock": 51,
+        "served_by_service_clock": 51,
+        "abandoned_by": 16,
+        "still_waiting_by_queue_clock": 78
+      },
+      {
+        "elapsed_s": 120,
+        "served_by_queue_clock": 90,
+        "served_by_service_clock": 90,
+        "abandoned_by": 26,
+        "still_waiting_by_queue_clock": 29
+      },
+      {
+        "elapsed_s": 300,
+        "served_by_queue_clock": 116,
+        "served_by_service_clock": 116,
+        "abandoned_by": 27,
+        "still_waiting_by_queue_clock": 2
+      }
+    ]
+  },
+  "synthetic": {
+    "sixty_minute_examples": {
+      "regular_base": {
+        "arrivals_s": [
+          0,
+          600,
+          1200,
+          1800,
+          2400,
+          3000
+        ],
+        "service_s": [
+          480,
+          480,
+          480,
+          480,
+          480,
+          480
+        ],
+        "capacity_agent_s": 3600,
+        "workload_agent_s": 2880,
+        "workload_over_capacity": 0.8,
+        "wait_s": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_wait_s": 0
+      },
+      "clustered": {
+        "arrivals_s": [
+          0,
+          0,
+          0,
+          1800,
+          1800,
+          1800
+        ],
+        "service_s": [
+          480,
+          480,
+          480,
+          480,
+          480,
+          480
+        ],
+        "capacity_agent_s": 3600,
+        "workload_agent_s": 2880,
+        "workload_over_capacity": 0.8,
+        "wait_s": [
+          0,
+          480,
+          960,
+          0,
+          480,
+          960
+        ],
+        "mean_wait_s": 480
+      },
+      "variable_service": {
+        "arrivals_s": [
+          0,
+          600,
+          1200,
+          1800,
+          2400,
+          3000
+        ],
+        "service_s": [
+          1080,
+          120,
+          1080,
+          120,
+          360,
+          120
+        ],
+        "capacity_agent_s": 3600,
+        "workload_agent_s": 2880,
+        "workload_over_capacity": 0.8,
+        "wait_s": [
+          0,
+          480,
+          0,
+          480,
+          0,
+          0
+        ],
+        "mean_wait_s": 160
+      },
+      "clustered_two_servers": {
+        "arrivals_s": [
+          0,
+          0,
+          0,
+          1800,
+          1800,
+          1800
+        ],
+        "service_s": [
+          480,
+          480,
+          480,
+          480,
+          480,
+          480
+        ],
+        "capacity_agent_s": 7200,
+        "workload_agent_s": 2880,
+        "workload_over_capacity": 0.4,
+        "wait_s": [
+          0,
+          0,
+          480,
+          0,
+          0,
+          480
+        ],
+        "mean_wait_s": 160
+      }
+    },
+    "priority_example": {
+      "order_in_result": [
+        "L1",
+        "L2",
+        "L3",
+        "H"
+      ],
+      "arrivals_s": [
+        0,
+        60,
+        120,
+        125
+      ],
+      "service_s": [
+        480,
+        480,
+        480,
+        480
+      ],
+      "H_priority_advance_s": 90,
+      "fcfs_wait_s": [
+        0,
+        420,
+        840,
+        1315
+      ],
+      "priority_wait_s": [
+        0,
+        900,
+        1320,
+        355
+      ],
+      "mean_wait_s_both": 643.75
+    }
+  }
+}
