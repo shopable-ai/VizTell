@@ -2,7 +2,7 @@
 
 > Domain ID：D23
 > Domain Type：TECHNOLOGY_ENABLER
-> Primary Owner：D23 负责营销技术能力架构、营销数据系统和自动化技术需求，回答需要哪些系统能力、如何集成、如何安全使用数据与 AI，以及如何验收和退出。
+> Primary Owner：MarTech、营销数据系统与自动化技术需求和验收。
 > 状态：DRAFT｜首版 L2-L3 地图；技术选型、权限和数据治理 SOP 尚未完成。
 > Registry：见 [24 域专业领域权威登记表](01_24域专业领域权威登记表.md)。
 
