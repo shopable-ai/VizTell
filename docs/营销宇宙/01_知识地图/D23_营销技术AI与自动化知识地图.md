@@ -48,14 +48,14 @@ D23 负责营销技术能力架构、营销数据系统和自动化技术需求�
 - MKT-D23-T017 事件触发、Webhook 和系统编排。
 - MKT-D23-T018 自动化流程的幂等、重试、错误和审计。
 
-### MKT-D23-M04 分析、实验与营销数据系统
+### MKT-D23-M04 营销数据与实验平台技术支持
 
-- MKT-D23-T019 Web/Product Analytics 和事件采集。
-- MKT-D23-T020 Data Warehouse、BI 和语义层。
-- MKT-D23-T021 Experiment Platform、Feature Flag 和分流。
-- MKT-D23-T022 MMM、归因和数据输出接口。
-- MKT-D23-T023 数据权限、隐私和分析环境。
-- MKT-D23-T024 数据质量监控和可观测性。
+- MKT-D23-T019 Web/Product Analytics 技术集成和事件采集设施（指标/事件语义由 D21 定义）。
+- MKT-D23-T020 Data Warehouse、BI、语义层和营销数据管道。
+- MKT-D23-T021 Experiment Platform、Feature Flag、随机分流和实验执行基础设施（实验设计与统计方法由 D21 拥有，实验运营由 D22 拥有）。
+- MKT-D23-T022 MMM/归因所需数据接口、数据导出和计算环境（模型方法由 D21 拥有）。
+- MKT-D23-T023 数据权限、隐私控制和分析环境。
+- MKT-D23-T024 数据质量监控、数据血缘和系统可观测性。
 
 ### MKT-D23-M05 AI、Agent 与生成式营销
 
