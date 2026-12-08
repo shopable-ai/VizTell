@@ -273,3 +273,14 @@ R1.2 状态：AUDIT_COMPLETE / ARCHITECTURE_CONDITIONAL / NOT_ACCEPTED / NOT_FRO
 - [MKT-PB-007 客户反馈、投诉与流失原因研究 SOP](./05_行动与决策/MKT-PB-007_客户反馈投诉与流失原因研究SOP.md)
 
 以上均为 DRAFT/研究深化资产；文档补强不等于完成真实用户样本验证或市场机会验证。
+
+
+## R1.3 市场进入与增长战略修订
+- 本专题采用 G01-G08 八模块架构与四个专题层；不新增 G09 或 D25+。
+- 市场级 GTM Strategy 归 D05；产品级 Product Marketing/GTM 与 Launch Readiness 归 D08。
+- D11 负责整合营销与跨渠道协调，不取代 D12-D19 专业 Owner。
+- D21 负责测量/实验设计/因果识别；D22 负责增长模型、机会池、实验运营和扩量决策。
+- D23 负责 MarTech 技术需求与系统验收；D24 负责组织、预算、审批和风险治理。
+- 通用 Network Effects、Business Model Flywheel、收入/成本/单位经济性继续引用商业模式宇宙 U08/U15/U10-U13/U19/U21/U26。
+- 专题入口：[R1.3 README](09_市场进入与增长战略/README.md)；[八模块架构](09_市场进入与增长战略/00_专题总览与架构/01_推荐分类架构与边界.md)；[唯一 Owner 矩阵](09_市场进入与增长战略/00_专题总览与架构/04_G01-G08唯一Owner映射矩阵.md)。
+- R1.2 审计和压力测试文件保留为历史依据；R1.3 文档写回不等于独立专家审查或实战验证。
