@@ -139,3 +139,9 @@ D23 负责营销技术能力和系统实现需求，回答：
 - MarTech 架构、自动化和 AI 治理 SOP：尚未完成。
 - 真实工具选型和集成验证：尚未完成。
 - 状态：DRAFT，不得标记 ACTIVE。
+
+## R1.3 MarTech 边界修订
+D23 的 Primary Owner 限定为 MarTech 能力架构、营销数据系统、CRM/CDP/MAP、营销自动化技术需求、系统集成、供应商技术评估和集成验收。
+- D21 拥有指标、测量、归因和实验方法；D19 拥有客户生命周期策略；D24 拥有组织预算、审批、权限政策和风险治理。
+- 通用 Knowledge Object、Source、Evidence、Relation 与 Agent 路由引用 AI 原生知识系统。
+- 产品 SDK/API/插件、通用软件实现和产品技术资产归对应产品/平台工程 Owner，不自动归 D23。D23 可以提出营销系统集成需求，但不拥有产品代码。
