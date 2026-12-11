@@ -141,7 +141,7 @@ AI Agents in Action
 
 MICHEAL LANHAM
 
-### MANNING
+MANNING
 
 SHELTER ISLAND
 
@@ -169,155 +169,155 @@ Development editor: Becky Whitney Technical editor: Ross Turner Review editor: K
 
 I dedicate this book to all the readers who embark on this journey with me. Books are a powerful way for an author to connect with readers on a deeply personal level, chapter by chapter, page by page. In that shared experience of learning, exploring, and growing together, I find true meaning. May this book inspire you and challenge you, and help you see the incredible potential that AI agents hold— not just for the future but also for today.
 
-### brief contents
+## brief contents
 
 1 ■ Introduction to agents and their world 1 2 ■ Harnessing the power of large language models 14 3 ■ Engaging GPT assistants 39 4 ■ Exploring multi-agent systems 68 5 ■ Empowering agents with actions 98 6 ■ Building autonomous assistants 129 7 ■ Assembling and using an agent platform 160 8 ■ Understanding agent memory and knowledge 180 9 ■ Mastering agent prompts with prompt flow 212 10 ■ Agent reasoning and evaluation 244 11 ■ Agent planning and feedback 272
 
-### preface xiii acknowledgments xv about this book xvii about the author xxi about the cover illustration xxii
+- preface xiii acknowledgments xv about this book xvii about the author xxi about the cover illustration xxii
 
-### 1 Introduction to agents and their world 1
+- 1 Introduction to agents and their world 1
 
-### 1.1 Defining agents 1
+- 1.1 Defining agents 1
 
-### contents
+## contents
 
-### 1.2 Understanding the component systems of an agent 4
+- 1.2 Understanding the component systems of an agent 4
 
 1.3 Examining the rise of the agent era: Why agents? 9
 
-### 1.4 Peeling back the AI interface 11
+- 1.4 Peeling back the AI interface 11
 
-### 1.5 Navigating the agent landscape 12
+- 1.5 Navigating the agent landscape 12
 
-## 2 Harnessing the power of large language models 14
+- 2 Harnessing the power of large language models 14
 
-### 2.1 Mastering the OpenAI API 16
+- 2.1 Mastering the OpenAI API 16
 
 Connecting to the chat completions model 16 ■ Understanding the request and response 18
 
-### 2.2 Exploring open source LLMs with LM Studio 20
+- 2.2 Exploring open source LLMs with LM Studio 20
 
 Installing and running LM Studio 20 ■ Serving an LLM locally with LM Studio 23
 
 2.3 Prompting LLMs with prompt engineering 25 Creating detailed queries 28 ■ Adopting personas 29 Using delimiters 30 ■ Specifying steps 31 ■ Providing examples 32 ■ Specifying output length 33
 
-### 2.4 Choosing the optimal LLM for your specific needs 34
+- 2.4 Choosing the optimal LLM for your specific needs 34
 
-### 2.5 Exercises 36
+- 2.5 Exercises 36
 
-### 3 Engaging GPT assistants 39
+- 3 Engaging GPT assistants 39
 
-### 3.1 Exploring GPT assistants through ChatGPT 40
+- 3.1 Exploring GPT assistants through ChatGPT 40
 
-### 3.2 Building a GPT that can do data science 44
+- 3.2 Building a GPT that can do data science 44
 
-### 3.3 Customizing a GPT and adding custom actions 49
+- 3.3 Customizing a GPT and adding custom actions 49
 
 Creating an assistant to build an assistant 49 ■ Connecting the custom action to an assistant 53
 
-### 3.4 Extending an assistant’s knowledge using file uploads 56
+- 3.4 Extending an assistant’s knowledge using file uploads 56
 
 Building the Calculus Made Easy GPT 56 ■ Knowledge search and more with file uploads 58
 
-### 3.5 Publishing your GPT 61
+- 3.5 Publishing your GPT 61
 
 Expensive GPT assistants 62 ■ Understanding the economics of GPTs 63 ■ Releasing the GPT 63
 
-### 3.6 Exercises 65
+- 3.6 Exercises 65
 
-### 4 Exploring multi-agent systems 68
+- 4 Exploring multi-agent systems 68
 
-### 4.1 Introducing multi-agent systems with AutoGen Studio 69
+- 4.1 Introducing multi-agent systems with AutoGen Studio 69
 
 Installing and using AutoGen Studio 70 ■ Adding skills in AutoGen Studio 72
 
-### 4.2 Exploring AutoGen 77
+- 4.2 Exploring AutoGen 77
 
 Installing and consuming AutoGen 77 ■ Enhancing code output with agent critics 79 ■ Understanding the AutoGen cache 81
 
-### 4.3 Group chat with agents and AutoGen 82
+- 4.3 Group chat with agents and AutoGen 82
 
-### 4.4 Building an agent crew with CrewAI 84
+- 4.4 Building an agent crew with CrewAI 84
 
 Creating a jokester crew of CrewAI agents 84 ■ Observing agents working with AgentOps 87
 
 4.5 Revisiting coding agents with CrewAI 90 4.6 Exercises 95
 
-### 5 Empowering agents with actions 98
+- 5 Empowering agents with actions 98
 
-### 5.1 Defining agent actions 99
+- 5.1 Defining agent actions 99
 
-### 5.2 Executing OpenAI functions 101
+- 5.2 Executing OpenAI functions 101
 
 Adding functions to LLM API calls 101 ■ Actioning function calls 103
 
-### 5.3 Introducing Semantic Kernel 107
+- 5.3 Introducing Semantic Kernel 107
 
 Getting started with SK semantic functions 108 ■ Semantic functions and context variables 109
 
-### 5.4 Synergizing semantic and native functions 111
+- 5.4 Synergizing semantic and native functions 111
 
 Creating and registering a semantic skill/plugin 111 ■ Applying native functions 115 ■ Embedding native functions within semantic functions 117
 
-### 5.5 Semantic Kernel as an interactive service agent 118
+- 5.5 Semantic Kernel as an interactive service agent 118
 
 Building a semantic GPT interface 119 ■ Testing semantic services 121 ■ Interactive chat with the semantic service layer 122
 
-### 5.6 Thinking semantically when writing semantic services 125 5.7 Exercises 127
+- 5.6 Thinking semantically when writing semantic services 125 5.7 Exercises 127
 
-### 6 Building autonomous assistants 129
+- 6 Building autonomous assistants 129
 
-### 6.1 Introducing behavior trees 130
+- 6.1 Introducing behavior trees 130
 
 Understanding behavior tree execution 131 ■ Deciding on behavior trees 132 ■ Running behavior trees with Python and py\_trees 134
 
-### 6.2 Exploring the GPT Assistants Playground 136
+- 6.2 Exploring the GPT Assistants Playground 136
 
 Installing and running the Playground 136 ■ Using and building custom actions 138 ■ Installing the assistants database 140 ■ Getting an assistant to run code locally 140 Investigating the assistant process through logs 142
 
-### 6.3 Introducing agentic behavior trees 143
+- 6.3 Introducing agentic behavior trees 143
 
 Managing assistants with assistants 143 ■ Building a coding challenge ABT 145 ■ Conversational AI systems vs. other methods 149 ■ Posting YouTube videos to X 150 Required X setup 151
 
 6.4 Building conversational autonomous multi-agents 153
 
-### 6.5 Building ABTs with back chaining 155
+- 6.5 Building ABTs with back chaining 155
 
-### 6.6 Exercises 156
+- 6.6 Exercises 156
 
-### 7 Assembling and using an agent platform 160
+- 7 Assembling and using an agent platform 160
 
 7.1 Introducing Nexus, not just another agent platform 161
 
 Running Nexus 162 ■ Developing Nexus 163
 
-### 7.2 Introducing Streamlit for chat application development 165
+- 7.2 Introducing Streamlit for chat application development 165
 
 Building a Streamlit chat application 165 ■ Creating a streaming chat application 168
 
-### 7.3 Developing profiles and personas for agents 170
+- 7.3 Developing profiles and personas for agents 170
 
-### 7.4 Powering the agent and understanding the agent engine 172 7.5 Giving an agent actions and tools 174
+- 7.4 Powering the agent and understanding the agent engine 172 7.5 Giving an agent actions and tools 174
 
-### 7.6 Exercises 178
+- 7.6 Exercises 178
 
-## 8 Understanding agent memory and knowledge 180
+- 8 Understanding agent memory and knowledge 180
 
-### 8.1 Understanding retrieval in AI applications 181
+- 8.1 Understanding retrieval in AI applications 181
 
-### 8.2 The basics of retrieval augmented generation (RAG) 182
+- 8.2 The basics of retrieval augmented generation (RAG) 182
 
-### 8.3 Delving into semantic search and document indexing 184
+- 8.3 Delving into semantic search and document indexing 184
 
 Applying vector similarity search 184 ■ Vector databases and similarity search 188 ■ Demystifying document embeddings 189 Querying document embeddings from Chroma 190
 
-### 8.4 Constructing RAG with LangChain 192
+- 8.4 Constructing RAG with LangChain 192
 
 Splitting and loading documents with LangChain 192 ■ Splitting documents by token with LangChain 195
 
-### 8.5 Applying RAG to building agent knowledge 196
+- 8.5 Applying RAG to building agent knowledge 196
 
-### 8.6 Implementing memory in agentic systems 200
+- 8.6 Implementing memory in agentic systems 200
 
 Consuming memory stores in Nexus 202 ■ Semantic memory and applications to semantic, episodic, and procedural memory 204
 
@@ -325,47 +325,47 @@ Consuming memory stores in Nexus 202 ■ Semantic memory and applications to sem
 
 compression 207 8.8 Exercises 209
 
-### 9 Mastering agent prompts with prompt flow 212
+- 9 Mastering agent prompts with prompt flow 212
 
-### 9.1 Why we need systematic prompt engineering 213
+- 9.1 Why we need systematic prompt engineering 213
 
-### 9.2 Understanding agent profiles and personas 216 9.3 Setting up your first prompt flow 217
+- 9.2 Understanding agent profiles and personas 216 9.3 Setting up your first prompt flow 217
 
 Getting started 218 ■ Creating profiles with Jinja2 templates 222 ■ Deploying a prompt flow API 223
 
 9.4 Evaluating profiles: Rubrics and grounding 224
 
-### 9.5 Understanding rubrics and grounding 228
+- 9.5 Understanding rubrics and grounding 228
 
-### 9.6 Grounding evaluation with an LLM profile 230 9.7 Comparing profiles: Getting the perfect
+- 9.6 Grounding evaluation with an LLM profile 230 9.7 Comparing profiles: Getting the perfect
 
-### profile 232
+- profile 232
 
 Parsing the LLM evaluation output 232 ■ Running batch processing in prompt flow 235 ■ Creating an evaluation flow for grounding 238 ■ Exercises 242
 
-### 10 Agent reasoning and evaluation 244
+- 10 Agent reasoning and evaluation 244
 
-### 10.1 Understanding direct solution prompting 245
+- 10.1 Understanding direct solution prompting 245
 
 Question-and-answer prompting 246 ■ Implementing few-shot prompting 248 ■ Extracting generalities with zero-shot prompting 250
 
-### 10.2 Reasoning in prompt engineering 252
+- 10.2 Reasoning in prompt engineering 252
 
 Chain of thought prompting 253 ■ Zero-shot CoT prompting 257 ■ Step by step with prompt chaining 258
 
-### 10.3 Employing evaluation for consistent solutions 261
+- 10.3 Employing evaluation for consistent solutions 261
 
 Evaluating self-consistency prompting 262 ■ Evaluating tree of thought prompting 266
 
-### 10.4 Exercises 270
+- 10.4 Exercises 270
 
-### 11 Agent planning and feedback 272
+- 11 Agent planning and feedback 272
 
 11.1 Planning: The essential tool for all agents/assistants 273
 
-### 11.2 Understanding the sequential planning process 277
+- 11.2 Understanding the sequential planning process 277
 
-### 11.3 Building a sequential planner 278
+- 11.3 Building a sequential planner 278
 
 11.4 Reviewing a stepwise planner: OpenAI Strawberry 285
 
@@ -373,7 +373,7 @@ Evaluating self-consistency prompting 262 ■ Evaluating tree of thought prompti
 
 Application of assistant/agentic planning 288 ■ Application of assistant/agentic reasoning 290 ■ Application of evaluation to agentic systems 291 ■ Application of feedback to agentic/assistant applications 293
 
-### 11.6 Exercises 296
+- 11.6 Exercises 296
 
 appendix A Accessing OpenAI large language models 299 appendix B Python development environment 305
 
@@ -459,7 +459,7 @@ The figure on the cover of AI Agents in Action is “Clémentinien,” taken fro
 
 In those days, it was easy to identify where people lived and what their trade or station in life was just by their dress. Manning celebrates the inventiveness and initiative of the computer business with book covers based on the rich diversity of regional culture centuries ago, brought back to life by pictures from collections such as this one.
 
-### Introduction to agents and their world
+## Introduction to agents and their world
 
 ### This chapter covers
 
@@ -839,7 +839,7 @@ GPT agents represent an entire shift in how consumers and developers approach ev
 
  The rise of AI agents has introduced a new software development paradigm, shifting from traditional to natural language–based AI interfaces.  Understanding the progression and interaction of these tools helps develop agent systems, whether single, multiple, or autonomous.
 
-### Harnessing the power of large language models
+## Harnessing the power of large language models
 
 ### This chapter covers
 
@@ -1887,7 +1887,7 @@ Use the following exercises to help you engage with the material in this chapter
 
  Prompt engineering is a collection of techniques that help craft more effective prompts to improve LLM responses.  LLMs can be used to power agents and assistants, from simple chatbots to fully capable autonomous workers.  Selecting the most suitable LLM for specific needs depends on the performance, parameters, use case, training input, and other criteria.  Running LLMs locally requires a variety of skills, from setting up GPUs to understanding various configuration options.
 
-### Engaging GPT assistants
+## Engaging GPT assistants
 
 ### This chapter covers
 
@@ -2762,7 +2762,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Building a functional assistant involves iterating through design prompts, defining a clear persona, setting rules, and ensuring the assistant’s output aligns with user expectations.  Creating custom actions requires understanding and implementing OpenAPI specifications, deploying services locally using tools such as ngrok, and connecting these services to your assistant.  Knowledge assistants can handle various tasks, from searching and comparing documents to generating new content based on their knowledge base.  Publishing assistants require careful consideration of resource usage, user experience, and economic factors to ensure their effectiveness and sustainability for public use.  The GPT Store, available to ChatGPT Plus subscribers, is a valuable platform for learning and gaining proficiency in building AI assistants, with the potential for future profit-sharing opportunities.
 
-### Exploring multi-agent systems
+## Exploring multi-agent systems
 
 ### This chapter covers
 
@@ -4004,7 +4004,7 @@ Use the following exercises to improve your knowledge of the material:
 
  CrewAI supports integration with observability tools such as AgentOps, which provides insights into agent performance, interaction efficiency, and cost management.  AgentOps is an agent observability platform that can help you easily monitor extensive agent interactions.
 
-### Empowering agents with actions
+## Empowering agents with actions
 
 ### This chapter covers
 
@@ -5747,7 +5747,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Agent actions extend the capabilities of an agent system, such as ChatGPT. This includes the ability to add plugins to ChatGPT and LLMs to function as proxies for actions.  OpenAI supports function definitions and plugins within an OpenAI API session. This includes adding function definitions to LLM API calls and understanding how these functions allow the LLM to perform additional actions.  The Semantic Kernel (SK) is an open source project from Microsoft that can be used to build AI applications and agent systems. This includes the role of semantic plugins in defining native and semantic functions.  Semantic functions encapsulate the prompt/profile template used to engage an LLM.  Native functions encapsulate code that performs or executes an action using an API or other interface.  Semantic functions can be combined with other semantic or native functions and layered within one another as execution stages.  SK can be used to create a GPT interface over the top of API calls in a semantic service layer and expose them as chat or agent interface plugins.  Semantic services represent the interaction between LLMs and plugins, as well as the practical implementation of these concepts in creating efficient AI agents.
 
-### Building autonomous assistants
+## Building autonomous assistants
 
 ### This chapter covers
 
@@ -6805,7 +6805,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  ABTs control agents and assistants by using prompts to direct actions and conditions for assistants. ABTs use the power of LLMs to create dynamic and autonomous systems.  Back chaining is a method for constructing behavior trees by working backward from the goal behavior. This process involves identifying required actions, conditions, and communication patterns, and then constructing the tree step by step.  Agentic systems benefit from siloed and conversation patterns for communicating between entities. ABTs can benefit from combining siloed and conversational assistants to use structured processes and emergent behaviors.
 
-### Assembling and using an agent platform
+## Assembling and using an agent platform
 
 ### This chapter covers
 
@@ -7665,7 +7665,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Nexus is an open source agent development platform used in conjunction with this book. It’s designed to develop, test, and host AI agents and is built on Streamlit for creating interactive dashboards and chat interfaces.  Streamlit, a Python web application framework, enables the rapid development of user-friendly dashboards and chat applications. This framework facilitates the exploration and interaction with various agent features in a streamlined manner.  Nexus supports creating and customizing agent profiles and personas, allowing users to define their agents’ personalities and behaviors. These profiles dictate how agents interact with and respond to user inputs.  The Nexus platform allows for developing and integrating semantic (promptbased) and native (code-based) actions and tools within agents. This enables the creation of highly functional and responsive agents.  As an open source platform, Nexus is designed to be extensible, encouraging contributions and the addition of new features, tools, and agent capabilities by the community.  Nexus is flexible, supporting various deployment options, including a web interface, API, and a Discord bot in future iterations, accommodating a wide range of development and testing needs.
 
-### Understanding agent memory and knowledge
+## Understanding agent memory and knowledge
 
 ### This chapter covers
 
@@ -8938,7 +8938,7 @@ Objective—Understand how different splitting patterns and compression affect k
 
  Storing document vectors in databases for efficient similarity searches is crucial for implementing scalable retrieval systems in AI applications.  Agent knowledge directly relates to the general RAG pattern of performing question and answer on documents or other textual information.  Agent memory is a pattern related to RAG that captures the agentic interactions with users, itself, and other systems.  Nexus is a platform that implements agentic knowledge and memory systems, including setting up knowledge stores for document retrieval and memory stores for various forms of memory.  Semantic memory augmentation (semantic memory) differentiates between various types of memories (semantic, episodic, procedural). It implements them through semantic augmentation, enhancing agents’ ability to recall and use information relevantly specific to the nature of the memories.  Memory and knowledge compression are techniques for condensing information stored in memory and knowledge systems, improving retrieval efficiency and relevancy through clustering and summarization.
 
-### Mastering agent prompts with prompt flow
+## Mastering agent prompts with prompt flow
 
 ### This chapter covers
 
@@ -9957,7 +9957,7 @@ Use the following exercises to improve your knowledge of the material:
 
  An agent profile consists of several other component prompts that can drive functions such as actions/tools, knowledge, memory, evaluation, reasoning, feedback, and planning.  Prompt flow can be used to evaluate an agent’s component prompts.  Systemic prompt engineering is an iterative process evaluating a prompt and agent profile.  The Test Changes Systematically strategy describes iterating and evaluating prompts, and system prompt engineering implements this strategy.  Agent profiles and prompt engineering have many similarities. We define an agent profile as the combination of prompt engineering elements that guide and help an agent through its task.  Prompt flow is an open source tool from Microsoft that provides several features for developing and evaluating profiles and prompts.  An LLM connection in prompt flow supports additional parameters, including temperature, stop token, max tokens, and other advanced parameters.  LLM blocks support prompt and profile variants, which allow for evaluating changes to the prompt/profile or other connection parameters.  A rubric applied to an LLM prompt is the criteria and standards a prompt/profile must fulfill to be grounded. Grounding is the scoring and evaluation of a rubric.  Prompt flow supports running multiple variations as single runs or batch runs.  In prompt flow, an evaluation flow is run after a generative flow to score and aggregate the results. The Visualize Runs option can compare the aggregated criteria from scoring the rubric across multiple runs.
 
-### Agent reasoning and evaluation
+## Agent reasoning and evaluation
 
 ### This chapter covers
 
@@ -11296,7 +11296,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Direct solution prompting is a foundational method of using prompts to direct LLMs toward solving specific problems or tasks, emphasizing the importance of clear question-and-answer structures.  Few-shot prompting provides LLMs with a few examples to guide them in handling new or unseen content, highlighting its power in enabling the model to adapt to unfamiliar patterns.  Zero-shot learning and prompting demonstrate how LLMs can generalize from their training to solve problems without needing explicit examples, showcasing their inherent ability to understand and apply knowledge in new contexts.  Chain of thought prompting guides the LLMs through a reasoning process step by step to solve complex problems, illustrating how to elicit detailed reasoning from the model.  Prompt chaining breaks down a problem into a series of prompts that build upon each other, showing how to structure complex problem-solving processes into manageable steps for LLMs.  Self-consistency is a prompt technique that generates multiple solutions to a problem and selects the most consistent answer through evaluation, emphasizing the importance of consistency in achieving reliable outcomes.  Tree of thought prompting combines self-evaluation and prompt chaining to create a comprehensive strategy for tackling complex problems, allowing for a systematic exploration of multiple solution paths.  Advanced prompt engineering strategies provide insights into sophisticated techniques such as self-consistency with CoT and ToT, offering methods to increase the accuracy and reliability of LLM-generated solutions.
 
-### Agent planning and feedback
+## Agent planning and feedback
 
 ### This chapter covers
 
