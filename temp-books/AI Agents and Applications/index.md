@@ -12,7 +12,7 @@ MANNING
 
 ![](images/page_0_image_1.jpg)
 
-### RAG Q&A Stage
+**RAG Q&A Stage**
 
 **Chatbot**
 
@@ -39,47 +39,41 @@ the corresponding
 
 **embedding.**
 
-### 2. The retriever searches for relevant chunks using the question embedding.
+2. The retriever searches for relevant chunks using the question embedding.
 
 ![](images/page_1_image_5.jpg)
 
 LLM
 
-### Response
+**Response**
 
-### 3. The vector DB returns text chunks relevant
+3. The vector DB returns text chunks relevant to the user question.
 
-**to the user question.**
+4. The chatbot creates a prompt with the user question and the retrieved chunks (the context).
 
-### 4. The chatbot creates a prompt with the user question and
+**Vector DB**
 
-**Vector**
+5. The LLM accepts the prompt and synthesizes a corresponding completion (the response).
 
-**DB**
+**Retrieval**
 
-**the retrieved chunks (the context).**
+**Prompt**
 
-### 5. The LLM accepts the prompt and synthesizes a corresponding completion (the response).
-
-### Retrieval
-
-### Prompt
-
-### Generation
+**Generation**
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">User question</span></small>
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">Retrieval-Augmented Generation (RAG) Q&A stage: retrieval and generation</span></small>
 
-### AI Agents and Applications
+AI Agents and Applications
 
 AI Agents and Applications
 
-## WITH LANGCHAIN, LANGGRAPH AND MCP
+WITH LANGCHAIN, LANGGRAPH AND MCP
 
 ROBERTO INFANTE
 
-### MANNING
+MANNING
 
 SHELTER ISLAND
 
