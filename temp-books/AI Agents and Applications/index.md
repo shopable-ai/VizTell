@@ -487,39 +487,39 @@ This book is divided into 14 chapters across 5 parts. Each part builds on the pr
 
  Part 1: Getting started with LLMs (chapters 1–2)—This part lays the foundation by exploring where LLMs excel and where they struggle, and why frameworks are essential for real-world applications. You’ll learn about the main application patterns (engines, chatbots, agents) and the pillars of robust systems—prompt engineering and RAG:
 
-– Chapter 1 maps the LLM application landscape, from summarization and semantic search to chatbots and agents, and then examines common challenges. You’ll see how LangChain, LangGraph, and LangSmith offer modular building blocks and why prompt engineering and RAG are key to grounded systems.
+- Chapter 1 maps the LLM application landscape, from summarization and semantic search to chatbots and agents, and then examines common challenges. You’ll see how LangChain, LangGraph, and LangSmith offer modular building blocks and why prompt engineering and RAG are key to grounded systems.
 
-– Chapter 2 offers a hands-on introduction to prompt design, covering persona, context, instructions, inputs, and examples, as well as one-shot/fewshot learning strategies and chain-of-thought (CoT) prompting. You’ll use LangChain’s PromptTemplate and FewShotPromptTemplate and the OpenAI API to generate, test, and iterate prompts automatically.
+  - Chapter 2 offers a hands-on introduction to prompt design, covering persona, context, instructions, inputs, and examples, as well as one-shot/fewshot learning strategies and chain-of-thought (CoT) prompting. You’ll use LangChain’s PromptTemplate and FewShotPromptTemplate and the OpenAI API to generate, test, and iterate prompts automatically.
 
  Part 2: Summarization (chapters 3–5)—This part focuses on a fundamental LLM use case: distilling large volumes of text into actionable insights, while managing context constraints and preparing for agentic workflows: – Chapter 3 builds summarization chains for single large documents, multi-document corpora, and structured data. You’ll load sources into Document objects, compare MapReduce and refine strategies, and construct LangChain
 
 Expression Language (LCEL) pipelines that preserve key ideas without exceeding context limits.
 
-– Chapter 4 develops a research summarization engine that searches the web, retrieves sources, summarizes them, and produces a concise, defensible report. The process is broken into sub-chains (search, fetch, summarize, compose) and orchestrated with LCEL.
+- Chapter 4 develops a research summarization engine that searches the web, retrieves sources, summarizes them, and produces a concise, defensible report. The process is broken into sub-chains (search, fetch, summarize, compose) and orchestrated with LCEL.
 
-– Chapter 5 transitions from linear chains to LangGraph, introducing explicit state, nodes, and edges. You’ll implement conditional branches (e.g., re-querying when evidence is insufficient) and refactor the research assistant for greater reliability and debuggability.
+  - Chapter 5 transitions from linear chains to LangGraph, introducing explicit state, nodes, and edges. You’ll implement conditional branches (e.g., re-querying when evidence is insufficient) and refactor the research assistant for greater reliability and debuggability.
 
  Part 3: Q&A chatbots (chapters 6–7)—This part shifts the focus from summarizing information to answering user questions, demystifying RAG, and instrumenting your system for observability:
 
-– Chapter 6 implements RAG from first principles with OpenAI and ChromaDB, covering ingestion, embeddings, semantic search, and a minimal Q&A chatbot that demonstrates the ingestion–query loop and the roles of vector stores and retrievers. – Chapter 7 rebuilds the chatbot using LangChain’s RAG components and integrates LangSmith tracing. You’ll work with loaders, transformers, vector stores, retrievers, chat memory, and specialized utilities for streamlined question answering.
+- Chapter 6 implements RAG from first principles with OpenAI and ChromaDB, covering ingestion, embeddings, semantic search, and a minimal Q&A chatbot that demonstrates the ingestion–query loop and the roles of vector stores and retrievers. – Chapter 7 rebuilds the chatbot using LangChain’s RAG components and integrates LangSmith tracing. You’ll work with loaders, transformers, vector stores, retrievers, chat memory, and specialized utilities for streamlined question answering.
 
  Part 4: Advanced RAG (chapters 8–10)—This part explores how to scale retrieval as your data and user base grow. You’ll refine both indexing and querying strategies and learn to combine multiple backends:
 
-– Chapter 8 enhances indexing with smarter chunking, multiple embeddings for coarse and fine contexts, and targeted expansion. You’ll use Parent-DocumentRetriever and MultiVectorRetriever, tailoring strategies for semi-structured and multimodal content.
+- Chapter 8 enhances indexing with smarter chunking, multiple embeddings for coarse and fine contexts, and targeted expansion. You’ll use Parent-DocumentRetriever and MultiVectorRetriever, tailoring strategies for semi-structured and multimodal content.
 
-– Chapter 9 improves retrieval by strengthening the queries themselves: using rewrite–retrieve–read patterns, step-back prompts, Hypothetical Document Embeddings (HyDE), and question decomposition to consistently surface richer evidence.
+  - Chapter 9 improves retrieval by strengthening the queries themselves: using rewrite–retrieve–read patterns, step-back prompts, Hypothetical Document Embeddings (HyDE), and question decomposition to consistently surface richer evidence.
 
-– Chapter 10 routes queries to the appropriate backend (vector store, SQL database, document database, or knowledge graph), generates backendspecific queries (SQL/SPARQL), and postprocesses results with Reciprocal Rank Fusion (RRF) to deliver the most relevant context to the LLM.
+    - Chapter 10 routes queries to the appropriate backend (vector store, SQL database, document database, or knowledge graph), generates backendspecific queries (SQL/SPARQL), and postprocesses results with Reciprocal Rank Fusion (RRF) to deliver the most relevant context to the LLM.
 
  Part 5: AI agents (chapters 11–14)—This part explores how systems make decisions and take action. You’ll build tool-using and multi-agent systems, extend them with MCP, and prepare them for production:
 
-– Chapter 11 constructs tool-based agents in LangGraph, demonstrating how to register and invoke tools step-by-step as the model selects actions. You’ll evolve from a single-tool travel assistant to a multi-tool agent, with full observability in LangSmith.
+- Chapter 11 constructs tool-based agents in LangGraph, demonstrating how to register and invoke tools step-by-step as the model selects actions. You’ll evolve from a single-tool travel assistant to a multi-tool agent, with full observability in LangSmith.
 
-– Chapter 12 composes multi-agent systems using router and Supervisor patterns to ensure the right specialist handles each subtask. You’ll connect agents to real data sources (SQL/REST) and learn practical techniques for debugging and testing cross-agent workflows.
+  - Chapter 12 composes multi-agent systems using router and Supervisor patterns to ensure the right specialist handles each subtask. You’ll connect agents to real data sources (SQL/REST) and learn practical techniques for debugging and testing cross-agent workflows.
 
-– Chapter 13 introduces the Model Context Protocol (MCP): what it is, why it matters, and how to use it. You’ll build and test an MCP server (e.g., a weather tool), consume third-party MCP tools, and integrate remote capabilities alongside local ones, cleanly and securely.
+    - Chapter 13 introduces the Model Context Protocol (MCP): what it is, why it matters, and how to use it. You’ll build and test an MCP server (e.g., a weather tool), consume third-party MCP tools, and integrate remote capabilities alongside local ones, cleanly and securely.
 
-– Chapter 14 prepares agents for production by adding memory (via Lang-Graph checkpoints), layered guardrails, and human-in-the-loop controls, along with establishing continuous evaluation processes to maintain reliability over time.
+      - Chapter 14 prepares agents for production by adding memory (via Lang-Graph checkpoints), layered guardrails, and human-in-the-loop controls, along with establishing continuous evaluation processes to maintain reliability over time.
 
 ### How to read this book
 
@@ -3507,15 +3507,15 @@ It’s an excellent way to learn about building an LLM application, including as
 
  Research summarization engines generate comprehensive reports by querying multiple web sources and consolidating findings. They automate multisource research tasks that would otherwise require manual browsing and note-taking.  A typical research summarization workflow consists of the following: – Accepting a research question from the user – Converting the question into multiple targeted web search queries using LLM reasoning
 
-– Extracting and summarizing content from each retrieved web page – Combining individual summaries into a unified final report  The engine integrates three core operations: web search APIs (query submission), HTML parsing libraries (content extraction), and LLM calls (summarization and synthesis). Each operation handles errors independently.
+- Extracting and summarizing content from each retrieved web page – Combining individual summaries into a unified final report  The engine integrates three core operations: web search APIs (query submission), HTML parsing libraries (content extraction), and LLM calls (summarization and synthesis). Each operation handles errors independently.
 
  Prompt engineering shapes three critical stages:
 
-– Search query generation—Converting broad questions into specific, targeted search terms
+- Search query generation—Converting broad questions into specific, targeted search terms
 
-– Content summarization—Extracting key facts and arguments from raw web pages
+  - Content summarization—Extracting key facts and arguments from raw web pages
 
-– Report generation—Combining partial summaries into coherent findings with citations
+    - Report generation—Combining partial summaries into coherent findings with citations
 
  LangChain Expression Language (LCEL) chains operations using the pipe operator (|) to compose sequential transformations. Each component’s output becomes the next component’s input automatically.  RunnableParallel enables simultaneous execution of multiple operations on the same input. Wrap operations in RunnableParallel({"key1": operation1, "key2": operation2}) to run them concurrently.  The .map() operator triggers multiple chain instances, one for each item in a list. Use chain.map() to process URLs or search results in parallel, with each instance running simultaneously.
 
@@ -5647,19 +5647,19 @@ Figure 7.10 Run details
 
  LangChain provides abstraction classes for Retrieval-Augmented Generation (RAG) components. This enables swapping of vector stores (ChromaDB to Pinecone), embedding models (OpenAI to Cohere), or LLMs (GPT to Claude) with minimal code changes.  LangChain’s content ingestion phase uses these classes:
 
-– BaseLoader—Imports text sources (PDFs, web pages, databases) into Document objects with content and metadata.
+- BaseLoader—Imports text sources (PDFs, web pages, databases) into Document objects with content and metadata.
 
-– BaseDocumentTransformer—Modifies Document objects through operations such as splitting large texts into chunks or extracting entities. Splitters such as RecursiveCharacterTextSplitter handle semantic boundaries.
+  - BaseDocumentTransformer—Modifies Document objects through operations such as splitting large texts into chunks or extracting entities. Splitters such as RecursiveCharacterTextSplitter handle semantic boundaries.
 
-– VectorStore—Stores Document object chunks with their embeddings and provides similarity search methods. Implementations include ChromaDB, Pinecone, Facebook AI Similarity Search (FAISS), and Weaviate.
+    - VectorStore—Stores Document object chunks with their embeddings and provides similarity search methods. Implementations include ChromaDB, Pinecone, Facebook AI Similarity Search (FAISS), and Weaviate.
 
-– Embeddings—Abstraction layer for embedding models that converts text into vector representations for similarity matching. Supports OpenAI, Cohere, Hugging Face, and Google models.
+      - Embeddings—Abstraction layer for embedding models that converts text into vector representations for similarity matching. Supports OpenAI, Cohere, Hugging Face, and Google models.
 
  LangChain’s Q&A retrieval phase uses these abstractions: – BasePromptTemplate—Defines prompt structure with placeholders that get filled with retrieved documents and user questions at runtime.
 
-– BaseRetriever—Handles document retrieval from vector stores using similarity scoring and filtering. Supports custom retrieval logic such as metadata filtering or hybrid search.
+- BaseRetriever—Handles document retrieval from vector stores using similarity scoring and filtering. Supports custom retrieval logic such as metadata filtering or hybrid search.
 
-– BaseLanguageModel—Provides a unified interface to different LLM providers (OpenAI, Anthropic, local models). Switch providers by changing a single configuration parameter.
+  - BaseLanguageModel—Provides a unified interface to different LLM providers (OpenAI, Anthropic, local models). Switch providers by changing a single configuration parameter.
 
  RAG chains connect components using LCEL. These include a pass-through for the question, a retriever to fetch documents, a prompt template to combine them, and an LLM to generate the final answer.  Conversational RAG maintains chat history across turns. This allows follow-up questions such as “What about cost?” to reference previous context without repeating the entire conversation.  ChatPromptTemplate.from\_messages structures conversation prompts with system instructions, chat history arrays, and current user messages. History is passed as a list of HumanMessage and AIMessage objects.  LangSmith traces RAG execution by recording inputs and outputs at each chain step (retrieval, prompt formatting, LLM generation). This reveals which documents were retrieved and how the LLM used them.  Store chat history as alternating HumanMessage and AIMessage objects: from langchain.schema import HumanMessage, AIMessage. Append after each turn to maintain conversation context.  Implement context compression for long conversations by using a sliding window (keeping the last N turns) or summarization (periodically condensing history) to stay within token limits.
 
@@ -8509,7 +8509,7 @@ You can do this directly within PostgreSQL if you have a function to generate em
 
 ## SET first\_name\_embedding = calculate\_my\_embedding(first\_name)
 
-– External calculation with LangChain—If you’re using a prebuilt embedding function (e.g., OpenAI’s), calculate embeddings externally, and store them using the pgvector API. In listing 10.10, you can see an example of using LangChain’s OpenAIEmbeddings wrapper to generate embeddings for first\_name values and update the database (library imports are omitted for brevity).
+- External calculation with LangChain—If you’re using a prebuilt embedding function (e.g., OpenAI’s), calculate embeddings externally, and store them using the pgvector API. In listing 10.10, you can see an example of using LangChain’s OpenAIEmbeddings wrapper to generate embeddings for first\_name values and update the database (library imports are omitted for brevity).
 
 **Listing 10.10 Using LangChain’s OpenAIEmbeddings wrapper**
 
@@ -10602,7 +10602,7 @@ transfer\_to\_travel\_info\_agent
 
 search\_travel\_info
 
-– tools
+- tools
 
 weather\_forecast
 
@@ -10614,7 +10614,7 @@ transfer\_to\_accommodation\_booking\_agent
 
 check\_bnb\_availability
 
-– tools
+- tools
 
 sql\_db\_query
 
@@ -11387,11 +11387,11 @@ weather)
 
  Configuration—Defines the session that checkpoints belong to. In LangGraph, a session is called a thread:
 
-– Each thread is identified by a thread ID (a unique value, typically a Universally Unique Identifier [UUID]).
+- Each thread is identified by a thread ID (a unique value, typically a Universally Unique Identifier [UUID]).
 
-– A single user may have multiple threads (sessions) active or saved at different times.
+  - A single user may have multiple threads (sessions) active or saved at different times.
 
-– The configuration links the checkpoint to a specific thread so the system knows which session state to load later.
+    - The configuration links the checkpoint to a specific thread so the system knows which session state to load later.
 
 When you pass a thread ID to the graph on subsequent invocations, LangGraph retrieves the stored state from the last checkpoint in that thread and resumes execution from there. Alternatively, in a conversational context, LangGraph uses it to provide the LLM with the correct history.
 
@@ -12702,17 +12702,17 @@ Follow these steps for Windows setup (for other operating systems, refer to the 
 
 1 Download SQLite:
 
-– Go to the SQLite download page at [www.sqlite.org/download.html](https://www.sqlite.org/download.html). – Download the latest zipped tools package, e.g., sqlite-tools-win-x64-
+- Go to the SQLite download page at [www.sqlite.org/download.html](https://www.sqlite.org/download.html). – Download the latest zipped tools package, e.g., sqlite-tools-win-x64-
 
 ### 3460100.zip.
 
 2 Extract files:
 
-– Unzip the downloaded file to a folder, for instance, C:\sqlite. – After unzipping, you should see the files, including the SQLite executable, in C:\sqlite\sqlite-tools-win-x64-3460100.
+- Unzip the downloaded file to a folder, for instance, C:\sqlite. – After unzipping, you should see the files, including the SQLite executable, in C:\sqlite\sqlite-tools-win-x64-3460100.
 
 3 Add SQLite to the system path:
 
-– Open the Start menu, go to Control Panel, and search for “edit system environment variables.” – In System Properties, click the Environment Variables button. – In the System Variables section, select Path and click Edit. – Add C:\sqlite\sqlite-tools-win-x64-3460100 at the end of the list, and then click OK to close all dialog boxes.
+- Open the Start menu, go to Control Panel, and search for “edit system environment variables.” – In System Properties, click the Environment Variables button. – In the System Variables section, select Path and click Edit. – Add C:\sqlite\sqlite-tools-win-x64-3460100 at the end of the list, and then click OK to close all dialog boxes.
 
 4 Verify the installation by opening a new command shell and entering sqlite3.
 
@@ -13341,11 +13341,11 @@ Running an LLM with llamafile is straightforward. Follow these steps (refer to t
 
 ### 2 Place the file in a folder. [Copy the llamafile to a directory on your system.](https://gpt4all.io) 3 Set permissions as follows:
 
-– On macOS or Linux, grant execute permissions using
+- On macOS or Linux, grant execute permissions using
 
 ### chmod +x mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile
 
-– On Windows, rename the file to include the .exe extension:
+- On Windows, rename the file to include the .exe extension:
 
 ### mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile.exe
 

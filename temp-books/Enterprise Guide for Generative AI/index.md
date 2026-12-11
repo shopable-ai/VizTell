@@ -634,15 +634,15 @@ In this chapter, we will explore the many possible applications of generative AI
 
 The previous chapter highlighted the rapid development of large language models (LLMs). Each LLM is distinguished by its architecture, training methodologies and areas of specialization. Few prominent examples are OpenAI’s ChatGPT, GPT 3, GPT-4, Codex, Google’s BERT, Gemini, Meta’s LLaMA, Hugging Face’s Falcon, and many others. The applications of these models can be primarily categorized into the following areas:
 
-• General-purpose chat for conversational interactions
+- General-purpose chat for conversational interactions
 
-• Insights discovery
+- Insights discovery
 
-• Content drafting
+- Content drafting
 
-• Multimodal functionalities
+- Multimodal functionalities
 
-• Code generation
+- Code generation
 
 In this section, we explore the applications of these models, categorized by their primary use cases.
 
@@ -686,13 +686,13 @@ Industries such as finance, healthcare, and marketing, where analyzing large uns
 
 ### • Finance: Real-time analysis of unstructured financial reports, assessing risks, and detecting market trends
 
-• **Marketing**: Understanding customer sentiment, identifying
+- **Marketing**: Understanding customer sentiment, identifying
 
 ## emerging preferences, and based on the unstructured feedback’s
 
 ### optimizing the campaign strategies
 
-• **Healthcare**: Analyze clinical notes and medical theses and support faster diagnosis and treatment planning
+- **Healthcare**: Analyze clinical notes and medical theses and support faster diagnosis and treatment planning
 
 Let’s now look at a few use cases where organizations are leveraging generative AI for insights generation.
 
@@ -999,19 +999,19 @@ Building enterprise-wide GenAI applications requires a balanced approach—AI sy
 
 Building an enterprise-wide application requires a balanced approach between scalability, performance and security, and ethics. Both are interdependent as an AI system that scales but lacks security can expose sensitive data while a secure AI system that cannot scale will fail under real-life demands. By the end of this chapter, readers will
 
-• Grasp the fundamental concept of design patterns and understand
+- Grasp the fundamental concept of design patterns and understand
 
 ### their importance in creating efficient, maintainable, reusable, and scalable Generative AI applications.
 
-• Identify and categorize various design patterns used throughout the generative AI life cycle, from data handling to model deployment and user interaction.
+- Identify and categorize various design patterns used throughout the generative AI life cycle, from data handling to model deployment and user interaction.
 
-• Adopt best practices for implementing design patterns in generative AI solutions, ensuring high performance, scalability, and long-term sustainability.
+- Adopt best practices for implementing design patterns in generative AI solutions, ensuring high performance, scalability, and long-term sustainability.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
-• Understand how design patterns address scalability and performance challenges, providing strategies to manage growing AI workloads efficiently.
+- Understand how design patterns address scalability and performance challenges, providing strategies to manage growing AI workloads efficiently.
 
-• Navigate the complexities of security, compliance, and ethical AI
+- Navigate the complexities of security, compliance, and ethical AI
 
 ### considerations, and learn how design patterns can help mitigate risks related to privacy, bias, and regulatory adherence in generative AI systems.
 
@@ -1043,17 +1043,17 @@ Figure 3-1. GenAI life cycle phase mapped with relevant design patterns
 
 Enterprise generative AI solutions comprise of multiple key components (as shown in Figure 3-2 below), including
 
-• Data processing
+- Data processing
 
 ![](images/page_63_image_5.jpg)
 
 <details>
 <summary>image content</summary>
 
-•   Model training
-•   Model testing
-•   Model deployment
-•   Model monitoring
+- Model training
+- Model testing
+- Model deployment
+- Model monitoring
 </details>
 
 Figure 3-2. Building blocks of AI/GenAI solutions
@@ -1076,17 +1076,17 @@ For flexibility and scalability, the “**Microservice Architecture**” pattern
 
 For example, consider a customer service chatbot used by a telecommunications company. The pipeline might be organized using these patterns as follows:
 
-• **Model Factory Pattern**: Trains multiple intent recognition models (for different languages or regions), packages them into containers, and deploys them automatically through a CI/CD workflow.
+- **Model Factory Pattern**: Trains multiple intent recognition models (for different languages or regions), packages them into containers, and deploys them automatically through a CI/CD workflow.
 
-• **Microservice Architecture**: Breaks down the chatbot pipeline into modular services:
+- **Microservice Architecture**: Breaks down the chatbot pipeline into modular services:
 
-• A data ingestion microservice that collects conversation logs.
+- A data ingestion microservice that collects conversation logs.
 
-• A preprocessing microservice that cleans and tokenizes input.
+- A preprocessing microservice that cleans and tokenizes input.
 
-• A model inference microservice that uses the latest deployed intent classification model.
+- A model inference microservice that uses the latest deployed intent classification model.
 
-• A feedback loop microservice that captures customer ratings to feed into retraining.
+- A feedback loop microservice that captures customer ratings to feed into retraining.
 
 Each of these services can be scaled and updated independently—for instance, deploying a newer version of the inference model without touching the ingestion service.
 
@@ -1094,9 +1094,9 @@ Each of these services can be scaled and updated independently—for instance, d
 
 Testing of AI applications can be challenging due to the probabilistic nature of predictions. Design patterns, such as “**A/B Testing Pattern**” and “**Shadow Testing Pattern**,” ensure reliability by providing structured testing methodologies.
 
-• **A/B testing pattern** helps compare performance of two model versions under real-world conditions, helping the team choose the most effective model.
+- **A/B testing pattern** helps compare performance of two model versions under real-world conditions, helping the team choose the most effective model.
 
-• **Shadow testing pattern** allows a new model to run alongside the production model without impacting users, enabling safe validation before full deployment.
+- **Shadow testing pattern** allows a new model to run alongside the production model without impacting users, enabling safe validation before full deployment.
 
 Table 3-1 shows concise comparison table between A/B testing and shadow testing.
 
@@ -1121,11 +1121,11 @@ Figure 3-3. Federated learning across regions anchored by central region
 
 There is another pattern known as “**Differential Privacy**” which is A method of sharing data that describes patterns in a dataset while hiding personally identifiable information.
 
-• It mathematically guarantees that anyone seeing the result of a differentially private analysis will essentially make the same inference about any individual’s private information, whether that individual’s private information is included in the input to the analysis.
+- It mathematically guarantees that anyone seeing the result of a differentially private analysis will essentially make the same inference about any individual’s private information, whether that individual’s private information is included in the input to the analysis.
 
-• With differential privacy, it is important to identify which information is general and which is private so as to benefit from this mechanism and reduce any harm. Differential privacy guarantees to protect only private information. So, if one’s secret is general information, it will not be protected!
+- With differential privacy, it is important to identify which information is general and which is private so as to benefit from this mechanism and reduce any harm. Differential privacy guarantees to protect only private information. So, if one’s secret is general information, it will not be protected!
 
-• An algorithm is said to be differentially private if by looking at the outcome statistics, one cannot tell which individual was included in the dataset. This is depicted in Figure 3-4.
+- An algorithm is said to be differentially private if by looking at the outcome statistics, one cannot tell which individual was included in the dataset. This is depicted in Figure 3-4.
 
 ![](images/page_67_image_7.jpg)
 
@@ -1147,7 +1147,7 @@ Deploying models into production and managing multiple versions is another criti
 
 Figure 3-5. Blue-Green Deployment strategy
 
-• “**Canary Deployment Pattern**”: The new model is gradually released to a subset of users, allowing real-world testing before full scale deployment, minimizing risks, depicted in Figure 3-6.
+- “**Canary Deployment Pattern**”: The new model is gradually released to a subset of users, allowing real-world testing before full scale deployment, minimizing risks, depicted in Figure 3-6.
 
 ![](images/page_69_image_2.jpg)
 
@@ -1157,21 +1157,21 @@ Figure 3-6. Canary Deployment strategy
 
 Complex AI applications often involve more than one model. Right orchestration and composition are crucial for efficiency and accuracy.
 
-• The “**Orchestrator Pattern**” manages interaction between multiple models working together, ensuring smooth operation of “multiagent systems,” “ensemble systems,” or “hybrid systems.”
+- The “**Orchestrator Pattern**” manages interaction between multiple models working together, ensuring smooth operation of “multiagent systems,” “ensemble systems,” or “hybrid systems.”
 
-• The “**Composite Pattern**” enables combining predictions from multiple models into a single cohesive output, often used in ensemble modeling techniques.
+- The “**Composite Pattern**” enables combining predictions from multiple models into a single cohesive output, often used in ensemble modeling techniques.
 
-• For these systems, it’s also important that models are optimized in size in order to reduce computational cost without impacting performance. The “**Model Compression Pattern**” applies techniques such as pruning, quantization, and knowledge distillation to reduce model size and computation requirements without significant loss in accuracy.
+- For these systems, it’s also important that models are optimized in size in order to reduce computational cost without impacting performance. The “**Model Compression Pattern**” applies techniques such as pruning, quantization, and knowledge distillation to reduce model size and computation requirements without significant loss in accuracy.
 
 ### Prompt Engineering
 
 There are no formalized design patterns specifically for “Prompt Engineering” in generative AI or “agentic AI” as a structured pattern. However, existing design patterns can be adapted to the unique challenges of generative AI. Few examples are listed below. Deciding which prompt structure to use could be guided through the decision tree shown below in Figure 3-7 below. Also more such guided questions are mentioned in Table 3-2.
 
-• The “**Strategy Pattern**” can be applied to prompt engineering by defining a family of prompt strategies, making them interchangeable within the context of generating outputs from a model. This allows for dynamic selection of prompt strategies based on the desired outcomes. This pattern could easily be extended to algorithms or models as well to switch between them dynamically based on requirements.
+- The “**Strategy Pattern**” can be applied to prompt engineering by defining a family of prompt strategies, making them interchangeable within the context of generating outputs from a model. This allows for dynamic selection of prompt strategies based on the desired outcomes. This pattern could easily be extended to algorithms or models as well to switch between them dynamically based on requirements.
 
-• The “**Template Pattern**” could define the skeleton of the prompt generation process with predefined steps and customizable elements.
+- The “**Template Pattern**” could define the skeleton of the prompt generation process with predefined steps and customizable elements.
 
-• The “**Builder Pattern**” might be used to construct complex prompts by specifying and assembling various parts like context, instructions, and examples step by step.
+- The “**Builder Pattern**” might be used to construct complex prompts by specifying and assembling various parts like context, instructions, and examples step by step.
 
 Since generative AI models, such as GPT, depend heavily on prompts to produce results, clearly specifying tasks and instructions while designing prompts is essential to generate relevant and accurate results. Poorly designed prompts can lead to vague, irrelevant, or inaccurate outcomes.
 
@@ -1207,11 +1207,11 @@ Builder Pattern
 
 Agentic AI refers to AI systems that can act autonomously and make decisions without human intervention. While “**agentic AI**” itself is not a design pattern, the development of such systems could benefit from several well-established design patterns, particularly those that support modularity, decision-making, and autonomous behavior. Key design patterns applicable to Agentic AI include
 
-• “**Observer Pattern”**: The “Observer Pattern” enables an AI agent to monitor changes in its environment and react to it accordingly. This pattern is crucial for real-time decision-making in dynamic environments.
+- “**Observer Pattern”**: The “Observer Pattern” enables an AI agent to monitor changes in its environment and react to it accordingly. This pattern is crucial for real-time decision-making in dynamic environments.
 
 ## • “State Pattern”: The “State Pattern” enables an object to alter its behavior when its internal state changes. State management is a critical component in any multiagent system ensuring smooth transitions between different operational modes.
 
-• “**Chain of Responsibility Pattern**”: The “Chain of Responsibility Pattern” patterns allow to pass requests along a chain of handlers where each handler processes information or makes decisions based on predefined criteria. In agentic AI, this pattern can be used to build a structured decision-making pipeline ensuring adaptability and modularity.
+- “**Chain of Responsibility Pattern**”: The “Chain of Responsibility Pattern” patterns allow to pass requests along a chain of handlers where each handler processes information or makes decisions based on predefined criteria. In agentic AI, this pattern can be used to build a structured decision-making pipeline ensuring adaptability and modularity.
 
 In the subsequent chapters, we will explore ways in which these design patterns work in combination in practical use cases.
 
@@ -1234,13 +1234,13 @@ Table 3-3. Selective patterns across generative AI life cycle
 
 It’s important to note that not all the concepts we discuss fall strictly under the definition of design patterns in the traditional sense. Instead, they represent a broader framework comprising of
 
-• Design patterns, e.g., Observer and Strategy
+- Design patterns, e.g., Observer and Strategy
 
-• Best practices and strategies, e.g., ensuring modularity in AI
+- Best practices and strategies, e.g., ensuring modularity in AI
 
 ### applications and prompt creation strategies
 
-• Architectural principles, e.g., multiagent system orchestration By integrating these, we lay the foundation for developing enterprise GenAI solutions which will be scalable, reusable, and adaptable to future advancements.
+- Architectural principles, e.g., multiagent system orchestration By integrating these, we lay the foundation for developing enterprise GenAI solutions which will be scalable, reusable, and adaptable to future advancements.
 
 ## Beyond Design Patterns: Best Practices for Generative AI
 
@@ -1325,11 +1325,11 @@ Scalability is not an afterthought; it’s a fundamental requirement. A system t
 
 ### The Observer Pattern is built upon the publisher-subscriber principle.
 
-• The subscribers are also known as “subjects”—the object that is being observed. The subject maintains a list of observers that are interested in its state and notifies all of them whenever its state changes.
+- The subscribers are also known as “subjects”—the object that is being observed. The subject maintains a list of observers that are interested in its state and notifies all of them whenever its state changes.
 
-• The subject must provide methods to add or remove observers from the list.
+- The subject must provide methods to add or remove observers from the list.
 
-• On the other hand, the “observer” implements an update method
+- On the other hand, the “observer” implements an update method
 
 ### that is called by the subject when its state changes and takes appropriate actions based on the received state update.
 
@@ -1347,9 +1347,9 @@ It defines multiple interchangeable strategies between algorithms/models that ca
 
 swapped based on context.
 
-• AI systems can switch depending on the need and analysis of the infrastructure requirements for the environment between advanced heavy-weight models and lightweight models and vice versa ensuring performance is optimized as per the available resources.
+- AI systems can switch depending on the need and analysis of the infrastructure requirements for the environment between advanced heavy-weight models and lightweight models and vice versa ensuring performance is optimized as per the available resources.
 
-• For example, a student model (compressed version of a full-fledged model) can be used for quick predictions while the more advanced full model is reserved for high-accuracy scenarios.
+- For example, a student model (compressed version of a full-fledged model) can be used for quick predictions while the more advanced full model is reserved for high-accuracy scenarios.
 
 ### Federated Learning Pattern
 
@@ -1357,13 +1357,13 @@ swapped based on context.
 
 Federated learning is a decentralized approach to training machine learning models.
 
-• It involves multiple entities working together to train a shared model while keeping their data local.
+- It involves multiple entities working together to train a shared model while keeping their data local.
 
-• Although a lot of synchronization and collaboration is required to implement such systems, it helps immensely in maintaining data privacy.
+- Although a lot of synchronization and collaboration is required to implement such systems, it helps immensely in maintaining data privacy.
 
-• Training across decentralized devices reduces central infrastructure strain and enables horizontal scaling by distributing workloads to edge devices.
+- Training across decentralized devices reduces central infrastructure strain and enables horizontal scaling by distributing workloads to edge devices.
 
-• Performance is also improved as local training minimized data transfer, reducing latency and improving real-time performance in distributed systems.
+- Performance is also improved as local training minimized data transfer, reducing latency and improving real-time performance in distributed systems.
 
 ### Ensemble Pattern
 
@@ -1371,13 +1371,13 @@ Federated learning is a decentralized approach to training machine learning mode
 
 Many AI/ML implementations may require using ensemble of models to arrive at a final solution.
 
-• In this pattern, multiple model outputs are combined to produce a more accurate result.
+- In this pattern, multiple model outputs are combined to produce a more accurate result.
 
-• For example, data deduplication process using AI/ML must include exact matches, distance-based matches, embedding matches, etc.
+- For example, data deduplication process using AI/ML must include exact matches, distance-based matches, embedding matches, etc.
 
-• Depending solely on one of these might not help with accurate final similarity score. Hence, scores from each of these are ensembled together by their relative importance, and then a final score is determined.
+- Depending solely on one of these might not help with accurate final similarity score. Hence, scores from each of these are ensembled together by their relative importance, and then a final score is determined.
 
-• All these intermediate modeling approaches must run in parallel as far as possible to improve fault tolerance and manage increased demand. Aggregating results from specialized models ensures robust and faster decision-making compared to a single monolithic model.
+- All these intermediate modeling approaches must run in parallel as far as possible to improve fault tolerance and manage increased demand. Aggregating results from specialized models ensures robust and faster decision-making compared to a single monolithic model.
 
 ### Microservice Pattern
 
@@ -1387,15 +1387,15 @@ Many AI/ML implementations may require using ensemble of models to arrive at a f
 
 A monolithic AI system could be broken down into smaller, independently deployable services/modules.
 
-• This pattern allows horizontal scaling for specific components, matching workload demands.
+- This pattern allows horizontal scaling for specific components, matching workload demands.
 
-• Each component communicates via APIs.
+- Each component communicates via APIs.
 
-• This distributed deployment minimizes latency for the overall AI system.
+- This distributed deployment minimizes latency for the overall AI system.
 
-• Each service can scale independently, improving resource allocation and helping in reducing latency.
+- Each service can scale independently, improving resource allocation and helping in reducing latency.
 
-• Example, AI chatbot leveraging separate microservices for language processing, response generation, sentiment analysis, and intent recognition.
+- Example, AI chatbot leveraging separate microservices for language processing, response generation, sentiment analysis, and intent recognition.
 
 ### Agentic AI Pattern
 
@@ -1405,17 +1405,17 @@ A monolithic AI system could be broken down into smaller, independently deployab
 
 A multiagent system architecture employs multiple independent agents collaborating to solve complex tasks.
 
-• Unlike single-agent systems, where a single entity handles everything, each agent in a multiagent system specializes in specific roles, personas, or tools, bringing unique perspectives and expertise.
+- Unlike single-agent systems, where a single entity handles everything, each agent in a multiagent system specializes in specific roles, personas, or tools, bringing unique perspectives and expertise.
 
-• This specialization enhances efficiency and decision-making by allowing agents to work together seamlessly.
+- This specialization enhances efficiency and decision-making by allowing agents to work together seamlessly.
 
-• A key benefit of this architecture is its scalability—new agents can be added as demands grow, or tasks evolve, requiring minimal system redesign.
+- A key benefit of this architecture is its scalability—new agents can be added as demands grow, or tasks evolve, requiring minimal system redesign.
 
-• By fostering specialization, collaboration, and adaptability, multiagent systems offer a robust and flexible approach to tackling dynamic and complex challenges.
+- By fostering specialization, collaboration, and adaptability, multiagent systems offer a robust and flexible approach to tackling dynamic and complex challenges.
 
-• Multiagent systems distribute tasks among agents, scaling effectively for complex workflows.
+- Multiagent systems distribute tasks among agents, scaling effectively for complex workflows.
 
-• Task-specific agents reduce overhead by working independently or in parallel, optimizing execution times for workflows.
+- Task-specific agents reduce overhead by working independently or in parallel, optimizing execution times for workflows.
 
 Scalability and performance are fundamental for the success of generative AI applications to last longer.
 
@@ -1480,7 +1480,7 @@ mitigation               in outcomes                                Guidelines
 
 ## • Start with scalable AI architecture leveraging patterns like microservices, federated learning, observer, and multiagent AI. • Ensure fairness, security, and compliance using patterns like explainability, differential privacy, and zero trust.
 
-• Continuously monitor and improve AI performance using feedback loops and bias mitigation.
+- Continuously monitor and improve AI performance using feedback loops and bias mitigation.
 
 By incorporating all these patterns into the AI design life cycle, we can build high-performing, responsible generative AI applications.
 
@@ -1502,23 +1502,23 @@ We will introduce you to the core principles of agentic systems, explore key des
 
 By the end of this chapter, you will
 
-• Develop a better understanding of agentic and their role in dynamic AI systems.
+- Develop a better understanding of agentic and their role in dynamic AI systems.
 
-• Learn about agent registry and discovery process essential for
+- Learn about agent registry and discovery process essential for
 
 ### orchestrating agent ecosystems.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
-• Gain insights into the fundamental building blocks and key
+- Gain insights into the fundamental building blocks and key
 
 characteristics of agentic workflows.
 
-• Explore a case study illustrating the application of agentic AI in
+- Explore a case study illustrating the application of agentic AI in
 
 ### manufacturing processes.
 
-• Understand the architectural considerations crucial for
+- Understand the architectural considerations crucial for
 
 ### implementing effective agentic workflows.
 
@@ -1526,9 +1526,9 @@ characteristics of agentic workflows.
 
 ### and discover strategies for overcoming them.
 
-• Get introduced to the concept of self-reflection in AI and appreciate its importance for continuous learning and improvement.
+- Get introduced to the concept of self-reflection in AI and appreciate its importance for continuous learning and improvement.
 
-• Understand the evolving concept of the Model Context Protocol and its role in enabling context-aware agents.
+- Understand the evolving concept of the Model Context Protocol and its role in enabling context-aware agents.
 
 ### Agentic Workflows and Its Inception
 
@@ -1585,11 +1585,11 @@ Lang Graph Stateful, multiagent          Medium to high-requires   Moderate-easi
 
 Agentic Workflows embodies the convergence of AI agents, language models, and orchestration frameworks, all working in harmony to manage complex processes with high level of efficiency and autonomy. The true strength of an agentic AI system lies in its
 
-• Autonomy
+- Autonomy
 
-• Reasoning and planning
+- Reasoning and planning
 
-• Managing multifaceted tasks
+- Managing multifaceted tasks
 
 Figure 4-1 shows these key capabilities of agentic AI system. With dynamic reasoning and decision-making, these agents analyze, deliberate, and apply their learning to solve problems with a high level of efficiency. These autonomous intelligent agents make decisions, execute actions, and coordinate tasks with minimal human intervention and use tools to execute complex tasks efficiently.
 
@@ -1597,13 +1597,13 @@ Figure 4-1 shows these key capabilities of agentic AI system. With dynamic reaso
 
 An agentic workflow might have the following agents working together:
 
-• A **data collection agent** which gathers unstructured data from different sources
+- A **data collection agent** which gathers unstructured data from different sources
 
-• A **text analysis agent** which processes the text content and derives meaningful insights
+- A **text analysis agent** which processes the text content and derives meaningful insights
 
-• A **recommendation agent** which evaluates the results and generates tailored personalized strategies
+- A **recommendation agent** which evaluates the results and generates tailored personalized strategies
 
-• A **campaign execution agent** which automates the execution and monitors feedback loop
+- A **campaign execution agent** which automates the execution and monitors feedback loop
 
 **Note** It is not necessary for AI agents to use generative AI (LLMs) for their tasks. AI agents can very well be based on traditional algorithms, rule-based logic, or any other simple logic. The need for an agent to be generative AI based depends entirely on the complexity of the task and the level of reasoning or creativity needed. An ideal agentic AI solution combines traditional AI/ML techniques with selective generative AI agents. Traditional AI agents could be used for structured well-defined tasks while generative AI agents could be used for tasks requiring interpretation, reasoning or dynamic rule adaptation. The strength of the agentic AI system lies in its autonomy, interagent collaboration, and ability to manage large complex tasks (often standing for a business process) effectively.
 
@@ -1625,11 +1625,11 @@ As agentic systems evolve into enterprise scale systems and continue to grow in 
 
 To understand the way this works, let's first look at a few design patterns (illustrated in Figure 4-2 below) that an agentic workflow commonly follows to manage complex tasks.
 
-• **Hierarchical pattern** or multilevel pattern has agents arranged in tiers where the top layer delegates the task to lower-level agents and then aggregates the results upwards or back up the chain.
+- **Hierarchical pattern** or multilevel pattern has agents arranged in tiers where the top layer delegates the task to lower-level agents and then aggregates the results upwards or back up the chain.
 
-• **Multiple pattern or parallel pattern**: Orchestrator agent contacts multiple downstream agents for a task and then consolidates the results or selects the best output.
+- **Multiple pattern or parallel pattern**: Orchestrator agent contacts multiple downstream agents for a task and then consolidates the results or selects the best output.
 
-• **Sequential pattern**: These have all the agents in series, and they all work sequentially to achieve a goal.
+- **Sequential pattern**: These have all the agents in series, and they all work sequentially to achieve a goal.
 
 ![](images/page_91_image_8.jpg)
 
@@ -1641,17 +1641,17 @@ In all these cases, all these node agents must act as “black box” for the co
 
 **essential metadata fields** such as
 
-• Agent name and description
+- Agent name and description
 
-• Task or domain specialization
+- Task or domain specialization
 
-• Acceptable input and output schema
+- Acceptable input and output schema
 
-• Underlying engine, i.e., LLM, ML, rule-based, etc.
+- Underlying engine, i.e., LLM, ML, rule-based, etc.
 
-• Capabilities, e.g., reasoning, tool use, planning, etc.
+- Capabilities, e.g., reasoning, tool use, planning, etc.
 
-• **Endpoint location**: Endpoint where the agent is deployed as a microservice As agents are registered, they become discoverable through the agent discovery process where any coordinator/consumer or orchestrator agent searches for the best fit agent for the given task and invokes it to make use of it to solve complex problems at hand. This entire process makes the agentic workflow highly modular, dynamic, and scalable.
+- **Endpoint location**: Endpoint where the agent is deployed as a microservice As agents are registered, they become discoverable through the agent discovery process where any coordinator/consumer or orchestrator agent searches for the best fit agent for the given task and invokes it to make use of it to solve complex problems at hand. This entire process makes the agentic workflow highly modular, dynamic, and scalable.
 
 Let’s further understand this with a diagrammatic representation, shown below in Figure 4-3.
 
@@ -1688,7 +1688,7 @@ Table 4-2. Metadata fields details
 
 In summary, as the agentic system scales, the agent registry and discovery system becomes the connective tissue of the agentic ecosystems. It
 
-• Enables reuse and modularity
+- Enables reuse and modularity
 
 ## • Ensures compliance and performance in distributed environments • Enables dynamic orchestration across agent frameworks and
 
@@ -1734,9 +1734,9 @@ To address these limitations, agentic systems often complement working memory wi
 
 ### Redis Vector)
 
-• Any private knowledge database
+- Any private knowledge database
 
-• Other ground context landing location
+- Other ground context landing location
 
 Long-term memory enables agents to access historical or broader domainspecific knowledge without overwhelming the context window ensuring continuity across broader workflows. Together, these memory structures enable agents to adapt intelligently, maintain relevance, and handle multistep complex problems while keeping track of context or prior knowledge.
 
@@ -1779,89 +1779,89 @@ Having covered the core capabilities, let’s now understand how these translate
 
 There are many enterprise-wide problem statements that could be effectively addressed using an agentic AI framework. Few examples use cases that can benefit from an agentic AI approach including
 
-• Data duplication and validation
+- Data duplication and validation
 
-• Automated regulatory compliance monitoring
+- Automated regulatory compliance monitoring
 
-• Manufacturing process optimization
+- Manufacturing process optimization
 
-• Dynamic supply chain optimization
+- Dynamic supply chain optimization
 
-• IT incident management
+- IT incident management
 
-• Personalized customer engagement
+- Personalized customer engagement
 
-• Employee skill development and career planning
+- Employee skill development and career planning
 
-• Energy management in enterprises
+- Energy management in enterprises
 
-• Fraud detection in financial systems
+- Fraud detection in financial systems
 
-• Software development and testing
+- Software development and testing
 
-• Real-time incident response for cybersecurity
+- Real-time incident response for cybersecurity
 
-• Cross departmental collaboration in large organizations
+- Cross departmental collaboration in large organizations
 
-• Predictive maintenance of industrial equipment
+- Predictive maintenance of industrial equipment
 
-• Intelligent proposal and bid management
+- Intelligent proposal and bid management
 
-• Dynamic workforce scheduling
+- Dynamic workforce scheduling
 
-• Multichannel marketing optimization
+- Multichannel marketing optimization
 
-• Real-time content moderation
+- Real-time content moderation
 
-• Enterprise knowledge management These applications highlight the need for autonomous agents capable of handling tasks with little to no human oversight precisely of what agentic AI offers. In this section, we will delve into a use case from the manufacturing domain. We will see how to implement a miniature version of end-to-end process flow in a manufacturing plan using agentic AI.
+- Enterprise knowledge management These applications highlight the need for autonomous agents capable of handling tasks with little to no human oversight precisely of what agentic AI offers. In this section, we will delve into a use case from the manufacturing domain. We will see how to implement a miniature version of end-to-end process flow in a manufacturing plan using agentic AI.
 
 For this example, we will not use any of the available agentic frameworks, rather we will create our own custom solution grounds up. This will enable us to understand the concept by implementing it from scratch as the available framework abstracts a lot of implementation concepts.
 
 **Example: Manufacturing Plant End-to-End Process (Mini Version)** In a typical manufacturing plant, the overall production life cycle is broken into a series of well-defined stages, each comprising different activities which are performed one after the other. **Stage I:** Raw material procurement Activities:
 
-• Sourcing suppliers
+- Sourcing suppliers
 
-• Negotiating contracts
+- Negotiating contracts
 
-• Managing inventory and purchase orders **Stage II:** Inbound logistics coordination
+- Managing inventory and purchase orders **Stage II:** Inbound logistics coordination
 
 Activities:
 
-• Transportation and tracking of raw materials
+- Transportation and tracking of raw materials
 
-• Warehouse receipt and storage
+- Warehouse receipt and storage
 
 **Stage III:** Production planning Activities:
 
-• Creating schedules for manufacturing
+- Creating schedules for manufacturing
 
-• Allocating resources
+- Allocating resources
 
-• Estimating costs and timelines
+- Estimating costs and timelines
 
 **Stage IV:** Manufacturing Activities:
 
-• Operating machinery and assembling parts
+- Operating machinery and assembling parts
 
-• Monitoring quality in real time
+- Monitoring quality in real time
 
 **Stage V:** Quality control Activities:
 
-• Inspecting products for defects
+- Inspecting products for defects
 
-• Conducting compliance test
+- Conducting compliance test
 
 **Stage VI:** Outbound logistics coordination Activities:
 
-• Packaging and shipping of finished goods
+- Packaging and shipping of finished goods
 
-• Tracking shipments to customers
+- Tracking shipments to customers
 
 **Stage VII:** Customer feedback and support Activities:
 
-• Collecting feedback post delivery
+- Collecting feedback post delivery
 
-• Resolving issues and returns
+- Resolving issues and returns
 
 Trying to execute all these stages and activities with a single AI agent would be inefficient, impractical, and nonscalable. Instead, we decompose the entire flow into multiple separate, individual, modularized task-specific agents, each responsible for a specific stage or activity. This modular design will build a more robust and efficient AI system. Table 4-4 shows mapping of individual AI agents to specific stages and activities.
 
@@ -1931,9 +1931,9 @@ All the agents are controlled by this layer. The orchestrating layer in a workfl
 
 There are primarily two orchestration approaches:
 
-• Centralized orchestration
+- Centralized orchestration
 
-• Decentralized orchestration
+- Decentralized orchestration
 
 In **centralized orchestration**, a central orchestrator agent manages all agent interactions. Individual agents report their status back to the central orchestrator, which ensures that dependencies are followed, and the right sequence is maintained.
 
@@ -1943,13 +1943,13 @@ For our manufacturing process use case, we will use the centralized orchestratio
 
 Several frameworks are available to assist with orchestration, and the choice depends on the implementation's needs. Few are
 
-• Apache Airflow: Ideal for task scheduling and dependency
+- Apache Airflow: Ideal for task scheduling and dependency
 
 ### management.
 
-• Kubernetes: Useful for containerized agent orchestration.
+- Kubernetes: Useful for containerized agent orchestration.
 
-• Lang Graph and AutoGen: These are designed for orchestrating
+- Lang Graph and AutoGen: These are designed for orchestrating
 
 ### complex multiagentic systems.
 
@@ -1965,27 +1965,27 @@ Now that we understand key capabilities and components, looked, and understood h
 
 We will focus on a few selected ones out of the 14 agents we listed above to show the design and execution of an agentic system. The agents we will implement are
 
-• Supplier matching agent
+- Supplier matching agent
 
-• Price prediction agent
+- Price prediction agent
 
-• Predictive maintenance agent
+- Predictive maintenance agent
 
-• Sentiment analysis agent
+- Sentiment analysis agent
 
-• We have one centralized orchestrator which acts as the brain of the system and designs and plans the sequence in which the agents must be called.
+- We have one centralized orchestrator which acts as the brain of the system and designs and plans the sequence in which the agents must be called.
 
 ### For each of these agents, we created the following set of files:
 
-• **\_\_init\_\_.py**: This file is always kept empty, but it helps convert code into module.
+- **\_\_init\_\_.py**: This file is always kept empty, but it helps convert code into module.
 
 ## • app.py: In this file, we create FAST API application for each of the agent so that it could be exposed as real-time endpoint which could be consumed by the orchestrator (in the centralized setting) or directly by other agents (in a decentralized setting).
 
 ### • Dockerfile: To create the image to be deployed later.
 
-• **requirements.txt**: To hold all required dependencies.
+- **requirements.txt**: To hold all required dependencies.
 
-• **&lt;agent&gt;\_logic.py**: This file holds the actual logic/algorithm of the agent.
+- **&lt;agent&gt;\_logic.py**: This file holds the actual logic/algorithm of the agent.
 
 ## • tool.py: Holds the agentic tool function and its definition to be
 
@@ -2067,17 +2067,17 @@ An important variable which is defined in this file is supplier\_matching\_tool.
 
 The variable is a JSON object with following key fields: • Type
 
-• Function
+- Function
 
 The “function“ field contains the following key-value pair:
 
-• **Name**: Name of the function to be executed whenever this tool is
+- **Name**: Name of the function to be executed whenever this tool is
 
 ### selected by the LLM.
 
-• **Description**: A brief description of what this function does.
+- **Description**: A brief description of what this function does.
 
-• **Parameters**: Definition of the function’s input parameters including their description and data type.
+- **Parameters**: Definition of the function’s input parameters including their description and data type.
 
 requirements.txt code block:
 
@@ -2187,9 +2187,9 @@ where “function” contains the following key-value pair:
 
 ### whenever this tool is invoked by the LLM.
 
-• **Description**: This stores the description of what this function can do.
+- **Description**: This stores the description of what this function can do.
 
-• **Parameters**: Defines all the input variables to the function along with its description and type.
+- **Parameters**: Defines all the input variables to the function along with its description and type.
 
 requirements.txt code block:
 
@@ -2387,11 +2387,11 @@ The structure of the variable follows the same format; it is a JSON variable wit
 
 ### where “function” in turn contains the following key-value pair:
 
-• **Name**: The function’s name as used by the LLM
+- **Name**: The function’s name as used by the LLM
 
-• **Description**: Brief description explaining the functionality
+- **Description**: Brief description explaining the functionality
 
-• **Parameters**: Lists all the input fields to the function including their description and type
+- **Parameters**: Lists all the input fields to the function including their description and type
 
 requirements.txt code block:
 
@@ -2449,9 +2449,9 @@ In the section above, the client credentials are prepared and Azure OpenAI objec
 
 The core is defined in the run\_workflow method which defines two OpenAI calls:
 
-• Planning call to instruct the model on what tasks to be done and provide it with details of tools which are available. The purpose of this call is to enable the model to develop its internal plan and decide which tool to use and when.
+- Planning call to instruct the model on what tasks to be done and provide it with details of tools which are available. The purpose of this call is to enable the model to develop its internal plan and decide which tool to use and when.
 
-• The next OpenAI call is the execution call which will actually invoke the tools based on the plan and consolidate all the outputs to produce the final response from the model.
+- The next OpenAI call is the execution call which will actually invoke the tools based on the plan and consolidate all the outputs to produce the final response from the model.
 
 ### def run\_workflow(system\_prompt, prompt): messages = [{"role": "system", "content": system\_prompt}, {"role": "user", "content": prompt}]
 
@@ -2505,7 +2505,7 @@ Let us review the above code in detail now. To begin with, a message body is cre
 
 Following this, the chat completion API call is made via the “create” method by passing in key parameters which includes
 
-• Deployment ID of the GPT-4o model
+- Deployment ID of the GPT-4o model
 
 •
 
@@ -2517,7 +2517,7 @@ Tools
 
 Tool selection method (e.g., "auto")
 
-• Model tuning parameters such as temperature
+- Model tuning parameters such as temperature
 
 The response includes a tools\_call list which we read to extract the function’s name and its arguments.
 
@@ -2561,17 +2561,17 @@ The agent will only perform well if you are able to provide the system with a we
 
 The system prompt is a JSON-formatted string containing the following key fields:
 
-• Role
+- Role
 
-• Capabilities
+- Capabilities
 
-• Instructions
+- Instructions
 
-• Tools
+- Tools
 
-• Response format
+- Response format
 
-• Examples (optional but recommended)
+- Examples (optional but recommended)
 
 The initial three elements, i.e., role, capabilities, and instructions, help set the behavior of the agent model, explicitly explaining what to do, what not to do, and how to do it. The tools key provides the set of tools the LLM can use to respond to user queries. The “response\_format” and “examples” help set expectations for how the model should respond.
 
@@ -2866,15 +2866,15 @@ Figure 4-9. Illustration of self-reflection LLM agent through an example of code
 
 In this case, here’s how the self-reflective pattern works:
 
-• “Code developer” agent develops the code.
+- “Code developer” agent develops the code.
 
-• The generated code is then passed to the “code reviewer” agent.
+- The generated code is then passed to the “code reviewer” agent.
 
-• The “code reviewer” agent reviews the code against a predefined set of language standards or best practices file.
+- The “code reviewer” agent reviews the code against a predefined set of language standards or best practices file.
 
-• A review score is calculated, e.g., six out of ten rules met.
+- A review score is calculated, e.g., six out of ten rules met.
 
-• Based on the review exercise, the reviewer provides
+- Based on the review exercise, the reviewer provides
 
 ### recommendations for improving code.
 
@@ -2882,11 +2882,11 @@ In this case, here’s how the self-reflective pattern works:
 
 ### agent/module.
 
-• Until a predefined quality threshold is met, e.g., eight out of ten
+- Until a predefined quality threshold is met, e.g., eight out of ten
 
 ### coding standards being followed, the “code developer” and “code reviewer” agents work iteratively with each other.
 
-• Once the threshold is met, the final code generated by the “code
+- Once the threshold is met, the final code generated by the “code
 
 ### developer” agent is sent to the central orchestrator for further processing.
 
@@ -2894,19 +2894,19 @@ There is no defined rule that a reflection agent could only occur once in the ov
 
 To automate complex organizational processes, agentic AI systems are often built as multistep topologies comprising of different types of agents—some could be implemented via LLMs, others might be rule-based or even might use traditional ML models. Execution nodes may differ in function—some will trigger external tools, others relay only on LLM, while some perform deterministic executions (rule-based logic). Reflection modules could be implemented at multiple places wherever iterative evaluation improves the quality of output. However, we need to keep in mind that every additional reflection agent layer adds to the system’s working memory load since all the initial execution plan, intermediate results get stored. With each reflection module, its output, such as recommendations, revised plans, augmented query, etc., is also retained in the working memory. Despite the value it brings in, reflection agents also introduce certain trade-offs. Here are key advantages and disadvantages of using the reflection layer: **Advantages:**
 
-• **Enhanced accuracy**: Significantly improves the accuracy of final system outputs.
+- **Enhanced accuracy**: Significantly improves the accuracy of final system outputs.
 
-• **Automated refinement**: Provides a more automated mechanism compared to manually editing the system prompt (prompt engineering).
+- **Automated refinement**: Provides a more automated mechanism compared to manually editing the system prompt (prompt engineering).
 
-• **Efficient with small models**: Enables small models to produce highquality output through iterative feedback loops.
+- **Efficient with small models**: Enables small models to produce highquality output through iterative feedback loops.
 
 ### Disadvantages:
 
-• **Increased system complexity**: Additional layers add complexity to the application.
+- **Increased system complexity**: Additional layers add complexity to the application.
 
-• **Latency overhead**: Addition of every reflection layer adds time to the end-to-end execution.
+- **Latency overhead**: Addition of every reflection layer adds time to the end-to-end execution.
 
-• **Increased operational cost**: Additional LLM invocations increased the API usage expense and compute.
+- **Increased operational cost**: Additional LLM invocations increased the API usage expense and compute.
 
 Let us see one simple before and after example on adding self-reflection pattern in the agentic system. Consider an enterprise using an agentic AI assistant to summarize long policy documents and extract key compliance risks.
 
@@ -2916,35 +2916,35 @@ Let us see one simple before and after example on adding self-reflection pattern
 
 ### compliance risks.”
 
-• Output:
+- Output:
 
-• The assistant produces a generic summary.
+- The assistant produces a generic summary.
 
-• Misses two critical domain-specific compliance clauses.
+- Misses two critical domain-specific compliance clauses.
 
-• No explanation of how risks were identified.
+- No explanation of how risks were identified.
 
-• Limited confidence in accuracy.
+- Limited confidence in accuracy.
 
 ### After Self-Reflection Pattern Is Applied
 
-• Agent behavior: • After initial generation, the agent critiques its own response using
+- Agent behavior: • After initial generation, the agent critiques its own response using
 
 ### a checklist (e.g., “Did I check all compliance sections?”, “Did I miss risk keywords?”).
 
-• It finds a missing GDPR clause and an outdated policy reference.
+- It finds a missing GDPR clause and an outdated policy reference.
 
 ## • It regenerates the answer and adds justifications for each
 
 ### identified risk.
 
-• Improved output: • More complete and accurate summary.
+- Improved output: • More complete and accurate summary.
 
-• Each risk is explained with supporting references from the
+- Each risk is explained with supporting references from the
 
 ### document.
 
-• The agent reports higher confidence score due to alignment with
+- The agent reports higher confidence score due to alignment with
 
 ### internal checklist.
 
@@ -2976,17 +2976,17 @@ Resources enable the servers to expose data or content that can be consumed by t
 
 **text** or **binary**.
 
-• Text resources
+- Text resources
 
-• Source codes
+- Source codes
 
-• Logs files
+- Logs files
 
-• Configuration files
+- Configuration files
 
-• Text files
+- Text files
 
-• Semistructured data such as JSON/XML/HTML files • Binary resources
+- Semistructured data such as JSON/XML/HTML files • Binary resources
 
 •
 
@@ -3000,21 +3000,21 @@ Images
 
 Videos
 
-• Audios
+- Audios
 
-• Any other nontext objects Each resource is identified using their Universal Resource Identifier (URI), like the way a file is accessed on our local computer system, or data hosted on Postgres server or Google Drive or GitHub.
+- Any other nontext objects Each resource is identified using their Universal Resource Identifier (URI), like the way a file is accessed on our local computer system, or data hosted on Postgres server or Google Drive or GitHub.
 
-• **Local file**: file://home/user\_name/documents/financials.pdf
+- **Local file**: file://home/user\_name/documents/financials.pdf
 
-• **Database**: postgres://database/sales/schema
+- **Database**: postgres://database/sales/schema
 
-• **Cloud**: gdrive://shared/thisproj123 For easy discovery, each resource must include following details: • **URI**: Unique identifier for the resource
+- **Cloud**: gdrive://shared/thisproj123 For easy discovery, each resource must include following details: • **URI**: Unique identifier for the resource
 
-• **Name**: Name of the resource
+- **Name**: Name of the resource
 
-• **Description**: A brief explanation of the resource so that LLM can better understand the data
+- **Description**: A brief explanation of the resource so that LLM can better understand the data
 
-• **MIME type**: This is optional and indicates the type of data (e.g., text/plain)
+- **MIME type**: This is optional and indicates the type of data (e.g., text/plain)
 
 Servers expose a list of resources via the “resources/list” endpoint. This enables the clients to view the type of data or tool which are accessible and available on the servers.
 
@@ -3050,11 +3050,11 @@ In addition to be able to read the updated content from the server, we have tool
 
 For effective usage of tool, each tool must be defined with following properties:
 
-• **Name**: Unique identifier of the tool
+- **Name**: Unique identifier of the tool
 
-• **Description**: A clear and crisp description about the tool and what it does
+- **Description**: A clear and crisp description about the tool and what it does
 
-• **Input schema**: Holds the input schema of the data required by the tool
+- **Input schema**: Holds the input schema of the data required by the tool
 
 These tools can interact with local system such as running a shell/bash command or could involve tasks that interact via external APIs such as creating a JIRA task.
 
@@ -3095,9 +3095,9 @@ An enterprise uses an agentic AI assistant to help DevOps teams resolve engineer
 
 ### Challenge Without MCP
 
-• The assistant struggles with context switching across teams.
+- The assistant struggles with context switching across teams.
 
-• It answers vaguely due to lack of knowledge about system
+- It answers vaguely due to lack of knowledge about system
 
 architecture or previous ticket history.
 
@@ -3107,61 +3107,61 @@ Model Context Protocol (MCP) provides structured access to context from multiple
 
 ## • A new Jira ticket is filed with error logs and stack trace.
 
-• The assistant receives the task: "Identify possible root cause and suggest resolution."
+- The assistant receives the task: "Identify possible root cause and suggest resolution."
 
-• **Context acquisition via MCP:** • MCP fetches relevant context dynamically:
+- **Context acquisition via MCP:** • MCP fetches relevant context dynamically:
 
-• **GitHub**: Loads the latest version of the codebase and recent pull requests
+- **GitHub**: Loads the latest version of the codebase and recent pull requests
 
-• **Jira API**: Retrieves past tickets with similar error tags
+- **Jira API**: Retrieves past tickets with similar error tags
 
-• **Grafana API**: Pulls recent performance metrics and alert logs
+- **Grafana API**: Pulls recent performance metrics and alert logs
 
-• **Confluence/Wiki**: Looks up internal documentation on the impacted module
+- **Confluence/Wiki**: Looks up internal documentation on the impacted module
 
-• **Enhanced agent output:** • The assistant uses this cross-source context to
+- **Enhanced agent output:** • The assistant uses this cross-source context to
 
-• Trace the likely function causing the error
+- Trace the likely function causing the error
 
-• Reference a previous fix that resolved a similar issue
+- Reference a previous fix that resolved a similar issue
 
 ## Suggest a specific code diff that might address the problem
 
 ### Benefits:
 
-• Deep, situationally aware answers tailored to environmentspecific issues
+- Deep, situationally aware answers tailored to environmentspecific issues
 
-• Increased trust and adoption by engineering teams
+- Increased trust and adoption by engineering teams
 
-• Reduced average time to resolve tickets
+- Reduced average time to resolve tickets
 
 Next let’s look at the security practices which are critical to incorporate when exposing these tools or resources to ensure responsible usage, sensitive data protection, and prevention against any misuse or attacks.
 
 **Key security considerations include the following:**
 
-• Validate all exposed resource URIs to ensure the clients access only the relevant and required content
+- Validate all exposed resource URIs to ensure the clients access only the relevant and required content
 
-• Implement proper access control to protect against
+- Implement proper access control to protect against
 
 ### unauthorized access
 
-• Implement authorization and authentication mechanism for external APIs
+- Implement authorization and authentication mechanism for external APIs
 
-• Sanitize paths to protect against path traversal and unauthorized file accesses
+- Sanitize paths to protect against path traversal and unauthorized file accesses
 
-• Manage rate limits and timeouts
+- Manage rate limits and timeouts
 
-• Perform PII redaction or anonymization
+- Perform PII redaction or anonymization
 
-• Implement proper connection timeouts
+- Implement proper connection timeouts
 
-• Validate input parameters of the tools to safeguard the system against malicious data.
+- Validate input parameters of the tools to safeguard the system against malicious data.
 
-• Implement mechanisms to prevent injections
+- Implement mechanisms to prevent injections
 
-• Monitor for responsible usage of tools
+- Monitor for responsible usage of tools
 
-• Validate output results
+- Validate output results
 
 In summary, MCP enables a structured and standardized way for a client to access data and invoke external tools. It simplifies integration and enhances modularity and enables scalability and adaptability. As agentic AI system scales, protocols like MCP will be foundational in enabling intelligent, maintainable and reliable orchestration.
 
@@ -3179,21 +3179,21 @@ In the previous chapter, we explored agentic AI and discussed the ways in which 
 
 By the end of this chapter, you will
 
-• Learn how generative AI can be applied to track data flow across
+- Learn how generative AI can be applied to track data flow across
 
 ### complex data ecosystems
 
-• Discover how to choose the right foundational model
+- Discover how to choose the right foundational model
 
-• Gain practical skills in prompt designing and tuning and learn
+- Gain practical skills in prompt designing and tuning and learn
 
 ### effective prompt management techniques
 
-• Understand how enterprise-grade security mechanism such as
+- Understand how enterprise-grade security mechanism such as
 
 ### Encryption, Masking, RBAC, Azure Key Vault, Entra ID, etc., can protect GenAI solution
 
-• Develop an end-to-end perspective on designing, developing, and
+- Develop an end-to-end perspective on designing, developing, and
 
 ### deploying generative AI solutions
 
@@ -3201,25 +3201,25 @@ By the end of this chapter, you will
 
 Enterprise-level use cases are complex, requiring solutions that balance scalability, robustness, performance, security, and compliance. In this chapter, we focus on endto-end development of a **data-driven** solution, addressing a critical requirement for enterprises operating with large-scale, complex, data ecosystems. An enterprise-grade solution must
 
-• Process and manage large volumes of data reliably maintaining data privacy and security
+- Process and manage large volumes of data reliably maintaining data privacy and security
 
-• Seamlessly integrate with existing source systems such as CRM, ERP, legacy databases, data lakes, and data warehouses if required
+- Seamlessly integrate with existing source systems such as CRM, ERP, legacy databases, data lakes, and data warehouses if required
 
-• Complement existing solutions and support critical stakeholders and departments ensuring interoperability
+- Complement existing solutions and support critical stakeholders and departments ensuring interoperability
 
-• Maintain performance under production workloads To address all these requirements, we adopt a structured methodology comprising of the following key steps: • Identifying and defining the business problem clearly
+- Maintain performance under production workloads To address all these requirements, we adopt a structured methodology comprising of the following key steps: • Identifying and defining the business problem clearly
 
-• Establishing business and technical objectives
+- Establishing business and technical objectives
 
-• Engaging stakeholders to gather requirements and understanding both functional and nonfunctional requirements
+- Engaging stakeholders to gather requirements and understanding both functional and nonfunctional requirements
 
-• Architecting and developing solution approach and strategizing critical stages
+- Architecting and developing solution approach and strategizing critical stages
 
-• Implementing data and model pipelines while ensuring security and compliance, quality assurance
+- Implementing data and model pipelines while ensuring security and compliance, quality assurance
 
-• Deciding deployment and integration strategy
+- Deciding deployment and integration strategy
 
-• Identifying key challenges and mitigation strategies across data, model, and deployment
+- Identifying key challenges and mitigation strategies across data, model, and deployment
 
 We will follow best practices across to ensure a scalable and secure outcome. In the following sections, we will walk through each of these steps in detail. Focus will be on practical application, design considerations, and implementations that can be generalized. This chapter centers around the real-world development of an enterprise data provenance use case. We will explore the evaluation and deployment in detail in the upcoming chapter(s) given their critical importance.
 
@@ -3235,27 +3235,27 @@ Figure 5-1. An illustration of source to report journey
 
 In this chapter, we will develop a generative AI–powered solution that helps identify the transformations and explain the flow of data through its life cycle from source to the consumption layer enabling data governance, compliance, and impact analysis. A typical source-to-report journey is shown in Figure 5-1. Using this as high level architecture, we will define our solution in this chapter.
 
-• This solution has many important applications within an organization spanning multiple teams and functions including the Data Migration team, Data Modeling Team, Data Governance team, and Data Engineering team. By bringing clarity on how the data flows and transforms across systems, the solution will enable the following key benefits for different teams and enable single source of truth by mapping how data flows across multiple business functions and platforms.
+- This solution has many important applications within an organization spanning multiple teams and functions including the Data Migration team, Data Modeling Team, Data Governance team, and Data Engineering team. By bringing clarity on how the data flows and transforms across systems, the solution will enable the following key benefits for different teams and enable single source of truth by mapping how data flows across multiple business functions and platforms.
 
-• Supports data integration initiatives by ensuring compatibility across multiple diverse systems.
+- Supports data integration initiatives by ensuring compatibility across multiple diverse systems.
 
-• Strengthen data consistency for AI/ML models and business intelligence layers.
+- Strengthen data consistency for AI/ML models and business intelligence layers.
 
-• Help identify upstream and downstream data object dependencies for risk assessment before migration.
+- Help identify upstream and downstream data object dependencies for risk assessment before migration.
 
-• Identifies critical data elements that may be impacted by schema or platform changes.
+- Identifies critical data elements that may be impacted by schema or platform changes.
 
-• Helps understand data transformations applied across pipelines.
+- Helps understand data transformations applied across pipelines.
 
-• Aids in schema optimization and refactoring for improved data architecture.
+- Aids in schema optimization and refactoring for improved data architecture.
 
-• Supports data integration efforts by revealing hidden relationships between datasets.
+- Supports data integration efforts by revealing hidden relationships between datasets.
 
-• Ensures regulatory compliance by providing audit-ready data traceability.
+- Ensures regulatory compliance by providing audit-ready data traceability.
 
-• Improves metadata management and data cataloguing efforts.
+- Improves metadata management and data cataloguing efforts.
 
-• Assists in root cause analysis of data quality issues. In the next section, we’ll define the business and technical objective to ensure that the solution designed delivers measurable goals. For this book, we will title the solution **IDFE** which stands for “**Intelligent Data Flow Explorer**.”
+- Assists in root cause analysis of data quality issues. In the next section, we’ll define the business and technical objective to ensure that the solution designed delivers measurable goals. For this book, we will title the solution **IDFE** which stands for “**Intelligent Data Flow Explorer**.”
 
 ### Business and Technical Objectives
 
@@ -3281,29 +3281,29 @@ Top five business and technical objectives for our use case are as follows:
 
 **Business objectives:**
 
-• Reducing manual effort of analysts by at least 50%
+- Reducing manual effort of analysts by at least 50%
 
-• Improve reporting and dashboarding by ensuring minimum
+- Improve reporting and dashboarding by ensuring minimum
 
 ### accuracy of 80%
 
-• Enable quicker and right identification of all underlying transformations, calculations etc., reducing incident resolution time by 60–70%
+- Enable quicker and right identification of all underlying transformations, calculations etc., reducing incident resolution time by 60–70%
 
-• Ensuring seamless integration with existing Enterprise systems such as warehouses, data lakes, ERP, CRM, BI tools, etc.
+- Ensuring seamless integration with existing Enterprise systems such as warehouses, data lakes, ERP, CRM, BI tools, etc.
 
-• Ensuring high traceability and transparency of the system for compliance purposes
+- Ensuring high traceability and transparency of the system for compliance purposes
 
 ### Technical objectives:
 
-• Implement a generative AI–based model to automatically extract information from underlying DDL and DML scripts consisting of stored procedures, functions, views, definitions, etc.
+- Implement a generative AI–based model to automatically extract information from underlying DDL and DML scripts consisting of stored procedures, functions, views, definitions, etc.
 
-• Ensuring that per object identification takes less than a second for 80% of the cases
+- Ensuring that per object identification takes less than a second for 80% of the cases
 
-• Implementing the right level of role-based access controls and ensuring data is safe, secure, and anonymized
+- Implementing the right level of role-based access controls and ensuring data is safe, secure, and anonymized
 
-• Expose the solution as RESTful APIs to integrate well with other systems in the organization
+- Expose the solution as RESTful APIs to integrate well with other systems in the organization
 
-• Higher accuracy of results with a minimum of 80% on large complex data objects to more than 95% on simple or medium complex objects
+- Higher accuracy of results with a minimum of 80% on large complex data objects to more than 95% on simple or medium complex objects
 
 Table 5-1 shows a mapping between an example business objective with multiple technical goals and corresponding KPI indicators.
 
@@ -3334,43 +3334,43 @@ With business and technical objectives defined, the next step is to engage key s
 
 ### Understanding Functional Requirements
 
-• This defines what the system must do/perform.
+- This defines what the system must do/perform.
 
-• These capture the very root cause of incepting the idea of solutioning.
+- These capture the very root cause of incepting the idea of solutioning.
 
-• It directly impacts business operations and workflows.
+- It directly impacts business operations and workflows.
 
-• They are typically documented as user stories, use cases, process flows, etc.
+- They are typically documented as user stories, use cases, process flows, etc.
 
-• For example, in our use case, the following are important functional requirements:
+- For example, in our use case, the following are important functional requirements:
 
-• Systems must automatically extract details from DDL and DML
+- Systems must automatically extract details from DDL and DML
 
 scripts.
 
-• Users must be able to search for a dataset and view its full transformation journey (source to report).
+- Users must be able to search for a dataset and view its full transformation journey (source to report).
 
-• Unearths all important transformations, calculations applied onto data fields (such as aggregations, joins, filters, etc.).
+- Unearths all important transformations, calculations applied onto data fields (such as aggregations, joins, filters, etc.).
 
-• Provide visual representation in the form of graphs.
+- Provide visual representation in the form of graphs.
 
 ## Understanding Nonfunctional Requirements (Robustness,
 
 ### Scalability, Security, Compliance, and Risks)
 
-• This defines how the system should perform.
+- This defines how the system should perform.
 
-• Includes constraints, quality attributes, and performance expectations.
+- Includes constraints, quality attributes, and performance expectations.
 
-• Also, requirements such as governance, scalability, security, compliance, and robustness are part of nonfunctional requirements.
+- Also, requirements such as governance, scalability, security, compliance, and robustness are part of nonfunctional requirements.
 
-• For example, in our use case, the following are important nonfunctional requirements:
+- For example, in our use case, the following are important nonfunctional requirements:
 
-• Must be scalable enough to handle 1M+ records with subsecond
+- Must be scalable enough to handle 1M+ records with subsecond
 
 query latency per object identification.
 
-• Must implement proper encryption, RBAC, and other security measures to protect data.
+- Must implement proper encryption, RBAC, and other security measures to protect data.
 
 System must be exposed as RESTful APIs and be available 99.99% of the time.
 
@@ -3415,19 +3415,19 @@ Gathering requirements is only half the process; validating them is equally crit
 
 Best practices to validate requirements include
 
-• Conducting stakeholder reviews.
+- Conducting stakeholder reviews.
 
-• Helps validate requirements directly with stakeholders including business teams, developers, data engineers, and security teams.
+- Helps validate requirements directly with stakeholders including business teams, developers, data engineers, and security teams.
 
-• Using checklists to ensure completeness. Checklist could ensure important validation checks such as whether data security is considered, whether all performance constraints have been defined, and whether data compliances are being followed or not.
+- Using checklists to ensure completeness. Checklist could ensure important validation checks such as whether data security is considered, whether all performance constraints have been defined, and whether data compliances are being followed or not.
 
-• Prioritizing requirements using MoSCoW framework.
+- Prioritizing requirements using MoSCoW framework.
 
-• This framework helps categorize all requirements into
+- This framework helps categorize all requirements into
 
-• **Must have**: These are critical to success.
+- **Must have**: These are critical to success.
 
-• **Should have**: These are important but not mandatory.
+- **Should have**: These are important but not mandatory.
 
 **Could have**: These are nice to have if time permits.
 
@@ -3435,31 +3435,31 @@ Best practices to validate requirements include
 
 In our example use case:
 
-• **Must have**: Full data flow and transformation tracing, RBAC for access control, and anonymization (PII).
+- **Must have**: Full data flow and transformation tracing, RBAC for access control, and anonymization (PII).
 
-• **Should have**: Real-time updates.
+- **Should have**: Real-time updates.
 
-• **Could have**: Impact analysis or AI-driven anomaly detection.
+- **Could have**: Impact analysis or AI-driven anomaly detection.
 
-• **Won’t have**: Multicloud support.
+- **Won’t have**: Multicloud support.
 
-• Implement prototype and validate with stakeholders.
+- Implement prototype and validate with stakeholders.
 
-• Create mockups and UI sketches for early feedback.
+- Create mockups and UI sketches for early feedback.
 
-• Implement a small proof of concept (PoC) to check feasibility.
+- Implement a small proof of concept (PoC) to check feasibility.
 
-• In our example, a demo of extraction helps discuss all assumptions and constraints very clearly with stakeholders. • Defining acceptance criteria for each requirement.
+- In our example, a demo of extraction helps discuss all assumptions and constraints very clearly with stakeholders. • Defining acceptance criteria for each requirement.
 
-• All the requirements are converted into features and stories with clearly defined acceptance criteria.
+- All the requirements are converted into features and stories with clearly defined acceptance criteria.
 
-• Clearly call out dependencies.
+- Clearly call out dependencies.
 
-• Tag test cases for each requirement. • Maintain a requirement traceability matrix (RTM).
+- Tag test cases for each requirement. • Maintain a requirement traceability matrix (RTM).
 
-• Ensures every requirement is mapped to a business goal and test cases and helps track changes and impact analysis.
+- Ensures every requirement is mapped to a business goal and test cases and helps track changes and impact analysis.
 
-• Below Table 5-4, showcases the RTM.
+- Below Table 5-4, showcases the RTM.
 
 Table 5-4. RTM
 
@@ -3475,13 +3475,13 @@ Capturing changes in requirements.
 
 ### matrix is shown in the Table 5-5 below.
 
-• The usual process would be something like
+- The usual process would be something like
 
-• Capturing changes in a structured format.
+- Capturing changes in a structured format.
 
-• Reevaluating the impact on scope, budget, and timeline.
+- Reevaluating the impact on scope, budget, and timeline.
 
-• Getting approval from stakeholders before implementation
+- Getting approval from stakeholders before implementation
 
 ### is needed.
 
@@ -3504,19 +3504,19 @@ Once we have the requirements validated, the next step is defining the architect
 
 In any large-scale enterprise implementations, especially those involving emerging technologies such as generative AI, it’s essential to have a well-designed architecture document. Few of the key architecture artifacts for an enterprise-grade large project include
 
-• **Solution overview diagram**: This artifact represents the key components and interactions between them. For example, for an LLM-based analytics application, it will represent the interaction between ETL processes, databases, APIs, LLM components, and visualization layers.
+- **Solution overview diagram**: This artifact represents the key components and interactions between them. For example, for an LLM-based analytics application, it will represent the interaction between ETL processes, databases, APIs, LLM components, and visualization layers.
 
-• **Component and interaction diagram**: This artifact showcases the breakdown of how different modules communicate with each other. For example, data processing module and model development module which includes chunking submodule, embedding submodule, vector database submodule, visualization module, etc.
+- **Component and interaction diagram**: This artifact showcases the breakdown of how different modules communicate with each other. For example, data processing module and model development module which includes chunking submodule, embedding submodule, vector database submodule, visualization module, etc.
 
-• **Data flow diagram**: This artifact showcases the flow of data across the system.
+- **Data flow diagram**: This artifact showcases the flow of data across the system.
 
-• **Deployment diagram**: This artifact showcases the deployment landscape of the system and includes all cloud components, data lake integrations, Kubernetes, API management layer, networking boundaries, etc.
+- **Deployment diagram**: This artifact showcases the deployment landscape of the system and includes all cloud components, data lake integrations, Kubernetes, API management layer, networking boundaries, etc.
 
-• **Technology stack document**: This document details the reasons behind selecting each component involved, tools used, frameworks adhered, etc., and justifies selections such as why RAG over graph DB, why LLM model ‘X’ instead of LLM model ‘Y’, etc. It documents all the design decisions.
+- **Technology stack document**: This document details the reasons behind selecting each component involved, tools used, frameworks adhered, etc., and justifies selections such as why RAG over graph DB, why LLM model ‘X’ instead of LLM model ‘Y’, etc. It documents all the design decisions.
 
-• **Security architecture**: This document defines the security aspects of the system such as authentication, authorization, and encryption— date at rest and in transit, compliance, etc.
+- **Security architecture**: This document defines the security aspects of the system such as authentication, authorization, and encryption— date at rest and in transit, compliance, etc.
 
-• **Mind map diagram**: This helps represent an overall tasks landscape using a nonlinear graphical layout linked to and arranged around a central concept, as shown below.
+- **Mind map diagram**: This helps represent an overall tasks landscape using a nonlinear graphical layout linked to and arranged around a central concept, as shown below.
 
 ![](images/page_177_image_2.jpg)
 
@@ -3548,37 +3548,37 @@ Each plays a significant role, and choice must be made depending on the integrat
 
 A step-by-step approach must be followed to architect an enterprise-grade solution. Here are key steps illustrated using our IDFE solution for reference:
 
-• **Selection of the architecture pattern**: Evaluate patterns for scalability, fault tolerance, and extensibility. Consider cloud native, microservice, or hybrid approaches. We will follow a microservice architecture with event-driven processing for IDFE enabling loosely coupled modules to independently handle the assigned tasks such as ingestion, LLM-based extraction.
+- **Selection of the architecture pattern**: Evaluate patterns for scalability, fault tolerance, and extensibility. Consider cloud native, microservice, or hybrid approaches. We will follow a microservice architecture with event-driven processing for IDFE enabling loosely coupled modules to independently handle the assigned tasks such as ingestion, LLM-based extraction.
 
-• **Selection of technology stack**: Choosing the right database, cloud infra and framework optimizes performance, cost, and maintainability. It should be based on enterprise standards and the solution requirements. Here is the tech stack for IDFE solution: • Cloud infrastructure—Azure
+- **Selection of technology stack**: Choosing the right database, cloud infra and framework optimizes performance, cost, and maintainability. It should be based on enterprise standards and the solution requirements. Here is the tech stack for IDFE solution: • Cloud infrastructure—Azure
 
-• Compute layer—Azure Kubernetes (AKS)
+- Compute layer—Azure Kubernetes (AKS)
 
 Storage—Azure Blob Storage
 
-• Vector DB—Azure Search Service
+- Vector DB—Azure Search Service
 
-• LLM foundation model—Azure OpenAI-4o
+- LLM foundation model—Azure OpenAI-4o
 
-• Secret management—Azure Key Vault
+- Secret management—Azure Key Vault
 
-• Backend database—Azure SQL server
+- Backend database—Azure SQL server
 
-• PIIs handling—Azure Language Service
+- PIIs handling—Azure Language Service
 
-• Implement security, compliance, and governance
+- Implement security, compliance, and governance
 
-• Security must be built from the ground up and must not be treated as an afterthought. Define RBAC, encrypt the data at rest and in transit, and implement logging and monitoring metrics to maintain a full audit trail.
+- Security must be built from the ground up and must not be treated as an afterthought. Define RBAC, encrypt the data at rest and in transit, and implement logging and monitoring metrics to maintain a full audit trail.
 
-• In our IDFE solution, only selected users are added to AD groups that have access to Blob Storage to download the output files. Every time raw/processed data is stored on Blob Storage, it is encrypted. Also, it remains so while fetching it into the code.
+- In our IDFE solution, only selected users are added to AD groups that have access to Blob Storage to download the output files. Every time raw/processed data is stored on Blob Storage, it is encrypted. Also, it remains so while fetching it into the code.
 
-• All queries and user logs are maintained on the SQL server. • Interoperability with other enterprise systems
+- All queries and user logs are maintained on the SQL server. • Interoperability with other enterprise systems
 
-• Ensure seamless integration with existing systems such as CRM, ERP, data lakes, and visualization tool leveraging REST APIs and message queues for communication. The IDFE solution exposes REST API enabling governance applications to consume the generated insights in real time.
+- Ensure seamless integration with existing systems such as CRM, ERP, data lakes, and visualization tool leveraging REST APIs and message queues for communication. The IDFE solution exposes REST API enabling governance applications to consume the generated insights in real time.
 
-• Deployment and monitoring strategy
+- Deployment and monitoring strategy
 
-• A production-grade solution requires automated and observable deployments. Implement continuous integration and deployment pipelines. Use monitoring tools for performance tracking.
+- A production-grade solution requires automated and observable deployments. Implement continuous integration and deployment pipelines. Use monitoring tools for performance tracking.
 
 ### We have automated the deployment process of IDFE solution by implementing CI/CD pipelines on Azure DevOps, using Azure Git for code integration and versioning.
 
@@ -3590,17 +3590,17 @@ As we discussed at the start of the chapter, ability to trace the data journey i
 
 The primary goal of the solution is to help
 
-• Trace the journey of data elements across databases, tables, views,
+- Trace the journey of data elements across databases, tables, views,
 
 ### and procedures
 
-• Automate the extraction of data flow from SQL based DDL and DML scripts across business units
+- Automate the extraction of data flow from SQL based DDL and DML scripts across business units
 
-• Capture data transformations logic including calculations,
+- Capture data transformations logic including calculations,
 
 ### aggregations, etc.
 
-• Support compliance and impact analysis requirements
+- Support compliance and impact analysis requirements
 
 Table 5-7 showcases the key capabilities of the solution.
 
@@ -3614,55 +3614,55 @@ Automated SQL parsing Extraction data flow metadata from DDL and DML scripts Inc
 
 The solution follows a modular workflow, and it comprises of following key stages: • Ingestion
 
-• Collects DDL and DML scripts from multiple source systems
+- Collects DDL and DML scripts from multiple source systems
 
-• Supports both full and partial updates
+- Supports both full and partial updates
 
-• Parsing and metadata extraction
+- Parsing and metadata extraction
 
-• Uses custom parser to analyze SQL scripts
+- Uses custom parser to analyze SQL scripts
 
-• Identifies objects such as tables, views, procedures, joins, and their dependencies
+- Identifies objects such as tables, views, procedures, joins, and their dependencies
 
-• Storage and indexing
+- Storage and indexing
 
-• Transforms extracted metadata into a structured format
+- Transforms extracted metadata into a structured format
 
-• Indexes into Azure Cognitive Search using a document schema
+- Indexes into Azure Cognitive Search using a document schema
 
-• Query and consumption layer
+- Query and consumption layer
 
-• Exposes the output via search APIs and a GenAI layer enabling
+- Exposes the output via search APIs and a GenAI layer enabling
 
 business users and systems to query the data flow output generated and retrieve insights
 
 The solution is built with following nonfunctional requirements in mind: • Security:
 
-• Integration of AAD (Azure Active Directory).
+- Integration of AAD (Azure Active Directory).
 
-• RBAC on Azure Blobs.
+- RBAC on Azure Blobs.
 
-• Encryption of contents before saving it into Blob Storage.
+- Encryption of contents before saving it into Blob Storage.
 
-• PIIs masked using Azure Language Service.
+- PIIs masked using Azure Language Service.
 
-• Reliability:
+- Reliability:
 
-• Retry logic has been applied to handle situations like zero results from search service.
+- Retry logic has been applied to handle situations like zero results from search service.
 
-• Input query augmentation by using Lucene syntax such as “INTO \~5 table\_name” to ensure that only those instances are searched for in Azure Search Service which have the word “INTO” in proximity of five words of the searched “table\_name.” It would look for places where “Insert Into table1” or “Select Into table 5-1” are present rather than “Select \* from table1”.
+- Input query augmentation by using Lucene syntax such as “INTO \~5 table\_name” to ensure that only those instances are searched for in Azure Search Service which have the word “INTO” in proximity of five words of the searched “table\_name.” It would look for places where “Insert Into table1” or “Select Into table 5-1” are present rather than “Select \* from table1”.
 
-• FQNs to bring the table name into consistent fully qualified format such as “database\_name.schema\_name.table\_name.” In case search query returns zero matching records, then this fully qualified name (FQN) is systematically reduced to two segment formats such as “schema\_name.table\_name.”
+- FQNs to bring the table name into consistent fully qualified format such as “database\_name.schema\_name.table\_name.” In case search query returns zero matching records, then this fully qualified name (FQN) is systematically reduced to two segment formats such as “schema\_name.table\_name.”
 
-• At least three attempts are being made to GenAI LLM model to avoid any rate limit error or timeout errors. Delays are also implemented between two consecutive LLM calls.
+- At least three attempts are being made to GenAI LLM model to avoid any rate limit error or timeout errors. Delays are also implemented between two consecutive LLM calls.
 
-• Scalability:
+- Scalability:
 
-• Scalable ingestion pipeline and Azure Search for large-scale indexing.
+- Scalable ingestion pipeline and Azure Search for large-scale indexing.
 
-• Compliance.
+- Compliance.
 
-• Logging, tagging, and history of access are being maintained.
+- Logging, tagging, and history of access are being maintained.
 
 With a clear understanding of the deliverables of the solution, we now move to the architecture section where we will cover the solutions core components and their
 
@@ -3687,33 +3687,33 @@ The solution begins with ingestion of database dump files (DDL and DML scripts) 
 
 Once the database files are ingested, the solution processes and stores the data in Azure BLOB Storage—based medallion architecture. This comprises of four layers:
 
-• **Raw layer**: Stores the original raw SQL scripts as received from the source systems. This serves as the immutable source of truth, enabling reprocessing if needed.
+- **Raw layer**: Stores the original raw SQL scripts as received from the source systems. This serves as the immutable source of truth, enabling reprocessing if needed.
 
-• **Masked layer**: Sensitive data such as personally identifiable information (PII) are identified and masked using the Azure Language Service. This is further encrypted and stored in this layer.
+- **Masked layer**: Sensitive data such as personally identifiable information (PII) are identified and masked using the Azure Language Service. This is further encrypted and stored in this layer.
 
-• **Segmented layer**: The scripts consist of a mix of objects of different types (procedures, functions, views, etc.) and size. To make processing efficient, each needs to be clearly segregated and chunked to ensure that each is stored in files not exceeding more than 2MB. As an exception, if any object exceeds the size of 2MB threshold, then also it’s stored fully as one single file.
+- **Segmented layer**: The scripts consist of a mix of objects of different types (procedures, functions, views, etc.) and size. To make processing efficient, each needs to be clearly segregated and chunked to ensure that each is stored in files not exceeding more than 2MB. As an exception, if any object exceeds the size of 2MB threshold, then also it’s stored fully as one single file.
 
-• **Analytical layer (SQLToText)**: Metadata extraction and other structured representations of the object are created and stored in this layer.
+- **Analytical layer (SQLToText)**: Metadata extraction and other structured representations of the object are created and stored in this layer.
 
 The key operations which are performed within this component are as follows:
 
-• Chunking for processing
+- Chunking for processing
 
-• Large scripts are broken into smaller 2MB file sizes to avoid truncation during processing.
+- Large scripts are broken into smaller 2MB file sizes to avoid truncation during processing.
 
-• This ensures granular indexing and retrieval.
+- This ensures granular indexing and retrieval.
 
-• Cleaning and segmentation
+- Cleaning and segmentation
 
-• Masking of PII data
+- Masking of PII data
 
-• Removing nonessential comments such as PRINT, DECLARE, and SET statements
+- Removing nonessential comments such as PRINT, DECLARE, and SET statements
 
-• Extracting metadata
+- Extracting metadata
 
-• Tokenizing tables, views, functions, procedures, etc.
+- Tokenizing tables, views, functions, procedures, etc.
 
-• Embedding and indexing
+- Embedding and indexing
 
 After segmentation, each SQL object is transformed into an embedding representation for retrieval, as shown in Table 5-8 below. Azure OpenAI’s “textembedding-3-large” model (256 dimensions) is used here as it captures the semantic meaning of the SQL code in vector form. The table below represents an indicative transformation each SQL object will pass through.
 
@@ -3735,7 +3735,7 @@ The final component enables the end users to interact with the processed data bo
 
 ### (vector and text search).
 
-• Azure OpenAI LLM processes the search results and reconstructs the data flow and its impact.
+- Azure OpenAI LLM processes the search results and reconstructs the data flow and its impact.
 
 The final output is a blend of metadata, traceable data paths, and business context. Results are formatted for human readability or JSON-based consumption based on where the information is requested from.
 
@@ -3759,17 +3759,17 @@ Figure 5-4. Data pipeline implementation details
 
 Data ingestion is the process of collecting raw data from multiple diverse enterprise repositories and integrating it into a centralized storage system for downstream processing. The type of sources may include
 
-• **Structured data:** Relational databases such as SQL Server,
+- **Structured data:** Relational databases such as SQL Server,
 
 PostgreSQL, and Oracle
 
-• **Semistructured data:** Formats like spreadsheets, JSON, and XML
+- **Semistructured data:** Formats like spreadsheets, JSON, and XML
 
-• **Unstructured data:** Free text documents, audio, video, and log files **Connectors and ETL tools** play a crucial role in data ingestion by automating the extraction and loading of data. Key considerations include
+- **Unstructured data:** Free text documents, audio, video, and log files **Connectors and ETL tools** play a crucial role in data ingestion by automating the extraction and loading of data. Key considerations include
 
-• Support for both **batch and streaming ingestion** for real-time processing
+- Support for both **batch and streaming ingestion** for real-time processing
 
-• Implementation of **Change Data Capture (CDC)** for incremental updates
+- Implementation of **Change Data Capture (CDC)** for incremental updates
 
 ### • Ensure schema validation and integrity checks at extraction
 
@@ -3779,11 +3779,11 @@ Common tools and platforms: **Azure Data Factory, Apache NiFi, Kafka, and Snowfl
 
 As the data is ingested, it’s stored in its original form in a centralized data lake, ensuring that the original dataset remains accessible for reprocessing; this is helpful in case of any downstream errors or pipeline changes and ensures traceability and auditability. This forms the bronze layer of the medallion architecture serving as the foundational unprocessed storage tier. Best practices:
 
-• Maintain **source-wise partitioning** to streamline retrieval
+- Maintain **source-wise partitioning** to streamline retrieval
 
 ### • Store data in open formats (Parquet, Avro) for flexibility and performance
 
-• Implement fine-grained **access control and encryption** for data security
+- Implement fine-grained **access control and encryption** for data security
 
 Common raw storage options: **Azure Data Lake Storage (ADLS Gen 2), Amazon S3, and Google Cloud Storage**
 
@@ -3819,37 +3819,37 @@ Cataloging       Maintains metadata for discoverability       Data catalog tools
 
 Following transformation, cleaning, and standardization, data is moved to the gold layer, where it is structured for efficient querying and retrieval. Types of curated outputs:
 
-• **Audio/video transformed files**: Processed multimedia data for AI-based search
+- **Audio/video transformed files**: Processed multimedia data for AI-based search
 
-• **Config transformed files**: Metadata and structured configurations
+- **Config transformed files**: Metadata and structured configurations
 
-• **Tabular cleaned files**: Well-structured data for analytics and indexing
+- **Tabular cleaned files**: Well-structured data for analytics and indexing
 
 Best practices include
 
-• Storing data in **columnar formats** (Parquet, ORC) for highperformance querying
+- Storing data in **columnar formats** (Parquet, ORC) for highperformance querying
 
-• Implementing **partitioning and indexing** to speed up access
+- Implementing **partitioning and indexing** to speed up access
 
-• Defining **retention policies** to manage historical data
+- Defining **retention policies** to manage historical data
 
 ### 5. Vectorization and Indexing
 
 The final stage in the data pipeline involves preparing data for LLM-based consumption through a combination of vectorization and indexing.
 
-• **Vectorization:** Converts structured and unstructured data into vector embeddings for similarity-based search
+- **Vectorization:** Converts structured and unstructured data into vector embeddings for similarity-based search
 
-• **Indexing:** Organizes these embeddings into a vector database or hybrid search engine (e.g., Azure Cognitive Search) for efficient retrieval.
+- **Indexing:** Organizes these embeddings into a vector database or hybrid search engine (e.g., Azure Cognitive Search) for efficient retrieval.
 
 Best practices:
 
-• Leverage dimensionally optimized embedding models (e.g., 256D or 768D) for a balance of performance and precision.
+- Leverage dimensionally optimized embedding models (e.g., 256D or 768D) for a balance of performance and precision.
 
-• To improve relevance during search, apply metadata filtering and scoring.
+- To improve relevance during search, apply metadata filtering and scoring.
 
-• Wherever possible, use hybrid search strategies combining semantic and symbolic (keyword-based) matching.
+- Wherever possible, use hybrid search strategies combining semantic and symbolic (keyword-based) matching.
 
-• For incremental updates, implement index refresh mechanisms.
+- For incremental updates, implement index refresh mechanisms.
 
 In the context of our IDFE solution, a well-architected data pipeline (Figure 5-5) enables efficient data retrieval, contextualization, and vectorization, ensuring high-quality inputs for large language models (LLMs) and other AI-based applications.
 
@@ -3875,7 +3875,7 @@ Storage layer  Stores processed data for querying     Azure Search Service
 
 The transformations in our processing layer include the following stages:
 
-• **Raw zone**: The data from data sources are fetched, encrypted, and then stored in this zone. The source connector service (like connection to SQL/Oracle through connection string) is established and all DDL (Data Definition Language) and DML (Data Manipulation Language) scripts are extracted into Azure Blob Storage (Bronze layer equivalent).
+- **Raw zone**: The data from data sources are fetched, encrypted, and then stored in this zone. The source connector service (like connection to SQL/Oracle through connection string) is established and all DDL (Data Definition Language) and DML (Data Manipulation Language) scripts are extracted into Azure Blob Storage (Bronze layer equivalent).
 
 **Masking zone**: There are lots of hard-coded email addresses, phone numbers, key people names, etc., engraved with the DDLs and DMLs. They must be masked before any further processing happens to them. We make use of Azure Language Service, part of the Azure Cognitive service suite, to mask personally identifiable information (PIIs), such as shown in Table 5-11 below.
 
@@ -3888,19 +3888,19 @@ Table 5-11. Different PII types witnessed in IDFE solution
 
 The scripts are downloaded from raw zone, decrypted, and then anonymized using the Azure Language Service. The result is then encrypted again and stored in another folder called “masking” zone.
 
-• **Segmented zone**: In this zone, the data is chunked and segmented for granular processing. The masked data from the masking zone is downloaded, decrypted, and chunked. We applied custom chunking strategies tailored specifically for SQL scripts instead of relying on predefined methods such as fixed length, delimiter, or stop-words based segmentations. Objects such as procedures, functions, and views were separated and stored in individual files categorized by type and maximum file size of 2MB. In scenarios where a single object exceeded the 2MB threshold, it’s extracted in full and stored in a dedicated file overriding the size limit. This logic ensures that no object is truncated midway while maintaining completeness and semantic coherence. This approach allows multiple smaller SQL scripts to be chunked and bundled into one single file of maximum size 2MB, and for any large object a separate file ensures, it’s stored in full. Regular expressions were used to detect logical endings, preventing objects from getting truncated midway. Each chunked file is then encrypted and stored in this segmented zone.
+- **Segmented zone**: In this zone, the data is chunked and segmented for granular processing. The masked data from the masking zone is downloaded, decrypted, and chunked. We applied custom chunking strategies tailored specifically for SQL scripts instead of relying on predefined methods such as fixed length, delimiter, or stop-words based segmentations. Objects such as procedures, functions, and views were separated and stored in individual files categorized by type and maximum file size of 2MB. In scenarios where a single object exceeded the 2MB threshold, it’s extracted in full and stored in a dedicated file overriding the size limit. This logic ensures that no object is truncated midway while maintaining completeness and semantic coherence. This approach allows multiple smaller SQL scripts to be chunked and bundled into one single file of maximum size 2MB, and for any large object a separate file ensures, it’s stored in full. Regular expressions were used to detect logical endings, preventing objects from getting truncated midway. Each chunked file is then encrypted and stored in this segmented zone.
 
 ### SQLToText zone: This SQLToText zone serves as the silver layer in our data pipeline architecture where cleaned, standardized, and enriched SQL objects are prepared for downstream indexing and retrieval. This layer consolidates and implements the key transformation steps which we discussed to make the data AI-ready.
 
-• Standardization such as lower casing entire text.
+- Standardization such as lower casing entire text.
 
-• Harmonization such as setting the same schema for all object.
+- Harmonization such as setting the same schema for all object.
 
-• Transformations such as removing commented lines of code,
+- Transformations such as removing commented lines of code,
 
 ### removing SQL/ORACLE stop-words such as SET NULLS, TRY…CATCH, SET. etc., introducing consistent token after end of every object etc.
 
-• Anonymization such as masking of all PIIs.
+- Anonymization such as masking of all PIIs.
 
 ## • Enrichment such as extracting the important metadata from the scripts is all done in this layer. Important metadata of any script involves fetching any other object that is being used within the current object such as other procedures which are being called or all tables involved, any function call, etc. It also consists of details on any common table expression which is defined within the script of the object or names of any dynamic query statement
 
@@ -4314,13 +4314,13 @@ optimization                    embedding layer using a text embedding model, im
 
 The table above summarized a few core implementation challenges encountered during development and the strategies we applied to resolve them. One of the most important optimizations done was embedding and indexing. Instead of directly indexing SQL scripts, we introduced an embedding layer to balance semantic closeness with system performance. We also reduced the embedding dimensionality from the default 3072 to 256. This reduction helps in many ways as outlined below.
 
-• It helps **avoid curse of dimensionality** and enables faster similarity search in vector database. This helps with better management of data and memory optimization. By default, the dimension size of “text-embedding-3-large” model is 3072 which is on higher side and helps improve semantic richness but also increase computational complexity. For coding tasks, where syntax and logic matter more than slight variations in word meaning, reducing dimensionality improves efficiency without significant loss of precision.
+- It helps **avoid curse of dimensionality** and enables faster similarity search in vector database. This helps with better management of data and memory optimization. By default, the dimension size of “text-embedding-3-large” model is 3072 which is on higher side and helps improve semantic richness but also increase computational complexity. For coding tasks, where syntax and logic matter more than slight variations in word meaning, reducing dimensionality improves efficiency without significant loss of precision.
 
-• Reducing dimensions **improves retrieval speed** from the Azure Search Index. Lower-dimensional embeddings require fewer operations for cosine similarity or Euclidean distance calculations, making real-time similarity matching faster.
+- Reducing dimensions **improves retrieval speed** from the Azure Search Index. Lower-dimensional embeddings require fewer operations for cosine similarity or Euclidean distance calculations, making real-time similarity matching faster.
 
-• Higher-dimensional embeddings may capture unnecessary noise, especially in the case of coding tasks. Dimensionality reduction **keeps only the most relevant features**, preventing overfitting on unnecessary variations in code formatting.
+- Higher-dimensional embeddings may capture unnecessary noise, especially in the case of coding tasks. Dimensionality reduction **keeps only the most relevant features**, preventing overfitting on unnecessary variations in code formatting.
 
-• Lower-dimensional embeddings **reduce memory footprint**, making it easier to scale your solution without excessive storage costs.
+- Lower-dimensional embeddings **reduce memory footprint**, making it easier to scale your solution without excessive storage costs.
 
 While embedding and indexing optimizations enhance search efficiency and retrieval accuracy, managing the data life cycle across the pipeline is equally critical. As the data continues to increase, the need for effective data retention and archival policies to manage costs as well as to ensure compliance and maintain historical traceability becomes crucial.
 
@@ -4376,29 +4376,29 @@ Contextual enrichment plays a vital role by adding semantic and business underst
 
 ### • Column-level granularity is needed, e.g., identifying transformations on individual fields.
 
-• Identify available data sources—determine the data types in scope for enrichment.
+- Identify available data sources—determine the data types in scope for enrichment.
 
-• Structured such as SQL, Oracle, etc. (used in our IDFE solution).
+- Structured such as SQL, Oracle, etc. (used in our IDFE solution).
 
-• Semistructured such as XML, JSON, CSV, etc.
+- Semistructured such as XML, JSON, CSV, etc.
 
-• Unstructured such as logs, documentation, emails, etc.
+- Unstructured such as logs, documentation, emails, etc.
 
-• Select the right enrichment techniques based on the use case needs.
+- Select the right enrichment techniques based on the use case needs.
 
-• For AI-powered search, use embeddings and vector databases such as Azure OpenAI embeddings used in IDFE solution.
+- For AI-powered search, use embeddings and vector databases such as Azure OpenAI embeddings used in IDFE solution.
 
-• For relationship modeling, use knowledge graphs to map interdependencies.
+- For relationship modeling, use knowledge graphs to map interdependencies.
 
-• For compliance tracking, use business rule-based contextualization (like enforcing RBAC based data flow access, recording the steps how the data is transformed across different stages, flagging unexpected changes or data movements, etc.)
+- For compliance tracking, use business rule-based contextualization (like enforcing RBAC based data flow access, recording the steps how the data is transformed across different stages, flagging unexpected changes or data movements, etc.)
 
-• Automate the data enrichment pipeline
+- Automate the data enrichment pipeline
 
-• Automated scanning, cleaning, and processing of DDL and DML scripts as is done in IDFE solution,
+- Automated scanning, cleaning, and processing of DDL and DML scripts as is done in IDFE solution,
 
-• Real-time linkage of tables, schemas for knowledge graph updates.
+- Real-time linkage of tables, schemas for knowledge graph updates.
 
-• Using embedding for AI-based contextual matching. This structured contextual enrichment ensures that the system evolves from just tracking data flow to enabling intelligent search, actionable insight, and stronger governance. With a robust contextual layer in place, the next critical step is to develop the AI-powered model.
+- Using embedding for AI-based contextual matching. This structured contextual enrichment ensures that the system evolves from just tracking data flow to enabling intelligent search, actionable insight, and stronger governance. With a robust contextual layer in place, the next critical step is to develop the AI-powered model.
 
 ### Developing the AI-Powered Model
 
@@ -4406,37 +4406,37 @@ In the context of AI and machine learning, modeling refers to the process of cre
 
 There are different types of modeling approaches depending on the nature of data and the desired outcomes:
 
-• **Supervised modeling**: The algorithm learns from the labeled datasets to predict outcomes.
+- **Supervised modeling**: The algorithm learns from the labeled datasets to predict outcomes.
 
-• **Unsupervised modeling**: Learning happens via unlabeled data to specifically find hidden patterns or structures.
+- **Unsupervised modeling**: Learning happens via unlabeled data to specifically find hidden patterns or structures.
 
-• **Reinforcement modeling**: Learning happens via interaction with the environment and receiving feedback in the form of reward or penalty.
+- **Reinforcement modeling**: Learning happens via interaction with the environment and receiving feedback in the form of reward or penalty.
 
-• **Generative modeling**: Model generates new data instances similar to training data. For example, the GPT model generates data flow summaries from raw SQL scripts.
+- **Generative modeling**: Model generates new data instances similar to training data. For example, the GPT model generates data flow summaries from raw SQL scripts.
 
-• **Embedded modeling**: Converts the real-world digital objects such as text or images mapped to vector space, e.g., SQL chunk embeddings for hybrid search.
+- **Embedded modeling**: Converts the real-world digital objects such as text or images mapped to vector space, e.g., SQL chunk embeddings for hybrid search.
 
 Modeling enables us to go from raw form to data to useful insights or actionable outputs. In the IDFE solution, modeling enables the transition from raw DDL/DML scripts to actionable data flow insights and refers to the ways we leverage Azure OpenAI GPT-4o model to identify and return contributing/dependent objects (like tables, views, functions, procedures, packages, packages body, etc.) from a large pool of DDL and DML scripts. This modeling process includes
 
-• Vector embedding of script texts using text-embedding-3-large embedding model
+- Vector embedding of script texts using text-embedding-3-large embedding model
 
-• Hybrid search using Azure AI Search service
+- Hybrid search using Azure AI Search service
 
-• Feeding the user input prompt and retrieving the relevant matching results from Azure AI Search service
+- Feeding the user input prompt and retrieving the relevant matching results from Azure AI Search service
 
-• Feeding the returned results into GPT-4o model along with prompt to generate the output in the form of a complete data flow trace
+- Feeding the returned results into GPT-4o model along with prompt to generate the output in the form of a complete data flow trace
 
 The entire modeling process consists of following key components:
 
-• **Use case definition**: Clearly defining the problem statement. In the IDFE solution, as we have seen in the previous section, the problem statement is to identify all dependent objects (table/procedure/view, etc.) from a given input object.
+- **Use case definition**: Clearly defining the problem statement. In the IDFE solution, as we have seen in the previous section, the problem statement is to identify all dependent objects (table/procedure/view, etc.) from a given input object.
 
-• **Data preparation**: As covered in the previous sections, the data pipeline ensures contextually enriched data. In IDFE, the SQL/Oracle objects are tokenized, masked, embedded, and indexed providing the right foundations for AI applicability.
+- **Data preparation**: As covered in the previous sections, the data pipeline ensures contextually enriched data. In IDFE, the SQL/Oracle objects are tokenized, masked, embedded, and indexed providing the right foundations for AI applicability.
 
-• **Model selection**: The choice of LLM model is critical. For our solution, as we mentioned in the previous sections, we selected Azure OpenAI GPT-4o due to its capability to understand code, process large context windows, and deliver explainable outputs. In the section that follows, we explore how we have selected the appropriate model (as available at the time of writing this chapter) and what were the considerations that need to be evaluated.
+- **Model selection**: The choice of LLM model is critical. For our solution, as we mentioned in the previous sections, we selected Azure OpenAI GPT-4o due to its capability to understand code, process large context windows, and deliver explainable outputs. In the section that follows, we explore how we have selected the appropriate model (as available at the time of writing this chapter) and what were the considerations that need to be evaluated.
 
-• **Prompting/model fine-tuning**: Depending on the use case ask, informed decision to be made between model fine-tuning or prompt engineering. While fine-tuning is a valid option for domain-specific needs, it’s often complex and resource-intensive operation. In our case, we opted for advanced prompt engineering and refined our prompts to guide the model effectively in determining the flow ensuring lower cost while still meeting the precision requirements.
+- **Prompting/model fine-tuning**: Depending on the use case ask, informed decision to be made between model fine-tuning or prompt engineering. While fine-tuning is a valid option for domain-specific needs, it’s often complex and resource-intensive operation. In our case, we opted for advanced prompt engineering and refined our prompts to guide the model effectively in determining the flow ensuring lower cost while still meeting the precision requirements.
 
-• **Evaluation and validation**: To ensure reliability we should have methodologies defined to validate the AI-generated output. For the IDFE use case, we have used manually determined data flow mappings as the benchmark to compare our GenAI solution results. In the next chapter, we will explore other evaluation methodologies.
+- **Evaluation and validation**: To ensure reliability we should have methodologies defined to validate the AI-generated output. For the IDFE use case, we have used manually determined data flow mappings as the benchmark to compare our GenAI solution results. In the next chapter, we will explore other evaluation methodologies.
 
 This structured process ensures that the AI-driven application is robust and explainable. Some of the DDL/DML scripts are shown below as an example. These are not exhaustive but sufficient for the output hierarchy we have shown. This will give you an idea of what the scripts could contain. And if you manually navigate back these scripts, you will be able to determine the lineage.
 
@@ -4554,41 +4554,41 @@ Choosing the right foundational model is an important step in developing AI-powe
 
 There are several powerful models available in the market by different large, medium sized vendors—from OpenAI’s GPT series to Google’s BERT and Meta’s LLaMa and many others—choosing the appropriate one must be done systematically. These models are trained on massive datasets and offer out of the box capabilities for a wide variety of tasks. While many use cases can be developed through prompt engineering alone, few domains for specific use cases might still require fine-tuning. For our solution, we evaluated several foundational models before finalizing Azure OpenAI GPT-4o. The selection was primarily driven by its expanded context window and performance on code-heavy tasks. The following are the key considerations which guided our model selection:
 
-• Objective of the model.
+- Objective of the model.
 
-• There are multiple models available for different objectives: • **Reasoning models**: OpenAI’s o-series models—o3-mini, o1, o1-mini, and o1-pro that excel at complex, multistep tasks.
+- There are multiple models available for different objectives: • **Reasoning models**: OpenAI’s o-series models—o3-mini, o1, o1-mini, and o1-pro that excel at complex, multistep tasks.
 
 **Chat models**: OpenAI’s chat models such as GPT-4o and ChatGPT-4o designed for interactive chat-based tasks.
 
-• **Cost optimized models**: They are lightweight and low latency models that cost less to run. Example, GPT-4o mini, GPT-4o mini audio.
+- **Cost optimized models**: They are lightweight and low latency models that cost less to run. Example, GPT-4o mini, GPT-4o mini audio.
 
-• **Real-time models**: These models are capable of real-time text and audio input and output. Example GPT-4o (real time).
+- **Real-time models**: These models are capable of real-time text and audio input and output. Example GPT-4o (real time).
 
-• **Text-to-speech models**: Models that help convert text into natural humanlike speech. Example, GPT-4o mini-TTS, TTS-1, and TTS-1 HD.
+- **Text-to-speech models**: Models that help convert text into natural humanlike speech. Example, GPT-4o mini-TTS, TTS-1, and TTS-1 HD.
 
-• **Embedding models**: A set of models that convert text into vectors. For example, text-embedding-3-small, textembedding-3-large, and text-embedding-ada-002.
+- **Embedding models**: A set of models that convert text into vectors. For example, text-embedding-3-small, textembedding-3-large, and text-embedding-ada-002.
 
-• **Context window size**: Refers to the maximum number of tokens the model can process in a single input cycle. A larger context window enables the processing of large documents. For example, the context window size of the Azure GPT-4o model, which is being used for IDFE solution, is 128000 tokens, whereas for Azure GPT-4-32k, it is just 32000 tokens. We worked initially with GPT-4-32k but due to its context window limitation it couldn’t efficiently process long procedures requiring us to iterate multiple times for processing larger objects. Transitioning to GPT-4o enabled the processing and end-to-end generation of data flow in a single pass, reducing the need for input segmentation and thus helped streamline the complete workflow.
+- **Context window size**: Refers to the maximum number of tokens the model can process in a single input cycle. A larger context window enables the processing of large documents. For example, the context window size of the Azure GPT-4o model, which is being used for IDFE solution, is 128000 tokens, whereas for Azure GPT-4-32k, it is just 32000 tokens. We worked initially with GPT-4-32k but due to its context window limitation it couldn’t efficiently process long procedures requiring us to iterate multiple times for processing larger objects. Transitioning to GPT-4o enabled the processing and end-to-end generation of data flow in a single pass, reducing the need for input segmentation and thus helped streamline the complete workflow.
 
-• Performance metrices.
+- Performance metrices.
 
-• Metrics such as accuracy, latency, throughput, and inherent
+- Metrics such as accuracy, latency, throughput, and inherent
 
 hallucination rate vary across models. Depending upon the use case, you may want to trade-off between latency and accuracy.
 
 For example, for knowledge tasks, we may pick up the ones with the least hallucination rate and high accuracy while compromising on latency.
 
-• Rate limits are a common practice for APIs to help protect them against misuse of the API. This helps ensure that everyone has access to the API. Rate limits are measured in five major ways:
+- Rate limits are a common practice for APIs to help protect them against misuse of the API. This helps ensure that everyone has access to the API. Rate limits are measured in five major ways:
 
 RPM—requests per minute
 
-• RPD—requests per day
+- RPD—requests per day
 
-• TPM—tokens per minute
+- TPM—tokens per minute
 
-• TPD—tokens per day
+- TPD—tokens per day
 
-• IPM—images per minute
+- IPM—images per minute
 
 Rate limits could hit any of these options depending upon what occurs first. One must carefully understand the various rate limits and other performance measures before selecting any foundational model.
 
@@ -4596,21 +4596,21 @@ Rate limits could hit any of these options depending upon what occurs first. One
 
 Pricing.
 
-• The models are priced per token, where token includes both output and input tokens.
+- The models are priced per token, where token includes both output and input tokens.
 
-• The prices vary across model class and variants. For instance, GPT series models have different pricing per million tokens. Specifically, within the GPT o-series model, the pricing for 4o and 4o-mini varies. GPT-4o’s (text) pricing is \$2.5 per million input tokens\*\* and \$10.0 per million output tokens whereas GPT-4omini offers cost-effective variant for lighter tasks.
+- The prices vary across model class and variants. For instance, GPT series models have different pricing per million tokens. Specifically, within the GPT o-series model, the pricing for 4o and 4o-mini varies. GPT-4o’s (text) pricing is \$2.5 per million input tokens\*\* and \$10.0 per million output tokens whereas GPT-4omini offers cost-effective variant for lighter tasks.
 
 For the latest pricing, kindly refer to [https://platform.openai.com/docs/pricing](https://platform.openai.com/docs/pricing).
 
-• Customization and fine-tuning.
+- Customization and fine-tuning.
 
-• In case your use case demands domain-specific behavior and requires fine-tuning of the foundational model, then you must choose the ones which support fine-tuning.
+- In case your use case demands domain-specific behavior and requires fine-tuning of the foundational model, then you must choose the ones which support fine-tuning.
 
-• Also, evaluate the computational resources needed for finetuning process.
+- Also, evaluate the computational resources needed for finetuning process.
 
-• Integration.
+- Integration.
 
-• Prefer models robust APIs for seamless integration into existing systems along with comprehensive documentation and active support communities to assist with integration challenges. Please see a comparative study of selected foundational model in the Table 5-15 below.
+- Prefer models robust APIs for seamless integration into existing systems along with comprehensive documentation and active support communities to assist with integration challenges. Please see a comparative study of selected foundational model in the Table 5-15 below.
 
 Table 5-15. Comparitive study of various models\*\* Model Params Context window size Training dataset Subjective quality score Speed Finetunability Type
 
@@ -4715,79 +4715,79 @@ This approach is highly valuable in enterprise-grade solutions where domainspeci
 
 due to vague instruction, ambiguous context, or model limitations. Prompt tuning provides a structured method to
 
-• Improve accuracy of the response
+- Improve accuracy of the response
 
-• Align the output with enterprise constraints
+- Align the output with enterprise constraints
 
-• Handle edge cases and domain-specific scenarios
+- Handle edge cases and domain-specific scenarios
 
-• Reduces hallucination or fabricated information
+- Reduces hallucination or fabricated information
 
-• Ensure response format compliance (e.g., provenance trees, JSON) This is particularly important for use cases like data flow tracking, where missing a source table or misinterpreting a common table expression (CTE) can have downstream data quality or compliance impacts.
+- Ensure response format compliance (e.g., provenance trees, JSON) This is particularly important for use cases like data flow tracking, where missing a source table or misinterpreting a common table expression (CTE) can have downstream data quality or compliance impacts.
 
 The prompt tuning life cycle looks like below:
 
 ![](images/page_228_image_9.jpg)
 
-• Initial prompt design
+- Initial prompt design
 
-• Start by designing a prompt aligned with the task objectives. This includes
+- Start by designing a prompt aligned with the task objectives. This includes
 
-• Stating the role of the model (e.g., you are a SQL data flow explorer analyst).
+- Stating the role of the model (e.g., you are a SQL data flow explorer analyst).
 
-• Providing clear goals (e.g., identify all source tables used in the SQL script).
+- Providing clear goals (e.g., identify all source tables used in the SQL script).
 
-• Offering structure hints (e.g., return the results in a parent-child relationship format).
+- Offering structure hints (e.g., return the results in a parent-child relationship format).
 
 For example, “You are a data flow explorer engine. Given a SQL stored procedure, extract all source tables, resolve all CTEs and aliases recursively, and return the flow in a JSON format showing parent-child relationships.”
 
-• Generation and evaluation.
+- Generation and evaluation.
 
-• Generate outputs using the initial prompt across multiple data samples. Evaluate outputs based on
+- Generate outputs using the initial prompt across multiple data samples. Evaluate outputs based on
 
-• **Correctness**: Are all relevant elements (tables, views) captured?
+- **Correctness**: Are all relevant elements (tables, views) captured?
 
-• **Completeness**: Is the entire path traced, including nested structures?
+- **Completeness**: Is the entire path traced, including nested structures?
 
-• **Format**: Is the output machine readable (e.g., JSON, tabular)?
+- **Format**: Is the output machine readable (e.g., JSON, tabular)?
 
-• Style or tone (if applicable to the use case).
+- Style or tone (if applicable to the use case).
 
-• This step can be manual or semiautomated using evaluation scripts or human-in-the-loop validators.
+- This step can be manual or semiautomated using evaluation scripts or human-in-the-loop validators.
 
-• Analysis and iteration.
+- Analysis and iteration.
 
-• Analyze the results to identify areas of improvement: • Were certain SQL patterns ignored?
+- Analyze the results to identify areas of improvement: • Were certain SQL patterns ignored?
 
-• Did the model truncate its output due to token limits?
+- Did the model truncate its output due to token limits?
 
-• Were alias mappings misinterpreted?
+- Were alias mappings misinterpreted?
 
-• Use insights to adjust the prompt structure: • Add explicit instructions (“include all nested CTEs”).
+- Use insights to adjust the prompt structure: • Add explicit instructions (“include all nested CTEs”).
 
-• Improve clarity (“return output only from permanent tables”).
+- Improve clarity (“return output only from permanent tables”).
 
-• Repeat generation and reevaluation after each adjustment. • Validation and testing
+- Repeat generation and reevaluation after each adjustment. • Validation and testing
 
-• Once improvements are made, perform rigorous validation using
+- Once improvements are made, perform rigorous validation using
 
-• A diverse set of queries across schemas and business domains.
+- A diverse set of queries across schemas and business domains.
 
-• Edge cases such as recursive CTEs, cross-schema joins, and noop procedures.
+- Edge cases such as recursive CTEs, cross-schema joins, and noop procedures.
 
 Previously failed queries.
 
-• Use precision/recall metrics (if labeled data is available) or business validation (e.g., business SME reviews) to verify results.
+- Use precision/recall metrics (if labeled data is available) or business validation (e.g., business SME reviews) to verify results.
 
-• Feedback loop
+- Feedback loop
 
-• This forms the backbone of prompt tuning: • Test → evaluate → adjust → retest
+- This forms the backbone of prompt tuning: • Test → evaluate → adjust → retest
 
-• Continue until desired quality, reliability, and reproducibility are achieved.
+- Continue until desired quality, reliability, and reproducibility are achieved.
 
-• Automate wherever possible to reduce manual overhead.
+- Automate wherever possible to reduce manual overhead.
 
-• This continuous loop ensures the prompt evolution with system maturity and changes in data or business logic. While developing AI-powered enterprise applications, especially where domain specificity and precision is important, there’s often a key decision needed between whether to fine-tune the model itself or focus on refining the prompts. Both have their own advantages and shortcomings. We have tried to capture both the approach’s advantages and considerations in the Table 5-18 below.
+- This continuous loop ensures the prompt evolution with system maturity and changes in data or business logic. While developing AI-powered enterprise applications, especially where domain specificity and precision is important, there’s often a key decision needed between whether to fine-tune the model itself or focus on refining the prompts. Both have their own advantages and shortcomings. We have tried to capture both the approach’s advantages and considerations in the Table 5-18 below.
 
 Table 5-18. Comparision between LLM tuning and prompt tuning
 
@@ -4845,13 +4845,13 @@ To reinforce the importance of prompt refinement, look below for a generic examp
 
 ### Why it's ineffective:
 
-• **Generic and soulless**: The description could apply to any smart water bottle on the market. It lacks a unique brand name or personality.
+- **Generic and soulless**: The description could apply to any smart water bottle on the market. It lacks a unique brand name or personality.
 
-• **No target audience**: Who is this for? A tech enthusiast? A fitness junkie? A busy professional? The copy doesn’t speak to anyone in particular.
+- **No target audience**: Who is this for? A tech enthusiast? A fitness junkie? A busy professional? The copy doesn’t speak to anyone in particular.
 
-• **Vague features**: What is “advanced technology”? What makes the “design sleek”? The benefits are abstract.
+- **Vague features**: What is “advanced technology”? What makes the “design sleek”? The benefits are abstract.
 
-• **No clear call to action (CTA)**: “Get yours today” is weak. Where do they get it? Are there any special offers?
+- **No clear call to action (CTA)**: “Get yours today” is weak. Where do they get it? Are there any special offers?
 
 The user now must spend significant time rewriting this copy, defeating the purpose
 
@@ -4867,13 +4867,13 @@ We are launching a new product: the ’AquaFlow Wave’ smart water bottle.
 
 ### Key features to highlight:
 
-• A soft-glow reminder every hour (not an annoying beep)
+- A soft-glow reminder every hour (not an annoying beep)
 
-• Self-cleaning UV-C light technology
+- Self-cleaning UV-C light technology
 
-• **Temperature maintenance**: Keeps drinks cold for 24 hours
+- **Temperature maintenance**: Keeps drinks cold for 24 hours
 
-• Matte black, minimalist design with magnetic charging dock **Task:** Write a 150-word product description for our website’s launch page. Start with a compelling headline. The CTA should create a sense of urgency and mention a limitedtime 15% launch discount.
+- Matte black, minimalist design with magnetic charging dock **Task:** Write a 150-word product description for our website’s launch page. Start with a compelling headline. The CTA should create a sense of urgency and mention a limitedtime 15% launch discount.
 
 **Format:**
 
@@ -4893,13 +4893,13 @@ We are launching a new product: the ’AquaFlow Wave’ smart water bottle.
 
 ### Why it's effective:
 
-• **Targeted language**: Words like “optimized,” “performance,” “unleashed,” “asset,” and “workspace” speak directly to the busy professional.
+- **Targeted language**: Words like “optimized,” “performance,” “unleashed,” “asset,” and “workspace” speak directly to the busy professional.
 
-• **Brand voice is clear**: The tone is inspirational (“build the future”) and highlights the minimalist, tech-savvy features.
+- **Brand voice is clear**: The tone is inspirational (“build the future”) and highlights the minimalist, tech-savvy features.
 
-• **Specific benefits, not just features**: It explains why the features matter (e.g., “soft glow” means “no distracting alerts”).
+- **Specific benefits, not just features**: It explains why the features matter (e.g., “soft glow” means “no distracting alerts”).
 
-• **Strong, actionable CTA**: The call to action is specific, creates urgency (“only valid for the first week”), and provides a clear next step (use code LAUNCH15).
+- **Strong, actionable CTA**: The call to action is specific, creates urgency (“only valid for the first week”), and provides a clear next step (use code LAUNCH15).
 
 Let us look at high-level code structure to determine the data flow of the target objects (tables).
 
@@ -5007,113 +5007,113 @@ industries."]
 
 In the context of deploying language models (LMs) like Azure OpenAI for productiongrade solutions, prompt management becomes a strategic discipline. While prompt tuning ensures individual prompt effectiveness, prompt management enables the systematic development, deployment, monitoring, and governance of prompts at scale. Just as code is versioned, tested, and deployed through DevOps practices, prompts too must be managed with rigor and discipline in an LLMOps life cycle. By investing in prompt versioning, prompt templates, caching, and deployment pipelines, enterprises can
 
-• Maximize model reliability and performance
+- Maximize model reliability and performance
 
-• Reduce cost and latency
+- Reduce cost and latency
 
-• Enable cross-team collaboration and reproducibility
+- Enable cross-team collaboration and reproducibility
 
-• Ensure auditability and compliance in AI systems The Table 5-19 provides brief detail on common prompt management techniques and tools used. For comprehensive detail, refer below.
+- Ensure auditability and compliance in AI systems The Table 5-19 provides brief detail on common prompt management techniques and tools used. For comprehensive detail, refer below.
 
-• **Prompt versioning** Prompt versioning is the foundational practice of managing iterations of prompts over time. In real-world enterprise deployments, prompts evolve based on new user needs, system integrations, business rules, or changes in underlying models. Maintaining traceability of these changes is essential for consistency, auditability, and knowledge transfer.
+- **Prompt versioning** Prompt versioning is the foundational practice of managing iterations of prompts over time. In real-world enterprise deployments, prompts evolve based on new user needs, system integrations, business rules, or changes in underlying models. Maintaining traceability of these changes is essential for consistency, auditability, and knowledge transfer.
 
-• Key practices:
+- Key practices:
 
-• Assign unique version identifiers to each prompt iteration (e.g.,
+- Assign unique version identifiers to each prompt iteration (e.g.,
 
 provenance\_prompt\_v1.3)
 
-• Use semantic versioning for tracking major, minor, and patch changes (e.g., v2.0.1)
+- Use semantic versioning for tracking major, minor, and patch changes (e.g., v2.0.1)
 
-• Document prompt rationale, intended usage, and output examples for each version
+- Document prompt rationale, intended usage, and output examples for each version
 
-• Maintain a prompt changelog that highlights updates and behavioral differences
+- Maintain a prompt changelog that highlights updates and behavioral differences
 
 Align each version to a model version (e.g., GPT-4-32k vs. GPT-4o) due to differences in performance characteristics Tools and storage:
 
-• Use version control systems (VCS) like Git, GitHub, and GitLab for tracking prompt scripts.
+- Use version control systems (VCS) like Git, GitHub, and GitLab for tracking prompt scripts.
 
-• Store prompts alongside source code as .md, .txt, or JSON files.
+- Store prompts alongside source code as .md, .txt, or JSON files.
 
-• Use enterprise collaboration tools like Confluence, Google Docs, or Notion for sharing prompt usage guides.
+- Use enterprise collaboration tools like Confluence, Google Docs, or Notion for sharing prompt usage guides.
 
-• Employ metadata tagging (e.g., domain = SQL; function = data provenance; version = 1.2).
+- Employ metadata tagging (e.g., domain = SQL; function = data provenance; version = 1.2).
 
-• **Example**: Each model-prompt pair (e.g., GPT-4o + prompt\_v1.4) should be stored, tested, and deployed as a unit. This ensures reproducibility when debugging provenance discrepancies across environments.
+- **Example**: Each model-prompt pair (e.g., GPT-4o + prompt\_v1.4) should be stored, tested, and deployed as a unit. This ensures reproducibility when debugging provenance discrepancies across environments.
 
-• **Prompt templates** Prompt templates bring reusability, modularity, and scalability to your prompt strategy. A template serves as a structured blueprint with variables or placeholders that can be dynamically filled based on context.
+- **Prompt templates** Prompt templates bring reusability, modularity, and scalability to your prompt strategy. A template serves as a structured blueprint with variables or placeholders that can be dynamically filled based on context.
 
-• Templates typically consist of
+- Templates typically consist of
 
-• A static shell (the instruction)
+- A static shell (the instruction)
 
-• Placeholders for inputs such as schema, SQL, report name, or
+- Placeholders for inputs such as schema, SQL, report name, or
 
 user roles
 
-• Optional formatting cues or system directives
+- Optional formatting cues or system directives
 
-• Example:
+- Example:
 
-• template = “”You are a data flow tracing assistant. Extract the complete data flow from the following table{table\_name}.
+- template = “”You are a data flow tracing assistant. Extract the complete data flow from the following table{table\_name}.
 
-• Returns the output in the format: {{source”: ..., “destination”: ..., “type”: “CTE/View/Join”}}
+- Returns the output in the format: {{source”: ..., “destination”: ..., “type”: “CTE/View/Join”}}
 
 **Constraints**: Only include physical tables; ignore temporary
 
 variables or runtime macros“”
 
-• Templatizing the prompts helps promote consistency across teams and use cases and enables easy integration with pipeline-based architectures (e.g., in Airflow or Azure Data Factory). This also helps facilitate dynamic prompt generation at runtime. The templates can be stored as plain text (.txt, .md) files anywhere. Good practice would be to maintain a template registry where each template is tagged by use case (flow\_extraction, root\_cause, code\_summary) and aligned with downstream evaluation criteria.
+- Templatizing the prompts helps promote consistency across teams and use cases and enables easy integration with pipeline-based architectures (e.g., in Airflow or Azure Data Factory). This also helps facilitate dynamic prompt generation at runtime. The templates can be stored as plain text (.txt, .md) files anywhere. Good practice would be to maintain a template registry where each template is tagged by use case (flow\_extraction, root\_cause, code\_summary) and aligned with downstream evaluation criteria.
 
-• **Prompt caching** Prompt caching improves system performance by avoiding redundant generation and execution of frequently used or costly prompts. Especially in our example where the same stored procedure is queried multiple times across objects, caching helps avoid repeated inference calls. • Mechanism: • Cache the prompt + response pair
+- **Prompt caching** Prompt caching improves system performance by avoiding redundant generation and execution of frequently used or costly prompts. Especially in our example where the same stored procedure is queried multiple times across objects, caching helps avoid repeated inference calls. • Mechanism: • Cache the prompt + response pair
 
-• Use hash functions to uniquely identify input prompts
+- Use hash functions to uniquely identify input prompts
 
-• Set TTL (Time to Live) for cache invalidation
+- Set TTL (Time to Live) for cache invalidation
 
-• In complex flows, cache intermediate inference results (e.g.,
+- In complex flows, cache intermediate inference results (e.g.,
 
 resolved CTE provenance)
 
 Tools which can help with caching are
 
-• **In-memory caches**: Redis, Memcached, and Hazelcast.
+- **In-memory caches**: Redis, Memcached, and Hazelcast.
 
-• **Backend integration**: Use Django/Flask caching frameworks.
+- **Backend integration**: Use Django/Flask caching frameworks.
 
-• **Reverse proxies**: NGINX, Varnish, or Azure Front Door can cache popular endpoints.
+- **Reverse proxies**: NGINX, Varnish, or Azure Front Door can cache popular endpoints.
 
-• **Cloud-native**: Azure Cache for Redis, AWS ElastiCache. Caching helps reduce latency and response times, which helps save API costs for high-throughput environments (reduces token consumption and model rate limit
+- **Cloud-native**: Azure Cache for Redis, AWS ElastiCache. Caching helps reduce latency and response times, which helps save API costs for high-throughput environments (reduces token consumption and model rate limit
 
 violations). But it is also important to validate that caching does not introduce stale results, especially in dynamic SQL environments. For IDFE-type use cases, caching of results is often unnecessary since most operations are one-time executions. In case caching is implemented, then it must be invalidated upon every schema change, DDL updates, or stored procedure modifications.
 
-• **Prompt deployment and governance**
+- **Prompt deployment and governance**
 
 Prompt management extends beyond just storing and versioning— it requires controlled deployment, testing, monitoring, and governance.
 
 ### • Deployment pipelines:
 
-• Use CI/CD pipelines to promote prompt templates from development → staging → production.
+- Use CI/CD pipelines to promote prompt templates from development → staging → production.
 
-• Automate prompt validation tests using synthetic or real SQL examples.
+- Automate prompt validation tests using synthetic or real SQL examples.
 
-• Pair prompts with unit tests and golden datasets.
+- Pair prompts with unit tests and golden datasets.
 
-• Logging prompts usage (prompt text, model, version, tokens used, latency) helps with monitoring.
+- Logging prompts usage (prompt text, model, version, tokens used, latency) helps with monitoring.
 
 Track metrics like
 
-• Average output accuracy (e.g., provenance coverage %).
+- Average output accuracy (e.g., provenance coverage %).
 
-• Average token consumption per prompt.
+- Average token consumption per prompt.
 
-• Prompt-induced errors (e.g., timeouts, hallucinations).
+- Prompt-induced errors (e.g., timeouts, hallucinations).
 
-• To ensure proper governance, allow only role-based access (RBAC) to prompt libraries.
+- To ensure proper governance, allow only role-based access (RBAC) to prompt libraries.
 
-• Ensure the prompts are ethical, e.g., prompt doesn’t inject personal data.
+- Ensure the prompts are ethical, e.g., prompt doesn’t inject personal data.
 
-• Always get peer reviews done for prompt approval (automated or manual fashion).
+- Always get peer reviews done for prompt approval (automated or manual fashion).
 
 Table 5-19. Common prompt management techniques along with example tools Prompt management techniques Tools examples
 
@@ -5129,13 +5129,13 @@ Prompt compression is the practice of rewriting long, detailed prompts into shor
 
 LLMs like those from OpenAI charge based on token usage and longer prompts also introduce higher latency. Compressing prompts allows users to
 
-• Eliminate verbosity and repetition
+- Eliminate verbosity and repetition
 
-• Abstract or predefine recurring logic
+- Abstract or predefine recurring logic
 
-• Use prior memory or context anchoring techniques
+- Use prior memory or context anchoring techniques
 
-• Optimize for downstream orchestration and reuse
+- Optimize for downstream orchestration and reuse
 
 ### Original Prompt (Token-Heavy)
 
@@ -5149,13 +5149,13 @@ LLMs like those from OpenAI charge based on token usage and longer prompts also 
 
 Compressing the prompt helps with
 
-• **Reduced cost**: Lower token usage per prompt = lower cost
+- **Reduced cost**: Lower token usage per prompt = lower cost
 
-• **Lower latency**: Shorter prompts process faster
+- **Lower latency**: Shorter prompts process faster
 
-• **Maximize context window**: Leaves room for more dynamic inputs or memory references
+- **Maximize context window**: Leaves room for more dynamic inputs or memory references
 
-• **Scale-friendly**: Critical for systems with high-frequency or multiagent prompt calls
+- **Scale-friendly**: Critical for systems with high-frequency or multiagent prompt calls
 
 As prompt design matures, prompt compression is becoming a key optimization step—helping developers build faster, cheaper, and smarter GenAI-powered systems.
 
@@ -5173,13 +5173,13 @@ reducing the risk of credential mismanagement or unintended access. By enforcing
 
 The solution integrates Azure Key Vault to securely store and manage confidential credentials, keys, and access tokens. This includes
 
-• Azure OpenAI API keys/credentials
+- Azure OpenAI API keys/credentials
 
-• Azure Search Service keys/credentials
+- Azure Search Service keys/credentials
 
-• Azure Language Service keys/credentials
+- Azure Language Service keys/credentials
 
-• User-defined data encryption keys (DEKs) Access to Key Vault secrets is brokered via managed identities (service principal account), ensuring that secrets are never exposed in code or deployment pipelines. Automatic secret rotation policies are enforced, and access logs are routed to Azure Monitor for ongoing audits. All this helps improve system integrity, enforce compliance policies, and reduce the attack surface for credential leakage.
+- User-defined data encryption keys (DEKs) Access to Key Vault secrets is brokered via managed identities (service principal account), ensuring that secrets are never exposed in code or deployment pipelines. Automatic secret rotation policies are enforced, and access logs are routed to Azure Monitor for ongoing audits. All this helps improve system integrity, enforce compliance policies, and reduce the attack surface for credential leakage.
 
 ### 3. Identity and access management with Azure Entra ID
 
@@ -5187,9 +5187,9 @@ Azure Entra ID (formerly Azure Active Directory) serves as the identity fabric a
 
 Security controls include
 
-• Multifactor authentication (MFA) for user access to the endpoint
+- Multifactor authentication (MFA) for user access to the endpoint
 
-• Use of managed identities for AKS and other Azure services, eliminating the need for static credentials
+- Use of managed identities for AKS and other Azure services, eliminating the need for static credentials
 
 By centralizing identity management, the solution aligns with enterprise IAM policies and facilitates secure collaboration without compromising control.
 
@@ -5197,11 +5197,11 @@ By centralizing identity management, the solution aligns with enterprise IAM pol
 
 To protect sensitive metadata and output artifacts, our solution employs end-to-end encryption across all stages of data handling.
 
-• **Data at rest**: All data stored in Azure Blob is encrypted using an encryption key generated via Fernet library.
+- **Data at rest**: All data stored in Azure Blob is encrypted using an encryption key generated via Fernet library.
 
-• **Data in transit**: All data transfers across services (e.g., between storage and model inference, or between vector store and frontend) are conducted over TLS 1.2+, ensuring confidentiality and integrity.
+- **Data in transit**: All data transfers across services (e.g., between storage and model inference, or between vector store and frontend) are conducted over TLS 1.2+, ensuring confidentiality and integrity.
 
-• **Data masking**: Personally identifiable information (PII), specific logics, or sensitive business identifiers within SQL scripts are masked before ingestion or logging, following data minimization principles.
+- **Data masking**: Personally identifiable information (PII), specific logics, or sensitive business identifiers within SQL scripts are masked before ingestion or logging, following data minimization principles.
 
 The encryption and masking strategy ensure compliance with regulatory frameworks such as GDPR, HIPAA, and ISO 27001, while minimizing operational risk.
 
@@ -5209,15 +5209,15 @@ The encryption and masking strategy ensure compliance with regulatory frameworks
 
 The foundation model—GPT-4o via Azure OpenAI—is accessed from within a containerized orchestration layer deployed on Azure Kubernetes Service (AKS). This architecture allows for both isolation and scalability in a secure compute environment with the following security best practices:
 
-• Container hardening via signed images from Azure Container Registry.
+- Container hardening via signed images from Azure Container Registry.
 
-• Pod security policies to enforce least privilege.
+- Pod security policies to enforce least privilege.
 
-• Use of read-only root filesystems and nonroot containers.
+- Use of read-only root filesystems and nonroot containers.
 
-• Optionally, deployment on confidential compute VMs for sensitive workloads.
+- Optionally, deployment on confidential compute VMs for sensitive workloads.
 
-• Additionally, solution nodes run in dedicated AKS node pools, ensuring logical isolation from other enterprise workloads.
+- Additionally, solution nodes run in dedicated AKS node pools, ensuring logical isolation from other enterprise workloads.
 
 Dockerized deployments provide reproducibility and sandboxing, reducing the risk of model interference or multitenancy vulnerabilities.
 
@@ -5225,13 +5225,13 @@ Dockerized deployments provide reproducibility and sandboxing, reducing the risk
 
 To prevent data exfiltration or unauthorized access, the system is deployed within a secure, private network topology with following implementations:
 
-• Private endpoints are used for all Azure resources, such as Blob Storage, OpenAI endpoints, Key Vault, and Cosmos DB, ensuring traffic does not traverse public internet.
+- Private endpoints are used for all Azure resources, such as Blob Storage, OpenAI endpoints, Key Vault, and Cosmos DB, ensuring traffic does not traverse public internet.
 
-• **Virtual network (VNet) integration**: All services, including AKS pods, are deployed inside a common virtual network to enforce east-west traffic isolation.
+- **Virtual network (VNet) integration**: All services, including AKS pods, are deployed inside a common virtual network to enforce east-west traffic isolation.
 
-• Network security groups (NSGs) and application gateway + web application firewall (WAF) further restrict ingress and egress traffic.
+- Network security groups (NSGs) and application gateway + web application firewall (WAF) further restrict ingress and egress traffic.
 
-• Inference APIs exposed by the model are accessible only through internal DNS records, secured via IP whitelisting and API tokens.
+- Inference APIs exposed by the model are accessible only through internal DNS records, secured via IP whitelisting and API tokens.
 
 These network controls embody zero-trust principles by minimizing surface exposure and enforcing policy-driven serviceto-service interaction.
 
@@ -5241,23 +5241,23 @@ These network controls embody zero-trust principles by minimizing surface exposu
 
 Azure Monitor, Log Analytics, and Microsoft Defender for Cloud. Logging is enabled for
 
-• Access to storage, Key Vault, and model endpoints.
+- Access to storage, Key Vault, and model endpoints.
 
-• Inference API usage (including prompt logs with masking).
+- Inference API usage (including prompt logs with masking).
 
-• User access and identity flows via Entra ID.
+- User access and identity flows via Entra ID.
 
-• Kubernetes cluster events and pod health telemetry.
+- Kubernetes cluster events and pod health telemetry.
 
-• In addition, the system generates custom audit trails, recording
+- In addition, the system generates custom audit trails, recording
 
 The path derived from SQL analysis.
 
-• When was the solution executed.
+- When was the solution executed.
 
-• The model prompts that led to decisions.
+- The model prompts that led to decisions.
 
-• Reconciliation results hold basic checks such as code snippets
+- Reconciliation results hold basic checks such as code snippets
 
 ### where the output was generated.
 
@@ -5267,15 +5267,15 @@ These telemetries are critical for governance and explainability from point of v
 
 To evaluate the reliability of the AI-generated output, we started with a well-curated baseline dataset consisting of manually verified data flow records. These objects were carefully selected from across multiple databases and schemas ensuring that the evaluation represented the diversity and complexity of the enterprise data landscape. Also, each object (i.e., tables) was categorized into three tiers of complexity:
 
-• Low-complexity objects
+- Low-complexity objects
 
 ### Simple one-to-one mappings or direct aggregations—e.g., summary views based on a single source table
 
-• Medium-complexity objects
+- Medium-complexity objects
 
 ### Multitable joins, CTEs (common table expressions), and nested logic with identifiable transformations
 
-• High-complexity objects
+- High-complexity objects
 
 ## Deeply nested stored procedures, multiple-layered CTEs, interdatabase joins, dynamic SQL, and business rule heavy logic that
 
@@ -5285,9 +5285,9 @@ This tiering helped establish realistic expectations and performance thresholds 
 
 **Accuracy**: The proportion of correct flow elements (source tables, fields, or logic blocks) identified by the model
 
-• **Precision**: The proportion of model-identified elements that are relevant
+- **Precision**: The proportion of model-identified elements that are relevant
 
-• **Recall**: The proportion of actual elements that the model successfully identified
+- **Recall**: The proportion of actual elements that the model successfully identified
 
 Each generated output was cross-checked against the ground truth by domain experts. For structured comparison, we used reconciliation scripts that provided codelevel evidence for every path, mapping the AI-generated results back to specific lines in SQL scripts. Some of our findings were
 
@@ -5299,9 +5299,9 @@ The system consistently achieved 90–95% accuracy for low- and medium-complexit
 
 For high-complexity objects, performance dipped modestly to 80–85% accuracy, with noticeable gaps in
 
-• Tracing deep chains with nonstandard naming
+- Tracing deep chains with nonstandard naming
 
-• Identifying flow in dynamic SQL generation patterns While these gaps are not uncommon in static or rule-based data flow tools, it’s important to acknowledge that generative AI doesn’t entirely “understand” domain semantics—it uses contextual reasoning and pattern recognition, which can falter with obfuscated or deeply layered logic.
+- Identifying flow in dynamic SQL generation patterns While these gaps are not uncommon in static or rule-based data flow tools, it’s important to acknowledge that generative AI doesn’t entirely “understand” domain semantics—it uses contextual reasoning and pattern recognition, which can falter with obfuscated or deeply layered logic.
 
 **Realistic expectation**: Generative AI accelerates data flow analysis but does not eliminate the need for user validation—particularly for complex and critical data objects.
 
@@ -5309,11 +5309,11 @@ For high-complexity objects, performance dipped modestly to 80–85% accuracy, w
 
 Understanding the probabilistic nature of large language models, we implemented a human-in-the-loop validation framework. Instead of requiring teams to manually revalidate every result, the solution empowered them to
 
-• Randomly sample a subset of objects for validation
+- Randomly sample a subset of objects for validation
 
-• Use reconciliation scripts to trace AI-generated output to the actual code snippets in SQL procedures or views
+- Use reconciliation scripts to trace AI-generated output to the actual code snippets in SQL procedures or views
 
-• Flag discrepancies using feedback loop for prompt tuning and model refinement
+- Flag discrepancies using feedback loop for prompt tuning and model refinement
 
 This approach significantly reduced user effort. Instead of spending hours manually tracing paths, users now focus their time on reviewing edge cases, thereby accelerating delivery cycles for audits, report migrations, and impact analyses.
 
@@ -5329,39 +5329,39 @@ AKS provides a managed Kubernetes environment that is deeply integrated into the
 
 Integration with Azure ecosystem
 
-• Easy integration with Azure OpenAI, Azure Blob Storage, Key Vault, Azure Monitor, and Entra ID.
+- Easy integration with Azure OpenAI, Azure Blob Storage, Key Vault, Azure Monitor, and Entra ID.
 
-• Supports identity federation and role-based access control (RBAC) directly within Azure AD.
+- Supports identity federation and role-based access control (RBAC) directly within Azure AD.
 
 ### • Operational excellence
 
-• Offers rolling updates, self-healing, and high availability
+- Offers rolling updates, self-healing, and high availability
 
-• Enables zero-downtime deployments through deployment strategies like Blue-Green and Canary
+- Enables zero-downtime deployments through deployment strategies like Blue-Green and Canary
 
 For continuous delivery, proper implementation of following key components was done:
 
-• CI/CD pipelines.
+- CI/CD pipelines.
 
-• Builds and test docker images.
+- Builds and test docker images.
 
-• Deploy to lower to upper environment.
+- Deploy to lower to upper environment.
 
-• Logging and auditing.
+- Logging and auditing.
 
-• Logs are collected using Azure Log Analytics.
+- Logs are collected using Azure Log Analytics.
 
-• Access logs (via API Gateway) and system logs are audited for compliance and traceability.
+- Access logs (via API Gateway) and system logs are audited for compliance and traceability.
 
 Deploying a generative AI–based solution for data flow requires more than simply invoking a large model. It demands thoughtful containerization, resource orchestration, networking isolation, prompt management, and robust scaling—all of which are naturally handled through a Kubernetes-native approach via AKS.
 
 This setup has allowed our solution to
 
-• Efficiently handle batch and interactive evaluations
+- Efficiently handle batch and interactive evaluations
 
-• Maintain high security and compliance posture
+- Maintain high security and compliance posture
 
-• Adapt and evolve through iterative feedback
+- Adapt and evolve through iterative feedback
 
 ### Conclusion
 
@@ -5387,21 +5387,21 @@ Evaluation ensures that the model’s outputs align with business expectations a
 
 By the end of this chapter, you will
 
-• Understand the core design principles for evaluating generative AI solutions.
+- Understand the core design principles for evaluating generative AI solutions.
 
-• Learn about the four foundational pillars that underpin any effective
+- Learn about the four foundational pillars that underpin any effective
 
 ### GenAI evaluation process, regardless of use case or modality.
 
-• Follow a step-by-step guide for conducting GenAI evaluations—from initial planning through to analysis and reporting.
+- Follow a step-by-step guide for conducting GenAI evaluations—from initial planning through to analysis and reporting.
 
-• Explore the key evaluation metrics for major GenAI modalities
+- Explore the key evaluation metrics for major GenAI modalities
 
 ### (text, image, and code), including traditional metrics such as precision, recall, and GenAI specific metrics such as faithfulness and hallucination rate.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
-• Distinguish between functional and nonfunctional evaluation
+- Distinguish between functional and nonfunctional evaluation
 
 ### parameters such as accuracy vs. latency.
 
@@ -5409,17 +5409,17 @@ By the end of this chapter, you will
 
 ### development.
 
-• Gain practical understanding on LLMOps.
+- Gain practical understanding on LLMOps.
 
-• Look at various deployment strategies, their benefits, and their
+- Look at various deployment strategies, their benefits, and their
 
 ### challenges.
 
-• Understand various deployment topologies such as single-node,
+- Understand various deployment topologies such as single-node,
 
 ### multinode, microservice, serverless, distributed, and cloudedge hybrid.
 
-• Have hands on deployment of GenAI solution as docker image onto Azure Kubernetes service.
+- Have hands on deployment of GenAI solution as docker image onto Azure Kubernetes service.
 
 ### Part 1: Evaluation
 
@@ -5433,7 +5433,7 @@ frameworks has become essential. These frameworks must not only assess model per
 
 ## • Performance: How well the generative AI system produces high- quality, diverse, and relevant outputs according to its design goals • Robustness: The generative AI system’s ability to maintain its performance and produce consistent, expected outputs even when faced with variations or unexpected inputs, or adversarial attacks • Fairness: The generative AI system’s characteristic of generating outputs that do not perpetuate or amplify harmful biases, discrimination, or stereotypes across different demographic groups
 
-• **Reliability**: The generative AI system’s consistent and dependable operation over time, producing expected outcomes under specified conditions without frequent failures or unpredictable behavior Conventional evaluation techniques—typically based on comparisons with humanauthored references—are often inadequate when it comes to assessing the nuanced capabilities and inherent risks of advanced generative AI systems. As these models grow in complexity and influence, traditional benchmarks may fail to capture critical aspects such as contextual relevance, factual accuracy, ethical alignment, and unintended outputs. Consequently, there is a growing need for more advanced and comprehensive evaluation frameworks that can reliably measure both performance and risk, ensuring the responsible and effective use of generative AI in real-world applications.
+- **Reliability**: The generative AI system’s consistent and dependable operation over time, producing expected outcomes under specified conditions without frequent failures or unpredictable behavior Conventional evaluation techniques—typically based on comparisons with humanauthored references—are often inadequate when it comes to assessing the nuanced capabilities and inherent risks of advanced generative AI systems. As these models grow in complexity and influence, traditional benchmarks may fail to capture critical aspects such as contextual relevance, factual accuracy, ethical alignment, and unintended outputs. Consequently, there is a growing need for more advanced and comprehensive evaluation frameworks that can reliably measure both performance and risk, ensuring the responsible and effective use of generative AI in real-world applications.
 
 One of the defining characteristics of many generative AI models is their nondeterministic behavior—meaning the same input can produce different outputs across multiple runs. This inherent variability presents unique challenges for evaluation, as it moves beyond the traditional notion of a single “correct” answer. Instead, it calls for an approach that considers a spectrum of acceptable responses, considering both the diversity and relevance of generated content. As a result, evaluating GenAI systems requires a combination of statistical analysis, qualitative judgment, and traditional quantitative metrics to gain a more holistic understanding of model performance.
 
@@ -5447,85 +5447,85 @@ The evaluation of generative AI (GenAI) solutions can be guided by foundational 
 
 **Some of the foundational design principles from traditional AI evaluation:**
 
-• **Problem and objective clarity**: Establish clearly defined goals aligned with business needs and user expectations.
+- **Problem and objective clarity**: Establish clearly defined goals aligned with business needs and user expectations.
 
-• **Performance and value assessment**: Evaluate GenAI systems in terms of their effectiveness, efficiency, and return on investment (ROI).
+- **Performance and value assessment**: Evaluate GenAI systems in terms of their effectiveness, efficiency, and return on investment (ROI).
 
-• **Stakeholder engagement**: Involve diverse stakeholders early and throughout the development life cycle to surface potential risks, benefits, and operational constraints.
+- **Stakeholder engagement**: Involve diverse stakeholders early and throughout the development life cycle to surface potential risks, benefits, and operational constraints.
 
-• **Continuous monitoring and iteration**: Track key performance indicators predeployment, during implementation, and postlaunch to enable continuous learning and system refinement.
+- **Continuous monitoring and iteration**: Track key performance indicators predeployment, during implementation, and postlaunch to enable continuous learning and system refinement.
 
 ### Some of the tailored design principles for evaluating GenAI:
 
-• Responsible and ethical design:
+- Responsible and ethical design:
 
-• Prioritize solutions that address real user problems while proactively mitigating potential harms.
+- Prioritize solutions that address real user problems while proactively mitigating potential harms.
 
-• Conduct rigorous testing to uncover and address embedded biases or the risk of generating toxic content.
+- Conduct rigorous testing to uncover and address embedded biases or the risk of generating toxic content.
 
-• **Important KPIs**: statistical parity, equal opportunity, and toxicity score
+- **Important KPIs**: statistical parity, equal opportunity, and toxicity score
 
 **Focused roles**: AI ethics officers, compliance teams, and
 
 product owners
 
-• User-centric experience and mental model alignment:
+- User-centric experience and mental model alignment:
 
-• Help users understand how GenAI systems function and how to interact with them effectively.
+- Help users understand how GenAI systems function and how to interact with them effectively.
 
-• Provide clear instructions and contextual cues to navigate the inherent variability in generated outputs.
+- Provide clear instructions and contextual cues to navigate the inherent variability in generated outputs.
 
-• **Important KPIs**: user satisfaction score, lead time of interaction, and task success rate
+- **Important KPIs**: user satisfaction score, lead time of interaction, and task success rate
 
-• **Focused roles**: end users, UX designers, and content strategists
+- **Focused roles**: end users, UX designers, and content strategists
 
-• Calibrated trust and reliance:
+- Calibrated trust and reliance:
 
-• Deliver transparent explanations and justifications for AI-generated outputs.
+- Deliver transparent explanations and justifications for AI-generated outputs.
 
-• Introduce deliberate friction where necessary to prevent blind reliance, especially in high-stakes use cases.
+- Introduce deliberate friction where necessary to prevent blind reliance, especially in high-stakes use cases.
 
-• **Important KPIs**: user ratings and decision-making accuracy
+- **Important KPIs**: user ratings and decision-making accuracy
 
-• **Focused roles**: business analysts, decision-makers, and risk teams
+- **Focused roles**: business analysts, decision-makers, and risk teams
 
-• Management of generative variability:
+- Management of generative variability:
 
-• Enable multioutput generation, comparison, and user-led curation or annotation.
+- Enable multioutput generation, comparison, and user-led curation or annotation.
 
-• Incorporate techniques such as prompt engineering, temperature control, adjustable parameters, and ensemble methods to guide output diversity.
+- Incorporate techniques such as prompt engineering, temperature control, adjustable parameters, and ensemble methods to guide output diversity.
 
-• **Important KPIs**: trust calibration index and semantic diversity metrics
+- **Important KPIs**: trust calibration index and semantic diversity metrics
 
-• **Focused roles**: content creators, data scientists, and editors
+- **Focused roles**: content creators, data scientists, and editors
 
-• Handling uncertainty and facilitating corrections: • Make uncertainty visible and interpretable.
+- Handling uncertainty and facilitating corrections: • Make uncertainty visible and interpretable.
 
 Integrate evaluation metrics that flag potential anomalies or weaknesses in output quality.
 
-• Support co-creation workflows and sandbox environments to promote iterative refinement.
+- Support co-creation workflows and sandbox environments to promote iterative refinement.
 
-• **Important KPIs**: anomaly detection rate and correction success rate
+- **Important KPIs**: anomaly detection rate and correction success rate
 
-• **Focused roles**: engineers, analysts, and QA teams
+- **Focused roles**: engineers, analysts, and QA teams
 
-• Human oversight and governance:
+- Human oversight and governance:
 
-• Implement layered control mechanisms, ranging from general oversight to technology-specific and domain-specific governance protocols.
+- Implement layered control mechanisms, ranging from general oversight to technology-specific and domain-specific governance protocols.
 
-• **Important KPIs**: policy compliance rate and oversight intervention rate
+- **Important KPIs**: policy compliance rate and oversight intervention rate
 
-• **Focused roles**: program managers, governance boards, and
+- **Focused roles**: program managers, governance boards, and
 
 ### legal counsel
 
-• Mitigation of harm and misuse:
+- Mitigation of harm and misuse:
 
-• Actively design to prevent misuse, unintended consequences, and broader negative impacts, including those on the workforce and organizational culture.
+- Actively design to prevent misuse, unintended consequences, and broader negative impacts, including those on the workforce and organizational culture.
 
-• **Important KPIs**: misuse detection rate and ethical incident rate
+- **Important KPIs**: misuse detection rate and ethical incident rate
 
-• **Focused roles**: security officers, leadership, and policy-makers By integrating these principles, we can create a robust, ethical, and user-aligned framework for evaluating generative AI solutions—ensuring that innovation is pursued with responsibility, transparency, and long-term value in mind.
+- **Focused roles**: security officers, leadership, and policy-makers By integrating these principles, we can create a robust, ethical, and user-aligned framework for evaluating generative AI solutions—ensuring that innovation is pursued with responsibility, transparency, and long-term value in mind.
 
 ### A Detailed Framework for Generative AI Evaluation
 
@@ -5535,47 +5535,47 @@ A robust framework for evaluating generative AI (GenAI) solutions encompasses a 
 
 ### Definition of evaluation goals and scope:
 
-• Align the evaluation process with specific business objectives, use cases, and strategic outcomes.
+- Align the evaluation process with specific business objectives, use cases, and strategic outcomes.
 
-• Clearly articulate the purpose of the GenAI system, the tasks it is designed to perform, and the desired outputs.
+- Clearly articulate the purpose of the GenAI system, the tasks it is designed to perform, and the desired outputs.
 
-• Selection of relevant evaluation metrics:
+- Selection of relevant evaluation metrics:
 
-• Choose metrics tailored to the GenAI modality (e.g., LLMs, RAG systems, vision-language models).
+- Choose metrics tailored to the GenAI modality (e.g., LLMs, RAG systems, vision-language models).
 
-• **For LLMs**: Assess hallucination rates, relevance, coherence, and toxicity.
+- **For LLMs**: Assess hallucination rates, relevance, coherence, and toxicity.
 
-• **For RAG systems**: Evaluate retrieval precision, latency, and contextual relevance.
+- **For RAG systems**: Evaluate retrieval precision, latency, and contextual relevance.
 
-• **For vision-language models**: Focus on cross-modal understanding and multimodal accuracy.
+- **For vision-language models**: Focus on cross-modal understanding and multimodal accuracy.
 
-• Preparation of evaluation datasets:
+- Preparation of evaluation datasets:
 
-• Curate datasets reflective of real-world use cases, inclusive of diverse samples and edge cases.
+- Curate datasets reflective of real-world use cases, inclusive of diverse samples and edge cases.
 
-• For GenAI models, this may include test inputs (e.g., questions), expected outputs (e.g., answers), and contextual knowledge base references.
+- For GenAI models, this may include test inputs (e.g., questions), expected outputs (e.g., answers), and contextual knowledge base references.
 
-• Establishment of evaluation protocols:
+- Establishment of evaluation protocols:
 
-• Define procedures for conducting evaluations using both automated systems and human review.
+- Define procedures for conducting evaluations using both automated systems and human review.
 
-• Develop ideal response sets to enable comparative assessments and identify deviations in model behavior.
+- Develop ideal response sets to enable comparative assessments and identify deviations in model behavior.
 
 ![](images/page_259_image_2.jpg)
 
 Figure 6-1. Core components of GenAI evaluation framework
 
-• Analysis and interpretation of results:
+- Analysis and interpretation of results:
 
-• Conduct qualitative and quantitative reviews to uncover performance gaps and opportunities for improvement.
+- Conduct qualitative and quantitative reviews to uncover performance gaps and opportunities for improvement.
 
-• Categorize performance by task, domain, or user type to isolate underperforming areas.
+- Categorize performance by task, domain, or user type to isolate underperforming areas.
 
-• Documentation and stakeholder reporting:
+- Documentation and stakeholder reporting:
 
-• Communicate evaluation findings in a structured and transparent manner, ensuring accessibility and actionability to technical and business stakeholders.
+- Communicate evaluation findings in a structured and transparent manner, ensuring accessibility and actionability to technical and business stakeholders.
 
-• Iterate and improve:
+- Iterate and improve:
 
 ## Use the evaluation results to identify areas of enhancement in the GenAI solution. This involves refining the model, prompts, training data, or system components and then repeating the evaluation process to assess the impact of the changes, ensuring continuous improvement. Multiple rounds of evaluation are conducted to identify and implement adjustments that enhance model accuracy while minimizing variability in outputs.
 
@@ -5617,29 +5617,29 @@ The evaluation of text generation systems has significantly evolved, shifting fr
 
 ### Traditional reference-based metrics:
 
-• BLEU (Bilingual Evaluation Understudy): Measures n-gram overlap between generated and reference texts, primarily focusing on precision. It is widely used to evaluate fluency in tasks such as machine translation.
+- BLEU (Bilingual Evaluation Understudy): Measures n-gram overlap between generated and reference texts, primarily focusing on precision. It is widely used to evaluate fluency in tasks such as machine translation.
 
-• ROUGE (Recall-Oriented Understudy for Gisting Evaluation): A suite of metrics including ROUGE-N (n-gram overlap), ROUGE-L (longest common subsequence), and ROUGE-S (skip-bigram co-occurrence), designed to assess recall. ROUGE is especially useful for tasks like summarization, where capturing content coverage is critical.
+- ROUGE (Recall-Oriented Understudy for Gisting Evaluation): A suite of metrics including ROUGE-N (n-gram overlap), ROUGE-L (longest common subsequence), and ROUGE-S (skip-bigram co-occurrence), designed to assess recall. ROUGE is especially useful for tasks like summarization, where capturing content coverage is critical.
 
-• METEOR (Metric for Evaluation of Translation with Explicit Ordering): Addresses several limitations of BLEU by incorporating stemming, synonym matching, and word order. It computes a harmonic mean of unigram precision and recall, with greater emphasis on recall.
+- METEOR (Metric for Evaluation of Translation with Explicit Ordering): Addresses several limitations of BLEU by incorporating stemming, synonym matching, and word order. It computes a harmonic mean of unigram precision and recall, with greater emphasis on recall.
 
 These metrics are often inadequate for evaluating semantic similarity or creative variability in outputs. In scenarios such as dialogue systems or story generation, where multiple valid responses may exist, these tools tend to penalize correct but differently worded responses. Furthermore, generating high-quality reference texts for every possible scenario can be resource-intensive and impractical, particularly for expansive or dynamic domains.
 
 To address some semantic blind spots of **reference-based metrics**, embeddingbased approaches have gained traction. These methods evaluate the similarity between generated and reference outputs in a high-dimensional semantic space, capturing meaning beyond surface-level text.
 
-• BERTScore: Leverages contextual embeddings from pretrained models like BERT to compare each token in the generated text to those in the reference. It computes precision, recall, and F1 scores based on cosine similarity of token embeddings, offering a more nuanced measure of semantic similarity.
+- BERTScore: Leverages contextual embeddings from pretrained models like BERT to compare each token in the generated text to those in the reference. It computes precision, recall, and F1 scores based on cosine similarity of token embeddings, offering a more nuanced measure of semantic similarity.
 
 MoverScore:
 
 Uses word embeddings and the Earth Mover’s Distance to evaluate the minimal cost required to transform the distribution of the generated text into that of the reference text. It is particularly effective for summarization and document-level evaluation.
 
-• BLEURT (Bilingual Evaluation Understudy with Representations from Transformers): A learned evaluation metric fine-tuned on human ratings, BLEURT incorporates both contextual embeddings and pretraining signals to approximate human judgment more accurately. Researchers have developed various **reference-free approaches** that evaluate the quality of generated text without relying on human-authored references.
+- BLEURT (Bilingual Evaluation Understudy with Representations from Transformers): A learned evaluation metric fine-tuned on human ratings, BLEURT incorporates both contextual embeddings and pretraining signals to approximate human judgment more accurately. Researchers have developed various **reference-free approaches** that evaluate the quality of generated text without relying on human-authored references.
 
 **TIGERScore**<strong><sup>1</sup></strong>: This metric uses instruction guidance to provide • explainable evaluation by identifying mistakes and suggesting revisions, assigning penalty scores for errors. It has shown strong performance across various text generation tasks. For example, in evaluating responses from a customer service chatbot, TIGERScore could identify issues like incorrect information or unhelpful language, providing a more nuanced assessment than simple keyword matching.
 
-• **PERSE**<strong><sup>2</sup></strong> **(personalized interpretable evaluation framework)**: This LLM-based model evaluates the alignment of generated text with specific human preferences inferred from a user’s profile. PERSE can assess the interestingness and surprise of a generated story based on a reader’s past preferences, offering a personalized evaluation beyond general quality metrics.
+- **PERSE**<strong><sup>2</sup></strong> **(personalized interpretable evaluation framework)**: This LLM-based model evaluates the alignment of generated text with specific human preferences inferred from a user’s profile. PERSE can assess the interestingness and surprise of a generated story based on a reader’s past preferences, offering a personalized evaluation beyond general quality metrics.
 
-• **Pomme**<strong><sup>3</sup></strong>: Specifically designed for plain language summaries (PLS), pomme evaluates simplicity by comparing the perplexity assigned by language models representing complex and plain language. This metric could be used to assess the effectiveness of a tool that simplifies legal documents for the public, ensuring the output is both informative and easy to understand.
+- **Pomme**<strong><sup>3</sup></strong>: Specifically designed for plain language summaries (PLS), pomme evaluates simplicity by comparing the perplexity assigned by language models representing complex and plain language. This metric could be used to assess the effectiveness of a tool that simplifies legal documents for the public, ensuring the output is both informative and easy to understand.
 
 **DiscoScore**<strong><sup>4</sup></strong>: This metric evaluates the discourse quality of generated text, focusing on coherence and logical flow. It can be particularly useful for assessing the quality of long-form content like articles or essays.
 
@@ -5653,19 +5653,19 @@ The evaluation of code generation models centers on measuring both the functiona
 
 **Traditional match-based metrics:**
 
-• Exact Matching evaluates whether the generated code precisely replicates a predefined reference solution.
+- Exact Matching evaluates whether the generated code precisely replicates a predefined reference solution.
 
-• BLEU for code, adapted from natural language processing, calculates n-gram overlap between generated and reference code, providing a surface-level similarity measure.
+- BLEU for code, adapted from natural language processing, calculates n-gram overlap between generated and reference code, providing a surface-level similarity measure.
 
-• CodeBLEU enhances BLEU by integrating syntactic and semantic features derived from the Abstract Syntax Tree (AST), allowing for a more structured and meaning-aware comparison of code.
+- CodeBLEU enhances BLEU by integrating syntactic and semantic features derived from the Abstract Syntax Tree (AST), allowing for a more structured and meaning-aware comparison of code.
 
 To overcome the limitations of purely lexical comparisons, functionality-based metrics assess whether the generated code performs the intended task correctly.
 
 **Functionality-Based Metrics:**
 
-• pass@k<sup>7</sup> generates multiple code samples and verifies if any of the top-k candidates pass a suite of unit tests. This approach reflects a practical evaluation of utility and correctness, particularly in algorithmic code generation.
+- pass@k<sup>7</sup> generates multiple code samples and verifies if any of the top-k candidates pass a suite of unit tests. This approach reflects a practical evaluation of utility and correctness, particularly in algorithmic code generation.
 
-• RepoExec evaluates code generation at the repository level, considering functional correctness and the effective use of provided dependencies. A key component, the Dependency Invocation Rate (DIR), measures how well the generated code leverages available libraries—critical in real-world software development.
+- RepoExec evaluates code generation at the repository level, considering functional correctness and the effective use of provided dependencies. A key component, the Dependency Invocation Rate (DIR), measures how well the generated code leverages available libraries—critical in real-world software development.
 
 ### Critical Diff Check (CDC@1)<sup>8</sup>, used in conjunction with the
 
@@ -5673,7 +5673,7 @@ To overcome the limitations of purely lexical comparisons, functionality-based m
 
 essential for maintaining software over time.
 
-• Uncertainty measures, introduced through frameworks like UnCert-CoT<sup>9</sup>, quantify model confidence using entropy and probability differentials, offering a pathway to more reliable and verifiable code generation.
+- Uncertainty measures, introduced through frameworks like UnCert-CoT<sup>9</sup>, quantify model confidence using entropy and probability differentials, offering a pathway to more reliable and verifiable code generation.
 
 ### Image Generation
 
@@ -5681,7 +5681,7 @@ Evaluating the quality of synthesized images requires a dual focus on compositio
 
 **Content-based metrics** assess the semantic coherence between the generated image and the input prompt.
 
-• Text-Image Content Matching utilizes models such as Visual Question Answering (VQA), object detection, or semantic segmentation to verify whether key elements described in the prompt are accurately represented in the image. For instance, if the prompt is “a red car parked on a street,” the system evaluates the presence and spatial arrangement of the red car and the street in the image.
+- Text-Image Content Matching utilizes models such as Visual Question Answering (VQA), object detection, or semantic segmentation to verify whether key elements described in the prompt are accurately represented in the image. For instance, if the prompt is “a red car parked on a street,” the system evaluates the presence and spatial arrangement of the red car and the street in the image.
 
 •
 
@@ -5691,17 +5691,17 @@ SemVarEffect<sup>6</sup> introduces a novel approach that measures the causal re
 
 **Feature distance metrics** evaluate the realism and diversity of generated images by comparing their statistical features with those of real-world images.
 
-• Inception Score (IS)<sup>10</sup> quantifies image quality and class diversity by feeding generated images into a pretrained classifier and analyzing the entropy of predicted labels. A higher IS reflects both high-quality outputs and diversity across classes.
+- Inception Score (IS)<sup>10</sup> quantifies image quality and class diversity by feeding generated images into a pretrained classifier and analyzing the entropy of predicted labels. A higher IS reflects both high-quality outputs and diversity across classes.
 
-• Fréchet Inception Distance (FID)<sup>10</sup>, 11 computes the Fréchet distance between feature vectors of generated and real images using a pretrained neural network. Lower FID values indicate a closer match to real-world image distributions, making it a widely used benchmark for generative model performance.
+- Fréchet Inception Distance (FID)<sup>10</sup>, 11 computes the Fréchet distance between feature vectors of generated and real images using a pretrained neural network. Lower FID values indicate a closer match to real-world image distributions, making it a widely used benchmark for generative model performance.
 
 **Perceptual similarity metrics** aim to mirror human judgment in assessing image realism.
 
-• Centered Kernel Alignment (CKA)<sup>10</sup>, a more recent metric, has demonstrated potential in aligning better with human perception while offering improved sample efficiency compared to traditional methods like FID.
+- Centered Kernel Alignment (CKA)<sup>10</sup>, a more recent metric, has demonstrated potential in aligning better with human perception while offering improved sample efficiency compared to traditional methods like FID.
 
-• Learned Perceptual Image Patch Similarity (LPIPS)<sup>11</sup> leverages deep neural networks to extract perceptual features and calculates their distance to estimate visual similarity. It often aligns more closely with human evaluations than pixel-level comparisons.
+- Learned Perceptual Image Patch Similarity (LPIPS)<sup>11</sup> leverages deep neural networks to extract perceptual features and calculates their distance to estimate visual similarity. It often aligns more closely with human evaluations than pixel-level comparisons.
 
-• Structural Similarity Index Metric (SSIM)<sup>11</sup> evaluates differences in luminance, contrast, and structure between images, making it a useful tool for detecting subtle visual inconsistencies. Table 6-1 below shows the brief view of the comprehensive evaluation metrices.
+- Structural Similarity Index Metric (SSIM)<sup>11</sup> evaluates differences in luminance, contrast, and structure between images, making it a useful tool for detecting subtle visual inconsistencies. Table 6-1 below shows the brief view of the comprehensive evaluation metrices.
 
 Table 6-1. Comprehensive evaluation metrics for generative AI by tasks Metric name Task Key features Real-world example
 
@@ -5916,57 +5916,57 @@ While multiple metrics exist across different modalities by individual, research
 
 Designing an effective evaluation process for generative AI (GenAI) solutions requires careful consideration of multiple interdependent factors. These considerations help ensure that the chosen evaluation framework aligns with the task objectives, application requirements, and broader societal expectations. Additionally, user feedback captured via UI and metrics values captured while monitoring also impacts the evaluation strategy. These may lead to the inclusion of more evaluation metrics in an ongoing manner to make the entire system more robust and reliable over time.
 
-• Type of generative AI task:
+- Type of generative AI task:
 
-• The nature of the generative task—whether text generation, image synthesis, code generation, or others—determines the relevant evaluation of metrics and methodologies. For example, a text summarization model is best evaluated using metrics like ROUGE and factual consistency, while image generation models typically rely on Fréchet Inception Distance (FID) and perceptual similarity scores.
+- The nature of the generative task—whether text generation, image synthesis, code generation, or others—determines the relevant evaluation of metrics and methodologies. For example, a text summarization model is best evaluated using metrics like ROUGE and factual consistency, while image generation models typically rely on Fréchet Inception Distance (FID) and perceptual similarity scores.
 
-• Desired quality attributes:
+- Desired quality attributes:
 
-• The evaluation process should prioritize the quality attributes that are most critical to the use case. If the goal is to foster creativity and novelty, metrics that assess originality and engagement take precedence. On the other hand, applications requiring factual precision, such as news summarization or medical support systems, necessitate the use of factualityfocused metrics like CTC-Score.
+- The evaluation process should prioritize the quality attributes that are most critical to the use case. If the goal is to foster creativity and novelty, metrics that assess originality and engagement take precedence. On the other hand, applications requiring factual precision, such as news summarization or medical support systems, necessitate the use of factualityfocused metrics like CTC-Score.
 
-• Availability of resources:
+- Availability of resources:
 
-• Resource constraints—such as time, budget, and availability of human evaluators—directly impact the scope and depth of the evaluation process. Human-in-the-loop evaluations, while often more insightful, can be time-consuming and expensive, thus affecting feasibility in certain scenarios.
+- Resource constraints—such as time, budget, and availability of human evaluators—directly impact the scope and depth of the evaluation process. Human-in-the-loop evaluations, while often more insightful, can be time-consuming and expensive, thus affecting feasibility in certain scenarios.
 
 Intended use case and applicability:
 
 The applicability of the solution significantly shapes the rigor of evaluation. A solution used in safety-critical environments (e.g., healthcare, autonomous systems) requires more exhaustive validation than one intended for creative or entertainment purposes. Moreover, real-time applications introduce an additional requirement for evaluating latency and responsiveness.
 
-• Ethical and societal implications:
+- Ethical and societal implications:
 
-• Generative AI systems can influence social dynamics, amplify bias, or cause harm. Hence, evaluations must include bias audits, fairness checks, and risk assessments to ensure responsible and equitable outcomes.
+- Generative AI systems can influence social dynamics, amplify bias, or cause harm. Hence, evaluations must include bias audits, fairness checks, and risk assessments to ensure responsible and equitable outcomes.
 
-• Regulatory requirements:
+- Regulatory requirements:
 
-• Industries such as finance, healthcare, and defense are governed by strict compliance and regulatory frameworks. Evaluating GenAI solutions in these domains must account for transparency, explainability, and traceability, in alignment with relevant laws and standards.
+- Industries such as finance, healthcare, and defense are governed by strict compliance and regulatory frameworks. Evaluating GenAI solutions in these domains must account for transparency, explainability, and traceability, in alignment with relevant laws and standards.
 
 ### Critical Roles in Deciding the Evaluation Metrics for a GenAI Solution
 
 Selection of the right evaluation metrics for generative AI (GenAI) solutions is not merely a technical decision—it is a multidisciplinary effort that requires input from diverse stakeholders (as shown in Figure 6-3) to ensure comprehensive, context-sensitive evaluation. • Technical expert:
 
-• These technical experts such as data scientists and machine learning engineer are responsible for aligning the evaluation process with the model’s architecture, training objectives, and performance characteristics. They implement and interpret automated metrics, providing critical insights into how different metrics reflect the behavior of the underlying models.
+- These technical experts such as data scientists and machine learning engineer are responsible for aligning the evaluation process with the model’s architecture, training objectives, and performance characteristics. They implement and interpret automated metrics, providing critical insights into how different metrics reflect the behavior of the underlying models.
 
 Domain expert:
 
 Professionals with deep domain-specific knowledge—such as healthcare practitioners in medical AI or financial analysts in fintech—help define the key quality attributes for evaluation. Their input ensures that metrics reflect real-world expectations and that the solution delivers actionable, relevant outputs. • End user:
 
-• The perspectives of end users, who interact directly with the system, offer practical feedback on usability, relevance, and satisfaction. Their evaluations are particularly important for applications where subjective experience or human judgment plays a central role, such as creative writing or image generation.
+- The perspectives of end users, who interact directly with the system, offer practical feedback on usability, relevance, and satisfaction. Their evaluations are particularly important for applications where subjective experience or human judgment plays a central role, such as creative writing or image generation.
 
-• Product manager:
+- Product manager:
 
-• Responsible for aligning AI capabilities with business goals, product managers provide insights into target user personas, market requirements, and KPIs. Their involvement helps ensure that the evaluation process supports the strategic objectives of the GenAI solution.
+- Responsible for aligning AI capabilities with business goals, product managers provide insights into target user personas, market requirements, and KPIs. Their involvement helps ensure that the evaluation process supports the strategic objectives of the GenAI solution.
 
 ![](images/page_279_image_2.jpg)
 
 Figure 6-3. Critical roles in determination of evaluation metrics for LLM
 
-• Ethicist and legal expert:
+- Ethicist and legal expert:
 
-• For applications that raise concerns around bias, fairness, explainability, or privacy, ethicists and legal advisors are essential. They help define metrics and evaluation procedures that ensure compliance with ethical principles and regulatory standards.
+- For applications that raise concerns around bias, fairness, explainability, or privacy, ethicists and legal advisors are essential. They help define metrics and evaluation procedures that ensure compliance with ethical principles and regulatory standards.
 
-• Evaluation specialist:
+- Evaluation specialist:
 
-• Some organizations include dedicated teams or specialists in AI evaluation. These experts bring experience in benchmarking, experiment design, and methodological rigor, helping to orchestrate unbiased and replicable assessments across a variety of GenAI tasks.
+- Some organizations include dedicated teams or specialists in AI evaluation. These experts bring experience in benchmarking, experiment design, and methodological rigor, helping to orchestrate unbiased and replicable assessments across a variety of GenAI tasks.
 
 Involving this diverse range of stakeholders ensures that the selected evaluation metrics capture the technical, functional, ethical, and user-centric dimensions of GenAI systems. This multidisciplinary collaboration strengthens confidence in the model’s performance, fosters trust, and supports responsible AI deployment.
 
@@ -5974,121 +5974,121 @@ Involving this diverse range of stakeholders ensures that the selected evaluatio
 
 In the context of generative AI, evaluation parameters are typically categorized into functional and nonfunctional aspects (refer Figure 6-4), each serving a distinct purpose in ensuring solution effectiveness and operational viability.
 
-• **Functional parameters**: Functional parameters directly pertain to the core task performance and the quality of generated outputs. We have seen a lot of them so far, such as
+- **Functional parameters**: Functional parameters directly pertain to the core task performance and the quality of generated outputs. We have seen a lot of them so far, such as
 
-• **Accuracy and relevance**: How well the generated content meets the task objective or user prompt.
+- **Accuracy and relevance**: How well the generated content meets the task objective or user prompt.
 
-• **Creativity and coherence**: Particularly important for tasks involving natural language, image, or audio generation.
+- **Creativity and coherence**: Particularly important for tasks involving natural language, image, or audio generation.
 
-• **Task success rate**: For code generation or summarization, this refers to the ability of the output to execute or represent the intended function correctly.
+- **Task success rate**: For code generation or summarization, this refers to the ability of the output to execute or represent the intended function correctly.
 
 ![](images/page_281_image_2.jpg)
 
 Figure 6-4. Functional and nonfunctional evaluation parameters
 
-• **Nonfunctional parameters**: Nonfunctional parameters define the operational characteristics of the Generative AI solution. Key dimensions include Performance:
+- **Nonfunctional parameters**: Nonfunctional parameters define the operational characteristics of the Generative AI solution. Key dimensions include Performance:
 
 ### Latency
 
-• **Definition**: Time to generate a response
+- **Definition**: Time to generate a response
 
-• **Benchmark**: <500ms for text generation; <2s for 100-node lineage graph rendering
+- **Benchmark**: <500ms for text generation; <2s for 100-node lineage graph rendering
 
-• **Metric capture**: Backend logs and API response timers
+- **Metric capture**: Backend logs and API response timers
 
-• **Threshold**: >1.5s triggers latency warning or fallback to cached output
+- **Threshold**: >1.5s triggers latency warning or fallback to cached output
 
 ### Throughput
 
-• **Definition**: Requests handled per second
+- **Definition**: Requests handled per second
 
 **Benchmark**: 100 RPS for batch summarization; 10 RPS for
 
 streaming outputs
 
-• **Metric capture**: Backend telemetry (e.g., Prometheus, Grafana dashboards)
+- **Metric capture**: Backend telemetry (e.g., Prometheus, Grafana dashboards)
 
-• **Threshold**: <80% of expected throughput raises autoscaling alert
+- **Threshold**: <80% of expected throughput raises autoscaling alert
 
 ### Scalability
 
-• **Definition**: Performance consistency under load
+- **Definition**: Performance consistency under load
 
-• **Benchmark**: <10% latency increase when scaling from 1k to 10k concurrent users
+- **Benchmark**: <10% latency increase when scaling from 1k to 10k concurrent users
 
-• **Metric capture**: Load testing reports and stress test logs
+- **Metric capture**: Load testing reports and stress test logs
 
-• **Threshold**: Degradation >20% triggers scaling review Reliability:
+- **Threshold**: Degradation >20% triggers scaling review Reliability:
 
 ### Availability
 
-• **Definition**: Uptime and operational readiness
+- **Definition**: Uptime and operational readiness
 
-• **Benchmark**: 99.9% monthly uptime (43 minutes max downtime/month)
+- **Benchmark**: 99.9% monthly uptime (43 minutes max downtime/month)
 
-• **Metric capture**: Health check logs and uptime monitoring tools (Pingdom, Datadog)
+- **Metric capture**: Health check logs and uptime monitoring tools (Pingdom, Datadog)
 
-• **Threshold**: <99.5% uptime flags incident review
+- **Threshold**: <99.5% uptime flags incident review
 
 ### Error Rate
 
-• **Definition**: Invalid, failed, or hallucinated outputs
+- **Definition**: Invalid, failed, or hallucinated outputs
 
-• **Benchmark**: <1% invalid response rate per 10k interactions
+- **Benchmark**: <1% invalid response rate per 10k interactions
 
-• **Metric capture**: Output validation logs and LLM output scoring pipeline
+- **Metric capture**: Output validation logs and LLM output scoring pipeline
 
-• **Threshold**: >3% failure rate triggers retraining or fine-tuning evaluation
+- **Threshold**: >3% failure rate triggers retraining or fine-tuning evaluation
 
 ### Fault Tolerance
 
-• **Definition**: Ability to recover from failures
+- **Definition**: Ability to recover from failures
 
 **Benchmark**: MTTR <5 minutes for prompt routing failure
 
 **Metric capture**: Incident reports and service restart telemetry
 
-• **Threshold**: Recovery >10 minutes escalates to SRE on-call
+- **Threshold**: Recovery >10 minutes escalates to SRE on-call
 
 ### Security:
 
 ### Data Privacy
 
-• **Definition**: Protection of user input and model-generated data
+- **Definition**: Protection of user input and model-generated data
 
-• **Benchmark**: 100% of PII encrypted in transit and at rest
+- **Benchmark**: 100% of PII encrypted in transit and at rest
 
-• **Metric capture**: Audit logs and encryption key life cycle monitoring
+- **Metric capture**: Audit logs and encryption key life cycle monitoring
 
-• **Threshold**: Any encryption lapses auto-triggers security incident log
+- **Threshold**: Any encryption lapses auto-triggers security incident log
 
 ### Adversarial Robustness
 
-• **Definition**: Resistance to crafted prompt attacks
+- **Definition**: Resistance to crafted prompt attacks
 
-• **Benchmark**: >90% attack detection rate in red-team simulations
+- **Benchmark**: >90% attack detection rate in red-team simulations
 
-• **Metric capture**: Attack audit logs and LLM sandboxing reports
+- **Metric capture**: Attack audit logs and LLM sandboxing reports
 
-• **Threshold**: Detection drop below 80% triggers defense layer tuning
+- **Threshold**: Detection drop below 80% triggers defense layer tuning
 
 ### Prompt Injection Protection
 
-• **Definition**: Safeguards against prompt manipulation
+- **Definition**: Safeguards against prompt manipulation
 
-• **Benchmark**: Injection success <1% in simulated tests
+- **Benchmark**: Injection success <1% in simulated tests
 
-• **Metric capture**: Prompt parsing logs and policy filter audit
+- **Metric capture**: Prompt parsing logs and policy filter audit
 
-• **Threshold**: Detected attempts auto-disable session and log user ID
+- **Threshold**: Detected attempts auto-disable session and log user ID
 
 ### Usability:
 
 ### Ease of Use
 
-• **Definition**: Simplicity and intuitiveness of interaction
+- **Definition**: Simplicity and intuitiveness of interaction
 
-• **Benchmark**: <2 minutes to complete onboarding or first query
+- **Benchmark**: <2 minutes to complete onboarding or first query
 
 **Metric capture**: Telemetry on click paths, funnel analysis
 
@@ -6096,59 +6096,59 @@ streaming outputs
 
 ### User Satisfaction
 
-• **Definition**: Perceived usefulness and comfort
+- **Definition**: Perceived usefulness and comfort
 
-• **Benchmark**: NPS > 60; SUS > 80
+- **Benchmark**: NPS > 60; SUS > 80
 
-• **Metric capture**: In-app surveys and postinteraction ratings
+- **Metric capture**: In-app surveys and postinteraction ratings
 
-• **Threshold**: Drop >10 NPS points in two weeks alerts product team
+- **Threshold**: Drop >10 NPS points in two weeks alerts product team
 
 ### Accessibility
 
-• **Definition**: Inclusive for all user types
+- **Definition**: Inclusive for all user types
 
-• **Benchmark**: WCAG 2.1 AA compliance
+- **Benchmark**: WCAG 2.1 AA compliance
 
-• **Metric capture**: Accessibility scans (e.g., Axe, Lighthouse) and manual audits
+- **Metric capture**: Accessibility scans (e.g., Axe, Lighthouse) and manual audits
 
-• **Threshold**: Failed checks logged for release blocking Cost:
+- **Threshold**: Failed checks logged for release blocking Cost:
 
 ### Infrastructure Expenses
 
-• **Definition**: Runtime resource consumption
+- **Definition**: Runtime resource consumption
 
-• **Benchmark**: <\$0.001 per 1k tokens (fine-tuned model)
+- **Benchmark**: <\$0.001 per 1k tokens (fine-tuned model)
 
-• **Metric capture**: Cloud billing APIs (e.g., Azure Cost Management)
+- **Metric capture**: Cloud billing APIs (e.g., Azure Cost Management)
 
-• **Threshold**: 20% monthly overspend triggers cost
+- **Threshold**: 20% monthly overspend triggers cost
 
 optimization sprint
 
 ### API Usage Fees
 
-• **Definition**: Vendor/model cost per use
+- **Definition**: Vendor/model cost per use
 
-• **Benchmark**: <\$0.01 per generation (e.g., OpenAI gpt-4o or Claude 3.5)
+- **Benchmark**: <\$0.01 per generation (e.g., OpenAI gpt-4o or Claude 3.5)
 
-• **Metric capture**: API billing dashboards
+- **Metric capture**: API billing dashboards
 
-• **Threshold**: Cost spikes >15% week-over-week trigger vendor review
+- **Threshold**: Cost spikes >15% week-over-week trigger vendor review
 
 ### Maintenance Overhead
 
 ### Definition: Monitoring, fine-tuning, retraining, and infra upkeep
 
-• **Benchmark**: <\$2k/month for routine upkeep on mid-scale
+- **Benchmark**: <\$2k/month for routine upkeep on mid-scale
 
 ### deployment
 
-• **Metric capture**: DevOps dashboards and ticketing tools (Jira,
+- **Metric capture**: DevOps dashboards and ticketing tools (Jira,
 
 ### PagerDuty)
 
-• **Threshold**: >5× baseline cost flags technical debt investigation
+- **Threshold**: >5× baseline cost flags technical debt investigation
 
 ## Evaluation Trade-Offs and Continuous Improvement
 
@@ -6178,9 +6178,9 @@ In parallel, these insights can also guide experimentation with new model archit
 
 In this context, we would next look at a comprehensive benchmarking framework proposed by the Center for Research on Foundation Models (CRFM) at Stanford University, which offers a structured approach to evaluating foundational and generative models. The name of the framework is Holistic Evaluation of Language Model (HELM), and its primary objective is to enhance the transparency of language models ([https://crfm.stanford.edu/helm/classic/latest/#/models](https://crfm.stanford.edu/helm/classic/latest/#/models)) by thoroughly evaluating their capabilities, limitations, and potential risks across a wide spectrum of scenarios ([https://crfm.stanford.edu/helm/classic/latest/#/scenarios](https://crfm.stanford.edu/helm/classic/latest/#/scenarios)) and metrics (an example: [https://crfm.stanford.edu/helm/classic/latest/#/runs/babi\_qa:task=15,model=AlephAlpha\_luminous-base](https://crfm.stanford.edu/helm/classic/latest/#/runs/babi_qa:task=15,model=AlephAlpha_luminous-base)).**Key principles of HELM:**
 
-• **Broad coverage and recognition of incompleteness**: HELM aims to evaluate LMs across a vast array of potential real-world scenarios, acknowledging that it’s impossible to cover every single use case. The framework includes a taxonomy of these scenarios, explicitly highlighting areas that are not yet covered in the evaluation.
+- **Broad coverage and recognition of incompleteness**: HELM aims to evaluate LMs across a vast array of potential real-world scenarios, acknowledging that it’s impossible to cover every single use case. The framework includes a taxonomy of these scenarios, explicitly highlighting areas that are not yet covered in the evaluation.
 
-• **Multimetric measurement**: Unlike traditional benchmarks that often focus primarily on accuracy, HELM employs a multimetric approach. For each scenario, it measures several key properties of the language models, including
+- **Multimetric measurement**: Unlike traditional benchmarks that often focus primarily on accuracy, HELM employs a multimetric approach. For each scenario, it measures several key properties of the language models, including
 
 **Accuracy**: How often the model produces the correct answer.
 
@@ -6188,21 +6188,21 @@ In this context, we would next look at a comprehensive benchmarking framework pr
 
 aligns with its actual accuracy.
 
-• **Robustness**: How well the model performs when faced with slight variations or adversarial attacks in the input.
+- **Robustness**: How well the model performs when faced with slight variations or adversarial attacks in the input.
 
-• **Fairness**: Whether the model exhibits biases across different demographic groups or sensitive attributes.
+- **Fairness**: Whether the model exhibits biases across different demographic groups or sensitive attributes.
 
-• **Bias**: The presence of undesirable leanings or stereotypes in the model’s outputs.
+- **Bias**: The presence of undesirable leanings or stereotypes in the model’s outputs.
 
-• **Toxicity**: The likelihood of the model generating harmful, offensive, or inappropriate content.
+- **Toxicity**: The likelihood of the model generating harmful, offensive, or inappropriate content.
 
-• **Efficiency**: The computational resources (e.g., time, memory) required by the model.
+- **Efficiency**: The computational resources (e.g., time, memory) required by the model.
 
-• **Standardization**: HELM strives to evaluate different language models under standardized conditions. This includes using the same scenarios and a consistent strategy for adapting the models to each task (e.g., through prompting). This standardization allows for more direct and meaningful comparisons between different models, including those with open, limited, and closed access.
+- **Standardization**: HELM strives to evaluate different language models under standardized conditions. This includes using the same scenarios and a consistent strategy for adapting the models to each task (e.g., through prompting). This standardization allows for more direct and meaningful comparisons between different models, including those with open, limited, and closed access.
 
-• **Transparency**: A core tenet of HELM is transparency. The framework publicly releases all the scenarios, prompts used for evaluation, model predictions, and the code used for the evaluation process. This allows the research community to scrutinize the evaluation methodology, analyze the results in detail, and build upon the framework.
+- **Transparency**: A core tenet of HELM is transparency. The framework publicly releases all the scenarios, prompts used for evaluation, model predictions, and the code used for the evaluation process. This allows the research community to scrutinize the evaluation methodology, analyze the results in detail, and build upon the framework.
 
-• **Living benchmark**: HELM is designed to be a continuously evolving benchmark. The Stanford CRFM intends to regularly update it with new scenarios, metrics, and by including more language models in the evaluations. This ensures that the benchmark remains relevant as the field of language models progresses.
+- **Living benchmark**: HELM is designed to be a continuously evolving benchmark. The Stanford CRFM intends to regularly update it with new scenarios, metrics, and by including more language models in the evaluations. This ensures that the benchmark remains relevant as the field of language models progresses.
 
 ### Key aspects of the HELM evaluation:
 
@@ -6210,9 +6210,9 @@ aligns with its actual accuracy.
 
 ### cover a range of tasks and domains.
 
-• **Targeted evaluations**: In addition to the core scenarios, HELM includes targeted evaluations that delve deeper into specific capabilities or risks of language models, such as reasoning, knowledge retrieval, memorization of copyrighted content, and the generation of disinformation.
+- **Targeted evaluations**: In addition to the core scenarios, HELM includes targeted evaluations that delve deeper into specific capabilities or risks of language models, such as reasoning, knowledge retrieval, memorization of copyrighted content, and the generation of disinformation.
 
-• **Large-scale evaluation**: HELM has conducted large-scale evaluations involving a significant number of prominent language models from various developers and organizations. This provides a comprehensive overview of the current landscape of language model performance across diverse criteria.
+- **Large-scale evaluation**: HELM has conducted large-scale evaluations involving a significant number of prominent language models from various developers and organizations. This provides a comprehensive overview of the current landscape of language model performance across diverse criteria.
 
 You may find more information on HELM at [https://crfm.stanford.edu/helm/](https://crfm.stanford.edu/helm/)website.
 
@@ -6240,15 +6240,15 @@ These operational frameworks establish the foundational best practices and metho
 
 **Core pillars of MLOps include**
 
-• **Continuous integration and continuous delivery (CI/CD)**: Automating the build, test, and deployment processes for ML models to enable rapid, consistent, and high-quality updates.
+- **Continuous integration and continuous delivery (CI/CD)**: Automating the build, test, and deployment processes for ML models to enable rapid, consistent, and high-quality updates.
 
-• **Model monitoring and management**: Implementing robust systems to track model performance, detect drift or anomalies, manage versioning, and ensure model health postdeployment.
+- **Model monitoring and management**: Implementing robust systems to track model performance, detect drift or anomalies, manage versioning, and ensure model health postdeployment.
 
-• **Infrastructure automation**: Provisioning and managing scalable, flexible infrastructure for model training, testing, and inference with minimal manual intervention.
+- **Infrastructure automation**: Provisioning and managing scalable, flexible infrastructure for model training, testing, and inference with minimal manual intervention.
 
-• **Data and feature engineering pipelines**: Establishing repeatable, automated workflows for data ingestion, transformation, feature extraction, and validation to maintain data integrity and consistency.
+- **Data and feature engineering pipelines**: Establishing repeatable, automated workflows for data ingestion, transformation, feature extraction, and validation to maintain data integrity and consistency.
 
-• **Collaboration and governance**: Promoting cross-functional collaboration while embedding governance practices to support responsible AI development, compliance, and accountability.
+- **Collaboration and governance**: Promoting cross-functional collaboration while embedding governance practices to support responsible AI development, compliance, and accountability.
 
 By institutionalizing MLOps, organizations can accelerate the deployment of machine learning solutions, enhance system reliability and scalability, and effectively manage the increasing complexity of modern ML ecosystems.
 
@@ -6266,181 +6266,181 @@ The operationalization of LLMs unfolds through a structured life cycle, comprisi
 
 **Key stages and processes:**
 
-• Planning and conceptualization
+- Planning and conceptualization
 
-• Define clear, measurable objectives for LLM adoption, ensuring alignment with broader strategic goals.
+- Define clear, measurable objectives for LLM adoption, ensuring alignment with broader strategic goals.
 
-• Identify high-value use cases that promise significant impact and operational relevance.
+- Identify high-value use cases that promise significant impact and operational relevance.
 
-• Allocate necessary resources, including • Budget
+- Allocate necessary resources, including • Budget
 
-• Personnel with specialized expertise in prompt engineering
+- Personnel with specialized expertise in prompt engineering
 
 and LLMOps
 
-• Required computational infrastructure
+- Required computational infrastructure
 
-• Establish detailed project schedules and timelines, outlining: • Key milestones
+- Establish detailed project schedules and timelines, outlining: • Key milestones
 
-• Deliverables for the development and deployment of LLM-based applications
+- Deliverables for the development and deployment of LLM-based applications
 
-• Data management
+- Data management
 
-• Effective data management is fundamental for successful LLM operationalization.
+- Effective data management is fundamental for successful LLM operationalization.
 
-• Involves rigorous procurement, thorough validation, efficient cleaning, and comprehensive preparation of high-quality training or fine-tuning data.
+- Involves rigorous procurement, thorough validation, efficient cleaning, and comprehensive preparation of high-quality training or fine-tuning data.
 
-• Ensures data is relevant and accurately represents the intended use case.
+- Ensures data is relevant and accurately represents the intended use case.
 
-• Data quality is crucial for • Achieving optimal LLM performance.
+- Data quality is crucial for • Achieving optimal LLM performance.
 
 Mitigating issues like bias and generation of inaccurate or nonsensical content.
 
-• Exploratory data analysis (EDA):
+- Exploratory data analysis (EDA):
 
-• Provides deep insights into the data’s characteristics.
+- Provides deep insights into the data’s characteristics.
 
-• Informs model selection and customization.
+- Informs model selection and customization.
 
-• Data versioning:
+- Data versioning:
 
-• Implements robust strategies for tracking changes, ensuring
+- Implements robust strategies for tracking changes, ensuring
 
 reproducibility, and aiding in debugging.
 
-• Retrieval-augmented generation (RAG) applications:
+- Retrieval-augmented generation (RAG) applications:
 
-• Critical to set up and manage vector databases for efficiently storing and retrieving embedding vectors.
+- Critical to set up and manage vector databases for efficiently storing and retrieving embedding vectors.
 
-• Enables LLMs to access and use external knowledge sources effectively.
+- Enables LLMs to access and use external knowledge sources effectively.
 
-• Model selection and customization
+- Model selection and customization
 
-• Foundation model selection:
+- Foundation model selection:
 
-• Carefully evaluate and choose the most suitable foundation model (open source or proprietary).
+- Carefully evaluate and choose the most suitable foundation model (open source or proprietary).
 
-• Consider factors such as
+- Consider factors such as
 
-• Defined use case
+- Defined use case
 
-• Budget constraints
+- Budget constraints
 
-• Desired performance metrics (e.g., accuracy, latency)
+- Desired performance metrics (e.g., accuracy, latency)
 
-• Specific task suitability
+- Specific task suitability
 
-• Fine-tuning pretrained LLMs:
+- Fine-tuning pretrained LLMs:
 
-• Fine-tune pretrained LLMs using smaller, domain-specific datasets.
+- Fine-tune pretrained LLMs using smaller, domain-specific datasets.
 
-• Adapt the model to specific tasks to improve performance on niche applications.
+- Adapt the model to specific tasks to improve performance on niche applications.
 
-• Enhance model accuracy within a targeted context.
+- Enhance model accuracy within a targeted context.
 
 Advanced prompt engineering:
 
 Use specialized techniques to craft effective prompts that guide model responses.
 
-• Optimize the model’s reactions to ensure better alignment with specific tasks.
+- Optimize the model’s reactions to ensure better alignment with specific tasks.
 
-• Improve the quality and relevance of the generated output. • Sophisticated prompting strategies:
+- Improve the quality and relevance of the generated output. • Sophisticated prompting strategies:
 
-• Leverage methods such as few-shot learning and chain-of-thought prompting.
+- Leverage methods such as few-shot learning and chain-of-thought prompting.
 
-• Enhance the model’s ability to handle complex tasks and perform reasoning effectively.
+- Enhance the model’s ability to handle complex tasks and perform reasoning effectively.
 
-• Evaluation and validation
+- Evaluation and validation
 
-• Evaluation and validation stage:
+- Evaluation and validation stage:
 
-• Ensures the model is ready for deployment by conducting comprehensive assessments.
+- Ensures the model is ready for deployment by conducting comprehensive assessments.
 
-• Key aspects of evaluation:
+- Key aspects of evaluation:
 
-• **Performance criteria**: Rigorous evaluation of whether the LLM consistently meets defined performance and accuracy benchmarks.
+- **Performance criteria**: Rigorous evaluation of whether the LLM consistently meets defined performance and accuracy benchmarks.
 
-• **Ethical standards**: Ensures the model adheres to ethical guidelines and responsible AI practices.
+- **Ethical standards**: Ensures the model adheres to ethical guidelines and responsible AI practices.
 
-• Quantitative evaluation metrics: • Accuracy • F1 score • BLEU • ROUGE • Perplexity
+- Quantitative evaluation metrics: • Accuracy • F1 score • BLEU • ROUGE • Perplexity
 
 Qualitative evaluation methods:
 
 ### Expert reviews by domain specialists.
 
-• Gathering user feedback from pilot programs or test environments.
+- Gathering user feedback from pilot programs or test environments.
 
-• Assess subjective aspects such as
+- Assess subjective aspects such as
 
-• Language fluency.
+- Language fluency.
 
-• Contextual understanding.
+- Contextual understanding.
 
-• Factual accuracy.
+- Factual accuracy.
 
-• Challenges of evaluating LLM Outputs:
+- Challenges of evaluating LLM Outputs:
 
-• Generative tasks, like text summarization or creative content generation, require human judgment for nuanced, qualitative assessments.
+- Generative tasks, like text summarization or creative content generation, require human judgment for nuanced, qualitative assessments.
 
-• Deployment strategies
+- Deployment strategies
 
-• Deployment strategies phase:
+- Deployment strategies phase:
 
-• Focuses on establishing seamless and automated deployment pipelines using continuous integration/continuous delivery (CI/CD) practices.
+- Focuses on establishing seamless and automated deployment pipelines using continuous integration/continuous delivery (CI/CD) practices.
 
-• Efficient and consistent delivery:
+- Efficient and consistent delivery:
 
-• Ensures the efficient, reliable, and consistent delivery of LLM applications into production environments.
+- Ensures the efficient, reliable, and consistent delivery of LLM applications into production environments.
 
-• Model versioning and updates:
+- Model versioning and updates:
 
-• Implements mechanisms to provision new model versions and deliver timely updates.
+- Implements mechanisms to provision new model versions and deliver timely updates.
 
-• Ensures users always have access to the latest, most effective model iterations.
+- Ensures users always have access to the latest, most effective model iterations.
 
-• Hosting architecture selection:
+- Hosting architecture selection:
 
-• Carefully evaluates and selects the most appropriate hosting architecture based on factors such as
+- Carefully evaluates and selects the most appropriate hosting architecture based on factors such as
 
 Cost
 
 Performance requirements
 
-• Data security policies
+- Data security policies
 
-• Scalability needs
+- Scalability needs
 
-• Considers options for cloud-based, on-premises, or hybrid deployments to meet organizational requirements. • Operation, monitoring, and maintenance (OMM)
+- Considers options for cloud-based, on-premises, or hybrid deployments to meet organizational requirements. • Operation, monitoring, and maintenance (OMM)
 
-• Critical for ensuring the long-term success of LLM applications.
+- Critical for ensuring the long-term success of LLM applications.
 
-• Continuous monitoring systems:
+- Continuous monitoring systems:
 
-• Track the performance, functionality, and health of applications in production.
+- Track the performance, functionality, and health of applications in production.
 
-• Ensures consistent and reliable operation.
+- Ensures consistent and reliable operation.
 
-• Key metrics monitored: • Application health.
+- Key metrics monitored: • Application health.
 
-• Quality of input and output data.
+- Quality of input and output data.
 
-• Responsiveness and behavior of deployed LLM models.
+- Responsiveness and behavior of deployed LLM models.
 
-• Diligently monitor to identify potential issues early.
+- Diligently monitor to identify potential issues early.
 
-• Security and integrity:
+- Security and integrity:
 
-• Implement robust mechanisms to detect and prevent: • Manipulation attempts
+- Implement robust mechanisms to detect and prevent: • Manipulation attempts
 
-• Security vulnerabilities
+- Security vulnerabilities
 
-• Potential misuse of LLM applications
+- Potential misuse of LLM applications
 
-• Resource and infrastructure management:
+- Resource and infrastructure management:
 
-• Continuously monitor computational resource consumption.
+- Continuously monitor computational resource consumption.
 
-• Strategically optimize infrastructure costs for efficient,
+- Strategically optimize infrastructure costs for efficient,
 
 sustainable operation at scale.
 
@@ -6448,13 +6448,13 @@ sustainable operation at scale.
 
 Establish processes for regular model updates and retraining using new data or improved techniques.
 
-• Ensure the model remains accurate, relevant, and effective over time.
+- Ensure the model remains accurate, relevant, and effective over time.
 
-• User feedback integration:
+- User feedback integration:
 
-• Actively integrate user feedback into the model/data improvement cycle as shown below in Figure 6-7.
+- Actively integrate user feedback into the model/data improvement cycle as shown below in Figure 6-7.
 
-• Identify areas for enhancement, address user needs, and maintain long-term value from LLM applications.
+- Identify areas for enhancement, address user needs, and maintain long-term value from LLM applications.
 
 ![](images/page_298_image_10.jpg)
 
@@ -6632,27 +6632,27 @@ Cloud deployment involves hosting GenAI models and applications on cloud platfor
 
 Some of the **key benefits** of cloud deployment strategy include
 
-• **Scalability**: One of the most significant advantages of cloud deployment is its scalability. Cloud providers offer elastic resources, meaning organizations can scale up or down based on demand. For example, during high-traffic periods, such as the holiday season for ecommerce businesses, AI models can be provisioned with additional resources to handle increased user requests.
+- **Scalability**: One of the most significant advantages of cloud deployment is its scalability. Cloud providers offer elastic resources, meaning organizations can scale up or down based on demand. For example, during high-traffic periods, such as the holiday season for ecommerce businesses, AI models can be provisioned with additional resources to handle increased user requests.
 
-• **Access to specialized hardware**: Cloud providers offer specialized hardware like GPUs and TPUs, which are optimized for running AI workloads. These powerful computing resources are often not available in on-premises solutions due to cost or infrastructure constraints. For instance, a company running large language models (LLMs) such as GPT-4 can easily leverage the cloud’s GPU clusters to speed up training and inference times.
+- **Access to specialized hardware**: Cloud providers offer specialized hardware like GPUs and TPUs, which are optimized for running AI workloads. These powerful computing resources are often not available in on-premises solutions due to cost or infrastructure constraints. For instance, a company running large language models (LLMs) such as GPT-4 can easily leverage the cloud’s GPU clusters to speed up training and inference times.
 
-• **Flexibility in deployment models**: Cloud platforms offer various deployment models to meet diverse needs:
+- **Flexibility in deployment models**: Cloud platforms offer various deployment models to meet diverse needs:
 
-• **Infrastructure as a service (IaaS)**: Provides virtualized
+- **Infrastructure as a service (IaaS)**: Provides virtualized
 
 computing resources (e.g., compute, storage), enabling organizations to manage and control their virtual infrastructure.
 
-• **Platform as a service (PaaS)**: A more abstracted service where users can develop and deploy applications without worrying about the underlying infrastructure.
+- **Platform as a service (PaaS)**: A more abstracted service where users can develop and deploy applications without worrying about the underlying infrastructure.
 
-• **Software as a service (SaaS)**: The cloud provider hosts the entire application, removing the need for users to manage infrastructure or platform resources. Examples include fully managed services for running AI models like Hugging Face’s Inference API.
+- **Software as a service (SaaS)**: The cloud provider hosts the entire application, removing the need for users to manage infrastructure or platform resources. Examples include fully managed services for running AI models like Hugging Face’s Inference API.
 
 Notably, following are the **key challenges** with cloud deployment:
 
 **Cost management**: Cloud deployments can become expensive over time, especially with large-scale AI models. It’s crucial to optimize cloud usage and implement cost-saving measures, such as using spot instances for noncritical workloads or employing cost calculators offered by cloud providers to estimate and control expenses.
 
-• **Data privacy and security**: Storing and processing sensitive data in the cloud can raise concerns regarding data privacy and security, particularly for regulated industries. Organizations need to ensure that data is encrypted during both transit and storage and comply with regulations such as GDPR or HIPAA.
+- **Data privacy and security**: Storing and processing sensitive data in the cloud can raise concerns regarding data privacy and security, particularly for regulated industries. Organizations need to ensure that data is encrypted during both transit and storage and comply with regulations such as GDPR or HIPAA.
 
-• **Latency**: While cloud deployments offer excellent scalability, depending on the location of the user and the cloud server, there may be latency issues. For real-time AI applications such as video streaming or live customer support, low latency is critical, and cloud providers may need to optimize their architecture to minimize delays.
+- **Latency**: While cloud deployments offer excellent scalability, depending on the location of the user and the cloud server, there may be latency issues. For real-time AI applications such as video streaming or live customer support, low latency is critical, and cloud providers may need to optimize their architecture to minimize delays.
 
 Cloud deployment is ideal for applications requiring massive compute resources, such as training large neural networks or running resource-heavy AI models like large language models (LLMs). For instance, a company using Google Cloud AI to process huge datasets for image classification tasks would benefit from the computational power of cloud-based GPUs. Platforms like AWS SageMaker or Azure machine learning allow organizations to deploy AI models without having to manage the underlying infrastructure. This is perfect for businesses that want to integrate machine learning capabilities into their applications without investing in their own hardware.
 
@@ -6664,17 +6664,17 @@ Some of the **key benefits** include
 
 **Full control and security**: On-premises deployment allows organizations to have complete control over their AI systems, from the underlying infrastructure to the data. This is particularly valuable for industries dealing with sensitive data, such as healthcare or financial services, where security and compliance are of paramount importance.
 
-• **Customization and optimization**: Since the infrastructure is owned by the organization, they can tailor their deployment to meet specific requirements. For example, they can optimize the hardware for AI models, such as custom GPU setups for deep learning or low-latency configurations for real-time AI inference.
+- **Customization and optimization**: Since the infrastructure is owned by the organization, they can tailor their deployment to meet specific requirements. For example, they can optimize the hardware for AI models, such as custom GPU setups for deep learning or low-latency configurations for real-time AI inference.
 
-• **Data sovereignty and compliance**: For businesses that operate in highly regulated industries, such as government agencies or healthcare organizations, keeping data on-premises ensures compliance with data sovereignty laws. This means that data doesn’t leave the organization’s premises, ensuring full control and adherence to privacy regulations like GDPR.
+- **Data sovereignty and compliance**: For businesses that operate in highly regulated industries, such as government agencies or healthcare organizations, keeping data on-premises ensures compliance with data sovereignty laws. This means that data doesn’t leave the organization’s premises, ensuring full control and adherence to privacy regulations like GDPR.
 
 Notably, following are the **key challenges** with this deployment strategy:
 
-• **High initial capital investment**: On-premises deployments require significant upfront investment in hardware, software, and infrastructure. This includes purchasing servers, GPUs, networking equipment, and paying for the necessary energy to run these systems, which can be costly for organizations without large budgets.
+- **High initial capital investment**: On-premises deployments require significant upfront investment in hardware, software, and infrastructure. This includes purchasing servers, GPUs, networking equipment, and paying for the necessary energy to run these systems, which can be costly for organizations without large budgets.
 
-• **Maintenance and upkeep**: Ongoing maintenance of on-premises infrastructure is necessary to ensure continuous operation. This includes software updates, hardware replacements, and troubleshooting, all of which demand dedicated IT staff and resources.
+- **Maintenance and upkeep**: Ongoing maintenance of on-premises infrastructure is necessary to ensure continuous operation. This includes software updates, hardware replacements, and troubleshooting, all of which demand dedicated IT staff and resources.
 
-• **Scalability limitations**: While on-premises deployments provide control, they also have limitations in terms of scalability. Expanding the infrastructure to meet increased demand (e.g., for additional training power or inference capabilities) can require purchasing new hardware, which may not be feasible in the short term.
+- **Scalability limitations**: While on-premises deployments provide control, they also have limitations in terms of scalability. Expanding the infrastructure to meet increased demand (e.g., for additional training power or inference capabilities) can require purchasing new hardware, which may not be feasible in the short term.
 
 Organizations that handle highly classified or sensitive data often prefer onpremises solutions due to strict security and regulatory requirements. For example, government agencies may deploy GenAI models on internal servers to ensure data privacy and compliance with national security standards. Also, large enterprises with existing infrastructure may choose on-premises deployment to retain control over data, applications, and security while avoiding the ongoing costs of cloud infrastructure. These companies may invest in private clouds that provide similar benefits to public cloud services but within their internal data centers.
 
@@ -6684,17 +6684,17 @@ Hybrid deployment combines both cloud and on-premises environments, enabling org
 
 Its **key benefits** include
 
-• **Flexibility and optimization**: Hybrid deployment allows organizations to choose the best environment for each specific use case. For example, real-time data processing could happen on-premises to reduce latency, while large-scale training tasks or batch processing might be offloaded to the cloud, benefiting from the cloud’s scalability.
+- **Flexibility and optimization**: Hybrid deployment allows organizations to choose the best environment for each specific use case. For example, real-time data processing could happen on-premises to reduce latency, while large-scale training tasks or batch processing might be offloaded to the cloud, benefiting from the cloud’s scalability.
 
-• **Cost management**: By utilizing cloud resources only when needed (e.g., during peak demand), organizations can optimize costs. For example, they may run AI models on-premises during regular hours and scale up to the cloud during periods of heavy usage or when processing large datasets.
+- **Cost management**: By utilizing cloud resources only when needed (e.g., during peak demand), organizations can optimize costs. For example, they may run AI models on-premises during regular hours and scale up to the cloud during periods of heavy usage or when processing large datasets.
 
-• **Security and compliance**: Hybrid deployment allows organizations to keep sensitive data on-premises, adhering to compliance and data sovereignty laws, while taking advantage of the cloud for less sensitive workloads or to scale processing power. For example, healthcare organizations might keep patient data on-premises while running AI-based analysis in the cloud.
+- **Security and compliance**: Hybrid deployment allows organizations to keep sensitive data on-premises, adhering to compliance and data sovereignty laws, while taking advantage of the cloud for less sensitive workloads or to scale processing power. For example, healthcare organizations might keep patient data on-premises while running AI-based analysis in the cloud.
 
 Notably, this also has some **key challenges** such as below:
 
 **Complexity in management**: Managing a hybrid environment can be complex, as it requires coordinating between on-premises and cloud systems, each with its own tools, processes, and security protocols. Organizations need to implement effective management and orchestration tools to ensure smooth operation across both environments.
 
-• **Data synchronization**: Ensuring seamless data flow between onpremises and cloud environments can be challenging. Organizations need to implement strategies for real-time synchronization and ensure that data is updated consistently across both systems, especially when sensitive data needs to be handled securely. Large enterprises that handle a variety of workloads with different security, compliance, and performance requirements may benefit from a hybrid approach. For instance, an enterprise could run AI inference tasks in the cloud, while training models on-premises to ensure data privacy. A hybrid deployment can be ideal for disaster recovery and business continuity. Organizations can maintain critical systems on-premises while using the cloud as a backup for noncritical workloads. In case of an emergency or failure of on-premises systems, the cloud infrastructure can take over, ensuring minimal disruption.
+- **Data synchronization**: Ensuring seamless data flow between onpremises and cloud environments can be challenging. Organizations need to implement strategies for real-time synchronization and ensure that data is updated consistently across both systems, especially when sensitive data needs to be handled securely. Large enterprises that handle a variety of workloads with different security, compliance, and performance requirements may benefit from a hybrid approach. For instance, an enterprise could run AI inference tasks in the cloud, while training models on-premises to ensure data privacy. A hybrid deployment can be ideal for disaster recovery and business continuity. Organizations can maintain critical systems on-premises while using the cloud as a backup for noncritical workloads. In case of an emergency or failure of on-premises systems, the cloud infrastructure can take over, ensuring minimal disruption.
 
 ### Edge Deployment for GenAI
 
@@ -6702,25 +6702,25 @@ Edge deployment involves running GenAI models on local devices or edge servers i
 
 Some of its **key benefits** includes
 
-• **Low latency**: By processing data locally at the source, edge deployment significantly reduces the delay or lag associated with sending data to a centralized server or cloud. This is crucial for applications where real-time responses are required, such as in autonomous vehicles, medical devices, or industrial robotics. For instance, autonomous vehicles need to make split-second decisions based on sensory input, so minimizing latency is vital to avoid accidents or delays.
+- **Low latency**: By processing data locally at the source, edge deployment significantly reduces the delay or lag associated with sending data to a centralized server or cloud. This is crucial for applications where real-time responses are required, such as in autonomous vehicles, medical devices, or industrial robotics. For instance, autonomous vehicles need to make split-second decisions based on sensory input, so minimizing latency is vital to avoid accidents or delays.
 
 **Improved data privacy**: Since data is processed locally, it doesn’t need to be transmitted to a remote cloud server, thus reducing the risk of data breaches or unauthorized access. This is particularly important in sectors like healthcare or finance, where sensitive personal data is involved. For example, edge-based AI applications in health monitoring systems can process sensitive health data locally on the device without the need to upload it to a server, preserving user privacy.
 
-• **Offline functionality**: Edge deployment allows AI models to function without a reliable or consistent internet connection. This is particularly beneficial in remote areas, like rural or disasterstricken regions, where internet connectivity may be intermittent or unavailable. An example of this would be an IoT-enabled agricultural system deployed in a field, where sensors collect data and process it on-site, even without a stable internet connection. Some of the notable **key challenges** with edge deployment include
+- **Offline functionality**: Edge deployment allows AI models to function without a reliable or consistent internet connection. This is particularly beneficial in remote areas, like rural or disasterstricken regions, where internet connectivity may be intermittent or unavailable. An example of this would be an IoT-enabled agricultural system deployed in a field, where sensors collect data and process it on-site, even without a stable internet connection. Some of the notable **key challenges** with edge deployment include
 
-• **Resource constraints**: Edge devices often have limited computational power, memory, and storage capacity compared to traditional cloud infrastructure. These constraints make it challenging to run large, resource-intensive models. As a result, smaller, more efficient models are required, which might not always achieve the same level of performance as their cloud-based counterparts. This is where model optimization techniques become essential.
+- **Resource constraints**: Edge devices often have limited computational power, memory, and storage capacity compared to traditional cloud infrastructure. These constraints make it challenging to run large, resource-intensive models. As a result, smaller, more efficient models are required, which might not always achieve the same level of performance as their cloud-based counterparts. This is where model optimization techniques become essential.
 
-• **Optimization needs**: To make models suitable for edge deployment, several optimization techniques are employed:
+- **Optimization needs**: To make models suitable for edge deployment, several optimization techniques are employed:
 
-• **Quantization**: Reduces the precision of the numbers in the
+- **Quantization**: Reduces the precision of the numbers in the
 
 model’s weights, thereby reducing the memory and computation required for inference.
 
-• **Pruning**: Involves removing less important neurons or connections within the model, reducing its size and improving processing speed without sacrificing too much accuracy.
+- **Pruning**: Involves removing less important neurons or connections within the model, reducing its size and improving processing speed without sacrificing too much accuracy.
 
 These techniques ensure that even with limited hardware, the model can still deliver useful outputs without requiring heavy computational resources.
 
-• **Deployment complexity**: Managing and updating multiple edge devices can be challenging, particularly when they are geographically dispersed. If a model requires retraining or updating, this must be done on each device, which can be cumbersome without efficient orchestration and management tools. Edge deployments often require over-the-air (OTA) updates, remote monitoring, and potentially autonomous mechanisms to update and maintain models.
+- **Deployment complexity**: Managing and updating multiple edge devices can be challenging, particularly when they are geographically dispersed. If a model requires retraining or updating, this must be done on each device, which can be cumbersome without efficient orchestration and management tools. Edge deployments often require over-the-air (OTA) updates, remote monitoring, and potentially autonomous mechanisms to update and maintain models.
 
 Many Internet of Things (IoT) devices are increasingly adopting edge AI to provide faster, localized decision-making. For example, smart cameras can analyze video footage directly on the device to detect security threats (such as unauthorized access) in realtime without needing to send footage to the cloud.
 
@@ -6728,15 +6728,15 @@ Self-driving cars rely heavily on edge AI for processing real-time data from sen
 
 **Typical tools/technologies for edge deployment:**
 
-• **NVIDIA Jetson**: The NVIDIA Jetson platform provides a series of development kits designed for edge AI applications. It supports running machine learning models directly on small, power-efficient devices, making it ideal for applications in robotics, drones, and IoT. Jetson devices come with powerful GPUs that accelerate AI workloads, enabling faster processing at the edge.
+- **NVIDIA Jetson**: The NVIDIA Jetson platform provides a series of development kits designed for edge AI applications. It supports running machine learning models directly on small, power-efficient devices, making it ideal for applications in robotics, drones, and IoT. Jetson devices come with powerful GPUs that accelerate AI workloads, enabling faster processing at the edge.
 
-• **ONNX Runtime**: ONNX (Open Neural Network Exchange) is a platform-independent framework that allows models trained in various machine learning frameworks (such as PyTorch, TensorFlow, or Scikit-learn) to be deployed on edge devices. ONNX Runtime is optimized for performance on diverse hardware, ensuring that AI models can run efficiently on edge devices, including CPUs and GPUs.
+- **ONNX Runtime**: ONNX (Open Neural Network Exchange) is a platform-independent framework that allows models trained in various machine learning frameworks (such as PyTorch, TensorFlow, or Scikit-learn) to be deployed on edge devices. ONNX Runtime is optimized for performance on diverse hardware, ensuring that AI models can run efficiently on edge devices, including CPUs and GPUs.
 
 **TensorRT**: TensorRT is a high-performance deep learning inference library developed by NVIDIA, designed to optimize models for deployment on NVIDIA GPUs. TensorRT performs optimizations such as precision calibration and layer fusion to speed up model inference. This tool is particularly useful for deploying deep learning models on edge devices that use NVIDIA hardware, improving both latency and power efficiency.
 
-• **TensorFlow Lite (TFLite)**: TensorFlow Lite is a lightweight version of TensorFlow designed for mobile and embedded devices. TFLite optimizes models for edge deployment by reducing their size and enhancing performance on devices with limited resources. It supports a variety of platforms, including Android, iOS, and embedded Linux systems, making it a popular choice for deploying AI models on IoT devices.
+- **TensorFlow Lite (TFLite)**: TensorFlow Lite is a lightweight version of TensorFlow designed for mobile and embedded devices. TFLite optimizes models for edge deployment by reducing their size and enhancing performance on devices with limited resources. It supports a variety of platforms, including Android, iOS, and embedded Linux systems, making it a popular choice for deploying AI models on IoT devices.
 
-• **Edge AI frameworks like Edge Impulse**: Edge Impulse is a platform that allows developers to create machine learning models for embedded devices. It specializes in enabling AI on low-power devices and optimizing models for edge deployment. The platform provides tools for data collection, model training, and deployment, making it easier to create and deploy AI-powered solutions at the edge.
+- **Edge AI frameworks like Edge Impulse**: Edge Impulse is a platform that allows developers to create machine learning models for embedded devices. It specializes in enabling AI on low-power devices and optimizing models for edge deployment. The platform provides tools for data collection, model training, and deployment, making it easier to create and deploy AI-powered solutions at the edge.
 
 ### Deployment Topologies
 
@@ -6750,27 +6750,27 @@ In a single-node topology (Figure 6-9), the application or AI model is deployed 
 
 ### Use cases:
 
-• Testing and experimentation
+- Testing and experimentation
 
-• Small AI applications with minimal processing requirements
+- Small AI applications with minimal processing requirements
 
-• Local development environments for training or inference
+- Local development environments for training or inference
 
 ### Advantages:
 
-• Simple to set up and manage
+- Simple to set up and manage
 
-• Low cost for small workloads
+- Low cost for small workloads
 
-• Ideal for development or proof-of-concept (PoC) environments
+- Ideal for development or proof-of-concept (PoC) environments
 
 ### Disadvantages:
 
-• Limited scalability (processing power and storage are constrained by the single node)
+- Limited scalability (processing power and storage are constrained by the single node)
 
-• High risk of failure if the single node goes down
+- High risk of failure if the single node goes down
 
-• Not suitable for high-traffic or resource-intensive applications
+- Not suitable for high-traffic or resource-intensive applications
 
 ![](images/page_317_image_2.jpg)
 
@@ -6782,27 +6782,27 @@ In a multinode or clustered topology (Figure 6-10), multiple nodes (servers or v
 
 ### Use cases:
 
-• Large-scale AI model training
+- Large-scale AI model training
 
-• High-traffic AI inference services (e.g., chatbots,
+- High-traffic AI inference services (e.g., chatbots,
 
 ### recommendation systems)
 
-• Data-intensive applications requiring distributed computing
+- Data-intensive applications requiring distributed computing
 
 ### Advantages:
 
-• Scalable to handle larger workloads and users
+- Scalable to handle larger workloads and users
 
-• Provides high availability and fault tolerance (if one node fails, others can take over)
+- Provides high availability and fault tolerance (if one node fails, others can take over)
 
-• Flexible for expansion (can add more nodes as demand increases)
+- Flexible for expansion (can add more nodes as demand increases)
 
 More complex to manage (requires orchestration and monitoring tools)
 
-• Higher cost due to the need for multiple servers or cloud instances
+- Higher cost due to the need for multiple servers or cloud instances
 
-• Data synchronization and consistency challenges across nodes
+- Data synchronization and consistency challenges across nodes
 
 ![](images/page_318_image_7.jpg)
 
@@ -6814,11 +6814,11 @@ In the microservices deployment topology, the application is divided into small,
 
 ### Use cases:
 
-• Complex, large-scale AI applications with multiple independent components (e.g., separate modules for data processing, model training, and inference)
+- Complex, large-scale AI applications with multiple independent components (e.g., separate modules for data processing, model training, and inference)
 
-• Systems requiring independent scaling of different components
+- Systems requiring independent scaling of different components
 
-• Applications with frequent updates or high levels of
+- Applications with frequent updates or high levels of
 
 experimentation
 
@@ -6826,17 +6826,17 @@ experimentation
 
 **Scalability**: Each service can be scaled independently based on load (e.g., scaling the model inference service without scaling the data preprocessing service)
 
-• **Fault isolation**: If one service fails, the others can continue functioning
+- **Fault isolation**: If one service fails, the others can continue functioning
 
-• Easy to update and deploy parts of the system independently
+- Easy to update and deploy parts of the system independently
 
 ### Disadvantages:
 
-• Complex to manage and deploy due to the need for service orchestration
+- Complex to manage and deploy due to the need for service orchestration
 
-• Increased communication overhead between services
+- Increased communication overhead between services
 
-• Requires robust monitoring, logging, and security mechanisms
+- Requires robust monitoring, logging, and security mechanisms
 
 ### 4. Serverless topology
 
@@ -6846,29 +6846,29 @@ and server management.
 
 ### Use cases:
 
-• Event-driven AI applications (e.g., image or text processing triggered by user input)
+- Event-driven AI applications (e.g., image or text processing triggered by user input)
 
-• Applications that require automatic scaling without the need for manual resource management
+- Applications that require automatic scaling without the need for manual resource management
 
-• Low-latency inference tasks with unpredictable demand
+- Low-latency inference tasks with unpredictable demand
 
 ### Advantages:
 
-• No need to manage infrastructure (reduces operational
+- No need to manage infrastructure (reduces operational
 
 ### overhead)
 
-• **Scalable based on demand**: Automatically scales up during high traffic and scales down during idle periods
+- **Scalable based on demand**: Automatically scales up during high traffic and scales down during idle periods
 
-• Cost-effective for applications with variable workloads
+- Cost-effective for applications with variable workloads
 
 ### (pay-per-use model)
 
 Cold start latency can be a concern for certain real-time applications
 
-• Limited control over the underlying infrastructure and resources
+- Limited control over the underlying infrastructure and resources
 
-• Potentially higher cost for high-demand or long-running tasks
+- Potentially higher cost for high-demand or long-running tasks
 
 ### 5. Distributed topology
 
@@ -6876,29 +6876,29 @@ Distributed deployment involves breaking down the workload across multiple geogr
 
 ### Use cases:
 
-• Large-scale AI training or inference tasks requiring significant compute resources spread across different locations (e.g., multiregion cloud deployments)
+- Large-scale AI training or inference tasks requiring significant compute resources spread across different locations (e.g., multiregion cloud deployments)
 
-• Global AI applications needing to serve users across multiple regions with low latency
+- Global AI applications needing to serve users across multiple regions with low latency
 
-• Distributed data processing applications that aggregate data from various sources for centralized AI models
+- Distributed data processing applications that aggregate data from various sources for centralized AI models
 
 ### Advantages:
 
-• Reduces latency by serving data and models from the closest geographical location
+- Reduces latency by serving data and models from the closest geographical location
 
-• **Enhanced fault tolerance and redundancy**: If one server or region fails, others can take over
+- **Enhanced fault tolerance and redundancy**: If one server or region fails, others can take over
 
-• Better resource utilization by distributing workloads and data
+- Better resource utilization by distributing workloads and data
 
 ### Disadvantages:
 
-• Complex to manage and synchronize data across
+- Complex to manage and synchronize data across
 
 ### distributed systems
 
-• Potentially higher networking costs due to communication between distributed nodes
+- Potentially higher networking costs due to communication between distributed nodes
 
-• Ensuring consistency and reliability of distributed data processing can be challenging
+- Ensuring consistency and reliability of distributed data processing can be challenging
 
 ### 6. Cloud-edge hybrid topology
 
@@ -6906,27 +6906,27 @@ This topology integrates both edge and cloud-based components. AI models can be 
 
 ### Use cases:
 
-• IoT and autonomous systems with real-time AI decision-making capabilities at the edge (e.g., smart factories, self-driving cars)
+- IoT and autonomous systems with real-time AI decision-making capabilities at the edge (e.g., smart factories, self-driving cars)
 
-• Remote applications that intermittently connect to the cloud for updates or processing while primarily functioning at the edge
+- Remote applications that intermittently connect to the cloud for updates or processing while primarily functioning at the edge
 
-• Large-scale AI systems that need to optimize latency, scalability, and security
+- Large-scale AI systems that need to optimize latency, scalability, and security
 
 ### Advantages:
 
-• Minimizes latency for real-time tasks by leveraging edge devices
+- Minimizes latency for real-time tasks by leveraging edge devices
 
-• Scalable cloud resources for training and processing without overloading edge devices
+- Scalable cloud resources for training and processing without overloading edge devices
 
-• Optimized cost by offloading only necessary tasks to the cloud and processing most data at the edge
+- Optimized cost by offloading only necessary tasks to the cloud and processing most data at the edge
 
 ### Disadvantages:
 
-• Complex orchestration between cloud and edge components
+- Complex orchestration between cloud and edge components
 
-• Ensuring synchronization and consistency of data between the cloud and edge devices
+- Ensuring synchronization and consistency of data between the cloud and edge devices
 
-• Challenges related to intermittent network connectivity in edge environments
+- Challenges related to intermittent network connectivity in edge environments
 
 ![](images/page_322_image_2.jpg)
 
@@ -6940,11 +6940,11 @@ Figure 6-11. Deployment block diagram of IDFE solution
 
 The deployment of this solution could be done manually to Azure Kubernetes or could be automated via DevOps release pipeline (refer Figure 6-11). Regardless of the approach, the following three core tasks must be completed to operationalize the solution effectively:
 
-• **Containerization**: Creating docker image of the entire solution
+- **Containerization**: Creating docker image of the entire solution
 
-• **Registry integration**: Build the docker image and push it into a container registry
+- **Registry integration**: Build the docker image and push it into a container registry
 
-• **Kubernetes Deployment**: Deploy the containerized image from Azure Container Registry onto the Azure Kubernetes cluster The following code snippets showcase the pipeline creation of these tasks in YAML file:
+- **Kubernetes Deployment**: Deploy the containerized image from Azure Container Registry onto the Azure Kubernetes cluster The following code snippets showcase the pipeline creation of these tasks in YAML file:
 
 ### Stage I: Creating Docker Image
 
@@ -7186,19 +7186,19 @@ Upon execution, it looks like below. All the tasks within each stage have been d
 
 If we are following manual approach of deploying to Azure Kubernetes Service via commands, then we follow the below steps. Note that below images are for reference steps only and PIIs are masked.
 
-• Create Azure Kubernetes Service by directly logging into Azure Portal (portal.azure.com) under your subscription. Choose your subscription, resource group, and cluster configurations.
+- Create Azure Kubernetes Service by directly logging into Azure Portal (portal.azure.com) under your subscription. Choose your subscription, resource group, and cluster configurations.
 
-• Once Kubernetes service is created, create a namespace within it to have logical grouping in your cluster. For example, front end code goes into different namespace than backend code. Or other related GenAI solutions go into different namespaces.
+- Once Kubernetes service is created, create a namespace within it to have logical grouping in your cluster. For example, front end code goes into different namespace than backend code. Or other related GenAI solutions go into different namespaces.
 
-• Some prerequisites before deploying to AKS
+- Some prerequisites before deploying to AKS
 
-• Should have installed “azure cli” and “Kubernetes cli” in system
+- Should have installed “azure cli” and “Kubernetes cli” in system
 
 ([https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?pivots=winget](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?pivots=winget)).
 
-• Kubernetes running in docker desktop. To start Kubernetes in docker desktop, go to its setting, select “Kubernetes,” choose “Enable Kubernetes,” and the click on “Apply & Restart.” Once Kubernetes is running, you may learn more on its command at [https://kubernetes.io/docs/reference/kubectl/](https://kubernetes.io/docs/reference/kubectl/) link.
+- Kubernetes running in docker desktop. To start Kubernetes in docker desktop, go to its setting, select “Kubernetes,” choose “Enable Kubernetes,” and the click on “Apply & Restart.” Once Kubernetes is running, you may learn more on its command at [https://kubernetes.io/docs/reference/kubectl/](https://kubernetes.io/docs/reference/kubectl/) link.
 
-• Create docker image in local docker desktop using “docker build” command.
+- Create docker image in local docker desktop using “docker build” command.
 
 •
 
@@ -7206,29 +7206,29 @@ Example,
 
 ![](images/page_334_image_11.jpg)
 
-• Next steps would be to login into Azure using “az login” to retrieve tenants and subscriptions for the selection.
+- Next steps would be to login into Azure using “az login” to retrieve tenants and subscriptions for the selection.
 
-• Next make sure you are logged into Azure Container Registry as well using the command “az acr login -n &lt;containerregistryname&gt;”
+- Next make sure you are logged into Azure Container Registry as well using the command “az acr login -n &lt;containerregistryname&gt;”
 
 ![](images/page_335_image_2.jpg)
 
-• Push the created image in azure container registry. Before pushing the image, run the docker image in your local to ensure it is working. Use “docker push” command to push the image into the container registry.
+- Push the created image in azure container registry. Before pushing the image, run the docker image in your local to ensure it is working. Use “docker push” command to push the image into the container registry.
 
 ![](images/page_335_image_4.jpg)
 
-• Once this step is done, you may check back your docker image in the azure container registry.
+- Once this step is done, you may check back your docker image in the azure container registry.
 
-• Run below set of “kubectl” commands to deploy the registered image into Azure Kubernetes.
+- Run below set of “kubectl” commands to deploy the registered image into Azure Kubernetes.
 
-• kubectl get pods -n &lt;namespace&gt;: This will give all pods within
+- kubectl get pods -n &lt;namespace&gt;: This will give all pods within
 
 the namespace.
 
-• kubectl get deployments -n &lt;namespace&gt;.
+- kubectl get deployments -n &lt;namespace&gt;.
 
-• kubectl apply -f &lt;yourymlfile&gt;.yml; make sure the YAML file points to azure container registry image name.
+- kubectl apply -f &lt;yourymlfile&gt;.yml; make sure the YAML file points to azure container registry image name.
 
-• kubectl rollout restart deployment -n &lt;namespace&gt;; this helps restarts all the services. If you have made a change in any existing service and repushed it again, then this command is essential to work with latest features.
+- kubectl rollout restart deployment -n &lt;namespace&gt;; this helps restarts all the services. If you have made a change in any existing service and repushed it again, then this command is essential to work with latest features.
 
 Once these steps are completed, your application would be deployed successfully to the Kubernetes cluster. Please refer to the official resources for the latest syntaxes on the “kubectl” commands to deploy your resource.
 
@@ -7276,25 +7276,25 @@ This chapter provides a comprehensive overview of the key issues, aiming to supp
 
 By the end of this chapter, you will
 
-• Understand the fundamental principles of responsible AI
+- Understand the fundamental principles of responsible AI
 
-• Reasons behind growing importance of responsible AI
+- Reasons behind growing importance of responsible AI
 
-• Few standard RAI frameworks by different organizations
+- Few standard RAI frameworks by different organizations
 
-• Understand what the different classifications/types of risks are
+- Understand what the different classifications/types of risks are
 
-• Taxonomy of generative AI risks
+- Taxonomy of generative AI risks
 
-• Examine the importance of ethical and risk-aware evaluation,
+- Examine the importance of ethical and risk-aware evaluation,
 
 ### including the prioritization of metrics that support responsible AI development.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
-• Learn about NIST AI Risk Management Framework
+- Learn about NIST AI Risk Management Framework
 
-• Understand the difference and commonality between RAI
+- Understand the difference and commonality between RAI
 
 ### frameworks and risk frameworks
 
@@ -7306,17 +7306,17 @@ Industry definitions of responsible artificial intelligence (RAI) consistently u
 
 The convergence of these perspectives—industry, academia, and regulatory bodies—around core themes such as ethics, transparency, accountability, safety and privacy, and a human-centric approach reflects a growing consensus on the foundational elements of responsible AI. While the emphasis may differ—industry often prioritizing practical implementation and governance and academia focusing on ethical theory and conceptual rigor—the underlying principles remain aligned. This shared understanding underscores a collective commitment to ensuring that AI technologies are developed and deployed in ways that are both socially responsible and ethically sound. If AI is not implemented responsibly, several significant risks and consequences are at stake:
 
-• **Harm to individuals and communities** Unchecked AI systems can perpetuate or even exacerbate discrimination, bias, and inequality, leading to unfair treatment in critical areas like hiring, lending, healthcare, and criminal justice.
+- **Harm to individuals and communities** Unchecked AI systems can perpetuate or even exacerbate discrimination, bias, and inequality, leading to unfair treatment in critical areas like hiring, lending, healthcare, and criminal justice.
 
-• **Loss of public trust** When AI systems make opaque, unexplainable, or harmful decisions, it erodes trust in both the technology and the organizations deploying it, potentially stalling innovation and adoption.
+- **Loss of public trust** When AI systems make opaque, unexplainable, or harmful decisions, it erodes trust in both the technology and the organizations deploying it, potentially stalling innovation and adoption.
 
-• **Regulatory and legal repercussions** Organizations may face fines, litigation, or stricter regulations for failing to meet ethical or legal standards related to privacy, safety, and fairness.
+- **Regulatory and legal repercussions** Organizations may face fines, litigation, or stricter regulations for failing to meet ethical or legal standards related to privacy, safety, and fairness.
 
-• **Security and privacy breaches** Irresponsible AI can increase vulnerability to data leaks, cyberattacks, and surveillance misuse, undermining user privacy and organizational integrity.
+- **Security and privacy breaches** Irresponsible AI can increase vulnerability to data leaks, cyberattacks, and surveillance misuse, undermining user privacy and organizational integrity.
 
-• **Reputational damage** High-profile failures or unethical uses of AI can severely damage a brand’s reputation, affecting customer loyalty, investor confidence, and market competitiveness.
+- **Reputational damage** High-profile failures or unethical uses of AI can severely damage a brand’s reputation, affecting customer loyalty, investor confidence, and market competitiveness.
 
-• **Misinformation and social instability** Generative AI tools can be exploited to spread fake news, deepfakes, or propaganda, amplifying misinformation and undermining democratic processes and societal cohesion.
+- **Misinformation and social instability** Generative AI tools can be exploited to spread fake news, deepfakes, or propaganda, amplifying misinformation and undermining democratic processes and societal cohesion.
 
 ### • Undermining human autonomy
 
@@ -7364,9 +7364,9 @@ Example          Loan approval systems, fraud         Chatbots, content generato
 
 Highlighted below are three major reasons behind the growing importance of responsible AI.
 
-• **Addressing the ethical and societal implications of AI** AI’s expanding influence—from customizing digital experiences to shaping high-stakes decisions in healthcare, finance, and beyond— demands a deep examination of its societal impact. Mounting concerns over algorithmic bias reinforcing systemic inequalities, opaque decision-making processes, privacy risks tied to massive data collection, and the unpredictable effects of complex AI models reveal the significant dangers of unregulated AI use. These issues reinforce the critical need for responsible AI, which ensures that AI systems are guided by ethical principles, respect for human rights, and a commitment to societal well-being. At its core, the rise of responsible AI reflects an urgent call to align technological advancement with the values that sustain human dignity and collective progress.
+- **Addressing the ethical and societal implications of AI** AI’s expanding influence—from customizing digital experiences to shaping high-stakes decisions in healthcare, finance, and beyond— demands a deep examination of its societal impact. Mounting concerns over algorithmic bias reinforcing systemic inequalities, opaque decision-making processes, privacy risks tied to massive data collection, and the unpredictable effects of complex AI models reveal the significant dangers of unregulated AI use. These issues reinforce the critical need for responsible AI, which ensures that AI systems are guided by ethical principles, respect for human rights, and a commitment to societal well-being. At its core, the rise of responsible AI reflects an urgent call to align technological advancement with the values that sustain human dignity and collective progress.
 
-• **Mitigating potential harms: bias, discrimination, and privacy**
+- **Mitigating potential harms: bias, discrimination, and privacy**
 
 **violations**
 
@@ -7380,7 +7380,7 @@ Moreover, the black box nature of large language and diffusion models complicate
 
 Moreover, AI systems typically require the collection and analysis of large volumes of personal data, which raises serious privacy and security concerns. If this sensitive information is mishandled, it can lead to data breaches, unauthorized access, and infringements on individuals’ privacy rights. Ensuring responsible use of AI involves strong data governance, the adoption of privacy-enhancing technologies, and strict compliance with data protection regulations to maintain user trust and safeguard personal information.
 
-• **Increasing regulatory focus on AI ethics and responsibility** The rapid advancement and widespread adoption of artificial intelligence have prompted governments and regulatory bodies around the world to prioritize the creation of frameworks that ensure its ethical development and responsible use. A leading example of this regulatory momentum is the European Union’s AI Act—the world’s first comprehensive legal framework dedicated to artificial intelligence. The AI Act adopts a risk-based classification system, categorizing AI applications into four tiers: unacceptable, high, limited, and minimal risk, with corresponding legal requirements. High-risk AI systems—those with the potential to significantly impact health, safety, or fundamental rights—must comply with stringent obligations, including rigorous risk assessments, high-quality data standards, transparency measures, human oversight, and technical robustness. To effectively navigate this evolving regulatory landscape, organizations involved in AI development and deployment must embed responsible AI principles into their operations from the outset. This involves building strong internal governance structures with clearly defined policies and procedures, conducting comprehensive risk assessments, ensuring data privacy and security, and promoting transparency and accountability in algorithmic decision-making. By taking these proactive steps, organizations not only ensure compliance with existing and forthcoming regulations but also build trust among stakeholders and reduce the likelihood of harm or reputational damage associated with irresponsible AI practices.
+- **Increasing regulatory focus on AI ethics and responsibility** The rapid advancement and widespread adoption of artificial intelligence have prompted governments and regulatory bodies around the world to prioritize the creation of frameworks that ensure its ethical development and responsible use. A leading example of this regulatory momentum is the European Union’s AI Act—the world’s first comprehensive legal framework dedicated to artificial intelligence. The AI Act adopts a risk-based classification system, categorizing AI applications into four tiers: unacceptable, high, limited, and minimal risk, with corresponding legal requirements. High-risk AI systems—those with the potential to significantly impact health, safety, or fundamental rights—must comply with stringent obligations, including rigorous risk assessments, high-quality data standards, transparency measures, human oversight, and technical robustness. To effectively navigate this evolving regulatory landscape, organizations involved in AI development and deployment must embed responsible AI principles into their operations from the outset. This involves building strong internal governance structures with clearly defined policies and procedures, conducting comprehensive risk assessments, ensuring data privacy and security, and promoting transparency and accountability in algorithmic decision-making. By taking these proactive steps, organizations not only ensure compliance with existing and forthcoming regulations but also build trust among stakeholders and reduce the likelihood of harm or reputational damage associated with irresponsible AI practices.
 
 ### Responsible AI Principles<sup>1</sup>
 
@@ -7388,105 +7388,105 @@ Let us look at standard responsible AI principles definitions as applied in mult
 
 **Fairness**
 
-• Is a cornerstone of responsible AI, demanding that AI systems operate without bias and deliver equitable outcomes for all individuals and groups.
+- Is a cornerstone of responsible AI, demanding that AI systems operate without bias and deliver equitable outcomes for all individuals and groups.
 
-• This principle is essential to prevent technology from reinforcing or exacerbating existing societal inequalities, ensuring that no one is subject to unjust or discriminatory treatment because of AI decision-making.
+- This principle is essential to prevent technology from reinforcing or exacerbating existing societal inequalities, ensuring that no one is subject to unjust or discriminatory treatment because of AI decision-making.
 
-• Achieving fairness in AI is inherently complex and requires a comprehensive strategy.
+- Achieving fairness in AI is inherently complex and requires a comprehensive strategy.
 
-• A critical starting point is ensuring diversity in data collection so that the training datasets reflect the full spectrum of human demographics and experiences, thereby minimizing inherent bias.
+- A critical starting point is ensuring diversity in data collection so that the training datasets reflect the full spectrum of human demographics and experiences, thereby minimizing inherent bias.
 
-• Additionally, algorithmic fairness techniques—mathematical tools that evaluate and promote equality across demographic groups— play a vital role in promoting impartiality.
+- Additionally, algorithmic fairness techniques—mathematical tools that evaluate and promote equality across demographic groups— play a vital role in promoting impartiality.
 
-• Ongoing monitoring and regular audits of AI systems are also essential, enabling organizations to identify and correct any emerging disparities, thus sustaining fairness throughout the system’s life cycle.
+- Ongoing monitoring and regular audits of AI systems are also essential, enabling organizations to identify and correct any emerging disparities, thus sustaining fairness throughout the system’s life cycle.
 
-• **Example**: In our IDFE project, ensuring lineage traces back to all contributing data sources helps avoid unintentional bias toward more dominant data pipelines. This promotes fairness in data representation and model outcomes.
+- **Example**: In our IDFE project, ensuring lineage traces back to all contributing data sources helps avoid unintentional bias toward more dominant data pipelines. This promotes fairness in data representation and model outcomes.
 
 ### Transparency
 
 This emphasizes openness about how AI systems operate—including the data they rely on, the logic behind their decision-making processes, and the limitations they possess.
 
-• Closely linked is the concept of explainability, which aims to ensure that the rationale behind AI-driven outcomes is understandable to users, developers, and other stakeholders.
+- Closely linked is the concept of explainability, which aims to ensure that the rationale behind AI-driven outcomes is understandable to users, developers, and other stakeholders.
 
-• Together, these principles are essential for fostering trust, enabling meaningful oversight, and ensuring accountability in AI deployment.
+- Together, these principles are essential for fostering trust, enabling meaningful oversight, and ensuring accountability in AI deployment.
 
-• Achieving transparency and explainability involves leveraging explainable AI (XAI) techniques that make complex models more interpretable.
+- Achieving transparency and explainability involves leveraging explainable AI (XAI) techniques that make complex models more interpretable.
 
-• Additionally, organizations should provide thorough documentation, user-friendly explanations, and visual tools that clarify how AI systems arrive at specific decisions, allowing stakeholders to make informed judgments and take corrective actions when necessary.
+- Additionally, organizations should provide thorough documentation, user-friendly explanations, and visual tools that clarify how AI systems arrive at specific decisions, allowing stakeholders to make informed judgments and take corrective actions when necessary.
 
-• **Example**: The IDFE output graph we generate provides clear visibility into the flow of data across systems. This transparency helps data engineers and auditors understand how a BI report or ML feature was derived, reducing black box effects in decision-making.
+- **Example**: The IDFE output graph we generate provides clear visibility into the flow of data across systems. This transparency helps data engineers and auditors understand how a BI report or ML feature was derived, reducing black box effects in decision-making.
 
 ### Reliability
 
-• Is one of the core pillars of responsible AI, emphasizing that AI systems must function dependably, securely, and without causing harm.
+- Is one of the core pillars of responsible AI, emphasizing that AI systems must function dependably, securely, and without causing harm.
 
-• Reliability refers to an AI system’s ability to consistently perform as intended under varying conditions.
+- Reliability refers to an AI system’s ability to consistently perform as intended under varying conditions.
 
-• **Example**: During the migration phase, if data provenance mapping flags missing or mismatched tables, it helps ensure that models or BI reports built on top of the migrated data remain reliable and consistent with the original system.
+- **Example**: During the migration phase, if data provenance mapping flags missing or mismatched tables, it helps ensure that models or BI reports built on top of the migrated data remain reliable and consistent with the original system.
 
 ### Robustness
 
 This refers to the capacity of AI systems to maintain reliable and consistent performance across a variety of conditions, including unexpected inputs, environmental changes, and adversarial threats.
 
-• A robust AI system must be resilient, continuing to function accurately even under stress or in the face of deliberate manipulation.
+- A robust AI system must be resilient, continuing to function accurately even under stress or in the face of deliberate manipulation.
 
-• This principle is essential for ensuring that AI technologies remain safe and dependable, especially in high-stakes environments where system failures could have serious consequences.
+- This principle is essential for ensuring that AI technologies remain safe and dependable, especially in high-stakes environments where system failures could have serious consequences.
 
-• Achieving robustness involves comprehensive testing and validation, exposure to diverse scenarios, and the deployment of strong security safeguards to defend against attacks or misuse.
+- Achieving robustness involves comprehensive testing and validation, exposure to diverse scenarios, and the deployment of strong security safeguards to defend against attacks or misuse.
 
-• **Example**: A robust AI-powered IDFE system can be extended to detect schema drifts or broken transformations during ETL pipeline failures. This early alerting will protect downstream systems from propagating corrupted or incomplete data.
+- **Example**: A robust AI-powered IDFE system can be extended to detect schema drifts or broken transformations during ETL pipeline failures. This early alerting will protect downstream systems from propagating corrupted or incomplete data.
 
 ### Safety
 
-• It concerns the prevention of unintended negative consequences— be they physical, psychological, or financial.
+- It concerns the prevention of unintended negative consequences— be they physical, psychological, or financial.
 
-• To uphold these principles, AI systems must undergo rigorous testing, validation, and monitoring across diverse scenarios.
+- To uphold these principles, AI systems must undergo rigorous testing, validation, and monitoring across diverse scenarios.
 
-• **Example**: In a generative AI content moderation tool, safety guardrails are critical to prevent hallucinated or inappropriate content from being displayed to users. For example, a travel chatbot suggesting “unsafe” destinations could be flagged and corrected.
+- **Example**: In a generative AI content moderation tool, safety guardrails are critical to prevent hallucinated or inappropriate content from being displayed to users. For example, a travel chatbot suggesting “unsafe” destinations could be flagged and corrected.
 
 ### Privacy and Security
 
-• It focuses on the ethical management of data and the protection of AI systems from unauthorized access, misuse, and cyber threats.
+- It focuses on the ethical management of data and the protection of AI systems from unauthorized access, misuse, and cyber threats.
 
 These principles emphasize data minimization, ensuring only essential information is collected and processed, and the application of strong encryption protocols to safeguard data at rest and in transit.
 
-• Access controls must be enforced to restrict data and system access to authorized individuals, while routine security audits are vital to identify and mitigate potential vulnerabilities.
+- Access controls must be enforced to restrict data and system access to authorized individuals, while routine security audits are vital to identify and mitigate potential vulnerabilities.
 
-• Adhering to applicable privacy regulations and data protection laws is a foundational requirement for maintaining trust and accountability in AI systems.
+- Adhering to applicable privacy regulations and data protection laws is a foundational requirement for maintaining trust and accountability in AI systems.
 
-• **Example**: In our IDFE tool, we trace scripts containing PII (e.g., email, phone numbers) through data pipelines. Masking or flagging these helps enforce privacy regulations (like GDPR) and ensures that sensitive data is not inadvertently exposed or used for training AI models.
+- **Example**: In our IDFE tool, we trace scripts containing PII (e.g., email, phone numbers) through data pipelines. Masking or flagging these helps enforce privacy regulations (like GDPR) and ensures that sensitive data is not inadvertently exposed or used for training AI models.
 
 ### Accountability
 
-• It centers on holding individuals and organizations responsible for the outcomes of AI systems throughout their life cycle—from design and development to deployment and use.
+- It centers on holding individuals and organizations responsible for the outcomes of AI systems throughout their life cycle—from design and development to deployment and use.
 
-• It underscores the importance of ensuring that AI is not the sole authority in critical decisions affecting people’s lives and calls for maintaining meaningful human oversight.
+- It underscores the importance of ensuring that AI is not the sole authority in critical decisions affecting people’s lives and calls for maintaining meaningful human oversight.
 
-• Achieving accountability requires defining clear ownership roles, maintaining detailed audit trails of AI actions and decisions, and establishing mechanisms for feedback and redress, allowing users to report concerns or contest AI-driven outcomes.
+- Achieving accountability requires defining clear ownership roles, maintaining detailed audit trails of AI actions and decisions, and establishing mechanisms for feedback and redress, allowing users to report concerns or contest AI-driven outcomes.
 
-• **Example**: The IDFE system could be extended to log who is making schema changes, when, and how they are impacting downstream datasets. This audit trail enables accountability for data quality and model performance degradation over time.
+- **Example**: The IDFE system could be extended to log who is making schema changes, when, and how they are impacting downstream datasets. This audit trail enables accountability for data quality and model performance degradation over time.
 
 ### Inclusiveness
 
 It highlights the imperative to design and develop AI systems that are accessible, equitable, and empowering for people of all backgrounds, abilities, and circumstances.
 
-• This principle seeks to avoid replicating historical biases and aims to ensure that the benefits of AI are broad and distributed.
+- This principle seeks to avoid replicating historical biases and aims to ensure that the benefits of AI are broad and distributed.
 
-• Achieving inclusiveness involves actively involving diverse voices— including underrepresented and marginalized communities—in AI design, development, and governance.
+- Achieving inclusiveness involves actively involving diverse voices— including underrepresented and marginalized communities—in AI design, development, and governance.
 
-• It also requires building AI tools that are usable by people with varying needs and offering alternatives or accommodations for those unable or unwilling to use AI-based solutions.
+- It also requires building AI tools that are usable by people with varying needs and offering alternatives or accommodations for those unable or unwilling to use AI-based solutions.
 
-• **Example**: When designing prompts or models for customer support across brands, ensuring the model is tested with diverse user personas (languages, accessibility needs, cultures) helps make the system more inclusive and usable by a global audience.
+- **Example**: When designing prompts or models for customer support across brands, ensuring the model is tested with diverse user personas (languages, accessibility needs, cultures) helps make the system more inclusive and usable by a global audience.
 
 ### Sustainability
 
-• It emphasizes the need to assess and reduce the environmental impact of AI technologies throughout their entire life cycle.
+- It emphasizes the need to assess and reduce the environmental impact of AI technologies throughout their entire life cycle.
 
-• As AI models grow in complexity, they demand substantial computational power and specialized hardware, both of which contribute to increased energy consumption and resource use.
+- As AI models grow in complexity, they demand substantial computational power and specialized hardware, both of which contribute to increased energy consumption and resource use.
 
-• This principle advocates strategies that minimize the ecological footprint of AI by improving energy efficiency, utilizing eco-friendly infrastructure, and considering the long-term environmental consequences of AI deployment.
+- This principle advocates strategies that minimize the ecological footprint of AI by improving energy efficiency, utilizing eco-friendly infrastructure, and considering the long-term environmental consequences of AI deployment.
 
-• It also encourages practices such as data minimization to lower processing requirements and the development of AI solutions that actively support climate action and environmental conservation.
+- It also encourages practices such as data minimization to lower processing requirements and the development of AI solutions that actively support climate action and environmental conservation.
 
 ### Example: Implementing lightweight, incremental data provenance
 
@@ -7769,39 +7769,39 @@ Table 7-6. Risk classification by intent
 
 ### Let us delve deep into a few of these risks (Figure 7-7).
 
-• **Data risks**: The quality, source, and handling of data used to train and operate generative AI models are pivotal. Risks include poor data quality leading to inaccurate outputs, biased data resulting in discriminatory outcomes, and privacy violations due to the inclusion or leakage of sensitive information.
+- **Data risks**: The quality, source, and handling of data used to train and operate generative AI models are pivotal. Risks include poor data quality leading to inaccurate outputs, biased data resulting in discriminatory outcomes, and privacy violations due to the inclusion or leakage of sensitive information.
 
-• **Risks from model development**: These include issues like biased training data, which can lead to discriminatory outputs, algorithmic flaws that generate inaccurate or harmful content, and vulnerabilities introduced during the model’s architecture design.
+- **Risks from model development**: These include issues like biased training data, which can lead to discriminatory outputs, algorithmic flaws that generate inaccurate or harmful content, and vulnerabilities introduced during the model’s architecture design.
 
-• **Risks from model evaluation**: Inadequate testing and evaluation processes may fail to identify critical flaws, biases, or vulnerabilities in Generative AI models, risking negative consequences postdeployment.
+- **Risks from model evaluation**: Inadequate testing and evaluation processes may fail to identify critical flaws, biases, or vulnerabilities in Generative AI models, risking negative consequences postdeployment.
 
-• **Risks from auditing**: The lack of transparency in some generative AI models complicates auditing, making it difficult to assess decisionmaking processes or identify potential risks and compliance issues.
+- **Risks from auditing**: The lack of transparency in some generative AI models complicates auditing, making it difficult to assess decisionmaking processes or identify potential risks and compliance issues.
 
-• **Risks from deployment**: Unsecured deployment environments expose generative AI systems to cyber threats, while insufficient user training increases the likelihood of misuse or overreliance on the technology.
+- **Risks from deployment**: Unsecured deployment environments expose generative AI systems to cyber threats, while insufficient user training increases the likelihood of misuse or overreliance on the technology.
 
-• **Cybersecurity risks**: This includes threats such as prompt injection attacks that manipulate model outputs, adversarial attacks that deceive AI systems, and data breaches that expose sensitive information.
+- **Cybersecurity risks**: This includes threats such as prompt injection attacks that manipulate model outputs, adversarial attacks that deceive AI systems, and data breaches that expose sensitive information.
 
 ![](images/page_365_image_2.jpg)
 
 Figure 7-7. Multiple risk factors in generative AI application
 
-• **Technical and operational risks**: These encompass the fundamental limitations and vulnerabilities inherent in the design, development, deployment, and functioning of generative AI systems. A key concern is the generation of unreliable or inaccurate outputs—most notably “hallucinations,” where models produce information that appears plausible but is factually incorrect. Such unreliability can stem from outdated training data, embedded biases, or insufficient context
+- **Technical and operational risks**: These encompass the fundamental limitations and vulnerabilities inherent in the design, development, deployment, and functioning of generative AI systems. A key concern is the generation of unreliable or inaccurate outputs—most notably “hallucinations,” where models produce information that appears plausible but is factually incorrect. Such unreliability can stem from outdated training data, embedded biases, or insufficient context
 
 awareness. In addition, data privacy and security risks are critical, with threats including inadvertent exposure of sensitive information, system breaches, and advanced adversarial tactics like prompt injection—where malicious inputs can manipulate the model into disclosing confidential data or executing unintended behaviors.
 
 These risks underscore the need for rigorous safeguards across the AI development life cycle.
 
-• **Ethical and social risks**: These risks center on the potential harm that generative AI could inflict on individuals and society, particularly through the perpetuation of biases, dissemination of harmful content, and violation of rights. Bias and fairness are significant ethical challenges, as generative AI models can inadvertently amplify biases embedded in training data, resulting in discriminatory outcomes and reinforcing harmful societal stereotypes. Additionally, generative AI’s ability to create toxic, violent, hateful, or degrading content poses substantial risks to psychological well-being and social cohesion. Intellectual property and copyright concerns also arise, particularly regarding the training of AI models on copyrighted materials and the potential infringement of intellectual property through generated content. In academic environments, the technology’s creative capabilities raise fears about plagiarism and cheating. Furthermore, the automation of tasks previously handled by humans stirs anxiety about job displacement and disruptions to the workforce, challenging the future landscape of employment across various sectors.
+- **Ethical and social risks**: These risks center on the potential harm that generative AI could inflict on individuals and society, particularly through the perpetuation of biases, dissemination of harmful content, and violation of rights. Bias and fairness are significant ethical challenges, as generative AI models can inadvertently amplify biases embedded in training data, resulting in discriminatory outcomes and reinforcing harmful societal stereotypes. Additionally, generative AI’s ability to create toxic, violent, hateful, or degrading content poses substantial risks to psychological well-being and social cohesion. Intellectual property and copyright concerns also arise, particularly regarding the training of AI models on copyrighted materials and the potential infringement of intellectual property through generated content. In academic environments, the technology’s creative capabilities raise fears about plagiarism and cheating. Furthermore, the automation of tasks previously handled by humans stirs anxiety about job displacement and disruptions to the workforce, challenging the future landscape of employment across various sectors.
 
-• **Legal and regulatory risks**: These risks involve the potential for noncompliance with evolving laws, regulations, and legal standards governing the development and deployment of generative AI. A primary concern is adherence to data privacy regulations such as GDPR and CPRA, especially in relation to the management of personal and sensitive data used for model training and operational deployment. With increasing regulatory scrutiny, AI systems— generative AI included—are facing stricter requirements for transparency, disclosure, and accountability. As the regulatory
+- **Legal and regulatory risks**: These risks involve the potential for noncompliance with evolving laws, regulations, and legal standards governing the development and deployment of generative AI. A primary concern is adherence to data privacy regulations such as GDPR and CPRA, especially in relation to the management of personal and sensitive data used for model training and operational deployment. With increasing regulatory scrutiny, AI systems— generative AI included—are facing stricter requirements for transparency, disclosure, and accountability. As the regulatory
 
 landscape for AI continues to evolve and remain uncertain, organizations adopting generative AI face significant challenges in ensuring consistent compliance with both existing and emerging legal frameworks.
 
-• **Human-AI interaction risks**: These risks stem from the intricate dynamics between humans and generative AI systems, encompassing issues of trust, dependence, and the potential for manipulation. Excessive reliance on AI, coupled with insufficient human oversight and validation, can result in undetected errors and inaccuracies. Additionally, the opacity of AI decision-making—often described as the “black box” problem—can undermine trust and obstruct accountability, further complicating effective human-AI collaboration.
+- **Human-AI interaction risks**: These risks stem from the intricate dynamics between humans and generative AI systems, encompassing issues of trust, dependence, and the potential for manipulation. Excessive reliance on AI, coupled with insufficient human oversight and validation, can result in undetected errors and inaccuracies. Additionally, the opacity of AI decision-making—often described as the “black box” problem—can undermine trust and obstruct accountability, further complicating effective human-AI collaboration.
 
-• **Individual risks**: Generative AI poses a variety of risks to individuals, including violations of privacy through the collection and potential misuse of personal data. Psychological harm may arise from exposure to toxic content, manipulation by AI systems, or the degradation of trust in digital interactions. Furthermore, individuals are at risk of discrimination due to biases embedded in AI models, and they may face a loss of opportunity if biased systems unjustly deny them access to services or resources. The overreliance on AI-generated content— especially when inaccurate—can also undermine critical thinking skills and decision-making abilities, further exacerbating individual vulnerabilities.
+- **Individual risks**: Generative AI poses a variety of risks to individuals, including violations of privacy through the collection and potential misuse of personal data. Psychological harm may arise from exposure to toxic content, manipulation by AI systems, or the degradation of trust in digital interactions. Furthermore, individuals are at risk of discrimination due to biases embedded in AI models, and they may face a loss of opportunity if biased systems unjustly deny them access to services or resources. The overreliance on AI-generated content— especially when inaccurate—can also undermine critical thinking skills and decision-making abilities, further exacerbating individual vulnerabilities.
 
-• **Organizational risks**: Organizations are exposed to a range of risks from generative AI, including financial losses due to fraud, cyberattacks, legal liabilities (such as intellectual property violations and privacy breaches), and diminished productivity stemming from reliance on inaccurate outputs. Their reputation is at significant risk from biased AI-generated content, the spread of misinformation, customer privacy breaches, or security incidents within their AI infrastructure. Operational disruptions and inefficiencies may arise from the unreliability of AI outputs, system failures, or excessive dependence on AI for critical tasks. Moreover, failure to comply with applicable regulations can lead to costly compliance violations and regulatory penalties related to data privacy, intellectual property, and AI-specific governance frameworks.
+- **Organizational risks**: Organizations are exposed to a range of risks from generative AI, including financial losses due to fraud, cyberattacks, legal liabilities (such as intellectual property violations and privacy breaches), and diminished productivity stemming from reliance on inaccurate outputs. Their reputation is at significant risk from biased AI-generated content, the spread of misinformation, customer privacy breaches, or security incidents within their AI infrastructure. Operational disruptions and inefficiencies may arise from the unreliability of AI outputs, system failures, or excessive dependence on AI for critical tasks. Moreover, failure to comply with applicable regulations can lead to costly compliance violations and regulatory penalties related to data privacy, intellectual property, and AI-specific governance frameworks.
 
 Table 7-7 and Figure 7-8 showcases these risk categories along with subdimensions and an example.
 
@@ -7865,95 +7865,95 @@ Organizations can adopt scoring approach to perform risk tiering for generative 
 
 In scoring approach, the risks are categorized as follows: **Inherent risk**: This refers to the fundamental or baseline level of risk that is intrinsic to a generative AI system, before any controls or mitigations are applied. These risks are baked into the system due to
 
-• The nature of the model architecture (e.g., transformer-based LLMs)
+- The nature of the model architecture (e.g., transformer-based LLMs)
 
-• The quality and diversity of training data
+- The quality and diversity of training data
 
-• Known limitations such as hallucinations, embedded bias, or data privacy concerns
+- Known limitations such as hallucinations, embedded bias, or data privacy concerns
 
 **Transient risk**: This refers to temporary or context-dependent risks that arise based on how, where, and when the generative AI system is used. These risks fluctuate over time and may evolve depending on the user, environment, or task. Examples:
 
-• A chatbot giving harmful advice due to prompt manipulation (e.g., prompt injection).
+- A chatbot giving harmful advice due to prompt manipulation (e.g., prompt injection).
 
 **Performance Risk**: This refers to risks related to how well the generative AI model performs against expectations or required standards. It captures accuracy, reliability, and robustness issues during inference. Examples:
 
-• Hallucinated or factually incorrect responses
+- Hallucinated or factually incorrect responses
 
-• Decline in model performance when deployed in a new domain (domain drift)
+- Decline in model performance when deployed in a new domain (domain drift)
 
-• Inconsistency in responses across similar prompts or tasks These three categories help in risk tiering by enabling organizations to
+- Inconsistency in responses across similar prompts or tasks These three categories help in risk tiering by enabling organizations to
 
-• Assess the intrinsic threat level (inherent)
+- Assess the intrinsic threat level (inherent)
 
-• Monitor situational risks during deployment (transient)
+- Monitor situational risks during deployment (transient)
 
-• Evaluate operational dependability (performance) Higher weights could be assigned to inherent risks which are identified in the development stage. This is followed by transient risks and then finally the least weightage given to performance risks. All of these combined to come with final risk score.
+- Evaluate operational dependability (performance) Higher weights could be assigned to inherent risks which are identified in the development stage. This is followed by transient risks and then finally the least weightage given to performance risks. All of these combined to come with final risk score.
 
 Having understood the way to measure the risk score, we must mitigate them. To mitigate the multifaceted risks associated with generative AI, especially those identified in the areas of inherent, transient, and performance risks, organizations should adopt a layered, end-to-end risk management approach.
 
 ### • Data governance and quality assurance
 
-• **Robust data curation**: Ensure training data is diverse, unbiased, and ethically sourced.
+- **Robust data curation**: Ensure training data is diverse, unbiased, and ethically sourced.
 
-• **Data lineage tracking**: Maintain visibility into where data comes from and how it flows through the system.
+- **Data lineage tracking**: Maintain visibility into where data comes from and how it flows through the system.
 
-• **PII scrubbing and anonymization**: Remove personally identifiable information from datasets before training or fine-tuning.
+- **PII scrubbing and anonymization**: Remove personally identifiable information from datasets before training or fine-tuning.
 
 ### • Model development best practices
 
-• **Bias audits and fairness testing**: Systematically test for demographic bias and fairness violations.
+- **Bias audits and fairness testing**: Systematically test for demographic bias and fairness violations.
 
-• **Differential privacy techniques**: Incorporate privacy-preserving techniques during training.
+- **Differential privacy techniques**: Incorporate privacy-preserving techniques during training.
 
-• **Explainability techniques**: Use interpretable models or post hoc explainers (e.g., LIME, SHAP) to understand and justify AI decisions.
+- **Explainability techniques**: Use interpretable models or post hoc explainers (e.g., LIME, SHAP) to understand and justify AI decisions.
 
 ### • Continuous model evaluation and monitoring
 
-• **Red teaming**: Simulate attacks (e.g., prompt injection, adversarial prompts) to test system resilience.
+- **Red teaming**: Simulate attacks (e.g., prompt injection, adversarial prompts) to test system resilience.
 
-• **Human-in-the-loop (HITL)**: Incorporate humans in high-risk or sensitive decision processes.
+- **Human-in-the-loop (HITL)**: Incorporate humans in high-risk or sensitive decision processes.
 
-• **Performance monitoring**: Continuously monitor accuracy, toxicity, and drift in production.
+- **Performance monitoring**: Continuously monitor accuracy, toxicity, and drift in production.
 
 Security and access controls **Prompt injection prevention**: Implement input sanitization and
 
 prompt pattern restrictions.
 
-• **Rate limiting and access policies**: Prevent misuse via rate limits and enforce role-based access.
+- **Rate limiting and access policies**: Prevent misuse via rate limits and enforce role-based access.
 
-• **Zero trust architecture**: Ensure API and system calls are authenticated, verified, and monitored.
+- **Zero trust architecture**: Ensure API and system calls are authenticated, verified, and monitored.
 
-• Policy, compliance, and regulatory readiness
+- Policy, compliance, and regulatory readiness
 
-• **Compliance mapping**: Align practices with GDPR, CPRA, EU AI Act, etc.
+- **Compliance mapping**: Align practices with GDPR, CPRA, EU AI Act, etc.
 
-• **Model cards and system cards**: Publish transparent documentation on capabilities, limitations, and risks.
+- **Model cards and system cards**: Publish transparent documentation on capabilities, limitations, and risks.
 
-• **Licensing and IP controls**: Use proper licensing models and restrict use cases where IP violations may arise.
+- **Licensing and IP controls**: Use proper licensing models and restrict use cases where IP violations may arise.
 
-• Organizational training and awareness
+- Organizational training and awareness
 
-• **AI literacy training**: Train employees on ethical AI use, red flags, and escalation paths.
+- **AI literacy training**: Train employees on ethical AI use, red flags, and escalation paths.
 
-• **Incident response protocols**: Establish playbooks for handling AI-related incidents, like hallucinations or misuse.
+- **Incident response protocols**: Establish playbooks for handling AI-related incidents, like hallucinations or misuse.
 
-• **Responsible AI committees**: Form internal governance bodies to oversee ethical implications and risk assessments.
+- **Responsible AI committees**: Form internal governance bodies to oversee ethical implications and risk assessments.
 
-• Risk tiering and governance frameworks
+- Risk tiering and governance frameworks
 
-• **Risk taxonomy + tiering**: Classify AI systems based on business impact, ethical sensitivity, and technical risk.
+- **Risk taxonomy + tiering**: Classify AI systems based on business impact, ethical sensitivity, and technical risk.
 
-• **Governance life cycle**: Implement end-to-end model governance—from ideation, development, evaluation, deployment to retirement.
+- **Governance life cycle**: Implement end-to-end model governance—from ideation, development, evaluation, deployment to retirement.
 
-• **Third-party risk assessment**: Vet vendors and external models for compliance with internal standards.
+- **Third-party risk assessment**: Vet vendors and external models for compliance with internal standards.
 
 Technological and architectural safeguards **Content moderation filters**: Apply postgeneration filtering (e.g.,
 
 toxicity classifiers, IP checkers).
 
-• **Multiagent oversight**: Use agentic AI architectures where agents validate or correct each other’s output.
+- **Multiagent oversight**: Use agentic AI architectures where agents validate or correct each other’s output.
 
-• **Shadow mode deployment**: Test models in parallel with existing systems before full rollout.
+- **Shadow mode deployment**: Test models in parallel with existing systems before full rollout.
 
 Shown in Table 7-8 is a comprehensive checklist-style matrix to help you embed critical AI risk mitigation approaches into your responsible AI Ops framework. It’s designed in a tiered format for clarity and alignment with risk categories like inherent risk, transient risk, and performance risk.
 
@@ -8033,9 +8033,9 @@ Cross-tier*    Third-party review Vet all external GenAI models and APIs (e.g., 
 
 \*Cross-tier risk refers to risks that span across multiple risk tiers or categories, making them harder to isolate, classify, and mitigate using traditional risk frameworks. In the context of AI risk tiering, where risks are often segmented into tiers like inherent risk, transient risk, and performance risk, a cross-tier risk
 
-• Impacts more than one tier simultaneously.
+- Impacts more than one tier simultaneously.
 
-• Triggers a chain reaction, where an issue in one tier leads to cascading effects in others, e.g., hallucinated content causing brand damage. This impacts performance and inherent risk tiers.
+- Triggers a chain reaction, where an issue in one tier leads to cascading effects in others, e.g., hallucinated content causing brand damage. This impacts performance and inherent risk tiers.
 
 It is important to manage cross-tier risks as their damage potential is high compared to any of the other individual risk category. Holistic auditing and an integrated governance framework must be applied to mitigate cross-tier risks. Table 7-9 showcases the generative AI risk matrix.
 
@@ -8072,15 +8072,15 @@ The NIST AI Risk Management Framework (AI RMF) is organized around four core, in
 
 Figure 7-9. NIST AI RMF core functions
 
-• **Govern** focuses on embedding a culture of risk management within the organization specific to AI systems. This involves establishing policies, defining roles and responsibilities, incorporating stakeholder feedback, and managing risks related to third-party components.
+- **Govern** focuses on embedding a culture of risk management within the organization specific to AI systems. This involves establishing policies, defining roles and responsibilities, incorporating stakeholder feedback, and managing risks related to third-party components.
 
 **Example**: Establish responsible GenAI use guidelines across departments, including content moderation and prompt safety reviews. Set procurement protocols for foundation models sourced from external vendors.
 
-• **Map** is about setting the context for risk by clearly defining the AI system’s purpose, intended benefits, legal and societal considerations, and potential impacts. **Example**: For a GenAI-powered content assistant, document intended use (e.g., internal document drafting) and explicitly state disallowed use cases (e.g., legal advice or medical diagnosis). Assess potential impact of generated misinformation.
+- **Map** is about setting the context for risk by clearly defining the AI system’s purpose, intended benefits, legal and societal considerations, and potential impacts. **Example**: For a GenAI-powered content assistant, document intended use (e.g., internal document drafting) and explicitly state disallowed use cases (e.g., legal advice or medical diagnosis). Assess potential impact of generated misinformation.
 
-• **Measure** leverages tools, metrics, and evaluation techniques to analyze, assess, benchmark, and monitor AI-related risks. It includes evaluating systems against trustworthiness criteria and establishing methods for tracking risks over time. **Example**: In IDFE solution, evaluate lineage completeness using labeled benchmark datasets to ensure traceability of generated insights. Measure hallucination rate, factual consistency, and bias in generated responses.
+- **Measure** leverages tools, metrics, and evaluation techniques to analyze, assess, benchmark, and monitor AI-related risks. It includes evaluating systems against trustworthiness criteria and establishing methods for tracking risks over time. **Example**: In IDFE solution, evaluate lineage completeness using labeled benchmark datasets to ensure traceability of generated insights. Measure hallucination rate, factual consistency, and bias in generated responses.
 
-• **Manage** involves the active mitigation of identified risks by prioritizing them, allocating resources effectively, implementing risk reduction strategies, and continuously evaluating the success of these efforts. **Example**: Implement hallucination detection pipelines and auto-flag content exceeding risk thresholds (e.g., PII leaks or toxic output). Roll out prompt rewriting strategies to mitigate unsafe generations.
+- **Manage** involves the active mitigation of identified risks by prioritizing them, allocating resources effectively, implementing risk reduction strategies, and continuously evaluating the success of these efforts. **Example**: Implement hallucination detection pipelines and auto-flag content exceeding risk thresholds (e.g., PII leaks or toxic output). Roll out prompt rewriting strategies to mitigate unsafe generations.
 
 Table 7-10. NIST AI RMF core functions with practical tools and practices for implementation
 
@@ -8093,33 +8093,33 @@ Table 7-10. NIST AI RMF core functions with practical tools and practices for im
 
 The NIST AI Risk Management Framework (AI RMF) identifies key characteristics that define a trustworthy AI system. Together, these characteristics support the development and deployment of AI systems that are ethical, responsible, and aligned with societal values. These include
 
-• **Valid and reliable**: The system consistently performs as intended, delivering accurate results over time.
+- **Valid and reliable**: The system consistently performs as intended, delivering accurate results over time.
 
-• **Safe**: It operates without posing risks to human life, health, property, or the environment under expected conditions.
+- **Safe**: It operates without posing risks to human life, health, property, or the environment under expected conditions.
 
-• **Secure and resilient**: The system upholds confidentiality, integrity, and availability and is capable of withstanding and recovering from adverse events or attacks.
+- **Secure and resilient**: The system upholds confidentiality, integrity, and availability and is capable of withstanding and recovering from adverse events or attacks.
 
-• **Accountable and transparent**: There are clearly defined responsibilities, and the system provides meaningful insight into how it functions and produces outcomes.
+- **Accountable and transparent**: There are clearly defined responsibilities, and the system provides meaningful insight into how it functions and produces outcomes.
 
 **Explainable and interpretable**: Its outputs can be understood by humans, enabling informed decision-making and oversight.
 
-• **Privacy-enhanced**: The system is designed to protect individual autonomy and safeguard sensitive data.
+- **Privacy-enhanced**: The system is designed to protect individual autonomy and safeguard sensitive data.
 
-• **Fair with harmful bias managed**: It actively addresses issues of equity and inclusivity by identifying and mitigating discriminatory outcomes.
+- **Fair with harmful bias managed**: It actively addresses issues of equity and inclusivity by identifying and mitigating discriminatory outcomes.
 
 When comparing standard responsible AI (RAI) frameworks with the NIST AI Risk Management Framework (AI RMF), several key similarities and distinctions emerge:
 
-• **Core focus**: A key similarity is the emphasis on risk management. While most RAI frameworks address risk, the NIST AI RMF places it at the centre of its structure, offering a clear, functional methodology— govern, map, measure, and manage—to assess, mitigate, and monitor AI-related risks. This contrasts with broader RAI frameworks, which often lean more heavily on high-level ethical principles and policy guidelines.
+- **Core focus**: A key similarity is the emphasis on risk management. While most RAI frameworks address risk, the NIST AI RMF places it at the centre of its structure, offering a clear, functional methodology— govern, map, measure, and manage—to assess, mitigate, and monitor AI-related risks. This contrasts with broader RAI frameworks, which often lean more heavily on high-level ethical principles and policy guidelines.
 
-• **Scope and actionability**: Standard RAI frameworks typically provide ethics-driven guidance, whereas the NIST AI RMF delivers a structured, operational framework specifically designed for managing risk across the entire AI life cycle. Its emphasis on the characteristics of trustworthy AI (e.g., safety, accountability, fairness) translates ethical principles into concrete, actionable system attributes.
+- **Scope and actionability**: Standard RAI frameworks typically provide ethics-driven guidance, whereas the NIST AI RMF delivers a structured, operational framework specifically designed for managing risk across the entire AI life cycle. Its emphasis on the characteristics of trustworthy AI (e.g., safety, accountability, fairness) translates ethical principles into concrete, actionable system attributes.
 
-• **Structure and flexibility**: The NIST AI RMF is intended to be adaptable across industries and use cases and is not a certifiable standard, unlike more prescriptive frameworks such as ISO 42001. In contrast, standard RAI frameworks vary in their level of structure, enforceability, and specificity.
+- **Structure and flexibility**: The NIST AI RMF is intended to be adaptable across industries and use cases and is not a certifiable standard, unlike more prescriptive frameworks such as ISO 42001. In contrast, standard RAI frameworks vary in their level of structure, enforceability, and specificity.
 
-• **Governance and compliance**: Some frameworks place strong emphasis on formal governance structures and regulatory compliance. While NIST encourages risk-informed governance, its “govern” function focuses on fostering a culture of risk awareness rather than prescribing formal compliance mechanisms.
+- **Governance and compliance**: Some frameworks place strong emphasis on formal governance structures and regulatory compliance. While NIST encourages risk-informed governance, its “govern” function focuses on fostering a culture of risk awareness rather than prescribing formal compliance mechanisms.
 
 **Global relevance**: Although developed in the United States, the NIST AI RMF aligns with international standards and best practices, making it relevant globally. Similarly, frameworks like ISO 42001 and the OECD AI Principles are recognized across borders and emphasize ethical use of AI on a global scale.
 
-• **Practical guidance and maturity modeling**: A distinct strength of the NIST AI RMF is its practicality and actionability—backed by a detailed playbook and an accompanying maturity model to help organizations assess their implementation progress. This stands in contrast to some RAI frameworks that may lack detailed operational guidance.
+- **Practical guidance and maturity modeling**: A distinct strength of the NIST AI RMF is its practicality and actionability—backed by a detailed playbook and an accompanying maturity model to help organizations assess their implementation progress. This stands in contrast to some RAI frameworks that may lack detailed operational guidance.
 
 Table 7-11 describes comparison between NIST and responsible AI.
 
@@ -8150,13 +8150,13 @@ As artificial intelligence continues to evolve and integrate into every facet of
 
 ### risks across the GenAI life cycle.
 
-• Integrate fairness and explainability checks directly into model
+- Integrate fairness and explainability checks directly into model
 
 ### development and data pipelines.
 
-• Conduct regular audits using tools like model cards, data sheets, or automated testing frameworks to surface emerging risks.
+- Conduct regular audits using tools like model cards, data sheets, or automated testing frameworks to surface emerging risks.
 
-• Use risk scores to prioritize mitigation strategies based on impact and likelihood within your domain.
+- Use risk scores to prioritize mitigation strategies based on impact and likelihood within your domain.
 
 Ultimately, building responsible AI is not just about avoiding failure; it’s about engineering trust. It’s about designing systems that uplift rather than oppress, that augment human decision-making rather than obscure it, and that scale innovation without compromising integrity. It doesn’t emerge by default—it starts with design intent, is shaped through every decision in the development process, and is sustained through ongoing vigilance. As a practitioner, policy maker, or leader, your choices define not just what AI can do, but what it should do.
 
@@ -8204,27 +8204,27 @@ For example, if the task is to extract structured fields from a standardized doc
 
 Here are a few key pointers:
 
-• **Avoid tech-first approaches**: Begin with the business problem and identify the right technological fit. Use GenAI when the task at hand requires language understanding, document parsing, summarizing, etc.
+- **Avoid tech-first approaches**: Begin with the business problem and identify the right technological fit. Use GenAI when the task at hand requires language understanding, document parsing, summarizing, etc.
 
-• **Define measurable outcomes**: Ensure every application aligns with an objective of improving a defined KPI that matters—cost savings, efficiency gains, user satisfaction, etc. For example, a GenAI solution that automates document summarization should be measured on time saved for processing the document, increased accuracy of summarization, and manual effort reduction.
+- **Define measurable outcomes**: Ensure every application aligns with an objective of improving a defined KPI that matters—cost savings, efficiency gains, user satisfaction, etc. For example, a GenAI solution that automates document summarization should be measured on time saved for processing the document, increased accuracy of summarization, and manual effort reduction.
 
-• **Account for cost and latency early**: In LLM-powered systems, token costs and API rate limits can scale quickly. Hence, we must take a few precautions such as
+- **Account for cost and latency early**: In LLM-powered systems, token costs and API rate limits can scale quickly. Hence, we must take a few precautions such as
 
-• **Right sizing model usage**: Not all functionalities need to be LLM-powered. Consider a hybrid approach where LLMs are invoked for some parts of the problem, while lower cost NLP alternatives with acceptable performance are used for other parts.
+- **Right sizing model usage**: Not all functionalities need to be LLM-powered. Consider a hybrid approach where LLMs are invoked for some parts of the problem, while lower cost NLP alternatives with acceptable performance are used for other parts.
 
-• **Use task-specific models**: Consider leveraging different LLMs for different workloads to balance cost, latency, and performance as applicable, for example, a lightweight embedding model for vectorization, a fast instruction-tuned model for classification, and a larger reasoning model for complex generation.
+- **Use task-specific models**: Consider leveraging different LLMs for different workloads to balance cost, latency, and performance as applicable, for example, a lightweight embedding model for vectorization, a fast instruction-tuned model for classification, and a larger reasoning model for complex generation.
 
-• Implement monitoring to track real-time token usage and spend through dashboards and generate alerts to prevent uncontrolled and escalated cloud/API costs.
+- Implement monitoring to track real-time token usage and spend through dashboards and generate alerts to prevent uncontrolled and escalated cloud/API costs.
 
 **Assess capabilities of base models**: Understand context window,
 
 modality support, accuracy, and latency trade-offs to choose best foundational model suited for the problem type.
 
-• Use conditional routing such as cache augmented generation (CAG) instead of always using retrieval-augmented generation (RAG).
+- Use conditional routing such as cache augmented generation (CAG) instead of always using retrieval-augmented generation (RAG).
 
-• Plan and design the way conversations or tasks persists, account for model context window limit, memory requirements and approaches such as summarization, truncation (keeping what is required), or external memory stores.
+- Plan and design the way conversations or tasks persists, account for model context window limit, memory requirements and approaches such as summarization, truncation (keeping what is required), or external memory stores.
 
-• Considering cost per task and returns, determine if the automation or experience is worth the additional inference cost.
+- Considering cost per task and returns, determine if the automation or experience is worth the additional inference cost.
 
 Aligning problem scope with business goals and technology constraints enables us to avoid overengineering and ensure a value-driven and manageable solution implementation.
 
@@ -8232,23 +8232,23 @@ Aligning problem scope with business goals and technology constraints enables us
 
 Design for long term, the solution must be able to evolve and adapt to changing business needs and advancement in models.
 
-• Decompose the solutions into well-defined modular blocks— ingestion, retrieval, LLM interaction layer, etc., each with clearly defined responsibilities and defined I/O interfaces. This makes it easier to update components independently.
+- Decompose the solutions into well-defined modular blocks— ingestion, retrieval, LLM interaction layer, etc., each with clearly defined responsibilities and defined I/O interfaces. This makes it easier to update components independently.
 
-• Loose coupling:
+- Loose coupling:
 
-• Keep LLM interaction layer decoupled, enabling not just model
+- Keep LLM interaction layer decoupled, enabling not just model
 
 switching but also context switching just a configuration away without affecting the entire code base to make the solution functional and portable across clouds or different model providers and help prevent vendor lock-in.
 
 Use adapter pattern for language model interaction enabling support for multimodal or multilingual upgrades if required.
 
-• Avoid hard coding model-specific logic.
+- Avoid hard coding model-specific logic.
 
-• Make components independently deployable and testable. Package each module into containerized microservices, allowing easier customization to address new requirements. This enables us to either extend or replace the original functionality without updating or touching other parts of the original code.
+- Make components independently deployable and testable. Package each module into containerized microservices, allowing easier customization to address new requirements. This enables us to either extend or replace the original functionality without updating or touching other parts of the original code.
 
-• **Plan for plug-and-play**: Use configuration-driven design, e.g., external prompt library, YAML-based definitions, etc., to minimize code changes while altering or extending capabilities.
+- **Plan for plug-and-play**: Use configuration-driven design, e.g., external prompt library, YAML-based definitions, etc., to minimize code changes while altering or extending capabilities.
 
-• **Maintain semantic versioning of modules for compatibility tracking**: Semantic versioning follows [Major.Minor.Patch] format, e.g., 2.4.7, to clearly track and indicate changes, new features, or bug fixes.
+- **Maintain semantic versioning of modules for compatibility tracking**: Semantic versioning follows [Major.Minor.Patch] format, e.g., 2.4.7, to clearly track and indicate changes, new features, or bug fixes.
 
 These design principles will ensure that the solution remains valid, extendable, maintainable, and scalable.
 
@@ -8260,13 +8260,13 @@ As GenAI systems often access and generate sensitive or business-critical data, 
 
 ### • Enforce role-based access control at each layer:
 
-• Ensure secure access to all layers—data lakes, BLOB storage, vector DB, APIs, and LLM endpoints.
+- Ensure secure access to all layers—data lakes, BLOB storage, vector DB, APIs, and LLM endpoints.
 
-• Use role-based access control (RBAC), managed entities, and cloud-native identity services e.g., Azure Entra ID (formerly known as Azure AD) to govern identity and access.
+- Use role-based access control (RBAC), managed entities, and cloud-native identity services e.g., Azure Entra ID (formerly known as Azure AD) to govern identity and access.
 
 ### • Secure data at rest and in transit:
 
-• At rest, use server-side encryption for all stored data.
+- At rest, use server-side encryption for all stored data.
 
 ### In transit, ensure TLS encryption is enforced for all
 
@@ -8274,31 +8274,31 @@ As GenAI systems often access and generate sensitive or business-critical data, 
 
 end, and databases.
 
-• Avoid exposing inference endpoints publicly:
+- Avoid exposing inference endpoints publicly:
 
-• Route the LLM calls through API gateways and private endpoints.
+- Route the LLM calls through API gateways and private endpoints.
 
-• Use network rules and firewall to restrict external access.
+- Use network rules and firewall to restrict external access.
 
-• **Apply field-level data classification and masking**: Classify fields and tag them as PII (personally identifiable information), PCI (payment card information—financial/payment data), PHI (protected health information—health/medical data), or confidential business data so that the prompts and retrieval layers access only the relevant data.
+- **Apply field-level data classification and masking**: Classify fields and tag them as PII (personally identifiable information), PCI (payment card information—financial/payment data), PHI (protected health information—health/medical data), or confidential business data so that the prompts and retrieval layers access only the relevant data.
 
-• Only send contextually relevant data to the LLM; limit LLM’s context—minimize exposure.
+- Only send contextually relevant data to the LLM; limit LLM’s context—minimize exposure.
 
-• Apply masking or redaction as needed before sending as context to the LLM.
+- Apply masking or redaction as needed before sending as context to the LLM.
 
-• Anonymize personally identifiable information (PII) before processing.
+- Anonymize personally identifiable information (PII) before processing.
 
-• Maintain audit trails and usage logs for compliance:
+- Maintain audit trails and usage logs for compliance:
 
-• Log every call including user query, model version, context
+- Log every call including user query, model version, context
 
 provided if used for enabling the answer, user ID, timestamp, output and metadata.
 
-• Integrate logs into existing SIEM/SOC workflows, e.g., Splunk, to enable centralized monitoring, anomaly detection, and incident creation.
+- Integrate logs into existing SIEM/SOC workflows, e.g., Splunk, to enable centralized monitoring, anomaly detection, and incident creation.
 
-• Secure keys, token, connection strings, and model credentials using a secrets manager such as Azure key vault. Never hardcode these details in the code itself.
+- Secure keys, token, connection strings, and model credentials using a secrets manager such as Azure key vault. Never hardcode these details in the code itself.
 
-• Ensure to select the appropriate “no data retention” option when choosing the model’s endpoint, e.g., Azure OpenAI’s “no-log” endpoints.
+- Ensure to select the appropriate “no data retention” option when choosing the model’s endpoint, e.g., Azure OpenAI’s “no-log” endpoints.
 
 Always operate with the principle of least privilege. Grant only the minimum necessary access at each layer—data stores, UI, model, services, and APIs. Never assume trust between services.
 
@@ -8306,17 +8306,17 @@ Always operate with the principle of least privilege. Grant only the minimum nec
 
 Prioritize and optimize based on what matters the most for your use case, whether it’s delivering faster and quicker responses or generating accurate output. **Latency—critical use cases:**
 
-• Use smaller and quantized models for your tasks, such as text-
+- Use smaller and quantized models for your tasks, such as text-
 
 ### embedding-3-small for fast vectorization.
 
-• Prefer lightweight optimized model, e.g., GPT-4o-mini, for low-
+- Prefer lightweight optimized model, e.g., GPT-4o-mini, for low-
 
 ### latency environments when full model precision isn’t required.
 
-• Minimize token input—use techniques like relevant context filtering, summary chaining, and memory pruning.
+- Minimize token input—use techniques like relevant context filtering, summary chaining, and memory pruning.
 
-• Parallelize retrievals—use async calls for multiindex or multisource retrieval.
+- Parallelize retrievals—use async calls for multiindex or multisource retrieval.
 
 ### Accuracy—critical use cases:
 
@@ -8337,11 +8337,11 @@ We run A/B tests with two variants: variant A with single-pass and variant B wit
 
 Assumptions for the calculation:
 
-• **Inference cost**: \$0.05 per API call; multipass reasoning requires \~1.5 times more calls.
+- **Inference cost**: \$0.05 per API call; multipass reasoning requires \~1.5 times more calls.
 
-• \~2000 tasks per month. Average FTE cost for rework: \$20 per task.
+- \~2000 tasks per month. Average FTE cost for rework: \$20 per task.
 
-• **Error rates**: Single pass \~30%, multipass \~15%.
+- **Error rates**: Single pass \~30%, multipass \~15%.
 
 The net benefit is \$5,500/month despite higher inference cost for multipass.
 
@@ -8365,9 +8365,9 @@ By limiting LLM invocations to cases that truly require advanced language unders
 
 This approach ensures optimal utilization of computational resources and enhances system efficiency. Moreover, it improves application scalability by enabling the system to manage high volumes of concurrent requests without straining the inference infrastructure. Below are some effective ways for streamlining LLM calls:
 
-• **Apply conditional logic routing**: Implement a pre-LLM filter layer to classify queries using keyword detection, regex, metadata tagging, or classification models to route them to the appropriate compute layer—databases, APIs, or cached logic.
+- **Apply conditional logic routing**: Implement a pre-LLM filter layer to classify queries using keyword detection, regex, metadata tagging, or classification models to route them to the appropriate compute layer—databases, APIs, or cached logic.
 
-• Bypass LLMs when
+- Bypass LLMs when
 
 ## • A valid vector store result exists in the cache such as Redis. • Answer can be fetched directly from a structured database (e.g.,
 
@@ -8387,19 +8387,19 @@ performance, reduces unnecessary hits, and scales well as data grows.
 
 Create smaller indexes with similar information within a vector database that gets used for retrieval. This enables us to retrieve data from several sources simultaneously, which not only accelerates response time but also enables the system to compare multiple different results before selecting the most accurate ones.
 
-• Use metadata tagging (e.g., doc type, tags, source) at the time of indexing. This helps in filtering data before actual retrieval, improving precision.
+- Use metadata tagging (e.g., doc type, tags, source) at the time of indexing. This helps in filtering data before actual retrieval, improving precision.
 
-• **Chunking strategy**: Break documents into semantically coherent blocks.
+- **Chunking strategy**: Break documents into semantically coherent blocks.
 
-• Avoid breaking structured content such as tables or
+- Avoid breaking structured content such as tables or
 
 diagrams midway.
 
-• Keep problem–solution pairs, paragraphs, or steps as single chunks.
+- Keep problem–solution pairs, paragraphs, or steps as single chunks.
 
-• Dynamic index routing: • Map keywords to specific indexes.
+- Dynamic index routing: • Map keywords to specific indexes.
 
-• Use prompt routing logic to invoke targeted subindexes. Figure 8-1 depicts a conceptual index routing flow.
+- Use prompt routing logic to invoke targeted subindexes. Figure 8-1 depicts a conceptual index routing flow.
 
 ![](images/page_393_image_11.jpg)
 
@@ -8409,49 +8409,49 @@ diagrams midway.
 
 This is a foundational requirement for production grade systems as it directly influences the reliability and trustworthiness of the system. Here are some key things to keep in mind:
 
-• **Schedule routine ingestion and indexing jobs**: Automate ingestion from source systems using custom schedulers or tools like Azure Data Factory. Depending on the business criticality, run hourly or daily CRON jobs.
+- **Schedule routine ingestion and indexing jobs**: Automate ingestion from source systems using custom schedulers or tools like Azure Data Factory. Depending on the business criticality, run hourly or daily CRON jobs.
 
-• Implement change detection logic on source documents using timestamps and content checksum and update vectors accordingly by recomputing embeddings only for changed or new files.
+- Implement change detection logic on source documents using timestamps and content checksum and update vectors accordingly by recomputing embeddings only for changed or new files.
 
-• Enable delta vector updates in vector databases like Azure AI Search to avoid full reindexing.
+- Enable delta vector updates in vector databases like Azure AI Search to avoid full reindexing.
 
-• Maintain document versioning log in your vector database or metadata store to track document versions and invalidate or mark older embeddings as inactive or delete them.
+- Maintain document versioning log in your vector database or metadata store to track document versions and invalidate or mark older embeddings as inactive or delete them.
 
-• Use metadata filters to ensure valid and relevant information is retrieved.
+- Use metadata filters to ensure valid and relevant information is retrieved.
 
-• If data is cached, ensure that it is cleared or refreshed when the underlying content is changed.
+- If data is cached, ensure that it is cleared or refreshed when the underlying content is changed.
 
 ### Build Self-Regulating and Auditable Systems
 
 In industries such as healthcare, finance, and legal services, the need for transparency, auditability, accountability, and explainability becomes important. While implementing use cases for such highly regulated industries, it is critical for GenAI systems to explain themselves and track the origin of any generated text. Explainability and observability must be designed in the system from the start. Here are a few key practices to keep in mind:
 
-• Enable traceability from output back to the source—for every generated answer, log the chunk IDs, document details, sources, and versions that contributed to the response.
+- Enable traceability from output back to the source—for every generated answer, log the chunk IDs, document details, sources, and versions that contributed to the response.
 
 Use system prompts or chain-of-thought prompts to generate rationale for traces. Log the intermediate reasonings to enable the developers to trace the thinking process.
 
-• Log every LLM invocation with metadata like timestamp, user ID, prompt template version, model version, query asked, context retrieved, tokens used, and model response.
+- Log every LLM invocation with metadata like timestamp, user ID, prompt template version, model version, query asked, context retrieved, tokens used, and model response.
 
-• Maintain metadata fields such as “modified by,” “modified on,” “created by,” and “created on.” This will help in root cause analysis during content disputes.
+- Maintain metadata fields such as “modified by,” “modified on,” “created by,” and “created on.” This will help in root cause analysis during content disputes.
 
 ## Build for Operational Adaptability and Self-Evolution
 
 Finally, as the underlying data, business context, or user expectations evolve, the system should be able to adapt and evolve without complete redesign. While modular design lays the foundation, adaptability ensures the system evolves to the changes as operationalized. Here are a few key pointers to enable adaptability:
 
-• Enable real-time or scheduled updates to key components like prompt templates, inference parameters, and indexes. Use configuration-driven architecture.
+- Enable real-time or scheduled updates to key components like prompt templates, inference parameters, and indexes. Use configuration-driven architecture.
 
-• Use dynamic embeddings to account for new data especially where real-time information is critical.
+- Use dynamic embeddings to account for new data especially where real-time information is critical.
 
-• Based on the use case, either establish scheduled jobs to reembed and reindex or implement change detections on source data to trigger reindexing to keep indexes fresh and aligned with knowledge base.
+- Based on the use case, either establish scheduled jobs to reembed and reindex or implement change detections on source data to trigger reindexing to keep indexes fresh and aligned with knowledge base.
 
-• Consider time-sensitive logic for RAG systems—e.g., fetch from nearest “data-to-query” index to ensure freshness.
+- Consider time-sensitive logic for RAG systems—e.g., fetch from nearest “data-to-query” index to ensure freshness.
 
-• Enable reconfigurability—store parameters, feature flags, etc., in config files or dynamic stores such as Azure App Configuration to help the operational team evolve the system post deployment without relying on engineering cycles.
+- Enable reconfigurability—store parameters, feature flags, etc., in config files or dynamic stores such as Azure App Configuration to help the operational team evolve the system post deployment without relying on engineering cycles.
 
 ### Enable pluggable deployment of new logic, integration, or enhancements without disrupting the core pipeline—architect components to support runtime plugins. Allow runtime configuration that can be enabled or disabled through an administrative interface without the need of code deployment, e.g., swap chunking logic for
 
 different document types via a plugin defined in a configuration file.
 
-• Support rapid experimentation by building a test mode to plug in new modules or models and compare output against current production logic for A/B or shadow evaluation.
+- Support rapid experimentation by building a test mode to plug in new modules or models and compare output against current production logic for A/B or shadow evaluation.
 
 ### Evaluation Considerations
 
@@ -8461,31 +8461,31 @@ In this section, we will cover key pointers to ensure that the system remains ef
 
 Continuous evaluation ensures that the system maintains its expected quality, mitigates drifts, and adapts to evolving user needs. It will help catch issues proactively and provide relevant insights to improve the system. Here are some recommended practices that you should follow:
 
-• Log all interactions and label failure cases.
+- Log all interactions and label failure cases.
 
-• Track metrics such as accuracy, relevance, latency, token usage, and hallucination rates and link them to business KPIs such as reduced effort and higher customer satisfaction score.
+- Track metrics such as accuracy, relevance, latency, token usage, and hallucination rates and link them to business KPIs such as reduced effort and higher customer satisfaction score.
 
-• Use human-in-the-loop validation to maintain quality assurance.
+- Use human-in-the-loop validation to maintain quality assurance.
 
-• Use reconciliation scripts to compare system output with gold standard.
+- Use reconciliation scripts to compare system output with gold standard.
 
-• Use benchmarks like HELM, G-Eval, and MT-Bench where appropriate.
+- Use benchmarks like HELM, G-Eval, and MT-Bench where appropriate.
 
-• Integrate bias detection, content safety checks, and fairness audits.
+- Integrate bias detection, content safety checks, and fairness audits.
 
 ### Active Learning—Let the Model Learn As It Works
 
 Active learning helps improve the models iteratively by learning from its errors or uncertain responses with human help. This will ensure that the system is learning continuously and is not stuck with the learning present at launch. As we deploy in a production environment, it becomes important that the solution functions properly by learning from real-world interaction and feedback, improving over time and becoming more resilient and effective. Key practices include
 
-• **Capture user feedback**: Add thumbs-up/down, comment boxes, or star ratings in UI to understand the user satisfaction and response quality.
+- **Capture user feedback**: Add thumbs-up/down, comment boxes, or star ratings in UI to understand the user satisfaction and response quality.
 
-• **Label errors**: Identify failed queries (e.g., hallucinated responses, low confidence) and tag them for analysis and dataset curation.
+- **Label errors**: Identify failed queries (e.g., hallucinated responses, low confidence) and tag them for analysis and dataset curation.
 
-• **Remediation**: Fine-tune or re-RAG:
+- **Remediation**: Fine-tune or re-RAG:
 
 ## • If errors are pattern-based, use the flagged examples to fine-tune the model using services like Azure OpenAI’s fine-tuning APIs. • If errors are retrieval-based, e.g., missing or irrelevant documents, enrich the index or improve chunking and metadata.
 
-• **Align remediation to product sprint cycle**: Align retraining with
+- **Align remediation to product sprint cycle**: Align retraining with
 
 ### Agile workflows, e.g., run shadow evaluations daily, collect and aggregate error labels weekly and then retrain/reindex in sync with the product sprint reviews biweekly.
 

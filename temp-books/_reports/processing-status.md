@@ -140,3 +140,72 @@
 - 当时的执行阻塞：原分支记录本地 CodexPro 工作区连接失败，无法启动本地执行器或子 Agent；为避免未经逐本审查的批量改写，没有修改原始书稿或删除图片资源。
 
 以上记录仅用于保留本轮工作的起点、原始盘点数据和决策背景，不应被解释为当前仍处于阻塞状态。
+
+
+## R3.1 第二轮格式化记录（2026-12-12）
+
+### 本轮范围与边界
+
+- 基于 `main` 当前版本执行，扫描 `temp-books/` 下全部 31 份书稿 Markdown（30 个书籍子目录中的 `index.md`，以及根目录的 `构建Agentic AI系统.md`）；`_reports/` 不计入书稿数量。
+- 本轮是增量格式修复，不代表 31 份书稿已全部通过 R3.1。
+- 仅对代码围栏外、能够高置信识别的行首列表标记和标题结构进行修改；没有总结、压缩或改写作者正文。
+- 未删除图片文件，未改名图片，未改动图片引用路径。
+
+### 本轮实际完成
+
+1. **列表语法归一化：** 18 份文档共规范化 5,412 行列表标记，包括行首项目符号、明确的转义有序列表编号，以及上下文可确认的短横线子列表。其余 13 份文档在本轮未发现需要执行这类高置信修改的行，不据此判定它们已通过完整格式验收。
+2. **《Agentic Artificial Intelligence》：**
+   - 移除已由正文结构覆盖的顶部目录块（184 行）。
+   - 合并 19 组被拆开的 Part / Chapter 编号与标题。
+   - 将 556 处原有独立粗体主题行恢复为 Markdown 标题层级。
+   - 当前标题数量：H1 1、H2 14、H3 96、H4 402、H5 45、H6 0；未发现标题层级跳级。
+   - 54 条图片引用保持不变。
+3. **《Master Manus AI》：**
+   - 将 225 个有明确结构证据的纯文字标题恢复为 Markdown 标题：H2 29、H3 197。
+   - 清理 13 行孤立反斜杠转换杂质，并拆分 1 处与正文粘连的转义标题标记。
+   - 同步规范化 813 行列表标记；2 条图片引用保持不变；未发现标题层级跳级。
+4. **《Building AI Agent Platforms》：**
+   - 将 18 条目录章节项转换为真正的 Markdown 无序列表。
+   - 将 17 个误用 H6 的 Warning / Note / Tip / Figure / Example 标签恢复为正文标签或图注；当前 H6 为 0。
+   - 14 条图片引用保持不变。
+5. **根目录《构建Agentic AI系统.md》：** 规范化 743 行列表标记；原有 3 条缺失图片资源引用仍予保留，没有猜测图片内容或删除引用。
+
+### 列表处理文件明细
+
+| 文件 | 规范化列表标记行数 |
+|---|---:|
+| `AI Agent Mastery/index.md` | 12 |
+| `AI Agent Skills for Claude Codex and Beyond/index.md` | 48 |
+| `AI Agents and Applications/index.md` | 33 |
+| `AI Agents in Action/index.md` | 136 |
+| `AI Strategy 2025/index.md` | 184 |
+| `Agentic AI for Cybersecurity/index.md` | 34 |
+| `Agentic Artificial Intelligence/index.md` | 791 |
+| `Claude AI Bible/index.md` | 11 |
+| `Enterprise Guide for Generative AI/index.md` | 1,131 |
+| `Master Manus AI/index.md` | 813 |
+| `Mastering AI Agents - Evaluation Guide/index.md` | 134 |
+| `Mastering AI Agents - Practical Handbook/index.md` | 975 |
+| `Mastering LangChain and LangGraph/index.md` | 11 |
+| `Mastering RAG for AI Agents/index.md` | 47 |
+| `Systems Thinking for Agentic AI - Architect Guide/index.md` | 35 |
+| `Systems Thinking for Agentic AI - RAG and MCP/index.md` | 266 |
+| `The Bible of Agentic AI Systems/index.md` | 8 |
+| `构建Agentic AI系统.md` | 743 |
+| **合计** | **5,412** |
+
+### 图片与待复核状态
+
+- 本轮没有取得全部图片资源的可视化证据，因此**没有声称完成图片 OCR、图片分类或逐图验收**。
+- 《Next-Gen Chatbots and RAG》中的 512 条图片引用仍待逐图识别；本轮没有删除或替换。
+- 《构建Agentic AI系统.md》中的 3 条缺失图片引用仍待补充原图后复核。
+- 所有本轮未实际检查的图片、表格、OCR 疑点和内容级结构问题继续保持待复核状态。
+
+### 后续未完成项
+
+- 对其余书稿继续进行语义标题层级、纯文字标题恢复和标题粘连检查。
+- 逐本检查错误换行、段落粘连、表格、页眉页脚、转换杂质及高置信广告片段。
+- 获取可访问的图片资源后，按 R3.1 完成图片分类、文字图片转写、引用映射和剩余资源验收。
+- 对 31 份书稿执行完整内容级终检；只有确定缺陷为 0 且图片引用验收通过，才可标记为最终通过。
+
+**本轮结论：** 已完成 18 份书稿的列表语法归一化，并对 3 份重点书稿完成标题 / 图注专项修复；这是部分格式化成果，不是全库 R3.1 完工声明。

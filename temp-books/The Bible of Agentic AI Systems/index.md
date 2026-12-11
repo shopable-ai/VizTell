@@ -30,9 +30,9 @@ While every precaution has been taken in the preparation of this book, the autho
 
 **SDK versions covered:**
 
-• OpenAI Agents SDK 0.7.x
+- OpenAI Agents SDK 0.7.x
 
-• Claude Agent SDK 0.3.x • Python 3.11+
+- Claude Agent SDK 0.3.x • Python 3.11+
 
 ### First Edition, 2026
 
@@ -8874,13 +8874,13 @@ print(f"Total cost: \${message.total\_cost\_usd:.4f}")
 
 ### Rules:
 
-• Messages with the same id have the same usage (do not
+- Messages with the same id have the same usage (do not
 
 charge twice)
 
-• The total\_cost\_usd in ResultMessage is reliable for billing
+- The total\_cost\_usd in ResultMessage is reliable for billing
 
-• The model\_usage provides a per-model breakdown
+- The model\_usage provides a per-model breakdown
 
 ### B.11 Todo Tracking
 
@@ -8910,11 +8910,11 @@ status = icon.get(todo["status"], "??") text = todo.get("activeForm", todo["cont
 
 ### Used automatically for:
 
-• Multi-step tasks (3+ steps)
+- Multi-step tasks (3+ steps)
 
-• Task lists from the user
+- Task lists from the user
 
-• Complex operations that need tracking
+- Complex operations that need tracking
 
 ### B.12 Plugins
 

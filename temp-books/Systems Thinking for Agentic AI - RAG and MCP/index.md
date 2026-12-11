@@ -429,25 +429,25 @@ If you already know how to build backend services, this book will help you exten
 
 You will learn how to:
 
-• understand how LLMs process and represent language through tokens, embeddings, and transformers
+- understand how LLMs process and represent language through tokens, embeddings, and transformers
 
-• control model behavior through prompting techniques and structured output
+- control model behavior through prompting techniques and structured output
 
-• shape output behavior using decoding strategies such as temperature, top-k, and top-p
+- shape output behavior using decoding strategies such as temperature, top-k, and top-p
 
-• connect LLMs to production systems through function calling and tool integration
+- connect LLMs to production systems through function calling and tool integration
 
-• build RAG pipelines using embeddings, retrieval, and vector databases
+- build RAG pipelines using embeddings, retrieval, and vector databases
 
-• design agent workflows with planning, memory, and tool orchestration
+- design agent workflows with planning, memory, and tool orchestration
 
-• evaluate system quality and reduce hallucination risk
+- evaluate system quality and reduce hallucination risk
 
-• monitor, debug, and improve AI systems through observability practices
+- monitor, debug, and improve AI systems through observability practices
 
-• move from prototype thinking to production-minded AI architecture
+- move from prototype thinking to production-minded AI architecture
 
-• Why This Book Exists
+- Why This Book Exists
 
 Many developers today know how to call an AI API. Far fewer know how to design a reliable system around it. That gap is where many AI projects start to fail.
 
@@ -467,9 +467,9 @@ This is the recommended path. Reading the chapters in order helps build a comple
 
 If you are already building AI systems, you can jump directly to topics such as RAG, agents, memory, evaluation, or production architecture and use those chapters selectively. Throughout the book, you will find:
 
-• core concepts that explain how the system works
+- core concepts that explain how the system works
 
-• practical examples that show how the concepts are applied
+- practical examples that show how the concepts are applied
 
 engineering guidance that connects theory to real-world design The material explains the ideas and shows how to apply them in production. •
 
@@ -519,33 +519,33 @@ Before learning how to build modern AI systems, it helps to understand where tho
 
 Artificial intelligence is the broad discipline of building systems that perform tasks typically associated with human intelligence. Those tasks can include:
 
-• recognizing patterns
+- recognizing patterns
 
-• making predictions
+- making predictions
 
-• understanding language
+- understanding language
 
-• detecting anomalies
+- detecting anomalies
 
-• recommending actions
+- recommending actions
 
-• generating content
+- generating content
 
-• solving problems
+- solving problems
 
 planning multi-step behavior AI is not one technology. It is an umbrella term that covers many different approaches and system types. All of the following can be described as AI systems: •
 
-• a fraud detection model that scores risky transactions
+- a fraud detection model that scores risky transactions
 
-• a recommendation engine that ranks products
+- a recommendation engine that ranks products
 
-• a vision model that identifies defects in images
+- a vision model that identifies defects in images
 
-• a speech model that converts audio to text
+- a speech model that converts audio to text
 
-• a chatbot that answers customer questions
+- a chatbot that answers customer questions
 
-• a large language model that generates code
+- a large language model that generates code
 
 an agent system that plans actions and calls tools These systems do not work in the same way, and they do not solve the same type of problem. What they share is that they go beyond fixed rule-based behavior. The difference is practical. Traditional software often follows explicit logic: if condition A is true, execute action B. AI systems often behave differently. They learn from examples, infer patterns, estimate probabilities, or generate outputs based on learned representations rather than only manually encoded rules. •
 
@@ -571,15 +571,15 @@ Once behavior is learned from data, the system is no longer purely deterministic
 
 Within the broader AI field, machine learning became one of the central practical approaches. Machine learning is the idea that a system can learn useful patterns from data and then apply those patterns to new inputs. Instead of explicitly writing every decision path, engineers train models that generalize from examples.
 
-• classification, such as spam or fraud detection
+- classification, such as spam or fraud detection
 
-• regression, such as demand forecasting
+- regression, such as demand forecasting
 
-• ranking, such as search result ordering
+- ranking, such as search result ordering
 
-• recommendation, such as product suggestions
+- recommendation, such as product suggestions
 
-• anomaly detection, such as unusual operational behavior Later, deep learning expanded these capabilities further by using neural networks that could learn more complex representations from very large datasets. This became especially valuable in computer vision, speech, and natural language processing. Then another major shift happened. Instead of only predicting labels, scores, or categories, models began generating outputs like text, code, images, audio and video.
+- anomaly detection, such as unusual operational behavior Later, deep learning expanded these capabilities further by using neural networks that could learn more complex representations from very large datasets. This became especially valuable in computer vision, speech, and natural language processing. Then another major shift happened. Instead of only predicting labels, scores, or categories, models began generating outputs like text, code, images, audio and video.
 
 We call this generative AI. Generative AI differs from many earlier AI systems because it does not stop at choosing from predefined outputs. It creates new content based on learned patterns. A recommendation engine suggests an item. A classifier returns a label. A generative system can draft an email, summarize a report, explain a codebase, answer a question, or create an image. This changes the interface between people and software. Users can increasingly express intent through natural language, and the system can interpret that intent dynamically rather than only through rigid menus and fixed forms.
 
@@ -595,9 +595,9 @@ LLMs changed the software landscape quickly because they turned language into a 
 
 But the conceptual layers must stay clear:
 
-• Artificial intelligence is the broad field.
+- Artificial intelligence is the broad field.
 
-• Generative AI is the subset focused on creating content.
+- Generative AI is the subset focused on creating content.
 
 Large language models are a subset of generative AI focused on language. LLMs are only one major category within the broader AI landscape. Treating them as a replacement for every AI technique leads to weak architecture. Real applications often combine LLMs with classical software, search systems, retrieval pipelines, domain rules, and structured workflows. •
 
@@ -637,21 +637,21 @@ My opinion is simple: the model may make the system feel intelligent, but the ar
 
 A central idea in modern AI systems is Retrieval-Augmented Generation, usually called RAG. RAG exists because a model's internal training is not enough for many real-world tasks. A user may ask about:
 
-• current information
+- current information
 
-• company-specific documentation
+- company-specific documentation
 
-• internal policies
+- internal policies
 
-• product catalogs
+- product catalogs
 
-• support tickets
+- support tickets
 
-• legal texts
+- legal texts
 
-• private knowledge bases
+- private knowledge bases
 
-• long technical documents not present in the prompt A raw LLM can produce something plausible, but plausible is not always correct. RAG addresses this by introducing a retrieval step before generation. Instead of asking the model to answer only from its training patterns, the system first retrieves relevant documents or passages and then includes them in the model's context. This changes the system: it becomes grounded in external knowledge available at runtime. That grounding helps reduce hallucination risk and makes the model useful in knowledgeheavy domains where correctness matters. Architecturally, RAG is not just a model feature. It is a system pattern involving document preparation, chunking, embeddings, vector or hybrid search, ranking and filtering, context assembly, and prompt integration. Many practical AI products are not pure chat systems. They are retrieval systems with a language model on top. RAG plays a major role in the architectures discussed later.
+- long technical documents not present in the prompt A raw LLM can produce something plausible, but plausible is not always correct. RAG addresses this by introducing a retrieval step before generation. Instead of asking the model to answer only from its training patterns, the system first retrieves relevant documents or passages and then includes them in the model's context. This changes the system: it becomes grounded in external knowledge available at runtime. That grounding helps reduce hallucination risk and makes the model useful in knowledgeheavy domains where correctness matters. Architecturally, RAG is not just a model feature. It is a system pattern involving document preparation, chunking, embeddings, vector or hybrid search, ranking and filtering, context assembly, and prompt integration. Many practical AI products are not pure chat systems. They are retrieval systems with a language model on top. RAG plays a major role in the architectures discussed later.
 
 ![](images/page_31_image_12.jpg)
 
@@ -663,27 +663,27 @@ If RAG extends the model's access to knowledge, tool use extends the model's abi
 
 A model by itself generates text. A tool-enabled system can interact with capabilities outside the model. Those capabilities can include:
 
-• external APIs
+- external APIs
 
 •
 
 databases
 
-• search systems
+- search systems
 
 •
 
 calculators
 
-• file readers
+- file readers
 
-• internal services
+- internal services
 
-• workflow engines
+- workflow engines
 
-• code execution
+- code execution
 
-• enterprise platforms
+- enterprise platforms
 
 In such systems, the model proposes a structured request rather than performing the operation itself. The surrounding application decides whether that request is valid and executes it under control.
 
@@ -727,13 +727,13 @@ Tool use allows the model to request structured access to external capabilities 
 
 An agent adds multi-step control flow. The system can choose actions, observe results, and continue toward task completion. A practical summary looks like this:
 
-• LLM = generates text
+- LLM = generates text
 
-• RAG = generates grounded text
+- RAG = generates grounded text
 
-• Tool use = connects the model to external capabilities
+- Tool use = connects the model to external capabilities
 
-• Agent = uses iterative decisions and actions to complete tasks These layers can be combined. A RAG system may use an LLM without being an agent. An agent may use RAG. A tool-enabled assistant may behave like a lightweight agent without requiring complex planning. A multi-step system may combine retrieval, tools, memory, and validation under one orchestrated flow. Good architecture depends on choosing the right pattern for the problem. Not every problem needs an agent. Not every question needs retrieval. Not every tool-enabled workflow should become a multi-agent system. A large part of AI engineering is deciding when additional complexity is truly necessary.
+- Agent = uses iterative decisions and actions to complete tasks These layers can be combined. A RAG system may use an LLM without being an agent. An agent may use RAG. A tool-enabled assistant may behave like a lightweight agent without requiring complex planning. A multi-step system may combine retrieval, tools, memory, and validation under one orchestrated flow. Good architecture depends on choosing the right pattern for the problem. Not every problem needs an agent. Not every question needs retrieval. Not every tool-enabled workflow should become a multi-agent system. A large part of AI engineering is deciding when additional complexity is truly necessary.
 
 ## 1.10 Why Engineers Need a System View
 
@@ -1014,7 +1014,7 @@ Figure 2.8: Decoding parameters shape token selection during generation
 
 More precisely, temperature reshapes the probability distribution before sampling happens.
 
-• A **low temperature** makes the distribution sharper, increasing the dominance of the most likely tokens.
+- A **low temperature** makes the distribution sharper, increasing the dominance of the most likely tokens.
 
 A **high temperature** makes the distribution flatter, giving lower probability tokens a better chance of being selected. Using the earlier example: Python → 0.40 Java → 0.30 •
 
@@ -1026,7 +1026,7 @@ With a low temperature, the model will strongly prefer Python. With a higher tem
 
 ### Practical takeaway:
 
-• Low temperature is useful for stable, controlled, and repeatable output.
+- Low temperature is useful for stable, controlled, and repeatable output.
 
 High temperature is useful for exploration, variation, and creativity. As a concrete example, a compliance assistant, support system or enterprise workflow usually benefits from lower randomness. A brainstorming tool or creative writing assistant may benefit from more variation. Temperature does **not** make the model smarter or more knowledgeable. It only affects how it chooses from the options it already has. •
 
@@ -1084,13 +1084,13 @@ Token selection strategies can be grouped into two broad styles: **deterministic
 
 In deterministic decoding, the model always chooses the highest-probability token. Using this distribution: Python → 0.40 Java → 0.30 C++ → 0.20 Rust → 0.10 The result will always be: Python Deterministic decoding is useful when you want:
 
-• predictable behavior
+- predictable behavior
 
-• stable results
+- stable results
 
-• lower variation
+- lower variation
 
-• easier reproducibility
+- easier reproducibility
 
 ### Stochastic Decoding
 
@@ -1100,9 +1100,9 @@ That means even if Python is the most likely option, Java or C++ may sometimes b
 
 The basic difference is simple:
 
-• **Deterministic** = same input, usually same output
+- **Deterministic** = same input, usually same output
 
-• **Stochastic** = same input, possibly different output
+- **Stochastic** = same input, possibly different output
 
 Temperature, top-k, and top-p are all ways of shaping stochastic decoding.
 
@@ -1116,11 +1116,11 @@ But LLMs do not always behave that way.
 
 The same prompt can produce different results because:
 
-• The model works with probabilities, not certainties
+- The model works with probabilities, not certainties
 
-• The decoding process may involve sampling
+- The decoding process may involve sampling
 
-• Generation happens step by step, so a small early change can alter everything that follows
+- Generation happens step by step, so a small early change can alter everything that follows
 
 That last point matters a lot.
 
@@ -1314,19 +1314,19 @@ In this case, the prompt encourages the model to follow a reasoning process befo
 
 Chain-of-thought prompting is most useful when the task genuinely requires multiple reasoning steps. For example:
 
-• solving a math problem
+- solving a math problem
 
-• comparing alternatives
+- comparing alternatives
 
-• debugging a workflow
+- debugging a workflow
 
-• planning a sequence of actions
+- planning a sequence of actions
 
-• analyzing cause and effect
+- analyzing cause and effect
 
-• explaining why a system failed
+- explaining why a system failed
 
-• selecting between architectural options In these cases, the model benefits from breaking the problem into smaller parts before producing the final answer. Like all prompting techniques, chain-of-thought should be used intentionally. It is a tool, not a default setting for every task.
+- selecting between architectural options In these cases, the model benefits from breaking the problem into smaller parts before producing the final answer. Like all prompting techniques, chain-of-thought should be used intentionally. It is a tool, not a default setting for every task.
 
 ### 3.6.2 When Not to Use It
 
@@ -1360,15 +1360,15 @@ Desired output: { "person": "Alina", "item": "laptop", "price": 1200 } Software 
 
 Both are understandable to humans, but only the JSON response is immediately ready for parsing, validation, storage, or downstream automation. Structured output is widely used in:
 
-• API integrations
+- API integrations
 
-• agent systems
+- agent systems
 
-• data pipelines
+- data pipelines
 
-• form extraction
+- form extraction
 
-• classification systems
+- classification systems
 
 enterprise workflows In real engineering, structured output is one of the most valuable techniques because it turns LLM output into something operational. •
 
@@ -1578,31 +1578,31 @@ Qualitative evaluation involves manually reviewing outputs. This is useful durin
 
 Quantitative evaluation introduces measurable criteria. Instead of relying only on human judgment, the system evaluates outputs against defined expectations. Common evaluation criteria
 
-• Accuracy of the answer
+- Accuracy of the answer
 
-• Adherence to the required format
+- Adherence to the required format
 
-• Consistency across repeated runs
+- Consistency across repeated runs
 
-• Absence of hallucinated content
+- Absence of hallucinated content
 
 Completeness of required fields A typical evaluation setup look like this: •
 
-• a set of test inputs
+- a set of test inputs
 
-• expected outputs or acceptance rules
+- expected outputs or acceptance rules
 
-• model-generated outputs
+- model-generated outputs
 
-• a scoring method
+- a scoring method
 
 For example: Input → Extract customer data from email Expected → JSON with name and total amount Output → Model response Score → Pass or fail based on schema validation and correctness In structured output scenarios, evaluation can be automated by validating JSON schemas. The scoring can require comparison against reference answers or rule-based checks. Prompt evaluation is especially important in these cases
 
-• prompts are updated frequently
+- prompts are updated frequently
 
-• multiple prompts exist for different tasks
+- multiple prompts exist for different tasks
 
-• outputs are used in downstream systems
+- outputs are used in downstream systems
 
 correctness has business impact Without evaluation, prompt changes can introduce silent regressions. A prompt that improves one case may degrade another. Production teams treat prompt evaluation as part of the development lifecycle. Prompts are tested, compared, and validated in the same way as code. •
 
@@ -1638,19 +1638,19 @@ Figure 3.7: Prompt design and decoding settings jointly shape model behaviour
 
 Prompts are limited by the model's context window. Every input to the model is measured in tokens.
 
-• System instructions
+- System instructions
 
-• User input
+- User input
 
-• Retrieved context
+- Retrieved context
 
-• Few-shot examples
+- Few-shot examples
 
 Formatting rules If the total exceeds the model's limit, part of the input must be truncated or removed. This creates trade-offs in prompt design. A larger prompt provides more context, better guidance and improved accuracy. But it also increases cost, increases latency and reduces space for new input. Engineers must decide how to allocate the available token budget. Common trade-offs include: •
 
-• more examples versus more retrieved context
+- more examples versus more retrieved context
 
-• detailed instructions versus shorter prompts
+- detailed instructions versus shorter prompts
 
 full documents versus summarized context For example, adding multiple few-shot examples may improve consistency, but it reduces the space available for real input data. Similarly, including large documents may improve grounding, but it may leave insufficient space for instructions or user queries. To manage these constraints, the following listed strategies can be used. •
 
@@ -1822,13 +1822,13 @@ That is the purpose of evaluation.
 
 LLM evaluation is the process of measuring how well the model or the overall AI system performs on a defined task. It helps answer questions such as:
 
-• Are the answers correct?
+- Are the answers correct?
 
-• Does the model follow instructions?
+- Does the model follow instructions?
 
-• Is the output complete enough?
+- Is the output complete enough?
 
-• Is hallucination happening?
+- Is hallucination happening?
 
 Did the latest prompt or model change improve the system or degrade it? The comparison to traditional software testing is useful, but LLM evaluation is harder because outputs are probabilistic and open-ended. Teams still need it. Without it, teams are guessing. •
 
@@ -1836,13 +1836,13 @@ Did the latest prompt or model change improve the system or degrade it? The comp
 
 Suppose you build an AI summarization system. You provide test inputs such as articles, reports, or incident descriptions. The system generates summaries. Then you evaluate the results. You might need to measure:
 
-• accuracy: does the summary reflect the source correctly?
+- accuracy: does the summary reflect the source correctly?
 
-• completeness: are the main points included?
+- completeness: are the main points included?
 
-• hallucination rate: does it invent information?
+- hallucination rate: does it invent information?
 
-• instruction following: did it use the requested format?
+- instruction following: did it use the requested format?
 
 relevance: did it focus on what matters? You may end up with a result view such as •
 
@@ -1850,9 +1850,9 @@ relevance: did it focus on what matters? You may end up with a result view such 
 
 Accuracy: 90%
 
-• Hallucination rate: 2%
+- Hallucination rate: 2%
 
-• Instruction following: High
+- Instruction following: High
 
 Completeness: Good These numbers are not perfect truth, but they help teams compare versions, spot regressions, and measure progress. •
 
@@ -1864,15 +1864,15 @@ There are several common ways to evaluate LLM systems.
 
 Examples include:
 
-• •
+- •
 
 BLEU
 
 ROUGE
 
-• embedding similarity
+- embedding similarity
 
-• exact match
+- exact match
 
 schema validation rates These methods are fast and scalable, but they may miss nuance. •
 
@@ -1966,7 +1966,7 @@ Before we move into agents, planning, and multi-step execution, we need to under
 
 Retrieval-Augmented Generation is an architecture that combines two systems:
 
-• a retrieval system
+- a retrieval system
 
 a language model Instead of asking the model to answer from memory alone, the system first retrieves relevant external documents and then supplies them to the model as context. The model then generates its answer using those retrieved materials. The flow looks like this: User Question ↓ Retriever searches the knowledge base ↓ Relevant documents are retrieved ↓ Documents are inserted into the prompt ↓ LLM generates the answer Suppose the user asks: What are the benefits of microservices architecture? A RAG system may retrieve internal notes, technical articles, or architecture documents discussing independent deployment, scalability, fault isolation, and API communication. Those documents are then passed to the model, which answers using the retrieved evidence. This makes the response more grounded than asking the model to answer only from pretraining. •
 
@@ -2136,9 +2136,9 @@ So fixed-size chunking is simple and practical, but not always ideal.
 
 A practical improvement over fixed-size chunking is sliding window chunking. In this approach, chunks overlap with each other. Instead of creating completely separate chunks, each new chunk shares some content with the previous one. For example: chunk size = 100 tokens overlap = 20 tokens Chunk 1 → tokens 0–100 Chunk 2 → tokens 80–180 Chunk 3 → tokens 160–260 20 tokens appear in both adjacent chunks. Why does this help? Because meaning often crosses chunk boundaries. A sentence may begin near the end of one chunk and continue into the next. Without overlap, the system may lose relevant context. With overlap:
 
-• key phrases may appear in multiple chunks
+- key phrases may appear in multiple chunks
 
-• boundary effects are reduced
+- boundary effects are reduced
 
 retrieval recall often improves Sliding window chunking is a practical way to preserve local context while keeping chunk size manageable. •
 
@@ -2164,7 +2164,7 @@ Many production RAG systems use hybrid search.
 
 Hybrid search combines two retrieval styles:
 
-• semantic search, which matches by meaning
+- semantic search, which matches by meaning
 
 keyword search, often BM25 or similar, which matches by exact terms If a user searches for a specific error code, keyword search can be more reliable. If the user asks a conceptual question, semantic search can be more useful. •
 
@@ -2578,15 +2578,15 @@ Figure 7.1: The mechanics of tool orchestration
 
 A tool is any external capability that the system can execute on behalf of the model.
 
-• REST APIs
+- REST APIs
 
-• database queries
+- database queries
 
-• search systems
+- search systems
 
-• file readers
+- file readers
 
-• code execution
+- code execution
 
 internal services From the LLM's perspective, a tool is simply a named operation with structured arguments. •
 
@@ -2848,11 +2848,11 @@ Planning is the process of deciding how a task should be carried out across a se
 
 In traditional software, execution paths are usually defined in code. The workflow is fixed in advance. In an agent system, that path can be partially or fully dynamic. The agent may decide:
 
-• what step should happen next
+- what step should happen next
 
-• whether another tool call is needed
+- whether another tool call is needed
 
-• whether the current information is sufficient
+- whether the current information is sufficient
 
 whether the task should continue or stop In many systems, planning is incremental. The agent selects the next step based on the current state rather than constructing a full plan upfront. •
 
@@ -2964,15 +2964,15 @@ Iterative execution is powerful, but it must remain bounded. An agent should not
 
 The control mechanisms may include the following:
 
-• maximum number of steps
+- maximum number of steps
 
-• time limits
+- time limits
 
-• cost limits
+- cost limits
 
-• tool usage limits
+- tool usage limits
 
-• no-progress detection
+- no-progress detection
 
 For example, a system may stop after five iterations, or terminate early if two consecutive steps produce no meaningful new information. Loop control is what keeps iterative reasoning from turning into uncontrolled execution.
 
@@ -3209,13 +3209,13 @@ Writing to memory should be treated as a controlled decision rather than an auto
 
 Systems often write memory when one of the following is true
 
-• the information will be needed in later steps of the same workflow
+- the information will be needed in later steps of the same workflow
 
-• the result can be useful across future interactions
+- the result can be useful across future interactions
 
-• the information represents a stable user preference or durable fact
+- the information represents a stable user preference or durable fact
 
-• the result is expensive to recompute
+- the result is expensive to recompute
 
 the information captures an important conclusion, summary, or milestone For example, a code review agent may store merge request metadata, fetched file lists, intermediate findings, and a running summary of review decisions. A support agent store customer preferences, prior resolutions, and the summarized account context. A planning agent may store which subtasks have already been completed and which remain unresolved. The system must also decide how the memory should be written. In some cases, raw tool outputs can be stored directly. In other cases, the result should first be normalized, filtered, or summarized. Raw outputs can be too large, too noisy, or too fragile to reuse safely later. A practical rule is simple: memory should store what improves future behavior, not everything the system happens to observe. •
 
@@ -3517,9 +3517,9 @@ Agent systems fail in more than one way. A final answer can be wrong because the
 
 Evaluation usually happens at two levels, Offline and Online evaluation.
 
-• **Offline evaluation** is performed during development, testing, or controlled validation. It allows teams to run known scenarios, compare versions, and study the effect of architectural changes before they reach production.
+- **Offline evaluation** is performed during development, testing, or controlled validation. It allows teams to run known scenarios, compare versions, and study the effect of architectural changes before they reach production.
 
-• **Online evaluation** happens in the live system, where behavior is observed under real usage conditions. This can include production metrics, sampled review, workflow outcome tracking, or controlled quality checks on real traffic. Offline evaluation supports iteration before release. Online evaluation supports confidence after release. The architectural point is simple: if evaluation is important, the runtime must expose enough structure to make evaluation possible. Intermediate steps, tool outcomes, retrieval inputs, model decisions, and final results should not disappear into one opaque flow. They should be visible enough to test and measure. Evaluation is therefore not only a quality practice. It is also a design consequence of good system structure.
+- **Online evaluation** happens in the live system, where behavior is observed under real usage conditions. This can include production metrics, sampled review, workflow outcome tracking, or controlled quality checks on real traffic. Offline evaluation supports iteration before release. Online evaluation supports confidence after release. The architectural point is simple: if evaluation is important, the runtime must expose enough structure to make evaluation possible. Intermediate steps, tool outcomes, retrieval inputs, model decisions, and final results should not disappear into one opaque flow. They should be visible enough to test and measure. Evaluation is therefore not only a quality practice. It is also a design consequence of good system structure.
 
 ## 10.10 Observability as an Architectural Requirement
 
@@ -3801,19 +3801,19 @@ A final answer can require summarizing retrieved evidence, tool results, and con
 
 The performance cost of an agent request is not always known at the start of the request. A simple chatbot can require one model call. A multi-step agent can require several model calls, multiple tool executions, retrieval operations, memory updates, and validation checks before the final response is produced. This changes how teams should think about performance. A production agent system should be able to answer practical questions such as: How many model calls does a typical request require?
 
-• How many calls can a worst-case request require?
+- How many calls can a worst-case request require?
 
-• How many tokens are sent and generated per workflow?
+- How many tokens are sent and generated per workflow?
 
-• Which tools are called most often?
+- Which tools are called most often?
 
-• Which retrieval steps add the most latency?
+- Which retrieval steps add the most latency?
 
-• Which workflow steps actually improve answer quality?
+- Which workflow steps actually improve answer quality?
 
-• Which steps are redundant or avoidable?
+- Which steps are redundant or avoidable?
 
-• What happens when the system is under heavy load?
+- What happens when the system is under heavy load?
 
 These questions matter because agent systems introduce variable work. One request may finish after a single model response. Another may need planning, retrieval, two tool calls, validation, and a final synthesis step. Averages can hide this difference. A system that looks acceptable under simple test cases may behave very differently when users ask ambiguous, multi-step, or tool-heavy questions.
 
@@ -3827,31 +3827,31 @@ A normal backend trace may show that an HTTP request entered the system, called 
 
 The second layer is LLM and agent observability. An LLM observability tool such as LangSmith, Phoenix, or Langfuse can capture model-specific and workflow-specific details: prompts, model calls, tool invocations, retrieval steps, token usage, cost, intermediate outputs, agent decisions, and evaluation results. This layer helps teams understand the model-driven execution path: what the agent decided, why it called a tool, what context was retrieved, how many model calls were needed, and which steps contributed to the final answer. LangSmith is one example of this category. Other LLM observability platforms can serve the same role if they capture prompts, model calls, retrieval steps, tool calls, token usage, cost, and evaluation signals. These two layers answer different questions. General telemetry helps answering the general software questions
 
-• Which backend service is slow?
+- Which backend service is slow?
 
-• Which API call failed?
+- Which API call failed?
 
-• Which database query is expensive?
+- Which database query is expensive?
 
-• Which queue is growing?
+- Which queue is growing?
 
-• What is the p95 or p99 latency of the request path?
+- What is the p95 or p99 latency of the request path?
 
-• Where is time spent across microservices?
+- Where is time spent across microservices?
 
-• LLM-specific tracing helps answer questions such as
+- LLM-specific tracing helps answer questions such as
 
-• How many model calls did this agent request require?
+- How many model calls did this agent request require?
 
-• Which prompt version was used?
+- Which prompt version was used?
 
-• How many input and output tokens were consumed?
+- How many input and output tokens were consumed?
 
-• Which tools did the agent call?
+- Which tools did the agent call?
 
-• Which retrieval steps were executed?
+- Which retrieval steps were executed?
 
-• Which documents or chunks were added to the prompt?
+- Which documents or chunks were added to the prompt?
 
 Did the agent retry, repair, or loop? The agent runtime should therefore emit structured events for each meaningful step in the workflow. A single request trace might contain these steps •
 
@@ -4037,17 +4037,17 @@ Prompt overhead appears in several ways. A system can include too much conversat
 
 Several techniques help: Limit retrieved chunks to the most relevant results.
 
-• Summarize long context before reuse.
+- Summarize long context before reuse.
 
-• Remove duplicate instructions.
+- Remove duplicate instructions.
 
-• Pass only necessary fields from tool results.
+- Pass only necessary fields from tool results.
 
-• Keep system instructions concise and stable.
+- Keep system instructions concise and stable.
 
-• Avoid including full conversation history when a summary is enough.
+- Avoid including full conversation history when a summary is enough.
 
-• Use structured state instead of raw transcript when possible. For example, a RAG system does not usually need to inject the top ten retrieved chunks into every answer. The top three to five can be enough if retrieval and re-ranking are strong. Similarly, a tool result may contain twenty fields, but the model may only need customer name, status, date, and error reason. A smaller, focused prompt often performs better than a large, noisy one.
+- Use structured state instead of raw transcript when possible. For example, a RAG system does not usually need to inject the top ten retrieved chunks into every answer. The top three to five can be enough if retrieval and re-ranking are strong. Similarly, a tool result may contain twenty fields, but the model may only need customer name, status, date, and error reason. A smaller, focused prompt often performs better than a large, noisy one.
 
 ### 12.9 Token Budgeting
 
@@ -4277,41 +4277,41 @@ It is tempting to draw a clean diagram where every concern becomes an agent: pla
 
 You know a single agent is carrying too much when its prompt becomes a mixture of unrelated rules:
 
-• Retrieve relevant documents.
+- Retrieve relevant documents.
 
-• Analyze the evidence.
+- Analyze the evidence.
 
-• Follow security policy.
+- Follow security policy.
 
-• Call only approved tools.
+- Call only approved tools.
 
-• Format the response as JSON.
+- Format the response as JSON.
 
-• Check your own answer.
+- Check your own answer.
 
-• Respect cost limits.
+- Respect cost limits.
 
-• Ask for approval before risky actions.
+- Ask for approval before risky actions.
 
-• Retry on failure.
+- Retry on failure.
 
 Do not hallucinate missing fields. Some of those responsibilities belong to the model. Some belong to the orchestrator. Some belong to validators. Some belong to policy code. Some may justify separate agents. A Code Review Agent is a useful example. •
 
 At first, one agent can inspect a merge request and return findings. That may work for a narrow proof of concept. But a real review workflow can involve several different kinds of work:
 
-• retrieving merge request metadata
+- retrieving merge request metadata
 
-• loading changed files and diffs
+- loading changed files and diffs
 
-• identifying risky files
+- identifying risky files
 
-• checking security-sensitive changes
+- checking security-sensitive changes
 
-• comparing changes against internal conventions
+- comparing changes against internal conventions
 
-• producing structured findings
+- producing structured findings
 
-• rejecting weak or unsupported findings Those tasks are related, but they are not identical. The retrieval behavior is different from the analysis behavior. The review behavior is different from the execution behavior. The permission model for read-only context is different from the permission model for write actions. Splitting can help when the boundaries are real. A retrieval agent can focus on finding relevant context and preserving source references. A security review agent can focus on injection risks, authorization mistakes, unsafe data exposure, and dangerous defaults. A final review agent can check whether the findings are grounded in the actual diff instead of vague best-practice advice. That said, splitting too early creates its own mess. If three agents all need the same context, same prompt, same tools, and same output schema, they probably are not three responsibilities. They are one responsibility spread across three model calls. The strongest reason to use multiple agents is not that the task is large. Large tasks can still have a clean single workflow. The stronger reason is that the task contains different kinds of decisions that need different instructions, different context, different tools, or different safety boundaries.
+- rejecting weak or unsupported findings Those tasks are related, but they are not identical. The retrieval behavior is different from the analysis behavior. The review behavior is different from the execution behavior. The permission model for read-only context is different from the permission model for write actions. Splitting can help when the boundaries are real. A retrieval agent can focus on finding relevant context and preserving source references. A security review agent can focus on injection risks, authorization mistakes, unsafe data exposure, and dangerous defaults. A final review agent can check whether the findings are grounded in the actual diff instead of vague best-practice advice. That said, splitting too early creates its own mess. If three agents all need the same context, same prompt, same tools, and same output schema, they probably are not three responsibilities. They are one responsibility spread across three model calls. The strongest reason to use multiple agents is not that the task is large. Large tasks can still have a clean single workflow. The stronger reason is that the task contains different kinds of decisions that need different instructions, different context, different tools, or different safety boundaries.
 
 ### 13.3 Single-Agent vs Multi-Agent
 
@@ -4331,19 +4331,19 @@ So I would not choose multi-agent design because the task feels "big." Large tas
 
 For example, in a Code Review Agent, a single agent can probably handle a small merge request. But once the workflow separates into changed-file retrieval, security-sensitive inspection, business-rule comparison, test coverage review, and final finding validation, separate roles may become useful. The split is not about making the diagram more impressive. It is about preventing one prompt from becoming responsible for the whole system. The practical test is simple enough to use during design review:
 
-• Can this responsibility be described independently?
+- Can this responsibility be described independently?
 
-• Does it need different context?
+- Does it need different context?
 
-• Does it need different tool access?
+- Does it need different tool access?
 
-• Does it need a different output contract?
+- Does it need a different output contract?
 
-• Would separating it make debugging easier?
+- Would separating it make debugging easier?
 
-• If the answer is mostly no, keep one agent.
+- If the answer is mostly no, keep one agent.
 
-• If the answer is yes, the boundary may be real.
+- If the answer is yes, the boundary may be real.
 
 ### 13.4 Core Multi-Agent Patterns
 
@@ -4383,19 +4383,19 @@ The executor should usually be ordinary application code.
 
 That may sound less exciting, but execution is where real systems are touched. Repository data may be loaded. Tickets may be updated. Notifications may be sent. Accounts may change. A tool call is not just a sentence in a model response; it is a request to cross a system boundary. For a Code Review Agent, a planner might propose the following sequence in plain terms:
 
-• Load the merge request metadata.
+- Load the merge request metadata.
 
-• Load the changed files.
+- Load the changed files.
 
-• Inspect the diffs for risky files.
+- Inspect the diffs for risky files.
 
-• Run security-oriented analysis on authentication and authorization changes.
+- Run security-oriented analysis on authentication and authorization changes.
 
-• Run general maintainability analysis.
+- Run general maintainability analysis.
 
-• Return only findings that are grounded in the diff.
+- Return only findings that are grounded in the diff.
 
-• That is a proposal, not permission. The executor checks each step against the runtime rules. Is the tool allowed? Is the user allowed to access this repository? Are the arguments valid? Is the request inside the token, cost, and timeout budget? Does this action require approval? Should the workflow stop because required context is missing? This is where I want deterministic software. The model can propose intent. The executor enforces the contract. A useful test for this pattern is simple: the planner output should be something you can reject. If the executor cannot reject it, then the executor is not really in control.
+- That is a proposal, not permission. The executor checks each step against the runtime rules. Is the tool allowed? Is the user allowed to access this repository? Are the arguments valid? Is the request inside the token, cost, and timeout budget? Does this action require approval? Should the workflow stop because required context is missing? This is where I want deterministic software. The model can propose intent. The executor enforces the contract. A useful test for this pattern is simple: the planner output should be something you can reject. If the executor cannot reject it, then the executor is not really in control.
 
 ### 13.4.3 Specialist Agents Pattern
 
@@ -4429,13 +4429,13 @@ That is weak. It may be true, but it is not useful enough. A reviewer should pus
 
 The new loop performs a repository lookup for each item in the request. In large batches, this can create an N+1 query pattern. Load the required records before the loop or batch the lookup. Now the finding has a concrete mechanism, a location to inspect, and an engineering reason. A review agent can help with that kind of quality control. It can reject vague findings, ask for grounding, or mark an answer as incomplete. But it is still a model. It should not replace schema validation, permission checks, business rules, or approval gates. The review step works best when the criteria are explicit. "Check the answer" is too vague. Better criteria sound like this:
 
-• Reject findings that are not grounded in the diff.
+- Reject findings that are not grounded in the diff.
 
-• Reject claims that do not explain the failure mechanism.
+- Reject claims that do not explain the failure mechanism.
 
-• Reject output that does not match the response schema.
+- Reject output that does not match the response schema.
 
-• Escalate if the proposed action changes production data. The risk is endless revision. A generator writes. A reviewer critiques. The generator rewrites. The reviewer critiques again. Without limits, the system performs confidence rather than producing value. I would put a hard cap on review loops. After one or two passes, the system should accept the result, reject it, request more context, or escalate.
+- Escalate if the proposed action changes production data. The risk is endless revision. A generator writes. A reviewer critiques. The generator rewrites. The reviewer critiques again. Without limits, the system performs confidence rather than producing value. I would put a hard cap on review loops. After one or two passes, the system should accept the result, reject it, request more context, or escalate.
 
 ### 13.5 Communication and State
 
@@ -5427,23 +5427,23 @@ This is especially important in AI systems because prompts often combine many ki
 
 For that reason, observability design must balance visibility with privacy. Several practices help:
 
-• mask personal data where possible
+- mask personal data where possible
 
-• avoid logging secrets and credentials
+- avoid logging secrets and credentials
 
-• limit raw prompt storage
+- limit raw prompt storage
 
-• store metadata when raw content is not needed
+- store metadata when raw content is not needed
 
-• apply retention limits
+- apply retention limits
 
-• restrict access to observability tools
+- restrict access to observability tools
 
-• encrypt stored data
+- encrypt stored data
 
-• separate sensitive fields from general logs
+- separate sensitive fields from general logs
 
-• review logs for accidental data leakage The team should also decide which data is needed for debugging and which data only creates risk. For example, storing the full user prompt may help with investigation. But storing only a prompt hash, prompt version, document IDs, and selected metadata can be enough for many operational dashboards. For high-risk systems, raw content may need stricter controls, shorter retention, or explicit redaction. Your observability platform should not become a shadow database of your most sensitive customer data. Prompts are unique because they are unstructured. A single log entry can accidentally contain a customer's personal data, a proprietary business rule, a retrieved internal document, and a tool result from a protected system. That makes AI observability different from ordinary application logging. If logs are not masked at the edge, the observability tool can become the biggest security liability in the system.
+- review logs for accidental data leakage The team should also decide which data is needed for debugging and which data only creates risk. For example, storing the full user prompt may help with investigation. But storing only a prompt hash, prompt version, document IDs, and selected metadata can be enough for many operational dashboards. For high-risk systems, raw content may need stricter controls, shorter retention, or explicit redaction. Your observability platform should not become a shadow database of your most sensitive customer data. Prompts are unique because they are unstructured. A single log entry can accidentally contain a customer's personal data, a proprietary business rule, a retrieved internal document, and a tool result from a protected system. That makes AI observability different from ordinary application logging. If logs are not masked at the edge, the observability tool can become the biggest security liability in the system.
 
 The safer default is to log metadata first: request ID, trace ID, prompt version, model name, token counts, retrieval query metadata, document identifiers, validation status, tool name, tool status, latency, cost, and stop reason.
 
@@ -5632,29 +5632,29 @@ The Code Review Agent is not responsible for understanding the entire codebase. 
 
 The agent needs access to the information required for a useful review. At minimum, it should be able to:
 
-• retrieve merge request metadata
+- retrieve merge request metadata
 
-• retrieve the list of changed files
+- retrieve the list of changed files
 
-• inspect file diffs
+- inspect file diffs
 
-• analyze code changes
+- analyze code changes
 
-• detect possible issues and risks
+- detect possible issues and risks
 
 generate structured review output From the developer's point of view, the internal implementation does not matter. The developer does not care whether the system used one prompt, five prompts, retrieval, tools, or a planner. The developer cares whether the review is specific, grounded in the actual change, and useful enough to act on. For that reason, the agent should focus on concrete review areas: •
 
-• logic errors
+- logic errors
 
-• missing validation
+- missing validation
 
-• security risks
+- security risks
 
-• performance concerns
+- performance concerns
 
-• maintainability problems
+- maintainability problems
 
-• missing or weak tests
+- missing or weak tests
 
 violations of team conventions A weak review says: Improve readability. •
 
@@ -5666,21 +5666,21 @@ The second comment gives the developer something to inspect. That is the standar
 
 The runtime has requirements that may never appear in the final review comment, but they decide whether the system can survive production use. The system must support:
 
-• multi-step execution
+- multi-step execution
 
-• tool-based interaction
+- tool-based interaction
 
-• controlled decision-making
+- controlled decision-making
 
-• bounded loops
+- bounded loops
 
-• reliable failure handling
+- reliable failure handling
 
-• efficient model and token usage
+- efficient model and token usage
 
-• structured output validation
+- structured output validation
 
-• traceability for debugging and audit The agent may need to fetch metadata, retrieve changed files, inspect diffs, analyze each file, combine findings, remove duplicates, and generate final output. That sequence cannot be left as an open-ended conversation with a model. The orchestration layer must control the available tools, the step order, the stopping conditions, and the validation rules. This is where the design stops being a prompt and becomes software architecture.
+- traceability for debugging and audit The agent may need to fetch metadata, retrieve changed files, inspect diffs, analyze each file, combine findings, remove duplicates, and generate final output. That sequence cannot be left as an open-ended conversation with a model. The orchestration layer must control the available tools, the step order, the stopping conditions, and the validation rules. This is where the design stops being a prompt and becomes software architecture.
 
 ### Design Constraints
 
@@ -5724,15 +5724,15 @@ It coordinates the work, keeps the process bounded, and decides how each step mo
 
 The main responsibilities inside the Agent Service are: • planning
 
-• execution-loop control
+- execution-loop control
 
-• state and memory handling
+- state and memory handling
 
-• guardrail enforcement
+- guardrail enforcement
 
-• tool-call validation
+- tool-call validation
 
-• output validation
+- output validation
 
 The Agent Service does not need to perform every task itself. Its job is orchestration, not direct business execution.
 
@@ -5740,17 +5740,17 @@ The Agent Service does not need to perform every task itself. Its job is orchest
 
 Several parts remain outside the Agent Service:
 
-• LLM API
+- LLM API
 
-• source-control backend
+- source-control backend
 
-• code and diff services
+- code and diff services
 
-• CI/build systems
+- CI/build systems
 
-• retrieval systems
+- retrieval systems
 
-• vector databases or search indexes
+- vector databases or search indexes
 
 ticketing or documentation systems These components have their own responsibilities, scaling needs, permissions, and failure modes. The LLM provides reasoning and language generation. Backend services provide real system data. Retrieval systems provide supporting knowledge, such as coding standards, architecture notes, or internal documentation. The Agent Service coordinates them through controlled interfaces. •
 
@@ -5826,15 +5826,15 @@ In many agent systems, the planner is powered by an LLM. But the planner should 
 
 The planner must follow strict rules:
 
-• return structured output
+- return structured output
 
-• select exactly one next action
+- select exactly one next action
 
-• use only available tools
+- use only available tools
 
-• request only necessary context
+- request only necessary context
 
-• stop when the review is complete
+- stop when the review is complete
 
 never claim that analysis was done if the required data was not inspected The planner does not execute anything. It only proposes the next step. If the model can directly execute logic, the system loses control over permissions, validation, auditability, and failure handling. A production planner should also be boring in the best possible way. It should choose the next reasonable step, not invent a clever workflow every time. The more creative the planner becomes, the harder the system is to test. •
 
@@ -6178,19 +6178,19 @@ For a review agent, false positives are not harmless. Too many weak comments tea
 
 A practical evaluation loop should track:
 
-• accepted findings
+- accepted findings
 
-• rejected findings
+- rejected findings
 
-• duplicate findings
+- duplicate findings
 
-• findings without strong evidence
+- findings without strong evidence
 
-• missed issues found later by humans
+- missed issues found later by humans
 
-• average findings per merge request
+- average findings per merge request
 
-• developer feedback on usefulness The goal is not to make the agent sound intelligent. The goal is to make its review behavior measurable enough to improve.
+- developer feedback on usefulness The goal is not to make the agent sound intelligent. The goal is to make its review behavior measurable enough to improve.
 
 ### 16.18 Putting the Design Together
 
@@ -6280,21 +6280,21 @@ The api package receives HTTP requests. The service package owns orchestration. 
 
 This separation matters because agent systems become messy quickly. It is easy to put the HTTP endpoint, GPT calls, source-control access, validation logic, state updates, and output formatting into one large controller or service method. That may work for a demo, but it becomes hard to test, debug, secure, and extend. The structure keeps the system honest:
 
-• Controller receives.
+- Controller receives.
 
-• AgentService orchestrates.
+- AgentService orchestrates.
 
-• GPT reasons and analyzes.
+- GPT reasons and analyzes.
 
-• Guardrails validate.
+- Guardrails validate.
 
-• Tools execute.
+- Tools execute.
 
-• Memory remembers.
+- Memory remembers.
 
-• Retrieval supplies context.
+- Retrieval supplies context.
 
-• Observability records.
+- Observability records.
 
 ReviewOutputBuilder returns the contract. That is what turns the implementation from a collection of classes into a controlled agent runtime. •
 
@@ -6416,17 +6416,17 @@ This design keeps model-based judgment useful but bounded. The model can notice 
 
 Guardrails are not a separate product feature in this implementation. They are normal application checks placed around model output and tool execution. The runtime rejects common failure cases:
 
-• unknown tool names
+- unknown tool names
 
-• missing or invalid tool arguments
+- missing or invalid tool arguments
 
-• tool requests for files outside the merge request
+- tool requests for files outside the merge request
 
-• repeated tool calls that do not make progress
+- repeated tool calls that do not make progress
 
-• findings without evidence
+- findings without evidence
 
-• findings that exceed the configured maximum if (issue.evidence() == null || issue.evidence().isBlank()) {throw new InvalidModelOutputException("Review finding must include evidence");
+- findings that exceed the configured maximum if (issue.evidence() == null || issue.evidence().isBlank()) {throw new InvalidModelOutputException("Review finding must include evidence");
 
 }
 
@@ -6494,17 +6494,17 @@ The response does not expose every prompt or internal decision by default. Those
 
 The demo version proves the shape. Production hardening changes the implementations behind the boundaries, not the boundaries themselves. The most important upgrades are straightforward:
 
-• replace in-memory state with durable storage
+- replace in-memory state with durable storage
 
-• add idempotency keys for retried requests
+- add idempotency keys for retried requests
 
-• enforce per-request step, file, token, and cost budgets
+- enforce per-request step, file, token, and cost budgets
 
-• move tool schemas into explicit validation objects
+- move tool schemas into explicit validation objects
 
-• record prompt versions, model versions, token usage, retrieval hits, and tool latency
+- record prompt versions, model versions, token usage, retrieval hits, and tool latency
 
-• add evaluation datasets for known review scenarios
+- add evaluation datasets for known review scenarios
 
 require human approval for high-risk actions if the system later moves beyond readonly review These changes make the implementation more operational, but they do not change the architecture. The model still reasons. The system still executes. The runtime still stays in control. •
 
@@ -6512,21 +6512,21 @@ require human approval for high-risk actions if the system later moves beyond re
 
 The shortened implementation still contains the essential system shape:
 
-• a stable HTTP API
+- a stable HTTP API
 
-• structured request and response contracts
+- structured request and response contracts
 
-• session state and memory
+- session state and memory
 
-• source-control tools
+- source-control tools
 
-• a retrieval boundary
+- a retrieval boundary
 
-• planner and analyzer interfaces
+- planner and analyzer interfaces
 
-• guardrails around model output
+- guardrails around model output
 
-• a controlled AgentService loop structured output suitable for downstream systems The implementation is intentionally small, but the shape is real. It shows how the architecture from Chapter 16 becomes code without turning the LLM into an uncontrolled execution engine.
+- a controlled AgentService loop structured output suitable for downstream systems The implementation is intentionally small, but the shape is real. It shows how the architecture from Chapter 16 becomes code without turning the LLM into an uncontrolled execution engine.
 
 ### Summary
 

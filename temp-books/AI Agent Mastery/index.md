@@ -86,7 +86,7 @@ For the builders who are not satisfied with systems that merely respond — who 
 
 "Intelligence is not the ability to store information, but to know where to find it."
 
-— Albert Einstein
+- Albert Einstein
 
 There is a meaningful difference between an AI system that answers questions and one that solves problems. Answering a question requires retrieval: find the relevant information and express it. Solving a problem requires something more: understanding what the goal actually is, breaking it into steps that are achievable with available resources, executing those steps in the right order, detecting when something goes wrong and adjusting, and knowing when the goal has been genuinely achieved and not merely approximately addressed.
 
@@ -364,7 +364,7 @@ C H A P T E R T W O
 
 "The art of asking the right question is more than half the battle of finding the answer."
 
-— Thomas J. Watson
+- Thomas J. Watson
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -576,7 +576,7 @@ C H A P T E R T H R E E
 
 "Thinking is the hardest work there is, which is probably the reason why so few engage in it."
 
-— Henry Ford
+- Henry Ford
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -794,7 +794,7 @@ C H A P T E R F O U R
 
 "If you don't know where you are going, you might wind up someplace else."
 
-— Yogi Berra
+- Yogi Berra
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
@@ -1016,7 +1016,7 @@ C H A P T E R F I V E
 
 "Plans are nothing; planning is everything."
 
-— Dwight D. Eisenhower
+- Dwight D. Eisenhower
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -1298,7 +1298,7 @@ C H A P T E R S I X
 
 "Trust, but verify."
 
-— Russian proverb
+- Russian proverb
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
@@ -1476,7 +1476,7 @@ C H A P T E R S E V E N
 
 "Programs must be written for people to read, and only incidentally for machines to execute."
 
-— Harold Abelson
+- Harold Abelson
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -1774,7 +1774,7 @@ C H A P T E R E I G H T
 
 "The web is the world's largest library. It just has all the books on the floor."
 
-— John Allen Paulos
+- John Allen Paulos
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
@@ -1934,7 +1934,7 @@ C H A P T E R N I N E
 
 "Data is the new oil. But like oil, it's only valuable if refined."
 
-— Clive Humby
+- Clive Humby
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -2184,7 +2184,7 @@ C H A P T E R T E N
 
 "An unexamined life is not worth living."
 
-— Socrates
+- Socrates
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
@@ -2416,7 +2416,7 @@ C H A P T E R E L E V E N
 
 "The limits of my language mean the limits of my world."
 
-— Ludwig Wittgenstein
+- Ludwig Wittgenstein
 
 ### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
@@ -2626,7 +2626,7 @@ C H A P T E R T W E L V E **Production Mastery — Advanced Patterns**
 
 "Mastery is not a function of genius or talent. It's a function of time and intense focus applied to a particular field."
 
-— Robert Greene
+- Robert Greene
 
 ![](images/page_122_image_3.jpg)
 

@@ -42,42 +42,24 @@ The views expressed in this work are those of the authors and do not represent t
 \[LSI\]
 
 ## Brief Table of Contents (*Not Yet Final*)
-
-Chapter 1: AI Applications and Their Lifecycle (available)
-
-Chapter 2: What Is a Platform? (available)
-
-*Chapter 3: AI Agent Platform Building Blocks* (unavailable)
-
-*Chapter 4: Accessing Generative Models* (unavailable)
-
-*Chapter 5: Agent Execution Environments* (available)
-
-*Chapter 6: Observability and Tracing* (available)
-
-*Chapter 7: Prompt Management and Evaluations* (unavailable)
-
-*Chapter 8: Persistence* (unavailable)
-
-*Chapter 9: Accessing Enterprise Knowledge* (unavailable)
-
-*Chapter 10: SRE, Security & Guardrails* (available)
-
-*Chapter 11: Templates and Reference Implementations* (available)
-
-*Chapter 12: Tools and Multi-Agent Patterns* (unavailable)
-
-*Chapter 13: Agent and Tool Marketplace* (unavailable)
-
-*Chapter 14: Fine-tuning and Model Training* (unavailable)
-
-*Chapter 15: Low-Code and No-Code Agent Platforms* (available)
-
-*Chapter 16: Agents to Help Build the Platform* (available)
-
-*Chapter 17: Agents to Support Users Using the Platform* (unavailable)
-
-*Chapter 18: Platform Evolution Strategies - Staying Ahead of the AI Curve* (unavailable)
+- Chapter 1: AI Applications and Their Lifecycle (available)
+- Chapter 2: What Is a Platform? (available)
+- *Chapter 3: AI Agent Platform Building Blocks* (unavailable)
+- *Chapter 4: Accessing Generative Models* (unavailable)
+- *Chapter 5: Agent Execution Environments* (available)
+- *Chapter 6: Observability and Tracing* (available)
+- *Chapter 7: Prompt Management and Evaluations* (unavailable)
+- *Chapter 8: Persistence* (unavailable)
+- *Chapter 9: Accessing Enterprise Knowledge* (unavailable)
+- *Chapter 10: SRE, Security & Guardrails* (available)
+- *Chapter 11: Templates and Reference Implementations* (available)
+- *Chapter 12: Tools and Multi-Agent Patterns* (unavailable)
+- *Chapter 13: Agent and Tool Marketplace* (unavailable)
+- *Chapter 14: Fine-tuning and Model Training* (unavailable)
+- *Chapter 15: Low-Code and No-Code Agent Platforms* (available)
+- *Chapter 16: Agents to Help Build the Platform* (available)
+- *Chapter 17: Agents to Support Users Using the Platform* (unavailable)
+- *Chapter 18: Platform Evolution Strategies - Staying Ahead of the AI Curve* (unavailable)
 
 ## Chapter 1. AI Applications and Their Lifecycle
 
@@ -139,7 +121,7 @@ However, as they form the foundational building blocks of AI applications, it is
 
 At its core, an LLM is a probabilistic text completion engine. It takes an input text (prompt) and predicts the completion of the provided text by using a probabilistic approach.
 
-###### Warning
+**Warning**
 
 Most AI Application Programming Interfaces (APIs) are billed by the token, so it is vitally important to understand how they work!
 
@@ -155,7 +137,7 @@ The encoding is to pair these string tokens with a unique identifier; a commonly
 
 ![Example of Tiktokenizer with colourised tokens](assets/ch01_tiktokenizer.png)
 
-###### Figure 1-1. Example of Tokenization using [Tiktokenizer](https://tiktokenizer.vercel.app/)
+*Figure 1-1. Example of Tokenization using [Tiktokenizer](https://tiktokenizer.vercel.app/)*
 
 Today, most LLMs internally follow the transformer architecture introduced in [“Attention Is All You Need” (Vaswani et al., 2017)](https://arxiv.org/abs/1706.03762). This architecture introduces an attention mechanism that allows an LLM to not only consider the last word, but basically the full input for the predicted output.
 
@@ -179,7 +161,7 @@ While the pace of model development continues to scale, along with their capabil
 
 One of the breakthrough use cases for GenAI is coding assistance. Code has many elements that have made this an excellent use case for AI. Firstly, it is a very expensive, but also valuable process; this means that any improvements will have a significant impact on the organisation’s bottom line. Secondly, there are many ways of validating poor quality AI output, ranging from basic functional checks (like whether the code runs or compiles) to a plethora of advanced code quality tools and metrics. Finally, there is a motivated human in the loop to ensure the quality of the output and to provide feedback on the AI’s output, either directly or indirectly.
 
-###### Note
+**Note**
 
 These are the key criteria that drive the adoption of GenAI: valuable, easy to validate quality, and a motivated human in the loop.
 
@@ -257,7 +239,7 @@ The initial breakthrough in user accessibility, which also helped ChatGPT to gai
 
 ![ChatGPT User Interface](assets/ch01_chatgpt_interface.png)
 
-###### Figure 1-2. ChatGPT User Interface
+*Figure 1-2. ChatGPT User Interface*
 
 In its most simple form, that would look like the following:
 
@@ -285,7 +267,7 @@ As the name indicates, RAG works in three steps (Figure 1-3). The first *retrie
 
 ![Retrieval Augmented Generation (RAG) architecture pattern](assets/ch01_rag.excalidraw.svg)
 
-###### Figure 1-3. Retrieval Augmented Generation (RAG) architecture pattern
+*Figure 1-3. Retrieval Augmented Generation (RAG) architecture pattern*
 
 The information source within RAG is often referenced as the *knowledge base*. In the most simple form, the *knowledge base* is just a database. However, as RAG can be combined with all possible information retrieval techniques, RAG is an extremely powerful pattern that exists in many variations.
 
@@ -307,7 +289,7 @@ From a software engineering perspective, this can be reformulated to mean an AI 
 
 A very simple agent designed to process incoming emails might look like this:
 
-###### Example 1-1. A simple email processor AI Agent
+**Example 1-1. A simple email processor AI Agent**
 
 ```
 def process(email):
@@ -337,7 +319,7 @@ Moreover, the need to write custom logic for connecting the LLM with software fu
 
 To show how the need for manual *glue code* is eliminated, our previous Example 1-1 could be rewritten using Pydantic AI as follows:
 
-###### Example 1-2. A simple email processor AI Agent with Pydantic AI
+**Example 1-2. A simple email processor AI Agent with Pydantic AI**
 
 ```
 from pydantic_ai import Agent, RunContext
@@ -374,7 +356,7 @@ As described in Figure 1-4, by defining a graph-flow it can be ensured the agen
 
 ![Example of a Deep Research Agent](assets/ch01_deep_research.excalidraw.svg)
 
-###### Figure 1-4. Example of a Deep Research Agent
+*Figure 1-4. Example of a Deep Research Agent*
 
 ### Orchestrated AI Workflows
 
@@ -402,7 +384,7 @@ While there *are* three or four key differences, the vast majority of the effort
 
 ![A visualization of the AI Application Development Lifecycle](assets/ch01_sdlc.excalidraw.svg)
 
-###### Figure 1-5. The AI Application Development Lifecycle
+*Figure 1-5. The AI Application Development Lifecycle*
 
 ### Discovery and Planning
 
@@ -464,7 +446,7 @@ Considering their base architecture patterns and their lifecycle, AI application
 
 ![AI Application vs Microservice](assets/ch01_microservices_vs_ai_app.excalidraw.svg)
 
-###### Figure 1-6. AI Applications vs Microservices
+*Figure 1-6. AI Applications vs Microservices*
 
 ### Similarities
 
@@ -766,7 +748,7 @@ As outlined in Figure 2-1, the idea is to gather the requirements of the platfo
 
 ![Designing for Extreme Users](assets/ch02_design_for_extremes.png)
 
-###### Figure 2-1. Designing for Extreme Users
+*Figure 2-1. Designing for Extreme Users*
 
 Finally, as with any other software product, it’s important to start small and iterate based on feedback. Identify the most critical capabilities, build a minimum viable platform, and then collect feedback from your users and use it to improve the platform.
 
@@ -782,7 +764,7 @@ Having platform components readily available for effective integration is called
 
 ![Mise-en-place principle](assets/image-to-come.png)
 
-###### Figure 2-2. Mise-en-place principle
+*Figure 2-2. Mise-en-place principle*
 
 This principle is borrowed from the culinary world. It originated within the French cuisine and translates to *everything in its place*. It describes chefs preparing and organizing all their ingredients and tools before starting to cook. This includes chopping vegetables, measuring spices, and arranging utensils. Following this metaphor, that is what a platform should strive for. All components should not only be available, but also organized and arranged in a way that makes building applications efficient. Not each dish needs all ingredients, but having them ready and available makes the cooking process much smoother and faster. That’s not different for AI platforms. Not every team will need all capabilities, but an offering that covers the whole lifecycle and the needs of different application types will allow teams to pick and choose what they need in their current context, while always having the option to extend and grow into other capabilities over time.
 
@@ -798,7 +780,7 @@ While a certain degree of abstraction clearly helps to decouple the platform fro
 
 For example, some platforms try to abstract away specific LLM providers behind a common interface for central governance reasons. But in practice that quickly became a leaky abstraction as each provider has its own unique features. Considering, that most (open source) LLM-related libraries and agent frameworks already provide abstractions for multiple LLM providers, this just added unnecessary complexity for users, because the internal abstraction was not directly compatible.
 
-###### Tip
+**Tip**
 
 Besides the actual capabilities of the platform, the most crucial factor contributing to the success of one is the developer experience (DevEx).
 
@@ -868,7 +850,7 @@ A concept which originates from Japanese cuisine and translates to *I’ll leave
 
 ![Omakase principle](assets/image-to-come.png)
 
-###### Figure 2-3. Omakase principle
+*Figure 2-3. Omakase principle*
 
 With technology, it’s often not that different. The ecosystem is huge and constantly evolving. For newcomers, it’s hard to know what *good* is. Similar to the restaurant scenario, you can leave it up to the platform team - the *chefs* - to select the best ingredients and combine them into a delicious meal.
 
@@ -894,7 +876,7 @@ Finally, there is the joy of pure delight. This is not about productivity, but a
 
 ![How the authors get joy from every new book build!](assets/ch02_developer_joy.png)
 
-###### Figure 2-4. How the authors get joy from every new book build!
+*Figure 2-4. How the authors get joy from every new book build!*
 
 This is why Developer Joy is a higher bar than good DevEx. Developer Joy is the active addition of satisfaction, whimsy, and empowerment. It’s the difference between a tool that is merely usable and a tool that is loveable. It’s the ultimate sign that the individuals and their interactions have truly been prioritised over the mere processes and tools.
 
@@ -958,7 +940,7 @@ As with other aspects, this leads to high cognitive load. Thus, many teams delay
 
 ![XKCD: AI Hiring Algorithm - https://xkcd.com/2237](assets/image-to-come.png)
 
-###### Figure 2-5. XKCD: AI Hiring Algorithm - [*https://xkcd.com/2237*](https://xkcd.com/2237)
+*Figure 2-5. XKCD: AI Hiring Algorithm - [*https://xkcd.com/2237*](https://xkcd.com/2237)*
 
 ## Existing Platform Ecosystem
 
@@ -1014,7 +996,7 @@ Considering all this, rebuilding existing functionalities is a massive undertaki
 
 ![How the platforms fit together](assets/ch02_platforms_lego.png)
 
-###### Figure 2-6. AI Agent Platform fitting in existing platform ecosystem
+*Figure 2-6. AI Agent Platform fitting in existing platform ecosystem*
 
 Nevertheless, existing platforms also have their limitations and shortcomings. They have grown over time and often include tech debt that hinders adoption and slows down delivery. Looking at the previously outlined success factors, it is far from trivial to fulfil all of them. Therefore, it’s crucial to prioritise capabilities unique to AI applications and agents and validate them against the existing ones. AI applications might have a new strategic relevance for the organisation, and existing capabilities might not be sufficient to satisfy the new needs. In this case, a strategy for gradually replacing existing platform capabilities might be required.
 

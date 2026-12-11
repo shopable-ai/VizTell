@@ -156,15 +156,15 @@ Next Steps: Testing Your Setup
 
 3.3 Criteria for Selecting Tools Based on Use Case
 
-1\. Scale of Your Data
+1. Scale of Your Data
 
-2\. Complexity of the Pipeline
+2. Complexity of the Pipeline
 
-3\. Performance Requirements
+3. Performance Requirements
 
-4\. Ease of Integration and Development Speed
+4. Ease of Integration and Development Speed
 
-5\. Cost and Infrastructure Considerations
+5. Cost and Infrastructure Considerations
 
 Tool Selection Summary (Quick Reference)
 
@@ -603,7 +603,7 @@ Hands-On Implementation: A Simple RAG Pipeline
 
 Let’s build a basic RAG system using LangChain and OpenAI's API . We’ll create a pipeline that can answer product-related questions based on a provided knowledge base of product descriptions.
 
-1\. Install Required Libraries
+1. Install Required Libraries
 
 Ensure you have the necessary packages installed:
 
@@ -615,7 +615,7 @@ pip install langchain openai faiss-cpu
 
 ------------------------------------------------------------------------
 
-2\. Set Up the Knowledge Base
+2. Set Up the Knowledge Base
 
 We'll create a small text-based knowledge base for demonstration purposes.
 
@@ -641,7 +641,7 @@ documents = \[
 
 ------------------------------------------------------------------------
 
-3\. Create the Retriever (FAISS)
+3. Create the Retriever (FAISS)
 
 We'll use FAISS , a vector search library, to build the retriever.
 
@@ -669,7 +669,7 @@ retriever = vector_store.as_retriever()
 
 ------------------------------------------------------------------------
 
-4\. Define the Generator (GPT Model)
+4. Define the Generator (GPT Model)
 
 python
 
@@ -685,7 +685,7 @@ generator = ChatOpenAI(temperature=0.7)
 
 ------------------------------------------------------------------------
 
-5\. Build the RAG Pipeline
+5. Build the RAG Pipeline
 
 python
 
@@ -765,7 +765,7 @@ Analogy: Imagine a personal assistant who doesn't just rely on memory but also c
 
 Key Benefits of RAG for AI Agents
 
-1\. Enhanced Accuracy and Reliability
+1. Enhanced Accuracy and Reliability
 
 By pulling from a verifiable knowledge base , RAG significantly reduces the risk of hallucinations .
 
@@ -773,7 +773,7 @@ For example, in a medical chatbot , a standard language model might offer genera
 
 ------------------------------------------------------------------------
 
-2\. Explainability and Transparency
+2. Explainability and Transparency
 
 RAG provides source traceability by showing where the retrieved data came from. This builds user trust —especially important in fields like:
 
@@ -784,7 +784,7 @@ This traceability ensures users can verify the source behind the information pro
 
 ------------------------------------------------------------------------
 
-3\. Expanding the AI's Knowledge Without Retraining
+3. Expanding the AI's Knowledge Without Retraining
 
 A standard language model needs expensive retraining to update its knowledge base.
 
@@ -796,7 +796,7 @@ RAG separates data storage from the model itself, meaning you can simply update 
 
 ------------------------------------------------------------------------
 
-4\. Handling Complex Queries More Effectively
+4. Handling Complex Queries More Effectively
 
 RAG can break down complex questions into multi-step retrieval tasks, making it ideal for:
 
@@ -2603,7 +2603,7 @@ Thorough testing helps identify these issues early.
 
 Types of Testing for RAG Pipelines
 
-1\. Functional Testing (Does It Work?)
+1. Functional Testing (Does It Work?)
 
 This tests whether the pipeline returns a complete and coherent response for a basic query.
 
@@ -2623,7 +2623,7 @@ Pass Criteria: The output should be factually accurate and grounded in the retri
 
 ------------------------------------------------------------------------
 
-2\. Groundedness Testing (Is It Reliable?)
+2. Groundedness Testing (Is It Reliable?)
 
 Groundedness ensures the generator’s output is based on the retrieved documents, not hallucinations.
 
@@ -2663,7 +2663,7 @@ Pass Criteria: The response should reflect facts present in the retrieved docume
 
 ------------------------------------------------------------------------
 
-3\. Performance Testing (Is It Fast Enough?)
+3. Performance Testing (Is It Fast Enough?)
 
 Performance bottlenecks often occur with large datasets. Timing your pipeline can help identify slow steps.
 
@@ -2701,7 +2701,7 @@ Debugging involves identifying and fixing issues across the pipeline.
 
 ------------------------------------------------------------------------
 
-1\. Check the Retriever Output
+1. Check the Retriever Output
 
 Ensure the retriever is fetching relevant data.
 
@@ -2724,7 +2724,7 @@ Common Fix: If results seem off, consider:
 
 ------------------------------------------------------------------------
 
-2\. Validate the Prompt Structure
+2. Validate the Prompt Structure
 
 A poorly structured prompt can confuse the generator. Try experimenting with clearer instructions.
 
@@ -2756,7 +2756,7 @@ prompt_template = PromptTemplate(
 
 ------------------------------------------------------------------------
 
-3\. Use Smaller Datasets for Debugging
+3. Use Smaller Datasets for Debugging
 
 When debugging, work with smaller datasets to isolate issues faster.
 
@@ -2984,7 +2984,7 @@ By default, models like gpt- 4 are optimized for general-purpose tasks. When pai
 
 Key Techniques for Optimizing Generative Models
 
-1\. Improve Prompt Engineering\
+1. Improve Prompt Engineering\
 Prompt design plays a critical role in ensuring the generator uses retrieved data effectively. Structured prompts help guide the model to focus on the provided context rather than generating speculative content.
 
 plaintext
@@ -3003,10 +3003,10 @@ Answer:"
 
 ------------------------------------------------------------------------
 
-2\. Fine-Tuning for Domain Specificity\
+2. Fine-Tuning for Domain Specificity\
 Fine-tuning involves training the language model further on a domain-specific dataset. While full model fine-tuning can be complex, lightweight techniques like LoRA (Low-Rank Adaptation) can make the process easier.
 
-3\. Adjusting Temperature and Top-K Sampling\
+3. Adjusting Temperature and Top-K Sampling\
 The generation settings can significantly impact the style and reliability of responses:
 
 - Temperature: Controls creativity. Lower values (0.2-0.5) make the model more deterministic.
@@ -3198,7 +3198,7 @@ Optimizing your pipeline for large datasets ensures your AI agent remains fast, 
 
 Key Strategies for Handling Large Datasets
 
-1\. Chunking the Data Effectively
+1. Chunking the Data Effectively
 
 Large documents can overwhelm a retriever, making it harder to extract relevant content. The solution? Chunking —breaking documents into smaller, manageable pieces.
 
@@ -3239,7 +3239,7 @@ Why it Works:
 
 ------------------------------------------------------------------------
 
-2\. Using Vector Indexing for Efficient Search
+2. Using Vector Indexing for Efficient Search
 
 Instead of searching through raw text, vector databases store numerical embeddings of documents for faster retrieval. FAISS (Facebook AI Similarity Search) and Pinecone are popular options for this task.
 
@@ -3280,7 +3280,7 @@ Why it Works:
 
 ------------------------------------------------------------------------
 
-3\. Implementing Hierarchical Retrieval
+3. Implementing Hierarchical Retrieval
 
 Hierarchical retrieval breaks the retrieval process into stages:
 
@@ -3296,7 +3296,7 @@ Example Workflow:
 
 ------------------------------------------------------------------------
 
-4\. Distributed Indexing for Massive Datasets
+4. Distributed Indexing for Massive Datasets
 
 For datasets exceeding millions of documents, a distributed vector database like Pinecone or Weaviate can help. These tools break the dataset across multiple nodes for parallel processing.
 
@@ -3333,7 +3333,7 @@ Why it Works:
 
 ------------------------------------------------------------------------
 
-5\. Filtering and Pre-Processing the Dataset
+5. Filtering and Pre-Processing the Dataset
 
 Not all data is equally valuable for every query. Filtering your dataset before retrieval can save both time and resources.
 
@@ -4267,7 +4267,7 @@ Key Factors for Scaling a RAG Pipeline
 
 Scalability involves optimizing both the retrieval and generation stages while maintaining system health.
 
-1\. Scalable Knowledge Base Management
+1. Scalable Knowledge Base Management
 
 - Vector Database Choice: Opt for distributed databases like FAISS, Pinecone, or Weaviate.
 - Sharding and Replication: Distribute data across nodes to avoid bottlenecks.
@@ -4305,7 +4305,7 @@ loaded_vector_store = FAISS.load_local("faiss_index", embeddings)
 
 ------------------------------------------------------------------------
 
-2\. Optimizing the Retriever Component
+2. Optimizing the Retriever Component
 
 - Parallelizing Queries: Use multi-threading to process queries faster.
 - Reducing Latency: Limit the number of retrieved documents ( k ) to balance speed and relevance.
@@ -4324,7 +4324,7 @@ print(results)
 
 ------------------------------------------------------------------------
 
-3\. Efficient Generative Model Usage
+3. Efficient Generative Model Usage
 
 - Model Size Management: Use smaller models (e.g., GPT-3. 5 ) for general tasks and larger ones ( GPT- 4 ) for complex reasoning.
 - Token Management: Limit generation length to reduce API costs and latency.
@@ -4351,12 +4351,12 @@ Ensuring Long-Term Maintenance
 
 Scalability isn't just about handling growth—it's also about ensuring the pipeline remains healthy and easy to manage over time.
 
-1\. Automating Health Checks
+1. Automating Health Checks
 
 - Set up automated tests to verify the quality of retrieved documents.
 - Use prometheus dashboards to monitor system health.
 
-2\. Version Control for Pipelines
+2. Version Control for Pipelines
 
 - Track all changes in a version control system like Git.
 - Maintain separate environments for development, staging, and production.
@@ -4692,7 +4692,7 @@ Privacy issues arise from:
 
 Key Strategies for Privacy Protection in RAG Pipelines
 
-1\. Data Masking and Anonymization
+1. Data Masking and Anonymization
 
 Masking sensitive data before it reaches the retriever or generator can prevent data leaks.
 
@@ -4728,7 +4728,7 @@ Why this matters: Prevents sensitive data from being indexed or exposed in gener
 
 ------------------------------------------------------------------------
 
-2\. Secure Data Transmission with Encryption
+2. Secure Data Transmission with Encryption
 
 Data transmitted between the retriever, generator, and knowledge base should be encrypted to avoid interception.
 
@@ -4770,7 +4770,7 @@ Why this matters: Encrypts data both in transit and at rest, securing communicat
 
 ------------------------------------------------------------------------
 
-3\. Role-Based Access Control (RBAC)
+3. Role-Based Access Control (RBAC)
 
 Limit access to sensitive data based on user roles. For example, customer support agents might access general information, while compliance officers can review sensitive data.
 
@@ -4806,7 +4806,7 @@ Why this matters: Minimizes exposure of sensitive data to unauthorized users.
 
 ------------------------------------------------------------------------
 
-4\. Data Retention and Deletion Policies
+4. Data Retention and Deletion Policies
 
 Ensure that sensitive data is retained only for as long as necessary. Implement automated deletion policies to reduce risk.
 
@@ -4848,7 +4848,7 @@ Why this matters: Reduces risk of data breaches from outdated files lingering in
 
 ------------------------------------------------------------------------
 
-5\. Preventing Data Leakage in Generation
+5. Preventing Data Leakage in Generation
 
 RAG models can sometimes "leak" sensitive data when the generator over-relies on training data instead of retrieved documents.
 
@@ -4890,7 +4890,7 @@ Why this matters: Grounds the model in retrieved data, preventing hallucinations
 
 ------------------------------------------------------------------------
 
-6\. Compliance with Legal Standards (GDPR, HIPAA)
+6. Compliance with Legal Standards (GDPR, HIPAA)
 
 Ensure your RAG pipeline complies with legal frameworks:
 
@@ -4932,7 +4932,7 @@ Debugging requires isolating these components and systematically identifying whe
 
 ------------------------------------------------------------------------
 
-1\. Debugging the Retriever: Are You Getting the Right Documents?
+1. Debugging the Retriever: Are You Getting the Right Documents?
 
 Start by validating whether the retriever is pulling the most relevant information from the knowledge base.
 
@@ -4998,7 +4998,7 @@ Key Fixes for Poor Retrieval:
 
 ------------------------------------------------------------------------
 
-2\. Debugging the Generator: Handling Hallucinations and Irrelevant Outputs
+2. Debugging the Generator: Handling Hallucinations and Irrelevant Outputs
 
 The generator might produce incorrect answers, especially if it lacks sufficient context.
 
@@ -5040,7 +5040,7 @@ Key Fixes for Generator Issues:
 
 ------------------------------------------------------------------------
 
-3\. Debugging Latency Issues: Speeding Up RAG Pipelines
+3. Debugging Latency Issues: Speeding Up RAG Pipelines
 
 Latency often results from inefficient data handling, especially when dealing with large datasets.
 
@@ -5092,7 +5092,7 @@ parallel_search(index, queries, model)
 
 ------------------------------------------------------------------------
 
-4\. Debugging Pipeline Breakages: When Components Don’t Communicate Properly
+4. Debugging Pipeline Breakages: When Components Don’t Communicate Properly
 
 Breakages can occur when the retriever output format doesn’t match the generator input expectations.
 
@@ -5140,7 +5140,7 @@ print(response)
 
 ------------------------------------------------------------------------
 
-5\. Performance Optimization Checklist
+5. Performance Optimization Checklist
 
 To summarize, here are practical optimization strategies:
 
@@ -5572,7 +5572,7 @@ Key Ethical Challenges in RAG Pipelines
 
 Here are some of the most pressing ethical issues developers face when working with RAG-powered systems:
 
-1\. Data Bias and Fairness
+1. Data Bias and Fairness
 
 - Issue: If the knowledge base contains biased information, the AI agent can retrieve and amplify it.
 - Example: A RAG pipeline trained on historical medical data with underrepresented groups may provide inaccurate recommendations for them.
@@ -5580,7 +5580,7 @@ Here are some of the most pressing ethical issues developers face when working w
 
 ------------------------------------------------------------------------
 
-2\. Misinformation and Hallucinations
+2. Misinformation and Hallucinations
 
 - Issue: RAG systems might retrieve misleading or incorrect data, especially when working with unverified sources.
 - Example: A customer support bot could pull outdated product details, causing customer frustration.
@@ -5588,7 +5588,7 @@ Here are some of the most pressing ethical issues developers face when working w
 
 ------------------------------------------------------------------------
 
-3\. Data Privacy and Consent
+3. Data Privacy and Consent
 
 - Issue: When personal data is included in a knowledge base without consent, it can lead to privacy violations.
 - Example: A legal assistant tool retrieving sensitive case details without proper anonymization.

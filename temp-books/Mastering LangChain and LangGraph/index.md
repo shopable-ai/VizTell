@@ -498,11 +498,11 @@ By the end of this chapter, you will
 
 Understand the basic concepts required to work with LLMs.
 
-• Become familiar with the current landscape of LLMs.
+- Become familiar with the current landscape of LLMs.
 
-• Understand the shortcomings of LLMs.
+- Understand the shortcomings of LLMs.
 
-• Get a high-level overview of RAG and agents.
+- Get a high-level overview of RAG and agents.
 
 **Note** This book is focused on application development using LLMs and not LLM development itself; hence, it will not cover the inner workings of LLMS, that is, the Transformer architecture. Throughout this book, the LLM is considered as a black box that takes the input and gives an output, but we will surely cover various LLM settings, prompt strategies, and other techniques to control the quality of output.
 
@@ -834,7 +834,7 @@ Retraining involves updating the model by training it from scratch on a new data
 
 ### Advantage:
 
-• The model becomes fully up to date with the latest information.
+- The model becomes fully up to date with the latest information.
 
 ### Disadvantages:
 
@@ -934,7 +934,7 @@ A multi-agent system (MAS) is a system where multiple agents operate in a shared
 
 The idea is to assign each agent a specific role, equip them with the right tools, and let them collaborate dynamically, just like a real team. For example, imagine building an end-to-end automated content generation system with different agents handling different tasks:
 
-• A **Writer Agent** generates the article based on a given topic.
+- A **Writer Agent** generates the article based on a given topic.
 
 An **Editor Agent** reviews the content to ensure it meets quality and SEO standards.
 
@@ -988,9 +988,9 @@ In this chapter, we will introduce LangChain, which has become one of the leadin
 
 By the end of this chapter, you will
 
-• Understand the history and evolution of LangChain.
+- Understand the history and evolution of LangChain.
 
-• Learn the current landscape of LangChain.
+- Learn the current landscape of LangChain.
 
 Go through the LangChain architecture to understand the core components and ecosystem.
 
@@ -1458,7 +1458,7 @@ In this chapter, we’ll explore how to interact with large language models (LLM
 
 By the end of this chapter, you will
 
-• Learn the basics of LangChain’s Chat Model.
+- Learn the basics of LangChain’s Chat Model.
 
 Understand different message formats used in Chat Models.
 
@@ -2772,7 +2772,7 @@ Below are some models that are available on Hugging Face for free inference:
 
 microsoft/Phi-3.5-mini-instruct
 
-• HuggingFaceH4/zephyr-7b-beta
+- HuggingFaceH4/zephyr-7b-beta
 
 mistralai/Mistral-7B-Instruct-v0.3
 
@@ -3360,9 +3360,9 @@ Now, let’s look at a more creative example where we add metadata to the schema
 
 In the example below, we define the UserProfile schema with field-level transformation instructions to the LLM using Annotated as follows:
 
-• **Name**: Convert it to uppercase.
+- **Name**: Convert it to uppercase.
 
-• **Age**: If the age is below 18, then append (underage) to Name.
+- **Age**: If the age is below 18, then append (underage) to Name.
 
 **Location**: Append the country name after the location, if not provided.
 

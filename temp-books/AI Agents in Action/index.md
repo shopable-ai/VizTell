@@ -680,17 +680,17 @@ language (e.g., PDF documents) to databases (relational, object, or document) an
 
 Memory and Knowledge
 Retrieval Structure
-• Unified
-• Hybrid
+- Unified
+- Hybrid
 Retrieval Formats
-• Language
-• Databases
-• Embeddings
-• Lists
+- Language
+- Databases
+- Embeddings
+- Lists
 Retrieval Operation
-• Augmentation
-• Semantic Extraction
-• Compression
+- Augmentation
+- Semantic Extraction
+- Compression
 </details>
 
 Figure 1.6 Exploring the role and use of agent memory and knowledge
@@ -1859,27 +1859,27 @@ Use the following exercises to help you engage with the material in this chapter
 
 ### Tasks:
 
-– Modify connecting.py to connect to a different LLM. – Choose an LLM from OpenAI or another provider. – Update the API keys and endpoints in the code. – Execute the modified code and validate the response.  Exercise 2—Exploring Prompt Engineering Tactics Objective—Explore various prompt engineering tactics, and create variations for each.
+- Modify connecting.py to connect to a different LLM. – Choose an LLM from OpenAI or another provider. – Update the API keys and endpoints in the code. – Execute the modified code and validate the response.  Exercise 2—Exploring Prompt Engineering Tactics Objective—Explore various prompt engineering tactics, and create variations for each.
 
 ### Tasks:
 
-– Review the prompt engineering tactics covered in the chapter. – Write variations for each tactic, experimenting with different phrasing and structures. – Test the variations with an LLM to observe different outcomes. – Document the results, and analyze the effectiveness of each variation.  Exercise 3—Downloading and Running an LLM with LM Studio Objective—Download an LLM using LM Studio, and connect it to prompt engineering tactics.
+- Review the prompt engineering tactics covered in the chapter. – Write variations for each tactic, experimenting with different phrasing and structures. – Test the variations with an LLM to observe different outcomes. – Document the results, and analyze the effectiveness of each variation.  Exercise 3—Downloading and Running an LLM with LM Studio Objective—Download an LLM using LM Studio, and connect it to prompt engineering tactics.
 
 ### Tasks:
 
-– Install LM Studio on your machine. – Download an LLM using LM Studio. – Serve the model using LM Studio. – Write Python code to connect to the served model. – Integrate the prompt engineering tactics example with the served model.  Exercise 4—Comparing Commercial and Open source LLMs Objective—Compare the performance of a commercial LLM such as GPT-4 Turbo with an open source model using prompt engineering examples.
+- Install LM Studio on your machine. – Download an LLM using LM Studio. – Serve the model using LM Studio. – Write Python code to connect to the served model. – Integrate the prompt engineering tactics example with the served model.  Exercise 4—Comparing Commercial and Open source LLMs Objective—Compare the performance of a commercial LLM such as GPT-4 Turbo with an open source model using prompt engineering examples.
 
 ### Tasks:
 
-– Implement the prompt engineering examples using GPT-4 Turbo. – Repeat the implementation using an open source LLM. – Evaluate the models based on criteria such as response accuracy, coherence, and speed. – Document the evaluation process, and summarize the findings.  Exercise 5—Hosting Alternatives for LLMs Objective—Contrast and compare alternatives for hosting an LLM versus using a commercial model.
+- Implement the prompt engineering examples using GPT-4 Turbo. – Repeat the implementation using an open source LLM. – Evaluate the models based on criteria such as response accuracy, coherence, and speed. – Document the evaluation process, and summarize the findings.  Exercise 5—Hosting Alternatives for LLMs Objective—Contrast and compare alternatives for hosting an LLM versus using a commercial model.
 
 ### Tasks:
 
-– Research different hosting options for LLMs (e.g., local servers, cloud services). – Evaluate the benefits and drawbacks of each hosting option.
+- Research different hosting options for LLMs (e.g., local servers, cloud services). – Evaluate the benefits and drawbacks of each hosting option.
 
-– Compare these options to using a commercial model in terms of cost, performance, and ease of use.
+  - Compare these options to using a commercial model in terms of cost, performance, and ease of use.
 
-– Write a report summarizing the comparison and recommending the best approach based on specific use cases.
+    - Write a report summarizing the comparison and recommending the best approach based on specific use cases.
 
 ### Summary
 
@@ -2700,61 +2700,61 @@ Complete the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Sign up for a ChatGPT Plus subscription if you don’t already have one. – Navigate to the GPT Assistants platform, and click the Create button.
+- Sign up for a ChatGPT Plus subscription if you don’t already have one. – Navigate to the GPT Assistants platform, and click the Create button.
 
-– Follow the Builder chat interface to create a Culinary Companion assistant that provides meal suggestions based on available ingredients.
+  - Follow the Builder chat interface to create a Culinary Companion assistant that provides meal suggestions based on available ingredients.
 
-– Manually configure the assistant to add custom rules for recipe generation, such as including nutritional information and cost estimates.
+    - Manually configure the assistant to add custom rules for recipe generation, such as including nutritional information and cost estimates.
 
  Exercise 2—Data Analysis Assistant Objective—Develop a GPT assistant that can analyze CSV files and provide insights.
 
 ### Tasks:
 
-– Design a data science assistant that can load and analyze CSV files, similar to the Data Scout example in the chapter.
+- Design a data science assistant that can load and analyze CSV files, similar to the Data Scout example in the chapter.
 
-– Enable the Code Interpretation tool, and upload a sample CSV file (e.g., a dataset from Kaggle).
+  - Enable the Code Interpretation tool, and upload a sample CSV file (e.g., a dataset from Kaggle).
 
-– Use the assistant to perform tasks such as data cleaning, visualization, and hypothesis testing.
+    - Use the assistant to perform tasks such as data cleaning, visualization, and hypothesis testing.
 
-– Document your process and findings, noting any challenges or improvements needed.
+      - Document your process and findings, noting any challenges or improvements needed.
 
  Exercise 3—Create a Custom Action Objective—Extend a GPT assistant with a custom action using a FastAPI service.
 
 ### Tasks:
 
-– Follow the steps to create a FastAPI service that provides a specific function, such as fetching a list of daily tasks.
+- Follow the steps to create a FastAPI service that provides a specific function, such as fetching a list of daily tasks.
 
-– Generate the OpenAPI specification for the service, and deploy it locally using ngrok.
+  - Generate the OpenAPI specification for the service, and deploy it locally using ngrok.
 
-– Configure a new assistant to use this custom action, ensuring it connects correctly to the FastAPI endpoint.
+    - Configure a new assistant to use this custom action, ensuring it connects correctly to the FastAPI endpoint.
 
-– Test the assistant by asking it to perform the action and verify the output.
+      - Test the assistant by asking it to perform the action and verify the output.
 
  Exercise 4—File Upload Knowledge Assistant Objective—Build an assistant with specialized knowledge from uploaded documents.
 
 ### Tasks:
 
-– Select a freely available e-book or a collection of documents related to a specific topic (e.g., classic literature, technical manuals).
+- Select a freely available e-book or a collection of documents related to a specific topic (e.g., classic literature, technical manuals).
 
-– Upload these files to a new GPT assistant, and configure the assistant to act as an expert on the uploaded content.
+  - Upload these files to a new GPT assistant, and configure the assistant to act as an expert on the uploaded content.
 
-– Create a series of prompts to test the assistant’s ability to reference and summarize the information from the documents.
+    - Create a series of prompts to test the assistant’s ability to reference and summarize the information from the documents.
 
-– Evaluate the assistant’s performance, and make any necessary adjustments to improve its accuracy and helpfulness.
+      - Evaluate the assistant’s performance, and make any necessary adjustments to improve its accuracy and helpfulness.
 
  Exercise 5—Publish and Share Your Assistant Objective—Publish your GPT assistant to the GPT Store and share it with others.
 
 ### Tasks:
 
-– Finalize the configuration and testing of your assistant to ensure it works as intended.
+- Finalize the configuration and testing of your assistant to ensure it works as intended.
 
-– Write a compelling description, and create an appropriate logo for your assistant.
+  - Write a compelling description, and create an appropriate logo for your assistant.
 
-– Choose the correct category, and set up any necessary links to your social media or GitHub repository.
+    - Choose the correct category, and set up any necessary links to your social media or GitHub repository.
 
-– Publish the assistant to the GPT Store, and share the link with friends or colleagues.
+      - Publish the assistant to the GPT Store, and share the link with friends or colleagues.
 
-– Gather feedback from users, and refine the assistant based on their input to improve its usability and functionality.
+        - Gather feedback from users, and refine the assistant based on their input to improve its usability and functionality.
 
 ### Summary
 
@@ -3960,43 +3960,43 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Set up AutoGen Studio on your local machine, following the instructions provided in this chapter.
+- Set up AutoGen Studio on your local machine, following the instructions provided in this chapter.
 
-– Create a simple multi-agent system with a user proxy and two assistant agents. – Implement a basic task where the user proxy coordinates between the assistant agents to generate a simple text output, such as summarizing a short paragraph.
+  - Create a simple multi-agent system with a user proxy and two assistant agents. – Implement a basic task where the user proxy coordinates between the assistant agents to generate a simple text output, such as summarizing a short paragraph.
 
  Exercise 2—Implementing Advanced Agent Skills in AutoGen Studio Objective—Enhance agent capabilities by adding advanced skills.
 
 ### Tasks:
 
-– Develop and integrate a new skill into an AutoGen agent that allows it to fetch and display real-time data from a public API (e.g., weather information or stock prices).
+- Develop and integrate a new skill into an AutoGen agent that allows it to fetch and display real-time data from a public API (e.g., weather information or stock prices).
 
-– Ensure the agent can ask for user preferences (e.g., city for weather, type of stocks) and display the fetched data accordingly.
+  - Ensure the agent can ask for user preferences (e.g., city for weather, type of stocks) and display the fetched data accordingly.
 
  Exercise 3—Role-Based Task Management with CrewAI Objective—Explore role-based task management in CrewAI.
 
 ### Tasks:
 
-– Design a CrewAI setup where multiple agents are assigned specific roles (e.g., data fetcher, analyzer, presenter).
+- Design a CrewAI setup where multiple agents are assigned specific roles (e.g., data fetcher, analyzer, presenter).
 
-– Configure a task sequence where the data fetcher collects data, the analyzer processes the data, and the presenter generates a report.
+  - Configure a task sequence where the data fetcher collects data, the analyzer processes the data, and the presenter generates a report.
 
-– Execute the sequence and observe the flow of information and task delegation among agents.
+    - Execute the sequence and observe the flow of information and task delegation among agents.
 
  Exercise 4—Multi-Agent Collaboration in Group Chat Using AutoGen Objective—Understand and implement a group chat system in AutoGen to facilitate agent collaboration.
 
 ### Tasks:
 
-– Set up a scenario where multiple agents need to collaborate to solve a complex problem (e.g., planning an itinerary for a business trip).
+- Set up a scenario where multiple agents need to collaborate to solve a complex problem (e.g., planning an itinerary for a business trip).
 
-– Use the group chat feature to allow agents to share information, ask questions, and provide updates to each other.
+  - Use the group chat feature to allow agents to share information, ask questions, and provide updates to each other.
 
-– Monitor the agents’ interactions and effectiveness in collaborative problem solving.
+    - Monitor the agents’ interactions and effectiveness in collaborative problem solving.
 
  Exercise 5—Adding and Testing Observability with AgentOps in CrewAI Objective—Implement and evaluate the observability of agents using AgentOps in a CrewAI environment.
 
 ### Tasks:
 
-– Integrate AgentOps into a CrewAI multi-agent system. – Design a task for the agents that involves significant computation or data processing (e.g., analyzing customer reviews to determine sentiment trends). – Use AgentOps to monitor the performance, cost, and output accuracy of the agents. Identify any potential inefficiencies or errors in agent interactions.
+- Integrate AgentOps into a CrewAI multi-agent system. – Design a task for the agents that involves significant computation or data processing (e.g., analyzing customer reviews to determine sentiment trends). – Use AgentOps to monitor the performance, cost, and output accuracy of the agents. Identify any potential inefficiencies or errors in agent interactions.
 
 ### Summary
 
@@ -5711,37 +5711,37 @@ Complete the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Develop a plugin that converts temperatures between Celsius and Fahrenheit. – Test the plugin by integrating it into a simple OpenAI chat session where users can ask for temperature conversions.
+- Develop a plugin that converts temperatures between Celsius and Fahrenheit. – Test the plugin by integrating it into a simple OpenAI chat session where users can ask for temperature conversions.
 
  Exercise 2—Developing a Weather Information Plugin Objective—Learn to create a plugin that performs a unique task.
 
 ### Tasks:
 
-– Create a plugin for the OpenAI chat completions API that fetches weather information from a public API.
+- Create a plugin for the OpenAI chat completions API that fetches weather information from a public API.
 
-– Ensure the plugin can handle user requests for current weather conditions in different cities.
+  - Ensure the plugin can handle user requests for current weather conditions in different cities.
 
  Exercise 3—Crafting a Creative Semantic Function Objective—Explore the creation of semantic functions.
 
 ### Tasks:
 
-– Develop a semantic function that writes a poem or tells a children’s story based on user input.
+- Develop a semantic function that writes a poem or tells a children’s story based on user input.
 
-– Test the function in a chat session to ensure it generates creative and coherent outputs.
+  - Test the function in a chat session to ensure it generates creative and coherent outputs.
 
  Exercise 4—Enhancing Semantic Functions with Native Functions Objective—Understand how to combine semantic and native functions.
 
 ### Tasks:
 
-– Create a semantic function that uses a native function to enhance its capabilities. – For example, develop a semantic function that generates a meal plan and uses a native function to fetch nutritional information for the ingredients.
+- Create a semantic function that uses a native function to enhance its capabilities. – For example, develop a semantic function that generates a meal plan and uses a native function to fetch nutritional information for the ingredients.
 
  Exercise 5—Wrapping an Existing Web API with Semantic Kernel Objective—Learn to wrap existing web APIs as semantic service plugins.
 
 ### Tasks:
 
-– Use SK to wrap a news API and expose it as a semantic service plugin in a chat agent.
+- Use SK to wrap a news API and expose it as a semantic service plugin in a chat agent.
 
-– Ensure the plugin can handle user requests for the latest news articles on various topics.
+  - Ensure the plugin can handle user requests for the latest news articles on various topics.
 
 ### Summary
 
@@ -6719,7 +6719,7 @@ Let’s build an ABT using back chaining. We could tackle a variety of goals, bu
 
 ###  Identified condition:
 
-– Verify the assistant.  Determine communication patterns: To keep things interesting, we’ll run all assistants on the same message thread.
+- Verify the assistant.  Determine communication patterns: To keep things interesting, we’ll run all assistants on the same message thread.
 
  Construct the tree: To construct the tree, let’s first reverse the order of actions and mark each of the element’s actions and conditions accordingly: – (action) Give the assistant relevant instructions to help a user with a given task. – (action) Name the assistant. – (action) Test the assistant. – (condition) Verify the assistant. – (action) Create the assistant.
 
@@ -6745,59 +6745,59 @@ Complete the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Set up the GPT Assistants Playground on your local machine.
+- Set up the GPT Assistants Playground on your local machine.
 
-– Create an ABT to plan a travel itinerary. The tree should have the following structure:
+  - Create an ABT to plan a travel itinerary. The tree should have the following structure:
 
-– Action: Use the Travel assistant to gather information about potential destinations.
+    - Action: Use the Travel assistant to gather information about potential destinations.
 
-– Action: Use the Itinerary Planner to create a day-by-day travel plan.
+      - Action: Use the Itinerary Planner to create a day-by-day travel plan.
 
-– Condition: Verify the completeness and feasibility of the itinerary using another Travel Assistant. – Implement and run the ABT to create a complete travel itinerary.  Exercise 2—Building an ABT for Customer Support Automation Objective—Create an ABT that automates customer support responses using assistants.
-
-### Tasks:
-
-– Set up the GPT Assistants Playground on your local machine. – Create an ABT with the following structure:
-
-– Action: Use the Customer Query Analyzer assistant to categorize customer queries.
-
-– Action: Use the Response Generator assistant to draft responses based on the query categories.
-
-– Action: Use the Customer Support assistant to send the responses to customers.
-
-– Implement and run the ABT to automate the process of analyzing and responding to customer queries.  Exercise 3—Managing Inventory with an ABT Objective—Learn how to create and manage inventory levels using an ABT.
+        - Condition: Verify the completeness and feasibility of the itinerary using another Travel Assistant. – Implement and run the ABT to create a complete travel itinerary.  Exercise 2—Building an ABT for Customer Support Automation Objective—Create an ABT that automates customer support responses using assistants.
 
 ### Tasks:
 
-– Set up the GPT Assistants Playground on your local machine. – Create an ABT that manages inventory for a retail business:
+- Set up the GPT Assistants Playground on your local machine. – Create an ABT with the following structure:
 
-– Action: Use the Inventory Checker assistant to review current stock levels.
+  - Action: Use the Customer Query Analyzer assistant to categorize customer queries.
 
-– Action: Use the Order assistant to place orders for low-stock items.
+    - Action: Use the Response Generator assistant to draft responses based on the query categories.
 
-– Condition: Verify that orders have been placed correctly and update inventory records. – Implement and run the ABT to manage inventory dynamically.  Exercise 4—Creating a Personal Fitness Trainer ABT Objective—Create an ABT that provides personalized fitness training plans using assistants.
+      - Action: Use the Customer Support assistant to send the responses to customers.
 
-### Tasks:
-
-– Set up the GPT Assistants Playground on your local machine. – Create an ABT to develop a personalized fitness plan:
-
-– Action: Use the Fitness Assessment assistant to evaluate the user’s current fitness level.
-
-– Action: Use the Training Plan Generator to create a custom fitness plan based on the assessment.
-
-– Condition: Verify the plan’s suitability and safety using another Fitness assistant.
-
-– Implement and run the ABT to generate and validate a personalized fitness training plan.  Exercise 5—Using Back Chaining to Build a Financial Advisor ABT Objective—Apply back chaining to construct an ABT that provides financial advice and investment strategies.
+        - Implement and run the ABT to automate the process of analyzing and responding to customer queries.  Exercise 3—Managing Inventory with an ABT Objective—Learn how to create and manage inventory levels using an ABT.
 
 ### Tasks:
 
-– Set up the GPT Assistants Playground on your local machine.
+- Set up the GPT Assistants Playground on your local machine. – Create an ABT that manages inventory for a retail business:
 
-– Define the following goal: “Create an assistant that can provide financial advice and investment strategies.”
+  - Action: Use the Inventory Checker assistant to review current stock levels.
 
-– Using back chaining, determine the actions and conditions needed to achieve this goal.
+    - Action: Use the Order assistant to place orders for low-stock items.
 
-– Implement and run the ABT to generate a comprehensive financial advisory service by back chaining the construction of the base actions and conditions for the tree.
+      - Condition: Verify that orders have been placed correctly and update inventory records. – Implement and run the ABT to manage inventory dynamically.  Exercise 4—Creating a Personal Fitness Trainer ABT Objective—Create an ABT that provides personalized fitness training plans using assistants.
+
+### Tasks:
+
+- Set up the GPT Assistants Playground on your local machine. – Create an ABT to develop a personalized fitness plan:
+
+  - Action: Use the Fitness Assessment assistant to evaluate the user’s current fitness level.
+
+    - Action: Use the Training Plan Generator to create a custom fitness plan based on the assessment.
+
+      - Condition: Verify the plan’s suitability and safety using another Fitness assistant.
+
+        - Implement and run the ABT to generate and validate a personalized fitness training plan.  Exercise 5—Using Back Chaining to Build a Financial Advisor ABT Objective—Apply back chaining to construct an ABT that provides financial advice and investment strategies.
+
+### Tasks:
+
+- Set up the GPT Assistants Playground on your local machine.
+
+  - Define the following goal: “Create an assistant that can provide financial advice and investment strategies.”
+
+    - Using back chaining, determine the actions and conditions needed to achieve this goal.
+
+      - Implement and run the ABT to generate a comprehensive financial advisory service by back chaining the construction of the base actions and conditions for the tree.
 
 ### Summary
 
@@ -7637,29 +7637,29 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Follow the Streamlit documentation to set up a basic application. – Add a text input and a button. When the button is clicked, display the text entered by the user on the screen.  Exercise 2—Create a Basic Agent Profile Objective—Understand the process of creating and applying agent profiles in Nexus.
+- Follow the Streamlit documentation to set up a basic application. – Add a text input and a button. When the button is clicked, display the text entered by the user on the screen.  Exercise 2—Create a Basic Agent Profile Objective—Understand the process of creating and applying agent profiles in Nexus.
 
 ### Tasks:
 
-– Create a new agent profile with a unique persona. This persona should have a specific theme or characteristic (e.g., a historian). – Define a basic set of responses that align with this persona. – Test the persona by interacting with it through the Nexus interface.
+- Create a new agent profile with a unique persona. This persona should have a specific theme or characteristic (e.g., a historian). – Define a basic set of responses that align with this persona. – Test the persona by interacting with it through the Nexus interface.
 
  Exercise 3—Develop a Custom Action Objective—Learn to extend the functionality of Nexus by developing a custom action.
 
 ### Tasks:
 
-– Develop a new action (e.g., fetch\_current\_news) that integrates with a mock API to retrieve the latest news headlines.
+- Develop a new action (e.g., fetch\_current\_news) that integrates with a mock API to retrieve the latest news headlines.
 
-– Implement this action as both a native (code) function and a semantic (prompt-based) function.
+  - Implement this action as both a native (code) function and a semantic (prompt-based) function.
 
-– Test the action in the Nexus environment to ensure it works as expected.  Exercise 4—Integrate a Third-Party API Objective—Enhance the capabilities of a Nexus agent by integrating a real third-party API.
+    - Test the action in the Nexus environment to ensure it works as expected.  Exercise 4—Integrate a Third-Party API Objective—Enhance the capabilities of a Nexus agent by integrating a real third-party API.
 
 ### Tasks:
 
-– Choose a public API (e.g., weather or news API), and create a new action that fetches data from this API.
+- Choose a public API (e.g., weather or news API), and create a new action that fetches data from this API.
 
-– Incorporate error handling and ensure that the agent can gracefully handle API failures or unexpected responses.
+  - Incorporate error handling and ensure that the agent can gracefully handle API failures or unexpected responses.
 
-– Test the integration thoroughly within Nexus.
+    - Test the integration thoroughly within Nexus.
 
 ### Summary
 
@@ -8894,27 +8894,27 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Select a different document (e.g., a news article, a scientific paper, or a short story).
+- Select a different document (e.g., a news article, a scientific paper, or a short story).
 
-– Use LangChain to load and split the document into chunks. – Analyze how the document is split into chunks and how it affects the retrieval process.
+  - Use LangChain to load and split the document into chunks. – Analyze how the document is split into chunks and how it affects the retrieval process.
 
  Exercise 2—Experiment with Semantic Search (Intermediate) Objective—Compare the effectiveness of various vectorization techniques by performing semantic searches.
 
 ### Tasks:
 
-– Choose a set of documents for semantic search.
+- Choose a set of documents for semantic search.
 
-– Use a vectorization method such as Word2Vec or BERT embeddings instead of TF–IDF.
+  - Use a vectorization method such as Word2Vec or BERT embeddings instead of TF–IDF.
 
-– Perform the semantic search, and compare the results with those obtained using TF–IDF to understand the differences and effectiveness.
+    - Perform the semantic search, and compare the results with those obtained using TF–IDF to understand the differences and effectiveness.
 
  Exercise 3—Implement a Custom RAG Workflow (Advanced) Objective—Apply theoretical knowledge of RAG in a practical context using LangChain.
 
 ### Tasks:
 
-– Choose a specific application (e.g., customer service inquiries or academic research queries).
+- Choose a specific application (e.g., customer service inquiries or academic research queries).
 
-– Design and implement a custom RAG workflow using LangChain. – Tailor the workflow to suit the chosen application, and test its effectiveness.
+  - Design and implement a custom RAG workflow using LangChain. – Tailor the workflow to suit the chosen application, and test its effectiveness.
 
  Exercise 4—Build a Knowledge Store and Experiment with Splitting Patterns (Intermediate)
 
@@ -8922,15 +8922,15 @@ Objective—Understand how different splitting patterns and compression affect k
 
 ### Tasks:
 
-– Build a knowledge store, and populate it with a couple of documents. – Experiment with different forms of splitting/chunking patterns, and analyze their effect on retrieval. – Compress the knowledge store, and observe the effects on query performance.  Exercise 5—Build and Test Various Memory Stores (Advanced) Objective—Understand the uniqueness and use cases of different memory store types.
+- Build a knowledge store, and populate it with a couple of documents. – Experiment with different forms of splitting/chunking patterns, and analyze their effect on retrieval. – Compress the knowledge store, and observe the effects on query performance.  Exercise 5—Build and Test Various Memory Stores (Advanced) Objective—Understand the uniqueness and use cases of different memory store types.
 
 ### Tasks:
 
-– Build various forms of memory stores (conversational, semantic, episodic, and procedural).
+- Build various forms of memory stores (conversational, semantic, episodic, and procedural).
 
-– Interact with an agent using each type of memory store, and observe the differences.
+  - Interact with an agent using each type of memory store, and observe the differences.
 
-– Compress the memory store, and analyze the effect on memory retrieval.
+    - Compress the memory store, and analyze the effect on memory retrieval.
 
 ### Summary
 
@@ -9935,23 +9935,23 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Create a new prompt variant for the recommender flow in prompt flow. – Run the flow in batch mode. – Evaluate the results to determine if they are better or worse compared to the original prompt.  Exercise 2—Add a Custom Field to the Rubric and Evaluate (Intermediate) Objective—Enhance the evaluation criteria by incorporating a custom field into the rubric and updating the evaluation flow.
+- Create a new prompt variant for the recommender flow in prompt flow. – Run the flow in batch mode. – Evaluate the results to determine if they are better or worse compared to the original prompt.  Exercise 2—Add a Custom Field to the Rubric and Evaluate (Intermediate) Objective—Enhance the evaluation criteria by incorporating a custom field into the rubric and updating the evaluation flow.
 
 ### Tasks:
 
-– Add the custom field as a new criterion to the rubric. – Update the evaluation flow to score the new criterion. – Evaluate the results, and analyze the effect of the new criterion on the evaluation.  Exercise 3—Develop a New Use Case and Evaluation Rubric (Advanced) Objective—Expand the application of prompt engineering by developing a new use case and creating an evaluation rubric.
+- Add the custom field as a new criterion to the rubric. – Update the evaluation flow to score the new criterion. – Evaluate the results, and analyze the effect of the new criterion on the evaluation.  Exercise 3—Develop a New Use Case and Evaluation Rubric (Advanced) Objective—Expand the application of prompt engineering by developing a new use case and creating an evaluation rubric.
 
 ### Tasks:
 
-– Develop a new use case aside from the recommendation. – Build the prompt for the new use case. – Create a rubric for evaluating the new prompt. – Update or alter the evaluation flow to aggregate and compare the results of the new use case with existing ones.  Exercise 4—Evaluate Other LLMs Using LM Studio (Intermediate) Objective—Assess the performance of different open source LLMs by hosting a local server with LM Studio.
+- Develop a new use case aside from the recommendation. – Build the prompt for the new use case. – Create a rubric for evaluating the new prompt. – Update or alter the evaluation flow to aggregate and compare the results of the new use case with existing ones.  Exercise 4—Evaluate Other LLMs Using LM Studio (Intermediate) Objective—Assess the performance of different open source LLMs by hosting a local server with LM Studio.
 
 ### Tasks:
 
-– Use LM Studio to host a local server for evaluating LLMs. – Evaluate other open source LLMs. – Consult chapter 2 if assistance is needed for setting up the server and performing the evaluations.  Exercise 5—Build and Evaluate Prompts Using Prompt Flow (Intermediate) Objective—Apply prompt engineering strategies to build and evaluate new prompts or profiles using prompt flow.
+- Use LM Studio to host a local server for evaluating LLMs. – Evaluate other open source LLMs. – Consult chapter 2 if assistance is needed for setting up the server and performing the evaluations.  Exercise 5—Build and Evaluate Prompts Using Prompt Flow (Intermediate) Objective—Apply prompt engineering strategies to build and evaluate new prompts or profiles using prompt flow.
 
 ### Tasks:
 
-– Build new prompts or profiles for evaluation using prompt flow. – Apply the Write Clear Instructions prompt engineering strategy from chapter 2. – Evaluate the prompts and profiles using prompt flow. – Refer to chapter 2 for tactics and implementation details if a refresher is needed.
+- Build new prompts or profiles for evaluation using prompt flow. – Apply the Write Clear Instructions prompt engineering strategy from chapter 2. – Evaluate the prompts and profiles using prompt flow. – Refer to chapter 2 for tactics and implementation details if a refresher is needed.
 
 ### Summary
 
@@ -11282,15 +11282,15 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Compare the effectiveness of the summaries generated by each approach. – Compare the accuracy of the summaries generated by each approach.  Exercise 2—Craft Reasoning Prompts Objective—Design a set of prompts that require the LLM to solve logical puzzles or riddles.
+- Compare the effectiveness of the summaries generated by each approach. – Compare the accuracy of the summaries generated by each approach.  Exercise 2—Craft Reasoning Prompts Objective—Design a set of prompts that require the LLM to solve logical puzzles or riddles.
 
 ### Tasks:
 
-– Focus on how the structure of your prompt can influence the LLM’s reasoning process. – Focus on how the same can influence the correctness of its answers.  Exercise 3—Evaluation Prompt Techniques Objective—Develop an evaluation prompt that asks the LLM to predict the outcome of a hypothetical experiment.
+- Focus on how the structure of your prompt can influence the LLM’s reasoning process. – Focus on how the same can influence the correctness of its answers.  Exercise 3—Evaluation Prompt Techniques Objective—Develop an evaluation prompt that asks the LLM to predict the outcome of a hypothetical experiment.
 
 ### Task:
 
-– Create a follow-up prompt that evaluates the LLM’s prediction for accuracy and provides feedback on its reasoning process.
+- Create a follow-up prompt that evaluates the LLM’s prediction for accuracy and provides feedback on its reasoning process.
 
 ### Summary
 
@@ -12045,35 +12045,35 @@ Use the following exercises to improve your knowledge of the material:
 
 ### Tasks:
 
-– Create an agent that receives a goal, breaks it into steps, and executes those steps sequentially.
+- Create an agent that receives a goal, breaks it into steps, and executes those steps sequentially.
 
-– Define a simple goal, such as retrieving information from Wikipedia and saving it to a file.
+  - Define a simple goal, such as retrieving information from Wikipedia and saving it to a file.
 
-– Implement the agent using a basic planner prompt (refer to the planner example in section 11.3).
+    - Implement the agent using a basic planner prompt (refer to the planner example in section 11.3).
 
-– Run the agent, and evaluate how well it plans and executes each step.  Exercise 2—Test Feedback Integration in a Planning Agent (Intermediate) Objective—Understand how feedback mechanisms can improve the performance of an agentic system.
-
-### Tasks:
-
-– Modify the agent from exercise 1 to include a feedback loop after each task. – Use the feedback to adjust or correct the next task in the sequence. – Test the agent by giving it a more complex task, such as gathering data from multiple sources, and observe how the feedback improves its performance. – Document and compare the agent’s behavior before and after adding feedback.  Exercise 3—Experiment with Parallel and Sequential Planning (Intermediate) Objective—Learn the difference between parallel and sequential actions and how they affect agent behavior.
+      - Run the agent, and evaluate how well it plans and executes each step.  Exercise 2—Test Feedback Integration in a Planning Agent (Intermediate) Objective—Understand how feedback mechanisms can improve the performance of an agentic system.
 
 ### Tasks:
 
-– Set up two agents using Nexus: one that executes tasks in parallel and another that performs tasks sequentially.
+- Modify the agent from exercise 1 to include a feedback loop after each task. – Use the feedback to adjust or correct the next task in the sequence. – Test the agent by giving it a more complex task, such as gathering data from multiple sources, and observe how the feedback improves its performance. – Document and compare the agent’s behavior before and after adding feedback.  Exercise 3—Experiment with Parallel and Sequential Planning (Intermediate) Objective—Learn the difference between parallel and sequential actions and how they affect agent behavior.
 
-– Define a multistep goal where some actions depend on the results of previous actions (sequential), and some can be done simultaneously (parallel).
+### Tasks:
 
-– Compare the performance and output of both agents, noting any errors or inefficiencies in parallel execution when sequential steps are required.
+- Set up two agents using Nexus: one that executes tasks in parallel and another that performs tasks sequentially.
+
+  - Define a multistep goal where some actions depend on the results of previous actions (sequential), and some can be done simultaneously (parallel).
+
+    - Compare the performance and output of both agents, noting any errors or inefficiencies in parallel execution when sequential steps are required.
 
  Exercise 4—Build and Integrate a Custom Planner into Nexus (Advanced) Objective—Learn how to build a custom planner and integrate it into an agent platform.
 
 ### Tasks:
 
-– Write a custom planner using prompt engineering strategies from section 11.3, ensuring it supports sequential task execution. – Integrate this planner into Nexus, and create an agent that uses it.
+- Write a custom planner using prompt engineering strategies from section 11.3, ensuring it supports sequential task execution. – Integrate this planner into Nexus, and create an agent that uses it.
 
-– Test the planner with a complex goal that involves multiple steps and tools (e.g., data retrieval, processing, and saving).
+  - Test the planner with a complex goal that involves multiple steps and tools (e.g., data retrieval, processing, and saving).
 
-– Evaluate how the custom planner performs compared to built-in planners in Nexus or other platforms.
+    - Evaluate how the custom planner performs compared to built-in planners in Nexus or other platforms.
 
  Exercise 5—Implement Error Handling and Feedback in Sequential Planning (Advanced)
 
@@ -12081,13 +12081,13 @@ Objective—Learn how to implement error handling and feedback to refine sequent
 
 ### Tasks:
 
-– Using a sequential planner, set up an agent to perform a goal that may encounter common errors (e.g., a failed API call, missing data, or invalid input).
+- Using a sequential planner, set up an agent to perform a goal that may encounter common errors (e.g., a failed API call, missing data, or invalid input).
 
-– Implement error-handling mechanisms in the planner to recognize and respond to these errors.
+  - Implement error-handling mechanisms in the planner to recognize and respond to these errors.
 
-– Add feedback loops to adjust the plan or retry actions based on the error encountered.
+    - Add feedback loops to adjust the plan or retry actions based on the error encountered.
 
-– Test the system by deliberately causing errors during execution, and observe how the agent recovers or adjusts its plan.
+      - Test the system by deliberately causing errors during execution, and observe how the agent recovers or adjusts its plan.
 
 ### Summary
 
@@ -12293,7 +12293,7 @@ Thousands of extensions for VS Code can provide an excellent Python coding envir
 
 **button to install.**
 
-– Python, for environment and language support – Python Extension Pack, for covering other extensions – Python Environment Manager, for managing environments – Python Indent, for code formatting – Flake8, for code formatting/linting – Prompt Flow, for testing LLM prompts – Semantic Kernel Tools, for working with the Semantic Kernel framework – Docker, for managing Docker containers – Dev Containers, for running development environments with containers You’ll only need to install the extensions for each VS Code environment you’re running. Typically, this will mean installing for just your operating system installation of VS Code. However, if you run VS Code in containers, you must install extensions for each container you’re running. Working with Python in the Dev Containers extension will be covered later in this appendix.
+- Python, for environment and language support – Python Extension Pack, for covering other extensions – Python Environment Manager, for managing environments – Python Indent, for code formatting – Flake8, for code formatting/linting – Prompt Flow, for testing LLM prompts – Semantic Kernel Tools, for working with the Semantic Kernel framework – Docker, for managing Docker containers – Dev Containers, for running development environments with containers You’ll only need to install the extensions for each VS Code environment you’re running. Typically, this will mean installing for just your operating system installation of VS Code. However, if you run VS Code in containers, you must install extensions for each container you’re running. Working with Python in the Dev Containers extension will be covered later in this appendix.
 
 ### B.5 Creating a new Python environment with VS Code
 
@@ -12593,17 +12593,17 @@ Don’t wait to start learning! In MEAP, the Manning Early Access Program, you c
 
 Here’s how MEAP works.
 
-• **Start now.** Buy a MEAP and you’ll get all available chapters in PDF, ePub, Kindle, and liveBook formats.
+- **Start now.** Buy a MEAP and you’ll get all available chapters in PDF, ePub, Kindle, and liveBook formats.
 
-• **Regular updates.** New chapters are released as soon as they’re written. We’ll let you know when fresh content is available.
+- **Regular updates.** New chapters are released as soon as they’re written. We’ll let you know when fresh content is available.
 
-• **Finish faster.** MEAP customers are the first to get final versions of all books!
+- **Finish faster.** MEAP customers are the first to get final versions of all books!
 
 Pre-order the print book, and it’ll ship as soon as it’s off the press.
 
-• **Contribute to the process.** The feedback you share with authors makes the end product better.
+- **Contribute to the process.** The feedback you share with authors makes the end product better.
 
-• **No risk.** You get a full refund or exchange if we ever have to cancel a MEAP.
+- **No risk.** You get a full refund or exchange if we ever have to cancel a MEAP.
 
 ### Explore dozens of titles in MEAP at www.manning.com.
 
@@ -12617,15 +12617,15 @@ liveBook, our online reading platform, adds a new dimension to your Manning book
 
 This next generation book platform is more than an online reader. It’s packed with unique features to upgrade and enhance your learning experience.
 
-• Add your own notes and bookmarks
+- Add your own notes and bookmarks
 
-• One-click code copy
+- One-click code copy
 
-• Learn from other readers in the discussion forum
+- Learn from other readers in the discussion forum
 
-• Audio recordings and interactive exercises
+- Audio recordings and interactive exercises
 
-• Read all your purchased Manning content in any browser, anytime, anywhere
+- Read all your purchased Manning content in any browser, anytime, anywhere
 
 As an added bonus, you can search every Manning book and video in liveBook—even ones you don’t yet own. Open any liveBook, and you’ll be able to browse the content and read anything you like.\*
 
@@ -12730,13 +12730,13 @@ In AI Agents in Action, you’ll learn how to build production -ready assistants
 
 ### What’s Inside
 
-● Knowledge management and memory systems
+- Knowledge management and memory systems
 
-● Feedback loops for continuous agent learning
+- Feedback loops for continuous agent learning
 
-● Collaborative multi-agent systems
+- Collaborative multi-agent systems
 
-● Speech and computer vision
+- Speech and computer vision
 
 For intermediate Python programmers.
 

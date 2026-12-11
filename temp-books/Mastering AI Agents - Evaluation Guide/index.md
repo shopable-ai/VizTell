@@ -205,11 +205,11 @@ Based on the data retrieved, the agent automatically provides an updates to the 
 
 The return to having an AI agent is multifold here:
 
-• Super quick response time that keeps your customers happy
+- Super quick response time that keeps your customers happy
 
-• Frees up your human staff to handle more complex queries and issues
+- Frees up your human staff to handle more complex queries and issues
 
-• Improves your overall productivity and efficiency
+- Improves your overall productivity and efficiency
 
 **Fig 1.1** is an example of how agents are leveraged for code generation.
 
@@ -752,11 +752,11 @@ CrewAI provides detailed documentation, including how-to guides and examples. Th
 
 Multi-agent support is crucial when you’re dealing with complex applications that involve various interaction patterns among multiple agents. This includes:
 
-• Hierarchical
+- Hierarchical
 
-• Sequential
+- Sequential
 
-• Dynamic interactions
+- Dynamic interactions
 
 When agents are grouped by tools and responsibilities, they tend to perform better because focusing on a specific task typically yields better results than when an agent must choose from many tools. Giving each prompt its own set of instructions and fewshot examples can further boost performance. Imagine each agent powered by its own finely-tuned large language model—this provides a practical framework for development, allowing you to evaluate and improve each agent individually without affecting the broader application.
 
@@ -1024,9 +1024,9 @@ First, we create a template for how our agent should think. We tell it that it�
 
 This template, called planner\_prompt (See **Fig 3.3**), gives our agent clear instructions: create a simple, step-by-step plan where each step leads logically to the next. Ensure that no steps are missing or unnecessary. The final step should give us our answer. The code sets this up by using ChatPromptTemplate, which has two main parts:
 
-• A system message that explains the agent’s role and how it should plan
+- A system message that explains the agent’s role and how it should plan
 
-• A placeholder for the messages we’ll send it
+- A placeholder for the messages we’ll send it
 
 ![](images/page_46_image_6.jpg)
 
@@ -1052,17 +1052,17 @@ Think of re-planning as the agent’s ability to adjust its strategy based on wh
 
 The re-planning prompt is like giving our agent a structured way to think about what to do next. It looks at three things:
 
-• The original question (objective)
+- The original question (objective)
 
-• The initial plan it made
+- The initial plan it made
 
-• What steps have already been completed and what was learned
+- What steps have already been completed and what was learned
 
 ### Using this information, the agent can decide to either:
 
-• Create new steps to gather more needed information
+- Create new steps to gather more needed information
 
-• Give a final answer if it has enough information
+- Give a final answer if it has enough information
 
 The clever part is that the agent won’t repeat steps it’s already done. It focuses only on what still needs to be investigated. This makes the research process more efficient and prevents redundant work. It’s like having a research assistant who can intelligently adjust their approach based on what they’ve already discovered.
 
@@ -1086,19 +1086,19 @@ The **execute\_step** function handles individual tasks. It takes the first item
 
 The **plan\_step** function is where everything begins. When given a question, it creates the initial research plan. This is like creating a first draft of how to tackle the problem. The **replan\_step** function is where the agent decides what to do next. After completing a task, it looks at what it has learned and either:
 
-• Creates new steps if more research is needed
+- Creates new steps if more research is needed
 
-• Provides a final answer if it has enough information
+- Provides a final answer if it has enough information
 
 Finally, we have the **should\_end** function, which works like a checkpoint. It checks whether we have a final answer ready. If we do, it ends the process. If not, it tells the agent to continue working. You can see all these functions in the code snippet below, in **Fig 3.6.** We use StateGraph to create a map that guides our agent through its research journey via different actions it can take. Here’s how it flows:
 
 First, we create the basic structure of the workflow with its three main stops:
 
-• A planning station (“planner”)
+- A planning station (“planner”)
 
-• A research station (“agent”)
+- A research station (“agent”)
 
-• A reviewing station (“replan”)
+- A reviewing station (“replan”)
 
 ### Then, we connect these stations in a logical order:
 
@@ -1110,7 +1110,7 @@ First, we create the basic structure of the workflow with its three main stops:
 
 ### At the reviewing station, the agent makes an important decision: • Either continue with more research if needed
 
-• Or finish up if it has a complete answer
+- Or finish up if it has a complete answer
 
 This creates a smooth cycle in which the agent can continue researching until it has everything it needs to answer the original question. It’s like having an intelligent research assistant who knows when to dig deeper and when they’ve found enough information.
 
@@ -1155,9 +1155,9 @@ Fig. 3.10: Implementing the LLM as Judge functionality
 
 We then set up a Galileo evaluation callback that will track and record our agent’s performance. It’s like having a quality control system that monitors our research process. Next, we set some basic config for our agent:
 
-• It can’t go through more than 30 cycles (recursion\_limit).
+- It can’t go through more than 30 cycles (recursion\_limit).
 
-• It must use our evaluation system (callbacks).
+- It must use our evaluation system (callbacks).
 
 ### Use Galileo Callbacks
 
@@ -1189,23 +1189,23 @@ The standout performer was test-3, which earned the top rank with impressive res
 
 ### Performance of test-3:
 
-• Context Adherence Score: 0.844 (High relevance to the research questions)
+- Context Adherence Score: 0.844 (High relevance to the research questions)
 
-• Speed: Completed tasks in 84,039 milliseconds (Fastest among all tests)
+- Speed: Completed tasks in 84,039 milliseconds (Fastest among all tests)
 
-• Responses Processed: 3 during the run
+- Responses Processed: 3 during the run
 
-• Cost: \$0.0025 per run (Low cost)
+- Cost: \$0.0025 per run (Low cost)
 
 ### Overall Test Performances:
 
-• Response Time Range: From 134,000 to 228,000 milliseconds
+- Response Time Range: From 134,000 to 228,000 milliseconds
 
-• Context Adherence Score Range: From 0.501 to 0.855
+- Context Adherence Score Range: From 0.501 to 0.855
 
-• Number of Responses: Ranged from 1 to 7 per test
+- Number of Responses: Ranged from 1 to 7 per test
 
-• Cost Efficiency: Remained consistent across all runs, between \$0.002 and \$0.004 per run
+- Cost Efficiency: Remained consistent across all runs, between \$0.002 and \$0.004 per run
 
 These results give valuable insights into our agent’s capabilities and help identify the most effective configuration for future research tasks.
 
@@ -1215,13 +1215,13 @@ Fig. 3.14: Galileo’s dashboard that shows multiple runs
 
 Now, you can go inside each test run to see agent executions (See **Fig 3.15**). The dashboard reveals seven different research queries that our agent processed. Each query focused on analyzing different companies’ financial metrics. Here’s what you’ll observe:
 
-• The agent shows varying performance across different samples
+- The agent shows varying performance across different samples
 
-• There’s an alert noting that six samples had latency greater than 10 seconds, which suggests room for optimization.
+- There’s an alert noting that six samples had latency greater than 10 seconds, which suggests room for optimization.
 
-• Average Latency for run: 210,623 ms
+- Average Latency for run: 210,623 ms
 
-• Average Cost for run: \$0.004 per execution
+- Average Cost for run: \$0.004 per execution
 
 This detailed view helps you understand where the agent performs well and where it might need improvements in terms of speed and accuracy.
 
@@ -1251,33 +1251,33 @@ To improve this, there are two possible main paths:
 
 1. Improve the retrieval system:
 
-• Make sure we’re gathering sufficient historical data.
+- Make sure we’re gathering sufficient historical data.
 
-• Expand the search scope to include earlier quarterly reports.
+- Expand the search scope to include earlier quarterly reports.
 
-• Better source verification for historical data.
+- Better source verification for historical data.
 
 2. Enhance the prompts:
 
-• Add explicit instructions to cite sources for all numerical claims.
+- Add explicit instructions to cite sources for all numerical claims.
 
-• Include requirements to clearly distinguish between verified and unverified data.
+- Include requirements to clearly distinguish between verified and unverified data.
 
-• Add checks for data completeness before making comparisons.
+- Add checks for data completeness before making comparisons.
 
 Let’s take a quick look at what we learned in the chapter. We saw how our agent implemented the ReAct (Reasoning and Acting) framework to:
 
-• Break down complex questions into smaller steps
+- Break down complex questions into smaller steps
 
-• Plan and execute research tasks systematically
+- Plan and execute research tasks systematically
 
-• Re-evaluate and adjust its approach based on findings We also explored the evaluation process using:
+- Re-evaluate and adjust its approach based on findings We also explored the evaluation process using:
 
-• An LLM judge (GPT-4) to assess response quality
+- An LLM judge (GPT-4) to assess response quality
 
-• Metrics like context adherence, speed, and cost efficiency
+- Metrics like context adherence, speed, and cost efficiency
 
-• [Galileo’s evaluation](https://www.galileo.ai/) dashboard for performance tracking
+- [Galileo’s evaluation](https://www.galileo.ai/) dashboard for performance tracking
 
 That said, testing the finance research agent in this chapter teaches you something very important and valuable: an AI is only as good as our ability to check its work. By looking closely at how the agent performed, you could see exactly what it did well (like finding recent data quickly) and what it struggled with (like backing up older numbers with proper sources). The evaluation step helped spot these issues easily, showing us where to improve the agent.
 
@@ -1307,21 +1307,21 @@ This next chapter will explore various metrics for evaluating AI agents using fi
 
 Let’s consider a document processing agent. While it might initially demonstrate strong performance metrics, we may have to probe into several questions:
 
-• Is it maintaining optimal processing speeds and resource usage?
+- Is it maintaining optimal processing speeds and resource usage?
 
-• How consistently does it complete assigned tasks without human intervention?
+- How consistently does it complete assigned tasks without human intervention?
 
-• Does it reliably adhere to specified formatting and accuracy requirements?
+- Does it reliably adhere to specified formatting and accuracy requirements?
 
-• Is it selecting and applying the most appropriate tools for each task?
+- Is it selecting and applying the most appropriate tools for each task?
 
 Through a series of hypothetical case studies, we’ll explore how organizations may transform their AI agents into reliable digital colleagues using key metrics. These examples will demonstrate practical approaches to:
 
-• Improving task completion rates and reducing human oversight
+- Improving task completion rates and reducing human oversight
 
-• Enhancing output quality and consistency
+- Enhancing output quality and consistency
 
-• Maximizing effective tool utilization and selection
+- Maximizing effective tool utilization and selection
 
 You should remember that the goal isn’t perfection but establishing reliable, measurable, and continuously improving AI agents that deliver consistent value across all four key performance dimensions. See **Fig 4.1**
 
@@ -1361,25 +1361,25 @@ Auto Pay        Manual Check        Appeal Queue
 
 A healthcare network implemented an AI agent to automate insurance claims processing, aiming to enhance efficiency and accuracy. However, this initiative inadvertently introduced compliance risks, highlighted by several key issues:
 
-• The AI agent struggled with complex claims, leading to payment delays and provider frustration. Because of the inconsistency in handling these claims, claims processors spent more time verifying the AI’s work than processing new claims.
+- The AI agent struggled with complex claims, leading to payment delays and provider frustration. Because of the inconsistency in handling these claims, claims processors spent more time verifying the AI’s work than processing new claims.
 
-• The error rate in complex cases raised alarms with the compliance team, especially critical given the stringent regulatory demands of healthcare claims processing.
+- The error rate in complex cases raised alarms with the compliance team, especially critical given the stringent regulatory demands of healthcare claims processing.
 
 ### Functionality
 
 ### The AI was designed to:
 
-• Analyze medical codes
+- Analyze medical codes
 
-• Verify insurance coverage
+- Verify insurance coverage
 
-• Check policy compliance
+- Check policy compliance
 
-• Validate provider information
+- Validate provider information
 
-• Automatically assess claim completeness and compliance
+- Automatically assess claim completeness and compliance
 
-• Calculate expected payments and generate preliminary approvals for straightforward claims
+- Calculate expected payments and generate preliminary approvals for straightforward claims
 
 ### Challenges
 
@@ -1413,13 +1413,13 @@ To counter these issues, the network focused on three key performance indicators
 
 The enhanced agent delivered:
 
-• Faster claims processing
+- Faster claims processing
 
-• Higher compliance accuracy
+- Higher compliance accuracy
 
-• Improved resource utilization
+- Improved resource utilization
 
-• Reduced rejection rates
+- Reduced rejection rates
 
 ![](images/page_65_image_1.jpg)
 
@@ -1461,27 +1461,27 @@ Audit Queue
 
 At a mid-sized accounting firm, their deployed AI audit agent created unexpected workflow bottlenecks. While the agent effectively handled routine tax document processing, the firm was concerned about three critical issues:
 
-• Lengthy turnaround times for complex corporate audits
+- Lengthy turnaround times for complex corporate audits
 
-• Excessive computing costs from inefficient processing
+- Excessive computing costs from inefficient processing
 
-• A growing backlog of partially completed audits requiring manual review What should have streamlined their operations was instead causing senior auditors to spend more time supervising the AI’s work than doing their specialized analysis. The firm needed to understand why its significant investment in AI wasn’t delivering the anticipated productivity gains.
+- A growing backlog of partially completed audits requiring manual review What should have streamlined their operations was instead causing senior auditors to spend more time supervising the AI’s work than doing their specialized analysis. The firm needed to understand why its significant investment in AI wasn’t delivering the anticipated productivity gains.
 
 ### Functionality
 
 ### The AI audit agent was designed to:
 
-• Process various tax documents, from basic expense receipts to complex corporate financial statements.
+- Process various tax documents, from basic expense receipts to complex corporate financial statements.
 
-• Automatically extract and cross-reference key financial data in corporate tax returns.
+- Automatically extract and cross-reference key financial data in corporate tax returns.
 
-• Systematically verify compliance across multiple tax years.
+- Systematically verify compliance across multiple tax years.
 
-• Validate deduction claims against established rules and flag discrepancies for review.
+- Validate deduction claims against established rules and flag discrepancies for review.
 
-• For simpler cases, it could generate preliminary audit findings and reports.
+- For simpler cases, it could generate preliminary audit findings and reports.
 
-• The system was integrated with the firm’s tax software and document management systems to access historical records and precedents.
+- The system was integrated with the firm’s tax software and document management systems to access historical records and precedents.
 
 ### Challenges
 
@@ -1509,11 +1509,11 @@ The team focused on three critical metrics to reshape their agent’s capabiliti
 
 The refined capabilities of the AI agent led to:
 
-• Decreased audit completion times
+- Decreased audit completion times
 
-• Improved accuracy in discrepancy detection
+- Improved accuracy in discrepancy detection
 
-• More efficient utilization of processing resources
+- More efficient utilization of processing resources
 
 ![](images/page_68_image_1.jpg)
 
@@ -1558,13 +1558,13 @@ This situation undermined the firm’s competitive edge of providing rapid marke
 
 ### The AI analysis agent was developed to:
 
-• Process multiple data streams, including market prices, company financials, news feeds, and analyst reports.
+- Process multiple data streams, including market prices, company financials, news feeds, and analyst reports.
 
-• Generate comprehensive stock analyses by evaluating technical indicators, assessing fundamental metrics, and identifying market trends across different timeframes.
+- Generate comprehensive stock analyses by evaluating technical indicators, assessing fundamental metrics, and identifying market trends across different timeframes.
 
-• Generate customized reports combining quantitative data with qualitative insights for each analysis request.
+- Generate customized reports combining quantitative data with qualitative insights for each analysis request.
 
-• The system was integrated with the firm’s trading platforms and research databases, providing real-time market intelligence.
+- The system was integrated with the firm’s trading platforms and research databases, providing real-time market intelligence.
 
 ### Challenges
 
@@ -1592,11 +1592,11 @@ Through analyzing three crucial metrics, the team improved the AI agent’s perf
 
 The enhancements to the AI agent delivered:
 
-• More precise market analysis
+- More precise market analysis
 
-• Faster processing times
+- Faster processing times
 
-• Improved resource utilization
+- Improved resource utilization
 
 ![](images/page_71_image_1.jpg)
 
@@ -1638,13 +1638,13 @@ Developers experienced delays as the agent struggled with large codebases and pr
 
 ### The AI coding assistant was designed to:
 
-• Analyze codebases to provide contextual suggestions, identify potential bugs, and recommend optimizations.
+- Analyze codebases to provide contextual suggestions, identify potential bugs, and recommend optimizations.
 
-• Review code changes, ensuring compliance with project standards and generating documentation suggestions.
+- Review code changes, ensuring compliance with project standards and generating documentation suggestions.
 
-• Handle multiple programming languages and frameworks, adapting recommendations to specific project needs.
+- Handle multiple programming languages and frameworks, adapting recommendations to specific project needs.
 
-• The system integrated with common development tools and version control systems, supporting developers throughout the development cycle.
+- The system integrated with common development tools and version control systems, supporting developers throughout the development cycle.
 
 ### Challenges
 
@@ -1672,11 +1672,11 @@ By optimizing three pivotal indicators, the team significantly enhanced the agen
 
 ### The optimizations delivered:
 
-• Enhanced code analysis accuracy
+- Enhanced code analysis accuracy
 
-• Improved suggestion relevance
+- Improved suggestion relevance
 
-• More efficient resource utilization
+- More efficient resource utilization
 
 ![](images/page_74_image_1.jpg)
 
@@ -1716,13 +1716,13 @@ A software development company implemented an AI lead scoring agent to optimize 
 
 ### Functionality
 
-• Evaluate data from multiple sources like website interactions, email responses, social media engagement, and CRM records to assess potential customers.
+- Evaluate data from multiple sources like website interactions, email responses, social media engagement, and CRM records to assess potential customers.
 
-• Analyze company profiles, assess engagement patterns, and generate lead scores based on predefined criteria.
+- Analyze company profiles, assess engagement patterns, and generate lead scores based on predefined criteria.
 
-• Automatically categorize prospects by industry, company size, and potential deal value, updating scores in real-time as new information became available.
+- Automatically categorize prospects by industry, company size, and potential deal value, updating scores in real-time as new information became available.
 
-• Integrate with the company’s sales tools, providing sales representatives with prioritized lead lists and engagement recommendations.
+- Integrate with the company’s sales tools, providing sales representatives with prioritized lead lists and engagement recommendations.
 
 ### Challenges
 
@@ -1748,7 +1748,7 @@ A software development company implemented an AI lead scoring agent to optimize 
 
 ### • Faster prospect analysis processing
 
-• Higher lead qualification accuracy
+- Higher lead qualification accuracy
 
 ### • Improved resource utilization efficiency
 
@@ -1756,15 +1756,15 @@ These use cases reveal a crucial truth: **effective AI agents require careful me
 
 ### Here’s a quick takeaway:
 
-• Metric-driven optimization must align with business objectives
+- Metric-driven optimization must align with business objectives
 
-• Human workforce transformation is crucial for AI success
+- Human workforce transformation is crucial for AI success
 
-• Clear outcome targets drive better optimization decisions
+- Clear outcome targets drive better optimization decisions
 
-• Regular measurement and adjustment cycles are essential
+- Regular measurement and adjustment cycles are essential
 
-• Balance between automation and human oversight is critical
+- Balance between automation and human oversight is critical
 
 ![](images/page_77_image_0.jpg)
 
@@ -1790,21 +1790,21 @@ In this chapter, we’ll examine why agents fail, providing insights into common
 
 Poorly Defined Prompts
 
-• Define Clear
+- Define Clear
 
 Objectives
 
-• Craft Detailed Personas
+- Craft Detailed Personas
 
-• Use Effective Prompting
+- Use Effective Prompting
 
 Evaluation Challenges • Continuous
 
 Evaluation
 
-• Use Real-World Scenarios
+- Use Real-World Scenarios
 
-• Incorporate Feedback Loops
+- Incorporate Feedback Loops
 
 **LLM**
 
@@ -1812,37 +1812,37 @@ Evaluation
 
 ### Difficult to Steer
 
-• Specialized Prompts
+- Specialized Prompts
 
-• Hierarchical Design
+- Hierarchical Design
 
-• Fine-Tuning Models High Cost of Running
+- Fine-Tuning Models High Cost of Running
 
-• Reduce Context Size
+- Reduce Context Size
 
-• Use Smaller Models
+- Use Smaller Models
 
-• Cloud-Based Solutions
+- Cloud-Based Solutions
 
 ### Planning Failures
 
-• Task Decomposition
+- Task Decomposition
 
-• Multi-Plan Selection
+- Multi-Plan Selection
 
-• Reflection and
+- Reflection and
 
 Refinement
 
 ### Reasoning Failures
 
-• Enhance Reasoning
+- Enhance Reasoning
 
 ### Capabilities
 
-• Fine-Tune LLMs with Feedback
+- Fine-Tune LLMs with Feedback
 
-• Use Specialized Agents
+- Use Specialized Agents
 
 ### Tool Calling Failures
 
@@ -1850,41 +1850,41 @@ Refinement
 
 ### Guardrails
 
-• Rule-Based Filters & Validation
+- Rule-Based Filters & Validation
 
-• Human-in-the-Loop Oversight
+- Human-in-the-Loop Oversight
 
-• Ethical & Compliance Frameworks
+- Ethical & Compliance Frameworks
 
 ### Agent Scaling
 
-• Scalable Architectures
+- Scalable Architectures
 
-• Resource Management
+- Resource Management
 
-• Monitor Performance
+- Monitor Performance
 
 ### Fault Tolerance
 
-• Redundancy
+- Redundancy
 
-• Automated Recovery
+- Automated Recovery
 
-• Stateful Recovery
+- Stateful Recovery
 
 ### Infinite Looping
 
-• Clear Termination Conditions
+- Clear Termination Conditions
 
-• Enhance Reasoning & Planning
+- Enhance Reasoning & Planning
 
-• Monitor Agent Behavior
+- Monitor Agent Behavior
 
-• Define Clear Parameters
+- Define Clear Parameters
 
-• Validate Tool Outputs
+- Validate Tool Outputs
 
-• Tool Selectio
+- Tool Selectio
 
 VerificationLoops
 
@@ -1968,9 +1968,9 @@ Fig 5.2: A serverless architecture where Lambda Controller makes intelligent dec
 
 ### Components of Fig 5.2
 
-• The **SQS Queue** acts as our request buffer.
+- The **SQS Queue** acts as our request buffer.
 
-• The **Lambda Controller** makes intelligent decisions about request handling.
+- The **Lambda Controller** makes intelligent decisions about request handling.
 
 **• Small Model API** for simple completions and basic tasks
 

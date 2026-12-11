@@ -92,7 +92,7 @@ This is not a cheerleading book. I will tell you where Claude is genuinely ahead
 
 You have used maybe ten percent of what is in front of you. Let’s go find the rest.
 
-— Stephen Clear, 2026
+- Stephen Clear, 2026
 
 Part I
 
@@ -2079,12 +2079,12 @@ Here’s a realistic snippet of what a chunk of that loop looks like on screen. 
 \> Add input validation to the contact form handler so empty\
   emails and malformed phone numbers are rejected with a clear error.\
 \
-● I'll start by finding the contact form handler.\
+- I'll start by finding the contact form handler.\
   Searching for "contact" and "form"...\
   Found: src/handlers/contact.js, src/utils/validate.js\
 \
-● Reading src/handlers/contact.js\
-● Reading src/utils/validate.js\
+- Reading src/handlers/contact.js\
+- Reading src/utils/validate.js\
   There's already an isEmail() helper here. I'll reuse it and\
   add a phone validator rather than duplicating logic.\
 \
@@ -2097,16 +2097,16 @@ Here’s a realistic snippet of what a chunk of that loop looks like on screen. 
 \
 \> yes\
 \
-● Editing src/utils/validate.js  (+11 lines)\
-● Editing src/handlers/contact.js  (+8 -2 lines)\
-● Editing tests/contact.test.js   (+24 lines)\
-● Running: npm test\
+- Editing src/utils/validate.js  (+11 lines)\
+- Editing src/handlers/contact.js  (+8 -2 lines)\
+- Editing tests/contact.test.js   (+24 lines)\
+- Running: npm test\
   FAIL  tests/contact.test.js\
     bad phone "123" was accepted\
 \
-● The regex allowed too-short numbers. Tightening it.\
-● Editing src/utils/validate.js  (+1 -1 lines)\
-● Running: npm test\
+- The regex allowed too-short numbers. Tightening it.\
+- Editing src/utils/validate.js  (+1 -1 lines)\
+- Running: npm test\
   PASS  tests/contact.test.js  (12 passing)\
 \
   Done. The handler now rejects empty emails and phone\

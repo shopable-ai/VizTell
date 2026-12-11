@@ -294,17 +294,17 @@ The book aims to define agentic AI clearly and distinguish it from traditional A
 
 By the end of the book, you will be able to:
 
-• Explain the architecture and cognitive loop of modern AI agents (plan, remember, act, self-correct) and classify agents by type (routing, query planning, Re-Act, dynamic planning).
+- Explain the architecture and cognitive loop of modern AI agents (plan, remember, act, self-correct) and classify agents by type (routing, query planning, Re-Act, dynamic planning).
 
-• Design and implement RAG and agentic RAG pipelines with vector databases, embedding models, and MCP-based tool integration.
+- Design and implement RAG and agentic RAG pipelines with vector databases, embedding models, and MCP-based tool integration.
 
-• Use orchestration frameworks to build stateful, multi-step agent workflows with conditional logic and human-in-the-loop controls.
+- Use orchestration frameworks to build stateful, multi-step agent workflows with conditional logic and human-in-the-loop controls.
 
-• Build or integrate autonomous SOC analysts, penetration testing agents, and coding agents with appropriate tools and guardrails.
+- Build or integrate autonomous SOC analysts, penetration testing agents, and coding agents with appropriate tools and guardrails.
 
-• Evaluate build-vs-buy and governance options for AI agents in security programs.
+- Evaluate build-vs-buy and governance options for AI agents in security programs.
 
-• Apply security best practices to protect agentic systems from prompt injection, supply chain risks, and other AI-specific threats.
+- Apply security best practices to protect agentic systems from prompt injection, supply chain risks, and other AI-specific threats.
 
 The book combines conceptual explanation with hands-on implementation. Each major topic is supported by code examples (Python, LangChain/LangGraph, CrewAI, n8n, etc.), references to open-source repositories, and case studies that illustrate both defensive and offensive applications. Security and governance are woven throughout, with a dedicated chapter on securing agentic AI systems and attention to Project CodeGuard, MCP supply chain security, and human oversight in high-stakes decisions.
 
@@ -879,9 +879,9 @@ If you want to try this yourself, navigate to the TensorFlow Embedding Projector
 
 Ensure your data is in the correct TSV format:
 
-• **Vectors file**: Tab-separated numerical values, one vector per line
+- **Vectors file**: Tab-separated numerical values, one vector per line
 
-• **Metadata file**: Tab-separated values with headers in the first row
+- **Metadata file**: Tab-separated values with headers in the first row
 
 **Step 2.** Load the Data
 
@@ -897,15 +897,15 @@ Ensure your data is in the correct TSV format:
 
 Once loaded, you can:
 
-• **Choose projection methods**: Switch between PCA, t-SNE, and UMAP
+- **Choose projection methods**: Switch between PCA, t-SNE, and UMAP
 
-• **Color by metadata**: Visualize patterns by severity, vendor, CWE type, or impact
+- **Color by metadata**: Visualize patterns by severity, vendor, CWE type, or impact
 
-• **Search and filter**: Find specific CVEs or focus on particular attributes
+- **Search and filter**: Find specific CVEs or focus on particular attributes
 
-• **Identify clusters**: Discover groups of similar vulnerabilities
+- **Identify clusters**: Discover groups of similar vulnerabilities
 
-• **Find neighbors**: Click on points to see the most similar vulnerabilities
+- **Find neighbors**: Click on points to see the most similar vulnerabilities
 
 Interpreting Visualization Results
 
@@ -5937,21 +5937,21 @@ The agent immediately recognizes multiple red flags:
 
 The agent executes parallel investigations:
 
-1\. File Hash Enrichment: Queries VirusTotal for update.exe hash
+1. File Hash Enrichment: Queries VirusTotal for update.exe hash
 
 - **Result**: 47/72 vendors detect as ransomware variant “LockBit”
 
-2\. User Activity Analysis: Reviews recent activity for mwilson
+2. User Activity Analysis: Reviews recent activity for mwilson
 
 - **Result**: User received email with attachment 4 minutes before alert
 - **Email sender**: spoofed domain mimicking vendor
 
-3\. SIEM Correlation: Searches for related events
+3. SIEM Correlation: Searches for related events
 
 - **Result**: Network connections to known C2 infrastructure detected
 - Ad**ditional hosts showing similar activity**: WKS-MFG-DESIGN-03, WKS-MFG-DESIGN-11
 
-4\. Lateral Movement Check: Queries for authentication anomalies
+4. Lateral Movement Check: Queries for authentication anomalies
 
 - **Result**: mwilson credentials used on 3 hosts in past 10 minutes
 
@@ -8371,43 +8371,43 @@ Effective AI incident response requires comprehensive preparation:
 
 **Step 1.** The first step in the preparation phase is the Risk Assessment:
 
-• Secure AI system components and architecture
+- Secure AI system components and architecture
 
-• Identify critical data assets processed by AI systems
+- Identify critical data assets processed by AI systems
 
-• Map potential attack vectors using frameworks like MITRE ATLAS
+- Map potential attack vectors using frameworks like MITRE ATLAS
 
-• Document compliance requirements
+- Document compliance requirements
 
-• Assess business impact of potential compromise
+- Assess business impact of potential compromise
 
 **Step 2.** The second step in the preparation phase is the IR Team Composition:
 
-• AI/ML engineers with model expertise
+- AI/ML engineers with model expertise
 
-• Data scientists for pipeline understanding
+- Data scientists for pipeline understanding
 
-• Security analysts with AI knowledge
+- Security analysts with AI knowledge
 
-• Legal and compliance experts
+- Legal and compliance experts
 
-• Business stakeholders
+- Business stakeholders
 
-• Communications specialists
+- Communications specialists
 
 **Step 3.** The third step in the preparation phase is the Baseline Telemetry:
 
-• Input/output logging for all interactions
+- Input/output logging for all interactions
 
-• System prompt and configuration versioning
+- System prompt and configuration versioning
 
-• Tool usage tracking for agentic systems
+- Tool usage tracking for agentic systems
 
-• Authentication and authorization events
+- Authentication and authorization events
 
-• Embedding and vector database query patterns
+- Embedding and vector database query patterns
 
-• Resource utilization metrics
+- Resource utilization metrics
 
 ##### Monitoring and Telemetry
 

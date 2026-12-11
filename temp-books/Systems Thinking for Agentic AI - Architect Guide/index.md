@@ -1478,23 +1478,23 @@ LLM systems are often non-deterministic by design.
 
 Hallucinations are not random accidents in the response. They arise from how the model and the surrounding system are designed and used.
 
-1\. Training Data Limitations
+1. Training Data Limitations
 
 The model learns from patterns in training data. If a fact was missing, weakly represented, outdated, or rare, the model may not have a reliable basis for answering correctly.
 
-2\. Probabilistic Generation
+2. Probabilistic Generation
 
 The model generates likely text, not verified truth. Its objective is to continue the sequence plausibly, not to check whether the content is correct.
 
-3\. Missing Context
+3. Missing Context
 
 If the prompt does not contain enough information, the model may try to fill the gaps. That often leads to guesses presented as answers.
 
-4\. Ambiguous Prompts
+4. Ambiguous Prompts
 
 If the user’s question is underspecified, the model may respond to an interpretation that sounds reasonable but is not the right one.
 
-5\. Fluent Language Patterns
+5. Fluent Language Patterns
 
 LLMs are incredibly good at producing confident-sounding language. That fluency can make incorrect content look more trustworthy than it really is.
 
@@ -1720,12 +1720,12 @@ Chain-of-thought prompting is most useful when the task genuinely requires multi
 For example:
 
 solving a math problem\
-• comparing alternatives\
-• debugging a workflow\
-• planning a sequence of actions\
-• analyzing cause and effect\
-• explaining why a system failed\
-• selecting between architectural options
+- comparing alternatives\
+- debugging a workflow\
+- planning a sequence of actions\
+- analyzing cause and effect\
+- explaining why a system failed\
+- selecting between architectural options
 
 In these cases, the model benefits from breaking the problem into smaller parts before producing the final answer.
 
@@ -4656,13 +4656,13 @@ A simple chatbot can require one model call. A multi-step agent can require seve
 A production agent system should be able to answer practical questions such as:
 
 How many model calls does a typical request require?\
-• How many calls can a worst-case request require?\
-• How many tokens are sent and generated per workflow?\
-• Which tools are called most often?\
-• Which retrieval steps add the most latency?\
-• Which workflow steps actually improve answer quality?\
-• Which steps are redundant or avoidable?\
-• What happens when the system is under heavy load?
+- How many calls can a worst-case request require?\
+- How many tokens are sent and generated per workflow?\
+- Which tools are called most often?\
+- Which retrieval steps add the most latency?\
+- Which workflow steps actually improve answer quality?\
+- Which steps are redundant or avoidable?\
+- What happens when the system is under heavy load?
 
 These questions matter because agent systems introduce variable work. One request may finish after a single model response. Another may need planning, retrieval, two tool calls, validation, and a final synthesis step. Averages can hide this difference. A system that looks acceptable under simple test cases may behave very differently when users ask ambiguous, multi-step, or tool-heavy questions.
 
@@ -4908,12 +4908,12 @@ Prompt overhead appears in several ways. A system can include too much conversat
 The goal of prompt optimization is not to make prompts as short as possible. The goal is to make them focused. A short prompt that omits necessary context can produce poor answers. A long prompt full of irrelevant content may also produce poor answers. The best prompt contains enough information for the task and removes what does not help.
 
 Several techniques help: Limit retrieved chunks to the most relevant results.\
-• Summarize long context before reuse.\
-• Remove duplicate instructions.\
-• Pass only necessary fields from tool results.\
-• Keep system instructions concise and stable.\
-• Avoid including full conversation history when a summary is enough.\
-• Use structured state instead of raw transcript when possible.
+- Summarize long context before reuse.\
+- Remove duplicate instructions.\
+- Pass only necessary fields from tool results.\
+- Keep system instructions concise and stable.\
+- Avoid including full conversation history when a summary is enough.\
+- Use structured state instead of raw transcript when possible.
 
 For example, a RAG system does not usually need to inject the top ten retrieved chunks into every answer. The top three to five can be enough if retrieval and re-ranking are strong. Similarly, a tool result may contain twenty fields, but the model may only need customer name, status, date, and error reason. A smaller, focused prompt often performs better than a large, noisy one.
 
@@ -6535,18 +6535,18 @@ Investigation:\
    - follow tool calls\
    - locate retries or failures\
 
-3\. Check metrics.\
+3. Check metrics.\
    - compare latency\
    - compare token usage\
    - compare tool failure rate\
    - compare validation failure rate\
 
-4\. Check retrieval records.\
+4. Check retrieval records.\
    - verify source material\
    - inspect top-K documents\
    - inspect missing or irrelevant context\
 
-5\. Check validation results.\
+5. Check validation results.\
    - confirm schema status\
    - confirm policy status\
    - inspect fallback behavior
@@ -7026,7 +7026,7 @@ The runtime flow starts with a user request and ends with structured review outp
 
 A simplified flow looks like this:
 
-1\. Receive review request\
+1. Receive review request\
 2. Load or create agent state\
 3. Fetch merge request metadata\
 4. Fetch changed files\
@@ -7419,13 +7419,13 @@ For a review agent, false positives are not harmless. Too many weak comments tea
 
 A practical evaluation loop should track:\
 
-• accepted findings\
-• rejected findings\
-• duplicate findings\
-• findings without strong evidence\
-• missed issues found later by humans\
-• average findings per merge request\
-• developer feedback on usefulness\
+- accepted findings\
+- rejected findings\
+- duplicate findings\
+- findings without strong evidence\
+- missed issues found later by humans\
+- average findings per merge request\
+- developer feedback on usefulness\
  
 
 The goal is not to make the agent sound intelligent. The goal is to make its review behavior measurable enough to improve.
