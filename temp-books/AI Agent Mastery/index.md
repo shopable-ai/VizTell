@@ -148,11 +148,7 @@ The practical implication: if you build a planning system with the same architec
 
 **IF YOU ARE EXPERIENCED**
 
-If you have worked with classical AI planning systems such as STRIPS or PDDL, you will find LLM-based planning both more flexible and less reliable. The flexibility comes from natural language goal specification and the model's world knowledge. The unreliability comes from the lack of
-
-### formal guarantees. The engineering challenge is to get
-
-enough of the reliability without sacrificing the flexibility.
+If you have worked with classical AI planning systems such as STRIPS or PDDL, you will find LLM-based planning both more flexible and less reliable. The flexibility comes from natural language goal specification and the model's world knowledge. The unreliability comes from the lack of formal guarantees. The engineering challenge is to get enough of the reliability without sacrificing the flexibility.
 
 **Anatomy of a Plan: Goals, Sub-Tasks, and Dependencies**
 
@@ -162,7 +158,8 @@ Representing this structure as a Python dataclass gives you something you can pa
 
 **P Y T H O N**
 
-\# planning/models.py — data structures for plans
+```python
+# planning/models.py — data structures for plans
 
 from dataclasses import dataclass, field
 
@@ -184,40 +181,41 @@ id:
 
 str
 
-\# unique within the plan, e.g.
+# unique within the plan, e.g.
 
-"step\_1"
+"step_1"
 
 description: str
 
-\# what this step does
+# what this step does
 
-### tool: Optional[str] = None # tool to call, or None for reasoning-only steps
+tool: Optional[str] = None # tool to call, or None for reasoning-only steps
 
-inputs: dict = field(default\_factory=dict) dependencies: list[str] = field(default\_factory=list) # ids of steps that must complete first
+inputs: dict = field(default_factory=dict) dependencies: list[str] = field(default_factory=list) # ids of steps that must complete first
 
 status: StepStatus = StepStatus.PENDING result: Optional[str] = None error: Optional[str] = None
 
-### @dataclass class Plan: goal: str steps: list[PlanStep]
+@dataclass class Plan: goal: str steps: list[PlanStep]
 
-### def get\_ready\_steps(self) -> list[PlanStep]: """Return steps whose dependencies are all completed and
+def get_ready_steps(self) -> list[PlanStep]: """Return steps whose dependencies are all completed and
 
-which are still pending.""" completed\_ids = {s.id for s in self.steps if s.status ==
+which are still pending.""" completed_ids = {s.id for s in self.steps if s.status ==
 
 StepStatus.COMPLETED} return [
 
-s for s in self.steps if s.status == StepStatus.PENDING and all(dep in completed\_ids for dep in
+s for s in self.steps if s.status == StepStatus.PENDING and all(dep in completed_ids for dep in
 
-### s.dependencies)]
+s.dependencies)]
 
-### def is\_complete(self) -> bool: return all(s.status in (StepStatus.COMPLETED, StepStatus.SKIPPED) for s in self.steps)
+def is_complete(self) -> bool: return all(s.status in (StepStatus.COMPLETED, StepStatus.SKIPPED) for s in self.steps)
 
-### def has\_failed(self) -> bool: return any(s.status == StepStatus.FAILED for s in self.steps)
+def has_failed(self) -> bool: return any(s.status == StepStatus.FAILED for s in self.steps)
 
-### def to\_dict(self) -> dict: return {"goal": self.goal, "steps": [{"id": s.id, "description": s.description, "tool": s.tool, "dependencies": s.dependencies, "status":
+def to_dict(self) -> dict: return {"goal": self.goal, "steps": [{"id": s.id, "description": s.description, "tool": s.tool, "dependencies": s.dependencies, "status":
 
 s.status.value}
 
+```
 ```python
 for s in self.steps
 ]}
