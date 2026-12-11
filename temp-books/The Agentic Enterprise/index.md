@@ -180,7 +180,7 @@ The following typographical conventions are used in this book:
 *Italic*  
 Indicates new terms, URLs, email addresses, filenames, and file extensions.
 
-###### Note
+Note
 
 This element signifies a general note.
 
@@ -196,7 +196,7 @@ PROD: Please reach out to author to find out if they will be uploading code exam
 
 ## O’Reilly Online Learning
 
-###### Note
+Note
 
 For more than 40 years, [O’Reilly Media](https://oreilly.com) has provided technology and business training, knowledge, and insight to help companies succeed.
 
@@ -275,7 +275,7 @@ Multi-agent systems became a subfield of AI, with some, including the authors, s
 
 ![A screenshot displays the 2005 version of Siri's Natural Language interface running on a mobile device, highlighting its agent-based architecture with non-LLM agents and a network diagram showing agent interactions within a finance application.](assets/taen_0001.png)
 
-###### Figure I-1. An early natural language interface, shown here, used an agent-based architecture. Non-LLM agents operated in a hierarchy and were designed, developed, and tested in the platform shown. A similar technology was also used in the original pre-Apple Siri shown here.
+Figure I-1. An early natural language interface, shown here, used an agent-based architecture. Non-LLM agents operated in a hierarchy and were designed, developed, and tested in the platform shown. A similar technology was also used in the original pre-Apple Siri shown here.
 
 ### The Age of Generative AI
 
@@ -295,7 +295,7 @@ Given how a machine learning approach, using deep learning and transformer archi
 
 ![A diagram of a brain Description automatically generated with medium confidence](assets/taen_0002.png)
 
-###### Figure I-2. AI has come full circle: initial failure in building generally intelligent systems resulted in breaking the problem into smaller sub problems, handled by agents in multi-agent systems, which, in turn, led to distributed AI. Large neural networks, or deep learning, can be thought of as a distributed AI system, and LLMs are a special kind of deep learning. We make the case that a single, very capable LLM cannot be generally intelligent, unless it is designed as a multi-agent system.
+Figure I-2. AI has come full circle: initial failure in building generally intelligent systems resulted in breaking the problem into smaller sub problems, handled by agents in multi-agent systems, which, in turn, led to distributed AI. Large neural networks, or deep learning, can be thought of as a distributed AI system, and LLMs are a special kind of deep learning. We make the case that a single, very capable LLM cannot be generally intelligent, unless it is designed as a multi-agent system.
 
 LLMs are pretrained, and so it is difficult to make them fundamentally change their world model online. LLMs are typically trained on publicly available data, so, not having information in their training that is specific to a commercial problem domain, say proprietary data a company may be collecting and using, they are not generally useful on their own for business applications, and an engineered harness needs to be built around them to mitigate these shortcomings.
 
@@ -315,7 +315,7 @@ LLMs are great at writing code, but they don’t have the facility to make the a
 
 ![Diagram illustrating the process of using an LLM as an agent to create and execute SQL queries from user prompts, showing integration with OpenAI's Codex Model API.](assets/taen_0003.png)
 
-###### Figure I-3. Using an LLM as an agent to make a call to a database.
+Figure I-3. Using an LLM as an agent to make a call to a database.
 
 In fact, a popular use case of LLMs these days is retrieval-augmented generation (RAG).<sup>2</sup> Many companies are seeking a ChatGPT-like interface to their proprietary document repositories, and this is implemented by summarizing the documents offline and storing them, along with the LLM’s representation of the summaries (known as embeddings), in a vector database (a special kind of database used for storing and retrieving vectors). The embeddings are vectors, or lists of numeric values, capturing the essence of the summaries. By storing them in a vector database, we can calculate numerical distances between the summaries, revealing the degree of similarity of different pieces of text. This makes it easier to search by meaning, rather than by strict and rigid pattern matching of the words and sentences. This system can then respond to future natural language questions regarding the proprietary documents by mapping the requests to queries to the vector database, and finding summaries that are closest in meaning to the query at hand.
 
@@ -323,19 +323,19 @@ Hence, you can see here too that RAG can be thought of as a multi-agent system, 
 
 ![A diagram of a question Description automatically generated](assets/taen_0004.png)
 
-###### Figure I-4. RAG can be thought of as a multi-agent system.
+Figure I-4. RAG can be thought of as a multi-agent system.
 
 But much more can be done. Any workflow requiring knowledge workers can be thought of as a multi-agent system. In Figure I-5, for instance, we can have a planning agent come up with various plans, say for an upcoming vacation. An actuation agent with knowledge of APIs for internet services such as Expedia or Hotels.com, can then call the API and get actual numbers, say for airline price or hotel dates, into the plan. And a “critic” agent can check the results and decide whether they are plausible (e.g., is the connection time for a flight reasonable?) and send them back for refinement if they are not.
 
 ![A diagram of a business plan Description automatically generated with medium confidence](assets/taen_0005.png)
 
-###### Figure I-5. A multi-agent planning system.
+Figure I-5. A multi-agent planning system.
 
 Let’s formalize our view for an agent-based system a bit. What we mean by an agent is a generative AI LLM wrapped around a module, function, service, or database. This allows an end user to interact with that functionality using natural language (see Figure I-6). It also allows us to log the intent of the agent upon servicing every input from the user. In other words, we can log the “why” and “what” of the agent’s behavior, because the agent “understands” its context and input, and can produce natural language describing every step it is taking. This also allows us to introduce safeguards on the agent’s behavior, by having it observed by another agent, let’s call it the safeguard agent. This agent can be tasked with our ethics, compliance, or regulation guidelines, and intervene if what is asked of the system is not compliant.
 
 ![A diagram of a system Description automatically generated](assets/taen_0006.png)
 
-###### Figure I-6. An LLM agent is an LLM wrapped around some functionality, for instance a database.
+Figure I-6. An LLM agent is an LLM wrapped around some functionality, for instance a database.
 
 By the same token, let’s now assume that, in addition to the database in Figure I-6, our application also includes a microservice (e.g., an API call to a CRM backend), and some of the user’s queries or commands are better handled through that. We have a choice in how the user interacts with the agent: the user can separately use an agent for that service, or the agent can collaborate with another agent that is in direct interaction with the user, making it seamless and more usable.
 
@@ -345,7 +345,7 @@ An enterprise’s entire software and applications can be agentified in this way
 
 ![A diagram of a system Description automatically generated](assets/taen_0007.png)
 
-###### Figure I-7. An agentified business.
+Figure I-7. An agentified business.
 
 Figure I-8 will help us clarify the distinction between a model and an agent. A model is a transformation function. It takes data as input, and produces data as its output. A modern-day AI agent consists of, at least, (access to) an LLM that has been enabled to ask for calls to be made to some tools.
 
@@ -355,7 +355,7 @@ By contrast, an agent, given the right set of tools for coding, would start by h
 
 ![Diagram contrasting a Gen AI model that generates predictions with agents that perform tasks and collaborate in multi-agent systems.](assets/taen_0008.png)
 
-###### Figure I-8. Model versus agents.
+Figure I-8. Model versus agents.
 
 The field of multi-agent AI calls for agents that can communicate and coordinate. This can be in the context of a team of agents, which implies collaboration, or it may be across teams of agents with varying levels of trust and even adversity.
 
@@ -413,7 +413,7 @@ LLMs can also be fine-tuned depending on their job description within the larger
 
 LLMs do not learn from lived experience. Like in the movie *Memento*, they have to be reminded of everything every time they are invoked. The *context* of an LLM is everything we need to feed it in order to get a useful output.
 
-###### Note
+Note
 
 The concept of experience is a fundamental difference between the state of the art in AI and human intelligence, with the other difference being that LLMs can be all knowledge and any personality, all at once, and so need to be told what role to use for a given input. For example, we need to tell an LLM it’s an expert in horticulture before asking it a related question, and then, maybe, tell it that it’s an astrophysicist to respond to a different question. Telling a human they are an expert in something does not work quite as well.
 
@@ -431,7 +431,7 @@ While single-agent systems are useful, the real power of enterprise agentificati
 
 ![Diagram illustrating a communication flow between an employee, a central agent, and an IT agent, highlighting how agents coordinate to fulfill a request using apps and APIs.](assets/taen_0101.png)
 
-###### Figure 1-1. Agents should talk to one another. Here, the agent augmenting the intranet search box talks to the agent augmenting the IT app’s search box.
+Figure 1-1. Agents should talk to one another. Here, the agent augmenting the intranet search box talks to the agent augmenting the IT app’s search box.
 
 A multi-agent system representing an organization’s software or various workflows can have several interesting advantages, including improved productivity and robustness, operational resilience, and the ability for faster upgrades of different modules. This book will help you see how this is achieved and provide you with examples illustrating these advantages.
 
@@ -498,7 +498,7 @@ A modern AI agent consists of an LLM and some code. The code allows the LLM to a
 
 ![A blue lines on a black background AI-generated content may be incorrect.](assets/taen_0102.png)
 
-###### Figure 1-2. Inter-agent communications split into code and LLM: the called agent returns both the agent’s LLM generated results and the data structures, which may have been processed by the called agent’s tools.
+Figure 1-2. Inter-agent communications split into code and LLM: the called agent returns both the agent’s LLM generated results and the data structures, which may have been processed by the called agent’s tools.
 
 This duality of LLM and code is useful and, as an important step in our design of a multi-agentic system, this allows us to think about what part of an agent’s behavior needs to be handled by the LLM, and which part needs to be coded.
 
@@ -711,7 +711,7 @@ The applications of agents and the multi-agent approach are numerous and go beyo
 
 In this chapter, we will discuss a range of applications that are already deployed as multi-agentic or are good potential use cases to consider. Every system mentioned here has been built and some are already in deployment.
 
-###### Note
+Note
 
 Many of the multi-agent systems mentioned in this chapter were actually created and some were deployed using the open source multi-agent platform called [Neuro SAN](https://oreil.ly/OAccO), where agentic systems can be easily vibed, and which is recommended for use by less technical readers. Most examples in the chapter can also be created using the many other available platforms, including those provided by hyperscalers and commercial LLM providers as well as open source alternatives such as [LangGraph](https://oreil.ly/7nTGS) and [CrewAI](https://oreil.ly/ye9RK).
 
@@ -733,7 +733,7 @@ Figure 3-1 shows such an SDLC process along with the agentic augmentation point
 
 ![Diagram illustrating an SDLC process with agentic augmentation points, highlighting stages like local development, test automation, AI merge reviews, and deployment with quality gates and AI enhancements for improved throughput and defect reduction.](assets/taen_0301.png)
 
-###### Figure 3-1. Agents in an SDLC.
+Figure 3-1. Agents in an SDLC.
 
 Most companies have an SDLC process that has been tailored to their software needs, and so an incremental introduction of AI agents allows for a more gradual and customized transition to automation. A good place to start is with aspects of the SDLC process that are less central to the core operations. For instance, multi-agent systems do well in the code review process (see Figure 3-2).
 
@@ -741,19 +741,19 @@ Most companies have an SDLC process that has been tailored to their software nee
 
 ![Diagram of a multi-agent system for code review, showing agents for tasks like feedback coordination, contextual analysis, and quality assessment, with connections indicating workflow.](assets/taen_0302.png)
 
-###### Figure 3-2. A multi-agent system for code review along with a related test command. The agentic system consists of agents that are specialized at checking related coding tickets in a ticketing system, pages in a coding wiki, quality assessment and compliance specs, as well as agents bringing in the human reviewer perspectives from comments on the code review by other reviewers.
+Figure 3-2. A multi-agent system for code review along with a related test command. The agentic system consists of agents that are specialized at checking related coding tickets in a ticketing system, pages in a coding wiki, quality assessment and compliance specs, as well as agents bringing in the human reviewer perspectives from comments on the code review by other reviewers.
 
 Similar augmentation can easily improve code coverage for test case generation (see Figure 3-3).
 
 ![Diagram illustrating a multi-agent system in a test environment, displaying the interaction between different agents to generate test cases, alongside a chat interface with details of test cases for login features.](assets/taen_0303.png)
 
-###### Figure 3-3. A multi-agent test case generator shown in a test environment, with an actual command and response coming through the communication and consolidation of responses from the agents involved.
+Figure 3-3. A multi-agent test case generator shown in a test environment, with an actual command and response coming through the communication and consolidation of responses from the agents involved.
 
 Once these systems have been tested in a sandbox setting and deployed to augment the SDLC process of a company, they can be plugged into a larger multi-agent system that covers many more aspects of the process, even allowing complex commands that require multiple agent subnetworks to coordinate with one another (see Figure 3-4).
 
 ![Diagram showing a multi-agent SDLC system in a test environment, highlighting various roles, interconnected tasks, and a chat interface with a sample command and response related to login feature testing.](assets/taen_0304.png)
 
-###### Figure 3-4. A multi-agent SDLC shown in a test environment, along with a sample command and actual response. This system makes calls to agent networks shown in Figures 3-2 and 3-3. The slash symbol (/) denotes calls to other multi-agent systems within the ecosystem. It is generally a good idea to create broad agentic systems like this and incrementally add grounded, verified agentic subnetworks to it as they become available.
+Figure 3-4. A multi-agent SDLC shown in a test environment, along with a sample command and actual response. This system makes calls to agent networks shown in Figures 3-2 and 3-3. The slash symbol (/) denotes calls to other multi-agent systems within the ecosystem. It is generally a good idea to create broad agentic systems like this and incrementally add grounded, verified agentic subnetworks to it as they become available.
 
 ## Code and App Migration
 
@@ -773,7 +773,7 @@ Agentic code/app migration systems can bring significant cost savings of 40–50
 
 ![Bar chart comparing effort savings across different phases of an app modernization project, highlighting higher efficiency with agentic systems over manual processes.](assets/taen_0305.png)
 
-###### Figure 3-5. Effort savings across different phases of the modernization journey.
+Figure 3-5. Effort savings across different phases of the modernization journey.
 
 An important aspect of this approach is the intermediate representation, which not only significantly improves the migration quality but, as a byproduct, can also help humans and agents in future enhancements and migrations.<sup>3</sup>
 
@@ -789,13 +789,13 @@ Figure 3-6 shows a multi-agent system designed to span across these silos.
 
 ![Diagram showing a multi-agent system for a retail support line, illustrating interactions between roles like Customer Service Rep, Returns Manager, and Inventory Manager.](assets/taen_0306.png)
 
-###### Figure 3-6. A multi-agent system for a retail support line.
+Figure 3-6. A multi-agent system for a retail support line.
 
 Of course, retailers would also benefit from agentic systems for their internal operations, connecting and operating functions including supply chain, loyalty programs, fraud, returns, pricing, marketing campaigns, reporting, and customer experience, to name a few. Figure 3-7 shows a multi-agent system developed with a department store in mind.
 
 ![Diagram illustrating a multi-agent system for a department store, showing interconnected agents in various roles and a sample interaction between a business user and the system.](assets/taen_0307.png)
 
-###### Figure 3-7. A multi-agent system covering many internal departments and functions for a department store retailer. The agents specializing in different roles within the process are represented on the left-hand side, and an actual exchange between a business user and the system is shown on the right. Many agents were involved in authoring the response, but this is transparent to the user.
+Figure 3-7. A multi-agent system covering many internal departments and functions for a department store retailer. The agents specializing in different roles within the process are represented on the left-hand side, and an actual exchange between a business user and the system is shown on the right. Many agents were involved in authoring the response, but this is transparent to the user.
 
 ### Telco
 
@@ -803,7 +803,7 @@ Not all multi-agent systems are designed to run in a query or command response m
 
 ![A diagram showing a telco agent network with green circles representing agents involved in a specific context and lines depicting their communication links, illustrating network node interactions for system-wide balance.](assets/taen_0308.png)
 
-###### Figure 3-8. A telco agent network with leaf node agents running on the network nodes. The green circles denote agents involved in responding to a specific context, and the connections denote communications between agents for handling a specific case.
+Figure 3-8. A telco agent network with leaf node agents running on the network nodes. The green circles denote agents involved in responding to a specific context, and the connections denote communications between agents for handling a specific case.
 
 The other agents in the hierarchy, on the other hand, represent consolidation points that take wider regional context into consideration in their decision making. This is especially useful when regional or system-wide network balancing choices need to be considered.
 
@@ -947,7 +947,7 @@ Incidentally, the same multi-agent design pattern can be used for use cases wher
 
 ![Diagram illustrating a multi-agent hierarchical system for an agriculture business, with farm-level agents reporting through regional and state agents to a central administrator.](assets/taen_0309.png)
 
-###### Figure 3-9. A multi-agent system for a multi-farm agriculture business. Leaf-node agents are running continuously on the farms, while command and control and reporting is handled over a hierarchy of agents connected to the leaf nodes.
+Figure 3-9. A multi-agent system for a multi-farm agriculture business. Leaf-node agents are running continuously on the farms, while command and control and reporting is handled over a hierarchy of agents connected to the leaf nodes.
 
 ### Finance
 
@@ -959,7 +959,7 @@ In Figure 3-10, a banking customer experience handling fraud and disputes for t
 
 ![Diagram of an agent-based RPA system in banking, illustrating a streamlined process for handling fraud and disputes, with agents making decisions at various stages to reduce complexity and enhance transparency.](assets/taen_0310.png)
 
-###### Figure 3-10. A rigid banking process implemented as an agentic RPA (aka, APA).
+Figure 3-10. A rigid banking process implemented as an agentic RPA (aka, APA).
 
 Interestingly, sometimes these agents still have to deal with legacy processes, such as photos of picture IDs or scanned hand-filled forms. Multi-modal LLMs offer a state-of-the-art option here as well: not only can an LLM at the heart of an agent understand natural language, multi-modal LLMs can be used as tools to read and extract information from unstructured sources like images and scanned PDF forms. In the previous example, a charge-back claim can be automatically reviewed and assessed against related documents.
 
@@ -1001,7 +1001,7 @@ Assigning expertise to agents in a multi-agent system and having them discuss a 
 
 ![Diagram of a multi-agent supervision system for therapy, showing interconnected nodes representing various therapeutic experts collaborating with a central therapy supervisor.](assets/taen_0311.png)
 
-###### Figure 3-11. A multi-agent system for therapy group supervision, with agents representing different therapeutic theories, working together to provide supervision on a given vignette presented by a therapist.
+Figure 3-11. A multi-agent system for therapy group supervision, with agents representing different therapeutic theories, working together to provide supervision on a given vignette presented by a therapist.
 
 ## Cross-Functional Applications
 
@@ -1027,19 +1027,19 @@ An interesting starting point for companies setting off on their agentification 
 
 Figure 3-12 shows such an agentic system. Note how the query is routed correctly to more than one down-chain agent, and a team of agents is formed spontaneously to respond to it, while the employee is interacting in a single, consolidated, and very natural dialog thread, with the organizational complexities being transparent to them. In the example, to address the employee query, both the Legal and HR department agents were consulted.
 
-###### Note
+Note
 
 It is important to note that at the time of writing this book, no standard has emerged for agent registries, and so there’s no protocol for agents to find, identify, and communicate with each other, even within a controlled enterprise setting. Central registries used for ongoing monitoring of agentic systems can also be used for the agentic discovery process; such a standard and platform are bound to emerge soon.
 
 ![Diagram of a multi-agent system showing interconnected components of a company intranet, with various nodes representing functional areas such as legal, finance, and HR.](assets/taen_0312.png)
 
-###### Figure 3-12. A multi-agent system as the company intranet.
+Figure 3-12. A multi-agent system as the company intranet.
 
 An expanded version of this agentic system, called [1C](https://oreil.ly/5HGzk), was deployed at a large services company, rolled out gradually as of July 2025. The impact was immediate and can be seen reflected in the number of incident tickets employees opened before and after the rollout (see Figure 3-13).
 
 ![Line graph showing a decrease in the number of incident tickets at a large services company following the July 2025 rollout of the 1C multi-agent intranet system.](assets/taen_0313.png)
 
-###### Figure 3-13. Impact of rollout of a multi-agent employee intranet on the number of incident tickets opened at a large services company.
+Figure 3-13. Impact of rollout of a multi-agent employee intranet on the number of incident tickets opened at a large services company.
 
 ### Marketing
 
@@ -1063,7 +1063,7 @@ You can ask the system to “find options for accommodations in Santa Cruz for t
 
 ![Diagram illustrating a consumer interacting with a multi-agent system to negotiate travel accommodations with three competing online travel agencies.](assets/taen_0314.png)
 
-###### Figure 3-14. A multi-agent system representing a consumer contacting agentic systems from three competing travel B2Cs to find options with the best cost.
+Figure 3-14. A multi-agent system representing a consumer contacting agentic systems from three competing travel B2Cs to find options with the best cost.
 
 As a consumer, we would much rather use an agent network that is fully aligned with us, and not something that is created by the very same B2C businesses for our use. A good analogy is when you are researching buying a car. If you search online for comparisons and reviews of various mid-range electric sedans, for example, you will get a whole bunch of surveys sponsored by car companies. It is much more preferable to use a service like Consumer Reports, which is subscription-based and vows never to take sponsorship money from any business it reviews. Will we have the equivalent consumer agentic system in the future? Would consumers be able to distinguish and use independent consumer agent networks for their decision-making needs? We would certainly hope so.
 
@@ -1077,7 +1077,7 @@ Agents within a multi-agent system log their individual context and interactions
 
 ![Diagram illustrating a multi-agent system with interconnected roles such as performance analyst, compliance monitor, and validation manager, showing their functions and interactions for reviewing and validating agent operations.](assets/taen_0315.png)
 
-###### Figure 3-15. For a running agentic system, each individual agent’s prompts, interactions, and performance metrics are fed to this agent network, which reviews them from different perspectives for reporting and occasional intervention.
+Figure 3-15. For a running agentic system, each individual agent’s prompts, interactions, and performance metrics are fed to this agent network, which reviews them from different perspectives for reporting and occasional intervention.
 
 Some [companies](https://oreil.ly/IOUkF) are going so far as to treat agents as employees, with employee IDs and access privileges. Securing access to company agents as well as provisioning and securing third-party agents’ access to the company’s agentic system is a critical responsibility that needs to have a clear owner in the company (more on this in Chapter 7).
 
@@ -1101,7 +1101,7 @@ Figure 3-16 shows a multi-agent system for an airline support system, where the
 
 ![Diagram of a multi-agent system for an airline support system, showing interconnected nodes representing various information sources and policies, with a user interface for handling baggage issues and military personnel support.](assets/taen_0316.png)
 
-###### Figure 3-16. An airline support multi-agent system consolidating information from a variety of disparate knowledge sources.
+Figure 3-16. An airline support multi-agent system consolidating information from a variety of disparate knowledge sources.
 
 The same applies to API and microservices. A better application, or a cleaner API or microservices layer, can be introduced without the users even realizing it. This also means that the user experience of the enterprise apps becomes less important and somewhat subservient to the agents versus the end users.
 
@@ -1119,7 +1119,7 @@ A multi-agent system with agents representing the volumes of publicly available 
 
 ![Diagram illustrating a multi-agent system for COP delegate preparation, showing interconnected agents representing historical COP meetings and agreements, with a sidebar detailing differences between the Sharm el-Sheikh and Baku decisions on Article 6.2.](assets/taen_0317.png)
 
-###### Figure 3-17. A large multi-agent system to help COP delegates prepare for climate negotiations. Each subnetwork consists of many agents representing various historical COP meetings (e.g., 57 agents in the /cop agent network) or agreement documents (e.g., 38 agents in the /paris_agreement agent network and 22 agents in /kyoto_agreement), totaling 121 agents.
+Figure 3-17. A large multi-agent system to help COP delegates prepare for climate negotiations. Each subnetwork consists of many agents representing various historical COP meetings (e.g., 57 agents in the /cop agent network) or agreement documents (e.g., 38 agents in the /paris_agreement agent network and 22 agents in /kyoto_agreement), totaling 121 agents.
 
 The preceding examples demonstrate how, ultimately, agentic systems can bring significant value to corporate, government, and individual users in that they can help grasp complex situations in a holistic manner, de-silo organizations or usage domains, communicate naturally with humans if and when needed and on terms that can be codified and adjusted. In addition to the intrinsic value brought by the power of autonomous decision making and coordination toward achieving certain goals, their future-proofing power can boost adoption as perfection in data and processes and legacy systems is not required up front, hence allowing for agentic systems and improvement of underlying layers to coexist.
 
@@ -1567,7 +1567,7 @@ Another tendency in multi-agent systems is to pass the context down the chain to
 
 Coordination, processing, tool use, and user interactions in a multi-agent system all require LLM inference and consume tokens. This means that cost and speed need to be an important consideration when building a multi-agent system at scale, and expectations should be set that these systems, while faster than humans, will not be as fast as the software systems we are used to. User experience adjustments, such as optionally showing the agents’ reasoning and communication traces as the system works on various tasks, can help manage user expectations on response time. In some cases, however, response time requirements may mean that an agentic system is not the right choice.
 
-###### Note
+Note
 
 Cost can be reduced through the use of smaller, or specialized and quantized, LLMs, or by working with compute and model optimized middleware providers that refactor models and switch automatically between cloud and/or compute architectures to run workloads cost effectively. There’s some interesting research underway on the cost of multi-agent systems at various scales. For example, see Yubin Kim et al., [“Towards a Science of Scaling Agent Systems”](https://oreil.ly/Do6Or).
 
@@ -1635,7 +1635,7 @@ GitHub Copilot offers a concrete example of what a trustworthy “copilot, not a
 
 - Because GitHub is centrally managed (by GitHub administrators, security, and DevOps teams), organizations can decide how much autonomy to grant Copilot and what must remain human-gated. This is done through repository permissions, required reviews, branch-protection rules, and by defining which tasks the agent is allowed to execute end to end.
 
-###### Note
+Note
 
 See GitHub Copilot’s official documentation, including [“GitHub Copilot cloud agent”](https://oreil.ly/OnO0D) and related Copilot agent docs, available via the [Copilot docs hub](https://oreil.ly/_mZyQ).
 
@@ -1669,7 +1669,7 @@ Moreover, and as enterprises adopt marketplaces of prebuilt agents (for tasks li
 
 Deviniti, a mid-size European engineering firm headquartered in Poland, builds self-hosted AI agents and LLM solutions for regulated enterprises like major banks. The company provides a strong illustration of how to deploy “agents, not loose cannons” in regulated environments by directly targeting unsafe actions, data exfiltration, compliance breaches, and IP leakage risks.
 
-###### Note
+Note
 
 This vignette is based on Deviniti’s public descriptions of its self-hosted AI agent and LLM offerings and case studies for regulated clients, including “Custom AI Agent development services” and “Self-hosted LLM development and deployment” on the [Deviniti website](https://deviniti.com), which describe self-hosted AI agents for financial institutions such as Crédit Agricole, deployed on premises or in private clouds with security and compliance controls for regulated data.
 
@@ -1762,7 +1762,7 @@ In that sense, the “second layer” of RACI for agentic AI is not just “who 
 
 MIT’s DualFair work on discrimination in mortgage-lending models is a useful illustration of this “second layer of RACI,” even though it focuses on the decision model rather than a full, tool-using agent.
 
-###### Note
+Note
 
 This vignette is based on MIT’s DualFair research on fair mortgage-lending models (J. Singh et al., “Developing a Novel Fair-Loan Classifier through a Multi-Sensitive Debiasing Pipeline: DualFair,” 2021, and related MIT News coverage). We use MIT’s results on de-biasing HMDA mortgage data and training a fair loan predictor as an example of the decision-engine layer an AI lending agent could call. The agentic framing and RACI interpretation are ours, not part of the original MIT work.
 
@@ -1873,7 +1873,7 @@ These organizational roles and committees become most tangible when you look at 
 
 Autodesk has been explicit about building “trusted AI” into its platform, anchoring it in principles such as responsibility, transparency, accountability, and reliability, and elevating trust to the C-suite by appointing a Chief Trust Officer to oversee these efforts across products and operations.
 
-###### Note
+Note
 
 This vignette is based on Autodesk’s own public descriptions of its Trusted AI program and trust and compliance initiatives, including its Trusted AI principles, Trust Center materials, and announcements regarding the Chief Trust Officer role and responsible AI governance across products and operations. It synthesizes those communications into an illustrative example of continuous compliance agents inside design workflows, rather than reporting on a formal case study or peer-reviewed audit.
 
@@ -1885,7 +1885,7 @@ In other words, Autodesk’s continuous compliance agents show what it looks lik
 
 ![Diagram illustrating the continuous loop of compliance agents in Autodesk design workflows, where a designer edits a model, an agent monitors context, selects rules, runs checks, and provides feedback, embedding governance and logging into the process.](assets/taen_0701.png)
 
-###### Figure 7-1. Continuous compliance agents in Autodesk design workflows. A designer works in a familiar CAD environment, while an embedded agent monitors evolving designs, selects relevant engineering codes and rules, and evaluates the model in real time using cloud workflows and APIs. Instead of a single end-of-process batch check, compliance becomes a continuous loop: the agent surfaces violations and suggested fixes in context, logs what was checked and why, and feeds those traces into Autodesk’s broader trusted AI governance program.
+Figure 7-1. Continuous compliance agents in Autodesk design workflows. A designer works in a familiar CAD environment, while an embedded agent monitors evolving designs, selects relevant engineering codes and rules, and evaluates the model in real time using cloud workflows and APIs. Instead of a single end-of-process batch check, compliance becomes a continuous loop: the agent surfaces violations and suggested fixes in context, logs what was checked and why, and feeds those traces into Autodesk’s broader trusted AI governance program.
 
 ## Culture, Adoption, Generational Shifts, and Agents Trusting Agents
 
@@ -2070,7 +2070,7 @@ Emerging protocols for connecting agents to tools and data sources aim to standa
 A2A collaboration patterns  
 Beyond “agent plus tools,” more complex scenarios involve multiple agents working together—coordinator agents delegating subtasks to specialists, or domain agents, such as HR, finance, or IT-specific agents, collaborating on a multistep workflow. Banking examples and analyst guidance now explicitly recommend multi-agent systems—coordinator agents delegating tasks to specialists, with validation agents providing oversight—as a safer alternative to monolithic “do everything” agents. Industry commentary highlights overseer/validator agents as a pattern for adding extra governance layers without blocking automation. The principle is that complex workflows are split across agents with clear roles and trust boundaries, and interactions are monitored and auditable so emergent behavior doesn’t turn into untraceable chaos.​
 
-###### Note
+Note
 
 A word of caution is warranted. The protocol landscape is still evolving, and CTOs will encounter what looks like a confusing proliferation of competing standards: MCP, Google’s A2A, IBM’s ACP (Agent Communication Protocol), and proprietary platform protocols from Salesforce and others. The reassuring framing is that these are largely complementary rather than competitive: MCP governs how agents connect to tools and data sources, while A2A governs how agents communicate and collaborate with each other—two different layers of the same stack. IBM’s ACP merged into A2A in late 2025, consolidating that layer further. The practical guidance for CTOs is to adopt MCP as the baseline for tool connectivity given its near-universal industry support, treat A2A as the emerging standard for inter-agent communication, and be cautious about deep dependencies on any proprietary platform protocol that does not sit on top of these open standards.<sup>4</sup>
 
@@ -2112,11 +2112,11 @@ There are initiatives today to build on the World Wide Web to construct the Worl
 
 ![Illustration of a multi-agent system setup, showing interconnected tasks like email management, scheduling, and task prioritization, aligned with a user-defined query for creating an executive-assistant agent network.](assets/taen_0901.png)
 
-###### Figure 9-1. A user vibes a multi-agent system into existence. The query, in blue, is a statement of intent as to what agentic system is to be created, and the system, itself agentic, defines an agent system to meet this intent and describes it. The follow-up, in the text box, asks for refinements to the agent network, just like vibe coding.
+Figure 9-1. A user vibes a multi-agent system into existence. The query, in blue, is a statement of intent as to what agentic system is to be created, and the system, itself agentic, defines an agent system to meet this intent and describes it. The follow-up, in the text box, asks for refinements to the agent network, just like vibe coding.
 
 ![Diagram of a multi-agent system with new branches added for weekly summary compilation and work trends analysis, alongside text explaining the updates and their functions.](assets/taen_0902.png)
 
-###### Figure 9-2. The user modifies their multi-agent system from Figure 9-1 by vibing new functionality. The resulting modified agentic system is shown on the top, with an explanation of the changes given below.
+Figure 9-2. The user modifies their multi-agent system from Figure 9-1 by vibing new functionality. The resulting modified agentic system is shown on the top, with an explanation of the changes given below.
 
 ## Preparing for the Next Wave
 
@@ -2144,7 +2144,7 @@ The evaluation of the more than 30,000 final submissions took around 24 hours on
 
 ![Diagram illustrating a multi-agent system for evaluating various aspects of vibe coding hackathon submissions, including business and technical dimensions.](assets/taen_0903.png)
 
-###### Figure 9-3. A multi-agent system to evaluate vibe coding hackathon submissions.
+Figure 9-3. A multi-agent system to evaluate vibe coding hackathon submissions.
 
 The vibe coding event is a good example of how to prepare your company for AI disruption. We achieved unprecedented scale with unprecedented speed for a project of unprecedented magnitude and complexity, and in the process, we instigated a cultural shift in the company toward the adoption and effective use of AI in all aspects of what they do.
 

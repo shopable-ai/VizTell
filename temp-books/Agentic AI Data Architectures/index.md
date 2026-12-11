@@ -330,7 +330,7 @@ This view lets agentic AI respond to current signals without losing contextual g
 
 ![Diagram illustrating a sliding window model, showing previous records and recent login attempts over time.](assets/aaid_0301.png)
 
-###### Figure 3-1. An example sliding window context
+Figure 3-1. An example sliding window context
 
 In cybersecurity, a failed login on its own may not appear suspicious. Yet when placed in context, such as dozens of failed attempts from the same IP within minutes or an unusual location compared to historical behavior, the risk becomes clearer. Mixed workload processing supports this by analyzing real-time login events alongside historical aggregates within a single distributed SQL system. Studies on mixed workloads show that this fusion of immediate and long-term data is highly effective for anomaly detection and fraud prevention, where speed and historical grounding must work together.<sup>7</sup>
 
@@ -340,7 +340,7 @@ Microbatch refresh addresses the tension between real-time streaming and batch a
 
 ![Diagram illustrating the concept of microbatch refresh with sequential five-minute data batches over time.](assets/aaid_0302.png)
 
-###### Figure 3-2. An example microbatch refresh
+Figure 3-2. An example microbatch refresh
 
 In a distributed SQL context, this pattern enables agents to consult near-real-time analytical aggregates that reflect current transactional reality without the full overhead of continuous streaming pipelines. For example, an agent monitoring supply chain risk could query rolling five-minute aggregates of order delays and inventory levels—fast enough for decision making, yet efficient enough to scale globally. The pattern goes as follows:
 
@@ -388,7 +388,7 @@ The LLM generates its response using both its internal parameters and the freshl
 
 ![Diagram illustrating the data flow in Retrieval-Augmented Generation (RAG) applications, showing how source data is embedded and stored in a vector store, queried by clients and agents, and used by a language model for generation.](assets/aaid_0303.png)
 
-###### Figure 3-3. Dataflow in RAG apps
+Figure 3-3. Dataflow in RAG apps
 
 One of RAG’s standout advantages is its ability to stay up to date without retraining the core language model. Instead of investing heavily in retraining or fine-tuning, one can simply update or expand the external knowledge base that the model retrieves from.
 
@@ -496,7 +496,7 @@ This pattern creates a robust substrate for multiagent cooperation, ensuring sem
 
 ![Diagram illustrating the process of incremental fact synchronization, showing writes to OLTP transactional data and updates to vector embeddings.](assets/aaid_0304.png)
 
-###### Figure 3-4. Incremental fact synchronization
+Figure 3-4. Incremental fact synchronization
 
 Instead of fragile ETL pipelines, this pattern uses change data capture (CDC) or streaming replication to incrementally update embeddings:<sup>12</sup>
 
