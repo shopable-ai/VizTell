@@ -1,10 +1,10 @@
-# Mastering LangChain and LangGraph
+# Mastering LangChain and LangGraph: Build RAG and Agentic AI Applications with LLMs, MCP, and LangChain Agents
 
 Build RAG and Agentic AI Applications with LLMs, MCP, and LangChain Agents Ankur Kulshreshtha
 
-# Mastering LangChain and LangGraph
+## Mastering LangChain and LangGraph
 
-# Build RAG and Agentic AI Applications with LLMs, MCP, and LangChain Agents
+## Build RAG and Agentic AI Applications with LLMs, MCP, and LangChain Agents
 
 **Ankur Kulshreshtha**
 
@@ -48,7 +48,7 @@ If disposing of this product, please recycle the paper
 
 I dedicate this book to my father, the late Pradeep Kumar Kulshreshtha, and my mother, Kumkum Kulshreshtha, who have always been my source of strength and inspiration.
 
-## Table of Contents
+### Table of Contents
 
 - About the Author � ���xvii
 - About the Technical Reviewer ��xix
@@ -392,7 +392,7 @@ I dedicate this book to my father, the late Pradeep Kumar Kulshreshtha, and my m
 - Summary 731
 - **733**
 
-## About the Author
+### About the Author
 
 ![](images/page_16_image_1.jpg)
 
@@ -400,13 +400,13 @@ I dedicate this book to my father, the late Pradeep Kumar Kulshreshtha, and my m
 
 Data from BITS Pilani. He also likes writing blogs and spreading knowledge on AI/ML through his blog website at [https://machinelearningknowledge.com/](https://machinelearningknowledge.com/), which receives thousands of views each month. Visit [https://ankurkulshreshtha.com/](https://ankurkulshreshtha.com/) to explore his detailed portfolio.
 
-## About the Technical Reviewer
+### About the Technical Reviewer
 
 ![](images/page_17_image_1.jpg)
 
 **Yash Yamsanwar** is a Machine Learning architect with deep expertise in Generative AI, large language models, and cloud infrastructure. At Amazon Web Services, he works on designing and scaling LLM-powered systems, including distributed inference platforms, multi-agent applications, and Retrieval-Augmented Generation solutions. He is passionate about bridging the gap between cutting-edge AI research and reliable, production-grade engineering and enjoys mentoring engineers and sharing knowledge with the broader AI community.
 
-## Acknowledgments
+### Acknowledgments
 
 This is my first experience of authoring a book, and I would like to thank Celestin for accepting my proposal and giving me the opportunity to publish with Springer Apress. I would also like to thank him and his team, including Nirmal and Gryffin, for their patience with me amid multiple deadline slips for completing this book due to my hectic office work.
 
@@ -416,7 +416,7 @@ Also, I am thankful to Amada Echeverría (Community Manager, LangChain) and Maso
 
 Finally, I am grateful to be surrounded by a beautiful family and some lovely friends who always supported me through thick and thin.
 
-## Introduction
+### Introduction
 
 This book primarily focuses on the two open source frameworks LangChain and LangGraph. Although LangChain and LangGraph are available in both Python and JavaScript, this book will exclusively cover the Python version. Throughout the book, the term "LangChain" refers to both the framework and the company, and readers should interpret its meaning in context.
 
@@ -424,7 +424,7 @@ The book is aligned with v1 of both LangChain and LangGraph, released in 2025. T
 
 The future version compatibility test details for LangChain and LangGraph will be published on [https://masteringlangchainlanggraph.com/](https://masteringlangchainlanggraph.com/), which is the official website of this book.
 
-## Structure of the Book
+### Structure of the Book
 
 The book is primarily divided into six distinct parts as follows:
 
@@ -438,13 +438,13 @@ Augmented Generation (RAG), and agents, along with an introduction to LangChain.
 
 **Part 4**: This part includes chapters on the LangGraph framework, covering fundamentals of building agents and advanced topics such as Checkpointers, Memory, Human-In-The-Loop (HITL), and Time Travel. It also includes a LangChain-based chapter on tools and MCP (Model Context Protocol), but it is included here because it’s related to agents.
 
-## Intcti
+### Intcti
 
 **Part 5**: It covers chapters on LangChain Agent and its related topic of Middlewares.
 
 **Part 6**: This part (appendixes) includes a chapter on Runnables, the core engine that powers LangChain and LangGraph in the background. It also features a chapter on Typing and Pydantic for a quick understanding, as they are used throughout the book.
 
-## How to Approach This Book
+### How to Approach This Book
 
 The chapters of this book have been designed around key topics of both LangChain and LangGraph to make them feel relatable. So you can treat this book as a reference and jump directly to the required chapter or part as needed.
 
@@ -452,13 +452,13 @@ Also, the chapters are arranged in a bottom-up, concept-driven manner. So you ca
 
 However, if you are still unsure, you can refer to the following learning paths.
 
-## Learning Path for Only LLMs
+### Learning Path for Only LLMs
 
 i) Part 1 (optional/skim through)
 
 ii) Part 2
 
-## Learning Path for RAG
+### Learning Path for RAG
 
 i) Part 1 (optional/skim through)
 
@@ -466,7 +466,7 @@ ii) Part 2
 
 iii) Part 3
 
-## Learning Path for Agents (LangGraph)
+### Learning Path for Agents (LangGraph)
 
 i) Part 1 (optional/skim through)
 
@@ -474,7 +474,7 @@ ii) Part 2
 
 iii) Part 4
 
-## Learning Path for Agents (LangChain)
+### Learning Path for Agents (LangChain)
 
 i) Part 1 (optional/skim through)
 
@@ -486,11 +486,11 @@ iv) Part 4 (to cover only key theoretical concepts as referenced in chapters of 
 
 **PART I**
 
-## Introduction
+### Introduction
 
-# Overview of LLMs, RAG, and Agents
+## Overview of LLMs, RAG, and Agents
 
-## Introduction
+### Introduction
 
 In this chapter, we will give you a quick orientation into the world of LLMs, RAG, and agents.
 
@@ -508,7 +508,7 @@ Understand the basic concepts required to work with LLMs.
 
 **Tip** Please feel free to skip or just skim through this chapter if you think you are already familiar with these foundational concepts.
 
-## Overview of LLMs
+### Overview of LLMs
 
 LLM is an initialism for large language model, a Machine Learning model that has been pretrained on a large amount of textual data (such as books, journals, papers, articles, websites, etc.). It is called “large” because it contains billions of parameters that represent the training data in mathematical format.
 
@@ -524,7 +524,7 @@ This insane number of parameters helps an LLM understand the relationships betwe
 
 It might look from the outside as if the LLM has become spookily intelligent, but it is just an illusion. In reality, it just refers to the internal mathematical representation to predict the next word or phrase based on the context of what you’ve written and generates meaningful sentences as answers.
 
-## Features of LLMs
+### Features of LLMs
 
 Large language models offer various advantages for creating useful real-world applications. Some of their key features are as follows:
 
@@ -544,13 +544,13 @@ Large language models offer various advantages for creating useful real-world ap
 
 **Multimodality Capabilities:** Some modern LLMs can process images and audio, in addition to text, making them highly versatile.
 
-## Fundamental Concepts in LLMs
+### Fundamental Concepts in LLMs
 
 There is no entry barrier to starting to work with an LLM; you just have to provide input in plain English, and it will give you the output. That’s it!
 
 Just in case you have never interacted with an LLM, simply visit the ChatGPT website and ask any question that comes to mind, and it will respond. Usually, LLMs also support multilingual input and output, allowing you to communicate in languages other than English. Let us understand some key concepts you should know while working with LLMs.
 
-## Prompt
+### Prompt
 
 It is simply the input or instruction you provide to the model to get a response. It’s like asking a question, giving a command, or providing context to guide the model’s output, as illustrated in Figure 1-1.
 
@@ -570,13 +570,13 @@ Figure 1-1. Prompt input to a large language model
 
 The quality of the prompt plays a big role in guiding an LLM to generate the desired output. Writing effective prompts is more of an art, and it has given rise to a new field called Prompt Engineering. This field focuses on best practices and strategies for designing prompts that can produce quality responses from LLMs.
 
-## Token
+### Token
 
 A “token” is a unit of text that the LLM processes while generating both input and output. It is an important concept because tokens are used to measure the work done by an LLM. The paid LLM providers charge users based on total token usage for processing both input and output.
 
 Tokens can represent words, parts of words, or even individual characters, depending on the language and the tokenization method used by the LLM. The way tokens are calculated can vary between different LLMs, as each LLM may use its own tokenizer. This means the same input text might result in a different token count depending on the tokenizer used by the model.
 
-## Tip It is important to keep track of token usage in an LLM application and, if required, optimize the input prompts and output generation to keep costs under control.
+### Tip It is important to keep track of token usage in an LLM application and, if required, optimize the input prompts and output generation to keep costs under control.
 
 We are not going to dive deep into various tokenization strategies; instead, let me show you some examples to help you visualize tokens.
 
@@ -594,9 +594,9 @@ Table 1-1. Examples of Different Tokenization Methods
 | GPT tokenization | [“Un”, “believably”,“",”, " the”, “ Al”,“-”, “generated”, “ text”, , ",' “-”, “writing”, “ is”, “ impressive”, “!”] | 13 |
 | Special tokens | [“&lt;BOS>”, “Un”, “believably"”,“",”,“ the”, “ AI”,“-”, “generated”,“ text”, “-”, “writing”, “ is”, “ impressive”, “!”, | 15 |
 
-## Note For building an LLM application, it is not really required to know the underlying tokenization method used by the LLM. I of token usage for billing purposes in the case of paid LLMs.
+### Note For building an LLM application, it is not really required to know the underlying tokenization method used by the LLM. I of token usage for billing purposes in the case of paid LLMs.
 
-## Context Window
+### Context Window
 
 The term “context” refers to the tokens the LLM uses to understand context while generating output. “Window” refers to the maximum number of tokens it can pay attention to during a particular inference. Putting it together, the “context window” represents the maximum number of tokens an LLM can refer to while generating output, for understanding the context of a given prompt.
 
@@ -628,7 +628,7 @@ As a thumb rule, it is widely considered that 100 tokens are equivalent to 75 En
 
 Well, there are certain practical use cases for having a large context window size. Let us understand them.
 
-## Use Cases of Large Context Windows
+### Use Cases of Large Context Windows
 
 **Useful for Advanced Users:** Large context size enables advanced or technical users to send a huge payload in a single request to the LLM, for example, thousands of lines of code for debugging, big articles for rephrasing, long research papers for summarization, etc.
 
@@ -640,7 +640,7 @@ While a larger context window undoubtedly enhances the ability to work effective
 
 There are some challenges associated with large context sizes that must be carefully evaluated while designing the LLM application.
 
-## Challenges with Large Context Windows
+### Challenges with Large Context Windows
 
 **Computational Cost:** Processing a large number of tokens requires significant computational resources, which can slow processing and result in longer response times.
 
@@ -652,7 +652,7 @@ the middle of a long context. Instead, performance is highest when relevant deta
 
 So, to conclude, while a larger context window offers significant advantages, it’s important to strike a balance. Overloading the input with excessive context without considering the above challenges can have an adverse impact.
 
-## Model Parameters
+### Model Parameters
 
 Every large language model comes with parameter settings to control its behavior when invoked programmatically. While some parameters may be model-specific, many parameters are similar across models. In this section, we will cover parameters commonly used to influence model responses.
 
@@ -674,7 +674,7 @@ v) **Presence Penalty:** In the Frequency Penalty parameter discussed above, the
 
 **Stop Sequence:** This parameter takes a string value and instructs the model to stop generating output if it encounters a token matching that string. It can be a character, a word, or even a special character like newline (\n). This is useful for preventing objectionable words from appearing in the output, for implementing application logic, etc.
 
-## Important Points to Consider
+### Important Points to Consider
 
 Not all parameters discussed above are supported by every LLM. You should check their documentation to identify the supported list of parameters.
 
@@ -684,7 +684,7 @@ Don’t go overboard in working with every parameter simultaneously unless you h
 
 **Note** We will see some of the above parameters in action while working with models using LangChain in Chapter 3.
 
-## Landscape of Language Models
+### Landscape of Language Models
 
 ![](images/page_33_image_7.jpg)
 
@@ -692,35 +692,35 @@ Figure 1-3. Landscape of language models
 
 Now that you have a foundational understanding of working with LLMs from the previous section, let’s shift our focus to exploring the broader language model landscape in general as illustrated in Figure 1-3. This is important so you can select the right model for your use case from the thousands of models available on the market now.
 
-## Based on Characteristics
+### Based on Characteristics
 
-## Completion Models
+### Completion Models
 
 The first generation of LLMs released by providers like OpenAI and Anthropic were primarily text completion models. These models accept text as an input prompt and predict the completion of the text as output. Prominent examples of such models include OpenAI’s GPT-3 and GPT-3.5, as well as Anthropic’s Claude v1 and Claude v2.
 
 However, these completion-based LLMs have now become legacy in favor of a new type of LLMs classified as Chat Models.
 
-## Chat Models
+### Chat Models
 
 The chat-based models take input prompts in message format and send back a response as a message. This enables a more interactive conversation experience with the LLM, becoming a new industry standard.
 
 Almost all new LLMs released by popular providers nowadays are chat models, whereas the older completion models have been mostly marked as legacy by them. They recommend stopping the use of completion models and migrating to chat-based models for a better experience.
 
-## Reasoning Models
+### Reasoning Models
 
 These are the latest generation of large language models, which are an extension of Chat Models but specialize in breaking down complex problems into multiple steps, reasoning through them, and solving them to achieve the intended task. This is useful for solving complex problems in fields such as science, maths, research, and coding.
 
 The first Reasoning Model, called o1, was released by OpenAI in September 2024. In January 2025, DeepSeek from China created quite a buzz by open-sourcing its own Reasoning Model R1 that surpassed o1 models in performance benchmarks. It’s quite evident that there is a new shift happening in the LLM ecosystem toward Reasoning Models now.
 
-## Based on Size
+### Based on Size
 
-## Large Size
+### Large Size
 
 OpenAI’s GPT-3, with 175 billion parameters, was the pioneering large language model when it was released in 2020. It set the stage for modern LLMs that we know today. Since then, the size of language models has increased exponentially. For instance, Meta’s Llama 3.1 has 405 billion parameters, and DeepSeek R1 has 671 billion parameters while writing this.
 
 OpenAI and Anthropic have not disclosed the parameter counts for their flagship models, GPT-5 and Claude Opus, but estimates place them at more than a trillion parameters.
 
-## Small Size
+### Small Size
 
 As large language models (LLMs) began to dominate the landscape, the need for lighter yet efficient models became apparent. The community felt the need for models that could run on local machines without requiring high-end GPUs—or even just on CPUs. To address this, quantization techniques were developed to make open source LLMs run with lower memory and computational requirements by reducing the precision of model weights.
 
@@ -730,35 +730,35 @@ This has also influenced other providers to enter the SLM landscape, and it is n
 
 Although there is no strict definition of what qualifies as an SLM, the key characteristic is that these models are small enough to run on modest hardware, enabling users to run them on their systems. It is usually observed that models with up to 10B–14B parameters can run efficiently on powerful CPUs or low-end GPUs, which can be considered the upper boundary of SLMs.
 
-## Medium Size
+### Medium Size
 
 Currently, the term “Medium Language Model” (MLM) is not widely accepted, but several models now exist having parameter counts between those of SLMs and LLMs. Prominent examples include Gemma 2 (27B), Mistral (22B, 24B), Llama 3.3 (70B), Qwen (32B, 72B), and DeepSeek R1 (32B, 70B).
 
 With more parameters, these models offer better efficiency than SLMs while requiring significantly less compute than LLMs. They are filling the wide gap between SLMs and LLMs, and we can expect more models in this category to emerge in the near future.
 
-## Based on License
+### Based on License
 
-## Open Source
+### Open Source
 
 These models are fully available for public use, customization, and commercial purposes. They can be downloaded and run locally or accessed online through platforms like Hugging Face or cloud providers (if supported). Needless to say, such models are widely embraced by the open source community. Popular examples include Falcon models, Microsoft Phi series, Google Gemma, and select Mistral models.
 
-## Non-commercial Open Source
+### Non-commercial Open Source
 
 Although open source for research and general use, some LLM providers may impose restrictions on commercial use. For example, Llama prohibits commercial use in products having more than 700 million active monthly users.
 
-## Closed Source
+### Closed Source
 
 These models are fully proprietary, meaning their weights are not publicly available. Users can access them only through the provider’s API, typically via a paid plan, though some may offer a free tier. OpenAI and Anthropic are popular providers of such proprietary models that require payment to use their APIs. Google Gemini, while also closed source, provides a free tier for using its APIs.
 
-## Based on Access
+### Based on Access
 
-## API Access
+### API Access
 
 Proprietary models are usually available to developers through API endpoints of providers or their partners. For example, OpenAI models are available through their own endpoints or through the Microsoft Azure platform.
 
 Some open source models are also available through Hugging Face serverless inference endpoints for free. Although not recommended for production use, it can be a good place for experimenting. For example, certain models of Mistral, Llama, and Phi are available for free inference through Hugging Face.
 
-## Local LLM
+### Local LLM
 
 You can also download open source LLM weights to run them locally on your computer or server. However, this requires a system with sufficient RAM, CPU, and GPU resources.
 
@@ -766,53 +766,53 @@ Running extremely large models with over 100 billion parameters, such as Llama 4
 
 Local LLMs are a good option if you don’t want to send sensitive information over the internet to API endpoints of other LLM providers.
 
-## Managed Cloud
+### Managed Cloud
 
 Popular cloud providers now offer managed platforms for working with various LLMs. Notable examples include AWS Bedrock and Azure AI Studio. Hugging Face also provides an option to deploy dedicated model endpoints from its repository.
 
 Though they come at a cost, these services are useful when running LLMs locally isn’t feasible due to infrastructure limitations.
 
-## Online Chat Interface
+### Online Chat Interface
 
 Some LLM providers offer access to their proprietary models through their online chat interfaces under freemium plans. The most popular examples are OpenAI’s ChatGPT and Anthropic’s Claude.ai, both of which allow users to interact with their models online.
 
 These are good for online interaction only and cannot be used for any programmatic implementation.
 
-## Based on Modality
+### Based on Modality
 
-## Text Only
+### Text Only
 
 These are the de facto LLMs that support only textual input and provide output. The majority of language models in the market belong to this category.
 
-## Multimodal
+### Multimodal
 
 These are the new generation of models that support text, image, and audio in the input prompt. This has opened up a whole lot of possibilities for building creative, practical apps to address real-world problems. OpenAI’s GPT-5 models, Google’s Gemini, Meta’s Llama 3, and Anthropic’s Claude 3 are popular examples of multimodal models.
 
-## Based on Purpose
+### Based on Purpose
 
-## General-Purpose Models
+### General-Purpose Models
 
 Most LLMs are designed to excel in a wide range of general-purpose tasks, such as content creation, summarization, general Q&A, coding, etc. They also possess knowledge across various fields, such as science, history, geography, and philosophy. All this makes them well-suited for everyday assistance.
 
-## Coder Models
+### Coder Models
 
 Although most of the general-purpose LLMs and SLMs excel in coding tasks, some models specialize in coding only. Meta’s Code Llama, Hugging Face’s StarCoder, Google’s CodeGemma, and DeepSeek Coder are some popular examples of such models.
 
-## Domain-Specific Models
+### Domain-Specific Models
 
 Although general LLMs have knowledge of various domains, they can lack in-depth expertise in a particular field, industry, or subject area. This is because they are trained on publicly available internet data. Any data or process that is internal to an industry or organization is not within the model’s knowledge.
 
 This has given rise to a new trend in which organizations are training or fine-tuning models using domain-specific data, such as banking, telecom, and insurance. In this case, they are mostly focusing on domain-specific SLMs rather than LLMs because they are easier to train and deploy.
 
-## Overview of RAG
+### Overview of RAG
 
 RAG stands for Retrieval-Augmented Generation and has grown in popularity along with the rise of LLMs. In this section, we will understand the motivation behind the RAG technique and how it works.
 
-## Motivation for RAG
+### Motivation for RAG
 
 Like any Machine Learning model, LLMs carry certain risks, including bias, lack of explainability, and ethical and data privacy concerns. While these are important issues to address, let us discuss the practical shortcomings of LLMs from an application design perspective.
 
-## Shortcomings of LLMs
+### Shortcomings of LLMs
 
 **Lack of Latest Information:** LLMs are trained on static data, so they cannot provide real-time information on topics such as the latest news, current affairs, weather, or stock market updates. Each model has a cut-off date based on its training data, so it cannot answer questions about events that occurred afterward.
 
@@ -824,29 +824,29 @@ This is a major reason why a search engine like Google, which can provide the la
 
 The chances of hallucination increase when, due to the above reasons, the model lacks information in its training data, yet it still tries to provide an answer. So it is important not to take their answer at face value always.
 
-## How to Add New Information to LLMs
+### How to Add New Information to LLMs
 
 In the previous section, we understood that LLMs struggle when asked for information not present in the training data. This makes it challenging to work with them for many practical use cases. Let us understand the options we have for adding new information to an LLM.
 
-## 1. Retraining a Model
+### 1. Retraining a Model
 
 Retraining involves updating the model by training it from scratch on a new dataset that includes the latest information or desired information.
 
-## Advantage:
+### Advantage:
 
 • The model becomes fully up to date with the latest information.
 
-## Disadvantages:
+### Disadvantages:
 
 Retraining an LLM is extremely resource-intensive, requiring high computational power and millions of dollars in investment, and is usually done only by LLM providers.
 
 Frequent retraining is not a practical solution for keeping models up to date due to the high investment required.
 
-## 2. Fine-Tuning
+### 2. Fine-Tuning
 
 In this technique, the pretrained model is trained with domain-specific data or recent data to update only a small subset of parameters.
 
-## Advantages:
+### Advantages:
 
 Since no full training is involved, this process is less resourceintensive and takes less time.
 
@@ -854,13 +854,13 @@ It is possible for anyone to fine-tune models with their custom dataset.
 
 Fine-tuning can be done periodically every few months to keep the model up to date.
 
-## Disadvantages:
+### Disadvantages:
 
 Depending on model size and the amount of training data, this approach might still require high-end GPUs, which can be expensive for some people.
 
 Fine-tuning is impractical for incorporating real-time information in model responses.
 
-## Retrieval-Augmented Generation (RAG)
+### Retrieval-Augmented Generation (RAG)
 
 As we saw in the previous section, LLMs are trained on static data, and it is not practical to retrain or fine-tune them regularly with new data. To address this issue, the community began adopting RAG.
 
@@ -872,7 +872,7 @@ This external information can be fetched from APIs (for real-time weather, stock
 
 Figure 1-4. Retrieval-Augmented Generation (RAG)
 
-## Advantages:
+### Advantages:
 
 Enables the model to generate answers in real time, using current or custom information without modifying the model itself.
 
@@ -880,7 +880,7 @@ As no training is involved, there is no requirement for GPUs.
 
 The technique is flexible and scalable with considerably little investment.
 
-## Disadvantages:
+### Disadvantages:
 
 It requires integration with a reliable, retrievable system because the accuracy of the LLM answer depends on the accuracy of the retrieved contextual information.
 
@@ -888,11 +888,11 @@ It adds latency to LLM responses due to the extra retrieval step in between.
 
 **Note** Training and fine-tuning of LLMs are beyond the scope of this book.
 
-## Overview of AI Agents
+### Overview of AI Agents
 
 The phenomenal success of large language models has sparked a new wave of excitement around AI Agents. This may look like a new buzzword; however, the idea of AI Agents is not new and has been at the heart of Artificial Intelligence for many decades. Let us take a quick overview of agents in this section.
 
-## What Is an Agent
+### What Is an Agent
 
 An agent is a system that has the cognitive ability to perceive its environment, make autonomous decisions, and take actions accordingly. The concept of AI Agents dates back to the 1950s and 1960s, when researchers envisioned creating machines that could mimic human intelligence. Over the years, researchers have tried to realize the philosophy behind AI Agents through different areas such as Rule-Based Expert Systems (1960s–1980s), Reinforcement Learning Agents (1980s–till date), and AI Robotics (1980s–till date).
 
@@ -910,7 +910,7 @@ Since 2010, there has been significant progress in autonomous vehicles by compan
 
 Amazon Alexa and Google Home Assistant devices are also personal assistant agents that have become quite popular over the last ten years. They rely heavily on natural language understanding for interpreting users’ intent in their voice commands.
 
-## Understanding LLM Agents
+### Understanding LLM Agents
 
 There is renewed excitement around AI Agents because LLMs have unlocked the possibility of creating new types of agents that was not possible before. You can visualize an LLM Agent as depicted in Figure 1-5. Let us understand this in detail in the next section.
 
@@ -918,17 +918,17 @@ There is renewed excitement around AI Agents because LLMs have unlocked the poss
 
 Figure 1-5. Visualization of modern LLM Agents (Generated by AI)
 
-## Agent's Brain
+### Agent's Brain
 
 Modern LLMs can understand and generate natural language with remarkable accuracy. They can also perform complex reasoning and analysis and even interpret images. So creating an agent that uses an LLM as its “brain” for cognitive abilities can take the AI game to the next level.
 
-## Agent's Tools
+### Agent's Tools
 
 Only cognitive ability alone isn’t enough—an agent must also be able to perform an action. This is where the concept of **tools** comes in. Tools are essentially functions or APIs that agents can invoke to interact with the external world. A tool can be as simple as a calculator function or as advanced as an API for booking travel or placing online orders.
 
 An agent can have multiple tools at its disposal, like a toolkit. It can use the “LLM brain” to understand the context for deciding which tool to use from the toolkit and how.
 
-## Multi-agent Systems
+### Multi-agent Systems
 
 A multi-agent system (MAS) is a system where multiple agents operate in a shared environment and interact, cooperate, or compete to achieve individual or collective goals.
 
@@ -948,7 +948,7 @@ Figure 1-6. Sample multi-agent workflow
 
 This is just a basic example, but multi-agent systems can be designed in many different ways, depending on the complexity of the workflow. Additionally, other features can be incorporated into the architecture, such as Human-In-The-Loop and Memory.
 
-## Real-World Application of LLM Agents
+### Real-World Application of LLM Agents
 
 The first thing we need to understand is that LLMs will not disrupt every use case built with earlier agent types. For example, in autonomous cars, LLMs cannot replace Reinforcement Learning for real-time decision-making on roads.
 
@@ -964,7 +964,7 @@ Below are some real-world use cases of LLM Agents:
 
 **Personal Assistant:** Agents that can assist in your daily work, like fetching the latest news, booking cabs, placing online orders, etc.
 
-## Summary
+### Summary
 
 Here are the key takeaways from this chapter:
 
@@ -980,9 +980,9 @@ Techniques such as fine-tuning and RAG help address the limitations outlined abo
 
 AI Agents, powered by LLMs and tool integrations, are unlocking new possibilities in automation and intelligent workflows across industries.
 
-# Introduction to LangChain
+## Introduction to LangChain
 
-## Introduction
+### Introduction
 
 In this chapter, we will introduce LangChain, which has become one of the leading frameworks for developing robust RAG and Agentic applications.
 
@@ -994,7 +994,7 @@ By the end of this chapter, you will
 
 Go through the LangChain architecture to understand the core components and ecosystem.
 
-## Evolution and Landscape of LangChain
+### Evolution and Landscape of LangChain
 
 LangChain has undergone a significant transformation since its inception. What started as a single framework has rapidly evolved into a full-fledged startup offering a suite of frameworks and tools for building enterprise-grade LLM applications. Its rapid expansion aligns with the overall pace of growth in the LLM industry over the last few years.
 
@@ -1002,7 +1002,7 @@ Therefore, to understand the overall LangChain landscape, it would be helpful to
 
 **Tip** If you are not interested in the evolution details of LangChain, you may just skim through it to take an overview.
 
-## Early Days and Success
+### Early Days and Success
 
 LangChain was founded in October 2022 as an open source side project by Harrison Chase for creating LLM applications. The goal was to simplify the integration and orchestration of various components around LLMs through its Python SDK.
 
@@ -1020,31 +1020,31 @@ Figure 2-1. GitHub stars of the LangChain repo from December 2022 to April 2026
 
 To help him meet the expectations of its rapidly expanding user base, Harrison Chase quickly onboarded Ankush Gola as a co-founder of LangChain in December 2022.
 
-## JavaScript Version
+### JavaScript Version
 
 In February 2023, LangChain expanded its reach beyond Python by launching a JavaScript version, making it accessible to a wider developer community. Subsequently, all core functionalities and features of LangChain were made available in both languages.
 
-## Criticisms
+### Criticisms
 
 While many developers were initially excited about using LangChain to simplify LLM application development, they quickly ran into serious challenges. The framework wasn’t quite production-ready—there were too many unnecessary wrappers, many of which felt unintuitive, and the poor documentation only made things harder. Since LangChain was undergoing rapid development, mostly through community contributions, there were many teething issues, such as bugs and broken third-party integrations.
 
-## Chapter 2 Introducii
+### Chapter 2 Introducii
 
 Another major frustration was that LangChain acted as an obfuscation layer, making it difficult to trace how prompts were processed and propagated internally across various components. This turned debugging into a nightmare, often leaving developers with no choice but to dig through LangChain’s source code just to figure out what was going on under the hood.
 
-## Turning into a Startup
+### Turning into a Startup
 
 Despite the criticism, LangChain remained the go-to framework for beginners, and its popularity continued to grow exponentially. By April 2023, its GitHub repository had surpassed an astonishing 25,000 stars. That same month, LangChain secured \$10 million in seed funding, marking its transition from an open source project to a full-fledged, investor-backed startup.
 
 With fresh funding and a growing team, LangChain quickly shifted gears to address its main criticism: that it was good only for prototyping and not ready for production. Over the next few months, the team started rolling out significant updates and new offerings to address the concerns.
 
-## LangSmith
+### LangSmith
 
 In July 2023, LangChain took a major step to transition from just a framework to becoming a product company with the launch of LangSmith—an observability platform built on a freemium pricing model. This marked their first attempt to remove the “just for prototyping” label. In their announcement blog, they stated that LangSmith would “help developers close the gap between prototype and production,” signaling their commitment to making LangChain a production-ready ecosystem.
 
 With LangSmith, developers can now integrate their LLM applications for tracing, logging, and debugging through a UI. This wasn’t just a significant step toward increasing explainability within LangChain; it was also a strategic move to attract enterprise clients via the LangSmith Enterprise plan. What makes LangSmith even more compelling is that it can be used independently of LangChain as a completely standalone product.
 
-## LangChain Expression Language (LCEL)
+### LangChain Expression Language (LCEL)
 
 In August 2023, LangChain introduced LangChain Expression Language (LCEL), a new declarative syntax that allowed developers to create chains using the pipe (|) operator. This marked a significant shift from the older approach, which relied on various chain classes. The goal was to provide a flexible way to compose different components by using LCEL.
 
@@ -1052,19 +1052,19 @@ However, LCEL’s syntax of the pipe (|) operator and its Runnable protocol appe
 
 After the release of v1.0 (October 2025), LCEL and the Runnable protocol have become the internal engine of LangChain. Users no longer need to know these concepts to work with LangChain.
 
-## LangServe
+### LangServe
 
 In their continued attempt to be seen as production-ready, LangChain introduced LangServe in October 2023. It was designed to make deploying chains, agents, and runnables as “production-ready APIs” as per their blog. Apart from creating API endpoints, LangServe also included a web playground that allowed users to experiment with different configurations, widgets, and a chat-focused mode.
 
 The community welcomed this addition to the LangChain ecosystem. However, LangChain discontinued LangServe within a year and recommended that users adopt the LangGraph Platform instead (more on that later).
 
-## LangChain Templates
+### LangChain Templates
 
 October 2023 also saw the launch of LangChain Templates, a platform that allowed developers to publish and share their LangChain apps as ready-to-use templates. The idea was to let users quickly spin up an application using LangServe and the LangChain CLI, leveraging templates built by others.
 
 While the concept seemed promising, it was quietly discontinued later.
 
-## LangGraph Framework
+### LangGraph Framework
 
 In January 2024, LangChain introduced LangGraph, a new framework for building agents as graphs. One of its key advantages was the ability to create cyclic loops,
 
@@ -1072,7 +1072,7 @@ something that wasn’t possible with the LangChain LCEL. LangGraph offered str
 
 Overall, LangGraph received a largely positive response from users, many of whom liked it due to the fine-grained control it offered for developing agents. In October 2025, v1.0 of LangGraph was released, marking a significant milestone in its success.
 
-## Architectural Revamp
+### Architectural Revamp
 
 In December 2023, LangChain announced a roadmap for a complete architectural overhaul. The goal was to improve development and maintainability by splitting the monolithic LangChain package into multiple modular packages.
 
@@ -1082,7 +1082,7 @@ Then, in October 2025, the major release of LangChain v1.0 was made, in which LC
 
 Although these releases introduced many breaking changes, honestly, the overall revamp was necessary to ensure LangChain’s long-term stability and scalability. But to ensure backward compatibility, most of the legacy features of LangChain have been moved to a separate package, langchain-classic in v 1.0.
 
-## LangGraph Cloud
+### LangGraph Cloud
 
 With the stable v0.1 release of LangGraph in June 2024, LangChain introduced LangGraph Cloud, integrating it within the LangSmith platform. LangGraph Cloud consists of two key components:
 
@@ -1090,31 +1090,31 @@ With the stable v0.1 release of LangGraph in June 2024, LangChain introduced Lan
 
 **LangGraph Studio**: A dedicated IDE for visualizing Agentic workflows, debugging interactively, and refining LangGraph-based applications with an intuitive UI.
 
-## LangGraph Templates
+### LangGraph Templates
 
 Similar to LangChain Templates, in September 2024, the team announced LangGraph Templates, which allowed users to quickly get started with prebuilt agent templates within LangGraph Studio. However, it has also been discontinued silently now.
 
-## LangGraph Platform
+### LangGraph Platform
 
 In October 2024, LangChain announced the rebranding of LangGraph Cloud to the LangGraph Platform, which now includes LangGraph Server, LangGraph Studio, a CLI, and an SDK. The platform follows a freemium model and offers multiple deployment options: Self-Hosting, SaaS, or Bring Your Own Cloud (BYOC) for enterprise users.
 
 However, in October 2025, the LangGraph Platform was merged into LangSmith.
 
-## Deep Agents Framework
+### Deep Agents Framework
 
 In July 2025, the LangChain team announced a new framework, Deep Agents, for creating agents for doing complex long-running tasks that require multiple steps. It has been built on top of the LangChain framework and is undergoing rapid development.
 
 The Deep Agents framework has received a positive response from the community. As of May 2026, v0.6 of Deep Agents has been released.
 
-## Sunset of the LangChain Community Package
+### Sunset of the LangChain Community Package
 
 The langchain-community package was a strong pillar of LangChain in its early days, which hosted hundreds of integrations and utilities contributed by the community. In May 2026, the langchain-community package was officially deprecated, and in June 2026 its GitHub repository was archived. It was explained that most of the major integrations now exist in their own standalone partner packages. Also, with the rise of coding agents and MCP, it is now easier for developers to implement functionalities locally in their system than using langchain-community offerings. This, coupled with maintenance
 
-## Chapter 2 Introducii
+### Chapter 2 Introducii
 
 overhead, led to the decision to close this legendary package built by the community. However, for backward compatibility, all modules of langchain-community now exist in the langchain-classic package.
 
-## Overall Timeline
+### Overall Timeline
 
 **October 2022**: Harrison Chase creates a side project, **LangChain,** as a Python-based orchestration and integration framework for LLM applications.
 
@@ -1146,7 +1146,7 @@ overhead, led to the decision to close this legendary package built by the commu
 
 **May–June 2026**: **v0.6 of Deep Agents** is released. Also, the popular langchain-community package is deprecated, with all of its modules migrated to the langchain-classic package.
 
-## Summarizing the Current Landscape
+### Summarizing the Current Landscape
 
 As you can see in Figure 2-2, in just two years, LangChain has transformed from a single framework into a full-fledged ecosystem. As a company, it now offers four main products at the time of writing this book:
 
@@ -1162,11 +1162,11 @@ As you can see in Figure 2-2, in just two years, LangChain has transformed from
 
 Figure 2-2. Current landscape of the LangChain company
 
-## Guide for Selecting a LangChain Solution
+### Guide for Selecting a LangChain Solution
 
 As a beginner, you might wonder where to start in the LangChain ecosystem and whether you should explore all its solutions. Here’s a straightforward guide to help you select the right one for your needs.
 
-## LangChain (Framework)
+### LangChain (Framework)
 
 Start here if
 
@@ -1178,7 +1178,7 @@ You need to integrate various data sources (documents, APIs, databases) into you
 
 You’re building an enterprise-grade LLM application and need a robust development framework.
 
-## LangGraph (Framework)
+### LangGraph (Framework)
 
 Choose this if
 
@@ -1188,7 +1188,7 @@ You need more flexibility and fine-grained control than what LangChain alone pro
 
 You’re working on a multi-agent system.
 
-## Deep Agents (Framework)
+### Deep Agents (Framework)
 
 Go for this if
 
@@ -1196,7 +1196,7 @@ You are already comfortable with LangChain and LangGraph frameworks.
 
 You need to design agents capable of complex multi-step task planning.
 
-## LangSmith
+### LangSmith
 
 Select this if
 
@@ -1208,7 +1208,7 @@ You’re evaluating or implementing an enterprise-grade LLMOps platform for prod
 
 **Tip** For most beginners, the LangChain framework is the best starting point. Other solutions will become relevant as your project's complexity grows.
 
-## Is LangChain Production-Ready?
+### Is LangChain Production-Ready?
 
 If you search this question online, you’ll find plenty of forums and blogs arguing that LangChain isn’t suitable for production. But don’t be discouraged—most of these opinions date back to 2023, when LangChain indeed had reliability issues. In fact, until early 2024, as an architect myself, I even advised teams against using LangChain in production. Instead, I encouraged them to implement LLM workflows in Python from scratch to keep life simple.
 
@@ -1238,15 +1238,15 @@ Overall, the current state of LangChain instils far more confidence than it did 
 
 Figure 2-3. The popularity of LangChain and LangGraph from Google Trends (2023–2025)
 
-## Overview of the LangChain Framework
+### Overview of the LangChain Framework
 
 Now that we’ve understood how LangChain, the company, has evolved over time, let us turn our focus to LangChain, the framework. In this section, we will cover the overview of the LangChain framework.
 
-## What Is LangChain
+### What Is LangChain
 
 LangChain is an open source framework available in Python and JavaScript that offers high-level abstractions and standardized integrations with various third-party providers for LLMs, vector databases, embeddings, retrievers, etc., along with several utilities and abstractions to streamline the development of production-grade LLM, RAG, or Agentic applications with ease and flexibility.
 
-## Key Components and Utilities
+### Key Components and Utilities
 
 Figure 2-4 shows the key components and utilities offered by LangChain. Let us understand them at a high level:
 
@@ -1274,25 +1274,25 @@ Figure 2-4 shows the key components and utilities offered by LangChain. Let us u
 
 Figure 2-4. Key components and utilities of LangChain
 
-## LangChain Package Ecosystem
+### LangChain Package Ecosystem
 
 LangChain organizes its entire ecosystem in multiple packages for ease of understanding and maintenance. The individual components are explained in detail below.
 
-## LangChain
+### LangChain
 
 It is the primary package that serves as the main entry point and automatically installs its dependent packages. It contains classes for models, messages, agents, middlewares, and tools.
 
-## LangChain Core
+### LangChain Core
 
 The langchain-core package contains the core abstractions for components, including vector stores, embeddings, and retrievers. This package is installed automatically when you install the main langchain package.
 
-## LangChain Partner Packages
+### LangChain Partner Packages
 
 These are a group of packages of popular integrations jointly managed by the LangChain team and third-party providers. These packages follow the naming convention langchain-{partner\_name} and must be installed individually as needed. Table 2-1 below lists LangChain partner packages and their integrations.
 
 **Caution** This list is not exhaustive, as new partners and offerings may be added or removed over time. It is recommended to check LangChain’s official documentation for the latest support for your preferred partner package.
 
-## List of LangChain Partner Packages
+### List of LangChain Partner Packages
 
 Table 2-1. List of Partner Packages and Their Offerings
 
@@ -1333,23 +1333,23 @@ Table 2-1. List of Partner Packages and Their Offerings
 | langchain-weaviate | Vector Store |
 | langchain-xai | Chat Models |
 
-## LangChain Text Splitters
+### LangChain Text Splitters
 
 The langchain-text-splitters package provides utilities for splitting documents into smaller chunks using different strategies.
 
-## LangChain Classic
+### LangChain Classic
 
 The langchain-classic package contains functionalities that were deprecated between v0.2 and v1.0, as well as features marked as legacy. It also contains all the modules of the langchain-community package that was officially deprecated in May 2026.
 
-## LangChain MCP Adapters
+### LangChain MCP Adapters
 
 The langchain-mcp-adapters package allows you to connect with MCP servers to access tools through LangChain.
 
-## Getting Started
+### Getting Started
 
 In this section, let’s go over a few technical prerequisites to ensure you have everything set up before working with code examples from this book.
 
-## Setting Up the Python Virtual Environment
+### Setting Up the Python Virtual Environment
 
 Though not mandatory, creating a project-specific virtual environment is strongly recommended to isolate dependencies from the global Python environment. This helps prevent version conflicts between different projects.
 
@@ -1379,7 +1379,7 @@ source langchain-env/bin/activate
 
 deactivate
 
-## Installing LangChain Packages
+### Installing LangChain Packages
 
 **Step 1:** To get started, we have to install the LangChain package:
 
@@ -1393,13 +1393,13 @@ pip install langchain-core==&lt;version_number&gt;
 
 pip install langchain-openai
 
-## Note Besides O A required in the book.
+### Note Besides O A required in the book.
 
 **Step 3:** Finally, to use text splitter utilities, the langchain-text-splitters package should be installed as follows:
 
 pip install langchain-text-splitters
 
-## Managing API Keys
+### Managing API Keys
 
 Throughout the book, we will work with multiple integration packages that typically require generating API keys on the partner’s platform before using them with LangChain. As a best practice and for enhanced security, API keys should never be hardcoded directly in the code.
 
@@ -1432,7 +1432,7 @@ os.environ["GEMINI_API_KEY"] = os.getenv('GEMINI_API_KEY')
 
 **Important** It is not possible to show in this book how to get AP providers. So every code example in the book assumes you have already set up AP keys for the relevant provider in the .env file.
 
-## Summary
+### Summary
 
 The key takeaways from this chapter are as follows:
 
@@ -1448,11 +1448,11 @@ We walked through the essential steps to set up LangChain, including creating a 
 
 **PART II**
 
-# Integrations and Utilities for LLMs in LangChain
+## Integrations and Utilities for LLMs in LangChain
 
-# Chat Models
+## Chat Models
 
-## Introduction
+### Introduction
 
 In this chapter, we’ll explore how to interact with large language models (LLMs) from various providers using LangChain’s Chat Model component.
 
@@ -1464,11 +1464,11 @@ Understand different message formats used in Chat Models.
 
 Know how to use different Chat Model methods to work with language models.
 
-## Overview of LangChain Chat Models
+### Overview of LangChain Chat Models
 
 In this section, we will understand the fundamental concepts of LangChain Chat Models, which will serve as the foundation for working with LLMs throughout this book.
 
-## What Is a Chat Model
+### What Is a Chat Model
 
 Chat Models are modern large language models that take input prompts encapsulated in a “message” format and provide a “message” in response.
 
@@ -1486,13 +1486,13 @@ Chat-based models can also offer advanced features as follows, depending on thei
 
 Figure 3-1. Completion model vs. Chat Model
 
-## Important In this book, we will use the terms Chat Model and LLM interchangeably.
+### Important In this book, we will use the terms Chat Model and LLM interchangeably.
 
-## Important Terminologies of Chat Models
+### Important Terminologies of Chat Models
 
 In this section, let us understand some important terminologies related to Chat Models.
 
-## Message
+### Message
 
 The interaction between the user and the chat model occurs through messages. A typical “message” consists of a dictionary containing the following parts:
 
@@ -1502,11 +1502,11 @@ The interaction between the user and the chat model occurs through messages. A t
 
 While calling the Chat Models, one or more messages are passed inside a list as input.
 
-## Types of Message Roles
+### Types of Message Roles
 
 Let us explore the three roles and message formats in more detail.
 
-## User Role
+### User Role
 
 This role represents the person interacting with the model. A typical message sent to the Chat Model contains the user’s message, as shown below:
 
@@ -1518,7 +1518,7 @@ messages=[
 }]
 ```
 
-## System Role
+### System Role
 
 Optionally, a system message can be included along with the user message to guide the model’s responses by specifying behavior, tone, or constraints. For example, you can instruct the model to act as a coding assistant or teacher or to answer in a specific style inside the system role, as shown below:
 
@@ -1541,7 +1541,7 @@ Chapt Chatl R 3 CHAT MODELS
 }]
 ```
 
-## Assistant Role
+### Assistant Role
 
 Another possible variant is using an assistant message within the input messages. This represents the model’s previous response and is useful for providing conversation history, making the model context-aware. This is the fundamental technique for maintaining memory in LLM applications:
 
@@ -1597,7 +1597,7 @@ messages=[
 }]
 ```
 
-## What Is the LangChain Chat Model Class
+### What Is the LangChain Chat Model Class
 
 LangChain provides a class called Chat Model, which LLM providers can use to create integrations with their models. These provider-specific Chat Models are available inside their corresponding partner packages.
 
@@ -1613,7 +1613,7 @@ Table 3-1. Examples of LangChain Package Convention for Legacy LLMs and Chat Mod
 | langchain-cohere | Cohere | ChatCohere |
 | langchain_aws | BedrockLLM | ChatBedrock |
 
-## LangChain Chat Model Methods
+### LangChain Chat Model Methods
 
 Technically speaking, these Chat Models implement the BaseChatModel interface in LangChain, which provides the key methods for interacting with the model, as shown in Table 3-2.
 
@@ -1634,7 +1634,7 @@ Table 3-2. LangChain Chat Model Methods
 
 **Note** Concepts related to ToolMessage and bind\_tools will be explained in detail in Chapter 11, while with\_structured\_output will be covered in Chapter 4.
 
-## LangChain Message Types
+### LangChain Message Types
 
 The role and message format we discussed in the previous section may vary slightly depending on the provider. To abstract these differences and ensure a consistent interface, LangChain provides standardized message wrapper types, as shown in Table 3-3. These message types can be accessed through the langchain. messages module.
 
@@ -1649,7 +1649,7 @@ Table 3-3. LangChain Message Types
 
 The use of LangChain messages will be explained later in this chapter and will be used often throughout this book.
 
-## Inferencing Chat Models
+### Inferencing Chat Models
 
 Now that we’ve covered the fundamentals of Chat Models and messages, let’s explore how to send requests and receive responses from Chat Models using LangChain.
 
@@ -1663,9 +1663,9 @@ Broadly, there are three primary ways of interacting with Chat Models:
 
 Additionally, the above interactions can be further categorized into two execution modes:
 
-## Synchronous
+### Synchronous
 
-## Asynchronous
+### Asynchronous
 
 Figure 3-2 shows how the inference of LangChain Chat Models can be categorized, along with the respective methods used.
 
@@ -1675,7 +1675,7 @@ Figure 3-2. Different LangChain methods for inferencing Chat Models
 
 Let us now understand each inference method of LangChain Chat Models in detail, with practical examples.
 
-## Non-streaming Method
+### Non-streaming Method
 
 In this approach, as shown in Figure 3-3, the model processes the request and returns the full response once processing is complete. This is a simple and direct technique, but it may introduce latency, especially with long responses. However, it is useful for smaller outputs or backend tasks such as computations and batch processing.
 
@@ -1691,13 +1691,13 @@ The following methods of LangChain Chat Models support this type of interaction:
 
 Let us see examples of these methods along with detailed explanations.
 
-## Invoke Method
+### Invoke Method
 
 The invoke() method sends the request to the underlying model and returns the response synchronously. The code snippet below demonstrates how to invoke the Chat Model.
 
 **Important** D langchain-openai for this example and set its AP 2. You can also use the Chat Model of other providers by installing the corresponding package.
 
-## Example of invoke()
+### Example of invoke()
 
 The snippet below allows you to invoke the OpenAI model and get the response. This is our first LangChain example of working with an LLM, and you’ll use similar code many times throughout the book. We have explained this code in detail after the snippet:
 
@@ -1725,7 +1725,7 @@ HumanMessage("Tell me a random science fact on Universe in one line."),
 llm.invoke(messages)
 ```
 
-## Output:
+### Output:
 
 ```python
 AIMessage(content='The universe is estimated to be about 13.8 billion years
@@ -1766,7 +1766,7 @@ HumanMessage represents the message corresponding to the “user” role
 
 The invoke() method sends the messages to the chat model and captures the response back.
 
-## Accessing Content, Metadata, and Token Usage
+### Accessing Content, Metadata, and Token Usage
 
 In the previous example, we can see the output consists of AIMessage, which contains plenty of information inside it. The print statements below help to unpack all this information into a more readable format:
 
@@ -1787,9 +1787,9 @@ print("\nusage_metadata:")
 print(json.dumps(response.usage_metadata, indent=4))
 ```
 
-## Output:
+### Output:
 
-## content:
+### content:
 
 The universe is approximately 13.8 billion years old and is still expanding, with galaxies moving away from each other at an accelerating rate.
 
@@ -1849,7 +1849,7 @@ It can be seen in the above output that AIMessage consists of the following part
 
 **Important** To track token usage it’s highly recommended to refer to usage\_ metadata rather than response\_metadata. This approach ensures better interoperability across different LLM providers.
 
-## Invoking a Chat Model Without a Message
+### Invoking a Chat Model Without a Message
 
 In the previous section, we used LangChain SystemMessage and HumanMessage to create a message object for invoking the chat model. However, if you only want to use HumanMessage, there is a simpler shortcut—just pass the input prompt string directly into the invoke method, as shown in the example below:
 
@@ -1877,7 +1877,7 @@ llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
 
 llm.invoke("Tell me a random science fact on Universe in one line.")
 
-## Output:
+### Output:
 
 ```python
 AIMessage(content='The universe is estimated to be about 13.8 billion years
@@ -1901,7 +1901,7 @@ In this case, LangChain automatically converts the input string into HumanMessag
 
 **Note** In this book, we’ll occasionally use the chat model without H in examples to keep things concise.
 
-## Async Invoke Method
+### Async Invoke Method
 
 The Chat Model can also be invoked asynchronously, allowing other tasks in the code to run while awaiting the model’s response. This async request can be sent to the model by using the ainvoke() method as shown in the code below.
 
@@ -1952,7 +1952,7 @@ token_details": {"audio": 0, "cache_read": 0}, "output_token_details":
 {"audio": 0, "reasoning": 512}}
 ```
 
-## Streaming Response
+### Streaming Response
 
 In this approach, the model streams the response token by token in real time as soon as it is generated. This technique, illustrated in Figure 3-4, is useful for frontend applications such as chatbots. Even if the complete response is long, users can start seeing the output token by token, thereby reducing perceived latency and improving the user experience. A relatable example of a streaming response is that of ChatGPT.
 
@@ -1970,7 +1970,7 @@ The following methods of LangChain Chat Models enable streaming response:
 
 Let us see how the above methods work, along with detailed examples.
 
-## Stream Method
+### Stream Method
 
 In LangChain, streaming responses from the Chat Model can be implemented using the stream() method. In the example below, we pass the input prompt to stream(), which returns token chunks in real time and prints them as they arrive.
 
@@ -1988,14 +1988,14 @@ $$
 { \sf o s \: . e n v i r o n [ \: \verb ^ { m } O P E N A I \_ A P I \_ K E Y \: ] \: = \: \sf o s \: . g e t e n v ( \: \verb ^ { i } O P E N A I \_ A P I \_ K E Y \: ) \: }
 $$
 
-## Chapt Chatl
+### Chapt Chatl
 
 ```txt
 ## Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
 ```
 
-## Output:
+### Output:
 
 ```txt
 In a chase through the house, with laughter and glee,
@@ -2004,7 +2004,7 @@ With every close call, their antics unfold,
 A timeless duet, a friendship of old.
 ```
 
-## Deep Dive into the Streaming Process (Optional)
+### Deep Dive into the Streaming Process (Optional)
 
 If you are interested in seeing the distinct token chunks as they are received during streaming, you can modify the print statement by setting end=”|”, which will add a pipe (|) after each chunk and make them easier to distinguish:
 
@@ -2014,7 +2014,7 @@ for chunk in llm.stream("Write a poem on Tom and Jerry in four lines"):
 |", flush=True)
 ```
 
-## Output:
+### Output:
 
 |In| a| whirlwind| chase|,| where| mis|chief| takes| flight|,| |Tom| plots| with| cunning|,| while| Jerry|'s| a| sprite|.| |With| each| clever| trap|,| and| each| daring| run|,| |Their| timeless| ballet| brings| laughter| and| fun|.||
 
@@ -2043,7 +2043,7 @@ content='' additional_kwargs={} response_metadata={'finish_reason':
 fp_72ed7ab54c'} id='run-f494ca38-0e98-4468-adbb-e6c1e6e7c8eb
 ```
 
-## Accessing Metadata and Token Usage
+### Accessing Metadata and Token Usage
 
 Interestingly, the individual AIMessageChunk objects can be combined using the + operator to aggregate the output. Let’s update the earlier code block to use this property by introducing an output variable that aggregates the chunks as they are streamed. Putting everything together, the code below streams the output and then prints metadata and token usage after streaming ends:
 
@@ -2094,7 +2094,7 @@ token_details": {"audio": 0, "cache_read": 0}, "output_token_details":
 {"audio": 0, "reasoning": 192}}
 ```
 
-## Async Stream Method
+### Async Stream Method
 
 Async streaming of the response from the Chat Model is supported by the astream() method.
 
@@ -2133,7 +2133,7 @@ print("\nusage_metadata:")
 print(json.dumps(output.usage_metadata))
 ```
 
-## Output:
+### Output:
 
 ```txt
 In a world of chase, where laughter flies,
@@ -2151,7 +2151,7 @@ token_details": {"audio": 0, "cache_read": 0}, "output_token_details":
 {"audio": 0, "reasoning": 192}}
 ```
 
-## Async Stream Event Method
+### Async Stream Event Method
 
 LangChain provides the astream\_events() method, which includes event information with each chunk during streaming. These streaming events are particularly useful for applications that need to track the intermediate progress of LLM execution in real time:
 
@@ -2166,13 +2166,13 @@ os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
 ```
 
-## ## Streaming Output With Events
+### ## Streaming Output With Events
 
 async for event in llm.astream\_events("Tell me opposite of strong in one word", stream\_usage=True):
 
 print(event)
 
-## Output:
+### Output:
 
 ```python
 {'event': 'on_chat_model_start', 'data': {'input': 'Tell me opposite
@@ -2209,7 +2209,7 @@ bb11-7cf2b306b03a', tool_calls=[], invalid_tool_calls=[], tool_call
 chunks=[])}, 'parent_ids': []}
 ```
 
-## Chapt Chatl
+### Chapt Chatl
 
 ```python
 {'event': 'on_chat_model_stream', 'run_id': '019ee8fd-5980-7993-
@@ -2274,7 +2274,7 @@ The output might seem a bit overwhelming at first, but don’t worry—let’s b
 
 **Last Chunk**: The final chunk is associated with the event on\_chat\_ model\_end. It includes the complete consolidated output, which combines the content, response, and usage metadata.
 
-## Batch Processing
+### Batch Processing
 
 As shown in Figure 3-5, in batch processing, multiple requests are sent to the Chat Model simultaneously in a batch. The model processes all the requests at once and returns the response in a batch. This approach is ideal for processing multiple backend requests at scale while optimizing API calls and reducing overhead. For example, summarization of a bulk of documents can be done with batch requests.
 
@@ -2290,7 +2290,7 @@ The below methods of LangChain Chat Models support batch processing:
 
 Let us now understand these methods along with examples.
 
-## Batch Method
+### Batch Method
 
 LangChain allows you to send multiple requests to the Chat Model in a single call by using the batch() method. To send batch requests, we first have to create a list of input messages and then pass it to the batch() method, as shown in the example below:
 
@@ -2348,7 +2348,7 @@ Content 3: In Greek mythology, the Titan Prometheus stole fire from the
 gods and gave it to humanity, for which he was eternally punished by Zeus.
 ```
 
-## Chapt Chatl
+### Chapt Chatl
 
 ```python
 AIMessage(content='In Greek mythology, the Titan Prometheus stole fire from
@@ -2373,9 +2373,9 @@ for idx, response in enumerate(responses):
 print(f"Content {idx + 1}: {response.content}")
 ```
 
-## Output:
+### Output:
 
-## Async Batch Method
+### Async Batch Method
 
 The async implementation of batch processing can be done by using the abatch() method of the LangChain Chat Model. It is similar to the batch() method; the code below shows its usage:
 
@@ -2412,7 +2412,7 @@ Content 3: In ancient Greece, the Titan Prometheus stole fire from the gods and
 gave it to humanity, sparking both progress and eternal punishment from Zeus.
 ```
 
-## Chat Model Settings
+### Chat Model Settings
 
 In the previous section, while covering various LangChain methods for inferencing the Chat Model, we instantiated the OpenAI Chat Model with the model name and API key. However, the Chat Models can also have other standard parameters that allow you to set the model behavior, listed in Table 3-4.
 
@@ -2438,7 +2438,7 @@ Let us explore these parameters in more detail using examples.
 
 **Note** We are using gpt-4o-mini in the following examples because gpt-5-mini does not support most of these parameters and the langchain\_openai package drops them silently during execution.
 
-## Temperature, Timeout, and Max Retries
+### Temperature, Timeout, and Max Retries
 
 The example below shows the typical settings of the Chat Model with temperature, timeout, and max\_retries, as discussed earlier. (You can try to set the temperature value to 0; you’ll notice that the output remains consistent, generating the same response every time.)
 
@@ -2466,7 +2466,7 @@ Tom decided to take a long walk in the park to clear his mind. Jerry, on the oth
 Chapt Chatl
 ```
 
-## Stop Sequence
+### Stop Sequence
 
 Let us modify the above code to add a stop sequence with the string “Jerry,” and you can see the second sentence starting with “Jerry” has not been generated despite the prompt:
 
@@ -2491,7 +2491,7 @@ print(response.content)
 
 Tom decided to take a long walk in the park to clear his mind.
 
-## Max Tokens
+### Max Tokens
 
 Now, let’s add the max\_tokens parameter with a value of 5. This time, the output is restricted to just five tokens (or words):
 
@@ -2519,19 +2519,19 @@ print(response.content)
 Tom decided to take a
 ```
 
-## Rate Limiter
+### Rate Limiter
 
 Often, model endpoints have rate limits to prevent too many requests from a single system within a short period. These limits are typically enforced to prevent endpoint resources from being overused or misused. When a client exceeds the rate limit, they receive an error response, which restricts them to stay within the rate limit.
 
 To achieve this, LangChain provides an InMemoryRateLimiter to ensure the LLM application remains within the rate limits set by LLM providers. It is based on the Token Bucket Algorithm, which is commonly used for controlling data transmission rates in network traffic shaping and rate-limiting scenarios. The following is the key concept of the Token Bucket Algorithm in the context of the model call.
 
-## Terminology:
+### Terminology:
 
 **Token**: Each token represents the ability to send one request to an LLM. Please note that this token is conceptually different from the LLM tokens.
 
 **Bucket**: This is a logical collection for accumulating tokens. The bucket is filled at a steady rate by a token, for example, one token per five seconds or one token per ten seconds.
 
-## Algorithm:
+### Algorithm:
 
 i) The bucket is filled with tokens at a steady rate. When a request arrives, it consumes a token for invoking the LLM.
 
@@ -2591,7 +2591,7 @@ which means one request per five seconds.
 
 So the request is made every five seconds, as evidenced by the time interval between requests. For practical purposes, these parameters can be adjusted to match the rate limit defined at the provider’s model endpoint.
 
-## Other Chat Models (Free Alternatives)
+### Other Chat Models (Free Alternatives)
 
 So far, we’ve been using OpenAI’s model in our code examples. However, OpenAI no longer provides free credits upon sign-up, meaning you’ll need to purchase credits to use their models.
 
@@ -2601,11 +2601,11 @@ So let’s take a look at a few free alternatives for Chat Model providers and p
 
 **Caution** Please be wary of the fact that providers mentioned here might withdraw or modify their free plan or change the availability of free models at any time.
 
-## Google Gemini
+### Google Gemini
 
 Google offers a “free tier” for evaluating Gemini models via the API, with a lower rate limit. In my opinion, this is the best free alternative to OpenAI’s paid models for getting hands-on experience with LangChain Chat Models.
 
-## Prerequisite
+### Prerequisite
 
 **Step 1:** Sign up with Google AI Studio and create an API key.
 
@@ -2617,7 +2617,7 @@ GEMINI\_API\_KEY='<>'
 
 pip install langchain\_google\_genai
 
-## Code Example
+### Code Example
 
 The snippet is similar to what we saw earlier in the chapter with the OpenAI model. The only difference is that we have used the ChatGoogleGenerativeAI module from langchain\_google\_genai to initialize the Gemini model:
 
@@ -2649,11 +2649,11 @@ a853-8427aa7031bb-0', usage_metadata={'input_tokens': 7, 'output_tokens':
 44, 'total_tokens': 51, 'input_token_details': {'cache_read': 0}})
 ```
 
-## Mistral Models
+### Mistral Models
 
 Mistral also offers a free “Experiment” plan for developers to explore its models through its API. Mistral provides a range of large and small language models, which can be a good opportunity for you to try diverse models for free through LangChain.
 
-## Prerequisite
+### Prerequisite
 
 **Step 1:** Sign up with Mistral and create an API key.
 
@@ -2667,7 +2667,7 @@ MISTRAL_API_KEY='<>'
 
 pip install langchain\_mistralai
 
-## Code Example
+### Code Example
 
 This code uses the ChatMistralAI module from langchain\_mistralai to work with the Mistral model:
 
@@ -2698,7 +2698,7 @@ Chapt Chatl
 llm.invoke("Explain Black Holes in two lines.")
 ```
 
-## Output:
+### Output:
 
 ```python
 AIMessage(content='Black holes are regions in space where the gravitational
@@ -2712,11 +2712,11 @@ usage_metadata={'input_tokens': 12, 'output_tokens': 53, 'total
 tokens': 65})
 ```
 
-## GroqCloud
+### GroqCloud
 
 GroqCloud is a managed platform that provides endpoints for inferencing several leading open-weight models from providers like Llama, Qwen, DeepSeek, etc. Although they have a “free plan,” the only drawback is that it comes with strict rate limits for using models hosted on their platforms.
 
-## Prerequisite
+### Prerequisite
 
 **Step 1:** Sign up with GroqCloud and create an API key.
 
@@ -2730,7 +2730,7 @@ GROQ_API_KEY='<>'
 
 pip install langchain\_groq
 
-## Code Example
+### Code Example
 
 This code uses the ChatGroq module from langchain\_groq to work with the Llama model hosted on their platform:
 
@@ -2748,7 +2748,7 @@ API_KEY"])
 llm.invoke("Explain Black Holes in two lines.")
 ```
 
-## Output:
+### Output:
 
 ```python
 AIMessage(content='Black holes are regions in space where gravity is so
@@ -2764,7 +2764,7 @@ eeff6907-f91d-40b2-9ba7-c0e9464a0481-0', usage_metadata={'input_tokens':
 44, 'output_tokens': 51, 'total_tokens': 95})
 ```
 
-## Hugging Face Hub
+### Hugging Face Hub
 
 Hugging Face Hub is an online repository for sharing open source Machine Learning models and datasets. It serves as the go-to platform for both providers and the community to publish open source language models. Hugging Face also offers free serverless inference for some models; however, this is limited to models under 10 GB in size. As a result, only small language models (SLMs) can be invoked for free, and that, too, only if they are supported.
 
@@ -2782,7 +2782,7 @@ deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
 
 You can also search Hugging Face for other models available for free inference.
 
-## Prerequisite
+### Prerequisite
 
 **Step 1:** Sign up with Hugging Face and create an API key.
 
@@ -2796,7 +2796,7 @@ HUGGINGFACEHUB_API_TOKEN ='<>'
 
 pip install langchain\_huggingface
 
-## Code Example
+### Code Example
 
 This code uses the ChatHuggingFace and HuggingFaceEndpoint modules from the langchain\_huggingface package. HuggingFaceEndpoint is used to initialize the model endpoint for the Qwen model hosted on the Hugging Face server. And then, this endpoint is used to initialize and invoke the model:
 
@@ -2827,11 +2827,11 @@ max new tokens=512
 
 llm.invoke("Explain Black Holes in two lines.")
 
-## Output:
+### Output:
 
 AIMessage(content='Black holes are regions in space where gravity is so strong that not even light can escape, formed from the remnants of large stars that collapse under their own gravity.\n\nThey are invisible to the naked eye as they emit no light, but their presence is inferred by the gravitational effects on nearby matter and the bending of light around them.', additional\_kwargs={}, response\_metadata={'token\_usage': ChatComple tionOutputUsage(completion\_tokens=74, prompt\_tokens=12, total\_tokens=86), 'model': '', 'finish\_reason': 'stop'}, id='run-27dadf2a-a018-4a07-8a0e-5 f3120a79330-0')
 
-## Init Chat Model Interface
+### Init Chat Model Interface
 
 You would have noticed in the previous few examples that, to work with the chat models of different providers, you have to import their partner packages and initialize their respective chat model classes.
 
@@ -2839,7 +2839,7 @@ To simplify working with models of different providers, LangChain offers a unifi
 
 **Important** You still have to install the respective integration package of the provider in your environment to work with init\_chat\_model. A the corresponding AP
 
-## How Init Chat Model Works
+### How Init Chat Model Works
 
 Internally, LangChain maintains a mapping between the model prefix and the provider name, as shown in Table 3-5. Based on the model name used to initialize init\_chat\_ model(), LangChain infers the provider from the model name prefix and uses the corresponding integration package.
 
@@ -2885,7 +2885,7 @@ Table 3-6. Provider Name Mapping with the Integration Package
 
 **Caution** The mapping presented in Table 3-6 is not exhaustive and might change; hence, it is recommended to check the documentation for up-to-date mapping.
 
-## Example 1: Use Only the Model Name
+### Example 1: Use Only the Model Name
 
 In this example, we import init\_chat\_model from the langchain.chat\_models package and then initialize it directly with the “gpt-5-mini” model. Also, notice that we have loaded the OpenAI API keys as usual.
 
@@ -2921,7 +2921,7 @@ print(response.content)
 
 Many trees communicate and share nutrients through underground mycorrhizal fungal networks—often called the "wood wide web"—allowing them to signal stress and support seedlings.
 
-## Example 2: Use the Provider and Model Names
+### Example 2: Use the Provider and Model Names
 
 Let us now try using the Gemini model “gemini-2.5-flash” with init\_chat\_model(), as shown in the snippet below. Interestingly, it throws an error in the output saying langchain-google-vertexai is not installed in the environment. This is because, as Table 3-5 shows, the prefix “gemini” maps to the langchain-google-vertexai package, but we have been using the langchain-google-genai package to work with Gemini models:
 
@@ -2941,7 +2941,7 @@ one line.")
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 ImportError: Could not import langchain-google-vertexai python package. Please install it with \`pip install langchain-google-vertexai\`
 
@@ -2969,11 +2969,11 @@ Chapt Chatl
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 Trees can "communicate" and share resources with each other through vast underground networks of fungi called mycorrhizae.
 
-## Example 3: Use Model Settings
+### Example 3: Use Model Settings
 
 Optionally, we can pass the model settings (e.g., temperature, timeout, max\_tokens, etc.) from Table 3-4 to init\_chat\_model() as shown below:
 
@@ -2994,11 +2994,11 @@ one line.")
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 Trees can communicate and share nutrients through underground fungal networks called the "Wood Wide Web."
 
-## Multimodality in Chat Models
+### Multimodality in Chat Models
 
 Traditional language models like GPT-3 and GPT-4 could only process textual input and generate textual output. Now, a new class of multimodal language models has emerged that can process different formats like images, audio, and video.
 
@@ -3006,11 +3006,11 @@ Currently, most modern models from major providers like OpenAI, Google Gemini, C
 
 In LangChain, multimodal inputs can be passed within the “content” block of the HumanMessage wrapper by specifying the input type.
 
-## Examples of Multimodal Input
+### Examples of Multimodal Input
 
 Let’s go through some examples to understand how this works in practice.
 
-## Input Image
+### Input Image
 
 For our examples, we’ll use the image in Figure 3-6 as input, downloaded from the following source:
 
@@ -3023,7 +3023,7 @@ https://st5.depositphotos.com/1007930/62661/i/450/depositphotos
 626619490-stock-photo-portrait-romantic-girl-woods.jpg
 ```
 
-## Passing an Image URL As Input
+### Passing an Image URL As Input
 
 The OpenAI model gpt-5-mini, which we’ve been using so far, is a multimodal model that supports image inputs. This means it can process both text and images as input and generate meaningful responses based on visual information.
 
@@ -3071,7 +3071,7 @@ response = llm.invoke([message])
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 The image depicts a serene outdoor scene featuring a young woman sitting on a chair in a forest setting.
 
@@ -3089,7 +3089,7 @@ The image depicts a serene outdoor scene featuring a young woman sitting on a ch
 
 The overall scene conveys a sense of calm and connection with nature.
 
-## Passing a Local Image As Input
+### Passing a Local Image As Input
 
 Instead of using a URL, the model can also be fed a local image as input. However, the image has to be encoded in base64 format before it can be used, as shown in the following example. Here, we asked the model to identify the season depicted in the same input image (that we saved locally), and, again, it answered correctly:
 
@@ -3131,11 +3131,11 @@ response = llm.invoke([message])
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 The scene appears to depict autumn, as indicated by the fallen leaves covering the ground. The attire, including a sweater and hat, suggests a cooler temperature typical of this season.
 
-## Multimodality Example with Free Gemini
+### Multimodality Example with Free Gemini
 
 Again, if you are looking for a free alternative to OpenAI’s multimodal LLM, then you can try the Google Gemini model gemini-2.5-flash. The following code demonstrates how to use the same input image with the Gemini model to identify the type of hat the woman is wearing:
 
@@ -3188,11 +3188,11 @@ response = llm.invoke([message])
 print(response.content)
 ```
 
-## Output:
+### Output:
 
 The woman is wearing a straw hat.
 
-## Summary
+### Summary
 
 Here are the key takeaways from this chapter:
 
@@ -3204,9 +3204,9 @@ We discussed different ways to call Chat Models, including non-streaming, stream
 
 We also saw how to work with multimodal inputs in LangChain.
 
-# Generating Structured Outputs
+## Generating Structured Outputs
 
-## Introduction
+### Introduction
 
 Up to this point, we have been working with outputs from LLMs that are primarily freeflowing and unstructured text. In this chapter, we will shift our focus toward generating structured outputs using LLMs.
 
@@ -3216,15 +3216,15 @@ What structured output is and why it is important in the context of LLMs
 
 Various approaches to generate structured output—both natively through an LLM and by using LangChain Output Parsers
 
-## Introduction to LangChain Structured Outputs
+### Introduction to LangChain Structured Outputs
 
 In this section, we will first understand the motivation for generating structured outputs from LLMs. Then we will give a quick overview of the options available in LangChain for generating structured output.
 
-## Motivation for Structured Output
+### Motivation for Structured Output
 
 Free-flow responses or unstructured outputs from LLMs are ideal for human users, for example, in chat-based interfaces such as ChatGPT, where natural, conversational responses create a better user experience.
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
 However, when LLMs are integrated into automated backend systems, unstructured output quickly becomes problematic. Unlike humans, machines require data to follow a strict format and schema for processing. Whether it’s a REST API, a database, or a data pipeline, the expected format is usually structured, such as a JSON object, XML document, or a Python dictionary or list.
 
@@ -3234,7 +3234,7 @@ Figure 4-1 illustrates this concept. Hence, when LLMs are intended for such back
 
 Figure 4-1. Importance of structured output formats
 
-## Ways to Generate Structured Output in LangChain
+### Ways to Generate Structured Output in LangChain
 
 LangChain primarily offers the following ways to generate structured outputs:
 
@@ -3246,17 +3246,17 @@ LangChain primarily offers the following ways to generate structured outputs:
 
 **Important** In this chapter, we will discuss only the first two approaches. The third approach, which involves the LangChain A 15.
 
-## LangChain With Structured Output Method
+### LangChain With Structured Output Method
 
 In this section, we’ll explore LangChain’s with\_structured\_output() method in detail and understand the various options available for working with it.
 
-## Overview of the with\_structured\_output() Method
+### Overview of the with\_structured\_output() Method
 
 Many modern LLM providers natively support generating structured output that conforms to a predefined schema. LangChain leverages this ability through its with structured\_output() method of the Chat Model class. This method enables you to instruct the LLM to return outputs in a structured format (such as a Pydantic model or TypedDict), ensuring consistency, type safety, and easier downstream processing.
 
 If the LLM you want to use supports structured output natively, then with\_ structured\_output() is the most reliable and recommended approach.
 
-## Supported Providers
+### Supported Providers
 
 The providers listed in Table 4-1 natively support structured output and offer official integrations with LangChain.
 
@@ -3288,7 +3288,7 @@ Table 4-1. List of Providers in LangChain That Support Structured Outputs
 
 **Important** This is an indicative list and may change over time. For the most up-to-date information, please verify with the official LangChain documentation.
 
-## How with\_structured\_output() Works
+### How with\_structured\_output() Works
 
 To work with the with\_structured\_output() method, you first have to define a schema that specifies the expected structure of the output, including the attribute names, types, and optional descriptions.
 
@@ -3309,11 +3309,11 @@ Once this method is called with the defined schema, it returns an object of type
 
 In the following sections, we will present examples of generating structured output using schemas defined with the three formats mentioned above.
 
-## TypedDict Schema
+### TypedDict Schema
 
 In this section, we will see two examples of defining schemas with TypedDict. In the first example, we will create a simple schema, and in the second, a more detailed one.
 
-## Example 1
+### Example 1
 
 In this example, we define a Python TypedDict class named UserProfile, which specifies the expected output fields: name, age, location, and interests. We then bind this schema to the LLM using the with\_structured\_output() method.
 
@@ -3333,7 +3333,7 @@ from typing import TypedDict, List
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 ```
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
 ```python
 ## Define Expected Output Format
@@ -3354,7 +3354,7 @@ Output:
 'interests': ['yoga', 'travel', 'data science']}
 ```
 
-## Example 2
+### Example 2
 
 Now, let’s look at a more creative example where we add metadata to the schema fields using Annotated from the typing module. This can be useful to provide more context or instructions to the LLM.
 
@@ -3414,7 +3414,7 @@ Chapter 4 Generatingcs
 
 **Note** The quality of data transformation, as shown in the above example, can vary based on the type of LLM being used.
 
-## What About JSON, YAML, XML, etc.?
+### What About JSON, YAML, XML, etc.?
 
 One thing to note in the example above is that the structured output is returned as a Python dictionary:
 
@@ -3431,7 +3431,7 @@ No worries! Once you have the data as a Python dictionary, converting it to any 
 
 **Important** I PNA even though you can convert a P methods shown below, the result is just a String data type of P
 
-## JSON Format
+### JSON Format
 
 To convert the dictionary output into JSON format, you can use the json.dumps() function from Python’s built-in json library, which comes preinstalled with any standard Python distribution:
 
@@ -3466,7 +3466,7 @@ Output:
 }
 ```
 
-## YAML Format
+### YAML Format
 
 To convert the dictionary output to YAML format, you can use the yaml.dump() function from the yaml library. Unlike JSON, this library doesn’t come preinstalled, so you may need to install it first using
 
@@ -3474,9 +3474,9 @@ To convert the dictionary output to YAML format, you can use the yaml.dump() fun
 from dicttoxml import dicttoxml
 ```
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
-## XML Format
+### XML Format
 
 To convert a Python dictionary into XML format, you can use the dicttoxml library. Just like with YAML, you’ll need to install it first using
 
@@ -3491,7 +3491,7 @@ decode()
 print(xml_output)
 ```
 
-## Output:
+### Output:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -3506,7 +3506,7 @@ print(xml_output)
 </user>
 ```
 
-## Python List
+### Python List
 
 You can also convert a dictionary into other native Python data structures based on what your downstream system requires. For example, here’s how you can convert it into a Python list:
 
@@ -3516,17 +3516,17 @@ list_output = list(output.values())
 print(list_output)
 ```
 
-## Output:
+### Output:
 
 ['ANNIE (Underage)', 16, 'London, United Kingdom', ['painting', 'reading comics']]
 
-## Pydantic BaseModel Schema
+### Pydantic BaseModel Schema
 
 You can also use Pydantic BaseModel to define a schema for structured output. Its syntax is similar to TypedDict and can also be combined with various Typing library options.
 
 Let us understand this with an example.
 
-## Example
+### Example
 
 In this example, we create a data class named UserProfile using the BaseModel module from the Pydantic library. We also use Annotated from Typing and Field from Pydantic to create a condition that age should be greater than 18 (gt=18).
 
@@ -3568,11 +3568,11 @@ Output:
 
 **Tip** You can experiment by adding instructions to the LLM for additional transformation of input data through A TypedD data model example.
 
-## JSON Schema
+### JSON Schema
 
 While TypedDict and Pydantic are Pythonic ways to define schemas, LangChain also supports defining structured output schemas using JSON Schema. This can be particularly helpful when working across languages, APIs, or configurations where JSON is a more natural fit.
 
-## Example
+### Example
 
 In this example, we reimplement the UserProfile schema (previously implemented as a TypedDict) as a JSON Schema dictionary. We also provide the same field descriptions to instruct the LLM on how to format and transform data.
 
@@ -3637,15 +3637,15 @@ Output:
 'interests': ['painting', 'reading comics']}
 ```
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
-## More Use Cases
+### More Use Cases
 
 So far, we have focused our discussion entirely on parsing a given user input into a specific key–value-structured format. This might lead you to believe that with structured\_output() is only meant for parsing input text into a structured format. However, the with\_structured\_output() method can also be used to create content structured according to a given schema.
 
 Let us see a couple of examples.
 
-## Example 1
+### Example 1
 
 In this example, we create a schema using TypedDict with two fields, “fact” and “joke,” and bind it with the LLM. Since the field names are self-explanatory, the LLM understands the expectation and generates both a fact and a joke for the topic “ice”, which is passed as input:
 
@@ -3673,7 +3673,7 @@ Output:
 someone cooler!'}
 ```
 
-## Example 2
+### Example 2
 
 Here we define a schema class called Word with two fields: “synonym” and “antonym.” These field names are self-explanatory to the LLM, and hence it correctly returns them as structured output for the input “muscular”:
 
@@ -3683,7 +3683,7 @@ from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 ```
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
 ```python
 from typing import TypedDict
@@ -3704,7 +3704,7 @@ Output:
 {'synonym': 'strong', 'antonym': 'weak'}
 ```
 
-## Example 3
+### Example 3
 
 If the schema field names aren’t very intuitive, and the metadata in Annotated does not provide much clarity either, you can turn to few-shot prompting to help the LLM grasp the parsing logic. Let’s look at an example to understand how this works.
 
@@ -3754,33 +3754,33 @@ part3: str
 llm_with_structured_output = llm.with_structured_output(UserProfile)
 ```
 
-## Chapter 4 Generatingcs
+### Chapter 4 Generatingcs
 
 \## Format Prompt
 
 prompt = prompt\_template.format(query= "I'm Jullian, 22, live in Leeds, and I like painting and reading.")
 
-## ## Invoke LLM
+### ## Invoke LLM
 
 llm\_with\_structured\_output.invoke(prompt)
 
-## Output:
+### Output:
 
 ```txt
 {'part1': 'Leeds', 'part2': 'United Kingdom', 'part3': 'London'}
 ```
 
-## LangChain Output Parsers
+### LangChain Output Parsers
 
 In this section, we will understand the ecosystem of Output Parsers offered by LangChain and then dive deep into each with examples.
 
-## Overview of How LangChain Output Parsers Work
+### Overview of How LangChain Output Parsers Work
 
 LangChain Output Parsers are a collection of parsers that guide LLMs to produce structured output when they do not support it natively.
 
 **Caution** Starting with LangChain v1.0, it is recommended to use LangChain Agents to generate structured output, especially if the underlying LLM does not support it. A Parsers still exist for backward compatibility, they are no longer recommended.
 
-## Components of Output Parsers
+### Components of Output Parsers
 
 The LangChain Output Parsers consist of two components:
 
@@ -3788,7 +3788,7 @@ The LangChain Output Parsers consist of two components:
 
 **Parser**: This includes a method called parse(), which takes the structured string output from the LLM and converts it into Python-native data types such as a dictionary, list, or Pydantic class instance, depending on the parser used.
 
-## How to Work with Output Parsers
+### How to Work with Output Parsers
 
 Below are typical steps that have to be followed while working with LangChain Output Parsers:
 
@@ -3802,7 +3802,7 @@ Below are typical steps that have to be followed while working with LangChain Ou
 
 **Parse the Structured Output (If Needed)**: If your downstream task requires a Python-native object (like a dictionary, list, or Pydantic model), use the parser’s parse() method to convert the structured string into the corresponding Python object.
 
-## Types of Output Parsers
+### Types of Output Parsers
 
 Table 4-2 summarizes the various Output Parsers available in LangChain. It outlines the input schema required by each parser, the format of the output generated by the LLM when formatting instructions are applied, and the final output after parsing using the parse() method.
 
@@ -3816,17 +3816,17 @@ Table 4-2. Types of LangChain Output Parsers with Details
 | PydanticOutputParser | Pydantic BaseModel | JSON string | Pydantic dictionary |
 | StrOutputParser | Not applicable | Not applicable | String |
 
-## JSON Output Parser
+### JSON Output Parser
 
 As the name suggests, LangChain’s JsonOutputParser formats an LLM’s response as JSON based on a Pydantic schema.
 
-## How It Works
+### How It Works
 
 JsonOutputParser provides formatting instructions to the LLM to return a JSON-formatted string.
 
 The use of the parse() method on the above LLM output converts this JSON string into a Python dictionary.
 
-## Example
+### Example
 
 In this example, we import JsonOutputParser from the langchain\_core.output\_parsers module. Here, we will reuse the same UserProfile Pydantic class that we used earlier with with\_structured\_output().
 
@@ -3893,7 +3893,7 @@ Output:
 }
 ```
 
-## How It Works
+### How It Works
 
 Behind the scenes, the formatting of LLM output as JSON is handled by a prompt.
 
@@ -3923,7 +3923,7 @@ Here is the output schema:
 array"}}, "required": ["name", "age", "location", "interests"]}
 ```
 
-## Parse into a Python Dictionary
+### Parse into a Python Dictionary
 
 Since JSON is not a native data type in Python, it is often practical to convert the JSON-formatted string returned by the LLM into a Python dictionary for easier downstream processing. This conversion can be handled conveniently using the parse() method provided by the parser:
 
@@ -3945,17 +3945,17 @@ Output
 'interests': ['yoga', 'travel', 'data science']}
 ```
 
-## XML Output Parser
+### XML Output Parser
 
 If you want to generate XML output using an LLM, LangChain provides the XMLOutputParser for this purpose.
 
-## How It Works
+### How It Works
 
 XMLOutputParser provides formatting instructions to the LLM to return an XML-formatted string.
 
 The use of the parse() method on the above LLM output converts this XML string into a Python dictionary.
 
-## Example
+### Example
 
 The XMLOutputParser can be imported from the langchain\_core.output\_parsers module of LangChain. In this example, we initialize the parser without specifying any tag names. Similar to the previous parsers, we append XML formatting instructions to the prompt template by using the get\_format\_instructions() method.
 
@@ -4040,17 +4040,17 @@ from langchain_core.prompts import PromptTemplate
 ```
 
 ```python
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
 ```
 
 ```python
-## Define Parser
+### Define Parser
 parser = CommaSeparatedListOutputParser()
-## Define Prompt Template
+### Define Prompt Template
 prompt_template = PromptTemplate(
 template="""Answer user question:
 {question}
@@ -4061,10 +4061,10 @@ input_variables=["question"],
 partial_variables={"format_instructions": parser.get_format
 instructions()},
 )
-## Format Prompt with Input
+### Format Prompt with Input
 input_prompt = prompt_template.format(question= "Give all
 continents name.")
-## Invoke LLM and Print Output
+### Invoke LLM and Print Output
 output = llm.invoke(input_prompt)
 print(output.content)
 ```
@@ -4078,8 +4078,8 @@ Asia, Africa, North America, South America, Antarctica, Europe, Australia
 Although the LLM initially returns a string above, we can convert it into a Python list using the parse() method, as shown below:
 
 ```python
-## <...Same code here as above example...>
-## Parse Content of Output
+### <...Same code here as above example...>
+### Parse Content of Output
 parsed_output = parser.parse(output.content)
 print(parsed_output)
 ```
@@ -4117,24 +4117,24 @@ from langchain_core.output_parsers import PydanticOutputParser
 from langchain_core.prompts import PromptTemplate
 from pydantic import BaseModel, Field
 from typing import List
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
 132
 ```
 
 ```python
-## Define Expected Output Format
+### Define Expected Output Format
 class UserProfile(BaseModel):
 name: str
 age: int
 location: str
 interests: List[str]
-## Define Parser
+### Define Parser
 parser = PydanticOutputParser(pydantic_object=UserProfile)
-## Define Prompt Template
+### Define Prompt Template
 prompt_template = PromptTemplate(
 template="""Parse following user Profile:
 {profile}
@@ -4144,12 +4144,12 @@ input_variables=["profile"],
 partial_variables={"format_instructions": parser.get_format_
 instructions()},
 )
-## Format Prompt with Input
+### Format Prompt with Input
 input_prompt = prompt_template.format(profile= "I am Priya, 44, live in
 Bangalore and I love yoga, travel, data science.")
-## Invoke LLM
+### Invoke LLM
 output = llm.invoke(input_prompt)
-## Parse Content of Output
+### Parse Content of Output
 parser.parse(output.content)
 Output:
 UserProfile(name='Priya', age=44, location='Bangalore', interests=['yoga',
@@ -4191,13 +4191,13 @@ In this section, we’ll begin with an introductory look at prompt templates—w
 Let us first understand the broader motivation for using prompt templates. It’s important to understand why templatizing prompts isn’t just a good practice; it’s essential for building robust, scalable LLM applications.
 
 ```toml
-## Input prompt for the first article for summarization
+### Input prompt for the first article for summarization
 input_prompt1 = "Please summarize the following article concisely in two
 paragraphs: <Some very long article content...>"
 ```
 
 ```txt
-## Input prompt for the second article for summarization
+### Input prompt for the second article for summarization
 input_prompt2 = "Please summarize the following article properly:
 <Different long article content...>"
 ```
@@ -4213,15 +4213,15 @@ Let’s say your application workflow involves summarizing two different article
 ## Without a Prompt Template
 
 ```markdown
-## <... send input_prompt1 to the LLM ...>
+### <... send input_prompt1 to the LLM ...>
 ```
 
 ```markdown
-## <... somewhere else in the code ...>
+### <... somewhere else in the code ...>
 ```
 
 ```markdown
-## <... send input_prompt2 to the LLM ...>
+### <... send input_prompt2 to the LLM ...>
 ```
 
 ```txt
@@ -4239,19 +4239,19 @@ In contrast, here’s how your code should look if you use a prompt template.
 prompt\_template = "Please summarize the following article concisely in two paragraphs: {article}"
 
 ```txt
-## Input prompt for the first article for summarization
+### Input prompt for the first article for summarization
 first_article = "Some very long article content..."
 input_prompt1 = prompt_template.format(article=first_article)
 ```
 
 ```txt
-## ... send input_prompt1 to the LLM ...
+### ... send input_prompt1 to the LLM ...
 ```
 
 \## Input prompt for the second article for summarization second\_article = "Different long article content..." input\_prompt2 = prompt\_template.format(article=second\_article)
 
 ```txt
-## ... send input_prompt2 to the LLM ...
+### ... send input_prompt2 to the LLM ...
 ```
 
 ## Advantages of Using a Prompt Template
@@ -4287,24 +4287,24 @@ import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
-## Loading OpenAI API key from env file into environment variable
+### Loading OpenAI API key from env file into environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Define Prompt Template using LangChain
+### Define Prompt Template using LangChain
 prompt_template = PromptTemplate.from_template("Give an interesting fact on
 medieval belief on {topic} in one line")
-## ------ First Invocation
-## Format Prompt Template with value
+### ------ First Invocation
+### Format Prompt Template with value
 prompt = prompt_template.format(topic = "cats")
-## Invoking LLM and Print Output
+### Invoking LLM and Print Output
 response = llm.invoke(prompt)
 print("Output 1: ", response.content)
-## ------ Second Invocation
-## Format Prompt Template with value
+### ------ Second Invocation
+### Format Prompt Template with value
 prompt = prompt_template.format(topic = "sun")
-## Invoking LLM and Print Output
+### Invoking LLM and Print Output
 response = llm.invoke(prompt)
 print("Output 2: ", response.content)
 ```
@@ -4348,13 +4348,13 @@ At runtime, you can format the template by passing the variable and its value us
 from langchain\_core.prompts import PromptTemplate
 
 ```txt
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template("Tell me a joke about
 {topic}")
 ```
 
 ```txt
-## Format Prompt Template with value
+### Format Prompt Template with value
 prompt_template.format(topic = "cats")
 ```
 
@@ -4373,13 +4373,13 @@ from langchain_core.prompts import PromptTemplate
 ```
 
 ```txt
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template("Tell me a {content_type}
 about {topic} in {line_count} lines")
 ```
 
 ```txt
-## Format Prompt Template
+### Format Prompt Template
 prompt_template.format(content_type = "fact", topic = "tortoise", line_
 count = "two")
 ```
@@ -4401,12 +4401,12 @@ To define partial variables, use the partial\_variables parameter as a dictionar
 from langchain\_core.prompts import PromptTemplate
 
 ```txt
-## Create Prompt Template with Partial Variables
+### Create Prompt Template with Partial Variables
 prompt_template = PromptTemplate.from_template(
 template= "Tell me a {content_type} about {topic} in {line_count} lines",
 partial_variables = {"content_type":"joke","line_count":"three"}
 )
-## Format Prompt Template
+### Format Prompt Template
 prompt_template.format(topic = "elephant")
 ```
 
@@ -4429,19 +4429,19 @@ from langchain_core.prompts import PromptTemplate
 ```
 
 ```txt
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template(template= "Tell me a
 {content_type} about {topic} in {line_count} lines")
 ```
 
 ```python
-## Assign Partial Variables to Prompt Template
+### Assign Partial Variables to Prompt Template
 prompt_template = prompt_template.partial(content_type = "fact", line_count
 = "two")
 ```
 
 ```txt
-## Format Prompt Template
+### Format Prompt Template
 prompt_template.format(topic = "elephant")
 ```
 
@@ -4461,25 +4461,25 @@ from datetime import datetime
 ```
 
 ```txt
-## Define function to get current date
+### Define function to get current date
 def get_date():
 now = datetime.now()
 return now.strftime("%m/%d/%Y")
 ```
 
 ```txt
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template(template= "Give me news on
 {topic} for today {date}")
 ```
 
 ```python
-## Assign Partial Variables to Prompt Template
+### Assign Partial Variables to Prompt Template
 prompt_template = prompt_template.partial(date = get_date)
 ```
 
 ```txt
-## Format Prompt Template
+### Format Prompt Template
 prompt_template.format(topic = "sports")
 ```
 
@@ -4496,11 +4496,11 @@ As discussed at the beginning of this section, there is an alternative way to de
 from langchain\_core.prompts import PromptTemplate
 
 ```python
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate(input_variables=['topic'],
 partial_variables={'content_type': 'fact', 'line_count': 'two'},
 template='Tell me a {content_type} about {topic} in {line_count} lines')
-## Format Prompt Template
+### Format Prompt Template
 prompt_template.format(topic = "universe")
 ```
 
@@ -4515,10 +4515,10 @@ Chapter 5 P T
 ```
 
 ```txt
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template("Tell me a joke about
 {topic}")
-## Invoke Prompt Template with value
+### Invoke Prompt Template with value
 prompt_template.invoke("cats")
 ```
 
@@ -4541,20 +4541,20 @@ import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Create Prompt Template
+### Create Prompt Template
 prompt_template = PromptTemplate.from_template("Tell me a joke about
 {topic}")
-## Invoke Prompt Template with value
+### Invoke Prompt Template with value
 prompt = prompt_template.invoke("cats")
 ```
 
 ```txt
-## Invoke LLM with prompt and print content
+### Invoke LLM with prompt and print content
 response = llm.invoke(prompt)
 print(response.content)
 ```
@@ -4586,7 +4586,7 @@ The prompt is then formatted using the format() method, providing values for all
 from langchain\_core.prompts import ChatPromptTemplate
 
 ```python
-## Create Chat Prompt Template
+### Create Chat Prompt Template
 prompt_template = ChatPromptTemplate.from_messages([
 ("system", "You are a {assistant_type}"),
 ```
@@ -4600,10 +4600,10 @@ Chapter 5 P T
 ("ai", "{greeting}! Why was the cat sitting on the computer? Mouse
 hunting!")
 ])
-## Format Chat Prompt Template
+### Format Chat Prompt Template
 prompt = prompt_template.format(assistant_type = "funny person", topic =
 "cats", greeting = "Hola")
-## Print Formatted Prompt
+### Print Formatted Prompt
 print(prompt)
 ```
 
@@ -4624,7 +4624,7 @@ This approach is preferred because it allows additional parameters, such as part
 from langchain\_core.prompts import ChatPromptTemplate
 
 ```julia
-## Create Chat Prompt Template
+### Create Chat Prompt Template
 prompt_template = ChatPromptTemplate([
 ("system", "You are a {assistant_type}"),
 ("user", "Tell me a joke about {topic}"),
@@ -4634,13 +4634,13 @@ hunting!")
 ```
 
 ```txt
-## Format Chat Prompt Template
+### Format Chat Prompt Template
 prompt = prompt_template.format(assistant_type = "funny person", topic =
 "cat", greeting = "Hola")
 ```
 
 ```txt
-## Print Formatted Prompt
+### Print Formatted Prompt
 print(prompt)
 ```
 
@@ -4661,16 +4661,16 @@ In the following example, we set a default value for “assistant\_type”. Whil
 from langchain\_core.prompts import ChatPromptTemplate
 
 ```txt
-## Create Chat Prompt Template with Partial Variable
+### Create Chat Prompt Template with Partial Variable
 prompt_template = ChatPromptTemplate([
 ("system", "You are a {assistant_type}"),
 ("user", "Tell me a joke about {topic}"),
 ("ai", "{greeting}! Why was the cat sitting on the computer? Mouse
 hunting!")
 ], partial_variables={"assistant_type":"humorous person"})
-## Format Chat Prompt Template
+### Format Chat Prompt Template
 prompt = prompt_template.format(topic = "cat", greeting = "Hello")
-## Print Formatted Prompt
+### Print Formatted Prompt
 print(prompt)
 ```
 
@@ -4695,14 +4695,14 @@ Here’s an example:
 from langchain\_core.prompts import ChatPromptTemplate
 
 ```txt
-## Create Chat Prompt Template with Partial Variable
+### Create Chat Prompt Template with Partial Variable
 prompt_template = ChatPromptTemplate([
 ("system", "You are a {assistant_type}"),
 ("user", "Tell me a joke about {topic}"),
 ("ai", "{greeting}! Why was the cat sitting on the computer? Mouse
 hunting!")
 ], partial_variables={"assistant_type":"humorous person"})
-## Invoke Chat Prompt Template
+### Invoke Chat Prompt Template
 prompt_template.invoke({"topic" : "cat", "greeting" : "Hello"})
 Output:
 ChatPromptValue(messages=[SystemMessage(content='You are a
@@ -4720,21 +4720,21 @@ import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Create Chat Prompt Template with Partial Variable
+### Create Chat Prompt Template with Partial Variable
 prompt_template = ChatPromptTemplate([
 ("system", "You are a {assistant_type}"),
 ("user", "Tell me a joke about {topic}"),
 ("ai", "{greeting}! Why was the cat sitting on the computer? Mouse
 hunting!")
 ], partial_variables={"assistant_type":"humorous person"})
-## Invoke Prompt Template with value
+### Invoke Prompt Template with value
 prompt = prompt_template.invoke({"topic" : "cat", "greeting" : "Hello"})
-## Invoke LLM with prompt and print content
+### Invoke LLM with prompt and print content
 response = llm.invoke(prompt)
 print(response.content)
 ```
@@ -4770,7 +4770,7 @@ IV. It can be seen that the message list got inserted in the ChatPromptValue out
 from langchain\_core.prompts import ChatPromptTemplate, MessagesPlaceholder from langchain.messages import HumanMessage, AIMessage
 
 ```julia
-## Create Prompt Template with Placeholder
+### Create Prompt Template with Placeholder
 prompt_template = ChatPromptTemplate([
 ("system", "You are helpful assistant"),
 MessagesPlaceholder("message_history"),
@@ -4779,11 +4779,11 @@ MessagesPlaceholder("message_history"),
 ```
 
 ```python
-## Create list of conversation history as list of Messages
+### Create list of conversation history as list of Messages
 conversation_history = [HumanMessage(content="How old is Earth?"),
 AIMessage(content="The Earth is 4.5 billion
 years old.")]
-## Invoke Prompt Template
+### Invoke Prompt Template
 prompt_template.invoke({"message_history": conversation_history, "user
 question":"What is its diameter?"})
 Output:
@@ -4805,13 +4805,13 @@ from langchain.messages import HumanMessage, AIMessage
 ```
 
 ```txt
-## Create Prompt Template with Placeholder
+### Create Prompt Template with Placeholder
 prompt_template = ChatPromptTemplate([
 ("system", "You are helpful assistant"),
 ("placeholder","{message_history}"),
 ("user", "{user_question}")
 ])
-## Create list of conversation history as list of Messages
+### Create list of conversation history as list of Messages
 conversation_history = [HumanMessage(content="How old is Earth?"),
 AIMessage(content="The Earth is 4.5 billion
 years old.")]
@@ -4820,7 +4820,7 @@ years old.")]
 ## Chapter 5 P T
 
 ```txt
-## Invoke Prompt Template
+### Invoke Prompt Template
 prompt_template.invoke({"message_history": conversation_history, "user
 question":"What is its diameter?"})
 ```
@@ -4835,22 +4835,22 @@ from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain.messages import HumanMessage, AIMessage
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
-## Loading OpenAI API key from env file into environment variable
+### Loading OpenAI API key from env file into environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Create Prompt Template with Placeholder
+### Create Prompt Template with Placeholder
 prompt_template = ChatPromptTemplate([
 ("system", "You are helpful assistant"),
 MessagesPlaceholder("message_history"),
 ("user", "{user_question}")
 ])
-## Create list of conversation history as list of Messages
+### Create list of conversation history as list of Messages
 conversation_history = [HumanMessage(content="How old is Earth?"),
 AIMessage(content="The Earth is 4.5 billion
 years old.")]
-## Invoke Prompt Template
+### Invoke Prompt Template
 prompt = prompt_template.invoke({"message_history": conversation_history,
 "user_question":"What is its diameter?"})
 ```
@@ -4892,7 +4892,7 @@ FewShotPromptTemplate can be imported from the langchain\_core.prompts module. A
 from langchain\_core.prompts import PromptTemplate, FewShotPromptTemplate
 
 ```python
-## Create Examples for Few Shots Prompt
+### Create Examples for Few Shots Prompt
 few_shot_examples = [
 {
 "country": "Egypt",
@@ -4911,20 +4911,20 @@ few_shot_examples = [
 "answer": "Longest river of Canada is Mackenzie River",
 }，
 ]
-## Create Prompt Template that complies above Examples
+### Create Prompt Template that complies above Examples
 few_shot_example_prompt = PromptTemplate.from_template("User Input:
 {country}\n{answer}")
 ```
 
 ```python
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 few_shot_prompt_template = FewShotPromptTemplate(
 examples=few_shot_examples,
 example_prompt=few_shot_example_prompt,
 prefix="Give longest river of every country in input",
 suffix="User Input: {user_input}"
 )
-## Invoke Few Shot Prompt Template and Print
+### Invoke Few Shot Prompt Template and Print
 prompt = few_shot_prompt_template.invoke({"user_input": "United States"})
 print(prompt.to_string())
 Output:
@@ -4954,12 +4954,12 @@ from langchain_core.prompts import PromptTemplate, FewShotPromptTemplate
 ## Chapter 5 P T
 
 ```python
-## Loading OpenAI API key from env file into environment variable
+### Loading OpenAI API key from env file into environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Create Examples for Few Shots Prompt
+### Create Examples for Few Shots Prompt
 few_shot_examples = [
 {
 "country": "Egypt",
@@ -4978,10 +4978,10 @@ few_shot_examples = [
 "answer": "Longest river of Canada is Mackenzie River",
 },
 ]
-## Create Prompt Template that complies above Examples
+### Create Prompt Template that complies above Examples
 few_shot_example_prompt = PromptTemplate.from_template("User Input:
 {country}\n{answer}")
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 few_shot_prompt_template = FewShotPromptTemplate(
 examples=few_shot_examples,
 example_prompt=few_shot_example_prompt,
@@ -4992,7 +4992,7 @@ suffix="User Input: {user_input}"
 ```
 
 ```txt
-## Invoke Few Shot Prompt Template
+### Invoke Few Shot Prompt Template
 prompt = few_shot_prompt_template.invoke({"user_input": "Australia"})
 ```
 
@@ -5052,7 +5052,7 @@ When the FewShotPromptTemplate is invoked with a user review, it intelligently i
 from langchain\_core.prompts import PromptTemplate, FewShotPromptTemplate from langchain\_core.example\_selectors import LengthBasedExampleSelector
 
 ```python
-## Create Few Shot Example Pool
+### Create Few Shot Example Pool
 few_shot_examples = [
 {
 "review": "This smartwatch exceeded my expectations with its sleek
@@ -5107,22 +5107,22 @@ felt great!",
 "sentiments": "The user review is Positive",
 },
 ]
-## Create Prompt Template that complies with above Examples
+### Create Prompt Template that complies with above Examples
 few_shot_example_prompt = PromptTemplate.from_template("User Review:
 {review}\n{sentiments}")
-## Create Length Based Example Selector
+### Create Length Based Example Selector
 length_example_selector = LengthBasedExampleSelector(
 examples=few_shot_examples,
 example_prompt=few_shot_example_prompt,
 max_length=100,
 )
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 few_shot_prompt_template = FewShotPromptTemplate(
 example_selector=length_example_selector,
 example_prompt=few_shot_example_prompt,
 suffix="User Review: {user_review}",
 )
-## Invoke Few Shot Prompt Template and Print
+### Invoke Few Shot Prompt Template and Print
 prompt = few_shot_prompt_template.invoke({"user_review": "I liked the
 watch, it is sleek and modern. But the dial could have been bigger"})
 print(prompt.to_string())
@@ -5203,7 +5203,7 @@ from langchain_core.prompts import PromptTemplate, FewShotPromptTemplate
 ```
 
 ```txt
-## Create Few Shot Example Pool
+### Create Few Shot Example Pool
 few_shot_examples = [
 {"input": "Tell me a fact about cats", "output": "Cats sleep for 70% of
 their lives."},
@@ -5218,7 +5218,7 @@ fish without eyes? Fsh."},
 {"input": "Tell me a joke about parrots", "output": "Why did the parrot
 get a timeout? For using fowl language!"}
 ]
-## Create Prompt Template that complies above Examples
+### Create Prompt Template that complies above Examples
 example_prompt = PromptTemplate(
 input_variables=["input", "output"],
 template="User: {input}\nBot: {output}'
@@ -5226,20 +5226,20 @@ template="User: {input}\nBot: {output}'
 ```
 
 ```python
-## Create Ngram Overlap Based Example Selector
+### Create Ngram Overlap Based Example Selector
 ngram_example_selector = NGramOverlapExampleSelector(
 examples=few_shot_examples,
 example_prompt=example_prompt,
-# Lowered to allow for approximate matching
+## Lowered to allow for approximate matching
 )
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 few_shot_prompt_template = FewShotPromptTemplate(
 example_selector=ngram_example_selector,
 example_prompt=example_prompt,
 prefix="The following are examples of user queries and bot responses:",
 suffix="User: {input}\nBot:"
 )
-## Invoke Few Shot Prompt Template and Print
+### Invoke Few Shot Prompt Template and Print
 prompt = few_shot_prompt_template.invoke({"input": "Tell me a fact on
 whales"})
 print(prompt.to_string())
@@ -5256,7 +5256,7 @@ Bot:
 ```
 
 ```python
-## Invoke Few Shot Prompt Template and Print
+### Invoke Few Shot Prompt Template and Print
 prompt = few_shot_prompt_template.invoke({"input": "Tell me interesting
 fact on whales"})
 print(prompt.to_string())
@@ -5371,7 +5371,7 @@ Chapter 6 Docd
 ```
 
 ```python
-## Print output
+### Print output
 print("Content:", document.page_content)
 print("Metadata:", document.metadata)
 print("Type:", type(document))
@@ -5431,14 +5431,14 @@ We then initialize PyPDFLoader with the file path and use the load() method to l
 ```python
 import os
 from langchain_classic.document_loaders import PyPDFLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "sample.pdf")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = PyPDFLoader(file_path)
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 Output:
@@ -5455,7 +5455,7 @@ When you load a file using a Document Loader, it returns a list of documents. To
 Chapter 6 Docd
 The following snippet confirms that docs is a list and each item in it is a
 Document object:
-## Document Loader Returns List of Document
+### Document Loader Returns List of Document
 print(type(docs))
 print(type(docs[0]))
 Output:
@@ -5508,14 +5508,14 @@ To load a plain text file, we can use the TextLoader class from the langchain\_c
 ```python
 import os
 from langchain_classic.document_loaders import TextLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "sample.txt")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = TextLoader(file_path)
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 Output:
@@ -5570,7 +5570,7 @@ Chapter 6 Docd
 ```
 
 ```julia
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 ```
@@ -5754,10 +5754,10 @@ Chapter 6 Docd
 ```
 
 ```python
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = CSVLoader(file_path)
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 print("Content:")
@@ -5809,18 +5809,18 @@ In this example, we use jq\_schema=“.” to tell the loader to treat the entir
 ```python
 import os
 from langchain_classic.document_loaders import JSONLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "sample.json")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = JSONLoader(
 file_path=file_path,
 jq_schema= ".",
 text content=False
 )
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 ```
 
@@ -5852,11 +5852,11 @@ This configuration tells the loader to iterate over each element in the top-leve
 ```python
 import os
 from langchain_classic.document_loaders import JSONLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "sample.json")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = JSONLoader(
 file_path=file_path,
 jq_schema= ".[]",
@@ -5867,7 +5867,7 @@ docs = loader.load()
 ```
 
 ```python
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 print("Content:")
@@ -5906,22 +5906,22 @@ sample3.txt was loaded from inside a subfolder named “subfolder” within the 
 Chapter 6 Docd
 import os
 from langchain_classic.document_loaders import DirectoryLoader, TextLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Set your documents folder path
+### Set your documents folder path
 folder_path = os.path.join(cwd, "documents")
-## Initialize the DirectoryLoader to load only .txt files using TextLoader
+### Initialize the DirectoryLoader to load only .txt files using TextLoader
 loader = DirectoryLoader(
 path=folder path,
-# Recursive pattern for .txt files
-# Use TextLoader for each file
+## Recursive pattern for .txt files
+## Use TextLoader for each file
 show_progress=True # Optional: shows a progress bar
 )
-## Load documents
+### Load documents
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
-# Iterate and print metadata
+## Iterate and print metadata
 for idx, doc in enumerate(docs, start=1):
 print(f"Document {idx}:")
 print("Metadata:", doc.metadata)
@@ -5980,14 +5980,14 @@ It considers the entire HTML file as a single LangChain Document, as observed in
 the output:
 import os
 from langchain_classic.document_loaders import BSHTMLLoader
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "sample.html")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = BSHTMLLoader(file_path)
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 print("Content:")
@@ -6024,11 +6024,11 @@ In the example below, we load the LangChain documentation page using WebBaseLoad
 from langchain\_classic.document\_loaders import WebBaseLoader
 
 ```python
-## Initialize Document Loader with website URL
+### Initialize Document Loader with website URL
 page_url = "https://python.langchain.com/docs/concepts/document_loaders/"
 loader = WebBaseLoader(web_paths=[page_url])
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 print("Content:")
@@ -6065,10 +6065,10 @@ To initialize WikipediaLoader, you can provide a query string to search within W
 from langchain\_classic.document\_loaders import WikipediaLoader
 
 ```python
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = WikipediaLoader(query="LangChain", load_max_docs=2)
 docs = loader.load()
-## Print output
+### Print output
 print(f"Loaded {len(docs)} document(s)")
 print("Metadata:", docs[0].metadata)
 print("Content:")
@@ -6273,11 +6273,11 @@ text = """Artificial intelligence (AI) is rapidly transforming the world, enabli
 AI systems use techniques like machine learning and deep learning to solve problems and make decisions, often exceeding human capabilities in speed and accuracy.
 
 ```python
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter(chunk_size=200)
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6303,7 +6303,7 @@ the splitter returns a list of LangChain Document objects. Each document chunk h
 page_content field and a metadata field, which are printed as output. Also, notice the
 clear character-level overlap between the chunks, as defined by chunk_overlap:
 from langchain_text_splitters import CharacterTextSplitter
-## Example text
+### Example text
 text = """Artificial intelligence (AI) is rapidly transforming the world,
 enabling machines to perform tasks that traditionally require human
 intelligence. From voice assistants to personalized recommendations, AI is
@@ -6312,13 +6312,13 @@ AI systems use techniques like machine learning and deep learning to solve
 problems and make decisions, often exceeding human capabilities in speed
 and accuracy.
 """
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=20,
 separator='')
-## Split the text
+### Split the text
 chunks = splitter.create_documents([text], metadatas=[{"author": "Ankur",
 "purpose":"example"}])
-## Print document chunks one by one
+### Print document chunks one by one
 for i, doc in enumerate(chunks):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -6364,19 +6364,19 @@ import os
 from langchain\_classic.document\_loaders import TextLoader from langchain\_text\_splitters import CharacterTextSplitter
 
 ```python
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "example.txt")
-## Initialize Document Loader & Load Document
+### Initialize Document Loader & Load Document
 loader = TextLoader(file_path=file_path)
 docs = loader.load()
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=20,
 separator=',')
-## Split the document
+### Split the document
 chunks = splitter.split_documents(docs)
-## Print document chunks one by one
+### Print document chunks one by one
 for i, doc in enumerate(chunks):
 print(f"Document Chunk {i+1}")
 print(f"Content: {doc.page_content}")
@@ -6422,21 +6422,21 @@ from langchain_text_splitters import CharacterTextSplitter
 ```
 
 ```python
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "example.txt")
-## Initialize Document Loader
+### Initialize Document Loader
 loader = TextLoader(file_path=file_path)
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter(chunk_size=200, chunk_overlap=20,
 separator=',')
-## Split the document
+### Split the document
 chunks = loader.load_and_split(text_splitter=splitter)
 ```
 
 ```python
-## Print document chunks one by one
+### Print document chunks one by one
 for i, doc in enumerate(chunks):
 print(f"Document Chunk {i+1}")
 print(f"Content: {doc.page_content}")
@@ -6469,12 +6469,12 @@ from langchain_text_splitters import CharacterTextSplitter
 text = """Artificial intelligence (AI) is rapidly transforming the world, enabling machines to perform tasks that traditionally require human intelligence. From voice assistants to personalized recommendations, AI is becoming increasingly integrated into our daily lives.
 
 ```txt
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter.from_tiktoken_encoder(encoding_
 name="cl100k_base",chunk_size=30, chunk_overlap=5, separator=',')
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6504,9 +6504,9 @@ To use HuggingFace tokenizers with CharacterTextSplitter, you can use the from h
 Below is an example using the GPT-2 tokenizer:
 from langchain_text_splitters import CharacterTextSplitter
 from transformers import GPT2TokenizerFast
-## Initialize Tokenizer
+### Initialize Tokenizer
 tokenizer = GPT2TokenizerFast.from_pretrained("gpt2")
-## Example text
+### Example text
 text = """Artificial intelligence (AI) is rapidly transforming the world,
 enabling machines to perform tasks that traditionally require human
 intelligence. From voice assistants to personalized recommendations, AI is
@@ -6515,12 +6515,12 @@ AI systems use techniques like machine learning and deep learning to solve
 problems and make decisions, often exceeding human capabilities in speed
 and accuracy.
 """
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = CharacterTextSplitter.from_huggingface_
 tokenizer(tokenizer,chunk_size=50, chunk_overlap=5, separator='\n')
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6578,7 +6578,7 @@ In this example, we initialize RecursiveCharacterTextSplitter with chunk\_size=3
 
 ```python
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-## Example text
+### Example text
 text = """Artificial intelligence (AI) is rapidly transforming the world,
 enabling machines to perform tasks that traditionally require human
 intelligence. From voice assistants to personalized recommendations, AI is
@@ -6587,11 +6587,11 @@ AI systems use techniques like machine learning and deep learning to solve
 problems and make decisions, often exceeding human capabilities in speed
 and accuracy.
 """
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = RecursiveCharacterTextSplitter(chunk_size=300, chunk_overlap=30)
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6660,11 +6660,11 @@ Chunk 3:
 ```
 
 ```python
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = TokenTextSplitter(chunk_size=25, chunk_overlap=5)
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6719,7 +6719,7 @@ In the example below, we have initialized SpacyTextSplitter with chunk\_size=200
 from langchain\_text\_splitters import SpacyTextSplitter
 
 ```txt
-## Example text
+### Example text
 text = """Artificial intelligence (AI) is rapidly transforming the world,
 enabling machines to perform tasks that traditionally require human
 intelligence. From voice assistants to personalized recommendations, AI is
@@ -6728,11 +6728,11 @@ AI systems use techniques like machine learning and deep learning to solve
 problems and make decisions, often exceeding human capabilities in speed
 and accuracy.
 """
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = SpacyTextSplitter(chunk_size=200, chunk_overlap=5)
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -6859,13 +6859,13 @@ text = """Artificial intelligence (AI) is rapidly transforming the world, enabli
 AI systems use techniques like machine learning and deep learning to solve problems and make decisions, often exceeding human capabilities in speed and accuracy.
 
 ```r
-## Initialize the Text Splitter
+### Initialize the Text Splitter
 splitter = SentenceTransformersTokenTextSplitter(tokens_per_chunk=50,
 chunk_overlap=5)
 ```
 
 ```txt
-## Split the text
+### Split the text
 chunks = splitter.split_text(text)
 ```
 
@@ -6908,7 +6908,7 @@ In the example below, we begin with a sample JSON structure that contains sectio
 
 ```python
 from langchain_text_splitters import RecursiveJsonSplitter
-## Example JSON data
+### Example JSON data
 json_data = {
 "htmlBasics": {
 ```
@@ -6973,11 +6973,11 @@ resolutions.",
 1
 }
 }
-## Initialize the RecursiveJsonSplitter
+### Initialize the RecursiveJsonSplitter
 splitter = RecursiveJsonSplitter(max_chunk_size=500)
-## Split the JSON data
+### Split the JSON data
 chunks = splitter.split_json(json_data)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7022,10 +7022,10 @@ To handle this, we can enable list splitting by passing the option convert\_list
 Here’s the modified code snippet demonstrating this:
 
 ```python
-## <...same code here as earlier..>
-## Split the JSON data
+### <...same code here as earlier..>
+### Split the JSON data
 chunks = splitter.split_json(json_data, convert_lists=True)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7117,20 +7117,20 @@ Welcome to the product guide.
 
 ```python
 Chapter 7 Ts
-## Features
+### Features
 - Feature A: Easy to use
 - Feature B: Fast
-## Notes
+### Notes
 Please read the terms.
 Contact support if needed.
 """
-## Initialize the Splitter
+### Initialize the Splitter
 splitter = MarkdownHeaderTextSplitter(
 headers_to_split_on=[("#", "H1"), ("##", "H2"), ("###", "H3")]
 )
-## Split the Markdown data
+### Split the Markdown data
 chunks = splitter.split_text(md_text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7150,15 +7150,15 @@ The strip\_headers parameter controls whether the Markdown headers used for spli
 If you want the headers to be included in the output, simply set strip\_headers=False when initializing MarkdownHeaderTextSplitter. In the example below, we disable this parameter, and the output chunks now contain the headers along with the associated text:
 
 ```python
-## <...same code here as earlier..>
-## Initialize the Splitter
+### <...same code here as earlier..>
+### Initialize the Splitter
 splitter = MarkdownHeaderTextSplitter(
 headers_to_split_on=[("#", "H1"), ("##", "H2"), ("###", "H3")],
 strip_headers = False
 )
-## Split the Markdown data
+### Split the Markdown data
 chunks = splitter.split_text(md_text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7186,15 +7186,15 @@ If you want each individual line under a header to be returned as a separate chu
 The example below demonstrates this behavior. Pay close attention to Chunks 2 and 3—they both belong to the same H2 header (Features) but are returned as individual chunks:
 
 ```python
-## <...same code here as earlier..>
-## Initialize the Splitter
+### <...same code here as earlier..>
+### Initialize the Splitter
 splitter = MarkdownHeaderTextSplitter(
 headers_to_split_on=[("#", "H1"), ("##", "H2"), ("###", "H3")],
 return_each_line = True
 )
-## Split the Markdown data
+### Split the Markdown data
 chunks = splitter.split_text(md_text)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7266,7 +7266,7 @@ We then use the split\_text() method to split this HTML string, which returns a 
 from langchain\_text\_splitters import HTMLHeaderTextSplitter
 
 ```erb
-## Example HTML data
+### Example HTML data
 html_data = """
 <html>
 <body>
@@ -7304,17 +7304,17 @@ html_data = """
 </body>
 </html>
 """
-## Initialize the Splitter
+### Initialize the Splitter
 splitter = HTMLHeaderTextSplitter(headers_to_split_on=[("h1", "Header 1"),
 ("h2", "Header 2"),
-## Split the HTML data
+### Split the HTML data
 chunk_html = splitter.split_text(html_data)
 ```
 
 ## Chapter 7 Ts
 
 ```txt
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunk_html):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7353,13 +7353,13 @@ If you want each HTML element, such as list items (&lt;li&gt;) or table entries(
 In the output below, you can see that each individual item, such as “Wake up,”
 “Exercise,” and “Breakfast,” is now returned as its own chunk. (For brevity, some parts of
 the output have been truncated.)
-## <...same code here as earlier..>
-## Initialize the Splitter
+### <...same code here as earlier..>
+### Initialize the Splitter
 splitter = HTMLHeaderTextSplitter(headers_to_split_on=[("h1", "Header 1"),
 ("h2", "Header 2"),
-## Split the HTML data
+### Split the HTML data
 chunk_html = splitter.split_text(html_data)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunk_html):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7402,19 +7402,19 @@ from langchain_text_splitters import HTMLHeaderTextSplitter
 ```
 
 ```txt
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
 ```
 
 ```txt
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "routine.html")
-## Initialize the Splitter
+### Initialize the Splitter
 splitter = HTMLHeaderTextSplitter(headers_to_split_on=[("h1", "Header 1"),
 ("h2", "Header 2"),
-## Split the HTML data
+### Split the HTML data
 chunk_html = splitter.split_text_from_file(file_path)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunk_html):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7428,14 +7428,14 @@ In the example below, we use the LangChain documentation URL and pass it to spli
 
 ```python
 from langchain_text_splitters import HTMLHeaderTextSplitter
-## HTML URL
+### HTML URL
 html_url = "https://python.langchain.com/docs/tutorials/"
-## Initialize the Splitter
+### Initialize the Splitter
 splitter = HTMLHeaderTextSplitter(headers_to_split_on=[("h2", "Header 2"),
 ("h3", "Header 3")], return_each_element=True)
-## Split the HTML data
+### Split the HTML data
 chunk_html = splitter.split_text_from_url(html_url)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunk_html):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7492,7 +7492,7 @@ In this example, we use the same HTML data and split it with HTMLSectionSplitter
 pip install lxml
 
 ```txt
-## Example HTML data
+### Example HTML data
 html_data = """
 <html>
 <body>
@@ -7536,12 +7536,12 @@ from langchain\_text\_splitters import HTMLSectionSplitter
 </body>
 </html>
 """
-## Initialize the Splitter
+### Initialize the Splitter
 splitter = HTMLSectionSplitter(headers_to_split_on=[("h1", "Header 1"),
 ("h2", "Header 2"),
-## Split the HTML data
+### Split the HTML data
 chunk_html = splitter.split_text(html_data)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunk_html):
 print(f"Chunk {i+1}: {chunk}\n")
 print("---")
@@ -7619,7 +7619,7 @@ The image is retained and represented using Markdown image syntax.
 from langchain\_text\_splitters import HTMLSemanticPreservingSplitter
 
 ```python
-## Sample HTML content
+### Sample HTML content
 html_data = """
 <html>
 <body>
@@ -7643,18 +7643,18 @@ portal</a>.</p>
 </body>
 </html>
 """
-## Initialize the semantic splitter
+### Initialize the semantic splitter
 splitter = HTMLSemanticPreservingSplitter(
 headers_to_split_on=[("h1", "Project"), ("h2", "Section")],
 preserve_links=True,
 preserve_images=True
 )
-## Split the HTML content
+### Split the HTML content
 chunks = splitter.split_text(html_data)
 ```
 
 ```markdown
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(chunks):
 print(f"\n--- Chunk {i + 1} ---")
 print("Content:\n", chunk.page_content)
@@ -7684,7 +7684,7 @@ To view the list of supported languages, we can iterate over the Language enum p
 from langchain\_text\_splitters import Language
 
 ```markdown
-## List of Languages Supported
+### List of Languages Supported
 for e in Language:
 print(e.value)
 ```
@@ -7709,7 +7709,7 @@ As shown in the output, the code is cleanly divided into coherent chunks, preser
 ```python
 from langchain_text_splitters import Language,
 RecursiveCharacterTextSplitter
-## Sample Python Code
+### Sample Python Code
 python_code = """
 import random
 questions = {
@@ -7733,12 +7733,12 @@ print(f"Wrong! The correct answer was {answer}.")
 Chapter 7 Ts
 print(f"Your final score: {score}/{len(questions)}")
 """
-## Initialize RecursiveCharacterTextSplitter to Split P
+### Initialize RecursiveCharacterTextSplitter to Split P
 python_splitter = RecursiveCharacterTextSplitter.from_
 language(language=Language.PYTHON, chunk_size=250, chun
-## Split Python Code
+### Split Python Code
 code_chunks = python_splitter.split_text(python_code)
-## Print chunks one by one
+### Print chunks one by one
 for i, chunk in enumerate(code_chunks):
 print(f"\n--- Chunk {i + 1} ---")
 print("Content:\n", chunk)
@@ -8004,18 +8004,18 @@ from langchain_openai import OpenAIEmbeddings
 ```
 
 ```txt
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 ```
 
 ```txt
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
 ```
 
 ```txt
-## Create embedding
+### Create embedding
 embeddings = embeddings_model.embed_query("What was the name mentioned in
 the conversation?")
 ```
@@ -8042,7 +8042,7 @@ Output
 ```
 
 ```txt
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
 ```
 
@@ -8095,12 +8095,12 @@ number of input texts (i.e., 6):
 import os
 from dotenv import load_dotenv
 from langchain_openai import OpenAIEmbeddings
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
-## List of Texts
+### List of Texts
 text_list =[
 "I love dogs!",
 "What! Are you serious?",
@@ -8109,9 +8109,9 @@ text_list =[
 "Hello World!",
 "Cat caught the mouse, but it escaped!"
 1
-## Create embedding
+### Create embedding
 embeddings_list = embeddings_model.embed_documents(text_list)
-## Print Output
+### Print Output
 print("Number of Embeddings:",len(embeddings_list))
 268
 ```
@@ -8162,7 +8162,7 @@ ${ \sf o s \: . e n v i r o n [ \: \verb ^ { m } O P E N A I \_ A P I \_ K E Y \
 
 ```txt
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
-## List of Texts
+### List of Texts
 text_list =[
 "I love dogs!",
 "What! Are you serious?",
@@ -8171,9 +8171,9 @@ text_list =[
 "Hello World!",
 "Cat caught the mouse, but it escaped!"
 1
-## Create embedding
+### Create embedding
 embeddings_list = await embeddings_model.aembed_documents(text_list)
-## Print Output
+### Print Output
 print(embeddings_list)
 ```
 
@@ -8190,7 +8190,7 @@ The official Hugging Face partner package langchain-huggingface provides two mod
 This is a good option if you want to use free embedding models in your application or experiment with embeddings without incurring charges for paid models. Let us see examples of each.
 
 ```txt
-## Print embeddings
+### Print embeddings
 print(embedding_result[:4])
 ```
 
@@ -8213,13 +8213,13 @@ The example below shows the use of HuggingFaceEmbeddings with sentencetransforme
 from langchain\_huggingface.embeddings import HuggingFaceEmbeddings
 
 ```txt
-## Initializing Embedding Model
+### Initializing Embedding Model
 embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-
 mpnet--
 ```
 
 ```txt
-## Create embeddings for sample text
+### Create embeddings for sample text
 embedding_result = embeddings.embed_query("Sun is shining bright")
 ```
 
@@ -8243,12 +8243,12 @@ In the example below, we initialize the HuggingFaceEndpointEmbeddings client wit
 import os
 from dotenv import load_dotenv
 from langchain_huggingface.embeddings import HuggingFaceEndpointEmbeddings
-## Loading HuggingFace Hub API key from env file into an environment
+### Loading HuggingFace Hub API key from env file into an environment
 variable
 load_dotenv()
 os.environ["HUGGINGFACEHUB_API_TOKEN"] = os.getenv('HUGGINGFACEHUB
 API_TOKEN')
-## Initializing Embedding Endpoint Client
+### Initializing Embedding Endpoint Client
 embeddings = HuggingFaceEndpointEmbeddings(model="sentence-transformers/
 ```
 
@@ -8259,7 +8259,7 @@ Output:
 ```
 
 ```txt
-## Create embeddings for sample text
+### Create embeddings for sample text
 embedding_result = embeddings.embed_query("Sun is shining bright")
 ```
 
@@ -8397,12 +8397,12 @@ import os
 from dotenv import load_dotenv
 from langchain_openai import OpenAIEmbeddings
 from langchain_core.vectorstores import InMemoryVectorStore
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
-## Initialize with an embedding model
+### Initialize with an embedding model
 vector_store = InMemoryVectorStore(embedding=embeddings_model)
 ```
 
@@ -8419,7 +8419,7 @@ In the example below, we create a list of LangChain Documents and then pass it t
 from langchain\_core.documents import Document
 
 ```txt
-## Define documents with metadata
+### Define documents with metadata
 docs = [
 Document(
 page_content="LangChain enables LLM orchestration for
@@ -8440,7 +8440,7 @@ Document(
 page_content="LangChain Vector Store is used to save embeddings.",
 metadata={"source": "blog", "topic": "LangChain"}
 ]
-## Add documents to vector store with custom IDs
+### Add documents to vector store with custom IDs
 vector_store.add_documents(docs, ids=["doc1", "doc2", "doc3","doc4"])
 Output:
 ['doc1', 'doc2', 'doc3', 'doc4']
@@ -8465,19 +8465,19 @@ The add\_texts() method takes a list of texts as input and adds them to the vect
 In the example below, we continue using the same InMemoryVectorStore initialized earlier. We define a list of raw texts and associated metadata and then pass them to the add\_texts() method along with corresponding IDs. This adds the entries to the vector store:
 
 ```python
-## Define raw texts
+### Define raw texts
 texts = [
 "LangChain supports chaining LLM tools and components.",
 "Vector stores allow for semantic search using embeddings.",
 "InMemoryVectorStore is useful for fast prototyping.
 ]
-## Optionally, define metadata for each text
+### Optionally, define metadata for each text
 metadatas = [
 {"source": "blog", "category": "LangChain"},
 {"source": "docs", "category": "Search"},
 {"source": "guide", "category": "Testing"}
 ]
-## Add texts to vector store with metadata and IDs
+### Add texts to vector store with metadata and IDs
 vector_store.add_texts(texts=texts, metadatas=metadatas, ids=["t1",
 "t2", "t3"])
 ```
@@ -8492,7 +8492,7 @@ Output:
 Let’s take a moment to check the entries of the InMemoryVectorStore done so far. The following snippet prints all entries stored so far, including those added using the add\_ documents() and add\_texts() methods:
 
 ```python
-## Print Entries of Vector DB
+### Print Entries of Vector DB
 for index, (id, doc) in enumerate(vector_store.store.items()):
 print(f"ID: {id}")
 print(f"Content: {doc['text']}")
@@ -8547,12 +8547,12 @@ The delete() method in InMemoryVectorStore allows you to remove one or more entr
 In the example below, we delete two entries by passing their IDs (“doc2” and “t1”) to the delete() method. After deletion, we print all remaining entries to confirm that these items have been removed:
 
 ```txt
-## Delete Embedding from Vector Store
+### Delete Embedding from Vector Store
 vector_store.delete(ids=["doc2","t1"])
 ```
 
 ```python
-## Print Entries of Vector DB
+### Print Entries of Vector DB
 for index, (id, doc) in enumerate(vector_store.store.items()):
 print(f"ID: {id}")
 print(f"Content: {doc['text']}")
@@ -8609,10 +8609,10 @@ In the example below, we pass a query and k=2 as input parameters to the similar
 Observe that, keyword-wise, this query does not match the data in InMemoryVectorStore we have added so far in the above examples. Yet in the output, we can see that it has correctly fetched the top two documents via semantic search:
 
 ```python
-## Perform a similarity search
+### Perform a similarity search
 results = vector_store.similarity_search("How do I query DB with
 similarity?", k=2)
-## Print Search Results
+### Print Search Results
 print("Search Results:")
 for doc in results:
 print(f"- Content: {doc.page_content}")
@@ -8630,7 +8630,7 @@ Metadata: {'source': 'docs', 'category': 'Search'}
 You can perform a similarity search asynchronously using the asimilarity\_search() method:
 
 ```txt
-## Asynchronously Perform a similarity search
+### Asynchronously Perform a similarity search
 results = await vector_store.asimilarity_search("How do I query DB with
 similarity?", k=2)
 ```
@@ -8644,15 +8644,15 @@ The similarity\_search\_by\_vector() method is similar to similarity\_search() d
 In the example below, we first convert the query string into a vector using the embedding model and then pass it to the similarity\_search\_by\_vector() method. The search result is exactly the same as we saw in the previous example:
 
 ```txt
-## Embed the query into a vector
+### Embed the query into a vector
 query = "How do I query DB with similarity?"
 ```
 
 ```python
 query_vector = embeddings_model.embed_query(query)
-## Perform similarity search by vector
+### Perform similarity search by vector
 results = vector_store.similarity_search_by_vector(query_vector, k=2)
-## Print Search Results
+### Print Search Results
 print("Search Results:")
 for doc in results:
 print(f"- Content: {doc.page_content}")
@@ -8674,7 +8674,7 @@ Chate Embeddadect Ste
 The asimilarity\_search\_by\_vector() method is the asynchronous variant for performing similarity searches using a precomputed vector query:
 
 ```txt
-## Perform similarity search by vector
+### Perform similarity search by vector
 results = await vector_store.asimilarity_search_by_vector(query_
 vector, k=2)
 ```
@@ -8692,10 +8692,10 @@ search query:
 ```
 
 ```python
-## Perform search and return similarity scores
+### Perform search and return similarity scores
 results = vector_store.similarity_search_with_score("How do I query DB with
 similarity?", k=2)
-## Print Search Results
+### Print Search Results
 print("Search Results:")
 for doc, score in results:
 print(f"- Content: {doc.page_content}")
@@ -8716,7 +8716,7 @@ Score: 0.3195
 You can use the asimilarity\_search\_with\_score() method to perform a similarity search with scores asynchronously:
 
 ```python
-## Asynchronously Perform search and return similarity scores
+### Asynchronously Perform search and return similarity scores
 results = await vector_store.asimilarity_search_with_score("How do I query
 DB with similarity?", k=2)
 ```
@@ -8739,7 +8739,7 @@ with similarity?", k=2)
 ```
 
 ```txt
-## Print Search Results
+### Print Search Results
 print("Search Results:")
 for doc in results:
 print(f"- Content: {doc.page_content}")
@@ -8762,7 +8762,7 @@ Metadata: {'source': 'blog', 'topic': 'LangChain'}
 You can also perform MMR search asynchronously using the amax\_marginal\_relevance\_ search() method:
 
 ```python
-## Perform Max Marginal Relevance Search
+### Perform Max Marginal Relevance Search
 results = await vector_store.amax_marginal_relevance_search("How do I query
 DB with similarity?", k=2)
 ```
@@ -8783,24 +8783,24 @@ from dotenv import load_dotenv
 from langchain_openai import OpenAIEmbeddings
 from langchain_core.vectorstores import InMemoryVectorStore
 from langchain_core.documents import Document
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
-## Prepare documents with metadata
+### Prepare documents with metadata
 documents = [
 Document(page_content="LangChain helps with LLM orchestration.",
 metadata={"source": "doc1"}),
 Document(page_content="Vector stores allow efficient semantic search.",
 metadata={"source": "doc2"}),
 ]
-## Create vector store from documents
+### Create vector store from documents
 vector_store = InMemoryVectorStore.from_documents(documents,
 embeddings_model)
-## Run a simple similarity search
+### Run a simple similarity search
 results = vector_store.similarity_search("What does vector DB do?", k=1)
-## Print Search Results
+### Print Search Results
 ```
 
 ```txt
@@ -8827,7 +8827,7 @@ Metadata: {'source': 'doc2'}
 Similarly, to create a vector store asynchronously from a list of documents, you can use the afrom\_documents() method:
 
 ```txt
-## Asynchronously create vector store from documents
+### Asynchronously create vector store from documents
 vector_store = await InMemoryVectorStore.afrom_documents(documents,
 embeddings_model)
 ```
@@ -8854,24 +8854,24 @@ from langchain_core.vectorstores import InMemoryVectorStore
 ```toml
 Chate Embeddadect Ste
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initializing OpenAI Embedding Model
+### Initializing OpenAI Embedding Model
 embeddings_model = OpenAIEmbeddings(model="text-embedding-3-large")
-## Text list
+### Text list
 texts = [
 "LangChain simplifies building apps with LLMs.",
 "Embeddings are numerical representations of text.",
 ]
-## Optional metadata
+### Optional metadata
 metadatas = [
 {"topic": "langchain"},
 {"topic": "embeddings"},
 ]
-## Create vector store from plain texts
+### Create vector store from plain texts
 vector_store = InMemoryVectorStore.from_texts(texts, embedding=embeddings_
 model, metadatas=metadatas)
-## Run similarity search
+### Run similarity search
 results = vector_store.similarity_search("How are LLMs used?", k=1)
-## Print Search Results
+### Print Search Results
 print("Search Results:")
 for doc in results:
 print(f"- Content: {doc.page_content}")
@@ -8926,12 +8926,12 @@ from dotenv import load_dotenv
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 from langchain_core.documents import Document
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Set persistence directory
+### Set persistence directory
 PERSIST_DIR = "chroma_store"
-## Create LangChain Documents
+### Create LangChain Documents
 documents = [
 Document(page_content="LangChain integrates with many vector stores.",
 metadata={"topic": "vectorstore", "source": "doc1"}),
@@ -8942,9 +8942,9 @@ Document(page_content="OpenAI embeddings can be used to embed text for
 similarity search.",
 metadata={"topic": "embeddings", "source": "doc3"})
 ]
-## Initialize Embeddings
+### Initialize Embeddings
 embeddings = OpenAIEmbeddings()
-## Create and persist the Documents in Vector Store
+### Create and persist the Documents in Vector Store
 vectorstore = Chroma.from_documents(
 documents=documents,
 ```
@@ -8974,14 +8974,14 @@ import os
 from dotenv import load_dotenv
 from langchain_chroma import Chroma
 from langchain_openai import OpenAIEmbeddings
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Re-initialize embeddings
+### Re-initialize embeddings
 embeddings = OpenAIEmbeddings()
-## Directory Location of Vector Store
+### Directory Location of Vector Store
 PERSIST_DIR = "chroma_store"
-## Load the persisted vector store
+### Load the persisted vector store
 vectorstore = Chroma(
 embedding_function=embeddings,
 persist directory=PERSIST DIR
@@ -8989,10 +8989,10 @@ persist directory=PERSIST DIR
 
 ```python
 )
-## Regular Similarity Search
+### Regular Similarity Search
 results = vectorstore.similarity_search("Which database supports
 persistence?", k=2)
-## Print Search Results
+### Print Search Results
 print("Similarity Search Results:")
 for doc in results:
 print(f"- Content: {doc.page_content}")
@@ -9014,7 +9014,7 @@ In the following example, we reuse the same query from the previous section and 
 By comparing this output with the previous example, you can observe that only the document tagged with the topic “chroma” appears in the results:
 
 ```hcl
-## Similarity Search with Metadata Filter
+### Similarity Search with Metadata Filter
 filtered_results = vectorstore.similarity_search(
 query="Which database supports persistence?",
 k=2,
@@ -9023,7 +9023,7 @@ filter={"topic": "chroma"}
 ```
 
 ```txt
-## Print Search Results
+### Print Search Results
 print("Similarity Search Results:")
 for doc in filtered_results:
 print(f"- Content: {doc.page content}")
@@ -9120,12 +9120,12 @@ from langchain_openai import OpenAIEmbeddings
 ```
 
 ```txt
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define a collection name
+### Define a collection name
 collection_name = "test_collection"
-## Create Chroma Vector Store
+### Create Chroma Vector Store
 vectorstore = Chroma(
 embedding_function=OpenAIEmbeddings(),
 persist directory="chroma db",
@@ -9146,13 +9146,13 @@ Finally, we create the schema by calling the create\_schema() method. Once you r
 from langchain\_classic.indexes import SQLRecordManager
 
 ```bazel
-## Define a namespace name
+### Define a namespace name
 namespace = f"chroma/{collection_name}"
-## Initialize SQLRecordManager
+### Initialize SQLRecordManager
 record_manager = SQLRecordManager(
 namespace, db_url="sqlite:///record_manager.sq1'
 )
-## Create Schema
+### Create Schema
 record_manager.create_schema()
 ```
 
@@ -9164,10 +9164,10 @@ We will use this utility function at various points in our examples to quickly c
 
 ```python
 def print_vector_store_content():
-# Get content of vector store
+## Get content of vector store
 vector_store_content = vectorstore.get(include=["documents",
 "metadatas"])
-# Check if store is empty
+## Check if store is empty
 if not vector_store_content["documents"] or not vector_store_
 content["metadatas"]:
 print("\nVector Store is Empty!\n")
@@ -9225,17 +9225,17 @@ from langchain_classic.indexes import index
 ```
 
 ```python
-## Define LangChain Documents
+### Define LangChain Documents
 doc1 = Document(page_content="Vector Stores are used to build RAG
 applications.", metadata={"book": "doc1"})
 doc2 = Document(page_content="LLM is built on Transformer architecture.",
 metadata={"book": "doc2"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc1, doc2], record_manager, vectorstore,
 cleanup="full", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 2, 'num_updated': 0, 'num_skipped': 0, 'num
@@ -9264,15 +9264,15 @@ num\_added = 1 → corresponds to the new document doc3.
 This confirms the behavior of Full cleanup mode, where duplicates are prevented and deleted source documents are also deleted from the vector store:
 
 ```python
-## Define LangChain Documents
+### Define LangChain Documents
 doc3 = Document(page_content="Python is preferred language for AI/ML",
 metadata={"book": "doc3"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc1, doc3], record_manager, vectorstore,
 cleanup="full", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 1, 'num_updated': 0, 'num_skipped': 1, 'num
@@ -9306,18 +9306,18 @@ In the indexing result below, you can see num\_deleted is 2, which means the two
 This is expected behavior because in “full” mode, the Indexing API removes all documents that are no longer present at the source. Since we passed an empty list, it interpreted this as “all source documents have been deleted” and cleared the vector store:
 
 ```txt
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([], record_manager, vectorstore, cleanup="full",
 source_id_key="book")
 ```
 
 ```julia
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
 ```
 
 ```txt
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 ```
 
@@ -9355,9 +9355,9 @@ So far, this looks just like Full mode, but the difference will be clear in the 
 ```python
 from langchain_core.documents import Document
 from langchain_classic.indexes import index
-## Clear Vector Store
+### Clear Vector Store
 clear_vector_store()
-## Create LangChain Documents
+### Create LangChain Documents
 python_doc1 = Document(page_content="Python use dynamic typing.",
 metadata={"book": "python"})
 python_doc2 = Document(page_content="Python use indentation syntax.",
@@ -9370,12 +9370,12 @@ metadata={"book": "java"})
 Chate Embeddadect Ste
 java_doc2 = Document(page_content="Java use JVM to compile.",
 metadata={"book": "java"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 index_results = index([python_doc1, python_doc2, java_doc1, java_doc2],
 record_manager, vectorstore, cleanup="scoped_full", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 4, 'num_updated': 0, 'num_skipped': 0, 'num
@@ -9398,15 +9398,15 @@ Now, we index a new document for the java group by using “scoped\_full” mode
 ```python
 If we had used “full” cleanup mode instead, all documents (including the Python
 ones) would have been deleted:
-## Create LangChain Document
+### Create LangChain Document
 java_doc3 = Document(page_content="Java supports multithreading.",
 metadata={"book": "java"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([java_doc3], record_manager, vectorstore,
 cleanup="scoped_full", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 1, 'num_updated': 0, 'num_skipped': 0, 'num_
@@ -9437,21 +9437,21 @@ Just like the earlier example, we start by clearing the vector store. We then in
 ```python
 from langchain_core.documents import Document
 from langchain_classic.indexes import index
-## Clear Vector Store
+### Clear Vector Store
 clear_vector_store()
-## Create LangChain Documents
+### Create LangChain Documents
 doc1 = Document(page_content="Vector Stores are used to build RAG
 applications.", metadata={"book": "doc1"})
 doc2 = Document(page_content="LLM is built on Transformer architecture.",
 metadata={"book": "doc2"})
 doc3 = Document(page_content="Python is preferred language for AI/ML",
 metadata={"book": "doc3"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc1, doc2, doc3], record_manager, vectorstore,
 cleanup="incremental", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 3, 'num_updated': 0, 'num_skipped': 0, 'num_
@@ -9495,28 +9495,28 @@ Also note that doc1, which was not included in the second indexing, is not delet
 Overall, two documents were added, one skipped, and one deleted, which is reflected in both the indexing results and the vector store content:
 
 ```txt
-## Modify 2nd LangChain Documents
+### Modify 2nd LangChain Documents
 doc2 = Document(page_content="LLM has a context window.", metadata={"book":
 "doc2"})
 ```
 
 ```txt
-## Create 4th LangChain Documents
+### Create 4th LangChain Documents
 doc4 = Document(page_content="Java use JVM to compile code ",
 metadata={"book": "doc4"})
 ```
 
 ```txt
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc2, doc3, doc4], record_manager, vectorstore,
 ```
 
 ```txt
 Chate Embeddadect Ste
 cleanup="incremental", source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 2, 'num_updated': 0, 'num_skipped': 1, 'num_
@@ -9545,17 +9545,17 @@ In this example, after resetting the vector store, we first create a LangChain D
 ```python
 from langchain_core.documents import Document
 from langchain_classic.indexes import index
-## Clear Vector Store
+### Clear Vector Store
 clear_vector_store()
-## Create LangChain Document
+### Create LangChain Document
 doc1 = Document(page_content="Vector Stores are used to build RAG
 applications.", metadata={"book": "doc1"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc1], record_manager, vectorstore, cleanup=None,
 source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 1, 'num_updated': 0, 'num_skipped': 0, 'num_
@@ -9574,15 +9574,15 @@ Here, we modify the content of doc1 and reindex it in the vector store with a cl
 ```python
 not deleted, resulting in two copies of doc1 in the vector store. This is confirmed by the
 vector store content in the output:
-## Modify LangChain Documents
+### Modify LangChain Documents
 doc1 = Document(page_content="Vector Store stores embeddings",
 metadata={"book": "doc1"})
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index([doc1], record_manager, vectorstore, cleanup=None,
 source_id_key="book")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Print Vector Store Content
+### Print Vector Store Content
 print_vector_store_content()
 Output:
 Indexing Result: {'num_added': 1, 'num_updated': 0, 'num_skipped': 0, 'num_
@@ -9633,29 +9633,29 @@ from langchain\_openai import OpenAIEmbeddings
 ```python
 from langchain_classic.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-## Loading OpenAI API key from env file into an environment variabl
+### Loading OpenAI API key from env file into an environment variabl
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "example.txt")
-## Load the document from a .txt file
+### Load the document from a .txt file
 loader = TextLoader(file_path)
 documents = loader.load()
-## Split the document into chunks
+### Split the document into chunks
 splitter = RecursiveCharacterTextSplitter(
 chunk size=150,
 chunk_overlap=5 # Overlap between chunks
 split_docs = splitter.split_documents(documents)
-## Create & persist the Chroma vector store from documents
+### Create & persist the Chroma vector store from documents
 vectorstore = Chroma.from_documents(
 documents=split_docs,
 embedding=OpenAIEmbeddings(model="text-embedding-3-smal1"),
 persist_directory="chroma_store",
 collection name = "test collection"
 )
-## Check the Content of Chroma Vector Store
+### Check the Content of Chroma Vector Store
 results = vectorstore.get()
 for doc, meta in zip(results["documents"], results["metadatas"]):
 print("Document Content:", doc)
@@ -9712,25 +9712,25 @@ from langchain_openai import OpenAIEmbeddings
 from langchain_classic.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_classic.indexes import SQLRecordManager, index
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Get the current working directory
+### Get the current working directory
 cwd = os.getcwd()
-## Construct the full path to the file
+### Construct the full path to the file
 file_path = os.path.join(cwd, "documents", "example.txt")
-## Load the document from a .txt file
+### Load the document from a .txt file
 loader = TextLoader(file_path)
 documents = loader.load()
-## Split the document into chunks
+### Split the document into chunks
 splitter = RecursiveCharacterTextSplitter(
 chunk_size=150,
 chunk_overlap=5
 )
 split_docs = splitter.split_documents(documents)
-## Define a collection name
+### Define a collection name
 collection_name = "test_collection"
-## Create Chroma Vector Store
+### Create Chroma Vector Store
 vectorstore = Chroma(
 embedding_function=OpenAIEmbeddings(model="text-embedding-3-smal1"),
 persist_directory="chroma_db",
@@ -9739,20 +9739,20 @@ persist_directory="chroma_db",
 ```python
 collection name=collection name
 )
-## Define a namespace name
+### Define a namespace name
 namespace = f"chroma/{collection_name}"
-## Initialize SQLRecordManager
+### Initialize SQLRecordManager
 record_manager = SQLRecordManager(
 namespace, db_url="sqlite:///record_manager.sq1'
 )
-## Create Schema
+### Create Schema
 record_manager.create_schema()
-## Index Documents in Vector Store
+### Index Documents in Vector Store
 indexing_results = index(split_docs, record_manager, vectorstore,
 cleanup="incremental", source_id_key="source")
-## Print Indexing Result
+### Print Indexing Result
 print("Indexing Result:", indexing_results)
-## Check the Content of Chroma Vector Store
+### Check the Content of Chroma Vector Store
 results = vectorstore.get()
 print("\n")
 for doc, meta in zip(results["documents"], results["metadatas"]):
@@ -9845,10 +9845,10 @@ from langchain\_core.prompts import FewShotPromptTemplate, PromptTemplate
 from langchain\_openai import OpenAIEmbeddings
 
 ```txt
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create Few Shot Example Pool
+### Create Few Shot Example Pool
 few_shot_examples
 {
 "review": "This smartwatch exceeded my expectations with its sleek
@@ -9901,19 +9901,19 @@ felt great!",
 "sentiments": "The user review is Positive",
 },
 ]
-## Create Prompt Template that complies above Examples
+### Create Prompt Template that complies above Examples
 few_shot_example_prompt
 input_variables=["review", "sentiments"],
 template="User Review: {review}\n{sentiments}",
 )
-## Create Semantic Similarity Example Selector
+### Create Semantic Similarity Example Selector
 example_selector = SemanticSimilarityExampleSelector.from_examples(
 examples=few_shot_examples,
 embeddings=OpenAIEmbeddings(),
 vectorstore_cls=Chroma,
 k=4,
 )
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 ```
 
 ```txt
@@ -9923,7 +9923,7 @@ example selector=example selector,
 example_prompt=few_shot_example_prompt ,
 suffix="User Review: {user_review}",
 input_variables=["user_review"],
-## Invoke Few Shot Prompt Template and Print
+### Invoke Few Shot Prompt Template and Print
 prompt = few_shot_prompt_template.invoke({"user_review": "I liked the
 watch, it is sleek and modern. But the dial could have been bigger"})
 print(prompt.to_string())
@@ -9976,10 +9976,10 @@ from langchain_core.example_selectors import
 MaxMarginalRelevanceExampleSelector
 from langchain_core.prompts import FewShotPromptTemplate, PromptTemplate
 from langchain_openai import OpenAIEmbeddings
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create Few Shot Example Pool
+### Create Few Shot Example Pool
 few_shot_examples
 {
 "review": "This smartwatch exceeded my expectations with its sleek
@@ -10038,19 +10038,19 @@ felt great!",
 "sentiments": "The user review is Positive",
 },
 ]
-## Create Prompt Template that complies above Examples
+### Create Prompt Template that complies above Examples
 few_shot_example_prompt
 input_variables=["review", "sentiments"],
 template="User Review: {review}\n{sentiments}",
 )
-## Create Max Marginal Relevance Example Selector
+### Create Max Marginal Relevance Example Selector
 example_selector = MaxMarginalRelevanceExampleSelector.from_examples(
 examples=few shot examples,
 embeddings=OpenAIEmbeddings(),
 vectorstore_cls=Chroma,
 k=4
 )
-## Create Few Shot Prompt Template
+### Create Few Shot Prompt Template
 few_shot_prompt_template
 example_selector=example_selector,
 example_prompt=few_shot_example_prompt ,
@@ -10197,10 +10197,10 @@ from langchain_core.documents import Document
 ```
 
 ```python
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## List of LangChain Documents
+### List of LangChain Documents
 documents = [
 Document(
 page_content="Mars is often called the Red Planet due to its
@@ -10236,7 +10236,7 @@ page_content="Sleep is essential for maintaining both physical and
 mental well-being.",
 metadata={"topic": "health"}
 ]
-## Create Chroma Vector Store
+### Create Chroma Vector Store
 vectorstore = Chroma.from_documents(
 documents=documents,
 embedding=OpenAIEmbeddings()
@@ -10248,7 +10248,7 @@ embedding=OpenAIEmbeddings()
 Next, to create a LangChain Retriever from the Chroma Vector Store, we simply use the as\_retriever() method, as shown in the snippet below:
 
 ```txt
-## Convert vector store into retriever
+### Convert vector store into retriever
 retriever = vectorstore.as_retriever()
 ```
 
@@ -10285,13 +10285,13 @@ In the above setup, we did not explicitly use any parameters while initializing 
 With this understanding, let us initialize the previous vector store again with search\_type as “similarity” and k=2 in search\_kwargs. Although the default search strategy remains the same, this time, the top two matching documents are returned:
 
 ```txt
-## Convert vector store into retriever
+### Convert vector store into retriever
 retriever = vectorstore.as_retriever(search_type="similarity", search_
 kwargs={"k": 2})
 ```
 
 ```txt
-## Invoke Retrievers
+### Invoke Retrievers
 retriever.invoke("What is importance of fruits")
 ```
 
@@ -10313,18 +10313,18 @@ Here, we pass search\_type as “similarity\_score\_threshold” and also set sc
 When this retriever is invoked with an input query, only one document qualifies for this threshold score and is returned as output:
 
 ```txt
-## Convert vector store into retriever
+### Convert vector store into retriever
 retriever = vectorstore.as_retriever(search_type="similarity_score_
 threshold", search_kwargs={"score_threshold": 0.7})
-## Invoke Retrievers
+### Invoke Retrievers
 retriever.invoke("What is importance of fruits")
 ```
 
 ```python
-## Convert vector store into retriever
+### Convert vector store into retriever
 retriever = vectorstore.as_retriever(search_type="mmr", search_
 kwargs={"k": 3})
-## Invoke Retrievers
+### Invoke Retrievers
 retriever.invoke("What is importance of fruits")
 ```
 
@@ -10369,21 +10369,21 @@ from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Create Prompt Template
+### Create Prompt Template
 prompt = ChatPromptTemplate.from_template(
 """Answer following question using only below context:
 Context: {context}
 Question: {question}"""
 )
-## Function To Concatenate Documents
+### Function To Concatenate Documents
 def format_docs(docs):
 return "\n\n".join(doc.page_content for doc in docs)
-## Create retriever
+### Create retriever
 retriever = vectorstore.as_retriever(
 search_type="similarity",
 ```
@@ -10392,22 +10392,22 @@ search_type="similarity",
 Chapter 9 R
 search_kwargs={"k": 2}
 )
-## Input question
+### Input question
 question = "What is importance of fruits?"
-## Convert vector store into retriever
+### Convert vector store into retriever
 retrieved_docs = retriever.invoke(question)
-## Format documents into context string
+### Format documents into context string
 context = format_docs(retrieved_docs)
-## Create prompt input
+### Create prompt input
 prompt_input = {
 "context": context,
 'question": question
 }
-## Format prompt
+### Format prompt
 formatted_prompt = prompt.invoke(prompt_input)
-## Invoke LLM with formatted prompt
+### Invoke LLM with formatted prompt
 llm_response = llm.invoke(formatted_prompt)
-## Print result
+### Print result
 print(llm_response.content)
 ```
 
@@ -10449,12 +10449,12 @@ from langchain\_classic.retrievers import TavilySearchAPIRetriever
 
 ```txt
 Chapter 9 R
-## Load Tavily API Key into Environment Variable
+### Load Tavily API Key into Environment Variable
 load_dotenv()
 os.environ['TAVILY_API_KEY'] = os.getenv("TAVILY_API_KEY")
-## Initialize Tavily Search Retriever
+### Initialize Tavily Search Retriever
 retriever = TavilySearchAPIRetriever(k=3)
-## Invoke Retriever
+### Invoke Retriever
 retriever.invoke("How are Apple stocks performing today?")
 ```
 
@@ -10492,30 +10492,30 @@ from langchain_openai import ChatOpenAI
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_classic.retrievers import TavilySearchAPIRetriever
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 os.environ['TAVILY_API_KEY'] = os.getenv("TAVILY_API_KEY")
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Create Prompt Template
+### Create Prompt Template
 prompt = ChatPromptTemplate.from_template(
 """Answer following question using only below context:
 Context: {context}
 Question: {question}"""
 )
-## Function To Concatenate Documents
+### Function To Concatenate Documents
 def format_docs(docs):
 return "\n\n".join(doc.page content for doc in docs)
-## Initialize Tavily Search Retriever
+### Initialize Tavily Search Retriever
 retriever = TavilySearchAPIRetriever(k=3)
-## Input question
+### Input question
 question = "How are Apple stocks performing today?"
-## Invoke retriever
+### Invoke retriever
 retrieved_docs = retriever.invoke(question)
-## Format documents into context string
+### Format documents into context string
 context = format_docs(retrieved_docs)
-## Create prompt input
+### Create prompt input
 ```
 
 ```python
@@ -10524,11 +10524,11 @@ prompt_input = {
 "context": context,
 'question": question
 }
-## Format prompt
+### Format prompt
 formatted_prompt = prompt.invoke(prompt_input)
-## Invoke LLM with formatted prompt
+### Invoke LLM with formatted prompt
 llm_response = llm.invoke(formatted_prompt)
-## Print result
+### Print result
 print(llm_response.content)
 ```
 
@@ -10627,21 +10627,21 @@ $$
 ```txt
 Chapter 9 R
 os.environ['TAVILY_API_KEY'] = os.getenv("TAVILY_API_KEY")
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Initialize Tavily Search Retriever
+### Initialize Tavily Search Retriever
 retriever=TavilySearchAPIRetriever(k=2)
-## Initialize MultiQuery Retriever
+### Initialize MultiQuery Retriever
 multi_query_retriever = MultiQueryRetriever.from_llm(retriever=retriever,
 llm=llm)
-## Enable Logging
+### Enable Logging
 logging.basicConfig()
 logging.getLogger("langchain_classic.retrievers.multi_query").
 setLevel(logging.INFO)
-## Invoke MultiQuery Retriever
+### Invoke MultiQuery Retriever
 docs = multi_query_retriever.invoke("Is this the right time to purchase
 Apple stocks?")
-## Print Retrieved Documents
+### Print Retrieved Documents
 for i, doc in enumerate(docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -10696,44 +10696,44 @@ from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_classic.retrievers import TavilySearchAPIRetriever
 from langchain_classic.retrievers import MultiQueryRetriever
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 os.environ['TAVILY_API_KEY'] = os.getenv("TAVILY_API_KEY")
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Create Prompt Template
+### Create Prompt Template
 prompt = ChatPromptTemplate.from_template(
 """Answer following question using only below context:
 Context: {context}
 Question: {question}"""
 )
-## Function To Concatenate Documents
+### Function To Concatenate Documents
 def format_docs(docs):
 return "\n\n".join(doc.page_content for doc in docs)
-## Input question
+### Input question
 question = "How are Apple stocks performing today?"
-## Initialize MultiQuery Retriever
+### Initialize MultiQuery Retriever
 multi_query_retriever = MultiQueryRetriever.from_llm(
 ```
 
 ```python
 retriever=TavilySearchAPIRetriever(k=3), 11m=11m
 )
-## Invoke MultiQuery Retriever
+### Invoke MultiQuery Retriever
 retrieved_docs = multi_query_retriever.invoke(question)
-## Format documents into context string
+### Format documents into context string
 context = format_docs(retrieved_docs)
-## Create prompt input
+### Create prompt input
 prompt_input = {
 "context": context,
 "question": question
 }
-## Format prompt
+### Format prompt
 formatted_prompt = prompt.invoke(prompt_input)
-## Invoke LLM with formatted prompt
+### Invoke LLM with formatted prompt
 llm_response = llm.invoke(formatted_prompt)
-## Print result
+### Print result
 print(llm_response.content)
 ```
 
@@ -10791,10 +10791,10 @@ from dotenv import load_dotenv
 from langchain_openai import OpenAIEmbeddings
 from langchain_chroma import Chroma
 from langchain_core.documents import Document
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## List of LangChain Documents
+### List of LangChain Documents
 documents = [
 Document(
 page_content="""Top Analyst Stocks Top Smart Score Stocks Dividend
@@ -10831,16 +10831,16 @@ page_content="""Recent price changes and earnings estimate revisions
 indicate this would be a good stock for momentum investors with a
 Momentum Score of A.""",
 ]
-## Create Chroma Vector Store
+### Create Chroma Vector Store
 vectorstore = Chroma.from_documents(
 documents=documents,
 embedding=OpenAIEmbeddings()
 )
-## Convert vector store into retriever
+### Convert vector store into retriever
 retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
-## Invoke Retriever
+### Invoke Retriever
 docs=retriever.invoke("How much Apple stocks increased?")
-## Print document chunks one by one
+### Print document chunks one by one
 for i, doc in enumerate(docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -10877,21 +10877,21 @@ from langchain_openai import ChatOpenAI
 from langchain_classic.retrievers import ContextualCompressionRetriever
 from langchain_classic.retrievers.document_compressors import
 LLMChainExtractor
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Initialize LLM Chain Extractor with LLM
+### Initialize LLM Chain Extractor with LLM
 compressor = LLMChainExtractor.from_llm(llm)
-## Initialize Contextual Compression Retriever
+### Initialize Contextual Compression Retriever
 compression_retriever = ContextualCompressionRetriever(
 base_compressor=compressor, base_retriever=retriever
 )
-## Invoke Contextual Compression Retriever
+### Invoke Contextual Compression Retriever
 compressed_docs = compression_retriever.invoke("How much Apple stocks
 increased?")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(compressed_docs):
 print(f"Document {i+1}")
 ```
@@ -10903,12 +10903,12 @@ from langchain_openai import ChatOpenAI
 from langchain_classic.retrievers import ContextualCompressionRetriever
 from langchain_classic.retrievers.document_compressors import
 LLMChainFilter
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Initialize LLM Chain Filter with LLM
+### Initialize LLM Chain Filter with LLM
 356
 ```
 
@@ -10936,15 +10936,15 @@ Next, we use this LLMChainFilter and the Vector Store Retriever (we set up earli
 
 ```python
 compressor = LLMChainFilter.from_llm(llm)
-## Initialize Contextual Compression Retriever
+### Initialize Contextual Compression Retriever
 compression_retriever = ContextualCompressionRetriever(
 base_compressor=compressor, base_retriever=retriever
 )
-## Invoke Contextual Compression Retriever
+### Invoke Contextual Compression Retriever
 compressed_docs = compression_retriever.invoke(
 "How much Apple stocks increased?"
 )
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(compressed_docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -10974,14 +10974,14 @@ from langchain_openai import ChatOpenAI
 from langchain_classic.retrievers import ContextualCompressionRetriever
 from langchain_classic.retrievers.document_compressors import
 LLMListwiseRerank
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Creating OpenAI Chat Model instance
+### Creating OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.getenv('OPENAI_API_KEY'))
-## Initialize LLM Listwise Rerank with LLM
+### Initialize LLM Listwise Rerank with LLM
 compressor = LLMListwiseRerank.from_llm(llm, top_n=2)
-## Initialize Contextual Compression Retriever
+### Initialize Contextual Compression Retriever
 ```
 
 ```python
@@ -10989,10 +10989,10 @@ Chapter 9 R
 compression_retriever = ContextualCompressionRetriever(
 base compressor=compressor, base retriever=retriever
 )
-## Invoke Contextual Compression Retriever
+### Invoke Contextual Compression Retriever
 compressed_docs = compression_retriever.invoke("How much Apple stocks
 increased?")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(compressed_docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11035,13 +11035,13 @@ os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 \## Initializing OpenAI Embedding
 
 ```txt
-## Initialize Embedding Filter
+### Initialize Embedding Filter
 embeddings_filter = EmbeddingsFilter(embeddings=embeddings, similarity_
 threshold=0.85, k=2)
 ```
 
 ```txt
-## Initialize Contextual Compression Retriever
+### Initialize Contextual Compression Retriever
 ```
 
 ```python
@@ -11049,10 +11049,10 @@ Chapter 9 R
 compression_retriever = ContextualCompressionRetriever(
 base compressor=embeddings filter, base retriever=retriever
 )
-## Invoke Contextual Compression Retriever
+### Invoke Contextual Compression Retriever
 compressed_docs = compression_retriever.invoke("How much Apple stocks
 increased?")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(compressed_docs):
 print(f"Document{i+1}")
 print(f"Content: {doc.page_content}")
@@ -11151,30 +11151,30 @@ page\_content="""Global warming refers to the long-term rise in Earth's average 
 ```python
 CHAPTER 9 RETRIEVERS
 ]
-## Initialize LocalFileStore with
+### Initialize LocalFileStore with
 file_store = LocalFileStore("./document_store")
-## Initialize Key Value Doc Store
+### Initialize Key Value Doc Store
 parent_doc_store = create_kv_docstore(file_store)
-## Initialize Chroma Store
+### Initialize Chroma Store
 vectorstore = Chroma(embedding_function=OpenAIEmbeddings(), persist_
 directory="./vector_store")
-## Initialize a RecursiveCharacterTextSplitter for Child Splitter
+### Initialize a RecursiveCharacterTextSplitter for Child Splitter
 child_splitter = RecursiveCharacterTextSplitter(chunk_size=100, chunk_
 overlap = 50)
-## Initialize Parent Document Retriever
+### Initialize Parent Document Retriever
 parent_retriever = ParentDocumentRetriever(
 vectorstore=vectorstore,
 docstore=parent_doc_store,
 child splitter=child splitter
 )
-## Add Documents to Parent Document Retriever
+### Add Documents to Parent Document Retriever
 parent_retriever.add_documents(docs, ids=None)
 Query the Vector Store
 Now, with this setup in place, let us first query the vector store directly using the snippet
 below. In the output, we can see that document chunks have been retrieved:
-## Perform Similarity Search on Base Vector Store
+### Perform Similarity Search on Base Vector Store
 chunks = vectorstore.similarity_search("What is impact of global warming?")
-## Print retrieved chunks one by one
+### Print retrieved chunks one by one
 for i, doc in enumerate(chunks):
 print(f"Chunk {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11207,9 +11207,9 @@ beyond natural levels, leading to
 Let us now invoke ParentDocumentRetriever with the same query by using the snippet below. This time, we can see that the main parent document has been returned by ParentDocumentRetriever, which is the expected behavior:
 
 ```python
-## Invoke Parent Document Retriever
+### Invoke Parent Document Retriever
 parent_docs = parent_retriever.invoke("What is impact of global warming?")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(parent_docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11250,10 +11250,10 @@ from langchain_openai import OpenAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_classic.storage import LocalFileStore
 from langchain_classic.storage._lc_store import create_kv_docstore
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## List of LangChain Documents
+### List of LangChain Documents
 docs = [
 Document(
 page_content="""A black hole is a region in space where gravity is so
@@ -11277,26 +11277,26 @@ gas, along with deforestation, release large amounts of carbon dioxide and other
 ```txt
 )
 ]
-## Initialize LocalFileStore with
+### Initialize LocalFileStore with
 file_store = LocalFileStore("./document_store")
-## Initialize Key Value Doc Store
+### Initialize Key Value Doc Store
 parent_doc_store = create_kv_docstore(file_store)
-## Initialize Chroma Store
+### Initialize Chroma Store
 vectorstore = Chroma(embedding_function=OpenAIEmbeddings(), persist_
 directory="./vector_store")
-## Initialize a RecursiveCharacterTextSplitter for Parent Splitter
+### Initialize a RecursiveCharacterTextSplitter for Parent Splitter
 parent_splitter = RecursiveCharacterTextSplitter(chunk_size=200, chunk_
 overlap = 50)
-## Initialize a RecursiveCharacterTextSplitter for Child Splitter
+### Initialize a RecursiveCharacterTextSplitter for Child Splitter
 child_splitter = RecursiveCharacterTextSplitter(chunk_size=100, chunk_
 overlap = 50)
-## Initialize Parent Document Retriever
+### Initialize Parent Document Retriever
 parent_retriever = ParentDocumentRetriever(
 vectorstore=vectorstore,
 docstore=parent_doc_store,
 child_splitter=child_splitter,
 parent splitter=parent splitter
-## Add Documents to Parent Document Retriever
+### Add Documents to Parent Document Retriever
 parent_retriever.add_documents(docs, ids=None)
 ```
 
@@ -11305,7 +11305,7 @@ parent_retriever.add_documents(docs, ids=None)
 Let us now invoke this ParentDocumentRetriever with the same query. This time, the output shows that, instead of the original parent document, the corresponding larger chunk has been returned:
 
 ```txt
-## Invoke Parent Document Retriever
+### Invoke Parent Document Retriever
 parent_docs = parent_retriever.invoke("What is impact of global warming?")
 ```
 
@@ -11354,7 +11354,7 @@ from langchain_classic.retrievers import BM25Retriever
 ```
 
 ```txt
-## List of LangChain Documents
+### List of LangChain Documents
 documents = [
 Document(
 page_content="Mars is often called the Red Planet due to its
@@ -11384,11 +11384,11 @@ Document(
 page_content="Sleep is essential for maintaining both physical and
 mental well-being.",
 ）
-## Initialize BM25 Retriever
+### Initialize BM25 Retriever
 retriever = BM25Retriever.from_documents(documents, k=2)
-## Invoke BM25Retriever
+### Invoke BM25Retriever
 docs = retriever.invoke("which planet has ring")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11426,7 +11426,7 @@ Then we invoke TFIDFRetriever with the input query and print the matching docume
 Chapter 9 R
 from langchain_core.documents import Document
 from langchain_classic.retrievers import TFIDFRetriever
-## List of LangChain Documents
+### List of LangChain Documents
 documents = [
 Document(
 page_content="Mars is often called the Red Planet due to its
@@ -11451,14 +11451,14 @@ Document(
 page_content="Sleep is essential for maintaining both physical and
 mental well-being.",
 ]
-## Initialize TF-IDF Retriever
+### Initialize TF-IDF Retriever
 retriever = TFIDFRetriever.from_documents(documents, k=2)
-## Invoke TFIDFRetriever
+### Invoke TFIDFRetriever
 docs = retriever.invoke("which planet has ring")
 ```
 
 ```txt
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11506,10 +11506,10 @@ from langchain_core.documents import Document
 from langchain_chroma import Chroma
 from langchain_openai import OpenAIEmbeddings
 from langchain_classic.retrievers import EnsembleRetriever
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## List of LangChain Documents
+### List of LangChain Documents
 documents = [
 Document(
 page_content="Mars is often called the Red Planet due to its
@@ -11539,29 +11539,29 @@ mental well-being.",
 
 ```txt
 Chapter 9 R
-## Create Chroma Vector Store
+### Create Chroma Vector Store
 vectorstore = Chroma.from_documents(
 documents=documents,
 embedding=OpenAIEmbeddings()
 )
-## Create vector store with search type as "similarity"
+### Create vector store with search type as "similarity"
 retriever_similarity = vectorstore.as_retriever(search_type="similarity",
 search_kwargs={"k": 2})
-## Create vector store with search type as "mmr"
+### Create vector store with search type as "mmr"
 retriever_mmr = vectorstore.as_retriever(search_type="mmr", search
 kwargs={"k": 2})
-## Create vector store with search type as "similarity_score_threshold"
+### Create vector store with search type as "similarity_score_threshold"
 retriever_similarity_score = vectorstore.as_retriever(search
 type="similarity_score_threshold", search_kwargs={"score_threshold": 0.7})
-# Initialize the ensemble retriever
+## Initialize the ensemble retriever
 ensemble_retriever = EnsembleRetriever(retrievers=[retriever_similarity,
 retriever_mmr, retriever_similarity_score])
 Invoke EnsembleRetriever
 We can now invoke EnsembleRetriever we created above with a query by using the
 snippet below and print the output:
-## Invoke EnsembleRetriever
+### Invoke EnsembleRetriever
 docs = ensemble_retriever.invoke("which planet has ring")
-## Print retrieved documents one by one
+### Print retrieved documents one by one
 for i, doc in enumerate(docs):
 print(f"Document {i+1}")
 print(f"Content: {doc.page_content}")
@@ -11721,18 +11721,18 @@ from langgraph.graph import StateGraph
 from IPython.display import Image, display
 
 ```txt
-## Function for creating greetings with name
+### Function for creating greetings with name
 def fn_greeting(name:str):
 return f"Hello {name}'
-## Initialize a StateGraph object for building a graph
+### Initialize a StateGraph object for building a graph
 graph_builder = StateGraph(str)
-## Add a node to the graph
+### Add a node to the graph
 graph_builder.add_node("Greeting_Node", fn_greeting)
-## Set entry point of graph execution
+### Set entry point of graph execution
 graph_builder.set_entry_point("Greeting_Node")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize the graph
+### Visualize the graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -11837,21 +11837,21 @@ Finally, we compile the graph, visualize it, and invoke the graph with an input 
 ```python
 from langgraph.graph import StateGraph
 from IPython.display import Image, display
-## Define factorial function
+### Define factorial function
 def fn_factorial(n: int):
 result=1
 for i in range(1, n + 1):
 result *= i
 return result
-## Initialize a StateGraph object for integer input/output
+### Initialize a StateGraph object for integer input/output
 graph_builder = StateGraph(int)
-## Add a node that performs factorial calculation
+### Add a node that performs factorial calculation
 graph_builder.add_node("Factorial_Node", fn_factorial)
-## Set the entry point of the graph
+### Set the entry point of the graph
 graph_builder.set_entry_point("Factorial_Node")
-## Compile graph
+### Compile graph
 graph = graph_builder.compile()
-## Visualize the graph structure
+### Visualize the graph structure
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -11893,35 +11893,35 @@ from dotenv import load_dotenv
 from langgraph.graph import StateGraph
 from langchain_openai import ChatOpenAI
 from IPython.display import Image, display
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define a function that calls LLM
+### Define a function that calls LLM
 def call_llm(prompt: str):
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 11m = ChatOpenAI(model="gpt-5-mini", temperature=0)
-## Invoke LLM with input prompt
+### Invoke LLM with input prompt
 response = 11m.invoke(prompt)
 ```
 
 ## Chapter 10 Fundamentals of LG
 
 ```python
-## Return string content from response
+### Return string content from response
 return response.content
-## Initialize a StateGraph (input/output type = str)
+### Initialize a StateGraph (input/output type = str)
 graph_builder = StateGraph(str)
-## Add node for LLM call
+### Add node for LLM call
 graph_builder.add_node("LLM_Node", call_llm)
-## Set entry point
+### Set entry point
 graph_builder.set_entry_point("LLM_Node")
-## Compile graph
+### Compile graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke graph
+### Invoke graph
 output = graph.invoke("Explain concept of Black Hole in one line.")
-## Print output
+### Print output
 print(output)
 ```
 
@@ -11958,31 +11958,31 @@ Finally, the graph is compiled, visualized, and invoked with an input string. In
 ```python
 from langgraph.graph import StateGraph, START, END
 from IPython.display import Image, display
-## Define Node Functions
+### Define Node Functions
 def reverse_string(text: str):
 """Node 1: Reverse the input string."""
 return text[::-1]
 def to_uppercase(text: str):
 """Node 2: Convert text to uppercase."""
 return text.upper()
-## Initialize StateGraph with state variable as string
+### Initialize StateGraph with state variable as string
 graph_builder = StateGraph(str)
-## Add Nodes
+### Add Nodes
 graph_builder.add_node("Reverse_Node", reverse_string)
 graph_builder.add_node("Uppercase_Node", to_uppercase)
-## Connect START to Reverse_Node with Edge
+### Connect START to Reverse_Node with Edge
 graph_builder.add_edge(START, "Reverse_Node")
-## Connect Reverse_Node to Uppercase_Node with Edge
+### Connect Reverse_Node to Uppercase_Node with Edge
 graph_builder.add_edge("Reverse_Node", "Uppercase_Node")
-## Connect Uppercase_Node to END with Edge
+### Connect Uppercase_Node to END with Edge
 graph_builder.add_edge("Uppercase_Node", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 output = graph.invoke("LangGraph is easy")
-## Print Output
+### Print Output
 print("Final Output:", output)
 398
 ```
@@ -12036,7 +12036,7 @@ IV. Add one edge each from “Multiply\_Node” and “Subtract\_Node” to the 
 ```python
 Finally, the graph is compiled:
 from langgraph.graph import StateGraph, START, END
-## Define Node Functions
+### Define Node Functions
 def add_ten(number: int) -> int:
 """Node 1: Add 10 to the number."""
 result = number + 10
@@ -12052,40 +12052,40 @@ def subtract_five(number: int) -> int:
 result = number - 5
 print(f"Subtract Node: {number} - 5 = {result}")
 return result
-## Define Conditional Function
+### Define Conditional Function
 def route_based_on_value(number: int) -> str:
 """Routing function: Choose path based on number value."""
 if number > 50:
 print(f"Routing: {number} > 50, going to multiply path")
-## Return the key, not the node name
+### Return the key, not the node name
 else:
 print(f"Routing: {number} <= 50, going to subtract path")
-## Return the key, not the node name
-## Initialize StateGraph with state variable as int
+### Return the key, not the node name
+### Initialize StateGraph with state variable as int
 graph_builder = StateGraph(int)
 ```
 
 ```txt
 Chapter 10 Fundamentals of LG
-## Add Nodes
+### Add Nodes
 graph_builder.add_node("Add_Node", add_ten)
 graph_builder.add_node("Multiply_Node", multiply_by_two)
 graph_builder.add_node("Subtract_Node", subtract_five)
-## Connect START to Add_Node with normal edge
+### Connect START to Add_Node with normal edge
 graph_builder.add_edge(START, "Add_Node")
-## Connect Add_Node with CONDITIONAL EDGE
+### Connect Add_Node with CONDITIONAL EDGE
 graph_builder.add_conditional_edges(
-## Source node
-# Routing function
+### Source node
+## Routing function
 {
-## Map route key to node name
-## Map route key to node name
+### Map route key to node name
+### Map route key to node name
 }
 )
-## Connect both paths to END
+### Connect both paths to END
 graph_builder.add_edge("Multiply_Node", END)
 graph_builder.add_edge("Subtract_Node", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
 ```
 
@@ -12098,7 +12098,7 @@ Figure 10-9. Visualization of the graph for the above code example
 Let us now test our graph with two inputs using the snippet below. The first input follows the Multiply\_Node path, whereas the second input goes through Subtract\_Node, as evident from the output:
 
 ```txt
-## Test with different inputs
+### Test with different inputs
 print("\n" + "="*50)
 print("Test 1
 print("="*50)
@@ -12174,37 +12174,37 @@ Finally, the graph is compiled and visualized in the output:
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 from IPython.display import Image, display
-## Define TypedDict for graph state
+### Define TypedDict for graph state
 class NumberState(TypedDict):
 num: int
 num_type: str
 output: str
-## Node function to check if number is even or odd
+### Node function to check if number is even or odd
 def check_even_odd(state: NumberState):
 number = state["num"]
-## Return state by assigning “even” or “odd” to num_type
+### Return state by assigning “even” or “odd” to num_type
 state["num type"] = "even" if number % 2 == 0 else "odd"
 return state
-## Node function for handling even numbers
+### Node function for handling even numbers
 def handle_even(state: NumberState):
 state["output"] = f"{state['num']} is even"
 return state
-## Node function for handling odd numbers
+### Node function for handling odd numbers
 def handle_odd(state: NumberState):
 state["output"] = f"{state['num']} is odd'
 return state
-## Initialize the StateGraph with TypedDict
+### Initialize the StateGraph with TypedDict
 graph_builder = StateGraph(NumberState)
-## Add nodes
+### Add nodes
 graph_builder.add_node("Check_Node", check_even_odd)
 graph_builder.add_node("Even_Node", handle_even)
 graph_builder.add_node("Odd_Node", handle_odd)
 ```
 
 ```txt
-## Add edge from START to Check_Node
+### Add edge from START to Check_Node
 graph_builder.add_edge(START, "Check_Node")
-## Conditional edge from Check_Node
+### Conditional edge from Check_Node
 graph_builder.add_conditional_edges(
 "Check_Node",
 lambda state: state["num_type"],
@@ -12212,13 +12212,13 @@ s
 "even": "Even_Node",
 "odd": "Odd_Node"
 }
-## Add edge from Even_Node to END
+### Add edge from Even_Node to END
 graph_builder.add_edge("Even_Node", END)
-## Add edge from Odd_Node to END
+### Add edge from Odd_Node to END
 graph_builder.add_edge("Odd_Node", END)
-## Compile the graph
+### Compile the graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -12231,12 +12231,12 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 Let us now test this graph by invoking it with both even and odd inputs using the snippet below. In the output, we can see that the graph has returned the NumberState schema with final values for the respective fields. Observe that we have managed to cover both paths of the conditional edges with the two odd and even scenarios:
 
 ```python
-## Scenario 1
+### Scenario 1
 print("\n" + "="*50)
 print("Scenario 1: Even Input")
 print("="*50)
 print(graph.invoke({"num": 10}))
-## Scenario 2
+### Scenario 2
 print("\n" + "="*50)
 print("Scenario 2: Odd Input")
 print("="*50)
@@ -12272,19 +12272,19 @@ from pydantic import BaseModel, Field, ValidationError
 from typing import Optional
 from langgraph.graph import StateGraph
 from IPython.display import Image, display
-## Define Pydantic Model for graph state
+### Define Pydantic Model for graph state
 class GraphState(BaseModel):
 input: int = Field(ge=1, 1e=10)
 output: Optional[int] = Field(default=None, ge=1, le=10)
-## Node 1 - Calculates square of the input
+### Node 1 - Calculates square of the input
 def calc_square(state: GraphState) -> GraphState:
 state.output = state.input * state.input
 return state
-## Initialize a StateGraph object for integer input/output
+### Initialize a StateGraph object for integer input/output
 graph_builder = StateGraph(GraphState)
-## Add a node that performs square calculation
+### Add a node that performs square calculation
 graph_builder.add_node("square", calc_square)
-## Set the entry point of the graph
+### Set the entry point of the graph
 graph_builder.set_entry_point("square")
 ```
 
@@ -12293,9 +12293,9 @@ Chapter 10 Fundamentals of LG
 ```
 
 ```txt
-## Compile graph
+### Compile graph
 graph = graph_builder.compile()
-## Visualize the graph structure
+### Visualize the graph structure
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -12310,7 +12310,7 @@ In the first scenario, the input 3 is less than 10, and we get the expected outp
 In the third scenario, we pass the input 8, whose square yields an output greater than 10. Here, you might expect an error because it violates the constraint for the output field in GraphState. However, as we discussed earlier, Pydantic data validation is done only in the first input node of LangGraph. Hence, no error comes in this scenario, and we see a clean output:
 
 ```python
-## Scenario 1
+### Scenario 1
 print("\n" + "="*50)
 print("Scenario 1: Input Less Than 10")
 print("="*50)
@@ -12330,7 +12330,7 @@ Scenario 2: Input More Than 10
 ```
 
 ```python
-## Scenario 2
+### Scenario 2
 print("\n" + "="*50)
 print("Scenario 2: Input More Than 10")
 print("="*50)
@@ -12338,7 +12338,7 @@ try:
 print(graph.invoke({"input": 15}))
 except ValidationError as e:
 print(f"Error: {e}")
-## Scenario 3
+### Scenario 3
 print("\n" + "="*50)
 print("Scenario 3: Output More Than 10")
 print("="*50)
@@ -12408,22 +12408,22 @@ from IPython.display import Image, display
 ```
 
 ```python
-## Input Schema
+### Input Schema
 class InputState(TypedDict):
 input: str
-## Global Schema
+### Global Schema
 class GlobalState(TypedDict):
 character_count: int
 word count: int
-## Output Schema
+### Output Schema
 class OutputState(TypedDict):
 output: str
-## Node 1 - Calculates Word and Character counts
+### Node 1 - Calculates Word and Character counts
 def analyze_text(state: InputState) -> GlobalState:
 character_count = len(state["input"])
 word_count = len(state["input"].split())
 return {"character count": character count, "word count": word count}
-## Node 2
+### Node 2
 def output_msg(state: GlobalState) -> OutputState:
 if (state["character_count"] > 20) or (state["word_count"] > 3):
 output = "Input is long'
@@ -12434,22 +12434,22 @@ Chapter 10 Fundamentals of LG
 else:
 output = "Input is short"
 return {"output": output}
-## Initialize StateGraph with state, input, and output schema
+### Initialize StateGraph with state, input, and output schema
 builder = StateGraph(state_schema=GlobalState,
 input_schema=InputState,
 output schema=OutputState)
-## Add Nodes
+### Add Nodes
 builder.add_node("analyze_text", analyze_text)
 builder.add_node("output_msg", output_msg)
-## Add Edges
+### Add Edges
 builder.add_edge(START, "analyze_text")
 builder.add_edge("analyze_text", "output_msg")
 builder.add_edge("output_msg", END)
-## Compile graph
+### Compile graph
 graph = builder.compile()
-## Visualize graph
+### Visualize graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 print(graph.invoke({"input": "Hello World, How Are You?"}))
 ```
 
@@ -12477,26 +12477,26 @@ StateGraph is initialized with GlobalState, and the graph is constructed and com
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 from IPython.display import Image, display
-## Global schemas
+### Global schemas
 class GlobalState(TypedDict):
 input: str
 output: str
 class PrivateState(TypedDict):
 character count: int
 word_count: int
-## Node 1
+### Node 1
 def analyze_text(state: GlobalState) -> PrivateState:
 character_count = len(state["input"])
 word_count = len(state["input"].split())
 return {"character count": character count, "word count": word count}
-## Node 2
+### Node 2
 def output_msg(state: PrivateState) -> GlobalState:
 if (state["character_count"] > 20) or (state["word_count"] > 3):
 output = "Input is long"
 else:
 output = "Input is short"
 return {"output": output}
-## Build graph
+### Build graph
 builder = StateGraph(state_schema=GlobalState)
 builder.add_node("analyze_text", analyze_text)
 builder.add_node("output_msg", output_msg)
@@ -12507,11 +12507,11 @@ builder.add_edge("output_msg", END)
 ```
 
 ```python
-## Compile graph
+### Compile graph
 graph = builder.compile()
-## Visualize graph (optional)
+### Visualize graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 print(graph.invoke({"input": "Hello World!"}))
 Output:
 {'input': 'Hello World!', 'output': 'Input is short'}
@@ -12541,10 +12541,10 @@ During execution, node1 sets the counter to 1, and then node2 overwrites the cou
 from typing import TypedDict
 from langgraph.graph import StateGraph
 from IPython.display import Image, display
-## Define state
+### Define state
 class GraphState(TypedDict):
 counter: int
-## Define Node Functions
+### Define Node Functions
 def node1(state: GraphState):
 """Node 1: set counter as 1"""
 state["counter"] = 1
@@ -12553,16 +12553,16 @@ def node2(state: GraphState):
 """Node 2: set counter as 2"""
 state["counter"] = 2
 return state
-## Initialize StateGraph
+### Initialize StateGraph
 graph_builder = StateGraph(GraphState)
-## Add Nodes
+### Add Nodes
 graph_builder.add_node("node1", node1)
 graph_builder.add_node("node2", node2)
-## Connect Node1 to Node2
+### Connect Node1 to Node2
 graph_builder.add_edge("node1", "node2")
-## Set the entry point of the graph
+### Set the entry point of the graph
 graph_builder.set_entry_point("node1")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
 ```
 
@@ -12587,10 +12587,10 @@ from typing import TypedDict, Annotated from langgraph.graph import StateGraph f
 ## Chapter 10 Fundamentals of LG
 
 ```python
-## Define state
+### Define state
 class GraphState(TypedDict):
-# Use 'add' as reducer
-## Define Node Functions
+## Use 'add' as reducer
+### Define Node Functions
 def node1(state: GraphState):
 """Node 1: set counter as 1"""
 state["counter"] = 1
@@ -12599,20 +12599,20 @@ def node2(state: GraphState):
 """Node 2: set counter as 2"""
 state["counter"] = 2
 return state
-## Initialize StateGraph
+### Initialize StateGraph
 graph_builder = StateGraph(GraphState)
-## Add Nodes
+### Add Nodes
 graph_builder.add_node("node1", node1)
 graph_builder.add_node("node2", node2)
-## Connect Node1 to Node2
+### Connect Node1 to Node2
 graph_builder.add_edge("node1", "node2")
-## Set the entry point of the graph
+### Set the entry point of the graph
 graph_builder.set_entry_point("node1")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph (optional)
+### Visualize Graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph with empty dictionary
+### Invoke Graph with empty dictionary
 print(graph.invoke({}))
 Output:
 {'counter': 3}
@@ -12633,10 +12633,10 @@ from typing import TypedDict, Annotated
 from langgraph.graph import StateGraph
 from IPython.display import Image, display
 from operator import add
-## Define state
+### Define state
 class GraphState(TypedDict):
-# Use 'add' as reducer
-## Define Node Functions
+## Use 'add' as reducer
+### Define Node Functions
 def node1(state: GraphState):
 """Node 1: set counter as [1]"""
 state["counter"] = [1]
@@ -12645,7 +12645,7 @@ def node2(state: GraphState):
 """Node 2: set counter as [2]""
 state["counter"] = [2]
 return state
-## Initialize StateGraph
+### Initialize StateGraph
 graph_builder = StateGraph(GraphState)
 ```
 
@@ -12705,10 +12705,10 @@ for item in new:
 if item not in result:
 result.append(item)
 return result
-# Define state
+## Define state
 class GraphState(TypedDict):
-# Use custom reducer
-## Define Node Functions
+## Use custom reducer
+### Define Node Functions
 def node1(state: GraphState):
 """Node 1: set counter as [1,2]"""
 state["counter"] = [1,2]
@@ -12717,21 +12717,21 @@ def node2(state: GraphState):
 """Node 2: set counter as [2,3]"""
 state["counter"] = [2,3]
 return state
-## Initialize StateGraph
+### Initialize StateGraph
 graph_builder = StateGraph(GraphState)
-## Add Nodes
+### Add Nodes
 graph_builder.add_node("node1", node1)
 graph_builder.add_node("node2", node2)
-## Connect Node1 to Node2
+### Connect Node1 to Node2
 graph_builder.add_edge("node1", "node2")
-## Set the entry point of the graph
+### Set the entry point of the graph
 graph_builder.set_entry_point("node1")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
 ```
 
 ```txt
-## Visualize Graph (optional)
+### Visualize Graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -12764,9 +12764,9 @@ AnyMessage is the base class that represents HumanMessage, AIMessage, and System
 from typing import TypedDict, Annotated from langchain.messages import AnyMessage
 
 ```txt
-# A custom TypedDict with message list
+## A custom TypedDict with message list
 class CustomMessagesState(TypedDict):
-# Message will be overwritten (avoid)!
+## Message will be overwritten (avoid)!
 ```
 
 If you understood the previous section on Reducers, you should see that the schema definition above has a major flaw. It does not have a reducer defined; hence, by default, the messages will be overwritten instead of being appended to the list.
@@ -12780,15 +12780,15 @@ add\_messages is a built-in reducer of LangGraph that works with AnyMessage type
 ```python
 from langgraph.graph.message import add_messages
 from langchain.messages import AIMessage, HumanMessage
-# Existing message list
+## Existing message list
 existing_messages = [AIMessage(content="Hello! How can I help you?"),
 HumanMessage(content="Can you help me in Python
 programming?")
 1
-# New message to add
+## New message to add
 new_message = AIMessage(content="Sure, please tell me what exact help you
 need in Python programming?", name="Model")
-# Call add_message reducer function
+## Call add_message reducer function
 add_messages(existing_messages , new_message)
 Output:
 [AIMessage(content='Hello! How can I help you?', additional_kwargs={},
@@ -12811,12 +12811,12 @@ from langgraph.graph.message import add_messages
 ```
 
 ```python
-# A custom TypedDict with add_messages reducer for message list
+## A custom TypedDict with add_messages reducer for message list
 class CustomMessagesState(TypedDict):
 messages: Annotated[list[AnyMessage], add_messages]
 additional field1: str
 additional field2: int
-# .. so on
+## .. so on
 ```
 
 ## Message State (Built-In)
@@ -12829,12 +12829,12 @@ from langgraph.graph import MessagesState
 ```
 
 ```python
-# Built-in MessagesState, which has "messages" key with add_
+## Built-in MessagesState, which has "messages" key with add_
 messages reducer
 class CustomMessagesState(MessagesState):
 additional_field1: str
 additional field2: int
-# .. so on
+## .. so on
 ```
 
 Let us see an example of MessagesState with an actual LLM call to understand how it works.
@@ -12855,15 +12855,15 @@ from langchain.messages import HumanMessage, AIMessage
 from langgraph.graph import StateGraph, START, END, MessagesState
 from langchain_openai import ChatOpenAI
 from IPython.display import Image, display
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define state with MessagesState
+### Define state with MessagesState
 class ChatMessageState(MessagesState):
 user name: str
-## Define llm node function
+### Define llm node function
 def llm_node(state: ChatMessageState):
 prompt = [
 ```
@@ -12875,26 +12875,26 @@ HumanMessage(content=f"Give personalize response to User
 1
 response = 11m.invoke(prompt)
 return {"messages": [response]}
-## Initialize StateGraph
+### Initialize StateGraph
 graph_builder = StateGraph(ChatMessageState)
-## Add node
+### Add node
 graph_builder.add_node("llm_node", llm_node)
-## Add edges
+### Add edges
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Compile graph
+### Compile graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Initial state (chat starts here)
+### Initial state (chat starts here)
 initial_state = {
 "messages": [HumanMessage(content="Hi! Can you tell me a fun fact abou
 birds in one line")],
 "user_name": "Ankur"
 }
-## Invoke Graph
+### Invoke Graph
 final_state = graph.invoke(initial_state)
-## Print Conversation
+### Print Conversation
 print("\n--- Conversation ---")
 for msg in final_state["messages"]:
 msg.pretty_print()
@@ -12953,43 +12953,43 @@ from IPython.display import Image, display
 ```
 
 ```markdown
-## -------- SUB GRAPH (IT) -
+### -------- SUB GRAPH (IT) -
 ```
 
 ```python
-## Define TypedDict for IT subgraph state
+### Define TypedDict for IT subgraph state
 class ITState(TypedDict):
 new_hire_name: str
 assets: List[str]
-## Node function to create email
+### Node function to create email
 def create_email(state: ITState):
 email = f"{state['new_hire_name'].lower().replace(' ', '.')}@
 company.com"
 ```
 
 ```txt
-## Return state by assigning the new email to assets
+### Return state by assigning the new email to assets
 state["assets"] = state.get("assets", []) + [email]
 return state
-## Node function to assign laptop
+### Node function to assign laptop
 def assign_laptop(state: ITState):
-## Return state by appending the laptop to assets
+### Return state by appending the laptop to assets
 state["assets"] = state.get("assets", []) + ["MacBook Pro"]
 return state
-## Initialize the StateGraph with TypedDict for IT Subgraph
+### Initialize the StateGraph with TypedDict for IT Subgraph
 it_builder = StateGraph(ITState)
-## Add nodes
+### Add nodes
 it_builder.add_node("Create_Email_Node", create_email)
 it_builder.add_node("Assign_Laptop_Node", assign_laptop)
-## Add edge from START to Create_Email_Node
+### Add edge from START to Create_Email_Node
 it_builder.add_edge(START, "Create_Email_Node")
-## Add edge from Create_Email_Node to Assign_Laptop_Node
+### Add edge from Create_Email_Node to Assign_Laptop_Node
 it_builder.add_edge("Create_Email_Node", "Assign_Laptop_Node")
-## Add edge from Assign_Laptop_Node to END
+### Add edge from Assign_Laptop_Node to END
 it_builder.add_edge("Assign_Laptop_Node", END)
-## Compile the IT subgraph
+### Compile the IT subgraph
 it_subgraph = it_builder.compile()
-## Visualize Graph
+### Visualize Graph
 print("IT Subgraph Visualization:\n")
 display(Image(it_subgraph.get_graph().draw_mermaid_png()))
 ```
@@ -13024,31 +13024,31 @@ def hr\_welcome(state: HRState):
 state["hr_status"] = f"HR Notes: Welcome package sent to
 {state['employee_name']} from HR."
 return state
-## Node function for wrapping the IT subgraph
+### Node function for wrapping the IT subgraph
 def call_it_department(state: HRState):
-## Map parent state to subgraph state
+### Map parent state to subgraph state
 it_input = {"new_hire_name": state["employee_name"], "assets": []}
-## Invoke the subgraph
+### Invoke the subgraph
 it_output = it_subgraph.invoke(it_input)
-## Map subgraph state back to parent state
+### Map subgraph state back to parent state
 assets_str = ", ".join(it_output["assets"])
 state["hr_status"] = f"{state.get('hr_status', '')} \nIT Notes:
 {assets_str} assigned."
 return state
-## Initialize the StateGraph with TypedDict for HR Parent Graph
+### Initialize the StateGraph with TypedDict for HR Parent Graph
 hr_builder = StateGraph(HRState)
-## Add nodes
+### Add nodes
 hr_builder.add_node("HR_Welcome_Node", hr_welcome)
 hr_builder.add_node("IT_Wrapper_Node", call_it_department)
-## Add edge from START to HR_Welcome_Node
+### Add edge from START to HR_Welcome_Node
 hr_builder.add_edge(START, "HR_Welcome_Node")
-## Add edge from HR_Welcome_Node to IT_Wrapper_Node
+### Add edge from HR_Welcome_Node to IT_Wrapper_Node
 hr_builder.add_edge("HR_Welcome_Node", "IT_Wrapper_Node")
-## Add edge from IT_Wrapper_Node to END
+### Add edge from IT_Wrapper_Node to END
 hr_builder.add_edge("IT_Wrapper_Node", END)
-## Compile the parent graph
+### Compile the parent graph
 parent_graph = hr_builder.compile()
-## Visualize Graph
+### Visualize Graph
 print("\nHR Graph Visualization:\n")
 display(Image(parent_graph.get_graph().draw_mermaid_png()))
 ```
@@ -13098,7 +13098,7 @@ from IPython.display import Image, display
 ```
 
 ```python
-## Define TypedDict for shared company state
+### Define TypedDict for shared company state
 class CompanyState(TypedDict):
 employee_name: str
 hr_notes: str
@@ -13110,7 +13110,7 @@ it_notes: str
 Next, we create the IT subgraph, similar to the earlier example, but using the shared state schema defined in the previous step:
 
 ```markdown
-## -------- SUB GRAPH (IT) -----
+### -------- SUB GRAPH (IT) -----
 ```
 
 \## Node function to create email
@@ -13121,25 +13121,25 @@ email = f"{state['employee_name'].lower().replace(' ', '.')}@
 company.com"
 state["it notes"] = f"Email created: {email}.
 return state
-## Node function to assign laptop
+### Node function to assign laptop
 def assign_laptop(state: CompanyState):
 current_notes = state.get("it_notes", "")
 state["it_notes"] = f"{current_notes} MacBook Pro assigned."
 return state
-## Initialize the StateGraph with TypedDict for IT Subgraph
+### Initialize the StateGraph with TypedDict for IT Subgraph
 it_builder = StateGraph(CompanyState)
-## Add nodes
+### Add nodes
 it_builder.add_node("Create_Email_Node", create_email)
 it_builder.add_node("Assign_Laptop_Node", assign_laptop)
-## Add edge from START to Create_Email_Node
+### Add edge from START to Create_Email_Node
 it_builder.add_edge(START, "Create_Email_Node")
-## Add edge from Create_Email_Node to Assign_Laptop_Node
+### Add edge from Create_Email_Node to Assign_Laptop_Node
 it_builder.add_edge("Create_Email_Node", "Assign_Laptop_Node")
-## Add edge from Assign_Laptop_Node to END
+### Add edge from Assign_Laptop_Node to END
 it_builder.add_edge("Assign_Laptop_Node", END)
-## Compile the IT subgraph
+### Compile the IT subgraph
 it_subgraph = it_builder.compile()
-## Visualize Graph
+### Visualize Graph
 print("IT Subgraph Visualization:\n")
 display(Image(it_subgraph.get_graph().draw_mermaid_png()))
 ```
@@ -13155,18 +13155,18 @@ IT Subgraph Visualization:
 Now, let us create the HR parent graph using the code below. Notice that this time we have added the IT subgraph, compiled in the previous step, directly as a node:
 
 ```markdown
-## -------- PARENT GRAPH (HR) ---
+### -------- PARENT GRAPH (HR) ---
 ```
 
 ```txt
-## Node function for HR welcome
+### Node function for HR welcome
 def hr_welcome(state: CompanyState):
 state["hr_notes"] = f"Welcome package sent to {state['employee
 name']}."
 return state
-## Initialize the StateGraph with TypedDict for HR Parent Graph
+### Initialize the StateGraph with TypedDict for HR Parent Graph
 hr_builder = StateGraph(CompanyState)
-## Add nodes (passing the compiled subgraph directly as a node)
+### Add nodes (passing the compiled subgraph directly as a node)
 hr_builder.add_node("HR_Welcome_Node", hr_welcome)
 hr_builder.add_node("IT_Subgraph_Node", it_subgraph)
 ```
@@ -13404,12 +13404,12 @@ import json
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain.tools import tool
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-### Defining All Tools Here
+#### Defining All Tools Here
 @tool
 def stock_price(name: str) -> int:
 I I "
@@ -13458,13 +13458,13 @@ return f"Successfully sold {qty} shares of {name}."
 ```
 
 ```python
-## Create Tool List
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("Sell 25 Apple shares from my portfolio")
-## Response Output
+### Response Output
 response
 ```
 
@@ -13584,7 +13584,7 @@ An LLM decides, based on user input, whether a tool call is needed. If it is not
 In the output, please observe that this time the content block has the answer from the LLM, whereas the tool\_calls block contains an empty list, indicating that no tool call was done:
 
 ```python
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("What is PE ratio in stocks? Explain in
 one line")
 print("\ncontent:")
@@ -13610,16 +13610,16 @@ Until the last section, we saw how an LLM generates a tool\_calls block in its r
 Here we reuse the same stock market tool setup we discussed in earlier sections. In the code, we bind the LLM with stock market tools and invoke it with input to sell shares. In the output, we print the details from the tool\_calls field of the LLM response:
 
 ```python
-## ...(LLM and Tool Initialization same as above)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as above)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("Sell 25 Apple shares from my portfolio")
-## Get Tool Calls Details
+### Get Tool Calls Details
 tool_call_details = response.tool_calls
-## Print Tool Call Details
+### Print Tool Call Details
 print(tool_call_details)
 Output:
 [{'name': 'sell_stock',
@@ -13671,18 +13671,18 @@ To eliminate the need to invoke the tool by hardcoding its name, we create a dic
 Once we receive the tool\_calls details from the LLM, we use its tool name to fetch the corresponding tool from the tools\_dictionary. Finally, this tool is invoked with tool details, and we get ToolMessage in the output as shown below:
 
 ```python
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Create Dictionary of Tools for Lookup
+### Create Dictionary of Tools for Lookup
 tools_dictionary= {tool.name: tool for tool in tools}
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("Buy 25 Google shares from my portfolio")
-## Fetch Tool from Dictionary
+### Fetch Tool from Dictionary
 tool_fn = tools_dictionary[response.tool_calls[0]["name"]]
-## Invoke Tool
+### Invoke Tool
 tool_fn.invoke(response.tool_calls[0])
 Output:
 ToolMessage(content='Successfully purchased 25 shares of Google.',
@@ -13732,28 +13732,28 @@ For this example, we invoke the LLM with enhanced input, which requires multiple
 \## ...(LLM and Tool Initialization same as earlier)...
 
 ```txt
-## Create Tool List
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
 ```
 
 ```toml
 Cht Toolltt PtclP
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Create Dictionary of Tools for Lookup
+### Create Dictionary of Tools for Lookup
 tools_dictionary= {tool.name: tool for tool in tools}
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("Buy 25 and 19 shares of Google &
 Microsoft respectively and sale 5 stocks of Apple")
-## Message List
+### Message List
 messages = []
-## Execute Tools One by One in Loop
+### Execute Tools One by One in Loop
 for tool_call in response.tool_calls:
-## Fetch Tool from Dictionary
+### Fetch Tool from Dictionary
 tool fn = tools dictionary[tool call["name"]]
-## Execute Tool
+### Execute Tool
 tool msg = tool fn.invoke(tool call)
-## Append ToolMessage to messages list
+### Append ToolMessage to messages list
 messages.append(tool_msg)
 print(messages)
 Output:
@@ -13776,26 +13776,26 @@ To incorporate this scenario, we can simply add a condition to check if the LLM 
 For example, in the code below, we ask an LLM regarding a general concept of the P/E ratio in the stock market. Hence, it does not return the tool\_calls block in the response. As a result, the LLM response (i.e., AIMessage) is directly appended to the message list and displayed as output:
 
 ```txt
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Create Dictionary of Tools for Lookup
+### Create Dictionary of Tools for Lookup
 tools_dictionary= {tool.name: tool for tool in tools}
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("Explain P/E Ratio in one line")
-## Message List
+### Message List
 messages = []
-## Check if LLM response has any tool_calls field
+### Check if LLM response has any tool_calls field
 if hasattr(response, "tool_calls") and response.tool_calls:
-## Execute Tools One by One in Loop
+### Execute Tools One by One in Loop
 for tool call in response.tool calls:
-## Fetch Tool from Dictionary
+### Fetch Tool from Dictionary
 tool_fn = tools_dictionary[tool_call["name"]]
-## Execute Tool
+### Execute Tool
 tool_msg = tool_fn.invoke(tool_call)
-## Append ToolMessage to messages list
+### Append ToolMessage to messages list
 messages.append(tool_msg)
 ```
 
@@ -13841,29 +13841,29 @@ We then follow the regular steps of creating the graph with this node and visual
 from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END, MessagesState
 from langchain.messages import HumanMessage
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [1lm_with_tools.invoke(state["messages"])]}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_edge("tool_calling_llm", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 messages = graph.invoke({"messages": HumanMessage(content="Buy 19 shares of
 Microsoft and sell 5 stocks of Apple")})
-## Print Messages
+### Print Messages
 462
 ```
 
@@ -13910,47 +13910,47 @@ from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph import MessagesState
 from langchain.messages import HumanMessage
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Create Dictionary of Tools for Lookup
+### Create Dictionary of Tools for Lookup
 tools_dictionary= {tool.name: tool for tool in tools}
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [11m_with_tools.invoke(state["messages"])]}
-## Tool Execution Node
+### Tool Execution Node
 def tool_node(state: MessagesState):
 result = []
 for tool_call in state["messages"][-1].tool_calls:
-## Fetch Tool from Dictionary
+### Fetch Tool from Dictionary
 tool_fn = tools_dictionary[tool_call["name"]]
-## Execute Tool
+### Execute Tool
 tool_msg = tool_fn.invoke(tool_call)
-## Append ToolMessage to messages list
+### Append ToolMessage to messages list
 result.append(tool_msg)
 ```
 
 ```lua
 return {"messages": result}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tool_node", tool_node)
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_edge("tool_calling_llm", "tool_node")
 graph_builder.add_edge("tool_node", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 messages = graph.invoke({"messages": HumanMessage(content="Buy 19 shares of
 Microsoft and sell 5 stocks of Apple")})
-## Print Messages
+### Print Messages
 for m in messages['messages']:
 m.pretty_print()
 ```
@@ -14002,25 +14002,25 @@ from typing import Literal
 from langgraph.graph import StateGraph, START, END
 from langgraph.graph import MessagesState
 from langchain.messages import HumanMessage
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Create Dictionary of Tools for Lookup
+### Create Dictionary of Tools for Lookup
 tools_dictionary= {tool.name: tool for tool in tools}
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [11m_with_tools.invoke(state["messages"])]}
-## Tool Execution Node
+### Tool Execution Node
 def tool_node(state: MessagesState):
 result = []
 for tool_call in state["messages"][-1].tool_calls:
-## Fetch Tool from Dictionary
+### Fetch Tool from Dictionary
 tool_fn = tools_dictionary[tool_call["name"]]
-## Execute Tool
+### Execute Tool
 tool_msg = tool_fn.invoke(tool_call)
-## Append ToolMessage to messages list
+### Append ToolMessage to messages list
 result.append(tool_msg)
 ```
 
@@ -14028,23 +14028,23 @@ result.append(tool_msg)
 
 ```lua
 return {"messages": result}
-## Tool Execution Node
+### Tool Execution Node
 def check_tool_condition(state: MessagesState) -> Literal["tool
 node", END]:
-## Fetch last LLM message
+### Fetch last LLM message
 messages = state["messages"]
 last_message = messages[-1]
-## If last LLM message contains a tool call, then goto tool_nod
+### If last LLM message contains a tool call, then goto tool_nod
 if last_message.tool_calls:
 return "tool_node"
-## Else goto END
+### Else goto END
 return END
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tool_node", tool_node)
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_conditional_edges(
 "tool_calling_llm",
@@ -14052,11 +14052,11 @@ check tool condition,
 ["tool_node", END]
 )
 graph_builder.add_edge("tool_node", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 ```
 
 ```txt
@@ -14096,20 +14096,20 @@ from langgraph.graph import MessagesState
 from langchain.messages import HumanMessage
 from langgraph.prebuilt import ToolNode
 from langgraph.prebuilt import tools_condition
-## ...(LLM and Tool Initialization same as earlier)...
-## Create Tool List
+### ...(LLM and Tool Initialization same as earlier)...
+### Create Tool List
 tools = [stock_price, buy_stock, sell_stock]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [1lm_with_tools.invoke(state["messages"])]}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tools", ToolNode(tools))
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_conditional_edges(
 ```
@@ -14119,14 +14119,14 @@ Cht Toolltt PtclP
 "tool_calling_1lm",
 tools_condition,
 graph_builder.add_edge("tools", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 messages = graph.invoke({"messages": HumanMessage(content="Buy 19 shares of
 Microsoft and sell 5 stocks of Apple")})
-## Print Messages
+### Print Messages
 for m in messages['messages']:
 m.pretty_print()
 ```
@@ -14219,21 +14219,21 @@ import os
 ## Cht Toolltt PtclP
 
 ```python
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 os.environ['TAVILY_API_KEY'] = os.getenv("TAVILY_API_KEY")
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Initialize Tavily Tool
+### Initialize Tavily Tool
 tavily_tool = TavilySearch(max_results=5)
-## Create Tool List
+### Create Tool List
 tools = [tavily_tool]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Invoke LLM with Tools
+### Invoke LLM with Tools
 response = llm_with_tools.invoke("What is the current stock price of IBM?")
-## Response Output
+### Response Output
 print(response.tool_calls)
 Output:
 [{'name': 'tavily_search',
@@ -14419,9 +14419,9 @@ Since this server is using STDIO protocol, you don’t have to explicitly run it
 ```python
 import random
 from mcp.server.fastmcp import FastMCP
-## Initialize MCP Server
+### Initialize MCP Server
 mcp = FastMCP("stock_server")
-## ------ Add Tools ------
+### ------ Add Tools ------
 @mcp.tool()
 def stock_price(name: str) -> int:
 I u I
@@ -14473,7 +14473,7 @@ Returns
 str
 Feedback on the stock sales success or failure.
 return f"Successfully sold {qty} shares of {name}."
-## Run MCP Server
+### Run MCP Server
 if __name__ == "__main__":
 mcp.run(transport="stdio")
 ```
@@ -14489,9 +14489,9 @@ All the steps followed here are the same as we did for the previous MCP server; 
 ```python
 import random
 from mcp.server.fastmcp import FastMCP
-## Initialize MCP Server
+### Initialize MCP Server
 mcp = FastMCP("news_server")
-## ------ Add Tools ------
+### ------ Add Tools ------
 @mcp.tool()
 def get_company_news(company: str) -> str:
 Fetch news updates for a given company.
@@ -14518,7 +14518,7 @@ environment. "
 "Experts say its stock price is trending downward."
 )
 return random.choice([positive_news, negative_news])
-## Run MCP Server
+### Run MCP Server
 if __name__ == "__main__":
 mcp.run(transport="streamable-http")
 ```
@@ -14561,7 +14561,7 @@ Finally, we print the tool lists fetched from the MCP servers. In the output, we
 from langchain\_mcp\_adapters.client import MultiServerMCPClient
 
 ```python
-## Initialize MultiServerMCPClient
+### Initialize MultiServerMCPClient
 client = MultiServerMCPClient(
 {
 "stock": {
@@ -14575,13 +14575,13 @@ Cht Toolltt PtclP
 },
 "news": {
 "transport": "streamable_http",
-# Ensure your MCP server is running on port 8000
+## Ensure your MCP server is running on port 8000
 "ur1": "http://1ocalhost:8000/mcp",
 }
 )
-## Get Tools from MCP Servers client is connected to
+### Get Tools from MCP Servers client is connected to
 tools = await client.get_tools()
-## Print Tools
+### Print Tools
 print(tools)
 ```
 
@@ -14633,9 +14633,9 @@ convert_mcp_tool_to_langchain_tool.<locals>.call_tool at 0x128297380>)]
 Optionally, you can also fetch tools for a specific MCP server, like below:
 
 ```python
-## Fetch Tools only from Stock MCP Server
+### Fetch Tools only from Stock MCP Server
 stock_tools = await client.get_tools(server_name="stock")
-## Fetch Tools only from News MCP Server
+### Fetch Tools only from News MCP Server
 news_tools = await client.get_tools(server_name="news")
 ```
 
@@ -14662,12 +14662,12 @@ from langgraph.prebuilt import ToolNode
 from langgraph.prebuilt import tools_condition
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_openai import ChatOpenAI
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Initialize MultiServerMCPClient
+### Initialize MultiServerMCPClient
 client = MultiServerMCPClient(
 {
 "stock": {
@@ -14680,35 +14680,35 @@ client = MultiServerMCPClient(
 
 ```python
 "transport": "streamable_http",
-# Ensure your MCP server is running on port 8000
+## Ensure your MCP server is running on port 8000
 "ur1": "http://1ocalhost:8000/mcp",
 }
 }
 )
-## Get Tools from MCP Servers client is connected to
+### Get Tools from MCP Servers client is connected to
 tools = await client.get_tools()
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [1lm_with_tools.invoke(state["messages"])]}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tools", ToolNode(tools))
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_conditional_edges(
 "tool_calling_1lm",
 tools_condition,
 )
 graph_builder.add_edge("tools", END)
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
-## Invoke Graph
+### Invoke Graph
 ```
 
 ```txt
@@ -14718,7 +14718,7 @@ Cht Toolltt PtclP
 messages = await graph.ainvoke({"messages": HumanMessage(content="What is price of Google stocks?")})
 
 ```txt
-## Print Messages
+### Print Messages
 for m in messages['messages']:
 m.pretty_print()
 ```
@@ -14749,13 +14749,13 @@ Name: stock_price
 Let us invoke this graph with another input, and this time it executes get\_company\_ news from the other news server:
 
 ```txt
-## Invoke Graph
+### Invoke Graph
 messages = await graph.ainvoke({"messages": HumanMessage(content="What are
 market sentiments of Google stocks?")})
 ```
 
 ```txt
-## Print Messages
+### Print Messages
 for m in messages['messages']:
 m.pretty_print()
 ```
@@ -14838,12 +14838,12 @@ from langgraph.prebuilt import ToolNode
 from langgraph.prebuilt import tools_condition
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langchain_openai import ChatOpenAI
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Initialize MultiServerMCPClient
+### Initialize MultiServerMCPClient
 client = MultiServerMCPClient(
 {
 "stock": {
@@ -14856,32 +14856,32 @@ client = MultiServerMCPClient(
 ```
 
 ```txt
-# Ensure your MCP server is running on port 8000
+## Ensure your MCP server is running on port 8000
 "ur1": "http://1ocalhost:8000/mcp",
 }
 }
-## Get Tools from MCP Servers client is connected to
+### Get Tools from MCP Servers client is connected to
 tools = await client.get_tools()
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tools)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [11m_with_tools.invoke(state["messages"])]}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tools", ToolNode(tools))
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_conditional_edges(
 "tool_calling 11m",
 tools_condition,
 )
 graph_builder.add_edge("tools", "tool_calling_llm")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -14894,14 +14894,14 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 Let us now invoke this ReACT Agent graph with a sophisticated question. Here, we ask the agent to conduct market research and recommend whether I should purchase Tesla stock by selling ten NVIDIA shares. Notice that it performs a series of tool executions and returns a detailed analysis and recommendation. This shows how powerful the ReACT Agents are:
 
 ```txt
-## Invoke Graph
+### Invoke Graph
 messages = await graph.ainvoke({"messages": HumanMessage(content="Should I
 purchase Tesla stocks by selling my 10 stocks of NVIDIA? Please do market
 analysis and give me recommendation?")})
 ```
 
 ```txt
-## Print Messages
+### Print Messages
 for m in messages['messages']:
 m.pretty_print()
 ```
@@ -14972,7 +14972,7 @@ Here's the analysis based on the current market data:
 ## Cht Toolltt PtclP
 
 ```markdown
-### Current Stock Prices
+#### Current Stock Prices
 - **Tesla (TSLA)**: $234.44
 - **NVIDIA (NVDA)**: $78.84
 ```
@@ -15054,22 +15054,22 @@ from langchain.messages import HumanMessage
 from langchain_openai import ChatOpenAI
 from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END, MessagesState
-## Loading OpenAI API key from env file into an environment variabl
+### Loading OpenAI API key from env file into an environment variabl
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define llm node function
+### Define llm node function
 def llm_node(state: MessagesState):
 return {"messages": [11m.invoke(state["messages"])]}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Compile graph
+### Compile graph
 graph = graph_builder.compile()
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 504
 ```
@@ -15083,7 +15083,7 @@ Let us now invoke the graph and ask a simple question: which is the largest coun
 \## Invoke Graph
 
 ```txt
-## Print AI Message
+### Print AI Message
 response["messages"][-1].pretty_print()
 ```
 
@@ -15100,13 +15100,13 @@ The largest country in the world by land area is Russia.
 Now, let us again invoke this graph with a follow-up question and ask about its capital. In the AIMessage output, notice that the LLM is seeking clarification about which country’s capital we are asking for. However, we had implied that we wanted to ask about the capital of Russia based on our previous interaction:
 
 ```txt
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": [HumanMessage(content="What is its
 capital?")]})
 ```
 
 ```markdown
-## Print AI Message
+### Print AI Message
 response["messages"][-1].pretty_print()
 Output
 Ai Message
@@ -15147,21 +15147,21 @@ os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
 ```
 
 ```m4
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define llm node function
+### Define llm node function
 def llm_node(state: MessagesState):
 return {"messages": [11m.invoke(state["messages"])]}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Initialize Checkpointer
+### Initialize Checkpointer
 checkpointer = InMemorySaver()
-## Compile graph
+### Compile graph
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph (optional)
+### Visualize Graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -15172,12 +15172,12 @@ Let us now invoke the graph with the same question: which country is the largest
 In the output, we get the expected response just like before:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "1"}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": [HumanMessage(content="Which is the
 largest country in the world?")]}, config=config)
-## Print AI Message
+### Print AI Message
 response["messages"][-1].pretty_print()
 ```
 
@@ -15194,12 +15194,12 @@ The largest country in the world by land area is Russia.
 Now, let us ask the follow-up question regarding its (i.e., Russia’s) capital by passing the same thread\_id value as config. This time, the model has returned the correct answer: Moscow is the capital of Russia!
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "1"}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": [HumanMessage(content="What is its
 capital?")]}, config=config)
-## Print AI Message
+### Print AI Message
 response["messages"][-1].pretty_print()
 Output:
 Ai Message
@@ -15212,7 +15212,7 @@ The capital of Russia is Moscow.
 Let us dig deeper and print all available messages from the last response using the snippet below. Observe that the output contains messages from both the first and second follow-up invocations of the graph:
 
 ```python
-## Print Messages
+### Print Messages
 for msg in response['messages']:
 msg.pretty_print()
 ```
@@ -15365,28 +15365,28 @@ from typing_extensions import TypedDict
 from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.memory import InMemorySaver
-## Graph state schema
+### Graph state schema
 class State(TypedDict):
 input: int
 double: int
 square: int
 cube: int
-## -----Define Nodes
+### -----Define Nodes
 def double_node(state: State):
-## Doubles the input
+### Doubles the input
 return {"double": state["input"]*2}
 def square_node(state: State):
-## Squares the Double
+### Squares the Double
 return {"square": state["double"]*state["double"]}
 def cube_node(state: State):
-## Cubes the Double
+### Cubes the Double
 return {"cube": state["double"]*state["double"]*state["double"]}
 ```
 
 ## Chapter 12 Chec
 
 ```r
-## -----Create Graph
+### -----Create Graph
 graph_builder = StateGraph(State)
 graph_builder.add_node("double_node", double_node)
 graph_builder.add_node("square_node", square_node)
@@ -15396,11 +15396,11 @@ graph_builder.add_edge("double_node", "square_node")
 graph_builder.add_edge("double_node", "cube_node")
 graph_builder.add_edge("square_node", END)
 graph_builder.add_edge("cube_node", END)
-## Initialize InMemorySaver Checkpointer
+### Initialize InMemorySaver Checkpointer
 checkpointer = InMemorySaver()
-## Compile Graph with InMemorySaver Checkpointer
+### Compile Graph with InMemorySaver Checkpointer
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -15413,14 +15413,14 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 With the above setup complete, let us now invoke the graph twice, with different input and thread\_id values. The results of both executions are printed as output:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m1"}}
-## Invoke Graph and Print Output
+### Invoke Graph and Print Output
 print("Graph Output for thread_id m1:")
 print(graph.invoke({"input": 2}, config=config))
-## Define second Thread Configuration
+### Define second Thread Configuration
 config = {"configurable": {"thread_id": "m2"}}
-## Invoke Graph and Print Output
+### Invoke Graph and Print Output
 print("\nGraph Output for thread_id m2:")
 print(graph.invoke({"input": 7}, config=config))
 Output:
@@ -15437,9 +15437,9 @@ The get\_state() method of the StateGraph object takes the thread\_id configurat
 In the snippet below, we call get\_state() with thread\_id as “m1”, and it returns the StateSnapshot containing details of the first graph invocation. This is confirmed from the value fields inside StateSnapshot that contain data corresponding to the first graph invocation:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m1"}}
-## Get current StateSnapshot
+### Get current StateSnapshot
 print(graph.get_state(config))
 ```
 
@@ -15462,9 +15462,9 @@ metadata={'source': 'loop', 'step': 2, 'parents': {}}, created_at='2025-
 Let us again call get\_state() with thread\_id as “m2”, and you can see that it now returns a StateSnapshot object corresponding to the second graph invocation:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m2"}}
-## Get current StateSnapshot
+### Get current StateSnapshot
 print(graph.get_state(config))
 Output:
 StateSnapshot(values={'input': 7, 'double': 14, 'square': 196, 'cube':
@@ -15502,9 +15502,9 @@ f"tasks={snapshot.tasks}\n",
 Let us again print the StateSnapshot details for thread\_id “m1” using our custom pretty\_ print function. The details are clearer now than before:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m1"}}
-## Pretty Print StateSnapshot
+### Pretty Print StateSnapshot
 pretty_print_snapshot(graph.get_state(config))
 Output:
 StateSnapshot(
@@ -15531,9 +15531,9 @@ The get\_state\_history() method is useful for fetching all StateSnapshots assoc
 **Note** If you execute the graph multiple times under the same thread\_id, get\_state\_history() will return SS executions. You can try this yourself.
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m1"}}
-## Get History of StateSnapshot
+### Get History of StateSnapshot
 list(graph.get_state_history(config))
 Output:
 [StateSnapshot(values={'input': 2, 'double': 4, 'square': 16, 'cube':
@@ -15591,7 +15591,7 @@ For example, let us modify the values of the second StateSnapshot in the previou
 config={'configurable':
 {'thread_id': 'm1',
 'checkpoint id':'1fod8fe1-efa1-6c10-8001-e725a65d3bb0'}}
-## Prett Print Snapshot
+### Prett Print Snapshot
 pretty_print_snapshot(graph.get_state(config))
 Output:
 StateSnapshot(
@@ -15616,7 +15616,7 @@ We now call the update\_state() method by passing the above configuration, the n
 On a successful call, update\_state() returns the RunnableConfig configuration details for the new StateSnapshot created for this modification:
 
 ```txt
-## Update State
+### Update State
 graph.update_state(config, {'input': 2, 'double': 6}, as_node =
 'double_node')
 Output
@@ -15630,9 +15630,9 @@ Output
 Let us again use get\_state\_history() to fetch the new list of StateSnapshots associated with thread\_id “m1”. The entire output is truncated for brevity. But notice that there is a new StateSnapshot entry at the top, corresponding to the changes we applied above:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "m1"}}
-## Get History of StateSnapshot
+### Get History of StateSnapshot
 print(list(graph.get_state_history(config)))
 Output:
 [StateSnapshot(values={'input': 2, 'double': 6}, next=('square_node',
@@ -15723,27 +15723,27 @@ from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.sqlite import SqliteSaver
 import sqlite3
-## Graph state
+### Graph state
 class State(TypedDict):
 input: int
 double: int
 square: int
 cube: int
-## -----Define Nodes -
+### -----Define Nodes -
 def double_node(state: State):
-## Doubles the input
+### Doubles the input
 return {"double": state["input"]*2}
 def square_node(state: State):
-## Squares the Double
+### Squares the Double
 return {"square": state["double"]*state["double"]}
 def cube_node(state: State):
-## Cubes the Double
+### Cubes the Double
 return {"cube": state["double"]*state["double"]*state["double"]}
 526
 ```
 
 ```r
-## -----Create Graph
+### -----Create Graph
 graph_builder = StateGraph(State)
 graph_builder.add_node("double_node", double_node)
 graph_builder.add_node("square_node", square_node)
@@ -15753,16 +15753,16 @@ graph_builder.add_edge("double_node", "square_node")
 graph_builder.add_edge("double_node", "cube_node")
 graph_builder.add_edge("square_node", END)
 graph_builder.add_edge("cube_node", END)
-## Create folder for SQLite DB
+### Create folder for SQLite DB
 os.makedirs("sqlitedb", exist_ok=True)
-## Initialize SQLite Connection
+### Initialize SQLite Connection
 conn = sqlite3.connect("sqlitedb/checkpoints.sqlite", check_same
 thread=False)
-## Initialize SqliteSaver
+### Initialize SqliteSaver
 checkpointer = SqliteSaver(conn)
-## Compile Graph with SqliteSaver Checkpointer
+### Compile Graph with SqliteSaver Checkpointer
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph (Optional)
+### Visualize Graph (Optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -15771,9 +15771,9 @@ graph = graph_builder.compile(checkpointer=checkpointer)
 Here we invoke the graph with thread\_id “s1” and a sample input, and it returns the expected output:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "s1"}}
-## Invoke Graph
+### Invoke Graph
 graph.invoke({"input": 6}, config=config)
 ```
 
@@ -15784,9 +15784,9 @@ Output:
 Get State
 Let us now call the get_state() method with thread_id “s1” using the following code. It
 returns StateSnapshots corresponding to the latest checkpoint for thread_id “s1”:
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "s1"}}
-## Get values from get_state()
+### Get values from get_state()
 print(graph.get_state(config))
 Output:
 StateSnapshot(values={'input': 6, 'double': 12, 'square': 144, 'cube':
@@ -15809,9 +15809,9 @@ This is because, in this case, SqliteSaver had saved checkpoints in the SQLite
 database file inside the sqlitedb folder we had created in the “Setup” section. Hope you
 now understand the importance of having a checkpointer that persists state on disk
 instead of RAM:
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "s1"}}
-## Get values from get_state()
+### Get values from get_state()
 print(graph.get_state(config))
 Output:
 StateSnapshot(values={'input': 6, 'double': 12, 'square': 144, 'cube':
@@ -15873,7 +15873,7 @@ langgraph | checkpoints | table | ankur
 ```python
 with conn.cursor() as cur:
 cur.execute("CREATE SCHEMA IF NOT EXISTS langgraph")
-## Create Tables for PostgresSaver
+### Create Tables for PostgresSaver
 with PostgresSaver.from_conn_string(DB_URI) as checkpointer:
 checkpointer.setup()
 ```
@@ -15902,23 +15902,23 @@ from typing_extensions import TypedDict
 from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.postgres import PostgresSaver
-## Graph state
+### Graph state
 class State(TypedDict):
 input: int
 double: int
 square: int
 cube: int
-## -----Define Nodes -
+### -----Define Nodes -
 def double_node(state: State):
-## Doubles the input
+### Doubles the input
 return {"double": state["input"]*2}
 def square_node(state: State):
-## Squares the Double
+### Squares the Double
 return {"square": state["double"]*state["double"]}
 def cube_node(state: State):
-## Cubes the Double
+### Cubes the Double
 return {"cube": state["double"]*state["double"]*state["double"]}
-## -----Create Graph
+### -----Create Graph
 graph_builder = StateGraph(State)
 graph_builder.add_node("double_node", double_node)
 532
@@ -15943,18 +15943,18 @@ The with syntax ensures that the connection with Postgres is automatically relea
 **Note** T Postgres is automatically released in the last step.
 
 ```python
-## Define Postgres connection string
+### Define Postgres connection string
 DB_URI = "postgresql://ankur@localhost/postgres?options=-c%20search
 path%3Dlanggraph"
-## Initialize PostgresSaver checkpointer
+### Initialize PostgresSaver checkpointer
 with PostgresSaver.from_conn_string(DB_URI) as checkpointer:
-## Compile graph with PostgresSaver checkpointer
+### Compile graph with PostgresSaver checkpointer
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph (Optional)
+### Visualize Graph (Optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "p1"}}
-## Invoke Graph
+### Invoke Graph
 print(graph.invoke({"input": 9}, config=config))
 ```
 
@@ -15974,13 +15974,13 @@ Let us now directly restart the kernel of the Jupyter Notebook and then run the 
 Since the PostgresSaver checkpointer had saved state in the Postgres DB, this code can fetch the StateSnapshot corresponding to this thread\_id after a kernel restart:
 
 ```hcl
-## Define Postgres connection string
+### Define Postgres connection string
 DB_URI = "postgresql://ankur@localhost/postgres?options=-c%20search_
 path%3Dlanggraph"
 ```
 
 ```txt
-## Initialize PostgresSaver checkpointer
+### Initialize PostgresSaver checkpointer
 with PostgresSaver.from_conn_string(DB_URI) as checkpointer:
 ```
 
@@ -16155,25 +16155,25 @@ $$
 ## Chapt Imlmtim
 
 ```python
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define System Message
+### Define System Message
 system_msg = """You are a travel planner assistant. You should always give
 brief response in one line """
-## Define llm node function
+### Define llm node function
 def llm_node(state: MessagesState):
 return {"messages": [llm.invoke([SystemMessage(content=system_
 msg)]+state["messages"])]}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Initialize Checkpointer
+### Initialize Checkpointer
 checkpointer = InMemorySaver()
-## Compile graph
+### Compile graph
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph (optional)
+### Visualize Graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -16184,15 +16184,15 @@ Let us start the first session with the agent by passing the thread\_id value as
 Next, we ask the agent to suggest a safari destination, and it recommends the Serengeti:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "session1"}}
-## Invoke Graph
+### Invoke Graph
 session1_response = graph.invoke({"messages":
 [HumanMessage(content="Suggest a destination for safari")]}, config=config)
 ```
 
 ```txt
-## Print AI Message
+### Print AI Message
 session1_response["messages"][-1].pretty_print()
 ```
 
@@ -16209,12 +16209,12 @@ Consider the Serengeti in Tanzania for an incredible safari experience.
 Similarly, let us initiate another session with the agent by passing thread\_id as “session2”. This time, we ask it to suggest an option for a beach holiday, for which it recommends the Maldives:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "session2"}}
-## Invoke Graph
+### Invoke Graph
 session2_response = graph.invoke({"messages": [HumanMessage(content="Tell
 me an option for beach holiday?")]}, config=config)
-## Print AI Message
+### Print AI Message
 session2_response["messages"][-1].pretty_print()
 ```
 
@@ -16223,19 +16223,19 @@ session2_response["messages"][-1].pretty_print()
 Now we continue the first session below by passing thread\_id as “session1” and ask what is the best time to visit it. Observe that the agent seamlessly uses short-term memory to infer that we are asking about the Serengeti and replies accordingly:
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "session1"}}
-## Invoke Graph
+### Invoke Graph
 session1_response = graph.invoke({"messages": [HumanMessage(content="Which
 is best time of year to visit it?")]}, config=config)
-## Print AI Message
+### Print AI Message
 session1_response["messages"][-1].pretty_print()
 ```
 
 ```python
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "session2"}}
-## Invoke Graph
+### Invoke Graph
 session2_response = graph.invoke({"messages": [HumanMessage(content="Which
 is best time of year to visit it?")]}, config=config)
 ```
@@ -16254,7 +16254,7 @@ The best time to visit the Serengeti is from June to October for the Great Migra
 We ask the same question to the agent in the second session, and here it identifies from memory, corresponding to “session2” thread\_id, that we are asking about the Maldives. Hence, it responds accordingly:
 
 ```txt
-## Print AI Message
+### Print AI Message
 session2_response["messages"][-1].pretty_print()
 ```
 
@@ -16271,7 +16271,7 @@ The best time to visit the Maldives is from November to April.
 Run the snippet below to view the conversation history built for the first session. The agent used the first two messages as context to respond to the follow-up question. And for the next conversation turn, it will use these four messages as context, and so on. All this happens seamlessly through coordination between Checkpointer and MessagesState behind the scenes:
 
 ```python
-## Print Messages
+### Print Messages
 for msg in session1_response['messages']:
 msg·pretty_print()
 ```
@@ -16294,7 +16294,7 @@ Migration.
 Similarly, you can use the snippet below to see the conversation history of the second session:
 
 ```markdown
-## Print Messages
+### Print Messages
 for msg in session2_response['messages']:
 msg·pretty_print()
 Output:
@@ -16345,7 +16345,7 @@ have assigned a unique ID to each of the messages. Next, we initialize an instan
 RemoveMessage with id = “msg-1”, which is shown as output:
 from langgraph.graph.message import add_messages
 from langchain.messages import AIMessage, HumanMessage, RemoveMessage
-## Create list of Messages
+### Create list of Messages
 messages = [HumanMessage("Hi.. my name is Ankur", id ="msg-1"),
 AIMessage("Hi Ankur! Where would you like to visit?", id
 ="msg-2"),
@@ -16354,7 +16354,7 @@ AIMessage("Consider the Serengeti in Tanzania for an incredible
 safari experience.", id ="msg-4"),
 HumanMessage("What is the best time to visit it?", id ="msg-5")
 1
-## Remove Message from id="msg-1"
+### Remove Message from id="msg-1"
 deleted_msg = RemoveMessage(id="msg-1")
 deleted_msg
 Output:
@@ -16367,7 +16367,7 @@ id='msg-1')
 In the next step, we call the add\_messages reducer, passing the message list and the RemoveMessage instance we created above. In the output, it returns the list of messages without the message having ID “msg-1”, implying it has been deleted:
 
 ```python
-## Use add_message reducer to delete message
+### Use add_message reducer to delete message
 add_messages(messages , deleted_msg)
 Output:
 [AIMessage(content='Hi Ankur! Where would you like to visit?', additional
@@ -16400,32 +16400,32 @@ from IPython.display import Image, display
 from langgraph.graph import StateGraph, START, END, MessagesState
 from langgraph.checkpoint.memory import InMemorySaver
 from langchain.messages import RemoveMessage
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define System Message
+### Define System Message
 system_msg = """You are a travel planner assistant. You should always gi
 brief response in one line """
-## Define LLM Node
+### Define LLM Node
 def llm_node(state: MessagesState):
 return {"messages": [llm.invoke([SystemMessage(content=system_
 msg)]+state["messages"])]}
-## Define Delete Message Node
+### Define Delete Message Node
 def delete_message(state: MessagesState):
-# Delete all but the 4 most recent messages
+## Delete all but the 4 most recent messages
 delete_messages = [RemoveMessage(id=m.id) for m in
 state["messages"][:-4]]
 return {"messages": delete_messages}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("delete_message", delete_message)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_edge(START, "delete_message")
 graph_builder.add_edge("delete_message", "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Initialize Checkpointer
+### Initialize Checkpointer
 checkpointer = InMemorySaver()
 ```
 
@@ -16444,7 +16444,7 @@ Now, let us execute this graph with a list of five messages using the snippet be
 Notice that in the first message I introduce my name, and in the fifth message I ask the LLM if it knows my name. But since this passes through the delete\_message node, the first message is deleted, and the remaining four messages are sent to the LLM. As a result, it no longer has context for my name and responds the same way. This has been shown in the output below:
 
 ```txt
-## Create list of Messages (Simulates running conversation)
+### Create list of Messages (Simulates running conversation)
 messages = [HumanMessage("Hi.. my name is Ankur", id ="msg-1"),
 AIMessage("Hi! Where would you like to visit?", id ="msg-2"),
 HumanMessage("I like safari", id ="msg-3"),
@@ -16455,11 +16455,11 @@ HumanMessage("Do you know my name?", id ="msg-5"),
 ```
 
 ```txt
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "s1"}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": messages}, config=config)
-## Print Conversation Messages
+### Print Conversation Messages
 for msg in response['messages']:
 msg.pretty_print()
 Output:
@@ -16509,7 +16509,7 @@ Next, we define a list of messages that simulates a running conversation. Then w
 from langchain.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_core.messages.utils import trim_messages, count_tokens
 approximately
-## Create list of Messages (Simulates running conversation)
+### Create list of Messages (Simulates running conversation)
 messages = [SystemMessage("You are a travel planner assistant. You should
 always give brief response in one line"),
 HumanMessage("Hi.. my name is Ankur"),
@@ -16519,7 +16519,7 @@ AIMessage("Consider the Serengeti in Tanzania for an incredibl
 safari experience."),
 HumanMessage("Do you know my name?"),
 1
-## Trim Message List
+### Trim Message List
 trim_messages(
 messages=messages,
 max_tokens=75,
@@ -16590,22 +16590,22 @@ include_system=True
 print("Trimmed Message Sent To LLM:\n")
 print(trimmed_messages)
 return {"messages": [11m.invoke(trimmed_messages)]}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", END)
-## Initialize Checkpointer
+### Initialize Checkpointer
 checkpointer = InMemorySaver()
-## Compile graph
+### Compile graph
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph (optional)
+### Visualize Graph (optional)
 #display(Image(graph.get_graph().draw_mermaid_png()))
 Now, let us invoke the graph with the list of messages with the following
 code. In the output, we can see that the 2nd and 3rd messages were filtered
 out before sending to the LLM.
 context, the LLM’s response says the same.
-## Create list of Messages (Simulates running conversation)
+### Create list of Messages (Simulates running conversation)
 messages = [SystemMessage("You are a travel planner assistant. You should
 always give brief response in one line"),
 HumanMessage("Hi.. my name is Ankur"),
@@ -16619,11 +16619,11 @@ AIMessage("Consider the Serengeti in Tanzania for an incredible
 safari experience."),
 HumanMessage("Do you know my name?"),
 1
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "L1"}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": messages}, config)
-## Print AI Message
+### Print AI Message
 response["messages"][-1].pretty_print()
 Output:
 Trimmed Message Sent To LLM:
@@ -16647,7 +16647,7 @@ No, I don't know your name.
 Even though the older messages have been filtered out before invoking the LLM, they still exist in the memory. This can be verified with the following code, where we have printed all the messages as output:
 
 ```python
-## Print Messages
+### Print Messages
 for msg in response['messages']:
 msg.pretty_print()
 ```
@@ -16738,16 +16738,16 @@ from langchain_core.messages.utils import count_tokens_approximately
 from langgraph.graph import StateGraph, START, MessagesState
 from langgraph.checkpoint.memory import InMemorySaver
 from langmem.short_term import SummarizationNode, RunningSummary
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define State Schema
+### Define State Schema
 class State(MessagesState):
 context: dict[str, RunningSummary]
 summarized messages: list[AnyMessage]
-## Initialize Summarization Node
+### Initialize Summarization Node
 summarization_node = SummarizationNode(
 token_counter=count_tokens_approximately,
 model=11m,
@@ -16759,18 +16759,18 @@ max summary tokens=128,
 ```
 
 ```txt
-## Define LLM Node
+### Define LLM Node
 def llm_node(state: State):
 response = 11m.invoke(state["summarized_messages"])
 return {"messages": [response]}
-## Create StateGraph
+### Create StateGraph
 graph_builder = StateGraph(State)
 graph_builder.add_node(llm_node)
 graph_builder.add_node("summarization_node", summarization_node)
 graph_builder.add_edge(START, "summarization_node")
 graph_builder.add_edge("summarization_node", "llm_node")
 graph = graph_builder.compile(checkpointer=InMemorySaver())
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -16796,11 +16796,11 @@ AIMessage("Consider the Serengeti in Tanzania for an incredible
 safari experience."),
 HumanMessage("Do you know my name?"),
 1
-## Define Thread Configuration
+### Define Thread Configuration
 config = {"configurable": {"thread_id": "s1"}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": messages}, config=config)
-## Print Conversation Messages
+### Print Conversation Messages
 for msg in response['messages']:
 msg.pretty_print()
 Output:
@@ -16951,22 +16951,22 @@ from langgraph.store.memory import InMemoryStore
 ```
 
 ```python
-## Initialize InMemoryStore
+### Initialize InMemoryStore
 in_memory_store = InMemoryStore()
-## Define Namespace for the memory store
+### Define Namespace for the memory store
 user_id = "john@213"
 memory_namespace = ("user_profile",user_id)
-## Define first memory type as key
+### Define first memory type as key
 key = "profile"
-## Define value of key (should be a dictionary)
+### Define value of key (should be a dictionary)
 value = {"memory" : "John is a young person who lives in London"}
-## Save memory to namespace
+### Save memory to namespace
 in_memory_store.put(memory_namespace, key, value)
-## Define second memory type as key
+### Define second memory type as key
 key = "preference"
-## Define value of key (should be a dictionary)
+### Define value of key (should be a dictionary)
 value = {"memory" : "John likes beaches and prefers family trips"}
-## Save memory to namespace
+### Save memory to namespace
 in_memory_store.put(memory_namespace, key, value)
 ```
 
@@ -16977,10 +16977,10 @@ The search() method can be used to search all the key–value data items in a gi
 In the code below, we use the same namespace as the previous step in the search() method and print the output. In the output, notice that it returns the list of two data items we inserted earlier:
 
 ```python
-## Define Namespace for the memory store
+### Define Namespace for the memory store
 user_id = "john@213"
 memory_namespace = ("user_profile",user_id)
-## Search Store for details with namespace
+### Search Store for details with namespace
 memories = in_memory_store.search(memory_namespace)
 print(memories)
 Output:
@@ -16993,7 +16993,7 @@ value={'memory': 'John likes beaches and prefers family trips'},
 created_at='2026-01-01T13:26:35.652902+00:00', updated_at='2026-01--
 1T13:26:35.652903+00:00', score=None)]
 Let us run the snippet below to see the first data item of the list:
-## Check first data item
+### Check first data item
 print(memories[0].dict())
 Output:
 {'namespace': ['user_profile', 'john@213'],
@@ -17009,7 +17009,7 @@ score': None}
 And you can use the code below to extract the actual memory details from the value:
 
 ```txt
-## Fetch value of memory
+### Fetch value of memory
 print(memories[0].value.get('memory'))
 ```
 
@@ -17026,13 +17026,13 @@ The get() method retrieves the data item from the Memory Store for a given names
 In the snippet below, we use the get() method of the Memory Store to fetch data for the same namespace and key “preference” and print it as output:
 
 ```python
-## Define namespace and key
+### Define namespace and key
 user_id = "john@213"
 memory_namespace = ("user_profile",user_id)
 key = "preference"
-## Get the memory by namespace and key
+### Get the memory by namespace and key
 memory_item = in_memory_store.get(memory_namespace, key)
-## Print memory item
+### Print memory item
 print(memory_item.dict())
 Output:
 {'namespace': ['user_profile', 'john@213'],
@@ -17099,31 +17099,31 @@ from langgraph.store.memory import InMemoryStore
 os.environ["OPENAI\_API\_KEY"] = os.getenv('OPENAI\_API\_KEY')
 
 ```python
-# Define OpenAI Chat Model
+## Define OpenAI Chat Model
 lm = ChatOpenAI(model="gpt-5-mini")
 ef llm_node(state: MessagesState, config: RunnableConfig, store:
 aseStore):
-## Define System Message
+### Define System Message
 system_message = """You are a travel planner assistant. You should
 always give brief response in one line.
 If you have prior information for this user in your memory, use it to
 personalize your responses.
 Here is the memory (it may be empty): {memory}"""
-## Fetch user ID from the config
+### Fetch user ID from the config
 user_id = config["configurable"]["user_id"]
-## Get memory from the store using namespace and key
+### Get memory from the store using namespace and key
 memory_namespace = ("user_profile",user_id)
 key = "profile"
 existing_memory = store.get(memory_namespace, key)
-## Retrieve the actual memory content if it exists
+### Retrieve the actual memory content if it exists
 if existing_memory:
-## Value is a dictionary with a memory key
+### Value is a dictionary with a memory key
 existing_memory_content = existing_memory.value.get('memory')
 else:
 existing_memory_content = "No existing memory found."
-## Format the system prompt with memory content
+### Format the system prompt with memory content
 system_msg = system_message.format(memory=existing_memory_content)
-## Invoke LLM using memory as well as the chat history
+### Invoke LLM using memory as well as the chat history
 response = llm.invoke([SystemMessage(content=system_
 msg)]+state["messages"])
 return {"messages": response}
@@ -17144,13 +17144,13 @@ recent version
 Remember: Only include factual information directly stated by the user.
 Do not make assumptions or inferences.
 Based on the chat history below, please update the user information:"""
-## Fetch user ID from the config
+### Fetch user ID from the config
 user_id = config["configurable"]["user_id"]
-## Get memory from the store using namespace and key
+### Get memory from the store using namespace and key
 memory namespace = ("user profile",user id)
 key = "profile"
 existing_memory = store.get(memory_namespace, key)
-## Extract the memory if it exists
+### Extract the memory if it exists
 if existing_memory:
 existing_memory_content = existing_memory.value.get('memory')
 ```
@@ -17168,28 +17168,28 @@ CURRENT USER INFORMATION:
 ```txt
 else:
 existing_memory_content = "No existing memory found."
-## Format the memory in the system prompt
+### Format the memory in the system prompt
 system_msg = generate_memory_instruction.format(memory=existing_mem
 content)
-## Invoke LLM to create new memory
+### Invoke LLM to create new memory
 new_memory = llm.invoke([SystemMessage(content=system_
 msg)]+state['messages'])
-## Write new memory as a dictionary with a memory key
+### Write new memory as a dictionary with a memory key
 store.put(memory_namespace, key, {"memory": new_memory.content})
-## Create the graph
+### Create the graph
 graph_builder = StateGraph(MessagesState)
 graph_builder.add_node("llm_node", llm_node)
 graph_builder.add_node("write_memory", write_memory)
 graph_builder.add_edge(START, "llm_node")
 graph_builder.add_edge("llm_node", "write_memory")
 graph_builder.add_edge("write_memory", END)
-## Initialize Store for long-term (across-thread) memory
+### Initialize Store for long-term (across-thread) memory
 store = InMemoryStore()
-## Initialize Checkpointer for short-term (within-thread) memory
+### Initialize Checkpointer for short-term (within-thread) memory
 checkpointer = InMemorySaver()
-## Compile the graph with the checkpointer and store
+### Compile the graph with the checkpointer and store
 graph = graph_builder.compile(checkpointer=checkpointer, store=store)
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -17202,17 +17202,17 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 To invoke the graph, in the snippet below, we first create a configuration of type RunnableConfig with thread\_id (for the checkpointer) and user\_id (for the namespace). Then we invoke the graph twice—once to inquire about a beach holiday and then a second time with a follow-up question regarding the distance of the LLM-suggested destination from Sydney. The message conversation is then printed as output:
 
 ```ini
-## Create config with thread ID for short-term memory & user_id for long-
+### Create config with thread ID for short-term memory & user_id for long-
 term memory
 config = {"configurable": {"thread_id": "s1", "user_id": "john@213"}}
-## User's first input
+### User's first input
 input_messages = [HumanMessage(content="Hi, my name is John and am
 interested in beach holiday")]
-## Invoke graph with first input & config
+### Invoke graph with first input & config
 response = graph.invoke({"messages": input_messages}, config)
-## User's second input
+### User's second input
 input_messages = [HumanMessage(content="How far is it from Sydney?")]
-## Invoke graph with second input & config
+### Invoke graph with second input & config
 response = graph.invoke({"messages": input_messages}, config)
 ```
 
@@ -17222,7 +17222,7 @@ How far is it from Sydney?
 ```
 
 ```python
-## Print Conversation Messages
+### Print Conversation Messages
 for msg in response['messages']:
 msg.pretty_print()
 ```
@@ -17251,7 +17251,7 @@ Bali is about 6.5 hours, the Maldives roughly 10 hours, and the Caribbean around
 Let us now run the snippet below to see the memory content accumulated in Store after two graph invocations. From the output, it can be seen that it has built a factual profile about the user with ID “john@213”:
 
 ```txt
-## Get memory from the store using namespace and key
+### Get memory from the store using namespace and key
 user_id = "john@213"
 memory_namespace = ("user_profile",user_id)
 key = "profile"
@@ -17285,14 +17285,14 @@ Let us now invoke the graph with a different thread\_id but the same user\_id. T
 This also validates our understanding that long-term memory in Store is available across multiple threads of Checkpointer’s short-term memory, as shown in Figure 13-8:
 
 ```python
-## Create config with another thread ID but same user_id
+### Create config with another thread ID but same user_id
 config = {"configurable": {"thread_id": "s2", "user_id": "john@213"}}
-## User input
+### User input
 input_messages = [HumanMessage(content="Please suggest some trip ideas over
 weekend with family")]
-# Invoke graph with config
+## Invoke graph with config
 response = graph.invoke({"messages": input_messages}, config)
-## Print Conversation Messages
+### Print Conversation Messages
 for msg in response['messages']:
 msg.pretty_print()
 Output:
@@ -17308,7 +17308,7 @@ Consider a family beach trip to the Central Coast or a getaway to Jervis Bay for
 Let us again check Store for the same user using the snippet below. We can see from the output that the new fact about John having a family has been updated in the long-term memory by the second thread above:
 
 ```python
-## Get memory from the store using namespace and key
+### Get memory from the store using namespace and key
 user_id = "john@213"
 memory_namespace = ("user_profile",user_id)
 key = "profile"
@@ -17344,14 +17344,14 @@ the “langgraph” schema if it does not exist. Finally, it uses the setup() me
 PostgresStore to create the required tables in the langgraph schema:
 import psycopg
 from langgraph.store.postgres import PostgresStore
-## Define Postgres connection string
+### Define Postgres connection string
 DB_URI = "postgresql://ankur@localhost/postgres?options=-c%20search
 path%3Dlanggraph"
-## Create "langgraph" schema in database
+### Create "langgraph" schema in database
 with psycopg.connect(DB_URI, autocommit=True) as conn:
 with conn.cursor() as cur:
 cur.execute("CREATE SCHEMA IF NOT EXISTS langgraph")
-## Create Tables for PostgresStore
+### Create Tables for PostgresStore
 with PostgresStore.from_conn_string(DB_URI) as store:
 store.setup()
 Now, if you check in the Postgres DB, two tables for PostgresStore will appear
@@ -17403,37 +17403,37 @@ from langgraph.checkpoint.postgres import PostgresSaver
 ```python
 from langgraph.store.base import BaseStore
 from langgraph.store.postgres import PostgresStore
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Define OpenAI Chat Model
+### Define OpenAI Chat Model
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define Postgres connection string
+### Define Postgres connection string
 DB_URI = "postgresql://ankur@localhost/postgres?options=-c%20search_
 path%3Dlanggraph"
-## <code for llm_node() same as earlier example>
-## <code for write_memory() same as earlier example>
-## <code for StateGraph creation, same as earlier example>
+### <code for llm_node() same as earlier example>
+### <code for write_memory() same as earlier example>
+### <code for StateGraph creation, same as earlier example>
 with (
 PostgresStore.from conn string(DB URI) as store,
 PostgresSaver.from conn string(DB URI) as checkpointer,
 ):
-## Compile the graph with the checkpointer and store
+### Compile the graph with the checkpointer and store
 graph = graph_builder.compile(checkpointer=checkpointer,
 store=store)
-## Create config with thread ID for short-term memory & user_id for
+### Create config with thread ID for short-term memory & user_id for
 long-term memory
 config = {"configurable": {"thread_id": "s1", "user_id":
 "john@213"}}
-## User input
+### User input
 input_messages = [HumanMessage(content="Hi, my name is John and am
 interested in beach holiday")]
-# Invoke graph with config
+## Invoke graph with config
 response = graph.invoke({"messages": input_messages}, config)
 ```
 
 ```txt
-## Print Conversation Messages
+### Print Conversation Messages
 for msg in response['messages']:
 msg.pretty_print()
 Output:
@@ -17444,14 +17444,14 @@ Hi John! How about a beach holiday in the Maldives or Hawaii?
 Let us use the snippet below to check the entry inside PostgresStore using the get()
 method. We can see that the value field now holds factual information about the user as
 long-term memory:
-## Define Postgres connection string
+### Define Postgres connection string
 DB_URI = "postgresql://ankur@localhost/postgres?options=-c%20search
 path%3Dlanggraph"
 with (
 PostgresStore.from conn string(DB URI) as store,
 PostgresSaver.from conn string(DB URI) as checkpointer,
 ):
-## Get memory from the store using namespace and key
+### Get memory from the store using namespace and key
 user_id = "john@213"
 memory namespace = ("user profile",user id)
 key = "profile"
@@ -17551,25 +17551,25 @@ from langgraph.types import interrupt, Command
 
 ```python
 Chapter 14 HT Ti Tli
-## State Schema
+### State Schema
 class State(TypedDict):
 input: str
 output: Optional[str]
-## Node Function
+### Node Function
 def node(state: State):
 print("Node execution started..")
-## Interrupt the node execution
+### Interrupt the node execution
 human value = interrupt("Please tell me your name to continue.")
 print("Node execution ends, returning state value..")
 return {"output": "Hello "+ human value}
-## Create a single node graph
+### Create a single node graph
 builder = StateGraph(State)
 builder.add_node("node", node)
 builder.add_edge(START, "node")
-## Compile graph with InMemorysaver
+### Compile graph with InMemorysaver
 checkpointer = InMemorySaver()
 graph = builder.compile(checkpointer=checkpointer)
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 Output:
 ```
@@ -17583,11 +17583,11 @@ Let us now invoke the graph with a unique thread\_id, generated automatically by
 When we print the response from the graph, notice that there is a ‘\_\_interrupt\_\_’ field with interrupt details, including an ID generated internally:
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke graph
+### Invoke graph
 response = graph.invoke({"input": "Hello"}, config)
-## Print Response
+### Print Response
 print(response)
 Output:
 Node execution started..
@@ -17600,7 +17600,7 @@ name to continue.', id='35424be28e5ca6cc29e2d0507c654c22')]}
 Now, let us again invoke the graph using the Command utility, with the username “Peter” in the resume parameter. Make sure to keep the configuration with the same thread\_id used in the previous step. This time, the output shows that the graph was executed successfully:
 
 ```txt
-## Invoke Graph with Command with value to resume node execution
+### Invoke Graph with Command with value to resume node execution
 response = graph.invoke(Command(resume="Peter"), config)
 ```
 
@@ -17677,11 +17677,11 @@ os.environ["OPENAI\_API\_KEY"] = os.getenv('OPENAI\_API\_KEY')
 ## Chapter 14 HT Ti Tli
 
 ```txt
-## Tool Function
+### Tool Function
 @tool
 def buy_stock(name: str, qty: int) -> str:
 """This function buys a specific quantity of a stock."""
-## Interrupt to confirm buy request
+### Interrupt to confirm buy request
 user _response = interrupt({
 "stock": name,
 "quantity": qty,
@@ -17689,24 +17689,24 @@ user _response = interrupt({
 "message": f"Please confirm purchase of {qty} stocks of {name}
 (yes/no):",
 })
-## If user approves, proceed with purchase; else cancel
+### If user approves, proceed with purchase; else cancel
 if user_response.get("approval").lower() == "yes":
-## Retrieve modified qty or use original qty
+### Retrieve modified qty or use original qty
 qty = user_response.get("modified_qty",qty)
-## Return successful purchase confirmation
+### Return successful purchase confirmation
 return f"Successfully purchased {qty} shares of {name}.'
 else:
-## Return purchase cancellation confirmation
+### Return purchase cancellation confirmation
 return f"Cancelled purchase of {qty} shares of {name}."
-## Create tools list
+### Create tools list
 tools = [buy_stock]
-## Define OpenAI Chat Model and bind with Tools
+### Define OpenAI Chat Model and bind with Tools
 llm = ChatOpenAI(model="gpt-5-mini").bind_tools(tools)
-## Define Node with Tool Calling LLM
+### Define Node with Tool Calling LLM
 def tool_calling_llm(state: MessagesState):
 result = 11m.invoke(state["messages"])
 return {"messages": state["messages"] + [result]}
-## Create Graph
+### Create Graph
 graph_builder = StateGraph(MessagesState)
 594
 ```
@@ -17720,13 +17720,13 @@ graph_builder.add_edge("tools_execution", END)
 ```
 
 ```txt
-## Compile Graph with InMemorySaver Checkpointer
+### Compile Graph with InMemorySaver Checkpointer
 checkpointer = InMemorySaver()
 graph = graph_builder.compile(checkpointer=checkpointer)
 ```
 
 ```txt
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -17739,19 +17739,19 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 Let us now invoke the graph with input to purchase 19 Microsoft stocks. In the output, we print the response messages, and since we already expected an interrupt, we also print the interrupt details. Clearly, from the output, we can see that the execution has stopped before the tool execution:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id":uuid.uuid4()}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": HumanMessage(content="Buy 19 shares of
 Microsoft.")},config)
 ```
 
 ```python
 Chapter 14 HT Ti Tli
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
-## Print Interrupt Details (We expect this)
+### Print Interrupt Details (We expect this)
 print(response["__interrupt__"])
 ```
 
@@ -17780,9 +17780,9 @@ id='46b159b3ff74dcc3f15bd8c7b2ea8996')]
 Now, to resume execution, we pass a dictionary {“approval”: “yes”} to the resume parameter of Command() and print the last message in the response. This time, we can see a ToolMessage in the output with successful confirmation of the stock purchase:
 
 ```txt
-## Resume Graph with approval as "yes"
+### Resume Graph with approval as "yes"
 response = graph.invoke(Command(resume={"approval": "yes"}),config=config)
-## Print Messages
+### Print Messages
 response["messages"][-1].pretty_print()
 ```
 
@@ -17803,18 +17803,18 @@ Let us now see the second scenario of modifying the inputs during resumption. In
 Our earlier setup recognizes this modification and buys 25 shares instead of the original 19. This is confirmed by the final ToolMessage in the output below:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id":uuid.uuid4()}}
-## Invoke Graph
+### Invoke Graph
 response = graph.invoke({"messages": HumanMessage(content="Buy 19 shares of
 Microsoft.")},config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
-## Print Interrupt Details (We expect this)
+### Print Interrupt Details (We expect this)
 print(response["__interrupt__"])
-### - Resume Block
-## Resume Graph with approval as "yes" and modified qty as 25
+#### - Resume Block
+### Resume Graph with approval as "yes" and modified qty as 25
 response = graph.invoke(Command(resume={"approval": "yes", "modified_qty":
 25}),config=config)
 ```
@@ -17828,7 +17828,7 @@ Chapter 14 HT Ti Tli
 ```
 
 ```txt
-## Print Messages
+### Print Messages
 response["messages"][-1].pretty_print()
 ```
 
@@ -17904,40 +17904,40 @@ from typing_extensions import TypedDict, NotRequired
 from langgraph.graph import StateGraph, START, END
 from langchain.chat_models import init_chat_model
 from langgraph.checkpoint.memory import InMemorySaver
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## State Schema
+### State Schema
 class State(TypedDict):
 topic: NotRequired[str]
 fact: NotRequired[str]
-## Node Function 1
+### Node Function 1
 def generate_topic(state: State):
-## Invoke LLM to generate a random topic
+### Invoke LLM to generate a random topic
 output = llm.invoke("Give me a random topic for a fact. Reply with just
 one word")
 return {"topic": output.content}
 ```
 
 ```python
-## Node Function 2
+### Node Function 2
 def generate_facts(state: State):
-## Invoke LLM to generate a fact for the given topic on the topic
+### Invoke LLM to generate a fact for the given topic on the topic
 output = llm.invoke(f"Write a one line fact about {state['topic']}")
 return {"fact": output.content}
-## Create Graph
+### Create Graph
 graph_builder = StateGraph(State)
 graph_builder.add_node("generate_topic", generate_topic)
 graph_builder.add_node("generate_facts", generate_facts)
 graph_builder.add_edge(START, "generate_topic")
 graph_builder.add_edge("generate_topic", "generate_facts")
 graph_builder.add_edge("generate_facts", END)
-## Compile graph with InMemorySaver checkpointer
+### Compile graph with InMemorySaver checkpointer
 checkpointer = InMemorySaver()
 graph = graph_builder.compile(checkpointer=checkpointer)
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -17954,9 +17954,9 @@ Chapter 14 HT Ti Tli
 ```
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke Graph
+### Invoke Graph
 graph.invoke({}, config)
 ```
 
@@ -17974,9 +17974,9 @@ biochemical reactions.'}
 Next, we can use the get\_state\_history() method to fetch state history, convert it to a list, and print its details:
 
 ```python
-## Fetch State History as List
+### Fetch State History as List
 states = list(graph.get_state_history(config))
-## Print State Configurations
+### Print State Configurations
 for state in states:
 print(state.next)
 print(state.config)
@@ -18008,9 +18008,9 @@ c6964ceb00cf'}}
 We can browse the above state history to identify the state from which we want to reexecute the graph. In this case, we want to re-execute from the ‘generate\_facts’ node. Since get\_state\_history() fetches states in reverse chronological order, our interested node is at index 1. Let us print the state details at index 1 to confirm everything:
 
 ```python
-## Identify the state to update
+### Identify the state to update
 identified_state = states[1]
-## Print details to confirm
+### Print details to confirm
 print(identified_state.next)
 print(identified_state.values)
 print(identified_state.config)
@@ -18027,7 +18027,7 @@ ff33ed'}}
 We can now use the config of the identified state to invoke the graph. Also, notice that instead of a dictionary, we are passing None, which helps invoke() understand this is not a regular run. In the output, you should see facts for the same topic we saw earlier:
 
 ```txt
-## Re-execute graph from identified checkpoint
+### Re-execute graph from identified checkpoint
 graph.invoke(None, identified_state.config)
 ```
 
@@ -18052,11 +18052,11 @@ We can also use the update\_state() method to update the value of the state, in 
 We can pass this new config to the invoke() method, and this time, we can see that it has generated facts for the new topic we provided:
 
 ```python
-## Update State
+### Update State
 new_config = graph.update_state(identified_state.config, values={"topic":
 "Mars"})
 print(new_config)
-## Resume graph from new checkpoint
+### Resume graph from new checkpoint
 graph.invoke(None, new_config)
 Output:
 {'configurable': {'thread_id': '686a1be1-0665-4879-b380-8108622174e1',
@@ -18132,48 +18132,48 @@ from langchain.tools import tool
 from langchain_openai import ChatOpenAI
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.config import get_stream_writer
-## Loading OpenAI API from env file into an environment variable
+### Loading OpenAI API from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
-## Initialize Stream Writer
+### Initialize Stream Writer
 writer = get_stream_writer()
-## Stream custom data
+### Stream custom data
 writer(f"Connecting to stock exchange server..")
 writer(f"Retrieving stock price of : {name}..")
 price = round(random.uniform(10, 500), 2)
 return price
-## Create Tool List
+### Create Tool List
 tool_list = [stock_price]
-## Bind List of Tools with LLM
+### Bind List of Tools with LLM
 llm_with_tools = llm.bind_tools(tool_list)
-## Tool Calling Node
+### Tool Calling Node
 def tool_calling_llm(state: MessagesState):
 return {"messages": [11m_with_tools.invoke(state["messages"])]}
-## Initialize StateGraph with MessagesState
+### Initialize StateGraph with MessagesState
 graph_builder = StateGraph(MessagesState)
 ```
 
 ## Chapter 14 HT Ti Tli
 
 ```r
-## Add Node to StateGraph
+### Add Node to StateGraph
 graph_builder.add_node("tool_calling_llm", tool_calling_llm)
 graph_builder.add_node("tools", ToolNode(tool_list))
-## Add Edges to StateGraph
+### Add Edges to StateGraph
 graph_builder.add_edge(START, "tool_calling_llm")
 graph_builder.add_conditional_edges(
 "tool_calling_llm",
 tools_condition,
 )
 graph_builder.add_edge("tools", "tool_calling_llm")
-## Compile Graph
+### Compile Graph
 graph = graph_builder.compile(checkpointer=InMemorySaver())
-## Visualize Graph
+### Visualize Graph
 display(Image(graph.get_graph().draw_mermaid_png()))
 ```
 
@@ -18186,7 +18186,7 @@ display(Image(graph.get_graph().draw_mermaid_png()))
 Here, we pass stream\_mode= “values” in the stream() method for executing the graph. It continuously streams chunks, each containing full state details at each step. These chunks are printed in the output below, which has been truncated in between for brevity:
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
 ```
 
@@ -18265,9 +18265,9 @@ tokens': 302, 'total_tokens': 470, 'input_token_details': {'audio': 0,
 Let us now pass stream\_mode = “updates” to the stream() method here. Unlike the “values” mode, which streams the full state at every step, the “updates” mode streams only the state updates at each step:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph
+### Stream graph
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 stream_mode="updates",
@@ -18323,9 +18323,9 @@ output_token_details': {'audio': 0, 'reasoning': 128}})]}}
 The above output still looks quite verbose. Hence, we can use the snippet below to extract the step and content from each chunk and print them as output:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph
+### Stream graph
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 stream_mode="updates",
@@ -18354,9 +18354,9 @@ price at market close?'}]
 With stream\_mode = “messages” in the stream() method, the code below streams a tuple of (AIMessageChunk, response\_metadata) in each chunk and prints it as output. This output has been truncated for brevity:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph
+### Stream graph
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 stream_mode="messages",
@@ -18422,9 +18422,9 @@ mini', 'ls_model_type': 'chat', 'ls_temperature': None})
 Let us modify the snippet to stream only the LLM content as a single line, which can be useful for integrating with a frontend application for the user:
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream Graph
+### Stream Graph
 for token, metadata in graph.stream({"messages":
 [HumanMessage(content="What is current stock price of Tesla?")]},
 ```
@@ -18447,9 +18447,9 @@ The current market price of Tesla (TSLA) is \$297.85 per share.
 In stream\_mode = “custom”, the code below streams custom data written by get\_stream\_ writer() in the stock\_price() tool function:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph
+### Stream graph
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 stream mode="custom",
@@ -18469,9 +18469,9 @@ Retrieving stock price of : TSLA..
 Here, we are using stream\_mode=”checkpoints” in the stream() method, which streams checkpoint details. The output has been truncated for brevity:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph
+### Stream graph
 ```
 
 for chunk in graph.stream({"messages": [HumanMessage(content="What is current stock price of Tesla?")]},
@@ -18505,9 +18505,9 @@ state': None}]}
 Here, we are using stream\_mode=”tasks”, which streams only task details at each step in the output (truncated for brevity):
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream agent
+### Stream agent
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 stream mode="tasks",
@@ -18551,12 +18551,12 @@ token_details': {'audio': 0, 'reasoning': 64}})]}, 'interrupts': []}
 Finally, in this snippet, we use stream\_mode=”debug”, which streams very verbose details to the output (truncated for brevity). As the name suggests, this is helpful for debugging purposes:
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
 ```
 
 ```txt
-## Stream agent
+### Stream agent
 for chunk in graph.stream({"messages": [HumanMessage(content="What is
 current stock price of Tesla?")]},
 ```
@@ -18602,9 +18602,9 @@ calling_llm',)}}
 In this example, we are passing both the “updates” and “custom” modes as a list in the stream\_mode parameter of the stream() method. Here, we check whether stream\_mode is “updates.” If so, we print its step and data; otherwise, we print the chunk value for “custom”:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream graph in both updates and custom modes.
+### Stream graph in both updates and custom modes.
 for stream_mode, chunk in graph.stream(
 {"messages": [HumanMessage(content="What is stock price of Tesla")]},
 stream_mode=["updates", "custom"],
@@ -18647,9 +18647,9 @@ live update, recent change %, or historical data?'}]
 In the earlier section, we mentioned that LangGraph also supports asynchronous
 streaming with the astream() method. In this example, we are using astream() with
 stream_mode = “messages” to stream LLM output asynchronously:
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Stream Graph Asynchronously
+### Stream Graph Asynchronously
 async for token, metadata in graph.astream({"messages":
 [HumanMessage(content="What is current stock price of Tesla?")]},
 stream_mode="messages",
@@ -18762,14 +18762,14 @@ llm = ChatOpenAI(model="gpt-5-mini")
 
 ```txt
 Chapter 15 Fundamentals of L A
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is black
 hole. Explain in one line.")]})
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 Output:
 Ai Message
@@ -18784,7 +18784,7 @@ that nothing, not even light, can escape from it.
 We can also use the system\_prompt parameter to assign a system prompt to the agent to control its overall behavior. In the snippet below, we reinitialize the agent with the system prompt, instructing it to respond in one line. In the output, we can see that it adheres to this instruction:
 
 ```txt
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant. Respond in one line.'
@@ -18792,7 +18792,7 @@ system_prompt="You are a helpful assistant. Respond in one line.'
 ```
 
 ```txt
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Tell a fact
 about universe.")]})
 ```
@@ -18829,26 +18829,26 @@ from langchain_openai import ChatOpenAI
 from langchain.messages import HumanMessage
 from langchain.tools import tool
 from langchain.agents import create_agent
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock_price],
 system_prompt="You are a helpful stock market assistant",
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is stock
 price of Google")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 ```
@@ -18899,10 +18899,10 @@ from langchain.messages import HumanMessage
 from langchain.tools import tool
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
 @tool
 def stock_price(name: str) -> int:
@@ -18913,19 +18913,19 @@ return price
 ```
 
 ```txt
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock price],
 system_prompt="You are a helpful assistant",
 checkpointer=InMemorySaver(),
 )
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": "s1"}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is stock
 price of Nvidia?")]},config)
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 Output:
 Ai Message ==
@@ -18937,10 +18937,10 @@ The current stock price of Nvidia is $331.71.
 Let us now ask a follow-up question about what this company does, and the agent will clearly respond with details about Nvidia. If there were no checkpointer, the agent would not have understood that we are asking it about Nvidia:
 
 ```python
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What this
 company does, tell in one line")]},config)
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 ```
 
@@ -19016,17 +19016,17 @@ from langchain.messages import HumanMessage
 from langchain.agents import create_agent
 from dataclasses import dataclass
 from langchain.tools import tool, ToolRuntime
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Custom Context Schema
+### Custom Context Schema
 @dataclass
 class TravelContext:
 travel_location_preference: str
 travel type preference: str = "beach'
-## - Tools for getting context data
+### - Tools for getting context data
 @tool
 def get_travel_location_preference(runtime: ToolRuntime) -> str:
 """Get the user's preferred travel location"""
@@ -19038,18 +19038,18 @@ return runtime.context.travel_type_preference
 ```
 
 ```python
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[get_travel_type_preference, get_travel_location_preference],
 system_prompt="You are a helpful Travel Assistant. Respond in one line.",
 context schema=TravelContext
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Please suggest
 a holiday place?")]}, context=TravelContext(travel
 location_preference="India") )
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 ```
 
@@ -19064,7 +19064,7 @@ I suggest visiting a beach destination in India, such as Goa or the Andaman Isla
 Just to confirm that the agent indeed used tools to fetch context fields, let us use the snippet below to print all messages in the response. In the output, we can clearly see that it performed two tool calls to retrieve the context fields before responding to the user:
 
 ```txt
-## Print All Messages
+### Print All Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -19149,13 +19149,13 @@ ${ \sf o s \: . e n v i r o n [ \: \verb ^ { m } O P E N A I \_ A P I \_ K E Y \
 ## CHAPTER 15 FUNDAMENTALS OF LANGCHAIN AGENTS Chapter 15 Fundamentals of L A
 
 ```python
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Custom State Schema
+### Custom State Schema
 class TravelState(AgentState):
 travel location preference: str
 travel_type_preference: str
-## -------- Tools for updating custom states
+### -------- Tools for updating custom states
 @tool
 def update_travel_location_preference(travel_location_preference: str,
 runtime: ToolRuntime) -> Command:
@@ -19175,7 +19175,7 @@ return Command(update={
 "messages": [ToolMessage("Successfully updated travel type
 preference", tool_call_id=runtime.tool_call_id)]}
 ）
-## -------- Tools for getting custom state values
+### -------- Tools for getting custom state values
 @tool
 def get_travel_location_preference(runtime: ToolRuntime) -> str:
 """Read user's preferred travel location from the state."""
@@ -19194,7 +19194,7 @@ try:
 return runtime.state["travel type preference"]
 except KeyError:
 return "User's preferred travel type not found in state'
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[update_travel_location_preference, update_travel_type_
@@ -19212,24 +19212,24 @@ With the above setup in place, let us now use the code below to invoke the agent
 In the output, we can see that the agent has updated the value of travel\_location\_ preference to “India.” However, the value of travel\_type\_preference is not available yet because the user has not provided this information:
 
 ```python
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Please suggest
 a holiday plan preferably in India?")]},
 {"configurable": {"thread_id": "1"}})
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 ```
 
 ## Chapter 15 Fundamentals of L A
 
 ```python
-## Print user's preferred travel location
+### Print user's preferred travel location
 try:
 print("\ntravel_location_preference:", response["travel_location_
 preference"])
 except KeyError:
 print("\ntravel location preference: Not Available")
-## Print user's preferred travel type
+### Print user's preferred travel type
 try:
 print("\ntravel_type_preference:", response["travel_type_preference"])
 except KeyError:
@@ -19255,22 +19255,22 @@ travel_type_preference: Not Available
 We again invoke the agent with the same thread\_id and tell it that we are interested in beaches. This time, in the output, notice that the agent has updated travel\_type\_ preference to “beach”:
 
 ```python
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Am interested
 in beaches")]},
 {"configurable": {"thread_id": "1"}})
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 ```
 
 ```python
-## Print user's preferred travel location
+### Print user's preferred travel location
 try:
 print("\ntravel_location_preference:", response["travel_location
 preference"])
 except KeyError:
 print("\ntravel location preference: Not Available")
-## Print user's preferred travel type
+### Print user's preferred travel type
 try:
 print("\ntravel_type_preference:", response["travel_type_preference"])
 except KeyError:
@@ -19294,22 +19294,22 @@ travel\_type\_preference: beaches
 This time, we ask the agent to suggest some options for Thailand, keeping the same thread\_id to continue the previous conversation. This time, notice that the agent has updated the travel\_location\_preference value from “India” to “Thailand” based on the user’s new information:
 
 ```python
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Can you give
 options for Thailand")]},
 {"configurable": {"thread_id": "1"}})
-## Print Messages
+### Print Messages
 response['messages'][-1].pretty_print()
 ```
 
 ```python
-## Print user's preferred travel location
+### Print user's preferred travel location
 try:
 print("\ntravel_location_preference:", response["travel_location
 preference"])
 except KeyError:
 print("\ntravel_location_preference: Not Available")
-## Print user's preferred travel type
+### Print user's preferred travel type
 try:
 print("\ntravel_type_preference:", response["travel_type_preference"])
 except KeyError:
@@ -19385,20 +19385,20 @@ llm = ChatOpenAI(model="gpt-5-mini")
 ## Chapter 15 Fundamentals of L A
 
 ```python
-## Custom Output Schema
+### Custom Output Schema
 class OutputSchema(TypedDict):
 fact: str
 joke: str
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant",
 response_format=ProviderStrategy(OutputSchema)
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Write one line
 fact and joke about mouse")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -19426,17 +19426,17 @@ from langchain.messages import HumanMessage
 from langchain.tools import tool
 from langchain.agents import create_agent
 from langchain.agents.structured_output import ToolStrategy
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Custom Output Schema
+### Custom Output Schema
 class Profile(TypedDict):
 name: str
 location: str
 hobbies: list[str]
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system prompt="You extract profile details",
@@ -19445,10 +19445,10 @@ response_format=ToolStrategy(Profile)
 
 ```txt
 Chapter 15 Fundamentals of L A
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="John lives in
 New York and loves dancing and trekking")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -19496,10 +19496,10 @@ from langchain_openai import ChatOpenAI
 from langchain.messages import HumanMessage
 from langchain.tools import tool
 from langchain.agents import create_agent
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
 ```
 
@@ -19513,7 +19513,7 @@ def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock_price],
@@ -19528,7 +19528,7 @@ In the snippet below, the agent is executed using the stream() method with Human
 When you run this snippet, you will see that the output below is streamed:
 
 ```python
-## Stream agent
+### Stream agent
 for token, metadata in agent.stream({"messages":
 [HumanMessage(content="What is stock price of Microsoft and NVIDIA")]},
 stream_mode="messages"):
@@ -19589,29 +19589,29 @@ from langchain.messages import HumanMessage
 from langchain.tools import tool
 from langchain.agents import create_agent
 from langgraph.config import get_stream_writer
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
-## Initialize Stream Writer
+### Initialize Stream Writer
 writer = get_stream_writer()
-## Stream custom data
+### Stream custom data
 writer(f"Connecting to stock exchange server..")
 writer(f"Retrieving stock price of : {name}..")
 price = round(random.uniform(10, 500), 2)
 writer(f"Returning Stock price of {name}.")
 return price
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock_price],
 system_prompt="You are a helpful stock market assistant",
 )
-## Stream in custom mode
+### Stream in custom mode
 for chunk in agent.stream({"messages": [HumanMessage(content="What is stock
 price of Google")]},
 stream mode="custom'
@@ -19640,7 +19640,7 @@ When you run this snippet, it will stream output from both “updates” and
 ```
 
 ```python
-## Stream agent in both updates and custom modes.
+### Stream agent in both updates and custom modes.
 for stream_mode, chunk in agent.stream(
 {"messages": [HumanMessage(content="What is stock price of Google")]},
 stream _mode=["updates", "custom"]
@@ -19791,18 +19791,18 @@ from langchain.tools import tool
 from langgraph.runtime import Runtime
 from langchain.agents.middleware import before_agent, after_agent,before_
 model, after_model
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Tool
+### Tool
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## - Middlewares
+### - Middlewares
 @before_agent
 def log_before_agent(state: AgentState, runtime: Runtime):
 658
@@ -19830,7 +19830,7 @@ print("after model:", state["messages"][-1].content)
 else:
 print("after_model:", state["messages"][-1].tool_calls)
 return None
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock_price],
@@ -19852,12 +19852,12 @@ Let us now invoke the agent and ask a question about Tesla’s stock price. Whil
 Also, notice in the output that the middleware functions at the before\_model and after\_model hooks are executed twice, whereas those at before\_agent and after\_agent are executed only once each:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is stock
 price of Tesla?")]},config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -19913,12 +19913,12 @@ from langchain.messages import HumanMessage,AIMessage
 from langchain.agents import create_agent, AgentState
 from langgraph.runtime import Runtime
 from langchain.agents.middleware import before_agent
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Middleware
+### Middleware
 @before_agent(can_jump_to=["end"])
 def agent_guardrail(state: AgentState, runtime: Runtime):
 if 'stupid' in state['messages'][-1].content:
@@ -19927,16 +19927,16 @@ inappropriate words in the input!')
 return {"jump_to": "end"}
 else:
 return None
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant. Respond in one line",
 middleware=[agent_guardrail]
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="You are
 stupid")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 662
@@ -20002,15 +20002,15 @@ from langchain.agents import create_agent, AgentState
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.runtime import Runtime
 from langchain.agents.middleware import before_agent, after_agent
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## CustomState
+### CustomState
 class CustomState(AgentState):
 agent_call_counter: NotRequired[int]
-## Middleware to check if the agent call limit is reached
+### Middleware to check if the agent call limit is reached
 @before_agent(state_schema=CustomState, can_jump_to=["end"])
 def check_call_limit(state: CustomState, runtime: Runtime):
 count = state.get("agent_call_counter", 1)
@@ -20023,29 +20023,29 @@ again later!")
 return {"jump_to": "end"}
 print(f"Agent call {count}: {state['messages'][-1].content}")
 return None
-## Middleware to increment counter after each agent call
+### Middleware to increment counter after each agent call
 @after_agent(state_schema=CustomState)
 def increment_counter(state: CustomState, runtime: Runtime):
 return {"agent_call_counter": state.get("agent_call_counter", 1) + 1}
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant. Respond in one line",
 middleware=[check call limit,increment counter],
 checkpointer=InMemorySaver()
 )
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent (1st Time)
+### Invoke agent (1st Time)
 response = agent.invoke({"messages": [HumanMessage(content="What is
 2+2")]},config)
-## Invoke agent (2nd Time)
+### Invoke agent (2nd Time)
 response = agent.invoke({"messages": [HumanMessage(content="Add 5 to
 it")]},config)
-## Invoke agent (3rd Time)
+### Invoke agent (3rd Time)
 response = agent.invoke({"messages": [HumanMessage(content="Multiply it by
 10")]},config)
-## Invoke agent (4th Time) ### Request will get block ####
+### Invoke agent (4th Time) ### Request will get block ####
 response = agent.invoke({"messages": [HumanMessage(content="Subtract 100
 from it")]},config)
 ```
@@ -20093,12 +20093,12 @@ from langchain.messages import HumanMessage,AIMessage
 from langchain.agents import create_agent, AgentState
 from langgraph.runtime import Runtime
 from langchain.agents.middleware import before_model, after_model
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## - -- Middlewares
+### - -- Middlewares
 @before_model
 def log_before_model_1(state: AgentState, runtime: Runtime):
 print(f"before_model: We are using OpenAI model.")
@@ -20119,16 +20119,16 @@ return None
 
 ```txt
 Chapter 16 Middlewares
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant. Respond in one line",
 middleware=[log_before_model_1,log_before_model_2, log_after_model_1,
 log_after_model_2]
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is
 2+2")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20215,30 +20215,30 @@ llm = ChatOpenAI(model="gpt-5-mini")
 ```
 
 ```python
-## Middleware
+### Middleware
 @wrap_model_call
 def change_model_call(request: ModelRequest, handler:
 Callable[[ModelRequest], ModelResponse]):
-## Override System Message(Prompt) to return joke instead of fact
+### Override System Message(Prompt) to return joke instead of fact
 request = request.override(system_message="You always return a one-line
 joke on the topic provided by the user")
-## Call Model (Returns ModelResponse object)
+### Call Model (Returns ModelResponse object)
 response = handler(request)
-## Extract AIMessage from ModelResponse
+### Extract AIMessage from ModelResponse
 ai msg = response.result[o]
-## Return ModelResponse with AIMessage content in uppercase
+### Return ModelResponse with AIMessage content in uppercase
 return ModelResponse(result=[AIMessage(content=ai_msg.content.
 upper())])
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You always return a one-line fact on the topic provided
 by the user",
 middleware=[change_model_cal1]
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Cats")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 ```
@@ -20285,24 +20285,24 @@ from langchain.agents import create_agent
 from langchain.agents.middleware import wrap_tool_call
 from langchain.tools.tool_node import ToolCallRequest
 from langchain.messages import ToolMessage
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Tool
+### Tool
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## Middleware to convert 'name' argument of Tool into uppercase
+### Middleware to convert 'name' argument of Tool into uppercase
 @wrap_tool_call
 def uppercase_args(request: ToolCallRequest, handler:
 Callable[[ToolCallRequest], ToolMessage]):
 print(f"Executing tool: {request.tool_cal1['name']}")
 print(f"Arguments: {request.tool_cal1['args']}")
-## Converting 'name' arguments to uppercase
+### Converting 'name' arguments to uppercase
 request.tool_call['args']['name'] = request.tool_call['args']
 ['name'].upper()
 print(f"Modified Arguments: {request.tool_call['args']}")
@@ -20310,20 +20310,20 @@ print(f"Modified Arguments: {request.tool_call['args']}")
 
 ```txt
 Chapter 16 Middlewares
-## Executing Tool Call with modified request
+### Executing Tool Call with modified request
 result = handler(request)
 return result
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[stock_price],
 middleware=[uppercase_args],
 system prompt="You are a helpful stock market assistant",
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is stoc
 price of Google")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20391,12 +20391,12 @@ from langchain.messages import HumanMessage,AIMessage
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 from langchain.agents.middleware import ModelCallLimitMiddleware
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant and reply in one line
@@ -20405,7 +20405,7 @@ middleware=[
 ModelCallLimitMiddleware(
 thread_limit=2, ## Limit across multiple invocations in a
 single thread
-## Limit during single invocation
+### Limit during single invocation
 exit behavior="end",
 ),
 1,
@@ -20413,18 +20413,18 @@ exit behavior="end",
 
 ```python
 checkpointer=InMemorySaver(),
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent (1st Time)
+### Invoke agent (1st Time)
 response = agent.invoke({"messages": [HumanMessage(content="What is
 2+2")]},config)
-## Invoke agent (2nd Time)
+### Invoke agent (2nd Time)
 response = agent.invoke({"messages": [HumanMessage(content="Add 5 to
 it")]},config)
-## Invoke agent (3rd Time) ### Model Call limit will hit ####
+### Invoke agent (3rd Time) ### Model Call limit will hit ####
 response = agent.invoke({"messages": [HumanMessage(content="Multiply it by
 5")]},config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20475,18 +20475,18 @@ from langchain.tools import tool
 from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 from langchain.agents.middleware import ToolCallLimitMiddleware
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Tool
+### Tool
 @tool
 def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant and reply in one line
@@ -20500,18 +20500,18 @@ ToolCallLimitMiddleware(
 tool_name="stock_price",
 thread_limit=3, ## Limit across multiple invocations in a
 single thread
-## Limit during single invocation
+### Limit during single invocation
 exit behavior = 'continue'
 ),
 1,
 checkpointer=InMemorySaver(),
 )
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What are stock
 prices of Microsoft and Intel?")]},config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20569,12 +20569,12 @@ from langchain.messages import HumanMessage,AIMessage
 Chapter 16 Middlewares
 from langchain.agents import create_agent
 from langchain.agents.middleware import ModelFallbackMiddleware
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM (non-existing model)
+### Initialize ChatOpenAI LLM (non-existing model)
 llm = ChatOpenAI(model="gpt-xyz")
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 system_prompt="You are a helpful assistant and reply in one line
@@ -20586,10 +20586,10 @@ ModelFallbackMiddleware(
 ),
 1
 )
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="What is
 supernova?")]})
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20658,12 +20658,12 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langchain.tools import tool
 from langgraph.types import Command
 from langchain.agents.middleware import HumanInTheLoopMiddleware
-## Loading OpenAI API key from env file into an environment variable
+### Loading OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Initialize ChatOpenAI LLM
+### Initialize ChatOpenAI LLM
 llm = ChatOpenAI(model="gpt-5-mini")
-## Tool
+### Tool
 @tool
 def buy_stock(name: str, qty: int) -> str:
 I u "
@@ -20685,7 +20685,7 @@ def stock_price(name: str) -> int:
 """ Fetches the current market price of a stock."""
 price = round(random.uniform(10, 500), 2)
 return price
-## Define Agent
+### Define Agent
 agent = create_agent(
 model=11m,
 tools=[buy_stock,sell_stock,stock_price],
@@ -20697,8 +20697,8 @@ interrupt_on={
 reject) allowed
 "sell_stock": {"allowed_decisions": ["approve", "reject"],
 "description":"Approve sell of stocks"},
-# No editing allowed
-# No approval required
+## No editing allowed
+## No approval required
 },
 description_prefix="Tool execution pending approval",
 ),
@@ -20711,16 +20711,16 @@ checkpointer=InMemorySaver(),
 Let us now invoke the agent with a request to buy Tesla stocks and print the messages inside the response:
 
 ```txt
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Buy 20 stocks
 of Tesla")]},config)
 686
 ```
 
 ```python
-## Print Interrupt Details
+### Print Interrupt Details
 print(response['__interrupt__'])
 Output:
 [Interrupt(value={'action_requests': [{'name': 'buy_stock', 'args':
@@ -20731,7 +20731,7 @@ approval\n\nTool: buy_stock\nArgs: {'name': 'Tesla', 'qty': 20}"}],
 ```
 
 ```yaml
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20757,10 +20757,10 @@ To approve this tool call, we have to invoke the agent again, but this time usin
 The messages in the response are printed as output, and this time, you can see that the buy\_stock tool call was executed successfully:
 
 ```txt
-## Approve Tool Call
+### Approve Tool Call
 response = agent.invoke(Command( resume={"decisions": [{"type":
 "approve"}]}), config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20785,12 +20785,12 @@ Successfully purchased 20 shares of Tesla.
 For this scenario, let us run the code below, asking the agent to buy 35 stocks of Nvidia. As expected, the tool execution is interrupted, which is confirmed by printing the ‘interrupt\_\_’ block in the output:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Buy 35 stocks
 of Nvidia")]},config)
-## Print Interrupt Details
+### Print Interrupt Details
 print(response['__interrupt__'])
 Output:
 [Interrupt(value={'action_requests': [{'name': 'buy_stock', 'args':
@@ -20803,7 +20803,7 @@ approval\n\nTool: buy_stock\nArgs: {'name': 'Nvidia', 'qty': 35}"}],
 Now, when resuming execution, we set the “type” to “edit”, and within the “edited action” block, we update the qty value to 50. In the output, we can see that the agent executed the buy\_stock tool for 50 stocks instead of the original 35:
 
 ```python
-## Edit Tool Call
+### Edit Tool Call
 response = agent.invoke(Command( resume={"decisions": [
 {
 "type": "edit",
@@ -20817,7 +20817,7 @@ response = agent.invoke(Command( resume={"decisions": [
 
 ```txt
 Chapter 16 Middlewares
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -20845,20 +20845,20 @@ I successfully purchased 50 shares of Nvidia.
 This time, let us ask the agent to sell 20 shares of Google, which it tries to execute using the sell\_stock tool. However, execution is interrupted, as seen in the output:
 
 ```python
-## Create config with thread ID
+### Create config with thread ID
 config = {"configurable": {"thread_id": uuid.uuid4()}}
-## Invoke agent
+### Invoke agent
 response = agent.invoke({"messages": [HumanMessage(content="Sell 20 stocks
 of Google")]},config)
-## Print Interrupt Details
+### Print Interrupt Details
 print(response['__interrupt__'])
 ```
 
 ```txt
-## Reject Tool Call
+### Reject Tool Call
 response = agent.invoke(Command( resume={"decisions": [{"type":
 "reject"}]}), config)
-## Print Messages
+### Print Messages
 for m in response['messages']:
 m.pretty_print()
 Output:
@@ -21043,18 +21043,18 @@ from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-## Load OpenAI API key from env file into an environment variable
+### Load OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Define a prompt template
+### Define a prompt template
 prompt = PromptTemplate.from_template("Explain {topic} in one line")
-## Define an output parser to extract text responses
+### Define an output parser to extract text responses
 parser = StrOutputParser()
-## Create LCEL Chain
+### Create LCEL Chain
 chain = prompt | llm | parser
-## Invoke Chain
+### Invoke Chain
 chain.invoke("photosynthesis")
 ```
 
@@ -21101,7 +21101,7 @@ return text.upper()
 ```
 
 ```markdown
-## Create custom runnable
+### Create custom runnable
 ```
 
 ```txt
@@ -21179,8 +21179,8 @@ await custom\_runnable.abatch(["hello world","bye world"])
 ['HELLO WORLD', 'BYE WORLD']
 
 ```txt
-## ... (same as earlier example)
-## Batch As Completed Runnable
+### ... (same as earlier example)
+### Batch As Completed Runnable
 for idx, response in custom_runnable.batch_as_completed(["hello world","bye
 world"]):
 print(f"Content {idx + 1}: {response}")
@@ -21198,8 +21198,8 @@ Unlike the batch() method, the batch\_as\_completed() method returns output irre
 The abatch\_as\_completed() method is the asynchronous implementation of batch\_as\_ completed():
 
 ```txt
-## ... (same as earlier example)
-## Async Batch As Completed Runnable
+### ... (same as earlier example)
+### Async Batch As Completed Runnable
 async for idx, response in custom_runnable.abatch_as_completed(["hello
 world","bye world"]):
 ```
@@ -21221,12 +21221,12 @@ In this example, we define a separate Python function “to\_uppercase\_stream�
 ```python
 from langchain_core.runnables import RunnableLambda
 import asyncio
-## Define custom function (Generator)
+### Define custom function (Generator)
 async def to_uppercase_stream(text):
 for char in text:
 await asyncio.sleep(0.25)
 yield str(char).upper()
-## Create custom runnable
+### Create custom runnable
 custom_runnable = RunnableLambda(to_uppercase_stream)
 ```
 
@@ -21235,14 +21235,14 @@ This function is then converted to a Runnable with RunnableLambda(), and then th
 ```python
 import time
 from langchain_core.runnables import RunnableLambda
-## Define custom function
+### Define custom function
 def to_uppercase_stream(text):
 for char in text:
 time.sleep(0.25)
 yield str(char).upper()
-## Create custom runnable
+### Create custom runnable
 custom_runnable = RunnableLambda(to_uppercase_stream)
-## Stream runnable
+### Stream runnable
 for chunk in custom_runnable.stream("Hello World"):
 print(chunk, end="")
 Output:
@@ -21285,14 +21285,14 @@ import asyncio
 ```
 
 ```python
-## Define custom function (Generator)
+### Define custom function (Generator)
 async def to_uppercase_stream(text):
 for char in text:
 await asyncio.sleep(0.25)
 yield str(char).upper()
-## Create custom runnable
+### Create custom runnable
 custom_runnable = RunnableLambda(to_uppercase_stream)
-## Async Stream runnable
+### Async Stream runnable
 async for event in custom_runnable.astream_events("Hello"):
 print(event, end="")
 ```
@@ -21341,23 +21341,23 @@ from langchain_core.runnables import RunnableLambda
 
 ```txt
 Chaptr RulE
-## Load OpenAI API key from env file into an environment variable
+### Load OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Define a prompt template
+### Define a prompt template
 prompt = PromptTemplate.from_template("Explain {topic} in one sentence.")
-## Define an output parser
+### Define an output parser
 parser = StrOutputParser()
-## Define a transformation function
+### Define a transformation function
 def to_uppercase(text: str) -> str:
 return text.upper()
-## Wrap it with RunnableLambda
+### Wrap it with RunnableLambda
 uppercase_lambda = RunnableLambda(to_uppercase)
-## Create an LCEL chain
+### Create an LCEL chain
 chain = prompt | llm | parser | uppercase_lambda
-## Invoke the chain
+### Invoke the chain
 chain.invoke("black holes")
 Output:
 'BLACK HOLES ARE REGIONS IN SPACE WHERE THE GRAVITATIONAL PULL IS SO STRONG
@@ -21480,18 +21480,18 @@ from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnableSequence
-## Load OpenAI API key from env file into an environment variable
+### Load OpenAI API key from env file into an environment variable
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv('OPENAI_API_KEY')
-## Create OpenAI Chat Model instance
+### Create OpenAI Chat Model instance
 llm = ChatOpenAI(model="gpt-5-mini", api_key=os.environ["OPENAI_API_KEY"])
-## Define a prompt template
+### Define a prompt template
 prompt = PromptTemplate.from_template("Explain {topic} in one line")
-## Define an output parser to extract text responses
+### Define an output parser to extract text responses
 parser = StrOutputParser()
-## Create LCEL Chain
+### Create LCEL Chain
 chain = RunnableSequence(prompt, llm, parser)
-## Invoke Chain
+### Invoke Chain
 chain.invoke("solar eclipse")
 Output:
 ```
@@ -21505,7 +21505,7 @@ Since RunnableSequence() is the most common construct for creating an LCEL chain
 The snippet below shows how RunnableSequence(prompt, llm, parser) can be written with a pipe operator:
 
 ```markdown
-## Create LCEL Chain with pipe
+### Create LCEL Chain with pipe
 chain = prompt | llm | parser
 ```
 
@@ -21564,19 +21564,19 @@ We then create a RunnableParallel chain, specifying an output dictionary in whic
 from langchain\_core.runnables import RunnableParallel, RunnableLambda
 
 ```julia
-## Define multiple Runnable functions
+### Define multiple Runnable functions
 uppercase_runnable = RunnableLambda(lambda x: x.upper())
 reverse_runnable = RunnableLambda(lambda x: x[::-1])
 length_runnable = RunnableLambda(lambda x: len(x))
 ```
 
 ```julia
-## Create a runnable parallel
+### Create a runnable parallel
 runnable_parallel = RunnableParallel(
 ```
 
 ```python
-## Define output dictionary
+### Define output dictionary
 {
 "Uppercase" : uppercase_runnable,
 "Reversed" : reverse_runnable,
@@ -21588,7 +21588,7 @@ runnable_parallel = RunnableParallel(
 "Length" : length_runnable
 }
 )
-## Invoke runnable parallel
+### Invoke runnable parallel
 runnable_parallel.invoke("hello world")
 ```
 
@@ -21609,13 +21609,13 @@ Figure 17-10. RunnableParallel example
 Instead of defining the output dictionary inside RunnableParallel, you can use the syntax below, where keyword arguments are used to specify Runnables:
 
 ```txt
-## Create a runnable parallel
+### Create a runnable parallel
 runnable_parallel = RunnableParallel(
 upper=uppercase_runnable,
 reversed=reverse_runnable,
 length=length_runnable
 )
-## Invoke runnable parallel
+### Invoke runnable parallel
 runnable_parallel.invoke("hello world")
 ```
 
@@ -21644,17 +21644,17 @@ There is also a third RunnableLambda, which acts as the default fallback if neit
 from langchain\_core.runnables import RunnableBranch
 
 ```markdown
-## Create Runnable Branch
+### Create Runnable Branch
 runnable_branch = RunnableBranch(
 (lambda x: "error" in x, RunnableLambda(lambda x: "Handle Error")),
 (lambda x: "success" in x, RunnableLambda(lambda x: "Handle Success")),
 RunnableLambda(lambda x: "Unknown Input")   # Default case
 )
-## Print Output of First Input
+### Print Output of First Input
 print(runnable_branch.invoke("error occurred"))
-## Print Output of Second Input
+### Print Output of Second Input
 print(runnable_branch.invoke("success case"))
-## Print Output of Third Input
+### Print Output of Third Input
 print(runnable_branch.invoke("random text"))
 Output
 Handle Error
@@ -21707,17 +21707,17 @@ age: int = 24
 You can even reassign a value with a different type to the same variable later in the code, and Python handles it without any issues. Take a look at this example:
 
 ```txt
-## Assign a string to the variable
+### Assign a string to the variable
 str = "Good Morning"
 print("type of str is ", type(str))
 ```
 
 ```markdown
-## ... <later in code>....
+### ... <later in code>....
 ```
 
 ```txt
-## Assign an integer to the variable
+### Assign an integer to the variable
 str = 25
 print("type of str is ", type(str))
 ```
@@ -21750,7 +21750,7 @@ is_valid: bool = True
 And you can also define functions using Type Hints like this to annotate the types of the input parameters and the return type:
 
 ```txt
-## Define Function with Type Hints
+### Define Function with Type Hints
 def add(a: int, b: int) -> int:
 return a + b
 ```
@@ -21762,11 +21762,11 @@ The only purpose of Type Hinting is to annotate the variable. You can still assi
 For example, you can annotate a variable as int and assign a string to it, and it is valid for Python; it will not throw any error:
 
 ```python
-## Annotate age variable as int
+### Annotate age variable as int
 age: int
-## Assign a string to age
+### Assign a string to age
 age = "Good Morning"
-## Python treats age as a string type
+### Python treats age as a string type
 print("type of age is ", type(age))
 Output:
 type of age is
@@ -21793,11 +21793,11 @@ The TypedDict module from Typing allows you to create a data model specifying wh
 from typing import TypedDict
 
 ```yaml
-## Define a custom class Person using TypedDict
+### Define a custom class Person using TypedDict
 class Person(TypedDict):
 name: str
 age: int
-## Define variable x as a type Person
+### Define variable x as a type Person
 x: Person = {"name": "Alice", "age": 30}
 ```
 
@@ -21808,11 +21808,11 @@ You can use the Annotated module of the Typing library to attach metadata to Typ
 from typing import TypedDict, Annotated
 
 ```python
-## Define a custom class Person using TypedDict
+### Define a custom class Person using TypedDict
 class Person(TypedDict):
 name: Annotated[str, "The full name"]
 age: Annotated[int, "Must be a positive integer"]
-## Declare variable x as a type Person
+### Declare variable x as a type Person
 x: Person = {"name": "Alice", "age": 30}
 ```
 
@@ -21825,12 +21825,12 @@ from typing import TypedDict, Optional
 ```
 
 ```python
-## Define a custom class UserProfile using TypedDict
+### Define a custom class UserProfile using TypedDict
 class UserProfile(TypedDict):
 name: str
 age: int
-# Phone can be a string or None
-## Declare variables user1 & user2 as a type of UserProfile
+## Phone can be a string or None
+### Declare variables user1 & user2 as a type of UserProfile
 user1: UserProfile = {"name": "Alice", "age": 30, "phone": "555-1234"}
 user2: UserProfile = {"name": "Alice", "age": 30, "phone": None}
 ```
@@ -21844,12 +21844,12 @@ from typing import TypedDict, List
 ```
 
 ```python
-## Define a custom class UserProfile using TypedDict
+### Define a custom class UserProfile using TypedDict
 class UserProfile(TypedDict):
 name: str
 age: int
-# A list of strings
-## Declare a variable user as a type of UserProfile
+## A list of strings
+### Declare a variable user as a type of UserProfile
 user: UserProfile = {"name": "Alice", "age": 30, "interest":
 ["Travel","Yoga","Data Science"]}
 ```
@@ -21865,12 +21865,12 @@ Chpt Pythpgtc
 from typing import TypedDict, Dict
 
 ```txt
-## Define a custom class UserProfile using TypedDict
+### Define a custom class UserProfile using TypedDict
 class UserProfile(TypedDict):
 name: str
 age: int
-# Dictionary with string keys and integer values
-## Declare a variable user as a type of UserProfile
+## Dictionary with string keys and integer values
+### Declare a variable user as a type of UserProfile
 user: UserProfile = {"name": "Alice", "age": 30, "marks": {"Math": 80,
 "English": 72, "Science": 89}}
 ```
@@ -21882,12 +21882,12 @@ The Literal values help us to define a list of values that a particular key can 
 from typing import TypedDict, Literal
 
 ```python
-## Define a custom class UserProfile using TypedDict
+### Define a custom class UserProfile using TypedDict
 class UserProfile(TypedDict):
 name: str
 age: int
-# Possible values of Grade
-## Declare a variable user as a type of UserProfile
+## Possible values of Grade
+### Declare a variable user as a type of UserProfile
 user: UserProfile = {"name": "Alice", "age": 30, "grade": "B"}
 ```
 
@@ -21900,7 +21900,7 @@ This is where the Pydantic Library comes in. It not only allows you to define da
 The best part is that Pydantic works seamlessly with the various features of the Typing library we explored earlier. Let us explore it with some examples.
 
 ```python
-## Define a custom class UserProfile using BaseModel
+### Define a custom class UserProfile using BaseModel
 class UserProfile(BaseModel):
 name: str
 age: int
@@ -21915,12 +21915,12 @@ from pydantic import BaseModel
 ```
 
 ```txt
-## Declare a variable user as a type of UserProfile
+### Declare a variable user as a type of UserProfile
 user = UserProfile(name="Phillips", age=46)
 ```
 
 ```txt
-## Print Output as Dictionary
+### Print Output as Dictionary
 print(user.model_dump())
 ```
 
@@ -21935,7 +21935,7 @@ print(user.model_dump())
 Now let’s try to assign a string to the age field, which is expected to be an integer. This will cause Pydantic to raise a validation error as shown below. And this is where you see the real benefit of the Pydantic library:
 
 ```txt
-## This will throw data validation error
+### This will throw data validation error
 user = UserProfile(name="Phillips", age="Fourty Six")
 ```
 
@@ -21950,7 +21950,7 @@ The Pydantic data model works seamlessly with all the typing constructs we explo
 ```python
 from pydantic import BaseModel
 from typing import Optional, List, Dict, Literal
-## Define a custom class UserProfile using BaseModel
+### Define a custom class UserProfile using BaseModel
 class UserProfile(BaseModel):
 name: str
 age: int
@@ -21958,12 +21958,12 @@ phone: Optional[str]
 interest: List[str]
 marks: Dict[str, int]
 grade: Literal["A", "B", "C"]
-## Declare a variable user as a type of UserProfile
+### Declare a variable user as a type of UserProfile
 user = UserProfile(name="Phillips", age=46, phone=None,
 interest=["Travel","Yoga","Data Science"],
 marks = {"Math": 80, "English": 72, "Science": 89},
 grade="C")
-## Print Output as Dictionary
+### Print Output as Dictionary
 print(user.dict())
 Output:
 {'name': 'Phillips', 'age': 46, 'phone': None, 'interest': ['Travel',
@@ -21976,7 +21976,7 @@ grade': 'C'}
 To see the validation in action, let’s assign an invalid value to the grade field as “D”. Since the allowed values are “A”, “B”, and “C”, hence passing “D” results in a validation error:
 
 ```python
-## This will throw data validation error
+### This will throw data validation error
 user = UserProfile(name="Phillips", age=46, phone=None,
 interest=["Travel","Yoga","Data Science"],
 marks = {"Math": 80, "English": 72, "Science": 89},
@@ -21996,21 +21996,21 @@ In the example below, the ellipsis (…) in the name field indicates that it is
 mandatory, while the age field includes a constraint that enforces a minimum value of 18
 using the “ge=18” parameter:
 from pydantic import BaseModel, Field
-## Define a custom class UserProfile using BaseModel
+### Define a custom class UserProfile using BaseModel
 class UserProfile(BaseModel):
 name: str = Field(..., description="Full name of the person")
 age: int = Field(default=None, ge=18, description="Age must be 18
 or older")
-## Declare a variable user as a type of UserProfile
+### Declare a variable user as a type of UserProfile
 user = UserProfile(name="Daisy")
-## Print Output as Dictionary
+### Print Output as Dictionary
 print(user.model_dump())
 Output:
 {'name': 'Daisy', 'age': None}
 ```
 
 ```txt
-## Declare a variable user as a type of UserProfile
+### Declare a variable user as a type of UserProfile
 user = UserProfile(name="Daisy")
 ```
 
@@ -22030,7 +22030,7 @@ age: Annotated[int, Field(default=None, ge=18, description="Age must be
 ```
 
 ```txt
-## Print Output as Dictionary
+### Print Output as Dictionary
 print(user.model_dump())
 ```
 
@@ -22045,7 +22045,7 @@ print(user.model_dump())
 To test the data validation, we assign the value 15 to the age field, and it throws an error because we have added a condition that the age should be greater than or equal to 18:
 
 ```r
-## This will throw data validation error
+### This will throw data validation error
 user = UserProfile(name="Daisy", age = 15)
 ```
 

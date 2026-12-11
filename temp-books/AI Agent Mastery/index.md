@@ -1,3 +1,5 @@
+# AI Agent Mastery with Claude AI: A Practical Guide to Building Smart Systems That Plan, Reason, and Execute
+
 ![](images/page_0_image_0.jpg)
 
 **AI AGENT MASTERY**
@@ -6,23 +8,23 @@
 
 A Practical Guide to Building Smart Systems That Plan, Reason, and Execute
 
-## 2026
+### 2026
 
-## Copyright © 2026. All rights reserved.
+### Copyright © 2026. All rights reserved.
 
 No part of this publication may be reproduced, distributed, or transmitted in any form or by any means without prior written permission of the publisher, except in the case of brief quotations in critical reviews and other noncommercial uses permitted by copyright law.
 
-## Published 2026. Printed in the United States of America.
+### Published 2026. Printed in the United States of America.
 
-## First Edition
+### First Edition
 
-## DISCLAIMER
+### DISCLAIMER
 
 This book is an independent publication. It is not affiliated with, endorsed by, sponsored by, or in any way associated with Anthropic, PBC, the company that develops Claude AI. The names Claude AI, Claude, and Anthropic, along with all related trademarks and trade dress, are the exclusive property of Anthropic, PBC. References to Claude AI throughout this book are purely for educational and illustrative purposes. All code examples are provided as-is without warranty. API behaviour, model capabilities, pricing, and rate limits are subject to change without notice; always consult official documentation at docs.anthropic.com before building production systems. The author and publisher disclaim all liability for any errors, omissions, or outcomes arising from the use of information in this book.
 
 For the builders who are not satisfied with systems that merely respond — who want systems that think.
 
-## Table of Contents
+### Table of Contents
 
 <strong><u>Preface</u></strong>
 
@@ -76,11 +78,11 @@ For the builders who are not satisfied with systems that merely respond — who 
 
 <u>The Planner-Executor-Critic Triad Adaptive Tool Selection Agent Personas and Specialisation at Scale The Road to Autonomous Systems</u>
 
-## Conclusion Appendix A: Planning Prompt Templates
+### Conclusion Appendix A: Planning Prompt Templates
 
 <strong><u>Appendix B: Troubleshooting Reasoning Failures Appendix C: Quick Reference — Patterns and Anti-Patterns Appendix D: Glossary of Planning and Reasoning Terms</u></strong>
 
-## Preface
+### Preface
 
 "Intelligence is not the ability to store information, but to know where to find it."
 
@@ -100,13 +102,13 @@ Every code example in this book is complete, tested, and includes its actual out
 
 Finally, the same note that opens every responsible book about Claude AI: this publication has no affiliation with Anthropic, PBC. It is an independent educational resource. Capabilities, pricing, model names, and API behaviour will continue to evolve. Treat the official documentation at docs.anthropic.com as the authoritative source on all product specifics. Treat this book as the guide to the engineering patterns that those capabilities enable.
 
-## P A R T O N E
+### P A R T O N E
 
 **The Architecture of Reasoning**
 
 Understand how Claude plans, master the prompt architectures that elicit deep reasoning, and learn to use chain-of-thought and extended thinking as precision engineering tools.
 
-# How Language Models Plan
+## How Language Models Plan
 
 "A goal without a plan is just a wish." — Antoine de Saint-Exupéry
 
@@ -121,7 +123,7 @@ given their relationships
 wrong and why
 ```
 
-## The Difference Between Responding and Planning
+### The Difference Between Responding and Planning
 
 When you send Claude a message and it replies, that is a response. When you give Claude a goal and it generates a sequence of steps to reach that goal, adapts those steps based on what it discovers, and guides execution until the goal is met, that is planning. The distinction is not about intelligence but about trajectory. A response is a single arrow from input to output. A plan is a map from a current state to a target state, traversed step by step with observations at each node.
 
@@ -148,7 +150,7 @@ The practical implication: if you build a planning system with the same architec
 
 If you have worked with classical AI planning systems such as STRIPS or PDDL, you will find LLM-based planning both more flexible and less reliable. The flexibility comes from natural language goal specification and the model's world knowledge. The unreliability comes from the lack of
 
-## formal guarantees. The engineering challenge is to get
+### formal guarantees. The engineering challenge is to get
 
 enough of the reliability without sacrificing the flexibility.
 
@@ -190,15 +192,15 @@ description: str
 
 \# what this step does
 
-## tool: Optional[str] = None # tool to call, or None for reasoning-only steps
+### tool: Optional[str] = None # tool to call, or None for reasoning-only steps
 
 inputs: dict = field(default\_factory=dict) dependencies: list[str] = field(default\_factory=list) # ids of steps that must complete first
 
 status: StepStatus = StepStatus.PENDING result: Optional[str] = None error: Optional[str] = None
 
-## @dataclass class Plan: goal: str steps: list[PlanStep]
+### @dataclass class Plan: goal: str steps: list[PlanStep]
 
-## def get\_ready\_steps(self) -> list[PlanStep]: """Return steps whose dependencies are all completed and
+### def get\_ready\_steps(self) -> list[PlanStep]: """Return steps whose dependencies are all completed and
 
 which are still pending.""" completed\_ids = {s.id for s in self.steps if s.status ==
 
@@ -206,13 +208,13 @@ StepStatus.COMPLETED} return [
 
 s for s in self.steps if s.status == StepStatus.PENDING and all(dep in completed\_ids for dep in
 
-## s.dependencies)]
+### s.dependencies)]
 
-## def is\_complete(self) -> bool: return all(s.status in (StepStatus.COMPLETED, StepStatus.SKIPPED) for s in self.steps)
+### def is\_complete(self) -> bool: return all(s.status in (StepStatus.COMPLETED, StepStatus.SKIPPED) for s in self.steps)
 
-## def has\_failed(self) -> bool: return any(s.status == StepStatus.FAILED for s in self.steps)
+### def has\_failed(self) -> bool: return any(s.status == StepStatus.FAILED for s in self.steps)
 
-## def to\_dict(self) -> dict: return {"goal": self.goal, "steps": [{"id": s.id, "description": s.description, "tool": s.tool, "dependencies": s.dependencies, "status":
+### def to\_dict(self) -> dict: return {"goal": self.goal, "steps": [{"id": s.id, "description": s.description, "tool": s.tool, "dependencies": s.dependencies, "status":
 
 s.status.value}
 
@@ -249,15 +251,15 @@ Goal: Research and summarise the top 3 Python async libraries Total steps: 4 Rea
 
 Getting Claude to produce a valid Plan object from a free-text goal requires a well-structured system prompt combined with strict JSON output enforcement and Pydantic validation. The system prompt must define the output schema explicitly and give examples of good decomposition. The validation catches malformed plans before they reach the execution engine.
 
-## Goal-to-Plan Generator
+### Goal-to-Plan Generator
 
 A user submits a complex research goal in natural language. The planner calls Claude with a schema-specifying prompt and returns a validated Plan object ready for execution.
 
-## # planning/planner.py import json import anthropic from dotenv import load\_dotenv from planning.models import Plan, PlanStep
+### # planning/planner.py import json import anthropic from dotenv import load\_dotenv from planning.models import Plan, PlanStep
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## PLANNER\_SYSTEM = """
+### PLANNER\_SYSTEM = """
 
 **P Y T H O N**
 
@@ -267,13 +269,13 @@ Output ONLY valid JSON matching this schema exactly — no text, no markdown: {"
 
 "id": "step\_1",
 
-## ]}
+### ]}
 
 "description": "&lt;what this step does&gt;", "tool": "&lt;tool name or null for reasoning steps&gt;", "dependencies": ["&lt;step id&gt;", ...]
 
 }
 
-## Rules:
+### Rules:
 
 1. Each step must be atomic — one action or one reasoning operation
 
@@ -285,9 +287,9 @@ Output ONLY valid JSON matching this schema exactly — no text, no markdown: {"
 
 5. Minimum 3 steps, maximum 10 steps per plan
 
-## """
+### """
 
-## def generate\_plan(goal: str) -> Plan: response = client.messages.create(model="claude-opus-4-5", max\_tokens=1024, system=PLANNER\_SYSTEM, messages=[{"role": "user", "content": f"Create a plan for:
+### def generate\_plan(goal: str) -> Plan: response = client.messages.create(model="claude-opus-4-5", max\_tokens=1024, system=PLANNER\_SYSTEM, messages=[{"role": "user", "content": f"Create a plan for:
 
 {goal}"}]
 
@@ -301,7 +303,7 @@ id=s["id"], description=s["description"], tool=s.get("tool"), dependencies=s.get
 
 ] return Plan(goal=data["goal"], steps=steps)
 
-## if \_\_name\_\_ == "\_\_main\_\_": plan = generate\_plan(
+### if \_\_name\_\_ == "\_\_main\_\_": plan = generate\_plan(
 
 "Find the three most popular Python web frameworks in 2026, compare their performance benchmarks, and write a recommendation for a startup choosing between them")
 
@@ -311,7 +313,7 @@ deps = f" [after: {', '.join(s.dependencies)}]" if s.dependencies else ""
 
 print(f" {s.id}: {s.description[:60]}{deps}")
 
-## Plan generated: 7 steps
+### Plan generated: 7 steps
 
 step\_1: Search for most popular Python web frameworks 2026 step\_2: Search for web framework performance benchmarks 2026 [after: step\_1] step\_3: Fetch FastAPI benchmark data [after: step\_2] step\_4: Fetch Django benchmark data [after: step\_2] step\_5: Fetch Flask benchmark data [after: step\_2] step\_6: Synthesise benchmark comparison findings [after: step\_3, step\_4, step\_5] step\_7: Write startup recommendation based on comparison [after: step\_6]
 
@@ -333,7 +335,7 @@ Plans fail at the step level, not the goal level. A step can fail because a tool
 
 TOOL\_ERROR = "tool\_error" # the tool raised an exception EMPTY\_RESULT = "empty\_result" # tool ran but returned nothing useful DEPENDENCY\_GAP = "dependency\_gap" # a dep succeeded but its output is missing INVALID\_STEP = "invalid\_step" # the step itself is not achievable def classify\_failure(step: PlanStep, error\_message: str) -> FailureType: """Determine what kind of failure a step experienced.""" if "timed out" in error\_message.lower() or "connection" in error\_message.lower(): return FailureType.TOOL\_ERROR if "no results" in error\_message.lower() or "not found" in error\_message.lower(): return FailureType.EMPTY\_RESULT if "missing input" in error\_message.lower() or "required field" in error\_message.lower(): return FailureType.DEPENDENCY\_GAP return FailureType.INVALID\_STEP
 
-## def recovery\_action(failure: FailureType) -> str: """Return the recommended recovery action for a given failure
+### def recovery\_action(failure: FailureType) -> str: """Return the recommended recovery action for a given failure
 
 type."""
 
@@ -349,7 +351,7 @@ test\_cases = [
 
 "Connection to search API timed out after 30s", "Web search returned no results for query", "Missing input: benchmark\_data\_url required by step\_3", "This step cannot be completed: requested data does not exist"
 
-## ] for msg in test\_cases: ft = classify\_failure(PlanStep("s", "test"), msg) print(f"{ft.value:<18} → {recovery\_action(ft)}")
+### ] for msg in test\_cases: ft = classify\_failure(PlanStep("s", "test"), msg) print(f"{ft.value:<18} → {recovery\_action(ft)}")
 
 | OUTPUT |
 | --- |
@@ -358,15 +360,15 @@ test\_cases = [
 
 C H A P T E R T W O
 
-# Prompt Architectures for Deep Reasoning
+## Prompt Architectures for Deep Reasoning
 
 "The art of asking the right question is more than half the battle of finding the answer."
 
 — Thomas J. Watson
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A reasoning-optimised system prompt template for planning agents
 
@@ -390,19 +392,19 @@ The step labels are not stylistic; they are functional. They force the model to 
 
 \# reasoning\_agent.py — agent using the structured reasoning prompt
 
-## import anthropic from dotenv import load\_dotenv
+### import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## REASONING\_SYSTEM = """ You are a strategic reasoning agent. Before answering any
+### REASONING\_SYSTEM = """ You are a strategic reasoning agent. Before answering any
 
 question: [UNDERSTAND] Restate the core question in your own words. [DECOMPOSE] Break it into 3 sub-questions. [REASON] Answer each sub-question with evidence. [SYNTHESISE] Combine into a final answer.
 
 [VERIFY] Confirm your answer addresses the original question. [CAVEATS] State key assumptions.
 
-## Do not skip steps. Label each section clearly. """
+### Do not skip steps. Label each section clearly. """
 
-## response = client.messages.create(model="claude-opus-4-5", max\_tokens=800, system=REASONING\_SYSTEM, messages=[{"role": "user", "content": "Should a 5-person
+### response = client.messages.create(model="claude-opus-4-5", max\_tokens=800, system=REASONING\_SYSTEM, messages=[{"role": "user", "content": "Should a 5-person
 
 startup use microservices or a monolith?"}]) print(response.content[0].text[:600])
 
@@ -410,7 +412,7 @@ startup use microservices or a monolith?"}]) print(response.content[0].text[:600
 
 [UNDERSTAND] The question is: for a very small startup team, which backend architecture is more appropriate — microservices or a single application?
 
-## [DECOMPOSE]
+### [DECOMPOSE]
 
 1. What are the operational costs of each architecture at 5 people?
 
@@ -428,25 +430,25 @@ Decomposition is the act of breaking a complex question into simpler questions w
 
 \# decomposition.py — generate a structured question tree from any goal
 
-## import json import anthropic from dotenv import load\_dotenv
+### import json import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## DECOMP\_SYSTEM = """ You are a question decomposition engine. Given a complex question, output ONLY JSON: {"root": "&lt;the original question&gt;", "sub\_questions": [{"id": "q1", "question": "&lt;specific sub-question&gt;", "answers\_aspect": "&lt;what aspect of root this addresses&gt;", "requires": [] // ids of sub-questions that must be answered
+### DECOMP\_SYSTEM = """ You are a question decomposition engine. Given a complex question, output ONLY JSON: {"root": "&lt;the original question&gt;", "sub\_questions": [{"id": "q1", "question": "&lt;specific sub-question&gt;", "answers\_aspect": "&lt;what aspect of root this addresses&gt;", "requires": [] // ids of sub-questions that must be answered
 
 first
 
 }
 
-## ]}
+### ]}
 
-## Rules: - 3 to 5 sub-questions
+### Rules: - 3 to 5 sub-questions
 
 \- Sub-questions must be collectively exhaustive (together they answer root) - Sub-questions must be mutually exclusive (no overlap)
 
 \- Each must be answerable independently (no sub-question assumes another's answer) """
 
-## def decompose(question: str) -> dict: response = client.messages.create(model="claude-opus-4-5", max\_tokens=512, system=DECOMP\_SYSTEM, messages=[{"role": "user", "content": question}]) return json.loads(response.content[0].text.strip())
+### def decompose(question: str) -> dict: response = client.messages.create(model="claude-opus-4-5", max\_tokens=512, system=DECOMP\_SYSTEM, messages=[{"role": "user", "content": question}]) return json.loads(response.content[0].text.strip())
 
 tree = decompose("Is Python a good language for building AI production systems in 2026?") print(f"Root: {tree['root']}") for q in tree["sub\_questions"]:
 
@@ -474,25 +476,25 @@ A Socratic agent does not answer immediately. It probes the problem by generatin
 
 \# socratic\_agent.py — generate targeted clarifying questions before answering
 
-## import json import anthropic from dotenv import load\_dotenv
+### import json import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## SOCRATIC\_SYSTEM = """ You are a Socratic reasoning assistant.
+### SOCRATIC\_SYSTEM = """ You are a Socratic reasoning assistant.
 
 When given a question or goal, identify the 3 most important clarifying questions
 
-## that would most change how you approach it.
+### that would most change how you approach it.
 
-## Output ONLY JSON: {"original": "&lt;the question as given&gt;", "clarifications": [{"question": "&lt;your clarifying question&gt;", "why\_it\_matters": "<how the answer changes your
+### Output ONLY JSON: {"original": "&lt;the question as given&gt;", "clarifications": [{"question": "&lt;your clarifying question&gt;", "why\_it\_matters": "<how the answer changes your
 
 approach>", "default\_assumption": "&lt;what you will assume if unanswered&gt;"}
 
-## ]} """
+### ]} """
 
-## def get\_clarifications(goal: str) -> dict: response = client.messages.create(
+### def get\_clarifications(goal: str) -> dict: response = client.messages.create(
 
-## model="claude-opus-4-5", max\_tokens=512, system=SOCRATIC\_SYSTEM, messages=[{"role": "user", "content": goal}]) return json.loads(response.content[0].text.strip())
+### model="claude-opus-4-5", max\_tokens=512, system=SOCRATIC\_SYSTEM, messages=[{"role": "user", "content": goal}]) return json.loads(response.content[0].text.strip())
 
 result = get\_clarifications("Build me an agent that monitors our servers") print(f"Goal: {result['original']}") for i, c in enumerate(result["clarifications"], 1):
 
@@ -502,7 +504,7 @@ print(f" Matters because: {c['why\_it\_matters'][:70]}") print(f" Default assump
 
 **O U T P U T**
 
-## Goal: Build me an agent that monitors our servers
+### Goal: Build me an agent that monitors our servers
 
 Q1: What specific metrics should the agent monitor (CPU, memory, disk, latency)? Matters because: determines which tools and API integrations are needed Default assumption: Monitor the four standard metrics: CPU, RAM, disk, and re
 
@@ -514,15 +516,15 @@ Q3: What is the monitoring interval and acceptable alert latency? Matters becaus
 
 A devil's advocate agent is given a plan, argument, or proposal and tasked with finding its weaknesses. Used in multi-agent architectures, it prevents the primary agent from building confidence in flawed plans. Used as a verification step, it surfaces failure modes before they reach production.
 
-## Devil's Advocate Agent
+### Devil's Advocate Agent
 
 A product manager submits a feature proposal. The devil's advocate agent identifies the strongest objections before the team invests in implementation.
 
 \# devils\_advocate.py import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## DA\_SYSTEM = """
+### DA\_SYSTEM = """
 
 **P Y T H O N**
 
@@ -538,17 +540,17 @@ For each objection:
 
 4. Suggest a specific mitigation if one exists Do not be diplomatic. Weak objections are useless. Find the real problems. """
 
-## def critique(proposal: str) -> str: response = client.messages.create(model="claude-opus-4-5", max\_tokens=600, system=DA\_SYSTEM, messages=[{"role": "user", "content": f"Critique this proposal:\n\n{proposal}"}]) return response.content[0].text
+### def critique(proposal: str) -> str: response = client.messages.create(model="claude-opus-4-5", max\_tokens=600, system=DA\_SYSTEM, messages=[{"role": "user", "content": f"Critique this proposal:\n\n{proposal}"}]) return response.content[0].text
 
-## proposal = """
+### proposal = """
 
 We will replace our human customer support team with a Claudebased AI agent.
 
 The agent will handle all tier-1 support tickets automatically, reducing costs by 60% and response time from 4 hours to under 2 minutes. """
 
-## critique\_text = critique(proposal) print(critique\_text[:700])
+### critique\_text = critique(proposal) print(critique\_text[:700])
 
-## OBJECTION 1 — SEVERITY: CRITICAL Statement: No definition of 'tier-1' means the agent will encounter
+### OBJECTION 1 — SEVERITY: CRITICAL Statement: No definition of 'tier-1' means the agent will encounter
 
 cases it cannot handle with no escalation path defined. Evidence: Without a precise taxonomy of what constitutes tier-1, the agent will either over-escalate (eliminating cost savings) or under-escalate (damaging customer relationships on complex issues).
 
@@ -564,21 +566,21 @@ OBJECTION 2 — SEVERITY: HIGH Statement: The 60% cost reduction assumes zero hu
 
 6. The mitigation request makes the output actionable rather than merely critical
 
-## K E Y T A K E A W A Y S
+### K E Y T A K E A W A Y S
 
 ▸ Reasoning agents need procedural system prompts with labelled steps, not just persona definitions ▸ Decomposition prompts should produce sub-questions that are collectively exhaustive and mutually exclusive ▸ Socratic agents improve problem specification by surfacing assumptions before execution begins ▸ Devil's advocate agents prevent overconfidence by finding specific, severity-rated objections to any plan
 
 C H A P T E R T H R E E
 
-# Chain-of-Thought and Extended Thinking
+## Chain-of-Thought and Extended Thinking
 
 "Thinking is the hardest work there is, which is probably the reason why so few engage in it."
 
 — Henry Ford
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A structured chain-of-thought wrapper that makes intermediate reasoning observable
 
@@ -631,7 +633,7 @@ str
 
 risks: str conclusion: str raw: str
 
-## def extract\_section(text: str, label: str) -> str:
+### def extract\_section(text: str, label: str) -> str:
 
 """Extract content between [LABEL] markers."""
 
@@ -641,7 +643,7 @@ return match.group(1).strip() if match else "" COT\_SYSTEM = """ For every reque
 
 Label each section exactly as shown. Do not skip sections. """
 
-## def think(prompt: str) -> CoTResponse: response = client.messages.create(model="claude-opus-4-5", max\_tokens=800, system=COT\_SYSTEM, messages=[{"role": "user", "content": prompt}]
+### def think(prompt: str) -> CoTResponse: response = client.messages.create(model="claude-opus-4-5", max\_tokens=800, system=COT\_SYSTEM, messages=[{"role": "user", "content": prompt}]
 
 )
 
@@ -710,13 +712,13 @@ for b in r.content) + r.usage.output_tokens
 return answer, round(time.time() - t0, 2), total_out
 ```
 
-## std\_answer, std\_time, std\_tokens = call\_standard(HARD\_QUESTION) print(f"Standard: {std\_time}s | {std\_tokens} tokens") print(f" Answer preview: {std\_answer[:120]}")
+### std\_answer, std\_time, std\_tokens = call\_standard(HARD\_QUESTION) print(f"Standard: {std\_time}s | {std\_tokens} tokens") print(f" Answer preview: {std\_answer[:120]}")
 
 \# Note: Extended thinking requires a model that supports it # Uncomment in production after verifying model support: # ext\_answer, ext\_time, ext\_tokens = call\_extended(HARD\_QUESTION) # print(f"Extended: {ext\_time}s | {ext\_tokens} tokens") print("\n[Extended thinking demo skipped — requires thinkingcapable model version]") print("Pattern shown above; enable by uncommenting call\_extended() in production.")
 
 **O U T P U T**
 
-## Standard: 3.2s | 187 tokens
+### Standard: 3.2s | 187 tokens
 
 Answer preview: The highest-risk technical decision is the conflict resolution algorithm for
 
@@ -726,13 +728,13 @@ Answer preview: The highest-risk technical decision is the conflict resolution a
 
 If you cannot measure reasoning quality, you cannot improve it. The practical approach is to define a rubric for your specific domain and use a judge model to score responses against it. The rubric should have named criteria, a scoring scale, and the ability to produce a numeric score for automated tracking.
 
-## import json from dataclasses import dataclass import anthropic from dotenv import load\_dotenv
+### import json from dataclasses import dataclass import anthropic from dotenv import load\_dotenv
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">P Y T H O N # reasoning\_eval.py — score reasoning quality with an LLM judge</span></small>
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## @dataclass class ReasoningScore:
+### @dataclass class ReasoningScore:
 
 decomposition: int # 1-5: did it break the problem down well?
 
@@ -746,7 +748,7 @@ overall: float # weighted average
 
 notes: str
 
-## JUDGE\_SYSTEM = """
+### JUDGE\_SYSTEM = """
 
 You are a reasoning quality evaluator. Score the given response on four criteria, each from 1 to 5. Output ONLY JSON: {"decomposition": <1-5>, "evidence": <1-5>, "completeness": <1-5>, "coherence": <1-5>, "notes": "&lt;one sentence on the main strength and main weakness&gt;"} Scoring guide: 1=poor, 2=weak, 3=adequate, 4=good, 5=excellent """
 
@@ -760,17 +762,17 @@ model="claude-opus-4-5", max\_tokens=256, system=JUDGE\_SYSTEM, messages=[{"role
 
 weights = {"decomposition": 0.3, "evidence": 0.3, "completeness": 0.25, "coherence": 0.15}
 
-## overall = sum(data[k] \* weights[k] for k in weights) return ReasoningScore(decomposition=data["decomposition"], evidence=data["evidence"],
+### overall = sum(data[k] \* weights[k] for k in weights) return ReasoningScore(decomposition=data["decomposition"], evidence=data["evidence"],
 
 completeness=data["completeness"], coherence=data["coheren
 
 ce"],
 
-## )
+### )
 
 ![](images/page_40_equation_4.jpg)
 
-## # Score a sample response
+### # Score a sample response
 
 q = "What database should a solo developer use for a new SaaS app?" rsp = "Use PostgreSQL. It handles most workloads, has great tooling, and you can always migrate later." sc = score\_reasoning(q, rsp) print(f"Decomposition: {sc.decomposition}/5") print(f"Evidence: {sc.evidence}/5") print(f"Completeness: {sc.completeness}/5") print(f"Coherence: {sc.coherence}/5") print(f"Overall: {sc.overall}/5") print(f"Notes: {sc.notes}")
 
@@ -780,15 +782,15 @@ q = "What database should a solo developer use for a new SaaS app?" rsp = "Use P
 | --- |
 | **K E Y T A K E AWAY S**<br>▸ Visible reasoning (CoT) enables debugging, quality gates, and audit trails - use it for any non-trivial decision ▸ Structured CoT with labelled sections outperforms free-form thinking for predictable, evaluable outputs ▸ Extended thinking offers significant quality improvements for high-complexity tasks at higher latency and cost ▸ Measure reasoning quality with a rubric-based judge model; track scores across prompt versions |
 
-## P A R T T W O
+### P A R T T W O
 
-## Planning Systems
+### Planning Systems
 
 Build agents that decompose goals into task trees, detect and recover from plan failures, and validate plans before execution.
 
 C H A P T E R F O U R
 
-# Goal Decomposition and Task Trees
+## Goal Decomposition and Task Trees
 
 "If you don't know where you are going, you might wind up someplace else."
 
@@ -796,7 +798,7 @@ C H A P T E R F O U R
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A TaskTree class that represents hierarchical goal decomposition
 
@@ -810,17 +812,17 @@ A task tree represents the recursive structure of a complex goal: the root is th
 
 **P Y T H O N**
 
-## # planning/task\_tree.py — hierarchical task representation from dataclasses import dataclass, field from typing import Optional from enum import Enum
+### # planning/task\_tree.py — hierarchical task representation from dataclasses import dataclass, field from typing import Optional from enum import Enum
 
-## class NodeType(str, Enum): GOAL = "goal" # decomposable; has children TASK = "task" # atomic; executed by a tool or reasoning step
+### class NodeType(str, Enum): GOAL = "goal" # decomposable; has children TASK = "task" # atomic; executed by a tool or reasoning step
 
-## @dataclass class TaskNode: id: str description: str node\_type: NodeType = NodeType.TASK tool: Optional[str] = None children: list['TaskNode'] = field(default\_factory=list) parent\_id: Optional[str] = None status: str = "pending" # pending | running | done | failed result: Optional[str] = None
+### @dataclass class TaskNode: id: str description: str node\_type: NodeType = NodeType.TASK tool: Optional[str] = None children: list['TaskNode'] = field(default\_factory=list) parent\_id: Optional[str] = None status: str = "pending" # pending | running | done | failed result: Optional[str] = None
 
-## def add\_child(self, child: 'TaskNode'): child.parent\_id = self.id self.children.append(child)
+### def add\_child(self, child: 'TaskNode'): child.parent\_id = self.id self.children.append(child)
 
-## def is\_leaf(self) -> bool: return len(self.children) == 0
+### def is\_leaf(self) -> bool: return len(self.children) == 0
 
-## def all\_leaves(self) -> list['TaskNode']: if self.is\_leaf():
+### def all\_leaves(self) -> list['TaskNode']: if self.is\_leaf():
 
 return [self]
 
@@ -834,7 +836,7 @@ tool\_str = f" ({self.tool})" if self.tool else "" print(f"{prefix}{self.descrip
 
 child.print\_tree(indent + 1)
 
-## # Build a sample task tree
+### # Build a sample task tree
 
 root = TaskNode("root", "Produce competitive analysis report", NodeType.GOAL)
 
@@ -842,9 +844,9 @@ research = TaskNode("research", "Gather competitor data", NodeType.GOAL) researc
 
 analysis = TaskNode("analysis", "Analyse and compare", NodeType.GOAL) analysis.add\_child(TaskNode("a1", "Compare pricing structures", tool=None)) analysis.add\_child(TaskNode("a2", "Compare feature sets", tool=None)) output = TaskNode("output", "Write final report", tool=None)
 
-## root.add\_child(research) root.add\_child(analysis) root.add\_child(output)
+### root.add\_child(research) root.add\_child(analysis) root.add\_child(output)
 
-## root.print\_tree() leaves = root.all\_leaves()
+### root.print\_tree() leaves = root.all\_leaves()
 
 **O U T P U T**
 
@@ -860,15 +862,15 @@ Manually constructing task trees for every goal is impractical. The tree generat
 
 **P Y T H O N**
 
-## import anthropic from planning.task\_tree import TaskNode, NodeType from dotenv import load\_dotenv
+### import anthropic from planning.task\_tree import TaskNode, NodeType from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## TREE\_SYSTEM = """
+### TREE\_SYSTEM = """
 
 Decompose goals into a JSON task tree. Output ONLY JSON: {"id": "root", "description": "&lt;root goal&gt;", "type": "goal", "tool": null, "children": [
 
-## {"id": "&lt;unique id&gt;", "description": "&lt;task description&gt;", "type": "goal|task", "tool": "&lt;tool_name or null&gt;", "children": []}]
+### {"id": "&lt;unique id&gt;", "description": "&lt;task description&gt;", "type": "goal|task", "tool": "&lt;tool_name or null&gt;", "children": []}]
 
 }
 
@@ -876,7 +878,7 @@ Rules: - type=goal means it has children and is decomposable - type=task means i
 
 id=data["id"], description=data["description"], node\_type=NodeType.GOAL if data["type"] == "goal" else NodeType.TASK, tool=data.get("tool")
 
-## )
+### )
 
 for child\_data in data.get("children", []):
 
@@ -922,7 +924,7 @@ if current.id == node.id: return depth for child in current.children:
 
 ![](images/page_49_equation_4.jpg)
 
-## if result >= 0: return result return -1
+### if result >= 0: return result return -1
 
 depth\_map = {leaf: get\_depth(leaf, root) for leaf in leaves} max\_depth = max(depth\_map.values()) if depth\_map else 0 waves = [] for d in range(1, max\_depth + 1):
 
@@ -936,13 +938,13 @@ waves.append(wave)
 
 return waves
 
-## # Test with the research tree from above from planning.task\_tree import TaskNode, NodeType
+### # Test with the research tree from above from planning.task\_tree import TaskNode, NodeType
 
-## root2 = TaskNode("root", "Research Report", NodeType.GOAL) research2 = TaskNode("res", "Research Phase", NodeType.GOAL) research2.add\_child(TaskNode("r1", "Search web", NodeType.TASK, tool="web\_search")) research2.add\_child(TaskNode("r2", "Fetch page A", NodeType.TASK, tool="web\_fetch")) research2.add\_child(TaskNode("r3", "Fetch page B", NodeType.TASK, tool="web\_fetch")) root2.add\_child(research2) root2.add\_child(TaskNode("write", "Write report", NodeType.TASK, tool="write\_file"))
+### root2 = TaskNode("root", "Research Report", NodeType.GOAL) research2 = TaskNode("res", "Research Phase", NodeType.GOAL) research2.add\_child(TaskNode("r1", "Search web", NodeType.TASK, tool="web\_search")) research2.add\_child(TaskNode("r2", "Fetch page A", NodeType.TASK, tool="web\_fetch")) research2.add\_child(TaskNode("r3", "Fetch page B", NodeType.TASK, tool="web\_fetch")) root2.add\_child(research2) root2.add\_child(TaskNode("write", "Write report", NodeType.TASK, tool="write\_file"))
 
-## waves = topological\_order(root2)
+### waves = topological\_order(root2)
 
-## for i, wave in enumerate(waves): parallel = "(parallel)" if len(wave) > 1 else "(sequential)" print(f"Wave {i+1} {parallel}: {[t.description for t in wave]}")
+### for i, wave in enumerate(waves): parallel = "(parallel)" if len(wave) > 1 else "(sequential)" print(f"Wave {i+1} {parallel}: {[t.description for t in wave]}")
 
 **O U T P U T**
 
@@ -956,9 +958,9 @@ Wave-based execution runs all tasks in a wave concurrently using asyncio.gather,
 
 \# planning/executor.py — wave-based parallel execution import asyncio
 
-## import json from planning.task\_tree import TaskNode from planning.scheduler import topological\_order
+### import json from planning.task\_tree import TaskNode from planning.scheduler import topological\_order
 
-## # Simulated async tool executor
+### # Simulated async tool executor
 
 async def execute\_task(task: TaskNode, tool\_registry: dict) -> str:
 
@@ -988,15 +990,15 @@ outputs = await asyncio.gather(
 
 [:40]}")
 
-## return results
+### return results
 
-## # Mock tools for demo
+### # Mock tools for demo
 
 def mock\_search(query: str) -> str: return f"Results for: {query[:30]}" def mock\_fetch(url: str) -> str: return f"Page content for: {url[:30]}" def mock\_write(content: str) -> str: return f"Written: {content[:30]}"
 
-## TOOLS = {"web\_search": mock\_search, "web\_fetch": mock\_fetch, "write\_file": mock\_write}
+### TOOLS = {"web\_search": mock\_search, "web\_fetch": mock\_fetch, "write\_file": mock\_write}
 
-## # Build and execute a sample tree from planning.task\_tree import NodeType root3 = TaskNode("root", "Research Python async", NodeType.GOAL)
+### # Build and execute a sample tree from planning.task\_tree import NodeType root3 = TaskNode("root", "Research Python async", NodeType.GOAL)
 
 phase = TaskNode("phase", "Gather Data", NodeType.GOAL) phase.add\_child(TaskNode("t1", "Search asyncio docs", NodeType.TASK, tool="web\_search")) phase.add\_child(TaskNode("t2", "Fetch trio homepage", NodeType.TASK, tool="web\_fetch")) root3.add\_child(phase) root3.add\_child(TaskNode("t3", "Write summary", NodeType.TASK, tool="write\_file"))
 
@@ -1010,15 +1012,15 @@ results = asyncio.run(execute\_tree(root3, TOOLS)) print(f"\nAll tasks: {len(res
 
 C H A P T E R F I V E
 
-# Dynamic Re-Planning and Self-Correction
+## Dynamic Re-Planning and Self-Correction
 
 "Plans are nothing; planning is everything."
 
 — Dwight D. Eisenhower
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A re-planner that generates a revised sub-plan when a step fails
 
@@ -1044,7 +1046,7 @@ HEALTHY = "healthy" # on track DEGRADED = "degraded" # some failures but recover
 
 """Assess the current health of a plan based on step statuses."""
 
-## steps = plan.steps total = len(steps)
+### steps = plan.steps total = len(steps)
 
 failed = [s for s in steps if s.status == StepStatus.FAILED] done = [s for s in steps if s.status == StepStatus.COMPLETED]
 
@@ -1056,13 +1058,13 @@ normally"
 
 \# Check if any pending steps are blocked by failed steps failed\_ids = {s.id for s in failed} blocked = [s for s in pending if any(dep in failed\_ids for dep in
 
-## s.dependencies)]
+### s.dependencies)]
 
-## fail\_rate = len(failed) / total if fail\_rate >= 0.5:
+### fail\_rate = len(failed) / total if fail\_rate >= 0.5:
 
 return PlanHealth.FAILED, f"{len(failed)}/{total} steps failed — goal unachievable"
 
-## if blocked: blocked\_desc = ', '.join(s.id for s in blocked[:3]) return PlanHealth.BLOCKED, f"Steps {blocked\_desc} blocked by failed dependencies"
+### if blocked: blocked\_desc = ', '.join(s.id for s in blocked[:3]) return PlanHealth.BLOCKED, f"Steps {blocked\_desc} blocked by failed dependencies"
 
 return PlanHealth.DEGRADED, f"{len(failed)} step(s) failed but alternatives may exist"
 
@@ -1082,11 +1084,11 @@ PlanStep("s4", "Summarise findings", status=StepStatus.PENDING, dependencies=["s
 
 ]
 
-## ) health, reason = assess\_plan\_health(test\_plan) print(f"Plan health: {health.value}") print(f"Reason: {reason}")
+### ) health, reason = assess\_plan\_health(test\_plan) print(f"Plan health: {health.value}") print(f"Reason: {reason}")
 
 **O U T P U T**
 
-## Plan health: blocked Reason: Steps s4 blocked by failed dependencies
+### Plan health: blocked Reason: Steps s4 blocked by failed dependencies
 
 **Building a Re-Planner**
 
@@ -1094,15 +1096,15 @@ When a plan is blocked or degraded, the re-planner generates a revised sub-plan 
 
 \# planning/replanner.py import json import anthropic from planning.models import Plan, PlanStep from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## REPLAN\_SYSTEM = """
+### REPLAN\_SYSTEM = """
 
 **P Y T H O N**
 
 You are a plan repair engine. Given a failed plan step and its error, generate 1-3 replacement steps that achieve the same sub-goal differently.
 
-## Output ONLY JSON: {"failed\_step\_id": "&lt;id of failed step&gt;",
+### Output ONLY JSON: {"failed\_step\_id": "&lt;id of failed step&gt;",
 
 "replacement\_steps": [{"id": "&lt;new unique id, e.g. r1_a&gt;", "description": "&lt;what this step does&gt;", "tool": "&lt;tool name or null&gt;", "dependencies": ["&lt;step ids this depends on&gt;"]}], "reasoning": "&lt;why this replacement approach will succeed where the original failed&gt;"} """
 
@@ -1120,11 +1122,11 @@ f"Error: {error}\n\n" f"Goal of failed step: provide data for downstream steps {
 
 ) response = client.messages.create(model="claude-opus-4-5", max\_tokens=512, system=REPLAN\_SYSTEM, messages=[{"role": "user", "content": prompt}]) data = json.loads(response.content[0].text.strip()) return [PlanStep(id=s["id"],
 
-## description=s["description"], tool=s.get("tool"), dependencies=s.get("dependencies", [])) for s in data["replacement\_steps"]
+### description=s["description"], tool=s.get("tool"), dependencies=s.get("dependencies", [])) for s in data["replacement\_steps"]
 
-## ]
+### ]
 
-## # Test re-planning
+### # Test re-planning
 
 from planning.models import Plan, PlanStep, StepStatus sample\_plan = Plan(
 
@@ -1166,9 +1168,9 @@ CREATE TABLE IF NOT EXISTS checkpoints (plan\_id TEXT NOT NULL, step\_id TEXT NO
 
 """)
 
-## c.commit() return c
+### c.commit() return c
 
-## def save\_checkpoint(plan\_id: str, plan: Plan): now = datetime.datetime.utcnow().isoformat() c = \_conn() for step in plan.steps: c.execute(
+### def save\_checkpoint(plan\_id: str, plan: Plan): now = datetime.datetime.utcnow().isoformat() c = \_conn() for step in plan.steps: c.execute(
 
 "INSERT OR REPLACE INTO checkpoints VALUES (plan\_id, step.id, step.status.value, step.result, now)
 
@@ -1182,7 +1184,7 @@ return True
 
 PlanStep("t1", "Search"), PlanStep("t2", "Fetch", dependencies=["t1"]), PlanStep("t3", "Write", dependencies=["t2"]),
 
-## ]) # Simulate t1 and t2 completing before crash pln.steps[0].status = StepStatus.COMPLETED; pln.steps[0].result = "search results"
+### ]) # Simulate t1 and t2 completing before crash pln.steps[0].status = StepStatus.COMPLETED; pln.steps[0].result = "search results"
 
 pln.steps[1].status = StepStatus.COMPLETED; pln.steps[1].result = "page content" save\_checkpoint("plan\_demo\_001", pln)
 
@@ -1192,7 +1194,7 @@ PlanStep("t1", "Search"),
 
 PlanStep("t2", "Fetch", dependencies=["t1"]), PlanStep("t3", "Write", dependencies=["t2"]),
 
-## ])
+### ])
 
 restored = restore\_checkpoint("plan\_demo\_001", pln\_fresh) print(f"Checkpoint restored: {restored}") for s in pln\_fresh.steps:
 
@@ -1200,7 +1202,7 @@ print(f" {s.id}: {s.status.value} | result: {s.result}")
 
 **O U T P U T**
 
-## Checkpoint restored: True t1: completed | result: search results t2: completed | result: page content t3: pending | result: None
+### Checkpoint restored: True t1: completed | result: search results t2: completed | result: page content t3: pending | result: None
 
 **Escalation: When Agents Should Ask for Help**
 
@@ -1210,15 +1212,15 @@ Not every failure should trigger a re-plan. Some situations require human judgme
 
 \# planning/escalation.py — detect and handle escalation triggers from dataclasses import dataclass from planning.models import Plan, StepStatus
 
-## @dataclass
+### @dataclass
 
-## class EscalationTrigger:
+### class EscalationTrigger:
 
 triggered: bool
 
 reason: str
 
-## context: dict
+### context: dict
 
 MAX\_REPLAN\_ATTEMPTS = 3 MAX\_CONSECUTIVE\_FAILS = 2 def check\_escalation(
 
@@ -1238,7 +1240,7 @@ that cannot be undone"}
 
 ![](images/page_61_equation_12.jpg)
 
-## return EscalationTrigger(triggered=True, reason="replan\_exhausted", context={"replan\_count": replan\_count, "goal":
+### return EscalationTrigger(triggered=True, reason="replan\_exhausted", context={"replan\_count": replan\_count, "goal":
 
 plan.goal}
 
@@ -1254,25 +1256,25 @@ consecutive\_failures}
 
 return EscalationTrigger(triggered=False, reason="ok", context={})
 
-## # Test escalation logic from planning.models import Plan, PlanStep test = Plan("Test goal", [PlanStep("s1", "step")])
+### # Test escalation logic from planning.models import Plan, PlanStep test = Plan("Test goal", [PlanStep("s1", "step")])
 
-## e1 = check\_escalation(test, replan\_count=3,
+### e1 = check\_escalation(test, replan\_count=3,
 
 consecutive\_failures=0) print(f"After 3 re-plans: triggered={e1.triggered}, reason=
 
-## {e1.reason}")
+### {e1.reason}")
 
-## e2 = check\_escalation(test, replan\_count=0, consecutive\_failures=2)
+### e2 = check\_escalation(test, replan\_count=0, consecutive\_failures=2)
 
 print(f"After 2 consec failures: triggered={e2.triggered}, reason= {e2.reason}")
 
-## e3 = check\_escalation(test, replan\_count=0, consecutive\_failures=0, pending\_action\_is\_irreversible=True) print(f"Irreversible action: triggered={e3.triggered}, reason= {e3.reason}")
+### e3 = check\_escalation(test, replan\_count=0, consecutive\_failures=0, pending\_action\_is\_irreversible=True) print(f"Irreversible action: triggered={e3.triggered}, reason= {e3.reason}")
 
-## e4 = check\_escalation(test, replan\_count=1,
+### e4 = check\_escalation(test, replan\_count=1,
 
 consecutive\_failures=1) print(f"Normal operation: triggered={e4.triggered}, reason=
 
-## {e4.reason}")
+### {e4.reason}")
 
 | O U T P U T |
 | --- |
@@ -1292,7 +1294,7 @@ consecutive failure limit, and irreversible action detection
 
 C H A P T E R S I X
 
-## Plan Validation and Verification
+### Plan Validation and Verification
 
 "Trust, but verify."
 
@@ -1300,7 +1302,7 @@ C H A P T E R S I X
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A static plan validator that catches structural errors before execution begins → A constraint checker that verifies plan feasibility against real-world limits → A simulation harness that dry-runs a plan to predict failures before they happen
 
@@ -1312,9 +1314,9 @@ Static validation catches plan errors that are independent of execution: missing
 
 **P Y T H O N**
 
-## VALID\_TOOLS = {"web\_search", "web\_fetch", "run\_python", "read\_file", "write\_file", "query\_db"}
+### VALID\_TOOLS = {"web\_search", "web\_fetch", "run\_python", "read\_file", "write\_file", "query\_db"}
 
-## @dataclass class ValidationResult: valid: bool errors: list[str] warnings: list[str]
+### @dataclass class ValidationResult: valid: bool errors: list[str] warnings: list[str]
 
 def validate\_plan(plan: Plan) -> ValidationResult:
 
@@ -1334,7 +1336,7 @@ for step in plan.steps:
 
 errors.append(f"{step.id}: unknown tool '{step.tool}'")
 
-## # Validate dependency references for dep in step.dependencies: if dep not in all\_ids: errors.append(f"{step.id}: dependency '{dep}' does not exist in plan")
+### # Validate dependency references for dep in step.dependencies: if dep not in all\_ids: errors.append(f"{step.id}: dependency '{dep}' does not exist in plan")
 
 \# Detect circular dependencies using DFS dep\_map = {s.id: s.dependencies for s in plan.steps} def has\_cycle(node: str, visited: set, rec\_stack: set) -> bool:
 
@@ -1358,17 +1360,17 @@ break
 
 return ValidationResult(valid=len(errors) == 0, errors=errors, warnings=warnings)
 
-## # Test validation from planning.models import Plan, PlanStep bad\_plan = Plan(goal="Fix", # too vague steps=[
+### # Test validation from planning.models import Plan, PlanStep bad\_plan = Plan(goal="Fix", # too vague steps=[
 
 PlanStep("s1", "Step 1", tool="magic\_tool", dependencies= ["s3"]), # invalid tool + dep
 
 PlanStep("s2", "Step 2", dependencies=["s1"]),]
 
-## ) result = validate\_plan(bad\_plan) print(f"Valid: {result.valid}") for err in result.errors: print(f" ERROR: {err}")
+### ) result = validate\_plan(bad\_plan) print(f"Valid: {result.valid}") for err in result.errors: print(f" ERROR: {err}")
 
 **O U T P U T**
 
-## Valid: False
+### Valid: False
 
 ERROR: Plan goal is too vague (< 10 characters) ERROR: s1: unknown tool 'magic\_tool' ERROR: s1: dependency 's3' does not exist in plan
 
@@ -1380,13 +1382,13 @@ Constraint checking verifies that a plan does not violate realworld constraints 
 
 \# planning/constraints.py — feasibility analysis for plans from dataclasses import dataclass
 
-## from planning.models import Plan
+### from planning.models import Plan
 
-## TOOL\_COSTS = {"web\_search": {"time\_s": 2.0, "cost\_usd": 0.002}, "web\_fetch": {"time\_s": 3.0, "cost\_usd": 0.001}, "run\_python": {"time\_s": 5.0, "cost\_usd": 0.005}, "read\_file": {"time\_s": 0.5, "cost\_usd": 0.000}, "write\_file": {"time\_s": 0.5, "cost\_usd": 0.000}, "query\_db": {"time\_s": 1.0, "cost\_usd": 0.001},}
+### TOOL\_COSTS = {"web\_search": {"time\_s": 2.0, "cost\_usd": 0.002}, "web\_fetch": {"time\_s": 3.0, "cost\_usd": 0.001}, "run\_python": {"time\_s": 5.0, "cost\_usd": 0.005}, "read\_file": {"time\_s": 0.5, "cost\_usd": 0.000}, "write\_file": {"time\_s": 0.5, "cost\_usd": 0.000}, "query\_db": {"time\_s": 1.0, "cost\_usd": 0.001},}
 
-## @dataclass class FeasibilityReport: feasible: bool est\_time\_s: float est\_cost\_usd: float violations: list[str]
+### @dataclass class FeasibilityReport: feasible: bool est\_time\_s: float est\_cost\_usd: float violations: list[str]
 
-## def check\_feasibility(plan: Plan, max\_time\_s: float = 120.0, max\_cost\_usd: float = 0.50) -> FeasibilityReport: total\_time = 0.0 total\_cost = 0.0 violations = []
+### def check\_feasibility(plan: Plan, max\_time\_s: float = 120.0, max\_cost\_usd: float = 0.50) -> FeasibilityReport: total\_time = 0.0 total\_cost = 0.0 violations = []
 
 for step in plan.steps:
 
@@ -1408,15 +1410,15 @@ return FeasibilityReport(
 
 ![](images/page_68_equation_3.jpg)
 
-## est\_time\_s=round(total\_time, 1), est\_cost\_usd=round(total\_cost, 4), violations=violations
+### est\_time\_s=round(total\_time, 1), est\_cost\_usd=round(total\_cost, 4), violations=violations
 
-## )
+### )
 
 from planning.models import Plan, PlanStep big\_plan = Plan("Big research", [
 
 ![](images/page_68_equation_7.jpg)
 
-## max\_cost\_usd=0.30) print(f"Feasible: {report.feasible}") print(f"Est. time: {report.est\_time\_s}s | Est. cost: \${report.est\_cost\_usd}") for v in report.violations: print(f" VIOLATION: {v}")
+### max\_cost\_usd=0.30) print(f"Feasible: {report.feasible}") print(f"Est. time: {report.est\_time\_s}s | Est. cost: \${report.est\_cost\_usd}") for v in report.violations: print(f" VIOLATION: {v}")
 
 Feasible: False
 
@@ -1442,9 +1444,9 @@ lines += [
 
 "", f"Estimated time: {feas.est\_time\_s:.0f}s | Estimated cost: \${feas.est\_cost\_usd:.4f}", f"Feasible: {feas.feasible}"] if feas.violations: lines += ["WARNINGS:"] + [f" ! {v}" for v in feas.violations]
 
-## return "\n".join(lines)
+### return "\n".join(lines)
 
-## def cli\_review(plan: Plan) -> bool:
+### def cli\_review(plan: Plan) -> bool:
 
 """Present plan to operator and return True if approved.""" print(format\_plan\_for\_review(plan))
 
@@ -1452,9 +1454,9 @@ lines += [
 
 \# resp = input("\nApprove plan? (yes/no): ").strip().lower() # return resp == "yes"
 
-## return True # auto-approve in demo
+### return True # auto-approve in demo
 
-## from planning.models import Plan, PlanStep sample = Plan("Competitive analysis", [PlanStep("s1", "Search top competitors", tool="web\_search"), PlanStep("s2", "Fetch competitor A pricing", tool="web\_fetch", dependencies=["s1"]), PlanStep("s3", "Fetch competitor B pricing", tool="web\_fetch", dependencies=["s1"]), PlanStep("s4", "Write comparison report", tool="write\_file", dependencies=["s2","s3"]),
+### from planning.models import Plan, PlanStep sample = Plan("Competitive analysis", [PlanStep("s1", "Search top competitors", tool="web\_search"), PlanStep("s2", "Fetch competitor A pricing", tool="web\_fetch", dependencies=["s1"]), PlanStep("s3", "Fetch competitor B pricing", tool="web\_fetch", dependencies=["s1"]), PlanStep("s4", "Write comparison report", tool="write\_file", dependencies=["s2","s3"]),
 
 ]) print(format\_plan\_for\_review(sample))
 
@@ -1462,23 +1464,23 @@ lines += [
 | --- |
 | **K E Y T A K E AWAY S**<br>▸ Static validation catches structural errors: unknown tools, missing dependencies, circular references ▸ Feasibility analysis estimates time and cost before execution to prevent over-budget runs ▸ Simulation validates data flow logic with mock tools before committing to real API calls ▸ Always present irreversible or high-cost plans for human review before execution |
 
-## P A R T T H R E E
+### P A R T T H R E E
 
-## Execution Engines
+### Execution Engines
 
 Build code execution agents, web and API orchestration agents, and file and data pipeline agents that complete real multi-step work.
 
 C H A P T E R S E V E N
 
-## Code Execution Agents
+### Code Execution Agents
 
 "Programs must be written for people to read, and only incidentally for machines to execute."
 
 — Harold Abelson
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A sandboxed Python execution environment with resource limits
 
@@ -1530,21 +1532,21 @@ tmpdir} # minimal env
 
 ) except subprocess.TimeoutExpired: return ExecutionResult(stdout="", stderr="Execution timed out", returncode=-1, timed\_out=True)
 
-## # Test the sandbox
+### # Test the sandbox
 
 good\_result = run\_python("print(sum(range(1, 101)))") print(f"Good code: exit={good\_result.returncode}, output= {good\_result.stdout.strip()}")
 
-## bad\_result = run\_python("x = 1/0") print(f"Bad code: exit={bad\_result.returncode}, error= {bad\_result.stderr.strip()[:60]}")
+### bad\_result = run\_python("x = 1/0") print(f"Bad code: exit={bad\_result.returncode}, error= {bad\_result.stderr.strip()[:60]}")
 
 slow\_code = run\_python("import time; time.sleep(30)", timeout=2) print(f"Slow code: timed\_out={slow\_code.timed\_out}")
 
-## Good code: exit=0, output=5050 Bad code: exit=1, error=Traceback (most recent call last): File "/tmp/tmp Slow code: timed\_out=True
+### Good code: exit=0, output=5050 Bad code: exit=1, error=Traceback (most recent call last): File "/tmp/tmp Slow code: timed\_out=True
 
 **The Code-Execute-Observe Loop**
 
 The code-execute-observe loop is the agent equivalent of a programmer at a REPL: write some code, run it, read the output, adjust, repeat. The agent writes code to solve a task, the sandbox executes it, the output is returned as a tool result, and Claude reads it and either uses the result or writes revised code.
 
-## Code-Execute-Observe Agent
+### Code-Execute-Observe Agent
 
 A user asks the agent to compute the sum of all prime numbers under 1000. The agent writes code, executes it, observes the result, and delivers the answer.
 
@@ -1552,11 +1554,11 @@ A user asks the agent to compute the sum of all prime numbers under 1000. The ag
 
 \# code\_agent.py — agent that writes and executes Python code iteratively
 
-## import json import anthropic from tools.code\_runner import run\_python, ExecutionResult from dotenv import load\_dotenv
+### import json import anthropic from tools.code\_runner import run\_python, ExecutionResult from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## CODE\_TOOL = {"name": "run\_python", "description": (
+### CODE\_TOOL = {"name": "run\_python", "description": (
 
 "Execute Python 3 code and return stdout and stderr. " "Use for calculations, data processing, algorithm implementation. "
 
@@ -1568,11 +1570,11 @@ A user asks the agent to compute the sum of all prime numbers under 1000. The ag
 
 "code": {"type": "string", "description": "Complete Python code to execute"}
 
-## }}
+### }}
 
-## }, "required": ["code"]
+### }, "required": ["code"]
 
-## CODE\_SYSTEM = """
+### CODE\_SYSTEM = """
 
 You are a computational agent. Use the run\_python tool to compute answers.
 
@@ -1580,13 +1582,13 @@ Always verify your answers by running code rather than computing mentally. If co
 
 When you have the answer from code output, present it clearly to the user. """
 
-## def run\_code\_agent(task: str) -> str: messages = [{"role": "user", "content": task}] for \_ in range(8): # max iterations response = client.messages.create(model="claude-opus-4-5", max\_tokens=1024, system=CODE\_SYSTEM, tools=[CODE\_TOOL], messages=messages
+### def run\_code\_agent(task: str) -> str: messages = [{"role": "user", "content": task}] for \_ in range(8): # max iterations response = client.messages.create(model="claude-opus-4-5", max\_tokens=1024, system=CODE\_SYSTEM, tools=[CODE\_TOOL], messages=messages
 
 ) messages.append({"role": "assistant", "content": response.content})
 
-## if response.stop\_reason == "end\_turn": return next((b.text for b in response.content if hasattr(b, "text")), "")
+### if response.stop\_reason == "end\_turn": return next((b.text for b in response.content if hasattr(b, "text")), "")
 
-## if response.stop\_reason == "tool\_use": results = [] for block in response.content: if block.type == "tool\_use" and block.name ==
+### if response.stop\_reason == "tool\_use": results = [] for block in response.content: if block.type == "tool\_use" and block.name ==
 
 "run\_python":
 
@@ -1626,11 +1628,11 @@ I verified this by implementing the Sieve of Eratosthenes to find all primes bel
 
 An iterative debugging agent takes broken code as input and produces working code as output. It reads the error, hypothesises the cause, applies a fix, verifies the fix runs correctly, and repeats until the code passes. This pattern is one of the most immediately useful agent applications for developer teams.
 
-## # debug\_agent.py — iterative code debugging import json import anthropic from tools.code\_runner import run\_python from dotenv import load\_dotenv
+### # debug\_agent.py — iterative code debugging import json import anthropic from tools.code\_runner import run\_python from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## DEBUG\_SYSTEM = """ You are a Python debugging agent. When given broken code:
+### DEBUG\_SYSTEM = """ You are a Python debugging agent. When given broken code:
 
 1. Read the error message carefully
 
@@ -1644,9 +1646,9 @@ An iterative debugging agent takes broken code as input and produces working cod
 
 5. Repeat if the new code still fails (max 3 attempts)
 
-## """
+### """
 
-## CODE\_TOOL = {"name": "run\_python",
+### CODE\_TOOL = {"name": "run\_python",
 
 "description": "Execute Python code and return stdout + stderr", "input\_schema": {"type": "object",
 
@@ -1662,9 +1664,9 @@ messages=messages
 
 messages.append({"role": "assistant", "content": response.content})
 
-## if response.stop\_reason == "end\_turn": return {"fixed": True, "attempts": attempt + 1, "explanation": next((b.text for b in response.content if hasattr(b,"text")), "")}
+### if response.stop\_reason == "end\_turn": return {"fixed": True, "attempts": attempt + 1, "explanation": next((b.text for b in response.content if hasattr(b,"text")), "")}
 
-## if response.stop\_reason == "tool\_use": results = []
+### if response.stop\_reason == "tool\_use": results = []
 
 for block in response.content:
 
@@ -1678,15 +1680,15 @@ res = run\_python(block.input["code"]) results.append({"type": "tool\_result",
 
 messages.append({"role": "user", "content": results}) return {"fixed": False, "attempts": 4}
 
-## broken = """ def fibonacci(n): if n <= 1: return n
+### broken = """ def fibonacci(n): if n <= 1: return n
 
 return fibonacci(n-1) + fibonacci(n-2)
 
 result = fibonacci("10") # bug: string passed instead of int print(result) """ error = "TypeError: '<=' not supported between instances of 'str' and 'int'"
 
-## result = debug\_code(broken, error) print(f"Fixed: {result['fixed']} | Attempts: {result['attempts']}") print(f"Explanation: {result.get('explanation', '')[:150]}")
+### result = debug\_code(broken, error) print(f"Fixed: {result['fixed']} | Attempts: {result['attempts']}") print(f"Explanation: {result.get('explanation', '')[:150]}")
 
-## Fixed: True | Attempts: 2
+### Fixed: True | Attempts: 2
 
 Explanation: The bug was passing the string "10" instead of the integer 10 to fibonacci(). Fixed by changing fibonacci("10") to fibonacci(10). Verified: fibonacci(10) = 55.
 
@@ -1706,13 +1708,13 @@ A data analysis agent accepts a dataset and an analytical question, writes Pytho
 
 **P Y T H O N**
 
-## # csv\_analysis\_agent.py import json import anthropic from tools.code\_runner import run\_python from dotenv import load\_dotenv
+### # csv\_analysis\_agent.py import json import anthropic from tools.code\_runner import run\_python from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## CSV\_DATA = """region,product,sales\_usd North,Widget A,1200 North,Widget B,850 South,Widget A,2100 South,Widget C,450 East,Widget B,1750 East,Widget A,980"""
+### CSV\_DATA = """region,product,sales\_usd North,Widget A,1200 North,Widget B,850 South,Widget A,2100 South,Widget C,450 East,Widget B,1750 East,Widget A,980"""
 
-## CODE\_TOOL = {"name": "run\_python",
+### CODE\_TOOL = {"name": "run\_python",
 
 "description": "Run Python with pandas available. Data is in CSV\_DATA variable.",
 
@@ -1724,7 +1726,7 @@ A data analysis agent accepts a dataset and an analytical question, writes Pytho
 
 SYSTEM = "You are a data analyst. Use run\_python with pandas to answer questions about data."
 
-## def analyse(question: str) -> str: prompt = f"CSV data:\n{CSV\_DATA}\n\nQuestion:
+### def analyse(question: str) -> str: prompt = f"CSV data:\n{CSV\_DATA}\n\nQuestion:
 
 {question}"
 
@@ -1736,7 +1738,7 @@ r = client.messages.create(
 
 model="claude-opus-4-5", max\_tokens=512,
 
-## system=SYSTEM, tools=[CODE\_TOOL], messages=messages)
+### system=SYSTEM, tools=[CODE\_TOOL], messages=messages)
 
 messages.append({"role": "assistant", "content": r.content}) if r.stop\_reason == "end\_turn":
 
@@ -1752,7 +1754,7 @@ environment
 
 ![](images/page_83_equation_7.jpg)
 
-## {CSV\_DATA}"""\nimport io, pandas as pd\ndf = pd.read\_csv(io.StringIO(CSV\_DATA))\n{block.input["code"]}' res = run\_python(full\_code) results.append({"type": "tool\_result",
+### {CSV\_DATA}"""\nimport io, pandas as pd\ndf = pd.read\_csv(io.StringIO(CSV\_DATA))\n{block.input["code"]}' res = run\_python(full\_code) results.append({"type": "tool\_result",
 
 "tool\_use\_id": block.id,
 
@@ -1762,13 +1764,13 @@ environment
 
 ▸ Prepend CSV data and pandas imports to every code block so agent code can use df directly ▸ The agent will write: df.groupby('region')['sales\_usd'].mean() — standard pandas idiom
 
-## K E Y T A K E A W A Y S
+### K E Y T A K E A W A Y S
 
 ▸ Sandbox code execution using subprocess with a timeout, minimal environment, and isolated working directory ▸ The code-execute-observe loop: write code → execute → read output → revise → repeat until done ▸ Debugging agents need the full error message, not just the broken code ▸ Data analysis agents should inject the dataset into the execution context, not pass it as a parameter
 
 C H A P T E R E I G H T
 
-## Web and API Execution Agents
+### Web and API Execution Agents
 
 "The web is the world's largest library. It just has all the books on the floor."
 
@@ -1776,7 +1778,7 @@ C H A P T E R E I G H T
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A structured web research agent that gathers and synthesises information from multiple URLs → A REST API orchestration agent that chains multiple API calls across services → A pagination handler that collects complete datasets from APIs with multi-page results
 
@@ -1826,23 +1828,23 @@ API orchestration agents chain calls across multiple REST services to accomplish
 
 \# tools/api\_orchestrator.py — chain REST API calls import httpx
 
-## import json from typing import Any from dataclasses import dataclass
+### import json from typing import Any from dataclasses import dataclass
 
-## @dataclass class APICall: name: str method: str url: str headers: dict params: dict body: Optional[dict] = None
+### @dataclass class APICall: name: str method: str url: str headers: dict params: dict body: Optional[dict] = None
 
-## from typing import Optional
+### from typing import Optional
 
 def execute\_api\_call(call: APICall) -> dict:
 
 """Execute a single REST API call and return structured result."""
 
-## try: if call.method.upper() == "GET": r = httpx.get(call.url, headers=call.headers, params=call.params, timeout=15) elif call.method.upper() == "POST": r = httpx.post(call.url, headers=call.headers, json=call.body, timeout=15)
+### try: if call.method.upper() == "GET": r = httpx.get(call.url, headers=call.headers, params=call.params, timeout=15) elif call.method.upper() == "POST": r = httpx.post(call.url, headers=call.headers, json=call.body, timeout=15)
 
 else:
 
-## return {"error": f"Unsupported method: {call.method}"}
+### return {"error": f"Unsupported method: {call.method}"}
 
-## return {"name": call.name, "status\_code": r.status\_code, "success": r.status\_code < 400, "data": r.json() if r.headers.get("content-type", "").startswith("application/json") else r.text[:500]
+### return {"name": call.name, "status\_code": r.status\_code, "success": r.status\_code < 400, "data": r.json() if r.headers.get("content-type", "").startswith("application/json") else r.text[:500]
 
 }
 
@@ -1850,11 +1852,11 @@ except Exception as e:
 
 return {"name": call.name, "success": False, "error": str(e)}
 
-## # Test with a public API call = APICall(name="get\_ip\_info", method="GET", url="https://httpbin.org/get", headers={"Accept": "application/json"}, params={"test": "agent\_demo"}) result = execute\_api\_call(call) print(f"Name: {result['name']}") print(f"Status: {result['status\_code']} | Success: {result['success']}") if isinstance(result.get('data'), dict): print(f"URL echoed: {result['data'].get('url', '')[:60]}")
+### # Test with a public API call = APICall(name="get\_ip\_info", method="GET", url="https://httpbin.org/get", headers={"Accept": "application/json"}, params={"test": "agent\_demo"}) result = execute\_api\_call(call) print(f"Name: {result['name']}") print(f"Status: {result['status\_code']} | Success: {result['success']}") if isinstance(result.get('data'), dict): print(f"URL echoed: {result['data'].get('url', '')[:60]}")
 
 **O U T P U T**
 
-## Name: get\_ip\_info Status: 200 | Success: True
+### Name: get\_ip\_info Status: 200 | Success: True
 
 URL echoed: https://httpbin.org/get?test=agent\_demo
 
@@ -1874,11 +1876,11 @@ params: dict, headers: dict, page\_param: str = "page", results\_key: str = "res
 
 ) -> list: """Fetch all pages of a paginated API and return combined results.""" all\_results = [] page = 1
 
-## delay = 1.0 / rate\_limit\_rps
+### delay = 1.0 / rate\_limit\_rps
 
-## while page <= max\_pages: paginated\_params = {\*\*params, page\_param: page} response = httpx.get(base\_url, params=paginated\_params, headers=headers, timeout=15)
+### while page <= max\_pages: paginated\_params = {\*\*params, page\_param: page} response = httpx.get(base\_url, params=paginated\_params, headers=headers, timeout=15)
 
-## if response.status\_code == 429: # rate limited retry\_after = int(response.headers.get("Retry-After",
+### if response.status\_code == 429: # rate limited retry\_after = int(response.headers.get("Retry-After",
 
 10))
 
@@ -1912,7 +1914,7 @@ rate\_limit\_rps=3.0) print(f"Total records collected: {len(results)}")
 
 **O U T P U T**
 
-## Page 1: 10 records (total: 10) Page 2: 10 records (total: 20) Page 3: 10 records (total: 30) Total records collected: 30
+### Page 1: 10 records (total: 10) Page 2: 10 records (total: 20) Page 3: 10 records (total: 30) Total records collected: 30
 
 **Composing Results Across Multiple APIs**
 
@@ -1928,15 +1930,15 @@ Result composition takes the output of multiple API calls and merges them into a
 
 C H A P T E R N I N E
 
-## File and Data Pipeline Agents
+### File and Data Pipeline Agents
 
 "Data is the new oil. But like oil, it's only valuable if refined."
 
 — Clive Humby
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A multi-format document ingestion pipeline with metadata extraction
 
@@ -2024,7 +2026,7 @@ print(f"File: {doc.filename} | Type: {doc.filetype} | Size: {doc.metadata['size\
 
 **O U T P U T**
 
-## File: tmpXXXXXX.txt | Type: txt | Size: 67B Content: Invoice #INV-2026-001 Vendor: Acme Corp Amount: \$1,500 Due: 2026-07-01
+### File: tmpXXXXXX.txt | Type: txt | Size: 67B Content: Invoice #INV-2026-001 Vendor: Acme Corp Amount: \$1,500 Due: 2026-07-01
 
 **Spreadsheet and CSV Agents**
 
@@ -2036,11 +2038,11 @@ CSV transformation agents accept a natural language transformation instruction a
 
 import anthropic from tools.code\_runner import run\_python from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
 CSV\_SAMPLE = """name,salary,department,years Alice,72000,Engineering,3 Bob,58000,Marketing,7 Carlos,91000,Engineering,12 Diana,63000,HR,4 Eve,88000,Engineering,9"""
 
-## TOOL = {
+### TOOL = {
 
 "name": "run\_python",
 
@@ -2052,13 +2054,13 @@ CSV\_SAMPLE = """name,salary,department,years Alice,72000,Engineering,3 Bob,5800
 
 ["code"]}}
 
-## SYSTEM = (
+### SYSTEM = (
 
 "You are a data transformation agent. Write pandas code to transform the data. "
 
 "Always print the result as CSV using df.to\_csv(index=False)."
 
-## )
+### )
 
 def transform\_csv(instruction: str, csv\_data: str) -> str: messages = [{"role": "user", "content": f"CSV
 
@@ -2086,9 +2088,9 @@ block.input["code"]) results.append({"type": "tool\_result",
 
 "content": json.dumps({"stdout": res.stdout, "stderr": res.stderr})}) messages.append({"role": "user", "content": results})
 
-## return "[failed]"
+### return "[failed]"
 
-## result = transform\_csv("Filter to Engineering department only, sort by salary descending, add a salary\_band column: High if salary > 85000 else
+### result = transform\_csv("Filter to Engineering department only, sort by salary descending, add a salary\_band column: High if salary > 85000 else
 
 Standard",
 
@@ -2096,9 +2098,9 @@ CSV\_SAMPLE) print(result[:400])
 
 **O U T P U T**
 
-## Here is the transformed data:
+### Here is the transformed data:
 
-## name,salary,department,years,salary\_band Carlos,91000,Engineering,12,High Eve,88000,Engineering,9,High Alice,72000,Engineering,3,Standard
+### name,salary,department,years,salary\_band Carlos,91000,Engineering,12,High Eve,88000,Engineering,9,High Alice,72000,Engineering,3,Standard
 
 **Database Query Agents**
 
@@ -2108,23 +2110,23 @@ A database query agent translates natural language questions into SQL, executes 
 
 \# db\_agent/query\_tool.py — safe natural-language-to-SQL tool import sqlite3
 
-## import json import anthropic from pathlib import Path from dotenv import load\_dotenv
+### import json import anthropic from pathlib import Path from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## # Create a demo SQLite database DB = Path("demo.db") conn = sqlite3.connect(DB)
+### # Create a demo SQLite database DB = Path("demo.db") conn = sqlite3.connect(DB)
 
 conn.execute("CREATE TABLE IF NOT EXISTS sales (id INT, product TEXT, region TEXT, amount REAL, date TEXT)") conn.execute("DELETE FROM sales") conn.executemany("INSERT INTO sales VALUES (?,?,?,?,?)", [(1, "Widget A", "North", 1200.0, "2026-01-15"), (2, "Widget B", "South", 850.0, "2026-01-18"), (3, "Widget A", "South", 2100.0, "2026-02-03"), (4, "Widget C", "East", 450.0, "2026-02-11"), (5, "Widget B", "North", 1750.0, "2026-03-05"),]) conn.commit(); conn.close()
 
 SCHEMA = "Table: sales(id INT, product TEXT, region TEXT, amount REAL, date TEXT)"
 
-## SQL\_SYSTEM = f""" You are a SQL query agent. Schema: {SCHEMA} Generate SELECT-only SQL. Never use INSERT, UPDATE,
+### SQL\_SYSTEM = f""" You are a SQL query agent. Schema: {SCHEMA} Generate SELECT-only SQL. Never use INSERT, UPDATE,
 
 DELETE, DROP, or DDL.
 
 Output ONLY the SQL query — no explanation, no markdown. """
 
-## def nl\_to\_sql(question: str) -> str: r = client.messages.create(model="claude-opus-4-5", max\_tokens=128, system=SQL\_SYSTEM, messages=[{"role": "user", "content": question}]
+### def nl\_to\_sql(question: str) -> str: r = client.messages.create(model="claude-opus-4-5", max\_tokens=128, system=SQL\_SYSTEM, messages=[{"role": "user", "content": question}]
 
 )
 
@@ -2138,13 +2140,13 @@ if first\_word != "SELECT":
 
 raise ValueError(f"Non-SELECT query rejected: {first\_word}")
 
-## return sql
+### return sql
 
-## def run\_query(question: str) -> list[dict]:
+### def run\_query(question: str) -> list[dict]:
 
 ![](images/page_99_equation_10.jpg)
 
-## read-only connection conn2.row\_factory = sqlite3.Row rows = conn2.execute(sql).fetchall() conn2.close() return [dict(row) for row in rows]
+### read-only connection conn2.row\_factory = sqlite3.Row rows = conn2.execute(sql).fetchall() conn2.close() return [dict(row) for row in rows]
 
 results = run\_query("What is the total sales amount by region?") for row in results:
 
@@ -2170,15 +2172,15 @@ first-word validation to prevent data modification
 it - instruct them to surface insights, not statistics
 ```
 
-## P A R T F O U R
+### P A R T F O U R
 
-# Mastery-Level Patterns
+## Mastery-Level Patterns
 
 Apply reflection and self-improvement loops, reason over knowledge graphs, and build the Planner-Executor-Critic triad that defines production-grade autonomous systems.
 
 C H A P T E R T E N
 
-# Reflection and Self-Improvement Loops
+## Reflection and Self-Improvement Loops
 
 "An unexamined life is not worth living."
 
@@ -2186,7 +2188,7 @@ C H A P T E R T E N
 
 **B Y T H E E N D O F T H I S C H A P T E R Y O U**
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A Critic-Revise pipeline that scores and iteratively improves agent outputs → A Reflexion loop that diagnoses failures and updates its strategy before retrying → A memory-augmented learner that stores failure diagnoses for future avoidance
 
@@ -2198,9 +2200,9 @@ The Critic-Revise pattern uses two model passes: the first produces an initial o
 
 \# patterns/critic\_revise.py — two-pass quality improvement import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## CRITIC\_SYSTEM = """
+### CRITIC\_SYSTEM = """
 
 You are a rigorous writing critic. Evaluate the given content and provide:
 
@@ -2210,7 +2212,7 @@ You are a rigorous writing critic. Evaluate the given content and provide:
 
 3. One example sentence showing the improvement applied Format as: SCORE: &lt;n&gt;/10 IMPROVEMENT: &lt;what to change&gt; EXAMPLE: &lt;improved version of the weakest sentence&gt; """
 
-## REVISE\_SYSTEM = """
+### REVISE\_SYSTEM = """
 
 You are a professional writer. Apply the provided critique to improve the text.
 
@@ -2250,17 +2252,17 @@ Final output: AI agents are autonomous systems that combine language model reaso
 
 Reflexion, introduced in research by Shinn et al., enables agents to improve across attempts not just by retrying, but by explicitly diagnosing what went wrong and committing to a different strategy. The agent generates a verbal reflection on its failure, stores it, and references it on the next attempt.
 
-## Reflexion Loop for Task Mastery
+### Reflexion Loop for Task Mastery
 
 An agent attempts a challenging analytical task. After each failed attempt, it reflects explicitly on what went wrong and adjusts its approach for the next try.
 
 **P Y T H O N**
 
-## # patterns/reflexion.py import anthropic from dotenv import load\_dotenv
+### # patterns/reflexion.py import anthropic from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## REFLECT\_SYSTEM = """
+### REFLECT\_SYSTEM = """
 
 You are a self-improvement agent. After a failed attempt:
 
@@ -2270,11 +2272,11 @@ You are a self-improvement agent. After a failed attempt:
 
 3. Commit to a different strategy for the next attempt
 
-## Format: ERROR: &lt;what specifically went wrong&gt; WHY: &lt;the root cause&gt;
+### Format: ERROR: &lt;what specifically went wrong&gt; WHY: &lt;the root cause&gt;
 
 STRATEGY: &lt;what you will do differently next time&gt; """
 
-## ATTEMPT\_SYSTEM = """
+### ATTEMPT\_SYSTEM = """
 
 You are solving an analytical task. If previous attempts are provided, follow the revised strategy exactly. Do not repeat previous approaches. """ def is\_good\_enough(result: str, expected\_keyword: str) -> bool:
 
@@ -2294,21 +2296,21 @@ context += "\n\nPrevious attempts and reflections:\n"
 
 \+ "\n".join(
 
-## f"Attempt {j+1} result: {a['result'] [:100]}\nReflection: {a['reflection']}" for j, a in enumerate(attempts))
+### f"Attempt {j+1} result: {a['result'] [:100]}\nReflection: {a['reflection']}" for j, a in enumerate(attempts))
 
-## # Attempt r = client.messages.create(model="claude-opus-4-5", max\_tokens=400, system=ATTEMPT\_SYSTEM, messages=[{"role": "user", "content": context}]
+### # Attempt r = client.messages.create(model="claude-opus-4-5", max\_tokens=400, system=ATTEMPT\_SYSTEM, messages=[{"role": "user", "content": context}]
 
 ) result = r.content[0].text passed = is\_good\_enough(result, expected\_keyword) attempts.append({"result": result, "passed": passed, "reflection": ""}) print(f"Attempt {i+1}: {'PASS' if passed else 'FAIL'} |
 
-## {result[:80]}")
+### {result[:80]}")
 
-## if passed:
+### if passed:
 
 return {"success": True, "attempts": i + 1, "final":
 
 result}
 
-## # Reflect on failure reflect\_r = client.messages.create(model="claude-opus-4-5", max\_tokens=200, system=REFLECT\_SYSTEM, messages=[{"role": "user", "content": f"Task: {task}\nMy attempt: {result}\nWhy did it fail to mention
+### # Reflect on failure reflect\_r = client.messages.create(model="claude-opus-4-5", max\_tokens=200, system=REFLECT\_SYSTEM, messages=[{"role": "user", "content": f"Task: {task}\nMy attempt: {result}\nWhy did it fail to mention
 
 '{expected\_keyword}'?"}]
 
@@ -2338,11 +2340,11 @@ Reflexion loops learn within a single session. Memoryaugmented self-improvement 
 
 \# patterns/memory\_learner.py — persist and retrieve failure lessons
 
-## import json import sqlite3 import datetime from pathlib import Path
+### import json import sqlite3 import datetime from pathlib import Path
 
-## LESSONS\_DB = Path("agent\_lessons.db")
+### LESSONS\_DB = Path("agent\_lessons.db")
 
-## def \_conn(): c = sqlite3.connect(LESSONS\_DB) c.execute(""" CREATE TABLE IF NOT EXISTS lessons (INTEGER PRIMARY KEY
+### def \_conn(): c = sqlite3.connect(LESSONS\_DB) c.execute(""" CREATE TABLE IF NOT EXISTS lessons (INTEGER PRIMARY KEY
 
 id
 
@@ -2358,7 +2360,7 @@ def store\_lesson(task\_type: str, error: str, lesson: str):
 
 now = datetime.datetime.utcnow().isoformat() c = \_conn() c.execute("INSERT INTO lessons (task\_type, error, lesson, created\_at) VALUES (?,?,?,?)",
 
-## (task\_type, error, lesson, now)) c.commit(); c.close()
+### (task\_type, error, lesson, now)) c.commit(); c.close()
 
 def retrieve\_lessons(task\_type: str, max\_lessons: int = 3) -> list[dict]:
 
@@ -2372,9 +2374,9 @@ rows = c.execute(
 
 c.close() return [{"error": r[0], "lesson": r[1]} for r in rows] def format\_lessons\_for\_prompt(task\_type: str) -> str: lessons = retrieve\_lessons(task\_type) if not lessons: return ""
 
-## parts = ["PAST LESSONS (avoid repeating these mistakes):"] for i, l in enumerate(lessons, 1): parts.append(f"{i}. Previous error: {l['error']}") parts.append(f" Lesson: {l['lesson']}") return "\n".join(parts)
+### parts = ["PAST LESSONS (avoid repeating these mistakes):"] for i, l in enumerate(lessons, 1): parts.append(f"{i}. Previous error: {l['error']}") parts.append(f" Lesson: {l['lesson']}") return "\n".join(parts)
 
-## # Simulate storing and retrieving lessons store\_lesson("web\_research", "Searched too broadly, got irrelevant
+### # Simulate storing and retrieving lessons store\_lesson("web\_research", "Searched too broadly, got irrelevant
 
 results",
 
@@ -2408,17 +2410,17 @@ critique identifies the single most impactful change ▸ Reflexion explicitly di
 
 C H A P T E R E L E V E N
 
-# Knowledge Graphs and Structured
+## Knowledge Graphs and Structured
 
-## Reasoning
+### Reasoning
 
 "The limits of my language mean the limits of my world."
 
 — Ludwig Wittgenstein
 
-## B Y T H E E N D O F T H I S C H A P T E R Y O U
+### B Y T H E E N D O F T H I S C H A P T E R Y O U
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 → A knowledge graph builder that extracts entities and relationships from text
 
@@ -2448,13 +2450,13 @@ id: str label: str # e.g. 'Person', 'Company', 'Technology' properties: dict = f
 
 source: str # entity id predicate: str # e.g. 'WORKS\_AT', 'USES', 'FOUNDED\_BY' target: str # entity id
 
-## properties: dict = field(default\_factory=dict)
+### properties: dict = field(default\_factory=dict)
 
-## class KnowledgeGraph: def \_\_init\_\_(self): self.entities: dict[str, Entity] = {} self.relations: list[Relation] = []
+### class KnowledgeGraph: def \_\_init\_\_(self): self.entities: dict[str, Entity] = {} self.relations: list[Relation] = []
 
-## def add\_entity(self, entity: Entity): self.entities[entity.id] = entity
+### def add\_entity(self, entity: Entity): self.entities[entity.id] = entity
 
-## def add\_relation(self, relation: Relation): if relation.source not in self.entities or relation.target not in
+### def add\_relation(self, relation: Relation): if relation.source not in self.entities or relation.target not in
 
 self.entities:
 
@@ -2484,7 +2486,7 @@ def find\_path(self, source\_id: str, target\_id: str, max\_hops: int = 3) -> li
 
 """BFS: find shortest path between two entities. Returns list of entity ids."""
 
-## from collections import deque queue = deque([(source\_id, [source\_id])]) visited = {source\_id} while queue:
+### from collections import deque queue = deque([(source\_id, [source\_id])]) visited = {source\_id} while queue:
 
 current, path = queue.popleft() if len(path) > max\_hops + 1: continue for \_, neighbour in self.get\_neighbours(current):
 
@@ -2532,11 +2534,11 @@ entity ID to query"},
 
 "Optional: filter by relationship type"}
 
-## }}
+### }}
 
-## }, "required": ["entity\_id"]
+### }, "required": ["entity\_id"]
 
-## def make\_query\_graph\_fn(kg: KnowledgeGraph): def query\_graph(entity\_id: str, predicate: str = None) -> dict: entity = kg.entities.get(entity\_id) if not entity:
+### def make\_query\_graph\_fn(kg: KnowledgeGraph): def query\_graph(entity\_id: str, predicate: str = None) -> dict: entity = kg.entities.get(entity\_id) if not entity:
 
 return {"error": f"Entity '{entity\_id}' not found"} neighbours = kg.get\_neighbours(entity\_id, predicate) return {
 
@@ -2546,9 +2548,9 @@ return {"error": f"Entity '{entity\_id}' not found"} neighbours = kg.get\_neighb
 
 for p, e in neighbours]
 
-## } return query\_graph
+### } return query\_graph
 
-## # Build and query a knowledge graph kg2 = KnowledgeGraph() for eid, label, name in [("gpt4", "Model", "GPT-4"), ("claude","Model", "Claude"), ("oai", "Company", "OpenAI"), ("ant", "Company", "Anthropic"), ("rlhf", "Technique", "RLHF"), ("cai", "Technique", "Constitutional AI"),]:
+### # Build and query a knowledge graph kg2 = KnowledgeGraph() for eid, label, name in [("gpt4", "Model", "GPT-4"), ("claude","Model", "Claude"), ("oai", "Company", "OpenAI"), ("ant", "Company", "Anthropic"), ("rlhf", "Technique", "RLHF"), ("cai", "Technique", "Constitutional AI"),]:
 
 kg2.add\_entity(Entity(eid, label, {"name": name}))
 
@@ -2570,27 +2572,27 @@ Before reasoning over a knowledge graph, you need to build it. Entity extraction
 
 \# knowledge/extractor.py — extract entities and relations from text import json import anthropic from knowledge.graph import KnowledgeGraph, Entity, Relation from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## EXTRACT\_SYSTEM = """ Extract entities and relationships. Output ONLY JSON:
+### EXTRACT\_SYSTEM = """ Extract entities and relationships. Output ONLY JSON:
 
 {
 
-## "entities": [
+### "entities": [
 
 {"id": "&lt;slug&gt;", "label": " &lt;Person|Company|Technology|Concept&gt;", "name": "&lt;full name&gt;"}], "relations": [
 
 {"source": "&lt;id&gt;", "predicate": "&lt;VERB_PHRASE&gt;", "target": "&lt;id&gt;"}]
 
-## }
+### }
 
 Predicates must be UPPER\_SNAKE\_CASE. Ids must be lowercase slugs. """
 
-## def extract\_graph(text: str) -> KnowledgeGraph: r = client.messages.create(model="claude-opus-4-5", max\_tokens=512, system=EXTRACT\_SYSTEM, messages=[{"role": "user", "content": text}]
+### def extract\_graph(text: str) -> KnowledgeGraph: r = client.messages.create(model="claude-opus-4-5", max\_tokens=512, system=EXTRACT\_SYSTEM, messages=[{"role": "user", "content": text}]
 
 ) data = json.loads(r.content[0].text.strip())
 
-## kg = KnowledgeGraph() for e in data["entities"]: kg.add\_entity(Entity(e["id"], e["label"], {"name": e["name"]}))
+### kg = KnowledgeGraph() for e in data["entities"]: kg.add\_entity(Entity(e["id"], e["label"], {"name": e["name"]}))
 
 for rel in data["relations"]:
 
@@ -2610,13 +2612,13 @@ text = ("Sam Altman is the CEO of OpenAI, which developed GPT-4.
 
 ) kg3 = extract\_graph(text) print(f"Extracted {len(kg3.entities)} entities, {len(kg3.relations)} relations") for eid, entity in kg3.entities.items(): print(f" [{entity.label}] {entity.properties['name']} (id: {eid})") print("Relations:") for r in kg3.relations: print(f" {r.source} --[{r.predicate}]--> {r.target}")
 
-## Extracted 5 entities, 4 relations [Person] Sam Altman (id: sam\_altman) [Company] OpenAI (id: openai) [Technology] GPT-4 (id: gpt\_4) [Person] Dario Amodei (id: dario\_amodei) [Company] Anthropic (id: anthropic) Relations: sam\_altman --[IS\_CEO\_OF]--> openai openai --[DEVELOPED]--> gpt\_4 dario\_amodei --[CO\_FOUNDED]--> anthropic anthropic --[BUILT]--> claude
+### Extracted 5 entities, 4 relations [Person] Sam Altman (id: sam\_altman) [Company] OpenAI (id: openai) [Technology] GPT-4 (id: gpt\_4) [Person] Dario Amodei (id: dario\_amodei) [Company] Anthropic (id: anthropic) Relations: sam\_altman --[IS\_CEO\_OF]--> openai openai --[DEVELOPED]--> gpt\_4 dario\_amodei --[CO\_FOUNDED]--> anthropic anthropic --[BUILT]--> claude
 
 **Reasoning Over Inconsistent Knowledge**
 
 Real-world knowledge graphs contain inconsistencies: contradictory facts from different sources, outdated information, and inferred relationships that turn out to be wrong. An agent that reasons over such a graph without detecting inconsistencies will produce unreliable outputs. Build contradiction detection into your graph-reasoning pipeline.
 
-## K E Y T A K E A W A Y S
+### K E Y T A K E A W A Y S
 
 ▸ Knowledge graphs make relational information queryable rather than requiring full-context search ▸ Entity extraction with Claude produces structured graphs from unstructured text reliably ▸ graph.get\_neighbours() and graph.find\_path() are the primary query primitives for agent reasoning ▸ Always check for contradictions before presenting graph-derived conclusions as facts
 
@@ -2640,7 +2642,7 @@ based on observed performance
 specialised agent personas
 </details>
 
-## W I L L H AV E B U I LT
+### W I L L H AV E B U I LT
 
 **The Planner-Executor-Critic Triad**
 
@@ -2742,11 +2744,11 @@ Adaptive tool selection tracks the performance of each tool per task type and ro
 
 \# patterns/adaptive\_tools.py — track and optimise tool performance
 
-## import sqlite3 import datetime from pathlib import Path
+### import sqlite3 import datetime from pathlib import Path
 
-## PERF\_DB = Path("tool\_performance.db")
+### PERF\_DB = Path("tool\_performance.db")
 
-## def \_conn(): c = sqlite3.connect(PERF\_DB) c.execute(""" CREATE TABLE IF NOT EXISTS tool\_perf (tool TEXT NOT NULL, task\_type TEXT NOT NULL, success INTEGER NOT NULL, quality INTEGER, recorded\_at TEXT NOT NULL
+### def \_conn(): c = sqlite3.connect(PERF\_DB) c.execute(""" CREATE TABLE IF NOT EXISTS tool\_perf (tool TEXT NOT NULL, task\_type TEXT NOT NULL, success INTEGER NOT NULL, quality INTEGER, recorded\_at TEXT NOT NULL
 
 )
 
@@ -2784,11 +2786,11 @@ return max(scores, key=lambda t: scores[t][0] \* 0.7 + (scores[t]
 
 [1] / 5) \* 0.3)
 
-## # Simulate performance history for tool, task\_type, success, quality in [("web\_search\_v1", "research", True, 3), ("web\_search\_v1", "research", True, 3), ("web\_search\_v1", "research", False, 1), ("web\_search\_v2", "research", True, 5), ("web\_search\_v2", "research", True, 4), ("web\_search\_v2", "research", True, 5),]:
+### # Simulate performance history for tool, task\_type, success, quality in [("web\_search\_v1", "research", True, 3), ("web\_search\_v1", "research", True, 3), ("web\_search\_v1", "research", False, 1), ("web\_search\_v2", "research", True, 5), ("web\_search\_v2", "research", True, 4), ("web\_search\_v2", "research", True, 5),]:
 
-## record\_performance(tool, task\_type, success, quality)
+### record\_performance(tool, task\_type, success, quality)
 
-## best = best\_tool\_for("research", ["web\_search\_v1", "web\_search\_v2"]) print(f"Best tool for 'research' tasks: {best}")
+### best = best\_tool\_for("research", ["web\_search\_v1", "web\_search\_v2"]) print(f"Best tool for 'research' tasks: {best}")
 
 **O U T P U T**
 
@@ -2800,11 +2802,11 @@ At production scale, a single agent handling every request type is a design smel
 
 \# patterns/persona\_router.py — route requests to specialist agents import anthropic
 
-## from dotenv import load\_dotenv
+### from dotenv import load\_dotenv
 
-## load\_dotenv() client = anthropic.Anthropic()
+### load\_dotenv() client = anthropic.Anthropic()
 
-## PERSONAS = [{
+### PERSONAS = [{
 
 "id": "data\_analyst", "description": "Analyses data, writes pandas/SQL code, interprets numerical results, creates summaries", "system": "You are a data analysis expert. Write and execute code to answer data questions."
 
@@ -2822,21 +2824,21 @@ At production scale, a single agent handling every request type is a design smel
 
 "system": "You are a strategic planner. Always
 
-## decompose goals before executing."},]
+### decompose goals before executing."},]
 
-## ROUTER\_SYSTEM = f"""
+### ROUTER\_SYSTEM = f"""
 
 Route user requests to the most appropriate specialist. Available specialists:\n" + "\n".join(f"- {p['id']}: {p['description']}" for p in PERSONAS) + """
 
 Output ONLY the specialist id and a confidence score (0.0-1.0): {{"specialist": "&lt;id&gt;", "confidence": &lt;float&gt;, "reason": "&lt;one line&gt;"}} """
 
-## import json
+### import json
 
-## def route\_request(user\_message: str) -> dict: r = client.messages.create(model="claude-opus-4-5", max\_tokens=128, system=ROUTER\_SYSTEM, messages=[{"role": "user", "content": user\_message}]
+### def route\_request(user\_message: str) -> dict: r = client.messages.create(model="claude-opus-4-5", max\_tokens=128, system=ROUTER\_SYSTEM, messages=[{"role": "user", "content": user\_message}]
 
 ) return json.loads(r.content[0].text.strip())
 
-## test\_requests = [
+### test\_requests = [
 
 "What is the average revenue per user in our Q1 CSV?", "Find the three most cited papers on transformer attention mechanisms",
 
@@ -2868,11 +2870,11 @@ The frontier of this work is the degree of autonomy that is appropriate for a gi
 
 The techniques you have learned — structured planning, visible reasoning, wave-based execution, critic-validated outputs, reflexion loops, knowledge graph reasoning, and persona routing — are the building blocks of every serious production agent system. Apply them deliberately. Measure
 
-## K E Y T A K E A W A Y S
+### K E Y T A K E A W A Y S
 
 ▸ The Planner-Executor-Critic triad catches errors at the point they occur rather than at the end of the pipeline ▸ Adaptive tool selection routes tasks to the historically best-performing tool for each task type ▸ Persona routing dispatches requests to specialists using semantic similarity to persona descriptions ▸ Autonomy boundaries should expand only as your monitoring and evaluation infrastructure justifies
 
-# Conclusion: Mastery as a Practice
+## Conclusion: Mastery as a Practice
 
 Mastery in any technical discipline is not a destination but a practice. The engineer who has mastered AI agent systems is not the one who knows the most techniques but the one who applies the right technique to the right problem, measures the result honestly, and iterates until the system does what it needs to do reliably.
 
@@ -2884,7 +2886,7 @@ The problems that agents solve, on the other hand, do not change. Complex tasks 
 
 Build deliberately. Measure everything. Ship with mastery.
 
-# Appendix A: Planning Prompt Templates
+## Appendix A: Planning Prompt Templates
 
 Ready-to-use system prompt templates for the planning patterns covered in this book. Customise the tool lists and domain specifics for your use case.
 
@@ -2910,7 +2912,7 @@ You are a quality critic. Evaluate the given content and output: SCORE: <1-10>/1
 
 You are a plan repair engine. Given a failed step and error, generate 1-3 replacement steps. Output ONLY JSON: {"failed\_step\_id": "...", "replacement\_steps": [{"id": "...", "description": "...", "tool": "...", "dependencies": []}], "reasoning": "why this will succeed where the original failed"} Replacement steps must achieve the same subgoal through a different approach.
 
-## Appendix B: Troubleshooting Reasoning Failures
+### Appendix B: Troubleshooting Reasoning Failures
 
 The most common failure patterns in planning and reasoning agents, with specific diagnostic steps.
 
@@ -3000,7 +3002,7 @@ nodes for the same entity with different spellings.'
 | indefinitely | no timeout | and ensure the |
 | on one task |  | underlying tool implementation also has an httpx/requests timeout set. |
 
-## Appendix C: Quick Reference — Patterns and Anti-Patterns
+### Appendix C: Quick Reference — Patterns and Anti-Patterns
 
 | PLANNING P | ATTERNS - WHEN TO USE EACH |
 | --- | --- |
@@ -3083,67 +3085,67 @@ Critic-
 | Persona | Diverse | Classification | Single-domain |
 | routing | request types at scale | step | agents |
 
-# Appendix D: Glossary of Planning and
+## Appendix D: Glossary of Planning and
 
-## Reasoning Terms
+### Reasoning Terms
 
-## Adaptive Tool Selection
+### Adaptive Tool Selection
 
 Dynamically routing tasks to the tool with the best observed historical performance for that task type, rather than using a statically configured tool.
 
-## Chain-of-Thought (CoT)
+### Chain-of-Thought (CoT)
 
 A prompting technique that instructs a model to produce explicit intermediate reasoning steps before a final answer, making the reasoning process observable and auditable.
 
-## Critic Agent
+### Critic Agent
 
 A dedicated model pass that evaluates the output of another agent or pass against a quality rubric, identifying specific improvements rather than providing general feedback.
 
-## Decomposition
+### Decomposition
 
 The act of breaking a complex question or goal into simpler sub-questions or sub-goals that are collectively exhaustive (together they address the whole) and mutually exclusive (no overlap).
 
-## Devil's Advocate Agent
+### Devil's Advocate Agent
 
 An agent configured to generate the strongest possible objections to a plan or proposal, rated by severity, before the plan is executed.
 
-## Extended Thinking
+### Extended Thinking
 
 A model capability that allocates a larger reasoning budget before producing a response, significantly improving quality for high-complexity tasks at the cost of latency.
 
-## Feasibility Analysis
+### Feasibility Analysis
 
 Pre-execution estimation of the time and cost a plan will consume, verified against defined limits before any tool is called.
 
-## Knowledge Graph
+### Knowledge Graph
 
 A network of entities connected by named relationships, used to represent structured information that can be queried by path traversal rather than text search.
 
-## Persona Routing
+### Persona Routing
 
 Directing incoming requests to specialist agents based on semantic similarity between the request and each agent's defined expertise area.
 
-## Plan Failure
+### Plan Failure
 
 A condition where the pattern of step results makes the root goal unachievable with the current plan, distinct from individual step failures which may be recoverable.
 
-## Planner-Executor-Critic Triad
+### Planner-Executor-Critic Triad
 
 A three-role architecture where the Planner decomposes the goal, the Executor runs each step, and the Critic validates each result before the next step proceeds.
 
-## Re-Planner
+### Re-Planner
 
 A component that generates replacement steps for a blocked or failed step, using the failure context to find an alternative route to the same sub-goal.
 
-## Reflexion
+### Reflexion
 
 A pattern where an agent diagnoses what went wrong after a failure and commits to a specific alternative strategy before retrying, rather than simply retrying without changes.
 
-## Sandboxing
+### Sandboxing
 
 Running agent-generated code in a restricted subprocess environment with a timeout, minimal environment variables, and an isolated working directory to prevent unintended side effects.
 
-## Socratic Prompting
+### Socratic Prompting
 
 Generating targeted clarifying questions that reveal hidden assumptions and missing information before attempting to answer a request or execute a plan.
 
@@ -3151,14 +3153,14 @@ Generating targeted clarifying questions that reveal hidden assumptions and miss
 
 Checking a plan for structural errors (unknown tools, missing dependencies, circular references) before any execution begins.
 
-## Task Tree
+### Task Tree
 
 A hierarchical decomposition of a goal where internal nodes are sub-goals and leaf nodes are atomic executable tasks; enables wave-based parallel execution and sub-goal-level re-planning.
 
-## Topological Sort
+### Topological Sort
 
 An ordering of tasks such that each task appears after all tasks it depends on; produces correct sequential or wave-based execution order from a dependency graph.
 
-## Wave Execution
+### Wave Execution
 
 Grouping tasks into waves where all tasks within a wave are independent and can run in parallel, and the next wave begins only after all tasks in the current wave complete.

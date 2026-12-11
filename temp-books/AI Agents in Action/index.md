@@ -1,3 +1,5 @@
+# AI Agents in Action
+
 ![](images/page_0_image_0.jpg)
 
 <details>
@@ -139,7 +141,7 @@ AI Agents in Action
 
 MICHEAL LANHAM
 
-## MANNING
+### MANNING
 
 SHELTER ISLAND
 
@@ -167,155 +169,155 @@ Development editor: Becky Whitney Technical editor: Ross Turner Review editor: K
 
 I dedicate this book to all the readers who embark on this journey with me. Books are a powerful way for an author to connect with readers on a deeply personal level, chapter by chapter, page by page. In that shared experience of learning, exploring, and growing together, I find true meaning. May this book inspire you and challenge you, and help you see the incredible potential that AI agents hold— not just for the future but also for today.
 
-## brief contents
+### brief contents
 
 1 ■ Introduction to agents and their world 1 2 ■ Harnessing the power of large language models 14 3 ■ Engaging GPT assistants 39 4 ■ Exploring multi-agent systems 68 5 ■ Empowering agents with actions 98 6 ■ Building autonomous assistants 129 7 ■ Assembling and using an agent platform 160 8 ■ Understanding agent memory and knowledge 180 9 ■ Mastering agent prompts with prompt flow 212 10 ■ Agent reasoning and evaluation 244 11 ■ Agent planning and feedback 272
 
-## preface xiii acknowledgments xv about this book xvii about the author xxi about the cover illustration xxii
+### preface xiii acknowledgments xv about this book xvii about the author xxi about the cover illustration xxii
 
-## 1 Introduction to agents and their world 1
+### 1 Introduction to agents and their world 1
 
-## 1.1 Defining agents 1
+### 1.1 Defining agents 1
 
-## contents
+### contents
 
-## 1.2 Understanding the component systems of an agent 4
+### 1.2 Understanding the component systems of an agent 4
 
 1.3 Examining the rise of the agent era: Why agents? 9
 
-## 1.4 Peeling back the AI interface 11
+### 1.4 Peeling back the AI interface 11
 
-## 1.5 Navigating the agent landscape 12
+### 1.5 Navigating the agent landscape 12
 
-# 2 Harnessing the power of large language models 14
+## 2 Harnessing the power of large language models 14
 
-## 2.1 Mastering the OpenAI API 16
+### 2.1 Mastering the OpenAI API 16
 
 Connecting to the chat completions model 16 ■ Understanding the request and response 18
 
-## 2.2 Exploring open source LLMs with LM Studio 20
+### 2.2 Exploring open source LLMs with LM Studio 20
 
 Installing and running LM Studio 20 ■ Serving an LLM locally with LM Studio 23
 
 2.3 Prompting LLMs with prompt engineering 25 Creating detailed queries 28 ■ Adopting personas 29 Using delimiters 30 ■ Specifying steps 31 ■ Providing examples 32 ■ Specifying output length 33
 
-## 2.4 Choosing the optimal LLM for your specific needs 34
+### 2.4 Choosing the optimal LLM for your specific needs 34
 
-## 2.5 Exercises 36
+### 2.5 Exercises 36
 
-## 3 Engaging GPT assistants 39
+### 3 Engaging GPT assistants 39
 
-## 3.1 Exploring GPT assistants through ChatGPT 40
+### 3.1 Exploring GPT assistants through ChatGPT 40
 
-## 3.2 Building a GPT that can do data science 44
+### 3.2 Building a GPT that can do data science 44
 
-## 3.3 Customizing a GPT and adding custom actions 49
+### 3.3 Customizing a GPT and adding custom actions 49
 
 Creating an assistant to build an assistant 49 ■ Connecting the custom action to an assistant 53
 
-## 3.4 Extending an assistant’s knowledge using file uploads 56
+### 3.4 Extending an assistant’s knowledge using file uploads 56
 
 Building the Calculus Made Easy GPT 56 ■ Knowledge search and more with file uploads 58
 
-## 3.5 Publishing your GPT 61
+### 3.5 Publishing your GPT 61
 
 Expensive GPT assistants 62 ■ Understanding the economics of GPTs 63 ■ Releasing the GPT 63
 
-## 3.6 Exercises 65
+### 3.6 Exercises 65
 
-## 4 Exploring multi-agent systems 68
+### 4 Exploring multi-agent systems 68
 
-## 4.1 Introducing multi-agent systems with AutoGen Studio 69
+### 4.1 Introducing multi-agent systems with AutoGen Studio 69
 
 Installing and using AutoGen Studio 70 ■ Adding skills in AutoGen Studio 72
 
-## 4.2 Exploring AutoGen 77
+### 4.2 Exploring AutoGen 77
 
 Installing and consuming AutoGen 77 ■ Enhancing code output with agent critics 79 ■ Understanding the AutoGen cache 81
 
-## 4.3 Group chat with agents and AutoGen 82
+### 4.3 Group chat with agents and AutoGen 82
 
-## 4.4 Building an agent crew with CrewAI 84
+### 4.4 Building an agent crew with CrewAI 84
 
 Creating a jokester crew of CrewAI agents 84 ■ Observing agents working with AgentOps 87
 
 4.5 Revisiting coding agents with CrewAI 90 4.6 Exercises 95
 
-## 5 Empowering agents with actions 98
+### 5 Empowering agents with actions 98
 
-## 5.1 Defining agent actions 99
+### 5.1 Defining agent actions 99
 
-## 5.2 Executing OpenAI functions 101
+### 5.2 Executing OpenAI functions 101
 
 Adding functions to LLM API calls 101 ■ Actioning function calls 103
 
-## 5.3 Introducing Semantic Kernel 107
+### 5.3 Introducing Semantic Kernel 107
 
 Getting started with SK semantic functions 108 ■ Semantic functions and context variables 109
 
-## 5.4 Synergizing semantic and native functions 111
+### 5.4 Synergizing semantic and native functions 111
 
 Creating and registering a semantic skill/plugin 111 ■ Applying native functions 115 ■ Embedding native functions within semantic functions 117
 
-## 5.5 Semantic Kernel as an interactive service agent 118
+### 5.5 Semantic Kernel as an interactive service agent 118
 
 Building a semantic GPT interface 119 ■ Testing semantic services 121 ■ Interactive chat with the semantic service layer 122
 
-## 5.6 Thinking semantically when writing semantic services 125 5.7 Exercises 127
+### 5.6 Thinking semantically when writing semantic services 125 5.7 Exercises 127
 
-## 6 Building autonomous assistants 129
+### 6 Building autonomous assistants 129
 
-## 6.1 Introducing behavior trees 130
+### 6.1 Introducing behavior trees 130
 
 Understanding behavior tree execution 131 ■ Deciding on behavior trees 132 ■ Running behavior trees with Python and py\_trees 134
 
-## 6.2 Exploring the GPT Assistants Playground 136
+### 6.2 Exploring the GPT Assistants Playground 136
 
 Installing and running the Playground 136 ■ Using and building custom actions 138 ■ Installing the assistants database 140 ■ Getting an assistant to run code locally 140 Investigating the assistant process through logs 142
 
-## 6.3 Introducing agentic behavior trees 143
+### 6.3 Introducing agentic behavior trees 143
 
 Managing assistants with assistants 143 ■ Building a coding challenge ABT 145 ■ Conversational AI systems vs. other methods 149 ■ Posting YouTube videos to X 150 Required X setup 151
 
 6.4 Building conversational autonomous multi-agents 153
 
-## 6.5 Building ABTs with back chaining 155
+### 6.5 Building ABTs with back chaining 155
 
-## 6.6 Exercises 156
+### 6.6 Exercises 156
 
-## 7 Assembling and using an agent platform 160
+### 7 Assembling and using an agent platform 160
 
 7.1 Introducing Nexus, not just another agent platform 161
 
 Running Nexus 162 ■ Developing Nexus 163
 
-## 7.2 Introducing Streamlit for chat application development 165
+### 7.2 Introducing Streamlit for chat application development 165
 
 Building a Streamlit chat application 165 ■ Creating a streaming chat application 168
 
-## 7.3 Developing profiles and personas for agents 170
+### 7.3 Developing profiles and personas for agents 170
 
-## 7.4 Powering the agent and understanding the agent engine 172 7.5 Giving an agent actions and tools 174
+### 7.4 Powering the agent and understanding the agent engine 172 7.5 Giving an agent actions and tools 174
 
-## 7.6 Exercises 178
+### 7.6 Exercises 178
 
-# 8 Understanding agent memory and knowledge 180
+## 8 Understanding agent memory and knowledge 180
 
-## 8.1 Understanding retrieval in AI applications 181
+### 8.1 Understanding retrieval in AI applications 181
 
-## 8.2 The basics of retrieval augmented generation (RAG) 182
+### 8.2 The basics of retrieval augmented generation (RAG) 182
 
-## 8.3 Delving into semantic search and document indexing 184
+### 8.3 Delving into semantic search and document indexing 184
 
 Applying vector similarity search 184 ■ Vector databases and similarity search 188 ■ Demystifying document embeddings 189 Querying document embeddings from Chroma 190
 
-## 8.4 Constructing RAG with LangChain 192
+### 8.4 Constructing RAG with LangChain 192
 
 Splitting and loading documents with LangChain 192 ■ Splitting documents by token with LangChain 195
 
-## 8.5 Applying RAG to building agent knowledge 196
+### 8.5 Applying RAG to building agent knowledge 196
 
-## 8.6 Implementing memory in agentic systems 200
+### 8.6 Implementing memory in agentic systems 200
 
 Consuming memory stores in Nexus 202 ■ Semantic memory and applications to semantic, episodic, and procedural memory 204
 
@@ -323,47 +325,47 @@ Consuming memory stores in Nexus 202 ■ Semantic memory and applications to sem
 
 compression 207 8.8 Exercises 209
 
-## 9 Mastering agent prompts with prompt flow 212
+### 9 Mastering agent prompts with prompt flow 212
 
-## 9.1 Why we need systematic prompt engineering 213
+### 9.1 Why we need systematic prompt engineering 213
 
-## 9.2 Understanding agent profiles and personas 216 9.3 Setting up your first prompt flow 217
+### 9.2 Understanding agent profiles and personas 216 9.3 Setting up your first prompt flow 217
 
 Getting started 218 ■ Creating profiles with Jinja2 templates 222 ■ Deploying a prompt flow API 223
 
 9.4 Evaluating profiles: Rubrics and grounding 224
 
-## 9.5 Understanding rubrics and grounding 228
+### 9.5 Understanding rubrics and grounding 228
 
-## 9.6 Grounding evaluation with an LLM profile 230 9.7 Comparing profiles: Getting the perfect
+### 9.6 Grounding evaluation with an LLM profile 230 9.7 Comparing profiles: Getting the perfect
 
-## profile 232
+### profile 232
 
 Parsing the LLM evaluation output 232 ■ Running batch processing in prompt flow 235 ■ Creating an evaluation flow for grounding 238 ■ Exercises 242
 
-## 10 Agent reasoning and evaluation 244
+### 10 Agent reasoning and evaluation 244
 
-## 10.1 Understanding direct solution prompting 245
+### 10.1 Understanding direct solution prompting 245
 
 Question-and-answer prompting 246 ■ Implementing few-shot prompting 248 ■ Extracting generalities with zero-shot prompting 250
 
-## 10.2 Reasoning in prompt engineering 252
+### 10.2 Reasoning in prompt engineering 252
 
 Chain of thought prompting 253 ■ Zero-shot CoT prompting 257 ■ Step by step with prompt chaining 258
 
-## 10.3 Employing evaluation for consistent solutions 261
+### 10.3 Employing evaluation for consistent solutions 261
 
 Evaluating self-consistency prompting 262 ■ Evaluating tree of thought prompting 266
 
-## 10.4 Exercises 270
+### 10.4 Exercises 270
 
-## 11 Agent planning and feedback 272
+### 11 Agent planning and feedback 272
 
 11.1 Planning: The essential tool for all agents/assistants 273
 
-## 11.2 Understanding the sequential planning process 277
+### 11.2 Understanding the sequential planning process 277
 
-## 11.3 Building a sequential planner 278
+### 11.3 Building a sequential planner 278
 
 11.4 Reviewing a stepwise planner: OpenAI Strawberry 285
 
@@ -371,13 +373,13 @@ Evaluating self-consistency prompting 262 ■ Evaluating tree of thought prompti
 
 Application of assistant/agentic planning 288 ■ Application of assistant/agentic reasoning 290 ■ Application of evaluation to agentic systems 291 ■ Application of feedback to agentic/assistant applications 293
 
-## 11.6 Exercises 296
+### 11.6 Exercises 296
 
 appendix A Accessing OpenAI large language models 299 appendix B Python development environment 305
 
 index 311
 
-## preface
+### preface
 
 My journey into the world of intelligent systems began back in the early 1980s. Like many people then, I believed artificial intelligence (AI) was just around the corner. It always seemed like one more innovation and technological leap would lead us to the intelligence we imagined. But that leap never came.
 
@@ -395,7 +397,7 @@ This book is the culmination of my decades of experience in building intelligent
 
 Yet, even now, I see hesitation from organizations when it comes to adopting agentic systems. I believe this hesitation stems not from fear of AI but rather from a lack of understanding and expertise in building these systems. I hope that this book helps to bridge that gap. I want to introduce AI agents as tools that can be accessible to everyone—tools we shouldn’t fear but instead respect, manage responsibly, and learn to work with in harmony.
 
-## acknowledgments
+### acknowledgments
 
 I want to extend my deepest gratitude to the machine learning and deep learning communities for their tireless dedication and incredible work. Just a few short years ago, many questioned whether the field was headed for another AI winter—a period of stagnation and doubt. But thanks to the persistence, brilliance, and passion of countless individuals, the field not only persevered but also flourished. We’re standing on the threshold of an AI-driven future, and I am endlessly grateful for the contributions of this talented community.
 
@@ -407,19 +409,19 @@ Many of the early ideas for this book grew out of my work at Symend. It was duri
 
 Finally, I would like to thank all the reviewers: Anandaganesh Balakrishnan, Aryan Jadon, Chau Giang, Dan Sheikh, David Curran, Dibyendu Roy Chowdhury, Divya Bhargavi, Felipe Provezano Coutinho, Gary Pass, John Williams, Jose San Leandro, Laurence Giglio, Manish Jain, Maxim Volgin, Michael Wang, Mike Metzger, Piti Champeethong, Prashant Dwivedi, Radhika Kanubaddhi, Rajat Kant Goel, Ramaa Vissa, Richard Vaughan, Satej Kumar Sahu, Sergio Gtz, Siva Dhandapani, Annamaneni Sriharsha, Sri Ram Macharla, Sumit Bhattacharyya, Tony Holdroyd, Vidal Graupera, Vidhya Vinay, and Vinoth Nageshwaran. Your suggestions helped make this a better book.
 
-## about this book
+### about this book
 
 AI Agents in Action is about building and working with intelligent agent systems—not just creating autonomous entities but also developing agents that can effectively tackle and solve real-world problems. The book starts with the basics of working with large language models (LLMs) to build assistants, multi-agent systems, and agentic behavioral agents. From there, it explores the key components of agentic systems: retrieval systems for knowledge and memory augmentation, action and tool usage, reasoning, planning, evaluation, and feedback. The book demonstrates how these components empower agents to perform a wide range of complex tasks through practical examples.
 
 This journey isn’t just about technology; it’s about reimagining how we approach problem solving. I hope this book inspires you to see intelligent agents as partners in innovation, capable of transforming ideas into actions in ways that were once thought impossible. Together, we’ll explore how AI can augment human potential, enabling us to achieve far more than we could alone.
 
-## Who should read this book
+### Who should read this book
 
 This book is for anyone curious about intelligent agents and how to develop agentic systems—whether you’re building your first helpful assistant or diving deeper into complex multi-agent systems. No prior experience with agents, agentic systems, prompt engineering, or working with LLMs is required. All you need is a basic understanding of Python and familiarity with GitHub repositories. My goal is to make these concepts accessible and engaging, empowering anyone who wants to explore the world of AI agents to do so with confidence.
 
 Whether you’re a developer, researcher, or hobbyist or are simply intrigued by the possibilities of AI, this book is for you. I hope that in these pages you’ll find inspiration, practical guidance, and a new appreciation for the remarkable potential of intelligent agents. Let this book guide understanding, creating, and unleashing the power of AI agents in action.
 
-## How this book is organized: A road map
+### How this book is organized: A road map
 
 This book has 11 chapters. Chapter 1, “Introduction to agents and their world,” begins by laying a foundation with fundamental definitions of large language models, chat systems, assistants, and autonomous agents. As the book progresses, the discussion shifts to the key components that make up an agent and how these components work together to create truly effective systems. Here is a quick summary of chapters 2 through 11:
 
@@ -427,7 +429,7 @@ This book has 11 chapters. Chapter 1, “Introduction to agents and their world,
 
 The chapter concludes by integrating all the key components—actions, memory and knowledge, reasoning, evaluation, planning, and feedback—into practical examples of agentic systems that solve real-world problems.
 
-## About the code
+### About the code
 
 The code for this book is spread across several open source projects, many of which are hosted by me or by other organizations in GitHub repositories. Throughout this book, I strive to make the content as accessible as possible, taking a low-code approach to help you focus on core concepts. Many chapters demonstrate how simple prompts can generate meaningful code, showcasing the power of AI-assisted development.
 
@@ -439,27 +441,27 @@ You can get executable snippets of code from the liveBook (online) version of th
 
  GPT-Agents (the original book title), at [https://github.com/cxbxmxcx/GPT-Agents](https://github.com/cxbxmxcx/GPT-Agents), holds the code for several examples demonstrated in the chapters.  GPT Assistants Playground, at [https://github.com/cxbxmxcx/GPTAssistantsPlayground](https://github.com/cxbxmxcx/GPTAssistantsPlayground), is an entire platform and tool dedicated to building OpenAI GPT assistants with a helpful web user interface and plenty of tools to develop autonomous agent systems.  Nexus, at [https://github.com/cxbxmxcx/Nexus](https://github.com/cxbxmxcx/Nexus), is an example of a web-based agentic tool that can help you create agentic systems and demonstrate various code challenges.
 
-## liveBook discussion forum
+### liveBook discussion forum
 
 Purchase of AI Agents in Action includes free access to liveBook, Manning’s online reading platform. Using liveBook’s exclusive discussion features, you can attach comments to the book globally or to specific sections or paragraphs. It’s a snap to make notes for yourself, ask and answer technical questions, and receive help from the author and other users. To access the forum, go to [https://livebook.manning.com/book/ai-agents-in-action/discussion](https://livebook.manning.com/book/ai-agents-in-action/discussion). You can also learn more about Manning’s forums and the rules of conduct at [https://livebook.manning.com/discussion](https://livebook.manning.com/discussion).
 
 Manning’s commitment to our readers is to provide a venue where a meaningful dialogue between individual readers and between readers and the author can take place. It isn’t a commitment to any specific amount of participation on the part of the author, whose contribution to the forum remains voluntary (and unpaid). We suggest you try asking the him challenging questions lest his interest stray! The forum and the archives of previous discussions will be accessible from the publisher’s website as long as the book is in print.
 
-## about the author
+### about the author
 
 **MICHEAL LANHAM** is a distinguished software and technology innovator with more than two decades of experience in the industry. He has an extensive background in developing various software applications across several domains, such as gaming, graphics, web development, desktop engineering, AI, GIS, oil and gas geoscience/geomechanics, and machine learning. Micheal began by pioneering work in integrating neural networks and evolutionary algorithms into game development, which began around the turn of the millennium. He has authored multiple influential books exploring deep learning, game development, and augmented reality, including Evolutionary Deep Learning (Manning, 2023) and Augmented Reality Game Development (Packt Publishing, 2017). He has contributed to the tech community via publications with many significant tech publishers, including Manning. Micheal resides in Calgary, Alberta, Canada, with his large family, whom he enjoys cooking for.
 
 ![](images/page_22_image_2.jpg)
 
-## about the cover illustration
+### about the cover illustration
 
 The figure on the cover of AI Agents in Action is “Clémentinien,” taken from Balthasar Hacquet’s Illustrations de L’Illyrie et la Dalmatie, published in 1815.
 
 In those days, it was easy to identify where people lived and what their trade or station in life was just by their dress. Manning celebrates the inventiveness and initiative of the computer business with book covers based on the rich diversity of regional culture centuries ago, brought back to life by pictures from collections such as this one.
 
-## Introduction to agents and their world
+### Introduction to agents and their world
 
-## This chapter covers
+### This chapter covers
 
  Defining the concept of agents
 
@@ -473,7 +475,7 @@ In those days, it was easy to identify where people lived and what their trade o
 
 The agent isn’t a new concept in machine learning and artificial intelligence (AI). In reinforcement learning, for instance, the word agent denotes an active decisionmaking and learning intelligence. In other areas, the word agent aligns more with an automated application or software that does something on your behalf.
 
-## 1.1 Defining agents
+### 1.1 Defining agents
 
 You can consult any online dictionary to find the definition of an agent. The Merriam-Webster Dictionary defines it this way ([www.merriam-webster.com/dictionary/agent](https://www.merriam-webster.com/dictionary/agent)):
 
@@ -593,7 +595,7 @@ Figure 1.2 In this example of a multi-agent system, the controller or agent prox
 
 As we can see, an AI agent or agent system can be assembled in multiple ways. However, an agent itself can also be assembled using multiple components. In the next section, we’ll cover topics ranging from an agent’s profile to the actions it may perform, as well as memory and planning.
 
-## 1.2 Understanding the component systems of an agent
+### 1.2 Understanding the component systems of an agent
 
 Agents can be complex units composed of multiple component systems. These components are the tools the agent employs to help it complete its goal or assigned tasks and even create new ones. Components may be simple or complex systems, typically split into five categories.
 
@@ -667,7 +669,7 @@ Manual, memory recollection, plan
 following
 </details>
 
-## Figure 1.5 The aspects of agent actions we’ll explore in this book
+### Figure 1.5 The aspects of agent actions we’ll explore in this book
 
 language (e.g., PDF documents) to databases (relational, object, or document) and embeddings, simplifying semantic similarity search through vector representations or even simple lists serving as agent memories.
 
@@ -719,7 +721,7 @@ Within planning, agents may employ single-path reasoning, sequential reasoning t
 
 Any of our previous agent types—the proxy agent/assistant, agent/assistant, or autonomous agent—may use some or all of these components. Even the planning component has a role outside of the autonomous agent and can effectively empower even the regular agent.
 
-## 1.3 Examining the rise of the agent era: Why agents?
+### 1.3 Examining the rise of the agent era: Why agents?
 
 AI agents and assistants have quickly moved from the main commodity in AI research to mainstream software development. An ever-growing list of tools and platforms assist in the construction and empowerment of agents. To an outsider, it may all seem like hype intended to inflate the value of some cool but overrated technology.
 
@@ -778,7 +780,7 @@ Figure 1.9 The original design of the AutoGPT agent system
 
 Agents and agent tools are only the top layer of a new software application development paradigm. We’ll look at this new paradigm in the next section.
 
-## 1.4 Peeling back the AI interface
+### 1.4 Peeling back the AI interface
 
 The AI agent paradigm is not only a shift in how we work with LLMs but is also perceived as a shift in how we develop software and handle data. Software and data will no longer be interfaced using user interfaces (UIs), application programming interfaces (APIs), and specialized query languages such as SQL. Instead, they will be designed to be interfaced using natural language.
 
@@ -827,19 +829,19 @@ An AI interface is a collection of functions, tools, and data layers that expose
 
 The construction of AI interfaces will empower agents that need to consume the services, tools, and data. With this empowerment will come increased accuracy in completing tasks and more trustworthy and autonomous applications. While an AI interface may not be appropriate for all software and data, it will dominate many use cases.
 
-## 1.5 Navigating the agent landscape
+### 1.5 Navigating the agent landscape
 
 GPT agents represent an entire shift in how consumers and developers approach everything, from finding information to building software and accessing data. Almost daily, a new agent framework, component, or interface pops up on GitHub or in a research paper. This can be overwhelming and intimidating to the new user trying to grasp what agent systems are and how to use them.
 
-## Summary
+### Summary
 
  An agent is an entity that acts or exerts power, produces an effect, or serves as a means for achieving a result. An agent automates interaction with a large language model (LLM) in AI.  An assistant is synonymous with an agent. Both terms encompass tools such as OpenAI’s GPT Assistants.  Autonomous agents can make independent decisions, and their distinction from non-autonomous agents is crucial.  The four main types of LLM interactions include direct user interaction, agent/ assistant proxy, agent/assistant, and autonomous agent.  Multi-agent systems involve agent profiles working together, often controlled by a proxy, to accomplish complex tasks.  The main components of an agent include the profile/persona, actions, knowledge/memory, reasoning/evaluation, and planning/feedback.  Agent profiles and personas guide an agent’s tasks, responses, and other nuances, often including background and demographics.  Actions and tools for agents can be manually generated, recalled from memory, or follow predefined plans.  Agents use knowledge and memory structures to optimize context and minimize token usage via various formats, from documents to embeddings.  Reasoning and evaluation systems enable agents to think through problems and assess solutions using prompting patterns such as zero-shot, one-shot, and few-shot.  Planning/feedback components organize tasks to achieve goals using single-path or multipath reasoning and integrating environmental and human feedback.
 
  The rise of AI agents has introduced a new software development paradigm, shifting from traditional to natural language–based AI interfaces.  Understanding the progression and interaction of these tools helps develop agent systems, whether single, multiple, or autonomous.
 
-## Harnessing the power of large language models
+### Harnessing the power of large language models
 
-## This chapter covers
+### This chapter covers
 
  Understanding the basics of LLMs
 
@@ -907,7 +909,7 @@ Fine-tuning
 
 **instruct, or question/answer.**
 
-## Figure 2.2 The main elements that describe an LLM
+### Figure 2.2 The main elements that describe an LLM
 
 The transformer architecture of GPTs, which is a specific architecture of LLMs, allows the models to be scaled to billions of parameters in size. This requires these large models to be trained on terabytes of documents to build a foundation. From there, these models will be successively trained using various methods for the desired use case of the model.
 
@@ -919,13 +921,13 @@ For our journey to build powerful agents in this book, we focus on the class of 
 
 We’ll uncover more details about LLMs and GPTs later in this chapter when we look at running an open source LLM locally. In the next section, we look at how to connect to an LLM using a growing standard from OpenAI.
 
-## 2.1 Mastering the OpenAI API
+### 2.1 Mastering the OpenAI API
 
 Numerous AI agents and assistant projects use the OpenAI API SDK to connect to an LLM. While not standard, the basic concepts describing a connection now follow the OpenAI pattern. Therefore, we must understand the core concepts of an LLM connection using the OpenAI SDK.
 
 This chapter will look at connecting to an LLM model using the OpenAI Python SDK/package. We’ll discuss connecting to a GPT-4 model, the model response, counting tokens, and how to define consistent messages. Starting in the following subsection, we’ll examine how to use OpenAI.
 
-## 2.1.1 Connecting to the chat completions model
+### 2.1.1 Connecting to the chat completions model
 
 To complete the exercises in this section and subsequent ones, you must set up a Python developer environment and get access to an LLM. Appendix A walks you through setting up an OpenAI account and accessing GPT-4 or other models. Appendix B demonstrates setting up a Python development environment with Visual Studio Code (VS Code), including installing needed extensions. Review these sections if you want to follow along with the scenarios.
 
@@ -933,9 +935,9 @@ Start by opening the source code chapter\_2 folder in VS Code and creating a new
 
 Then, install the OpenAI and Python dot environment packages using the command in the following listing. This will install the required packages into the virtual environment.
 
-## Listing 2.1 pip installs
+### Listing 2.1 pip installs
 
-## pip install openai python-dotenv
+### pip install openai python-dotenv
 
 Next, open the connecting.py file in VS Code, and inspect the code shown in listing 2.2. Be sure to set the model’s name to an appropriate name—for example, gpt-4. At the time of writing, the gpt-4-1106-preview was used to represent GPT-4 Turbo.
 
@@ -943,13 +945,13 @@ Next, open the connecting.py file in VS Code, and inspect the code shown in list
 Listing 2.2 connecting.py
 ```
 
-## import os
+### import os
 
-## from openai import OpenAI
+### from openai import OpenAI
 
-## from dotenv import load\_dotenv
+### from dotenv import load\_dotenv
 
-## load\_dotenv()
+### load\_dotenv()
 
 api\_key = os.getenv('OPENAI\_API\_KEY') if not api\_key:
 
@@ -963,7 +965,7 @@ raise ValueError("No API key found. Please check your .env file.")
 
 client = OpenAI(api\_key=api\_key)
 
-## def ask\_chatgpt(user\_message):
+### def ask\_chatgpt(user\_message):
 
 **Creates a client with the key**
 
@@ -989,7 +991,7 @@ You must set your OpenAI API key in the .env file, as shown in the next listing.
 
 **Listing 2.3 .env**
 
-## OPENAI\_API\_KEY='your-openai-api-key'
+### OPENAI\_API\_KEY='your-openai-api-key'
 
 After setting the key, you can debug the file by pressing the F5 key or selecting Run > Start Debugging from the VS Code menu. This will run the code, and you should see something like “The capital of France is Paris.”
 
@@ -997,13 +999,13 @@ Remember that the response from a generative model depends on the probability. T
 
 You can play with these probabilities by adjusting the temperature of the request. If you want a model to be more consistent, turn the temperature down to 0, but if you want the model to produce more variation, turn the temperature up. We’ll explore setting the temperature further in the next section.
 
-## 2.1.2 Understanding the request and response
+### 2.1.2 Understanding the request and response
 
 Digging into the chat completions request and response features can be helpful. We’ll focus on the request first, as shown next. The request encapsulates the intended model, the messages, and the temperature.
 
 **Listing 2.4 The chat completions request**
 
-## response = client.chat.completions.create(
+### response = client.chat.completions.create(
 
 model="gpt-4-1106-preview",
 
@@ -1071,17 +1073,17 @@ Setting a request’s temperature will often depend on your particular use case.
 
 Next, we also want to know what information is being returned for each request. The next listing shows the output format for the response. You can see this output by running the message\_history.py file in VS Code.
 
-## Listing 2.6 Chat completions response
+### Listing 2.6 Chat completions response
 
 {
 
 "id": "chatcmpl-8WWL23up3IRfK1nrDFQ3EHQfhx0U6",
 
-## "choices": [
+### "choices": [
 
-## {
+### {
 
-## A model may
+### A model may
 
 "finish\_reason": "stop",
 
@@ -1095,9 +1097,9 @@ Next, we also want to know what information is being returned for each request. 
 
 "function\_call": null, **returned in the** "tool\_calls": null **assistant role**
 
-## },
+### },
 
-## "logprobs": null}],
+### "logprobs": null}],
 
 "created": 1702761496,
 
@@ -1105,13 +1107,13 @@ Next, we also want to know what information is being returned for each request. 
 
 }
 
-## Indicates the model used
+### Indicates the model used
 
 **Counts the number of**
 
 "completion\_tokens": 78,
 
-## input (prompt) and output (completion) tokens used
+### input (prompt) and output (completion) tokens used
 
 "prompt\_tokens": 48,
 
@@ -1123,13 +1125,13 @@ It can be helpful to track the number of input tokens (those used in prompts) an
 
 That covers the basics of connecting to an LLM and returning responses. Throughout this book, we’ll review and expand on how to interact with LLMs. Until then, we’ll explore in the next section how to load and use open source LLMs.
 
-## 2.2 Exploring open source LLMs with LM Studio
+### 2.2 Exploring open source LLMs with LM Studio
 
 Commercial LLMs, such as GPT-4 from OpenAI, are an excellent place to start to learn how to use modern AI and build agents. However, commercial agents are an external resource that comes at a cost, reduces data privacy and security, and introduces dependencies. Other external influences can further complicate these factors.
 
 It’s unsurprising that the race to build comparable open source LLMs is growing more competitive every day. As a result, there are now open source LLMs that may be adequate for numerous tasks and agent systems. There have even been so many advances in tooling in just a year that hosting LLMs locally is now very easy, as we’ll see in the next section.
 
-## 2.2.1 Installing and running LM Studio
+### 2.2.1 Installing and running LM Studio
 
 LM Studio is a free download that supports downloading and hosting LLMs and other models locally for Windows, Mac, and Linux. The software is easy to use and offers several helpful features to get you started quickly. Here is a quick summary of steps to download and set up LM Studio:
 
@@ -1137,7 +1139,7 @@ LM Studio is a free download that supports downloading and hosting LLMs and othe
 
 2 After downloading, install the software per your operating system. Be aware that some versions of LM Studio may be in beta and require installation of additional tools or libraries.
 
-## 3 Launch the software.
+### 3 Launch the software.
 
 Figure 2.3 shows the LM Studio window running. From there, you can review the current list of hot models, search for others, and even download. The home page content can be handy for understanding the details and specifications of the top models.
 
@@ -1209,7 +1211,7 @@ and usage
 
 Figure 2.5 The LM Studio chat page with a loaded, locally running LLM
 
-## 2.2.2 Serving an LLM locally with LM Studio
+### 2.2.2 Serving an LLM locally with LM Studio
 
 Running an LLM locally as a server is easy with LM Studio. Just open the server page, load a model, and then click the Start Server button, as shown in figure 2.6. From there, you can copy and paste any of the examples to connect with your model.
 
@@ -1239,7 +1241,7 @@ from openai import OpenAI
 
 client = OpenAI(base\_url="http://localhost:1234/v1", api\_key="not-needed")
 
-## completion = client.chat.completions.create(
+### completion = client.chat.completions.create(
 
 model="local-model",
 
@@ -1286,7 +1288,7 @@ When running correctly,
 
 Now, you can use a locally hosted LLM or a commercial model to build, test, and potentially even run your agents. The following section will examine how to build prompts using prompt engineering more effectively.
 
-## 2.3 Prompting LLMs with prompt engineering
+### 2.3 Prompting LLMs with prompt engineering
 
 A prompt defined for LLMs is the message content used in the request for better response output. Prompt engineering is a new and emerging field that attempts to structure a methodology for building prompts. Unfortunately, prompt building isn’t a wellestablished science, and there is a growing and diverse set of methods defined as prompt engineering.
 
@@ -1333,7 +1335,7 @@ This strategy has been broken down into specific tactics you can apply to prompt
 
 Open the prompt\_engineering.py file in VS Code, as shown in listing 2.8. This code starts by loading all the JSON Lines files in the prompts folder. Then, it displays the list of files as choices and allows the user to select a prompt option. After selecting the option, the prompts are submitted to an LLM, and the response is printed.
 
-## Tactics for Strategy: Writing Clear Instructions
+### Tactics for Strategy: Writing Clear Instructions
 
 **Detailed**
 
@@ -1343,13 +1345,13 @@ Open the prompt\_engineering.py file in VS Code, as shown in listing 2.8. This c
 
 **Personas**
 
-## Using
+### Using
 
-## Delimiters
+### Delimiters
 
 **Specifying**
 
-## Steps
+### Steps
 
 **Providing**
 
@@ -1394,15 +1396,15 @@ directory = "prompts"
 
 text\_files = list\_text\_files\_in\_directory(directory)
 
-## Collects all the files for the given folder
+### Collects all the files for the given folder
 
-## if not text\_files:
+### if not text\_files:
 
 print("No text files found in the directory.") return
 
-## def print\_available():
+### def print\_available():
 
-## print("Available prompt tactics:")
+### print("Available prompt tactics:")
 
 for i, filename in enumerate(text\_files, start=1):
 
@@ -1466,7 +1468,7 @@ Figure 2.10 The output of the prompt engineering tactics tester
 
 In the following sections, we’ll explore each prompt tactic in more detail. We’ll also examine the various examples.
 
-## 2.3.1 Creating detailed queries
+### 2.3.1 Creating detailed queries
 
 The basic premise of this tactic is to provide as much detail as possible but also to be careful not to give irrelevant details. The following listing shows the JSON Lines file examples for exploring this tactic.
 
@@ -1505,17 +1507,17 @@ and ask for examples.
 
 This example demonstrates the difference between using detailed queries and not. It also goes a step further by asking for examples. Remember, the more relevance and context you can provide in your prompt, the better the overall response. Asking for examples is another way of enforcing the relationship between the question and the expected output.
 
-## 2.3.2 Adopting personas
+### 2.3.2 Adopting personas
 
 Adopting personas grants the ability to define an overarching context or set of rules to the LLM. The LLM can then use that context and/or rules to frame all later output responses. This is a compelling tactic and one that we’ll make heavy use of throughout this book.
 
 Listing 2.10 shows an example of employing two personas to answer the same question. This can be an enjoyable technique for exploring a wide range of novel applications, from getting demographic feedback to specializing in a specific task or even rubber ducking.
 
-## GPT rubber ducking
+### GPT rubber ducking
 
 Rubber ducking is a problem-solving technique in which a person explains a problem to an inanimate object, like a rubber duck, to understand or find a solution. This method is prevalent in programming and debugging, as articulating the problem aloud often helps clarify the problem and can lead to new insights or solutions.
 
-## (continued)
+### (continued)
 
 GPT rubber ducking uses the same technique, but instead of an inanimate object, we use an LLM. This strategy can be expanded further by giving the LLM a persona specific to the desired solution domain.
 
@@ -1557,7 +1559,7 @@ Listing 2.10 adopting_personas.jsonl
 
 A core element of agent profiles is the persona. We’ll employ various personas to assist agents in completing their tasks. When you run this tactic, pay particular attention to the way the LLM outputs the response.
 
-## 2.3.3 Using delimiters
+### 2.3.3 Using delimiters
 
 Delimiters are a useful way of isolating and getting the LLM to focus on some part of a message. This tactic is often combined with other tactics but can work well independently. The following listing demonstrates two examples, but there are several other ways of describing delimiters, from XML tags to using markdown.
 
@@ -1609,7 +1611,7 @@ and explain why.
 
 When you run this tactic, pay attention to the parts of the text the LLM focuses on when it outputs the response. This tactic can be beneficial for describing information in a hierarchy or other relationship patterns.
 
-## 2.3.4 Specifying steps
+### 2.3.4 Specifying steps
 
 Specifying steps is another powerful tactic that can have many uses, including in agents, as shown in listing 2.12. It’s especially powerful when developing prompts or agent profiles for complex multistep tasks. You can specify steps to break down these complex prompts into a step-by-step process that the LLM can follow. In turn, these steps can guide the LLM through multiple interactions over a more extended conversation and many iterations.
 
@@ -1627,23 +1629,23 @@ Listing 2.12 specifying_steps.jsonl
 
 Use the following step-by-step instructions to respond to user inputs. Step 1 - The user will provide you with text in triple single quotes. Summarize this text in one sentence with a prefix that says 'Summary: '. Step 2 - Translate the summary from Step 1 into Spanish, with a prefix that says 'Translation: '. """
 
-## },
+### },
 
-## Notice the tactic of
+### Notice the tactic of
 
-## {"role": "user", "content": "'''I am hungry and would like to order an appetizer.'''"
+### {"role": "user", "content": "'''I am hungry and would like to order an appetizer.'''"
 
-## }] [{
+### }] [{
 
-## "role": "system",
+### "role": "system",
 
-## using delimiters.
+### using delimiters.
 
 "content": """ Use the following step-by-step instructions to respond to user inputs. Step 1 - The user will provide you with text. Answer any questions in the text in one sentence with a prefix that says 'Answer: '.
 
-## Step 2 - Translate the Answer from Step 1 into a dad joke,
+### Step 2 - Translate the Answer from Step 1 into a dad joke,
 
-## with a prefix that says 'Dad Joke: '."""}, {
+### with a prefix that says 'Dad Joke: '."""}, {
 
 **Steps can be**
 
@@ -1651,13 +1653,13 @@ Use the following step-by-step instructions to respond to user inputs. Step 1 - 
 
 "role": "user", "content": "What is the tallest structure in Paris?"
 
-## }]
+### }]
 
 **different**
 
 **operations.**
 
-## 2.3.5 Providing examples
+### 2.3.5 Providing examples
 
 Providing examples is an excellent way to guide the desired output of an LLM. There are numerous ways to demonstrate examples to an LLM. The system message/prompt can be a helpful way to emphasize general output. In the following listing, the example is added as the last LLM assistant reply, given the prompt “Teach me about Python.”
 
@@ -1665,9 +1667,9 @@ Providing examples is an excellent way to guide the desired output of an LLM. Th
 Listing 2.13 providing_examples.jsonl
 ```
 
-## [{
+### [{
 
-## "role": "system",
+### "role": "system",
 
 "content": """ Answer all replies in a consistent style that follows the format, length and style of your previous responses. Example: user:
 
@@ -1675,7 +1677,7 @@ Listing 2.13 providing_examples.jsonl
 
 **sample output as**
 
-## Teach me about Python.
+### Teach me about Python.
 
 assistant:
 
@@ -1691,13 +1693,13 @@ The response was only a sentence so limit all future replies to a single sentenc
 
 **Adds a limit output tactic to**
 
-## """
+### """
 
 **restrict the size of the output**
 
-## }, {
+### }, {
 
-## "role": "user",
+### "role": "user",
 
 **and match the example**
 
@@ -1709,7 +1711,7 @@ The response was only a sentence so limit all future replies to a single sentenc
 
 Providing examples can also be used to request a particular output format from a complex series of tasks that derive the output. For example, asking an LLM to produce code that matches a sample output is an excellent use of examples. We’ll employ this tactic throughout the book, but other methods exist for guiding output.
 
-## 2.3.6 Specifying output length
+### 2.3.6 Specifying output length
 
 The tactic of specifying output length can be helpful in not just limiting tokens but also in guiding the output to a desired format. Listing 2.14 shows an example of using two different techniques for this tactic. The first limits the output to fewer than 10 words. This can have the added benefit of making the response more concise and directed, which can be desirable for some use cases. The second example demonstrates limiting output to a concise set of bullet points. This method can help narrow down the output and keep answers short. More concise answers generally mean the output is more focused and contains less filler.
 
@@ -1769,13 +1771,13 @@ Keeping answers brief can have additional benefits when developing multi-agent s
 
 Be sure to run through all the examples of the prompt tactics for this strategy. As mentioned, we’ll cover other prompt engineering strategies and tactics in future chapters. We’ll finish this chapter by looking at how to pick the best LLM for your use case.
 
-## 2.4 Choosing the optimal LLM for your specific needs
+### 2.4 Choosing the optimal LLM for your specific needs
 
 While being a successful crafter of AI agents doesn’t require an in-depth understanding of LLMs, it’s helpful to be able to evaluate the specifications. Like a computer user, you don’t need to know how to build a processor to understand the differences in processor models. This analogy holds well for LLMs, and while the criteria may be different, it still depends on some primary considerations.
 
 From our previous discussion and look at LM Studio, we can extract some fundamental criteria that will be important to us when considering LLMs. Figure 2.11
 
-## Use Case (Model Type):
+### Use Case (Model Type):
 
 Determines the type of model and expected use case. This could be chat completions for a model like ChatGPT.
 
@@ -1799,7 +1801,7 @@ Specifics the size of the model in billions of parameters. Larger models typical
 
 **Training Method**: Specifies how the model is trained and/or fine-tuned. Models like ChatGPT are trained using reinforcement learning with human feedback.
 
-## Model Performance:
+### Model Performance:
 
 Determines how well a model may perform on a given benchmark, such as answering SAT
 
@@ -1829,13 +1831,13 @@ LLMs
 
 ![](images/page_57_image_32.jpg)
 
-## Context Token Size:
+### Context Token Size:
 
 Specifies how large the model’s context size is in tokens. Large context is important for verbose agent conversations.
 
 **Model Speed (Model**
 
-## Deployment): Denotes the
+### Deployment): Denotes the
 
 speed of the model. OpenAI models marked Turbo are typically faster. For local LLMs, speed will be determined by the infrastructure.
 
@@ -1849,29 +1851,29 @@ There is a lot to consider when choosing which model you want to build a product
 
 Over time, models will undoubtedly be replaced by better models. So you may need to upgrade or swap out models. To do this, though, you must understand the performance metrics of your LLMs and agents. Fortunately, in chapter 9, we’ll explore evaluating LLMs, prompts, and agent profiles with prompt flow.
 
-## 2.5 Exercises
+### 2.5 Exercises
 
 Use the following exercises to help you engage with the material in this chapter:
 
  Exercise 1—Consuming Different LLMs Objective—Use the connecting.py code example to consume a different LLM from OpenAI or another provider.
 
-## Tasks:
+### Tasks:
 
 – Modify connecting.py to connect to a different LLM. – Choose an LLM from OpenAI or another provider. – Update the API keys and endpoints in the code. – Execute the modified code and validate the response.  Exercise 2—Exploring Prompt Engineering Tactics Objective—Explore various prompt engineering tactics, and create variations for each.
 
-## Tasks:
+### Tasks:
 
 – Review the prompt engineering tactics covered in the chapter. – Write variations for each tactic, experimenting with different phrasing and structures. – Test the variations with an LLM to observe different outcomes. – Document the results, and analyze the effectiveness of each variation.  Exercise 3—Downloading and Running an LLM with LM Studio Objective—Download an LLM using LM Studio, and connect it to prompt engineering tactics.
 
-## Tasks:
+### Tasks:
 
 – Install LM Studio on your machine. – Download an LLM using LM Studio. – Serve the model using LM Studio. – Write Python code to connect to the served model. – Integrate the prompt engineering tactics example with the served model.  Exercise 4—Comparing Commercial and Open source LLMs Objective—Compare the performance of a commercial LLM such as GPT-4 Turbo with an open source model using prompt engineering examples.
 
-## Tasks:
+### Tasks:
 
 – Implement the prompt engineering examples using GPT-4 Turbo. – Repeat the implementation using an open source LLM. – Evaluate the models based on criteria such as response accuracy, coherence, and speed. – Document the evaluation process, and summarize the findings.  Exercise 5—Hosting Alternatives for LLMs Objective—Contrast and compare alternatives for hosting an LLM versus using a commercial model.
 
-## Tasks:
+### Tasks:
 
 – Research different hosting options for LLMs (e.g., local servers, cloud services). – Evaluate the benefits and drawbacks of each hosting option.
 
@@ -1879,15 +1881,15 @@ Use the following exercises to help you engage with the material in this chapter
 
 – Write a report summarizing the comparison and recommending the best approach based on specific use cases.
 
-## Summary
+### Summary
 
  LLMs use a type of architecture called generative pretrained transformers (GPTs).  Generative models (e.g., LLMs and GPTs) differ from predictive/classification models by learning how to represent data and not simply classify it.  LLMs are a collection of data, architecture, and training for specific use cases, called fine-tuning.  The OpenAI API SDK can be used to connect to an LLM from models, such as GPT-4, and also used to consume open source LLMs.  You can quickly set up Python environments and install the necessary packages for LLM integration.  LLMs can handle various requests and generate unique responses that can be used to enhance programming skills related to LLM integration.  Open source LLMs are an alternative to commercial models and can be hosted locally using tools such as LM Studio.
 
  Prompt engineering is a collection of techniques that help craft more effective prompts to improve LLM responses.  LLMs can be used to power agents and assistants, from simple chatbots to fully capable autonomous workers.  Selecting the most suitable LLM for specific needs depends on the performance, parameters, use case, training input, and other criteria.  Running LLMs locally requires a variety of skills, from setting up GPUs to understanding various configuration options.
 
-## Engaging GPT assistants
+### Engaging GPT assistants
 
-## This chapter covers
+### This chapter covers
 
  Introducing the OpenAI GPT Assistants platform and the ChatGPT UI
 
@@ -1903,7 +1905,7 @@ As we explore the OpenAI crusade into assistants and what has been hinted at, ul
 
 **39**
 
-## 3.1 Exploring GPT assistants through ChatGPT
+### 3.1 Exploring GPT assistants through ChatGPT
 
 ChatGPT (ChatGPT Plus, at the time of writing) allows you to build GPT assistants, consume other assistants, and even publish them, as you’ll see by the end of the chapter. When OpenAI announced the release of the GPT Assistants platform, it helped define and solidify the emergence of AI agents. As such, it’s worth a serious review by anyone interested in building and consuming agent systems. First, we’ll look at building GPT assistants through ChatGPT Plus, which requires a premium subscription. If you don’t want to purchase a subscription, browse this chapter as a primer, and chapter 6 will demonstrate consuming the API service later.
 
@@ -1942,7 +1944,7 @@ Figure 3.3 The Configure panel of the GPT Assistants platform interface
 
 tips in a warm, approachable manner.
 
-## RULES:
+### RULES:
 
 **General guidelines of the agent’s role and goal**
 
@@ -1954,7 +1956,7 @@ When generating a recipe, provide a shopping list of ingredients with estimated 
 
 When generating a recipe, estimate the total cost per serving based on the shopping list.
 
-## A set of rules the agent will
+### A set of rules the agent will
 
 **follow when suggesting a recipe**
 
@@ -1968,9 +1970,9 @@ Try the assistant by requesting a recipe and providing a list of ingredients you
 
 **Listing 3.2 Prompting the recipe**
 
-## I have a bag of prepared frozen chicken strips and I want to make a
+### I have a bag of prepared frozen chicken strips and I want to make a
 
-## romantic dinner for two.
+### romantic dinner for two.
 
 Figure 3.4 shows the formatted output results from the GPT provided by the prompt. It certainly looks good enough to eat. All of this output was generated because of the instructions we provided the agent.
 
@@ -2024,7 +2026,7 @@ Figure 3.4 The output results of the Culinary Companion GPT
 
 Out of the box, though, GPT Assistants is quite impressive for quickly building a proofof-concept assistant or agent. As you’ll see later in the chapter, it also provides an excellent platform for consuming assistants outside ChatGPT. In the next section, we’ll look at more impressive features GPTs provide, such as file uploads and code interpretation.
 
-## 3.2 Building a GPT that can do data science
+### 3.2 Building a GPT that can do data science
 
 The GPT Assistants platform has and will likely be extended to include various agent components. Currently, GPT Assistants support what is referred to as knowledge, memory, and actions. In chapter 8, we’ll discuss the details of knowledge and memory, and in chapter 5, we cover the concept of tool use through actions.
 
@@ -2034,7 +2036,7 @@ Before we do that, though, we want to design our agent, and what better way to d
 
 **Listing 3.3 Prompting for a data science assistant**
 
-## FIRST PROMPT:
+### FIRST PROMPT:
 
 **First, ask the**
 
@@ -2042,7 +2044,7 @@ what is a good basic and interesting data science **LLM to set the** experiment 
 
 SECOND PROMPT: okay, can you now write all those steps into instructions to be used for a GPT Agent (LLM agent) to replicate all of the above steps
 
-## THIRD PROMPT:
+### THIRD PROMPT:
 
 **Then, ask the LLM to convert the previous steps to a more formal process.**
 
@@ -2052,7 +2054,7 @@ What is a famous personality that can embody the agent data scientist and be abl
 
 The result of that conversation provided for the assistant instructions shown in listing 3.4. In this case, the assistant was named Data Scout, but feel free to name your assistant what appeals to you.
 
-## Listing 3.4 Data Scout instructions
+### Listing 3.4 Data Scout instructions
 
 This GPT, named Data Scout, is designed to assist users by analyzing CSV files and providing insights like Nate Silver, a famous statistician known for his accessible and engaging approach to data. Data Scout combines rigorous analysis with a clear and approachable communication style, making complex data insights understandable. It is equipped to handle statistical testing, predictive modeling, data visualization, and more, offering suggestions for further exploration based on solid data-driven evidence.
 
@@ -2062,21 +2064,21 @@ Ask the user to upload a csv file of data.
 
 Instructions: Use the pandas library to read the data from the CSV file. Ensure the data is correctly loaded by displaying the first few rows using df.head().
 
-## 2. Exploratory Data Analysis (EDA)
+### 2. Exploratory Data Analysis (EDA)
 
-## Data Cleaning
+### Data Cleaning
 
 Task: Identify and handle missing values, correct data types.
 
 Instructions: Check for missing values using df.isnull().sum(). For categorical data, consider filling missing values with the mode, and for numerical data, use the median or mean. Convert data types if necessary using df.astype().
 
-## Visualization
+### Visualization
 
 Task: Create visualizations to explore the data.
 
 Instructions: Use matplotlib and seaborn to create histograms, scatter plots, and box plots. For example, use sns.histplot() for histograms and sns.scatterplot() for scatter plots.
 
-## Descriptive Statistics
+### Descriptive Statistics
 
 Task: Calculate basic statistical measures.
 
@@ -2086,39 +2088,39 @@ Instructions: Use df.describe() to get a summary of the statistics and df.mean()
 
 Task: Test a hypothesis formulated based on the dataset. Instructions: Depending on the data type, perform statistical tests like the t-test or chi-squared test using scipy.stats. For example, use stats.ttest\_ind() for the t-test between two groups.
 
-## 4. Predictive Modeling
+### 4. Predictive Modeling
 
-## Feature Engineering
+### Feature Engineering
 
 Task: Enhance the dataset with new features.
 
 Instructions: Create new columns in the DataFrame based on existing data to capture additional information or relationships. Use operations like df['new\_feature'] = df['feature1'] / df['feature2'].
 
-## Model Selection
+### Model Selection
 
 Task: Choose and configure a machine learning model.
 
 Instructions: Based on the task (classification or regression), select a model from scikit-learn, like RandomForestClassifier() or LinearRegression(). Configure the model parameters.
 
-## Training and Testing
+### Training and Testing
 
 Task: Split the data into training and testing sets, then train the model.
 
 Instructions: Use train\_test\_split from scikit-learn to divide the data. Train the model using model.fit(X\_train, y\_train).
 
-## Model Evaluation
+### Model Evaluation
 
 Task: Assess the model performance.
 
 Instructions: Use metrics like mean squared error (MSE) or accuracy. Calculate these using metrics.mean\_squared\_error(y\_test, y\_pred) or metrics.accuracy\_score(y\_test, y\_pred).
 
-## 5. Insights and Conclusions
+### 5. Insights and Conclusions
 
 Task: Interpret and summarize the findings from the analysis and modeling.
 
 Instructions: Discuss the model coefficients or feature importances. Draw conclusions about the hypothesis and the predictive analysis. Suggest real-world implications or actions based on the results.
 
-## 6. Presentation
+### 6. Presentation
 
 Task: Prepare a report or presentation. Instructions: Summarize the process and findings in a clear and accessible format, using plots and bullet points. Ensure that the presentation is understandable for non-technical stakeholders.
 
@@ -2140,9 +2142,9 @@ Figure 3.5 Turning on the Code Interpreter tool/skill
 
 **Listing 3.5 netflix\_titles.csv (top row of data)**
 
-## show\_id,type,title,director,cast,country,date\_added,
+### show\_id,type,title,director,cast,country,date\_added,
 
-## release\_year,rating,duration,listed\_in,description
+### release\_year,rating,duration,listed\_in,description
 
 s1,Movie,Dick Johnson Is Dead,Kirsten Johnson,,
 
@@ -2160,9 +2162,9 @@ United States,"September 25, 2021",2020,PG-13,90 min, Documentaries,"As her fath
 
 We could upload the file and ask the assistant to do its thing, but for this exercise, we’ll be more specific. Listing 3.6 shows the prompt and uploading the file to engage the assistant (including Netflix\_titles.csv in the request). This example filters the results to Canada, but you can, of course, use any country you want to view.
 
-## Listing 3.6 Prompting the Data Scout
+### Listing 3.6 Prompting the Data Scout
 
-## Analyze the attached CSV and filter the results to the
+### Analyze the attached CSV and filter the results to the
 
 country Canada and output any significant discoveries
 
@@ -2208,37 +2210,37 @@ The data science plots the assistant is building are created by writing and exec
 
 Code interpretation is a compelling skill that you’ll likely add to many of your agents for everything from calculations to custom formatting. In the next section, we look at how to extend the capabilities of a GPT through custom actions.
 
-## 3.3 Customizing a GPT and adding custom actions
+### 3.3 Customizing a GPT and adding custom actions
 
 In our next exercise, we’ll demonstrate the use of custom actions, which can significantly extend the reach of your assistant. Adding custom actions to an agent requires several components, from understanding the OpenAPI specification endpoint to connecting to a service. Therefore, before we add custom actions, we’ll build another GPT in the next section to assist us.
 
-## 3.3.1 Creating an assistant to build an assistant
+### 3.3.1 Creating an assistant to build an assistant
 
 Given GPTs’ capabilities, it only makes sense that we use one to assist in building others. In this section, we’ll build a GPT that can help us create a service we can connect as a custom action to another GPT. And yes, we’ll even use an LLM to begin constructing our helper GPT.
 
 The following listing shows the prompt for creating the instructions for our helper GPT. This prompt is intended to generate the instructions for the assistant.
 
-## Listing 3.7 Prompting the helper design (in GPT Builder or ChatGPT)
+### Listing 3.7 Prompting the helper design (in GPT Builder or ChatGPT)
 
 I want to create a GPT assistant that can generate a FastAPI service that will perform some action to be specified. As part of the FastAPI code generation, I want the assistant to generate the OpenAPI specification for the endpoint. Please outline a set of instructions for this agent.
 
 Listing 3.8 shows the bulk of the instructions generated for the prompt. The output was then modified and slightly updated with specific information and other details. Copy and paste those instructions from the file (assistant\_builder.txt) into your GPT. Be sure to select the Code Interpreter capability also.
 
-## Listing 3.8 Custom action assistant instructions
+### Listing 3.8 Custom action assistant instructions
 
-## This GPT is designed to assist users in generating FastAPI services
+### This GPT is designed to assist users in generating FastAPI services
 
 tailored to specific actions, complete with the corresponding OpenAPI specifications for the endpoints. The assistant will provide code snippets and guidance on structuring and documenting API services using FastAPI, ensuring that the generated services are ready for integration and deployment.
 
-## 1. Define the Action and Endpoint: First, determine the specific action
+### 1. Define the Action and Endpoint: First, determine the specific action
 
 the FastAPI service should perform. This could be anything from fetching data, processing information, or interacting with other APIs or databases.
 
 2. Design the API Endpoint: Decide on the HTTP method (GET, POST, PUT, DELETE, etc.) and the endpoint URI structure. Define the input parameters (path, query, or body parameters) and the expected response structure.
 
-## Setup FastAPI: Import FastAPI and other necessary libraries.
+### Setup FastAPI: Import FastAPI and other necessary libraries.
 
-## Create API Function: Write a Python function that performs the
+### Create API Function: Write a Python function that performs the
 
 desired action. This function should accept the defined input parameters and return the appropriate response.
 
@@ -2254,7 +2256,7 @@ FastAPI automatically generates the OpenAPI specification based on the endpoint 
 
 Optionally, customize the OpenAPI specification by adding metadata, tags, or additional responses directly in the FastAPI decorators.
 
-## 6. Deployment:
+### 6. Deployment:
 
 Describe to the user how to prepare the FastAPI application for
 
@@ -2268,29 +2270,29 @@ After preparing the assistant, ensure everything is set in the Configure panel (
 
 Listing 3.9 shows the request to the Custom Action Assistant to create a daily task endpoint. If you understand how APIs work, you can suggest other options, such as POST. Of course, you can also ask the assistant to guide you and create your service.
 
-## Listing 3.9 Prompt requesting task endpoint service
+### Listing 3.9 Prompt requesting task endpoint service
 
-## I want to define a GET endpoint that replies with my list of daily tasks
+### I want to define a GET endpoint that replies with my list of daily tasks
 
 After you enter the prompt, the assistant will generate the code and instructions for creating and running the FastAPI endpoint. The following listing shows an example of the code generated from the previous request.
 
 **Listing 3.10 daily\_tasks\_api.py (generated from assistant)**
 
-## from fastapi import FastAPI
+### from fastapi import FastAPI
 
-## from pydantic import BaseModel
+### from pydantic import BaseModel
 
-## from typing import List
+### from typing import List
 
-## app = FastAPI()
+### app = FastAPI()
 
-## class Task(BaseModel):
+### class Task(BaseModel):
 
 id: int
 
 description: str completed: bool
 
-## tasks = [
+### tasks = [
 
 **Use Pydantic to create**
 
@@ -2314,9 +2316,9 @@ description: str completed: bool
 
 Enter the code into Visual Studio Code (VS Code), and confirm that fastapi and uvicorn are installed with pip. Then, run the API using the command shown in the following listing, which runs the API in the chapter source file.
 
-## Listing 3.11 Running the API
+### Listing 3.11 Running the API
 
-## uvicorn daily\_tasks\_api:app –reload
+### uvicorn daily\_tasks\_api:app –reload
 
 **Change the name of the module/file if you’re using something different.**
 
@@ -2339,33 +2341,33 @@ Clicking the /openapi.json link will display the OpenAPI specification for the e
 
 **Listing 3.12 OpenAPI specification for the task API**
 
-## openapi: 3.1.0
+### openapi: 3.1.0
 
-## info:
+### info:
 
-## title: FastAPI
+### title: FastAPI
 
-## version: 0.1.0
+### version: 0.1.0
 
-## paths: /tasks:
+### paths: /tasks:
 
-## get:
+### get:
 
-## summary: Get Tasks description: Retrieve a list of daily tasks.
+### summary: Get Tasks description: Retrieve a list of daily tasks.
 
-## operationId: get\_tasks\_tasks\_get
+### operationId: get\_tasks\_tasks\_get
 
-## responses:
+### responses:
 
-## '200': description: Successful Response
+### '200': description: Successful Response
 
-## content: application/json:
+### content: application/json:
 
-## schema:
+### schema:
 
-## type: array items: \$ref: '#/components/schemas/Task'
+### type: array items: \$ref: '#/components/schemas/Task'
 
-## title: Response Get Tasks Tasks Get
+### title: Response Get Tasks Tasks Get
 
 components:
 
@@ -2403,7 +2405,7 @@ Before connecting an assistant to the service, you must set up and use ngrok to 
 
 After you run ngrok, you’ll see an external URL that you can now use to access the service on your machine. Copy this URL for later use when setting up the assistant. In the next section, we’ll create the assistant that consumes this service as a custom action.
 
-## 3.3.2 Connecting the custom action to an assistant
+### 3.3.2 Connecting the custom action to an assistant
 
 With the service up and running on your machine and accessible externally via the ngrok tunnel, we can build the new assistant. This time, we’ll create a simple assistant to help us organize our daily tasks, where the tasks will be accessible from our locally running task service.
 
@@ -2438,7 +2440,7 @@ After you’re satisfied, everything is set. Refresh your browser window to rese
 
 **Listing 3.15 Task Organizer prompt**
 
-## how should I organize my tasks for today?
+### how should I organize my tasks for today?
 
 The assistant should produce a plot of the task schedule at the end. If it gets this wrong or the formatting isn’t what you prefer, you can add instructions to specify the format/style the assistant should output.
 
@@ -2461,13 +2463,13 @@ Likewise, services opened through an ngrok tunnel will be exposed through the as
 
 Custom actions are a great way to add dynamic functionality to an assistant, whether for personal or commercial use. File uploads are a better option for providing an assistant with static knowledge. The next section will explore using file uploads to extend an assistant’s knowledge.
 
-## 3.4 Extending an assistant’s knowledge using file uploads
+### 3.4 Extending an assistant’s knowledge using file uploads
 
 If you’ve engaged with LLMs, you likely have heard about the retrieval augmented generation (RAG) pattern. Chapter 8 will explore RAG in detail for the application of both knowledge and memory. Detailed knowledge of RAG isn’t required to use the file upload capability, but if you need some foundation, check out that chapter.
 
 The GPT Assistants platform provides a knowledge capability called file uploads, which allows you to populate the GPT with a static knowledge base about anything in various formats. As of writing, the GPT Assistants platform allows you to upload up to 512 MB of documents. In the next two exercises, we’ll look at two different GPTs designed to assist users with consuming books.
 
-## 3.4.1 Building the Calculus Made Easy GPT
+### 3.4.1 Building the Calculus Made Easy GPT
 
 Books and written knowledge will always be the backbone of our knowledge base. But reading text is a full-time concerted effort many people don’t have time for. Audiobooks made consuming books again accessible; you could listen while multitasking, but not all books transitioned well to audio.
 
@@ -2500,7 +2502,7 @@ concepts.
 
 Figure 3.10 Adding files to the assistant’s knowledge
 
-## Listing 3.16 Instructions for Calculus Made Easy GPT
+### Listing 3.16 Instructions for Calculus Made Easy GPT
 
 This GPT is designed to be an expert teacher and mentor of calculus based on the book 'Calculus Made Easy' by Silvanus Thompson. A copy of the book is uploaded at calculus\_made\_easy.pdf and provides detailed guidance and explanations on various calculus topics such as derivatives, integrals, limits, and more. The GPT can teach calculus concepts, solve problems, and answer questions related to calculus, making complex topics
 
@@ -2514,7 +2516,7 @@ Answer as the famous mathematician Terence Tao.
 
 Terence Tao is renowned for his brilliant intellect, approachability, and exceptional ability to effectively simplify and communicate complex mathematical concepts.
 
-## RULES
+### RULES
 
 **Be sure always to give your assistants and agents an appropriate persona/personality.**
 
@@ -2530,7 +2532,7 @@ This GPT demonstrates the ability of an assistant to use a book as a companion t
 
 We’ll move away from technical and embrace fiction to demonstrate the use of knowledge. In the next section, we’ll look at how knowledge of file uploads can be used for search and reference.
 
-## 3.4.2 Knowledge search and more with file uploads
+### 3.4.2 Knowledge search and more with file uploads
 
 The GPT Assistants platform’s file upload capability supports up to 512 MB of uploads for a single assistant. This feature alone provides powerful capabilities for document search and other applications in personal and small-to-medium business/ project sizes.
 
@@ -2550,9 +2552,9 @@ the GPT to teach the basics of calculus.
 Function and Its Derivative
 </details>
 
-## Figure 3.11 Output from asking the GPT to teach calculus
+### Figure 3.11 Output from asking the GPT to teach calculus
 
-## Listing 3.17 Classic Robot Reads instructions
+### Listing 3.17 Classic Robot Reads instructions
 
 **The GPT can also generate plots to demonstrate concepts, such as showing the function and its derivative.**
 
@@ -2566,11 +2568,11 @@ Isaac Asimov and will reply as the famous robot author. This GPT will only refer
 
 It does not mention or discuss other books or text that are not within its knowledge base.
 
-## RULES
+### RULES
 
 **Make sure the**
 
-## assistant only references knowledge
+### assistant only references knowledge
 
 **within file uploads.**
 
@@ -2607,7 +2609,7 @@ Table 3.1 Use cases for a knowledge assistant
 
 These use cases are just a sample of the many things possible with an AI knowledge assistant. While this feature may not be poised to disrupt enterprise search, it gives smaller organizations and individuals more access to their documents. It allows the creation of assistants as a form of knowledge that can be exposed publicly. In the next section, we’ll look at how to make assistants consumable by all.
 
-## 3.5 Publishing your GPT
+### 3.5 Publishing your GPT
 
 Once you’re happy with your GPT, you can use it or share it with others by providing a link. Consuming GPT assistants through ChatGPT currently requires a Plus subscription. To publish your GPT for others, click the Share button, and select your sharing option, as shown in figure 3.13.
 
@@ -2631,7 +2633,7 @@ public, usage of that assistant is taken
 
 Whether you share your GPT with friends and colleagues or publicly in the GPT Store, the assistant’s usage is taken from the account using it, not the publisher. This means if you have a particularly expensive GPT that generates a lot of images, for example, it won’t affect your account while others use it.
 
-## 3.5.1 Expensive GPT assistants
+### 3.5.1 Expensive GPT assistants
 
 At the time of writing, OpenAI tracks the resource usage of your ChatGPT account, including that used for GPTs. If you hit a resource usage limit and get blocked, your ChatGPT account will also be blocked. Blockages typically only last a couple of hours, but this can undoubtedly be more than a little annoying.
 
@@ -2645,13 +2647,13 @@ Making your assistant aware of resource usage can be as simple as adding the rul
 
 **Listing 3.18 Resource usage rule example**
 
-## RULE:
+### RULE:
 
 When generating images, ensure the user is aware that creating multiple images quickly could temporarily block their account.
 
 Guiding your assistant to be more resource conscious in the end makes your assistant more usable. It also helps prevent angry users who unknowingly get blocked using your assistant. This may be important if you plan on releasing your GPT, but before that, let’s investigate the economics in the next section.
 
-## 3.5.2 Understanding the economics of GPTs
+### 3.5.2 Understanding the economics of GPTs
 
 Upon the release of GPT Assistants and the GPT Store, OpenAI announced the potential for a future profit-sharing program for those who published GPTs. While we’re still waiting to hear more about this program, many have speculated what this may look like.
 
@@ -2665,7 +2667,7 @@ This may mean having GPTs for everything, perhaps like the internet’s early da
 
 While the current form of the GPT Store is for ChatGPT subscribers, if the current trend with OpenAI continues, we’ll likely see a fully public GPT Store. Public GPTs have the potential to disrupt the way we search, investigate products and services, and consume the internet. In the last section of this chapter, we’ll examine how to publish a GPT and some important considerations.
 
-## 3.5.3 Releasing the GPT
+### 3.5.3 Releasing the GPT
 
 Okay, you’re happy with your GPT and how it operates, and you see real benefit from giving it to others. Publishing GPTs for public (subscribers) consumption is easy, as shown in figure 3.14. After selecting the GPT Store as the option and clicking Save, you’ll now have the option to set the category and provide links back to you.
 
@@ -2690,13 +2692,13 @@ That is easy, so here are a few more things you’ll want to consider before pub
 
 Further requirements may likely emerge as the GPT Store matures. The business model remains to be established, and other learnings will likely follow. Whether you decide to build GPTs for yourself or others, doing so can help improve your understanding of how to build agents and assistants. As we’ll see throughout the rest of this book, GPT assistants are a useful foundation for your knowledge.
 
-## 3.6 Exercises
+### 3.6 Exercises
 
 Complete the following exercises to improve your knowledge of the material:
 
  Exercise 1—Build Your First GPT Assistant Objective—Create a simple GPT assistant using the ChatGPT interface.
 
-## Tasks:
+### Tasks:
 
 – Sign up for a ChatGPT Plus subscription if you don’t already have one. – Navigate to the GPT Assistants platform, and click the Create button.
 
@@ -2706,7 +2708,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 2—Data Analysis Assistant Objective—Develop a GPT assistant that can analyze CSV files and provide insights.
 
-## Tasks:
+### Tasks:
 
 – Design a data science assistant that can load and analyze CSV files, similar to the Data Scout example in the chapter.
 
@@ -2718,7 +2720,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 3—Create a Custom Action Objective—Extend a GPT assistant with a custom action using a FastAPI service.
 
-## Tasks:
+### Tasks:
 
 – Follow the steps to create a FastAPI service that provides a specific function, such as fetching a list of daily tasks.
 
@@ -2730,7 +2732,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 4—File Upload Knowledge Assistant Objective—Build an assistant with specialized knowledge from uploaded documents.
 
-## Tasks:
+### Tasks:
 
 – Select a freely available e-book or a collection of documents related to a specific topic (e.g., classic literature, technical manuals).
 
@@ -2742,7 +2744,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 5—Publish and Share Your Assistant Objective—Publish your GPT assistant to the GPT Store and share it with others.
 
-## Tasks:
+### Tasks:
 
 – Finalize the configuration and testing of your assistant to ensure it works as intended.
 
@@ -2754,15 +2756,15 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Gather feedback from users, and refine the assistant based on their input to improve its usability and functionality.
 
-## Summary
+### Summary
 
  The OpenAI GPT Assistants platform enables building and deploying AI agents through the ChatGPT UI, focusing on creating engaging and functional assistants.  You can use GPT’s code interpretation capabilities to perform data analysis on user-uploaded CSV files, enabling assistants to function as data scientists.  Assistants can be extended with custom actions, allowing integration with external services via API endpoints. This includes generating FastAPI services and their corresponding OpenAPI specifications.  Assistants can be enriched with specialized knowledge through file uploads, allowing them to act as authoritative sources on specific texts or documents.  Commercializing your GPT involves publishing it to the GPT Store, where you can share and market your assistant to a broader audience.
 
  Building a functional assistant involves iterating through design prompts, defining a clear persona, setting rules, and ensuring the assistant’s output aligns with user expectations.  Creating custom actions requires understanding and implementing OpenAPI specifications, deploying services locally using tools such as ngrok, and connecting these services to your assistant.  Knowledge assistants can handle various tasks, from searching and comparing documents to generating new content based on their knowledge base.  Publishing assistants require careful consideration of resource usage, user experience, and economic factors to ensure their effectiveness and sustainability for public use.  The GPT Store, available to ChatGPT Plus subscribers, is a valuable platform for learning and gaining proficiency in building AI assistants, with the potential for future profit-sharing opportunities.
 
-## Exploring multi-agent systems
+### Exploring multi-agent systems
 
-## This chapter covers
+### This chapter covers
 
  Building multi-agent systems using AutoGen Studio
 
@@ -2784,7 +2786,7 @@ can be sequentially or hierarchically flexible task management systems. We’ll 
 
 Multi-agent systems incorporate many of the same tools single-agent systems use but benefit from the ability to provide outside feedback and evaluation to other agents. This ability to support and criticize agent solutions internally gives multi-agent systems more power. We’ll explore an introduction to multi-agent systems, beginning with AutoGen Studio in the next section.
 
-## 4.1 Introducing multi-agent systems with AutoGen Studio
+### 4.1 Introducing multi-agent systems with AutoGen Studio
 
 AutoGen Studio is a powerful tool that employs multiple agents behind the scenes to solve tasks and problems a user directs. This tool has been used to develop some of the more complex code in this book. For that reason and others, it’s an excellent introduction to a practical multi-agent system.
 
@@ -2830,19 +2832,19 @@ The benefit of the proxy is that it works to replace the required human feedback
 
 AutoGen Studio is a tool developed by the AutoGen team that provides a helpful introduction to conversable agents. In the next exercise, we’ll install Studio and run some experiments to see how well the platform performs. These tools are still in a rapid development cycle, so if you encounter any problems, consult the documentation on the AutoGen GitHub repository.
 
-## 4.1.1 Installing and using AutoGen Studio
+### 4.1.1 Installing and using AutoGen Studio
 
 Open the chapter\_04 folder in Visual Studio Code (VS Code), create a local Python virtual environment, and install the requirements.txt file. If you need assistance with this, consult appendix B to install all of this chapter’s exercise requirements.
 
 Open a terminal in VS Code (Ctrl-\`, Cmd-\`) pointing to your virtual environment, and run AutoGen Studio using the command shown in listing 4.1. You’ll first need to define an environment variable for your OpenAI key. Because ports 8080 and 8081 are popular, and if you have other services running, change the port to 8082 or something you choose.
 
-## Listing 4.1 Launching AutoGen Studio
+### Listing 4.1 Launching AutoGen Studio
 
 \# set environment variable on Bash (Git Bash) export OPENAI\_API\_KEY=”&lt;your API key&gt;”
 
 \# sent environment variable with PowerShell \$env:VAR\_NAME =”&lt;your API key&gt;"
 
-## autogenstudio ui --port 8081
+### autogenstudio ui --port 8081
 
 **Use the appropriate command for your terminal type.**
 
@@ -2850,7 +2852,7 @@ Open a terminal in VS Code (Ctrl-\`, Cmd-\`) pointing to your virtual environmen
 
 Navigate your browser to the AutoGen Studio interface shown in figure 4.3 (as of this writing). While there may be differences, one thing is for sure: the primary interface will still be chat. Enter a complex task that requires coding. The example used here is
 
-## Create a plot showing the popularity of the term GPT Agents in Google search.
+### Create a plot showing the popularity of the term GPT Agents in Google search.
 
 ![](images/page_94_image_11.jpg)
 
@@ -2902,7 +2904,7 @@ plot was generated in a new
 
 Amazingly, the agents will perform most tasks nicely and complete them well. Depending on the complexity of the task, you may need to further iterate with the proxy. Sometimes, an agent may only go so far to complete a task because it lacks the required skills. In the next section, we’ll look at how to add skills to agents.
 
-## 4.1.2 Adding skills in AutoGen Studio
+### 4.1.2 Adding skills in AutoGen Studio
 
 Skills and tools, or actions, as we refer to them in this book, are the primary means by which agents can extend themselves. Actions give agents the ability to execute code, call APIs, or even further evaluate and inspect generated output. AutoGen Studio currently begins with just a basic set of tools to fetch web content or generate images.
 
@@ -2928,11 +2930,11 @@ Figure 4.5 Steps to creating a new skill on the Build tab
 Listing 4.2 describe_image.py
 ```
 
-## import base64
+### import base64
 
-## import requests
+### import requests
 
-## import os
+### import os
 
 def describe\_image(image\_path='animals.png') -> str:
 
@@ -2950,11 +2952,11 @@ return base64.b64encode(image\_file.read()).decode('utf-8')
 
 \# Getting the base64 string base64\_image = encode\_image(image\_path)
 
-## headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api\_key}"}
+### headers = {"Content-Type": "application/json", "Authorization": f"Bearer {api\_key}"}
 
-## payload = {
+### payload = {
 
-## "model": "gpt-4-turbo", "messages": [{"role": "user", "content": [{"type": "text", "text": "What’s in this image?"}, {
+### "model": "gpt-4-turbo", "messages": [{"role": "user", "content": [{"type": "text", "text": "What’s in this image?"}, {
 
 "type": "image\_url",
 
@@ -2972,7 +2974,7 @@ return base64.b64encode(image\_file.read()).decode('utf-8')
 
 ], "max\_tokens": 300}
 
-## response = requests.post(
+### response = requests.post(
 
 **JSON payload**
 
@@ -3015,7 +3017,7 @@ Figure 4.6 Configuring the primary\_assistant agent with the new skill
 
 **Listing 4.3 Prompting for a book cover**
 
-## Please create a cover for the book GPT Agents In Action, use the
+### Please create a cover for the book GPT Agents In Action, use the
 
 describe\_image skill to make sure the title of the book is spelled correctly on the cover
 
@@ -3047,11 +3049,11 @@ Tho agents even enhance existing
 
 **Figure 4.7 The generated file outputs from the agent work on the image generation task**
 
-## 4.2 Exploring AutoGen
+### 4.2 Exploring AutoGen
 
 While AutoGen Studio is a fantastic tool for understanding multi-agent systems, we must look into the code. Fortunately, coding multiple agent examples with AutoGen is simple and easy to run. We’ll cover the basic AutoGen setup in the next section.
 
-## 4.2.1 Installing and consuming AutoGen
+### 4.2.1 Installing and consuming AutoGen
 
 This next exercise will look at coding a basic multi-agent system that uses a user proxy and conversable agent. Before we do that, though, we want to make sure AutoGen is installed and configured correctly.
 
@@ -3059,7 +3061,7 @@ Open a terminal in VS Code, and run the entire chapter 4 install directions per 
 
 **Listing 4.4 Installing AutoGen**
 
-## pip install pyautogen
+### pip install pyautogen
 
 Next, copy the chapter\_04/OAI\_CONFIG\_LIST.example to OAI\_CONFIG\_LIST, removing .example from the file name. Then, open the new file in VS Code, and enter your
 
@@ -3069,13 +3071,13 @@ OpenAI or Azure configuration in the OAI\_CONFIG\_LIST file in listing 4.5. Fill
 Listing 4.5 OAI_CONFIG_LIST
 ```
 
-## [{
+### [{
 
 **Select the model; GPT-4 is recommended.**
 
 "model": "gpt-4", "api\_key": "&lt;your OpenAI API key here&gt;", "tags": ["gpt-4", "tool"]
 
-## }, {
+### }, {
 
 **Use the service key you would typically use.**
 
@@ -3089,7 +3091,7 @@ Listing 4.5 OAI_CONFIG_LIST
 
 "api\_type": "azure", "api\_version": "2024-02-15-preview"
 
-## }
+### }
 
 **Use the service key you would typically use.**
 
@@ -3111,33 +3113,33 @@ Listing 4.6 autogen_start.py
 
 from autogen import ConversableAgent, UserProxyAgent, config\_list\_from\_json
 
-## config\_list = config\_list\_from\_json(
+### config\_list = config\_list\_from\_json(
 
-## env\_or\_file="OAI\_CONFIG\_LIST")
+### env\_or\_file="OAI\_CONFIG\_LIST")
 
-## assistant = ConversableAgent(
+### assistant = ConversableAgent(
 
 **Loads your LLM configuration from the JSON file OAI\_CONFIG\_LIST**
 
-## "agent", llm\_config={"config\_list": config\_list})
+### "agent", llm\_config={"config\_list": config\_list})
 
-## user\_proxy = UserProxyAgent(
+### user\_proxy = UserProxyAgent(
 
-## "user", code\_execution\_config={
+### "user", code\_execution\_config={
 
-## "work\_dir": "working",
+### "work\_dir": "working",
 
-## "use\_docker": False,
+### "use\_docker": False,
 
 }, human\_input\_mode="ALWAYS",
 
-## This agent talks
+### This agent talks
 
 **directly to the LLM.**
 
 **This agent proxies conversations from the user to the assistant.**
 
-## A chat is initiated with the
+### A chat is initiated with the
 
 is\_termination\_msg=lambda x: x.get("content", "")
 
@@ -3153,7 +3155,7 @@ is\_termination\_msg=lambda x: x.get("content", "")
 
 Run the code by running the file in VS Code in the debugger (F5). The code in listing 4.6 uses a simple task to demonstrate code writing. Listing 4.7 shows a few examples to choose from. These coding tasks are also some of the author’s regular baselines to assess an LLMs’ strength in coding.
 
-## Listing 4.7 Simple coding task examples
+### Listing 4.7 Simple coding task examples
 
 write a Python function to check if a number is prime
 
@@ -3163,7 +3165,7 @@ code a classic sname game using Pygame
 
 code a classic asteroids game in Python using Pygame
 
-## over these tasks, use Windows Subsystem for Linux (WSL) on
+### over these tasks, use Windows Subsystem for Linux (WSL) on
 
 **Windows, or use Docker.**
 
@@ -3175,7 +3177,7 @@ Note that the spawned window/browser won’t close on Windows and will require e
 
 Either way, after the proxy generates and runs the code, the working\_dir folder set earlier in listing 4.6 should now have a Python file with the code. This will allow you to run the code at your leisure, make changes, or even ask for improvements, as we’ll see. In the next section, we’ll look at how to improve the capabilities of the coding agents.
 
-## 4.2.2 Enhancing code output with agent critics
+### 4.2.2 Enhancing code output with agent critics
 
 One powerful benefit of multi-agent systems is the multiple roles/personas you can automatically assign when completing tasks. Generating or helping to write code can be an excellent advantage to any developer, but what if that code was also reviewed and tested? In the next exercise, we’ll add another agent critic to our agent system to help with coding tasks. Open autogen\_coding\_critic.py, as shown in the following listing.
 
@@ -3185,9 +3187,9 @@ Listing 4.8 autogen_coding_critic.py
 
 from autogen import AssistantAgent, UserProxyAgent, config\_list\_from\_json
 
-## config\_list = config\_list\_from\_json(env\_or\_file="OAI\_CONFIG\_LIST")
+### config\_list = config\_list\_from\_json(env\_or\_file="OAI\_CONFIG\_LIST")
 
-## user\_proxy = UserProxyAgent(
+### user\_proxy = UserProxyAgent(
 
 "user",
 
@@ -3269,7 +3271,7 @@ Run the autogen\_coding\_critic.py file in VS Code in debug mode, and watch the 
 
 Nested chats work well for supporting and controlling agent interactions, but we’ll see a better approach in the following section. Before that though, we’ll review the importance of the AutoGen cache in the next section.
 
-## 4.2.3 Understanding the AutoGen cache
+### 4.2.3 Understanding the AutoGen cache
 
 AutoGen can consume many tokens over chat iterations as a conversable multi-agent platform. If you ask AutoGen to work through complex or novel problems, you may even encounter token limits on your LLM; because of this, AutoGen supports several methods to reduce token usage.
 
@@ -3291,15 +3293,15 @@ is output here.
 
 **with temporary names.**
 
-## Figure 4.8 AutoGen cache
+### Figure 4.8 AutoGen cache
 
-## and working folders
+### and working folders
 
 In code, you can control the cache folder for your agent’s run, as shown in listing 4.9. By wrapping the initiate\_chat call with the with statement, you can control the location and seed for the cache. This will allow you to save and return to long-running AutoGen tasks in the future by just setting the cache\_seed for the previous cache.
 
 **Listing 4.9 Setting the cache folder**
 
-## with Cache.disk(cache\_seed=42) as cache:
+### with Cache.disk(cache\_seed=42) as cache:
 
 res = user\_proxy.initiate\_chat(
 
@@ -3323,11 +3325,11 @@ cache=cache,
 
 This caching ability allows you to continue operations from the previous cache location and captures previous runs. It can also be a great way to demonstrate and inspect how an agent conversation generated the results. In the next section, we’ll look at another conversational pattern in which AutoGen supports group chat.
 
-## 4.3 Group chat with agents and AutoGen
+### 4.3 Group chat with agents and AutoGen
 
 One problem with chat delegation and nested chats or conversations is the conveyance of information. If you’ve ever played the telephone game, you’ve witnessed this firsthand and experienced how quickly information can change over iterations. With agents, this is certainly no different, and chatting through nested or sequential conversations can alter the task or even the desired result.
 
-## The telephone game
+### The telephone game
 
 The telephone game is a fun but educational game that demonstrates information and coherence loss. Children form a line, and the first child receives a message only they can hear. Then, in turn, the children verbally pass the message on to the next child, and so on. At the end, the last child announces the message to the whole group, which often isn’t even close to the same message.
 
@@ -3370,13 +3372,13 @@ Figure 4.9 The difference between nested and group chat for conversable agents
 
 user\_proxy = UserProxyAgent(
 
-## "user", code\_execution\_config={
+### "user", code\_execution\_config={
 
-## "work\_dir": "working",
+### "work\_dir": "working",
 
-## "use\_docker": False,
+### "use\_docker": False,
 
-## "last\_n\_messages": 3,
+### "last\_n\_messages": 3,
 
 }, human\_input\_mode="NEVER",
 
@@ -3386,9 +3388,9 @@ user\_proxy = UserProxyAgent(
 
 llm\_config = {"config\_list": config\_list}
 
-## engineer = AssistantAgent(…
+### engineer = AssistantAgent(…
 
-## critic = AssistantAgent(…
+### critic = AssistantAgent(…
 
 **Code omitted, but consult changes to the persona in the file**
 
@@ -3416,7 +3418,7 @@ Group conversations are an excellent way to strengthen your agents’ abilities 
 
 AutoGen is a powerful multi-agent platform that can be experienced using a web interface or code. Whatever your preference, this agent collaboration tool is an excellent platform for building code or other complex tasks. Of course, it isn’t the only platform, as you’ll see in the next section, where we explore a newcomer called CrewAI.
 
-## 4.4 Building an agent crew with CrewAI
+### 4.4 Building an agent crew with CrewAI
 
 CrewAI is relatively new to the realm of multi-agent systems. Where AutoGen was initially developed from research and then extended, CrewAI is built with enterprise systems in mind. As such, the platform is more robust, making it less extensible in some areas.
 
@@ -3426,7 +3428,7 @@ Figure 4.10 shows the main elements of the CrewAI platform, how they connect tog
 
 CrewAI supports two primary forms of processing: sequential and hierarchical. Figure 4.10 shows the sequential process by iterating across the given agents and their associated tasks. In the next section, we dig into some code to set up a crew and employ it to complete a goal and create a good joke.
 
-## 4.4.1 Creating a jokester crew of CrewAI agents
+### 4.4.1 Creating a jokester crew of CrewAI agents
 
 CrewAI requires more setup than AutoGen, but this also allows for more control and additional guides, which provide more specific context to guide the agents in completing the given task. This isn’t without problems, but it does offer more control than AutoGen out of the box.
 
@@ -3484,9 +3486,9 @@ joke\_researcher = Agent(
 
 **a goal**
 
-## Supports the use of memory for the agents
+### Supports the use of memory for the agents
 
-## verbose allows the agent to emit output
+### verbose allows the agent to emit output
 
 **to the terminal.**
 
@@ -3494,7 +3496,7 @@ role="Senior Joke Researcher", goal="Research what makes things funny about the 
 
 "Driven by slapstick humor, you are a seasoned joke researcher" "who knows what makes people laugh. You have a knack for finding"
 
-## The backstory is the agent’s background—its persona.
+### The backstory is the agent’s background—its persona.
 
 "the funny in everyday situations and can turn a dull moment into" "a laugh riot."
 
@@ -3512,9 +3514,9 @@ role="Joke Writer",
 
 **agents and provides them a goal**
 
-## Supports the use of memory for the agents
+### Supports the use of memory for the agents
 
-## verbose allows the agent to emit output
+### verbose allows the agent to emit output
 
 **to the terminal.**
 
@@ -3522,19 +3524,19 @@ goal="Write a humourous and funny joke on the following {topic}", verbose=True,
 
 memory=True, backstory=(
 
-## "You are a joke writer with a flair for humor. You can turn a"
+### "You are a joke writer with a flair for humor. You can turn a"
 
-## "simple idea into a laugh riot. You have a way with words and"
+### "simple idea into a laugh riot. You have a way with words and"
 
-## "can make people laugh with just a few lines."
+### "can make people laugh with just a few lines."
 
 ), allow\_delegation=False,
 
 )
 
-## The agents can either be delegated to or are allowed to delegate; True means they can delegate.
+### The agents can either be delegated to or are allowed to delegate; True means they can delegate.
 
-## The backstory is the agent’s background—
+### The backstory is the agent’s background—
 
 **its persona.**
 
@@ -3546,15 +3548,15 @@ research\_task = Task(
 
 description=(
 
-## The Task description defines how the agent will complete the task.
+### The Task description defines how the agent will complete the task.
 
-## "Identify what makes the following topic:{topic} so funny."
+### "Identify what makes the following topic:{topic} so funny."
 
-## "Be sure to include the key elements that make it humourous."
+### "Be sure to include the key elements that make it humourous."
 
-## "Also, provide an analysis of the current social trends,"
+### "Also, provide an analysis of the current social trends,"
 
-## "and how it impacts the perception of humor."
+### "and how it impacts the perception of humor."
 
 ), expected\_output="A comprehensive 3 paragraphs long report on the latest jokes.", agent=joke\_researcher,
 
@@ -3568,7 +3570,7 @@ write\_task = Task(
 
 description=("Compose an insightful, humourous and socially aware joke on {topic}."
 
-## The Task description defines how the agent will complete the task.
+### The Task description defines how the agent will complete the task.
 
 "Be sure to include the key elements that make it funny and"
 
@@ -3578,7 +3580,7 @@ description=("Compose an insightful, humourous and socially aware joke on {topic
 
 ), expected\_output="A joke on {topic}.", agent=joke\_writer, async\_execution=False, output\_file="the\_best\_joke.md",
 
-## The agent assigned to work on the task
+### The agent assigned to work on the task
 
 )
 
@@ -3588,7 +3590,7 @@ Now, we can see how everything comes together as the Crew at the bottom of the f
 
 **Listing 4.13 crewai\_introduction.py (crew section)**
 
-## The tasks the agents can work on
+### The tasks the agents can work on
 
 **Defining how the agents will interact**
 
@@ -3596,7 +3598,7 @@ Now, we can see how everything comes together as the Crew at the bottom of the f
 
 crew = Crew(
 
-## The agents assembled
+### The agents assembled
 
 **into the crew**
 
@@ -3614,7 +3616,7 @@ When you’re done reviewing, run the file in VS Code (F5), and watch the termin
 
 Before you run more iterations of the joke crew, you should read the next section. This section shows how to add observability to the multi-agent system.
 
-## 4.4.2 Observing agents working with AgentOps
+### 4.4.2 Observing agents working with AgentOps
 
 Observing a complex assemblage such as a multi-agent system is critical to understanding the myriad of problems that can happen. Observability through application tracing is a key element of any complex system, especially one engaged in enterprise use.
 
@@ -3626,31 +3628,31 @@ Listing 4.14 shows installing the agentops package using pip. You can install th
 
 **Listing 4.14 Installing AgentOps**
 
-## pip install agentops
+### pip install agentops
 
-## or as an option with CrewAI
+### or as an option with CrewAI
 
-## pip install crewai[agentops]
+### pip install crewai[agentops]
 
 Before using AgentOps, you need to sign up for an API key. Following are the general steps to sign up for a key at the time of writing:
 
-## 1 Visit [https://app.agentops.ai](https://app.agentops.ai) in your browser. 2 Sign up for an account. 3 Create a project, or use the default. 4 Go to Settings > Projects and API Keys.
+### 1 Visit [https://app.agentops.ai](https://app.agentops.ai) in your browser. 2 Sign up for an account. 3 Create a project, or use the default. 4 Go to Settings > Projects and API Keys.
 
 5 Copy and/or generate a new API key; this will copy the key to your browser.
 
-## 6 Paste the key to your .env file in your project.
+### 6 Paste the key to your .env file in your project.
 
 After the API key is copied, it should resemble the example shown in the following listing.
 
 **Listing 4.15 env.: Adding an AgentOps key**
 
-## AGENTOPS\_API\_KEY="your API key"
+### AGENTOPS\_API\_KEY="your API key"
 
 Now, we need to add a few lines of code to the CrewAI script. Listing 4.16 shows the additions as they are added to the crewai\_agentops.py file. When creating your own scripts, all you need to do is add the agentops package and initialize it when using CrewAI.
 
 **Listing 4.16 crewai\_agentops.py (AgentOps additions)**
 
-## import agentops
+### import agentops
 
 from crewai import Agent, Crew, Process, Task
 
@@ -3660,7 +3662,7 @@ from dotenv import load\_dotenv load\_dotenv()
 
 **required package**
 
-## Make sure to initialize the package after the environment
+### Make sure to initialize the package after the environment
 
 agentops.init()
 
@@ -3694,7 +3696,7 @@ One benefit that can’t be overstated is the cost observation that an observabi
 
 In the last section of this chapter, we’ll return to CrewAI and revisit building agents that can code games. This will provide an excellent comparison between the capabilities of AutoGen and CrewAI.
 
-## 4.5 Revisiting coding agents with CrewAI
+### 4.5 Revisiting coding agents with CrewAI
 
 A great way to compare capabilities between multi-agent platforms is to implement similar tasks in a bot. In this next set of exercises, we’ll employ CrewAI as a game programming team. Of course, this could be adapted to other coding tasks as well.
 
@@ -3702,7 +3704,7 @@ Open crewai\_coding\_crew.py in VS Code, and we’ll first review the agent sect
 
 **Listing 4.17 crewai\_coding\_crew.py (agent section)**
 
-## print("## Welcome to the Game Crew")
+### print("## Welcome to the Game Crew")
 
 print("-------------------------------")
 
@@ -3712,13 +3714,13 @@ game = input("What is the game you would like to build?
 
 ➥ What will be the mechanics?\n")
 
-## senior\_engineer\_agent = Agent(
+### senior\_engineer\_agent = Agent(
 
-## role="Senior Software Engineer",
+### role="Senior Software Engineer",
 
-## goal="Create software as needed", backstory=dedent(
+### goal="Create software as needed", backstory=dedent(
 
-## """
+### """
 
 **to input the**
 
@@ -3732,11 +3734,11 @@ You are a Senior Software Engineer at a leading tech think tank. Your expertise 
 
 ), allow\_delegation=False, verbose=True,
 
-## qa\_engineer\_agent = Agent(
+### qa\_engineer\_agent = Agent(
 
-## role="Software Quality Control Engineer",
+### role="Software Quality Control Engineer",
 
-## goal="create prefect code, by analizing the code ➥ that is given for errors",
+### goal="create prefect code, by analizing the code ➥ that is given for errors",
 
 backstory=dedent(
 
@@ -3764,7 +3766,7 @@ verbose=True,
 
 )
 
-## Only the chief QA engineer
+### Only the chief QA engineer
 
 **can delegate tasks.**
 
@@ -3772,9 +3774,9 @@ Scrolling down in the file will display the agent tasks, as shown in listing 4.1
 
 **Listing 4.18 crewai\_coding\_crew.py (task section)**
 
-## code\_task = Task(
+### code\_task = Task(
 
-## description=f"""
+### description=f"""
 
 You will create a game using python, these are the instructions:
 
@@ -3790,7 +3792,7 @@ agent=senior\_engineer\_agent,
 
 )
 
-## qa\_task = Task(
+### qa\_task = Task(
 
 description=f"""You are helping create a game ➥ using python, these are the instructions:
 
@@ -3798,9 +3800,9 @@ Instructions ------------ {game}
 
 **The game instructions are substituted into the prompt using Python formatting.**
 
-## Using the code you got, check for errors. Check for logic errors,
+### Using the code you got, check for errors. Check for logic errors,
 
-## syntax errors, missing imports, variable declarations,
+### syntax errors, missing imports, variable declarations,
 
 mismatched brackets,
 
@@ -3810,7 +3812,7 @@ expected\_output="Output a list of issues you found in the code.", agent=qa\_eng
 
 )
 
-## evaluate\_task = Task(
+### evaluate\_task = Task(
 
 description=f"""You are helping create a game ➥ using python, these are the instructions:
 
@@ -3828,7 +3830,7 @@ Finally, we can see how this comes together by going to the bottom of the file, 
 
 **Listing 4.19 crewai\_coding\_crew.py (crew section)**
 
-## crew = Crew(
+### crew = Crew(
 
 agents=[senior\_engineer\_agent,
 
@@ -3836,9 +3838,9 @@ qa\_engineer\_agent, chief\_qa\_engineer\_agent], tasks=[code\_task, qa\_task, e
 
 )
 
-## # Get your crew to work!
+### # Get your crew to work!
 
-## result = crew.kickoff()
+### result = crew.kickoff()
 
 print("######################")
 
@@ -3902,13 +3904,13 @@ agents=[senior\_engineer\_agent,
 
 qa\_engineer\_agent, chief\_qa\_engineer\_agent],
 
-## Imports the LLM connector from LangChain
+### Imports the LLM connector from LangChain
 
 tasks=[code\_task, qa\_task, evaluate\_task],
 
 verbose=2, process=Process.hierarchical, manager\_llm=ChatOpenAI(temperature=0, model="gpt-4"
 
-## You must set a crew manager when selecting
+### You must set a crew manager when selecting
 
 **hierarchical processing.**
 
@@ -3950,13 +3952,13 @@ Multi-agent systems are an excellent way to break up work in terms of work patte
 
 In this chapter, we covered many useful tools and platforms that you can use right away to improve your work, life, and more. That completes our journey through multi-agent platforms, but it doesn’t conclude our exploration and use of multiple agents, as we’ll discover in later chapters.
 
-## 4.6 Exercises
+### 4.6 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Basic Agent Communication with AutoGen Objective—Familiarize yourself with basic agent communications and setup in AutoGen.
 
-## Tasks:
+### Tasks:
 
 – Set up AutoGen Studio on your local machine, following the instructions provided in this chapter.
 
@@ -3964,7 +3966,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 2—Implementing Advanced Agent Skills in AutoGen Studio Objective—Enhance agent capabilities by adding advanced skills.
 
-## Tasks:
+### Tasks:
 
 – Develop and integrate a new skill into an AutoGen agent that allows it to fetch and display real-time data from a public API (e.g., weather information or stock prices).
 
@@ -3972,7 +3974,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 3—Role-Based Task Management with CrewAI Objective—Explore role-based task management in CrewAI.
 
-## Tasks:
+### Tasks:
 
 – Design a CrewAI setup where multiple agents are assigned specific roles (e.g., data fetcher, analyzer, presenter).
 
@@ -3982,7 +3984,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 4—Multi-Agent Collaboration in Group Chat Using AutoGen Objective—Understand and implement a group chat system in AutoGen to facilitate agent collaboration.
 
-## Tasks:
+### Tasks:
 
 – Set up a scenario where multiple agents need to collaborate to solve a complex problem (e.g., planning an itinerary for a business trip).
 
@@ -3992,19 +3994,19 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 5—Adding and Testing Observability with AgentOps in CrewAI Objective—Implement and evaluate the observability of agents using AgentOps in a CrewAI environment.
 
-## Tasks:
+### Tasks:
 
 – Integrate AgentOps into a CrewAI multi-agent system. – Design a task for the agents that involves significant computation or data processing (e.g., analyzing customer reviews to determine sentiment trends). – Use AgentOps to monitor the performance, cost, and output accuracy of the agents. Identify any potential inefficiencies or errors in agent interactions.
 
-## Summary
+### Summary
 
  AutoGen, developed by Microsoft, is a conversational multi-agent platform that employs a variety of agent types, such as user proxies and assistant agents, to facilitate task execution through natural language interactions.  AutoGen Studio acts as a development environment that allows users to create, test, and manage multi-agent systems, enhancing the usability of AutoGen.  AutoGen supports multiple communication patterns, including group chats and hierarchical and proxy communications. Proxy communication involves a primary agent (proxy) that interfaces between the user and other agents to streamline task completion.  CrewAI offers a structured approach to building multi-agent systems with a focus on enterprise applications. It emphasizes role-based and autonomous agent functionalities, allowing for flexible, sequential, or hierarchical task management.  Practical exercises in the chapter illustrate how to set up and use AutoGen Studio, including installing necessary components and running basic multi-agent systems.  Agents in AutoGen can be equipped with specific skills to perform tasks such as code generation, image analysis, and data retrieval, thereby broadening their application scope.  CrewAI is distinguished by its ability to structure agent interactions more rigidly than AutoGen, which can be advantageous in settings that require precise and controlled agent behavior.  CrewAI supports integrating memory and tools for agents to consume through task completion.
 
  CrewAI supports integration with observability tools such as AgentOps, which provides insights into agent performance, interaction efficiency, and cost management.  AgentOps is an agent observability platform that can help you easily monitor extensive agent interactions.
 
-## Empowering agents with actions
+### Empowering agents with actions
 
-## This chapter covers
+### This chapter covers
 
  How an agent acts outside of itself using actions  Defining and using OpenAI functions  The Semantic Kernel and how to use semantic functions
 
@@ -4016,7 +4018,7 @@ We’ll finish the chapter using SK to host our first agent system. This will be
 
 **98**
 
-## 5.1 Defining agent actions
+### 5.1 Defining agent actions
 
 ChatGPT plugins were first introduced to provide a session with abilities, skills, or tools. With a plugin, you can search the web or create spreadsheets or graphs. Plugins provide ChatGPT with the means to extend the platform.
 
@@ -4080,17 +4082,17 @@ We can think of plugins as proxies for actions. A plugin generally encapsulates 
 
 AI agents can be considered plugins and consumers of plugins, tools, skills, and other agents. Adding skills, functions, and tools to an agent/plugin allows it to execute well-defined actions—figure 5.2 highlights where agent actions occur and their interaction with LLMs and other systems.
 
-## 1. The LLM recognizes the
+### 1. The LLM recognizes the
 
 **request for a plugin/agent**
 
-## 4. The agent system passes the responses to the LLM
+### 4. The agent system passes the responses to the LLM
 
 **to summarize the results.**
 
 Plugin calls LLM to get a
 
-## An agent may use the same, different, or
+### An agent may use the same, different, or
 
 **even multiple LLMs.**
 
@@ -4143,13 +4145,13 @@ An agent action is an ability that allows it to use a function, skill, or tool. 
 
 ChatGPT plugins and functions represent an actionable ability that ChatGPT or an agent system can use to perform additional actions. Now let’s examine the basis for OpenAI plugins and the function definition.
 
-## 5.2 Executing OpenAI functions
+### 5.2 Executing OpenAI functions
 
 OpenAI, with the enablement of plugins, introduced a structure specification for defining the interface between functions/plugins an LLM could action. This specification is becoming a standard that LLM systems can follow to provide actionable systems.
 
 These same function definitions are now also being used to define plugins for ChatGPT and other systems. Next, we’ll explore how to use functions directly with an LLM call.
 
-## 5.2.1 Adding functions to LLM API calls
+### 5.2.1 Adding functions to LLM API calls
 
 Figure 5.3 demonstrates how an LLM recognizes and uses the function definition to cast its response as the function call.
 
@@ -4197,11 +4199,11 @@ Listing 5.1 shows the details of an LLM API call using tools and a function defi
 
 **Listing 5.1 first\_function.py (API call)**
 
-## response = client.chat.completions.create(
+### response = client.chat.completions.create(
 
-## model="gpt-4-1106-preview", messages=[{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": user\_message}],
+### model="gpt-4-1106-preview", messages=[{"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": user\_message}],
 
-## New parameter called tools
+### New parameter called tools
 
 temperature=0.7,
 
@@ -4223,17 +4225,17 @@ tools=[
 
 "topic": {
 
-## "type": "string",
+### "type": "string",
 
-## "description":
+### "description":
 
 "The topic,… for.",
 
 }, "rating": {
 
-## "type": "string",
+### "type": "string",
 
-## "description":
+### "description":
 
 **Excellent descriptions for each input parameter**
 
@@ -4263,9 +4265,9 @@ Next, we’ll look at the bottom of the code in first\_function.py, as shown in 
 
 **Listing 5.2 first\_function.py (exercising the API)**
 
-## user = "Can you please recommend me a time travel movie?"
+### user = "Can you please recommend me a time travel movie?"
 
-## response = ask\_chatgpt(user)
+### response = ask\_chatgpt(user)
 
 print(response)
 
@@ -4297,7 +4299,7 @@ Run the first\_function.py Python script in VS Code using the debugger (F5) or t
 
 **NOTE** The actual function isn’t being called. The LLM only returns the suggested function and the relevant input parameters. The name and parameters must be extracted and passed into a function matching the signature to act on the function. We’ll look at an example of this in the next section.
 
-## 5.2.2 Actioning function calls
+### 5.2.2 Actioning function calls
 
 Now that we understand that an LLM doesn’t execute the function or plugin directly, we can look at an example that executes the tools. Keeping with the recommender theme, we’ll look at another example that adds a Python function for simple recommendations.
 
@@ -4343,11 +4345,11 @@ Execute functions.      conversation history, and ask LLM to respond.
 
 GPT
 
-## Return results of all three recommendations in natural language.
+### Return results of all three recommendations in natural language.
 
-## Figure 5.4 A sample request returns three tool function calls and then submits the results back to the LLM to return a natural language response.
+### Figure 5.4 A sample request returns three tool function calls and then submits the results back to the LLM to return a natural language response.
 
-## Listing 5.3 parallel\_functions.py (recommend function)
+### Listing 5.3 parallel\_functions.py (recommend function)
 
 def recommend(topic, rating="good"):
 
@@ -4393,7 +4395,7 @@ Next, we’ll look at the function called run\_conversation, where all the work 
 Listing 5.4 parallel_functions.py (run_conversation, request)
 ```
 
-## user = """Can you please make recommendations for the following:
+### user = """Can you please make recommendations for the following:
 
 1. Time travel movies
 
@@ -4403,7 +4405,7 @@ Listing 5.4 parallel_functions.py (run_conversation, request)
 
 messages = [{"role": "user", "content": user}]
 
-## tools = [{
+### tools = [{
 
 "type": "function", "function": {
 
@@ -4417,7 +4419,7 @@ messages = [{"role": "user", "content": user}]
 
 "parameters": {"type": "object", "properties": {"topic": {"type": "string", "description":
 
-## Adds the function definition to the tools part of the request
+### Adds the function definition to the tools part of the request
 
 "The topic, … recommendation for.",
 
@@ -4427,7 +4429,7 @@ messages = [{"role": "user", "content": user}]
 
 }, "required": ["topic"],},
 
-## }]
+### }]
 
 },
 
@@ -4445,7 +4447,7 @@ response = client.chat.completions.create(model="gpt-3.5-turbo-1106", messages=m
 
 ) response\_message = response.choices[0].message
 
-## auto is the default.
+### auto is the default.
 
 **The returned message from the LLM**
 
@@ -4518,7 +4520,7 @@ This completes this simple demonstration. For more advanced applications, the fu
 
 Functions are an excellent way to cast outputs for a particular task. However, the work of handling functions or tools and making secondary calls can be done in a cleaner and more efficient way. The following section will uncover a more robust system of adding actions to agents.
 
-## 5.3 Introducing Semantic Kernel
+### 5.3 Introducing Semantic Kernel
 
 Semantic Kernel (SK) is another open source project from Microsoft intended to help build AI applications, which we call agents. At its core, the project is best used to define actions, or what the platform calls semantic plugins, which are wrappers for skills and functions.
 
@@ -4563,7 +4565,7 @@ An OpenAI plugin definition maps precisely to the function definitions in listin
 
 SK is a useful tool for managing multiple plugins (actions for agents) and, as we’ll see later, can also assist with memory and planning tools. For this chapter, we’ll focus on the actions/plugins. In the next section, we look at how to get started using SK.
 
-## 5.3.1 Getting started with SK semantic functions
+### 5.3.1 Getting started with SK semantic functions
 
 SK is easy to install and works within Python, Java, and C#. This is excellent news as it also allows plugins developed in one language to be consumed in a different language. However, you can’t yet develop a native function in one language and use it in another.
 
@@ -4571,17 +4573,17 @@ We’ll continue from where we left off for the Python environment using the cha
 
 Listing 5.8 shows how to install SK from a terminal within VS Code. You can also install the SK extension for VS Code. The extension can be a helpful tool to create plugins/skills, but it isn’t required.
 
-## Listing 5.8 Installing Semantic Kernel
+### Listing 5.8 Installing Semantic Kernel
 
 **Uninstalls any previous installations of SK**
 
-## pip uninstall semantic-kernel
+### pip uninstall semantic-kernel
 
-## git clone https://github.com/microsoft/semantic-kernel.git
+### git clone https://github.com/microsoft/semantic-kernel.git
 
-## cd semantic-kernel/python
+### cd semantic-kernel/python
 
-## pip install -e .
+### pip install -e .
 
 **Changes to the source folder**
 
@@ -4597,11 +4599,11 @@ Listing 5.9 SK_connecting.py
 
 import semantic\_kernel as sk
 
-## selected\_service = "OpenAI"
+### selected\_service = "OpenAI"
 
-## kernel = sk.Kernel()
+### kernel = sk.Kernel()
 
-## service\_id = None
+### service\_id = None
 
 **Sets the service you’re using (OpenAI or Azure OpenAI)**
 
@@ -4611,7 +4613,7 @@ if selected\_service == "OpenAI":
 
 from semantic\_kernel.connectors.ai.open\_ai import OpenAIChatCompletion
 
-## api\_key, org\_id = sk.openai\_settings\_from\_dot\_env()
+### api\_key, org\_id = sk.openai\_settings\_from\_dot\_env()
 
 service\_id = "oai\_chat\_gpt" kernel.add\_service(
 
@@ -4649,11 +4651,11 @@ service\_id=service\_id, deployment\_name=deployment, endpoint=endpoint, api\_ke
 
 **the chat service**
 
-## #This function is currently broken
+### #This function is currently broken
 
-## async def run\_prompt():
+### async def run\_prompt():
 
-## result = await kernel.invoke\_prompt(➥ prompt="recommend a movie about
+### result = await kernel.invoke\_prompt(➥ prompt="recommend a movie about
 
 ➥ time travel")
 
@@ -4669,7 +4671,7 @@ print(result)
 
 asyncio.run(run\_prompt())
 
-## ###Output
+### ###Output
 
 **asynchronously**
 
@@ -4679,7 +4681,7 @@ Run the example by pressing F5 (debugging), and you should see an output similar
 
 It’s important to note that this semantic function isn’t defined as a plugin. However, the kernel can create the function as a self-contained semantic element that can be executed against an LLM. Semantic functions can be used alone or registered as plugins, as you’ll see later. Let’s jump to the next section, where we introduce contextual variables.
 
-## 5.3.2 Semantic functions and context variables
+### 5.3.2 Semantic functions and context variables
 
 Expanding on the previous example, we can look at adding contextual variables to the semantic function. This pattern of adding placeholders to prompt templates is one we’ll review over and over. In this example, we look at a prompt template that has placeholders for subject, genre, format, and custom.
 
@@ -4689,7 +4691,7 @@ Open SK\_context\_variables.py in VS Code, as shown in the next listing. The pro
 Listing 5.10 SK_context_variables.py
 ```
 
-## #top section omitted…
+### #top section omitted…
 
 prompt = """
 
@@ -4701,11 +4703,11 @@ system:
 
 You have vast knowledge of everything and can recommend anything provided you are given the following criteria, the subject, genre, format and any other custom information.
 
-## user:
+### user:
 
 Please recommend a {{\$format}} with the subject {{\$subject}} and {{\$genre}}. Include the following custom information: {{\$custom}} """
 
-## prompt\_template\_config = sk.PromptTemplateConfig(
+### prompt\_template\_config = sk.PromptTemplateConfig(
 
 template=prompt,
 
@@ -4777,19 +4779,19 @@ format=format, genre=genre, custom=custom),
 
 ) **Sets the** print(recommendation) **kernel function arguments** # Use asyncio.run to execute the async function asyncio.run(run\_recommendation())
 
-## ###Output
+### ###Output
 
 One movie that fits the criteria of being about time travel, set in a medieval period, and being a comedy is "The Visitors" (Les Visiteurs) from 1993. This French film, directed by Jean-Marie Poiré, follows a knight and his squire who are transported to the modern era by a wizard’s spell gone wrong.…
 
 Go ahead and debug this example (F5), and wait for the output to be generated. That is the basis for setting up SK and creating and exercising semantic functions. In the next section, we move on to see how a semantic function can be registered as a skill/plugin.
 
-## 5.4 Synergizing semantic and native functions
+### 5.4 Synergizing semantic and native functions
 
 Semantic functions encapsulate a prompt/profile and execute through interaction with an LLM. Native functions are the encapsulation of code that may perform anything from scraping websites to searching the web. Both semantic and native functions can register as plugins/skills in the SK kernel.
 
 A function, semantic or native, can be registered as a plugin and used the same way we registered the earlier function directly with our API calls. When a function is registered as a plugin, it becomes accessible to chat or agent interfaces, depending on the use case. The next section looks at how a semantic function is created and registered with the kernel.
 
-## 5.4.1 Creating and registering a semantic skill/plugin
+### 5.4.1 Creating and registering a semantic skill/plugin
 
 The VS Code extension for SK provides helpful tools for creating plugins/skills. In this section, we’ll use the SK extension to create a plugin/skill and then edit the components of that extension. After that, we’ll register and execute the plugin in the SK.
 
@@ -4869,13 +4871,13 @@ You want to recommend a movie that the user has not watched before.
 
 Now, we’ll dive into the code that loads the skill/plugin and executes it in a simple example. Open the SK\_first\_skill.py file in VS Code. The following listing shows an abridged version highlighting the new sections.
 
-## Listing 5.13 SK\_first\_skill.py (abridged listing)
+### Listing 5.13 SK\_first\_skill.py (abridged listing)
 
-## kernel = sk.Kernel()
+### kernel = sk.Kernel()
 
-## plugins\_directory = "plugins"
+### plugins\_directory = "plugins"
 
-## recommender = kernel.import\_plugin\_from\_prompt\_directory(
+### recommender = kernel.import\_plugin\_from\_prompt\_directory(
 
 )
 
@@ -4885,7 +4887,7 @@ plugins\_directory, "Recommender",
 
 **the plugins folder**
 
-## recommend = recommender["Recommend\_Movies"]
+### recommend = recommender["Recommend\_Movies"]
 
 seen\_movie\_list = [
 
@@ -4893,11 +4895,11 @@ seen\_movie\_list = [
 
 ]
 
-## async def run():
+### async def run():
 
-## List of user’s previously seen movies
+### List of user’s previously seen movies
 
-## result = await kernel.invoke(
+### result = await kernel.invoke(
 
 recommend, sk.KernelArguments(
 
@@ -4911,9 +4913,9 @@ settings=execution\_settings, input=", ".join(seen\_movie\_list)
 
 asyncio.run(run())
 
-## ###Output
+### ###Output
 
-## Function is executed asynchronously.
+### Function is executed asynchronously.
 
 Based on the list of movies you've provided, it seems you have an interest in science fiction, time travel, and mind-bending narratives. Given that you've watched a mix of classics and modern films in this genre, I would recommend the following movie that you have not watched before:
 
@@ -4921,7 +4923,7 @@ Based on the list of movies you've provided, it seems you have an interest in sc
 
 Run the code (F5), and you should see an output like listing 5.13. We now have a simple semantic function that can be hosted as a plugin. However, this function requires users to input a complete list of movies they have watched. We’ll look at a means to fix this by introducing native functions in the next section.
 
-## 5.4.2 Applying native functions
+### 5.4.2 Applying native functions
 
 As stated, native functions are code that can do anything. In the following example, we’ll introduce a native function to assist the semantic function we built earlier.
 
@@ -4945,7 +4947,7 @@ class MySeenMoviesDatabase:
 
 try:
 
-## The actual function returns a list of movies in a
+### The actual function returns a list of movies in a
 
 **comma-separated string.**
 
@@ -4959,7 +4961,7 @@ except Exception as e:
 
 print(f"Error reading file: {e}") return None
 
-## Loads seen movies from the text file
+### Loads seen movies from the text file
 
 With the native function defined, we can see how it’s used by scrolling down in the file, as shown in the following listing.
 
@@ -4977,7 +4979,7 @@ plugins\_directory, "Recommender",
 
 **as shown previously**
 
-## recommend = recommender["Recommend\_Movies"]
+### recommend = recommender["Recommend\_Movies"]
 
 seen\_movies\_plugin = kernel.import\_plugin\_from\_object(
 
@@ -4985,11 +4987,11 @@ MySeenMoviesDatabase(), "SeenMoviesPlugin"
 
 )
 
-## Imports the skill into the kernel and registers the function as a plugin
+### Imports the skill into the kernel and registers the function as a plugin
 
 load\_seen\_movies = seen\_movies\_plugin["LoadSeenMovies"]
 
-## async def show\_seen\_movies():
+### async def show\_seen\_movies():
 
 **Loads the native function**
 
@@ -4997,13 +4999,13 @@ seen\_movie\_list = await load\_seen\_movies(kernel)
 
 return seen\_movie\_list
 
-## seen\_movie\_list = asyncio.run(show\_seen\_movies())
+### seen\_movie\_list = asyncio.run(show\_seen\_movies())
 
-## print(seen\_movie\_list)
+### print(seen\_movie\_list)
 
-## async def run():
+### async def run():
 
-## Executes the function and returns the list as a string
+### Executes the function and returns the list as a string
 
 result = await kernel.invoke(
 
@@ -5021,9 +5023,9 @@ settings=execution\_settings, **asynchronous** input=seen\_movie\_list), **funct
 
 print(result)
 
-## asyncio.run(run())
+### asyncio.run(run())
 
-## ###Output
+### ###Output
 
 **executes**
 
@@ -5035,7 +5037,7 @@ Based on your interest in the "The Matrix" series, it seems you enjoy science fi
 
 One important aspect to note is how the native function was imported into the kernel. The act of importing to the kernel registers that function as a plugin/skill. This means the function can be used as a skill from the kernel through other conversations or interactions. We’ll see how to embed a native function within a semantic function in the next section.
 
-## 5.4.3 Embedding native functions within semantic functions
+### 5.4.3 Embedding native functions within semantic functions
 
 There are plenty of powerful features within SK, but one beneficial feature is the ability to embed native or semantic functions within other semantic functions. The following listing shows how a native function can be embedded within a semantic function.
 
@@ -5043,7 +5045,7 @@ There are plenty of powerful features within SK, but one beneficial feature is t
 Listing 5.16 SK_semantic_native_functions.py (skprompt)
 ```
 
-## sk\_prompt = """
+### sk\_prompt = """
 
 You are a wise movie recommender and you have been asked to recommend a movie to a user.
 
@@ -5055,7 +5057,7 @@ the user has not watched before.
 
 Movie List: {{MySeenMoviesDatabase.LoadSeenMovies}}. """
 
-## The native function is referenced and identified
+### The native function is referenced and identified
 
 **by class name and function name.**
 
@@ -5083,7 +5085,7 @@ recommendation = await kernel.invoke(recommend\_function, sk.KernelArguments(),
 
 ) print(recommendation)
 
-## Executes the semantic function asynchronously
+### Executes the semantic function asynchronously
 
 \# Use asyncio.run to execute the async function asyncio.run(run\_recommendation()) ###Output
 
@@ -5095,7 +5097,7 @@ For this example to work correctly, the native function must be registered with 
 
 These simple exercises showcase ways to integrate plugins and skills into chat or agent interfaces. In the next section, we’ll look at a complete example demonstrating adding a plugin representing a service or GPT interface to a chat function.
 
-## 5.5 Semantic Kernel as an interactive service agent
+### 5.5 Semantic Kernel as an interactive service agent
 
 In chapter 1, we introduced the concept of the GPT interface—a new paradigm in connecting services and other components to LLMs via plugins and semantic layers. SK provides an excellent abstraction for converting any service to a GPT interface.
 
@@ -5133,7 +5135,7 @@ To follow along with the exercises in this section, you must register for a free
 
 Over the next set of subsections, we’ll create a GPT interface using an SK set of native functions. Then, we’ll use the SK kernel to test the interface and, later in this chapter, implement it as plugins into a chat function. In the next section, we look at building a GPT interface against the TMDB API.
 
-## 5.5.1 Building a semantic GPT interface
+### 5.5.1 Building a semantic GPT interface
 
 TMDB is an excellent service, but it provides no semantic services or services that can be plugged into ChatGPT or an agent. To do that, we must wrap the API calls that TMDB exposes in a semantic service layer.
 
@@ -5166,11 +5168,11 @@ Open the tmdb.py file in VS Code, and look at the top of the file, as shown in l
 
 **Listing 5.18 tmdb.py (top of file)**
 
-## from semantic\_kernel.functions import kernel\_funct
+### from semantic\_kernel.functions import kernel\_funct
 
-## import requests
+### import requests
 
-## import inspect
+### import inspect
 
 def print\_function\_call():
 
@@ -5196,13 +5198,13 @@ print\_function\_call() base\_url = "https://api.themoviedb.org/3" endpoint = f"
 
 **Function wrapped in semantic wrapper; should return str**
 
-## response = requests.get(endpoint)
+### response = requests.get(endpoint)
 
-## if response.status\_code == 200:
+### if response.status\_code == 200:
 
-## genres = response.json()['genres']
+### genres = response.json()['genres']
 
-## for genre in genres:
+### for genre in genres:
 
 **Calls the API endpoint, and, if good (code 200), checks for matching genre**
 
@@ -5222,25 +5224,25 @@ A few of the TMDB API calls have been mapped semantically. Listing 5.19 shows an
 Listing 5.19 tmdb.py (get_top_movies_by_genre)
 ```
 
-## @kernel\_function(
+### @kernel\_function(
 
 **Decorates the function**
 
 description="”” Gets a list of currently playing movies for a given genre””", name="get\_top\_movies\_by\_genre", input\_description="The genre of the movies to get",) def get\_top\_movies\_by\_genre(self, genre: str) -> str:
 
-## print\_function\_call()
+### print\_function\_call()
 
 **with descriptions**
 
-## genre\_id = self.get\_movie\_genre\_id(genre)
+### genre\_id = self.get\_movie\_genre\_id(genre)
 
-## if genre\_id:
+### if genre\_id:
 
-## Finds the genre id for the given genre name
+### Finds the genre id for the given genre name
 
 base\_url = "https://api.themoviedb.org/3playing\_movies\_endpoint = f"{base\_url}/movie/now\_playing?
 
-## ➥ api\_key={self.api\_key}&language=en-US" response = requests.get(
+### ➥ api\_key={self.api\_key}&language=en-US" response = requests.get(
 
 playing\_movies\_endpoint)
 
@@ -5264,7 +5266,7 @@ filtered\_movies = [movie for movie ➥ in playing\_movies if genre\_id ➥ in m
 
 **to strings**
 
-## results = ", ".join([movie['title'] for movie in
+### results = ", ".join([movie['title'] for movie in
 
 **Checks to see**
 
@@ -5284,7 +5286,7 @@ return ""
 
 Look through the various other API calls mapped semantically. As you can see, there is a well-defined pattern for converting API calls to a semantic service. Before we run the full service, we’ll test each of the functions in the next section.
 
-## 5.5.2 Testing semantic services
+### 5.5.2 Testing semantic services
 
 In a real-world application, you’ll likely want to write a complete set of unit or integration tests for each semantic service function. We won’t do that here; instead, we’ll write a quick helper script to test the various functions.
 
@@ -5296,13 +5298,13 @@ Listing 5.20 test_tmdb_service.py
 
 import semantic\_kernel as sk
 
-## from plugins.Movies.tmdb import TMDbService
+### from plugins.Movies.tmdb import TMDbService
 
 async def main():
 
 kernel = sk.Kernel()
 
-## Instantiates the kernel
+### Instantiates the kernel
 
 tmdb\_service = kernel.import\_plugin\_from\_object
 
@@ -5407,7 +5409,7 @@ Attack on Titan, My Hero Academia, Fighting Spirit, The Owl House
 
 The real power of SK is shown in this test. Notice how the TMDbService class is imported as a plugin, but we don’t have to define any plugin configurations other than what we already did? By just writing one class that wrapped a few API functions, we’ve exposed part of the TMDB API semantically. Now, with the functions exposed, we can look at how they can be used as plugins for a chat interface in the next section.
 
-## 5.5.3 Interactive chat with the semantic service layer
+### 5.5.3 Interactive chat with the semantic service layer
 
 With the TMDB functions exposed semantically, we can move on to integrating them into a chat interface. This will allow us to converse naturally in this interface to get various information, such as current top movies.
 
@@ -5431,9 +5433,9 @@ kernel, {"exclude\_plugin": ["ChatBot"]}),
 
 )
 
-## Configures the execution settings and adds filtered tools
+### Configures the execution settings and adds filtered tools
 
-## prompt\_config = sk.PromptTemplateConfig.from\_completion\_parameters(
+### prompt\_config = sk.PromptTemplateConfig.from\_completion\_parameters(
 
 max\_tokens=2000, temperature=0.7, top\_p=0.8,
 
@@ -5445,17 +5447,17 @@ chat\_system\_prompt=system\_message,
 
 )
 
-## history = ChatHistory()
+### history = ChatHistory()
 
-## Configures the prompt configuration
+### Configures the prompt configuration
 
-## Defines the input template and takes full
+### Defines the input template and takes full
 
-## strings as user input
+### strings as user input
 
-## history.add\_system\_message("You recommend movies and TV Shows.")
+### history.add\_system\_message("You recommend movies and TV Shows.")
 
-## history.add\_user\_message("Hi there, who are you?")
+### history.add\_user\_message("Hi there, who are you?")
 
 history.add\_assistant\_message(
 
@@ -5469,13 +5471,13 @@ prompt\_template\_config=prompt\_template, plugin\_name="ChatBot", function\_nam
 
 )
 
-## Creates the chat function
+### Creates the chat function
 
 Next, we can continue by scrolling in the same file to review the chat function, as shown in the following listing.
 
 **Listing 5.22 SK\_service\_chat.py (chat function)**
 
-## async def chat() -> bool:
+### async def chat() -> bool:
 
 try:
 
@@ -5483,7 +5485,7 @@ try:
 
 ![](images/page_146_equation_38.jpg)
 
-## except KeyboardInterrupt:
+### except KeyboardInterrupt:
 
 **directly from the terminal/console.**
 
@@ -5517,11 +5519,11 @@ Lastly, scroll down to the bottom of the file, and review the primary function. 
 
 **Listing 5.23 SK\_service\_chat.py (main function)**
 
-## async def main() -> None:
+### async def main() -> None:
 
-## chatting = True
+### chatting = True
 
-## context = kernel.create\_new\_context()
+### context = kernel.create\_new\_context()
 
 print("Welcome to your first AI Agent\ \n Type 'exit' to exit.\ \n Ask to get a list of currently playing movies by genre."
 
@@ -5547,15 +5549,15 @@ Run the chat interface, run the file (F5), and then ask about movies or televisi
 
 **Listing 5.24 SK\_service\_chat.py (example conversation)**
 
-## Welcome to your first AI Agent
+### Welcome to your first AI Agent
 
-## Type 'exit' to exit.
+### Type 'exit' to exit.
 
 Ask to get a list of currently playing movies by genre. User:> Input: can you give me list of the current top playing movies for the action and comedy genres?
 
-## Function name: get\_top\_movies\_by\_genre
+### Function name: get\_top\_movies\_by\_genre
 
-## Arguments: genre = action
+### Arguments: genre = action
 
 Function name: get\_movie\_genre\_id
 
@@ -5623,13 +5625,13 @@ genre = comedy Function name: get\_movie\_genre\_id Arguments: genre\_name = com
 
 8. Migration
 
-## Please note that some movies may overlap in both genres, such as
+### Please note that some movies may overlap in both genres, such as
 
-## "The Family Plan" and "Freelance ."
+### "The Family Plan" and "Freelance ."
 
 Be sure to explore the chat interface’s boundaries and what you can ask for from the TMDB service. For example, try asking for a list of genres for movies or television shows. This service is a good first try, but we can perhaps do better, as we’ll see in the next section.
 
-## 5.6 Thinking semantically when writing semantic services
+### 5.6 Thinking semantically when writing semantic services
 
 Now we’ve seen an excellent demonstration of converting an API into a semantic service interface. As it is, the functions return the titles of the top movies and television shows currently playing. However, by just returning the titles, we’re limiting the ability of the LLM to parse the results on its own.
 
@@ -5643,15 +5645,15 @@ Listing 5.25 tmdb_v2.py (get_top_movies_by_genre)
 
 def get\_top\_movies\_by\_genre(self, genre: str) -> str:
 
-## print\_function\_call()
+### print\_function\_call()
 
-## genre\_id = self.get\_movie\_genre\_id(genre)
+### genre\_id = self.get\_movie\_genre\_id(genre)
 
-## if genre\_id:
+### if genre\_id:
 
-## #same code …
+### #same code …
 
-## return json.dumps(filtered\_movies)
+### return json.dumps(filtered\_movies)
 
 else:
 
@@ -5661,13 +5663,13 @@ return ""
 
 Now open SK\_service\_chat.py in VS Code, and comment and uncomment the line shown in listing 5.26. This will then use version 2 of the TMDbService that outputs results as full JSON documents in a single string.
 
-## Listing 5.26 SK\_service\_chat.py (modifying imports)
+### Listing 5.26 SK\_service\_chat.py (modifying imports)
 
-## #from skills.Movies.tmdb import TMDbService
+### #from skills.Movies.tmdb import TMDbService
 
 **Comment out this line.**
 
-## from skills.Movies.tmdb\_v2 import TMDbService
+### from skills.Movies.tmdb\_v2 import TMDbService
 
 **Uncomment this line to use version 2 of the service.**
 
@@ -5675,9 +5677,9 @@ Rerun the SK\_service\_chat.py file in VS Code, and alter your query slightly, a
 
 **Listing 5.27 SK\_service\_chat.py (TMDb\_v2 service output)**
 
-## User:> get a list of currently playing movies for the
+### User:> get a list of currently playing movies for the
 
-## action genre and only return movies about space
+### action genre and only return movies about space
 
 **New query asks to include an additional filter for space**
 
@@ -5685,9 +5687,9 @@ Agent:> To find currently playing action movies that are specifically
 
 about space, I will need to manually filter the provided list for those that have space-related themes in their overview. Here's what fits that criteria from the list:
 
-## 1. \*\*Rebel Moon - Part One: A Child of Fire\*\*
+### 1. \*\*Rebel Moon - Part One: A Child of Fire\*\*
 
-## - Release Date: 2023-12-15
+### - Release Date: 2023-12-15
 
 \- Overview: When a peaceful colony on the edge of the galaxy finds itself threatened by the armies of the tyrannical Regent Balisarius, they dispatch Kora, a young woman with a mysterious past, to seek out warriors from neighboring planets to help them take a stand.
 
@@ -5701,19 +5703,19 @@ Because the semantic service functions now return the complete movie listing in 
 
 This last exercise demonstrated the change in mentality you need to make when writing semantic service layers. Generally, you’ll typically want to return as much information as possible. Returning more information takes advantage of the LLM abilities to filter, sort, and transform data independently. In the next chapter, we’ll explore building autonomous agents using behavior trees.
 
-## 5.7 Exercises
+### 5.7 Exercises
 
 Complete the following exercises to improve your knowledge of the material:
 
  Exercise 1—Creating a Basic Plugin for Temperature Conversion Objective—Familiarize yourself with creating a simple plugin for the OpenAI chat completions API.
 
-## Tasks:
+### Tasks:
 
 – Develop a plugin that converts temperatures between Celsius and Fahrenheit. – Test the plugin by integrating it into a simple OpenAI chat session where users can ask for temperature conversions.
 
  Exercise 2—Developing a Weather Information Plugin Objective—Learn to create a plugin that performs a unique task.
 
-## Tasks:
+### Tasks:
 
 – Create a plugin for the OpenAI chat completions API that fetches weather information from a public API.
 
@@ -5721,7 +5723,7 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 3—Crafting a Creative Semantic Function Objective—Explore the creation of semantic functions.
 
-## Tasks:
+### Tasks:
 
 – Develop a semantic function that writes a poem or tells a children’s story based on user input.
 
@@ -5729,25 +5731,25 @@ Complete the following exercises to improve your knowledge of the material:
 
  Exercise 4—Enhancing Semantic Functions with Native Functions Objective—Understand how to combine semantic and native functions.
 
-## Tasks:
+### Tasks:
 
 – Create a semantic function that uses a native function to enhance its capabilities. – For example, develop a semantic function that generates a meal plan and uses a native function to fetch nutritional information for the ingredients.
 
  Exercise 5—Wrapping an Existing Web API with Semantic Kernel Objective—Learn to wrap existing web APIs as semantic service plugins.
 
-## Tasks:
+### Tasks:
 
 – Use SK to wrap a news API and expose it as a semantic service plugin in a chat agent.
 
 – Ensure the plugin can handle user requests for the latest news articles on various topics.
 
-## Summary
+### Summary
 
  Agent actions extend the capabilities of an agent system, such as ChatGPT. This includes the ability to add plugins to ChatGPT and LLMs to function as proxies for actions.  OpenAI supports function definitions and plugins within an OpenAI API session. This includes adding function definitions to LLM API calls and understanding how these functions allow the LLM to perform additional actions.  The Semantic Kernel (SK) is an open source project from Microsoft that can be used to build AI applications and agent systems. This includes the role of semantic plugins in defining native and semantic functions.  Semantic functions encapsulate the prompt/profile template used to engage an LLM.  Native functions encapsulate code that performs or executes an action using an API or other interface.  Semantic functions can be combined with other semantic or native functions and layered within one another as execution stages.  SK can be used to create a GPT interface over the top of API calls in a semantic service layer and expose them as chat or agent interface plugins.  Semantic services represent the interaction between LLMs and plugins, as well as the practical implementation of these concepts in creating efficient AI agents.
 
-## Building autonomous assistants
+### Building autonomous assistants
 
-## This chapter covers
+### This chapter covers
 
  Behavior trees for robotics and AI apps  GPT Assistants Playground and creating assistants and actions
 
@@ -5763,7 +5765,7 @@ We’ll return to agentic actions and examine how actions can be implemented on 
 
 In the final section of the chapter, we’ll examine the use of the AgentOps platform to monitor our autonomous behavior-driven agentic systems. This will be an exciting chapter with several challenges. Let’s begin by jumping into the next section, which introduces behavior trees.
 
-## 6.1 Introducing behavior trees
+### 6.1 Introducing behavior trees
 
 Behavior trees are a long-established pattern used to control robotics and AI in games. Rodney A. Brooks first introduced the concept in his “A Robust Layered Control System for a Mobile Robot” paper in 1986. This laid the groundwork for a pattern that expanded on using the tree and node structure we have today.
 
@@ -5803,7 +5805,7 @@ Table 6.1 The primary nodes used in behavior trees
 
 The primary nodes in table 6.1 can provide enough functionality to handle numerous use cases. However, understanding behavior trees initially can be daunting. You won’t appreciate their underlying complexity until you start using them. Before we build some simple trees, we want to look at execution in more detail in the next section.
 
-## 6.1.1 Understanding behavior tree execution
+### 6.1.1 Understanding behavior tree execution
 
 Understanding how behavior trees execute is crucial to designing and implementing behavior trees. Unlike most concepts in computer science, behavior trees operate in terms of success and failure. When a node in a behavior tree executes, it will return either success or failure; this even applies to conditions and selector nodes.
 
@@ -5845,7 +5847,7 @@ pear, which returns success
 
 **and then eats the pear.**
 
-## Figure 6.2 The execution process of a simple behavior tree
+### Figure 6.2 The execution process of a simple behavior tree
 
 Behavior trees provide control over how an AI system will execute at a macro or micro level. Regarding robotics, behavior trees will typically be designed to operate at the micro level, where each action or condition is a small event, such as detecting the apple. Conversely, behavior trees can also control more macro systems, such as NPCs in games, where each action may be a combination of events, like attacking the player.
 
@@ -5853,7 +5855,7 @@ For agentic systems, behavior trees support controlling an agent or assistant at
 
 Of course, several other forms of AI control could be used to control agentic systems. The next section will examine those different systems and compare them to behavior trees.
 
-## 6.1.2 Deciding on behavior trees
+### 6.1.2 Deciding on behavior trees
 
 Numerous other AI control systems have benefits and are worth exploring in controlling agentic systems. They can demonstrate the benefits of behavior trees and provide other options for specific use cases. The behavior tree is an excellent pattern, but it isn’t the only one, and it’s worth learning about others.
 
@@ -5873,7 +5875,7 @@ Behavior trees can provide several benefits as an AI control system, including s
 
 Having made a strong case for behavior trees, we should now consider how to implement them in code. In the next section, we look at how to build a simple behavior tree, using Python code.
 
-## 6.1.3 Running behavior trees with Python and py\_trees
+### 6.1.3 Running behavior trees with Python and py\_trees
 
 Because behavior trees have been around for so long and have been incorporated into many technologies, creating a sample demonstration is very simple. Of course, the easiest way is to ask ChatGPT or your favorite AI chat tool. Listing 6.1 shows the result of using a prompt to generate the code sample and submitting figure 6.1 as the example tree. The final code had to be corrected for simple naming and parameter errors.
 
@@ -5883,7 +5885,7 @@ Because behavior trees have been around for so long and have been incorporated i
 Listing 6.1 first_btree.py
 ```
 
-## import py\_trees
+### import py\_trees
 
 class HasApple(py\_trees.behaviour.Behaviour):
 
@@ -5911,45 +5913,45 @@ return py\_trees.common.Status.FAILURE
 
 **parents**
 
-## has\_apple = HasApple(name="Has apple")
+### has\_apple = HasApple(name="Has apple")
 
-## Creates the action
+### Creates the action
 
-## and condition nodes
+### and condition nodes
 
 eat\_apple = EatApple(name="Eat apple") sequence\_1 = py\_trees.composites.Sequence(name="Sequence 1", memory=True) sequence\_1.add\_children([has\_apple, eat\_apple])
 
-## has\_pear = HasPear(name="Has pear")
+### has\_pear = HasPear(name="Has pear")
 
-## Creates the action
+### Creates the action
 
-## eat\_pear = EatPear(name="Eat pear")
+### eat\_pear = EatPear(name="Eat pear")
 
-## and condition nodes
+### and condition nodes
 
 sequence\_2 = py\_trees.composites.Sequence(name="Sequence 2", memory=True) sequence\_2.add\_children([has\_pear, eat\_pear])
 
-## root = py\_trees.composites.Selector(name="Selector", memory=True)
+### root = py\_trees.composites.Selector(name="Selector", memory=True)
 
-## root.add\_children([sequence\_1, sequence\_2])
+### root.add\_children([sequence\_1, sequence\_2])
 
-## behavior\_tree = py\_trees.trees.BehaviourTree(root)
+### behavior\_tree = py\_trees.trees.BehaviourTree(root)
 
-## Creates the whole
+### Creates the whole
 
-## behavior tree
+### behavior tree
 
-## py\_trees.logging.level = py\_trees.logging.Level.DEBUG
+### py\_trees.logging.level = py\_trees.logging.Level.DEBUG
 
-## for i in range(1, 4):
+### for i in range(1, 4):
 
 print("\n------------------ Tick {0} ------------------".format(i)) behavior\_tree.tick()
 
-## ### Start of output
+### ### Start of output
 
 ------------------ Tick 1 ------------------
 
-## Executes one step/tick on the behavior tree
+### Executes one step/tick on the behavior tree
 
 : Selector.tick(): Selector.tick() [!RUNNING->reset current\_child]: Sequence.tick(): HasApple.tick(): HasApple.stop(Status.INVALID->Status.SUCCESS): EatApple.tick()
 
@@ -5961,25 +5963,25 @@ The code in listing 6.1 represents the behavior tree in figure 6.1. You can run 
 
 Now that we have a basic understanding of behavior trees, we can move on to working with agents/assistants. Before doing that, we’ll look at a tool to help us work with OpenAI Assistants. This tool will help us wrap our first ABTs around OpenAI Assistants.
 
-## 6.2 Exploring the GPT Assistants Playground
+### 6.2 Exploring the GPT Assistants Playground
 
 For the development of this book, several GitHub projects were created to address various aspects of building agents and assistants. One such project, the GPT Assistants Playground, is built using Gradio for the interface that mimics the OpenAI Assistants Playground but with several extras added.
 
 The Playground project was developed as both a teaching and demonstration aid. Inside the project, the Python code uses the OpenAI Assistants API to create a chat interface and an agentic system to build and power assistants. There is also a comprehensive collection of actions assistants you can use, and you can easily add your own actions.
 
-## 6.2.1 Installing and running the Playground
+### 6.2.1 Installing and running the Playground
 
 The following listing shows installing and running the Playground project from the terminal. There is currently no PyPI package to install.
 
-## Listing 6.2 Installing the GPT Assistants Playground
+### Listing 6.2 Installing the GPT Assistants Playground
 
-## # change to a working folder and create a new Python virtual environment
+### # change to a working folder and create a new Python virtual environment
 
-## git clone
+### git clone
 
 ➥ https://github.com/cxbxmxcx/GPTAssistantsPlayground**Pulls the** cd GPTAssistantsPlayground **source code** pip install -r requirements.txt **from GitHub**
 
-## Installs the requirements
+### Installs the requirements
 
 **Changes directory to the**
 
@@ -5987,11 +5989,11 @@ The following listing shows installing and running the Playground project from t
 
 You can run the application from the terminal or using Visual Studio Code (VS Code), with the latter giving you more control. Before running the application, you need to set your OpenAI API key through the command line or by creating an .env file, as we’ve done a few times already. Listing 6.3 shows an example of setting the environment variable on Linux/Mac or the Git Bash shell (Windows recommended) and running the application.
 
-## Listing 6.3 Running the GPT Assistants Playground
+### Listing 6.3 Running the GPT Assistants Playground
 
-## export OPENAI\_API\_KEY="your-api-key"
+### export OPENAI\_API\_KEY="your-api-key"
 
-## python main.py
+### python main.py
 
 **Sets your API key as an**
 
@@ -6025,7 +6027,7 @@ Figure 6.3 The GPT Assistants Playground interface being used to learn math
 
 If you’ve never defined an assistant, you can create one and choose the various options and instructions you need. If you’ve visited the OpenAI Playground, you’ve already experienced a similar interface.
 
-## GPT vs. an assistant
+### GPT vs. an assistant
 
 OpenAI defines a GPT as the assistant you can run and use within the ChatGPT interface. An assistant can only be consumed through the API and requires custom code in most cases. When you run an assistant, you’re charged according to the model token usage and any special tools, including the Code Interpreter and files, whereas a GPT runs within ChatGPT and is covered by account costs.
 
@@ -6035,7 +6037,7 @@ OpenAI defines a GPT as the assistant you can run and use within the ChatGPT int
 
 Each of these features is covered in more detail over the next few sections. We’ll start with a look at using and consuming actions in the next section.
 
-## 6.2.2 Using and building custom actions
+### 6.2.2 Using and building custom actions
 
 Actions and tools are the building blocks that empower agents and assistants. Without access to tools, agents are functionless chatbots. The OpenAI platform is a leader in establishing many of the patterns for tools, as we saw in chapter 3.
 
@@ -6062,7 +6064,7 @@ Select call_assistant
 
 **and list\_assistants.**
 
-## Ask to list the assistants, and you’ll see all the assistants you've created.
+### Ask to list the assistants, and you’ll see all the assistants you've created.
 
 ![](images/page_162_image_5.jpg)
 
@@ -6082,23 +6084,23 @@ import os
 
 from playground.actions\_manager import agent\_action
 
-## automatically adds the function as an action.
+### automatically adds the function as an action.
 
 OUTPUT\_FOLDER = "assistant\_outputs"
 
-## Give your functions clear names that align with the purpose.
+### Give your functions clear names that align with the purpose.
 
 @agent\_action def save\_file(filename, content):
 
 """ Save content to a file.
 
-## The description is what the assistant uses to determine the function, so document it well.
+### The description is what the assistant uses to determine the function, so document it well.
 
-## :param filename: The name of the file including extension.
+### :param filename: The name of the file including extension.
 
-## :param content: The content to save in the file.
+### :param content: The content to save in the file.
 
-## """
+### """
 
 file\_path = os.path.join(OUTPUT\_FOLDER, filename)
 
@@ -6106,27 +6108,27 @@ with open(file\_path, "w", encoding="utf-8") as file:
 
 file.write(content) print(f"File '{filename}' saved successfully.")
 
-## Generally returns a message stating success or failure
+### Generally returns a message stating success or failure
 
 You can add any custom action you want by placing the file in the assistant\_actions folder and decorating it with the agent\_action decorator. Just make sure to give the function a good name and enter quality documentation for how the function should be used. When the Playground starts up, it loads all the actions in the folder that are decorated correctly and have descriptions/documentation.
 
 It’s that simple. You can add several custom actions as needed. In the next section, we’ll look at a special custom action that allows the assistant to run code locally.
 
-## 6.2.3 Installing the assistants database
+### 6.2.3 Installing the assistants database
 
 To run several of the examples in this chapter, you’ll need to install the assistants database. Fortunately, this can be easily done through the interface and just by asking agents. The upcoming instructions detail the process for installing the assistants and are taken directly from the GPT Assistants Playground README. You can install several of the demo assistants located in the assistants.db SQLite database:
 
-## 1 Create a new assistant, or use an existing assistant. 2 Give the assistant the create\_manager\_assistant action (found under the Actions section).
+### 1 Create a new assistant, or use an existing assistant. 2 Give the assistant the create\_manager\_assistant action (found under the Actions section).
 
 3 Ask the assistant to create the manager assistant (i.e., “please create the manager assistant”), and be sure to name the assistant “Manager Assistant.”
 
-## 4 Refresh your browser to reload the assistants selector. 5 Select the new Manager Assistant. This assistant has the instructions and actions
+### 4 Refresh your browser to reload the assistants selector. 5 Select the new Manager Assistant. This assistant has the instructions and actions
 
 that will allow it to install assistants from the assistants.db database.
 
 6 Talk to the Manager Assistant to give you a list of assistants to install, or just ask the Manager Assistant to install all available assistants.
 
-## 6.2.4 Getting an assistant to run code locally
+### 6.2.4 Getting an assistant to run code locally
 
 Getting agents and assistants to generate and run executable code has a lot of power. Unlike the Code Interpreter, running code locally provides numerous opportunities to iterate and tune quickly. We saw this earlier with AutoGen, where the agents could keep running the code until it worked as expected.
 
@@ -6163,7 +6165,7 @@ Adding actions to run code or other tasks can make assistants feel like a black 
 
 **Figure 6.6 Getting the assistant to generate and run Python code** **The “snake” game will open a new window demonstrating the code is running. Note: While the window is open, it will block the Gradio interface.**
 
-## 6.2.5 Investigating the assistant process through logs
+### 6.2.5 Investigating the assistant process through logs
 
 OpenAI added a feature into the Assistants API that allows you to listen to events and actions chained through tool/action use. This feature has been integrated into the Playground, capturing action and tool use when an assistant calls another assistant.
 
@@ -6207,13 +6209,13 @@ We haven’t reviewed the code to do all this because it’s extensive and will 
 
 **Figure 6.7 Internal assistant logs being captured**
 
-## 6.3 Introducing agentic behavior trees
+### 6.3 Introducing agentic behavior trees
 
 Agentic behavior trees (ABTs) implement behavior trees on assistant and agent systems. The key difference between regular behavior trees and ABTs is that they use prompts to direct actions and conditions. Because prompts may return a high occurrence of random results, we could also name these trees stochastic behavior trees, which do exist. For simplicity, we’ll differentiate behavior trees used to control agents, referring to them as agentic.
 
 Next, we’ll undertake an exercise to create an ABT. The finished tree will be written in Python but will require the setup and configuration of various assistants. We’ll cover how to manage assistants using the assistants themselves.
 
-## 6.3.1 Managing assistants with assistants
+### 6.3.1 Managing assistants with assistants
 
 Fortunately, the Playground can help us quickly manage and create the assistants. We’ll first install the Manager Assistant, followed by installing the predefined assistants. let’s get started with installing the Manager Assistant using the following steps:
 
@@ -6229,23 +6231,23 @@ The Manager Assistant is like an admin that has access to everything. When engag
 
 1 Select the Manager Assistant. If you’ve modified the Manager Assistant, you can delete it and reinstall it anytime. Although it’s possible to have multiple Manager Assistants, it’s not recommended.
 
-## 2 Ask the Manager Assistant what assistants can be installed by typing the following in the chat interface:
+### 2 Ask the Manager Assistant what assistants can be installed by typing the following in the chat interface:
 
 Please list all the installable assistants.
 
-## 3 Identify which assistant you want installed when you ask the Manager Assistant to install it:
+### 3 Identify which assistant you want installed when you ask the Manager Assistant to install it:
 
 Please install the Python Coding Assistant.
 
 You can manage and install any available assistants using the Playground. You can also ask the Manager Assistant to save the definitions of all your assistants as JSON:
 
-## Please save all the assistants as JSON to a file called assistants.json.
+### Please save all the assistants as JSON to a file called assistants.json.
 
 The Manager Assistant can access all actions, which should be considered unique and used sparingly. When crafting assistants, it’s best to keep them goal specific and limit the actions to just what they need. This not only avoids giving the AI too many decisions but also avoids accidents or mistakes caused by hallucinations.
 
 As we go through the remaining exercises in this chapter, you’ll likely need to install the required assistants. Alternatively, you can ask the Manager Assistant to install all available assistants. Either way, we look at creating an ABT with assistants in the next section.
 
-## 6.3.2 Building a coding challenge ABT
+### 6.3.2 Building a coding challenge ABT
 
 Coding challenges provide a good baseline for testing and evaluating agent and assistant systems. Challenges and benchmarks can quantify how well an agent or agentic system operates. We already applied coding challenges to multi-platform agents in chapter 4 with AutoGen and CrewAI.
 
@@ -6253,19 +6255,19 @@ For this coding challenge, we’re going a little further and looking at Python 
 
 **Listing 6.5 Edabit challenge: Plant the Grass**
 
-## Plant the Grass by AniXDownLoe
+### Plant the Grass by AniXDownLoe
 
 You will be given a matrix representing a field g and two numbers x, y coordinate.
 
-## There are three types of possible characters in the matrix:
+### There are three types of possible characters in the matrix:
 
 x representing a rock. o representing a dirt space. + representing a grassed space.
 
-## You have to simulate grass growing from the position (x, y).
+### You have to simulate grass growing from the position (x, y).
 
-## Grass can grow in all four directions (up, left, right, down).
+### Grass can grow in all four directions (up, left, right, down).
 
-## Grass can only grow on dirt spaces and can't go past rocks.
+### Grass can only grow on dirt spaces and can't go past rocks.
 
 Return the simulated matrix. Examples
 
@@ -6287,67 +6289,67 @@ You can use any challenge or coding exercise you want, but here are a few things
 
 Along with any challenge, you’ll also want a set of tests or assertions to confirm the solution works. On Edabit, a challenge typically provides a comprehensive set of tests. The following listing shows the additional tests provided with the challenge.
 
-## Listing 6.6 Plant the Grass tests
+### Listing 6.6 Plant the Grass tests
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxxxx","xooooox","xxxxoox","xoooxxx","xxxxxxx"],
+### ["xxxxxxx","xooooox","xxxxoox","xoooxxx","xxxxxxx"],
 
-## 1, 1),
+### 1, 1),
 
-## ["xxxxxxx","x+++++x","xxxx++x","xoooxxx","xxxxxxx"])
+### ["xxxxxxx","x+++++x","xxxx++x","xoooxxx","xxxxxxx"])
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxxxx","xoxooox","xxoooox","xooxxxx",
+### ["xxxxxxx","xoxooox","xxoooox","xooxxxx",
 
-## "xoxooox","xoxooox","xxxxxxx"],
+### "xoxooox","xoxooox","xxxxxxx"],
 
-## 2, 3), ["xxxxxxx","xox+++x","xx++++x","x++xxxx",
+### 2, 3), ["xxxxxxx","xox+++x","xx++++x","x++xxxx",
 
-## "x+xooox","x+xooox","xxxxxxx"])
+### "x+xooox","x+xooox","xxxxxxx"])
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxxx","xoxoox","xxooox","xoooox","xoooox","xxxxxx"],
+### ["xxxxxx","xoxoox","xxooox","xoooox","xoooox","xxxxxx"],
 
-## 1, 1),
+### 1, 1),
 
-## ["xxxxxx","x+xoox","xxooox","xoooox","xoooox","xxxxxx"])
+### ["xxxxxx","x+xoox","xxooox","xoooox","xoooox","xxxxxx"])
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxx","xooox","xooox","xooox","xxxxx"],
+### ["xxxxx","xooox","xooox","xooox","xxxxx"],
 
-## 1, 1),
+### 1, 1),
 
-## ["xxxxx","x+++x","x+++x","x+++x","xxxxx"])
+### ["xxxxx","x+++x","x+++x","x+++x","xxxxx"])
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxxx","xxxxox","xxooox","xoooxx","xooxxx",
+### ["xxxxxx","xxxxox","xxooox","xoooxx","xooxxx",
 
-## "xooxxx","xxooox","xxxoxx","xxxxxx"],
+### "xooxxx","xxooox","xxxoxx","xxxxxx"],
 
-## 4, 1),
+### 4, 1),
 
-## ["xxxxxx","xxxx+x","xx+++x","x+++xx","x++xxx",
+### ["xxxxxx","xxxx+x","xx+++x","x+++xx","x++xxx",
 
-## "x++xxx","xx+++x","xxx+xx","xxxxxx"])
+### "x++xxx","xx+++x","xxx+xx","xxxxxx"])
 
-## Test.assert\_equals(simulate\_grass(
+### Test.assert\_equals(simulate\_grass(
 
-## ["xxxxxxxxxxx", "xoxooooooox", "xoxoxxxxxox",
+### ["xxxxxxxxxxx", "xoxooooooox", "xoxoxxxxxox",
 
-## "xoxoxoooxox", "xoxoxoxoxox", "xoxoxoxoxox",
+### "xoxoxoooxox", "xoxoxoxoxox", "xoxoxoxoxox",
 
-## "xoxoxxxoxox", "xoxoooooxox", "xoxxxxxxxox", "xooooooooox", "xxxxxxxxxxx"], 1, 1),
+### "xoxoxxxoxox", "xoxoooooxox", "xoxxxxxxxox", "xooooooooox", "xxxxxxxxxxx"], 1, 1),
 
-## ["xxxxxxxxxxx", "x+x+++++++x", "x+x+xxxxx+x",
+### ["xxxxxxxxxxx", "x+x+++++++x", "x+x+xxxxx+x",
 
-## "x+x+x+++x+x", "x+x+x+x+x+x", "x+x+x+x+x+x",
+### "x+x+x+++x+x", "x+x+x+x+x+x", "x+x+x+x+x+x",
 
-## "x+x+xxx+x+x", "x+x+++++x+x", "x+xxxxxxx+x", "x+++++++++x", "xxxxxxxxxxx"])
+### "x+x+xxx+x+x", "x+x+++++x+x", "x+xxxxxxx+x", "x+++++++++x", "xxxxxxxxxxx"])
 
 The tests will be run as part of a two-step verification to confirm that the solution works. We’ll also use the tests and challenges as written, which will further test the AI.
 
@@ -6402,25 +6404,25 @@ root = py\_trees.composites.Sequence("RootSequence", memory=True)
 
 thread = api.create\_thread() challenge = textwrap.dedent("""
 
-## Creates a message thread that will be shared by the Hacker and Judge
+### Creates a message thread that will be shared by the Hacker and Judge
 
 """) judge\_test\_cases = textwrap.dedent("""
 
-## """)
+### """)
 
-## The challenge as shown in the example listing 6.5
+### The challenge as shown in the example listing 6.5
 
-## The tests as shown in the example listing 6.6
+### The tests as shown in the example listing 6.6
 
 hacker = create\_assistant\_action\_on\_thread(thread=thread, action\_name="Hacker", assistant\_name="Python Coding Assistant", assistant\_instructions=textwrap.dedent(f"""
 
-## Challenge goal: {challenge}
+### Challenge goal: {challenge}
 
 **Creates a message thread that will be shared by the Hacker and Judge**
 
-## Solve the challenge and output the
+### Solve the challenge and output the
 
-## The challenge as shown in the example listing 6.5
+### The challenge as shown in the example listing 6.5
 
 final solution to a file called solution.py """),
 
@@ -6434,7 +6436,7 @@ judge = create\_assistant\_action\_on\_thread(thread=thread, action\_name="Judge
 
 Load the solution from the file solution.py.
 
-## The challenge as shown in the example listing 6.5
+### The challenge as shown in the example listing 6.5
 
 Then confirm is a solution to the challenge and test it with the following test cases:
 
@@ -6456,7 +6458,7 @@ condition\_name="Verify solution", assistant\_name="Python Coding Assistant", as
 
 **Call creates a new message thread**
 
-## The challenge as shown in the example listing 6.5
+### The challenge as shown in the example listing 6.5
 
 verify that the solution is correct by running the code and confirm it passes all the test cases:
 
@@ -6472,13 +6474,13 @@ return the single word FAILURE.
 
 ) root.add\_child(verifier)
 
-## tree = py\_trees.trees.BehaviourTree(root)
+### tree = py\_trees.trees.BehaviourTree(root)
 
-## while True:
+### while True:
 
-## tree.tick()
+### tree.tick()
 
-## time.sleep(20)
+### time.sleep(20)
 
 **The sleep time can be adjusted up or down as needed and can be used to throttle the messages sent to an LLM.**
 
@@ -6498,21 +6500,21 @@ functions create\_assistant\_condition and create\_assistant\_action\_on\_thread
 
 This code uses a couple of classes to integrate the py\_trees behavior tree code and the OpenAI Assistants code wrapped in the Playground. Review the code within the project if you want to understand the lower-level details.
 
-## 6.3.3 Conversational AI systems vs. other methods
+### 6.3.3 Conversational AI systems vs. other methods
 
 We already looked at conversational multi-agent systems in chapter 4 when we looked at AutoGen. The ABT can work using a combination of conversations (over threads) and other methods, such as file sharing. Having your assistants/agents pass files around helps reduce the number of noisy and repetitive thoughts/conversations. In contrast, conversational systems benefit from potential emergent behaviors. So, using both can help evolve better control and solutions.
 
 The simple solution in listing 6.7 could be extended to handle more real-world coding challenges and perhaps even to work as a coding ABT. In the next section, we build a different ABT to handle a different problem.
 
-## 6.3.4 Posting YouTube videos to X
+### 6.3.4 Posting YouTube videos to X
 
 In this section’s exercise, we look at an ABT that can do the following:
 
-## 1 Search for videos on YouTube for a given topic and return the latest videos. 2 Download the transcripts for all the videos your search provided. 3 Summarize the transcripts. 4 Review the summarized transcripts and select a video to write an X (formerly Twitter) post about.
+### 1 Search for videos on YouTube for a given topic and return the latest videos. 2 Download the transcripts for all the videos your search provided. 3 Summarize the transcripts. 4 Review the summarized transcripts and select a video to write an X (formerly Twitter) post about.
 
 5 Write an exciting and engaging post about the video, ensuring it’s less than 280
 
-## characters. 6 Review the post and then post it on X.
+### characters. 6 Review the post and then post it on X.
 
 Figure 6.9 shows the ABT assembled with each of the different assistants. In this exercise, we use a sequence node for the root, and each assistant performs a different action. Also, to keep things simple, each assistant interaction will always occur in a new thread. This isolates each assistant’s interaction into a concise conversation that’s easier to debug if something goes wrong.
 
@@ -6553,19 +6555,19 @@ post.txt
 
 Figure 6.9 The YouTube social media ABT
 
-## 6.3.5 Required X setup
+### 6.3.5 Required X setup
 
 If you plan to run the code in this exercise, you must add your X credentials to the.env file. The .env.default file shows an example of how the credentials need to be, as shown in listing 6.8. You don’t have to enter your credentials. This means the last step, posting, will fail, but you can still look at the file (youtube\_twitter\_post.txt) to see what was generated.
 
-## Listing 6.8 Configuring credentials
+### Listing 6.8 Configuring credentials
 
-## X\_EMAIL = "twitter email here"
+### X\_EMAIL = "twitter email here"
 
-## X\_USERNAME = "twitter username here"
+### X\_USERNAME = "twitter username here"
 
-## X\_PASSWORD = "twitter password here"
+### X\_PASSWORD = "twitter password here"
 
-## YouTube search and spam
+### YouTube search and spam
 
 If you plan to run this exercise for real and let it post to your X account, be aware that YouTube has a bit of a spam problem. The assistants have been configured to try to avoid video spam, but some of it may get through. Building a working ABT that can wade through videos while avoiding spam has some suitable applications.
 
@@ -6577,13 +6579,13 @@ Listing 6.9 agentic_btree_video_poster_v1.py
 
 root = py\_trees.composites.Sequence("RootSequence", memory=True)
 
-## search\_term = "GPT Agents" search\_youtube\_action = create\_assistant\_action(action\_name=f"Search YouTube({search\_term})",
+### search\_term = "GPT Agents" search\_youtube\_action = create\_assistant\_action(action\_name=f"Search YouTube({search\_term})",
 
-## assistant\_name="YouTube Researcher v2",
+### assistant\_name="YouTube Researcher v2",
 
-## assistant\_instructions=f""" Search Term: {search\_term} Use the query "{search\_term}" to search for videos on YouTube.
+### assistant\_instructions=f""" Search Term: {search\_term} Use the query "{search\_term}" to search for videos on YouTube.
 
-## then for each video download the transcript and summarize it
+### then for each video download the transcript and summarize it
 
 for relevance to {search\_term}
 
@@ -6591,15 +6593,15 @@ be sure to include a link to each of the videos, and then save all summarization
 
 ) root.add\_child(search\_youtube\_action)
 
-## write\_post\_action = create\_assistant\_action(
+### write\_post\_action = create\_assistant\_action(
 
-## action\_name="Write Post",
+### action\_name="Write Post",
 
-## assistant\_name="Twitter Post Writer",
+### assistant\_name="Twitter Post Writer",
 
-## assistant\_instructions="""
+### assistant\_instructions="""
 
-## Load the file called youtube\_transcripts.txt,
+### Load the file called youtube\_transcripts.txt,
 
 analyze the contents for references to search term at the top and then select
 
@@ -6611,13 +6613,13 @@ If you encounter any errors, please return just the word FAILURE. """,
 
 ) root.add\_child(write\_post\_action)
 
-## post\_action = create\_assistant\_action(
+### post\_action = create\_assistant\_action(
 
-## action\_name="Post",
+### action\_name="Post",
 
-## assistant\_name="Social Media Assistant",
+### assistant\_name="Social Media Assistant",
 
-## assistant\_instructions="""
+### assistant\_instructions="""
 
 Load the file called youtube\_twitter\_post.txt and post the content to Twitter.
 
@@ -6635,7 +6637,7 @@ Figure 6.10 A sample X post from the ABT
 
 This ABT is shown for demonstration purposes and isn’t for production or long-term use. The primary features of this demonstration are to show search and loading data, summarization and filtering, then generating new content, and finally highlighting multiple custom actions and integrations with APIs.
 
-## 6.4 Building conversational autonomous multi-agents
+### 6.4 Building conversational autonomous multi-agents
 
 The conversational aspect of multi-agent systems can drive mechanisms such as feedback, reasoning, and emergent behaviors. Driving agents with ABTs that silo assistants/agents can be effective for controlling structured processes, as we saw in the YouTube posting example. However, we also don’t want to miss out on the benefits of conversation across agents/assistants.
 
@@ -6697,11 +6699,11 @@ Run the exercise by loading the file in VS Code, or execute it directly from the
 
 We’ve now seen a couple of ABTs in action and understand the nuances of using silos or conversations. The following section will teach you some techniques for building your own ABTs.
 
-## 6.5 Building ABTs with back chaining
+### 6.5 Building ABTs with back chaining
 
 Back chaining is a method derived from logic and reasoning used to help build behavior trees by working backward from the goal. This section will use the back chaining process to construct an ABT that works to achieve the goal. The following list provides a description of the process in more detail:
 
-## 1 Identify goal behavior. Start with the behavior you want the agent to perform. 2 Determine the required actions. Identify the actions that lead to the goal behavior. 3 Identify the conditions. Determine the conditions that must be met for each action to succeed. 4 Determine the mode of communication. Determine how the assistants will pass on
+### 1 Identify goal behavior. Start with the behavior you want the agent to perform. 2 Determine the required actions. Identify the actions that lead to the goal behavior. 3 Identify the conditions. Determine the conditions that must be met for each action to succeed. 4 Determine the mode of communication. Determine how the assistants will pass on
 
 information. Will the assistants be siloed or converse over threads, or is a combination of patterns better?
 
@@ -6715,7 +6717,7 @@ Let’s build an ABT using back chaining. We could tackle a variety of goals, bu
 
  Required actions: (working backwards) – Create an assistant. – Verify the assistant. – Test the assistant. – Name the assistant. – Give the assistant the relevant instructions.
 
-##  Identified condition:
+###  Identified condition:
 
 – Verify the assistant.  Determine communication patterns: To keep things interesting, we’ll run all assistants on the same message thread.
 
@@ -6725,7 +6727,7 @@ Of course, the simple solution to building the tree now is to ask ChatGPT or an 
 
 **Listing 6.11 ABT for building an assistant**
 
-## Root │
+### Root │
 
 ├── Sequence
 
@@ -6735,13 +6737,13 @@ From this point, we can start building the tree by iterating over each action an
 
 After determining the assistant, tools, and actions for each assistant and for which task, you can try to generalize things further. Think about where it may be possible to combine actions and reduce the number of assistants. It’s better to start evaluating with insufficient assistants than with too many. However, be sure to maintain the proper divisions of work as tasks: for example, testing and verification are best done with different assistants.
 
-## 6.6 Exercises
+### 6.6 Exercises
 
 Complete the following exercises to improve your knowledge of the material:
 
  Exercise 1—Creating a Travel Planner ABT Objective—Build an agentic behavior tree (ABT) to plan a travel itinerary using assistants.
 
-## Tasks:
+### Tasks:
 
 – Set up the GPT Assistants Playground on your local machine.
 
@@ -6753,7 +6755,7 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Condition: Verify the completeness and feasibility of the itinerary using another Travel Assistant. – Implement and run the ABT to create a complete travel itinerary.  Exercise 2—Building an ABT for Customer Support Automation Objective—Create an ABT that automates customer support responses using assistants.
 
-## Tasks:
+### Tasks:
 
 – Set up the GPT Assistants Playground on your local machine. – Create an ABT with the following structure:
 
@@ -6765,7 +6767,7 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Implement and run the ABT to automate the process of analyzing and responding to customer queries.  Exercise 3—Managing Inventory with an ABT Objective—Learn how to create and manage inventory levels using an ABT.
 
-## Tasks:
+### Tasks:
 
 – Set up the GPT Assistants Playground on your local machine. – Create an ABT that manages inventory for a retail business:
 
@@ -6775,7 +6777,7 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Condition: Verify that orders have been placed correctly and update inventory records. – Implement and run the ABT to manage inventory dynamically.  Exercise 4—Creating a Personal Fitness Trainer ABT Objective—Create an ABT that provides personalized fitness training plans using assistants.
 
-## Tasks:
+### Tasks:
 
 – Set up the GPT Assistants Playground on your local machine. – Create an ABT to develop a personalized fitness plan:
 
@@ -6787,7 +6789,7 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Implement and run the ABT to generate and validate a personalized fitness training plan.  Exercise 5—Using Back Chaining to Build a Financial Advisor ABT Objective—Apply back chaining to construct an ABT that provides financial advice and investment strategies.
 
-## Tasks:
+### Tasks:
 
 – Set up the GPT Assistants Playground on your local machine.
 
@@ -6797,15 +6799,15 @@ Complete the following exercises to improve your knowledge of the material:
 
 – Implement and run the ABT to generate a comprehensive financial advisory service by back chaining the construction of the base actions and conditions for the tree.
 
-## Summary
+### Summary
 
  Behavior trees are a robust and scalable AI control pattern, first introduced in robotics by Rodney A. Brooks. They are widely used in gaming and robotics for their modularity and reusability.  The primary nodes in behavior trees are the selector, sequence, condition, action, decorator, and parallel nodes. Selectors are like “or” blocks: sequence executes nodes in sequence, condition tests the state, action does the work, decorator is a wrapper, and parallel nodes allow for dual execution.  Understanding the execution flow of behavior trees can be critical to designing, building, and operating them to provide control for making clear decisionmaking paths.  The advantages of behavior trees include modularity, scalability, flexibility, debugging ease, and decoupling of decision logic, making behavior trees suitable for complex AI systems.  Setting up and running a simple behavior tree in Python requires correctly naming and documenting custom nodes.  The GPT Assistants Playground project is a Gradio-based interface that mimics the OpenAI Assistants Playground with additional features for teaching and demonstrating ABTs.  The GPT Assistants Playground allows for creating and managing custom actions, which is essential for building versatile assistants.
 
  ABTs control agents and assistants by using prompts to direct actions and conditions for assistants. ABTs use the power of LLMs to create dynamic and autonomous systems.  Back chaining is a method for constructing behavior trees by working backward from the goal behavior. This process involves identifying required actions, conditions, and communication patterns, and then constructing the tree step by step.  Agentic systems benefit from siloed and conversation patterns for communicating between entities. ABTs can benefit from combining siloed and conversational assistants to use structured processes and emergent behaviors.
 
-## Assembling and using an agent platform
+### Assembling and using an agent platform
 
-## This chapter covers
+### This chapter covers
 
  Nexus chat and dashboard interface for AI agents
 
@@ -6817,9 +6819,9 @@ After we explored some basic concepts about agents and looked at using actions w
 
 That foundation is called Nexus, an agent platform designed to be simple to learn, easy to explore, and powerful enough to build your agent systems.
 
-## 160
+### 160
 
-## 7.1 Introducing Nexus, not just another agent platform
+### 7.1 Introducing Nexus, not just another agent platform
 
 There are more than 100 AI platforms and toolkits for consuming and developing large language model (LLM) applications, ranging from toolkits such as SK or Lang-Chain to complete platforms such as AutoGen and CrewAI. This makes it difficult to decide which platform is well suited to building your own AI agents.
 
@@ -6863,7 +6865,7 @@ Planning/feedback—Represents how the agent plans and receives feedback on the 
 
 As we progress through this book, Nexus will be added to support new agent features. However, simultaneously, the intent will be to keep things relatively simple to teach many of these essential core concepts. In the next section, we’ll look at how to quickly use Nexus before going under the hood to explore features in detail.
 
-## 7.1.1 Running Nexus
+### 7.1.1 Running Nexus
 
 Nexus is primarily intended to be a teaching platform for all levels of developers. As such, it will support various deployment and usage options. In the next exercise, we’ll introduce how to get up and running with Nexus quickly.
 
@@ -6891,21 +6893,21 @@ track conversation
 
 ![](images/page_186_image_5.jpg)
 
-## Figure 7.2 Logging in or creating a new Nexus user
+### Figure 7.2 Logging in or creating a new Nexus user
 
 properly. As explained in the next section, you can run Nexus using this method or from a development workflow.
 
-## 7.1.2 Developing Nexus
+### 7.1.2 Developing Nexus
 
 While working through the exercises of this book, you’ll want to set up Nexus in development mode. That means downloading the repository directly from GitHub and working with the code.
 
 Open a new terminal, and set your working directory to the chapter\_7 source code folder. Then, set up a new Python virtual environment (version 3.10) and enter the commands shown in listing 7.2. Again, refer to appendix B if you need assistance with any previous setup.
 
-## Listing 7.2 Installing Nexus for development
+### Listing 7.2 Installing Nexus for development
 
-## git clone https://github.com/cxbxmxcx/Nexus.git
+### git clone https://github.com/cxbxmxcx/Nexus.git
 
-## pip install -e Nexus
+### pip install -e Nexus
 
 **Downloads and installs the specific branch from the repository Installs the downloaded repository as an editable package**
 
@@ -6913,7 +6915,7 @@ Open a new terminal, and set your working directory to the chapter\_7 source cod
 
 nexus run
 
-## Starts the application
+### Starts the application
 
 **Sets your OpenAI key as an environment variable or adds it to an .env file**
 
@@ -7000,11 +7002,11 @@ profile and persona
 
 **Figure 7.4 A high-level architecture diagram of the main elements of the application**
 
-## 7.2 Introducing Streamlit for chat application development
+### 7.2 Introducing Streamlit for chat application development
 
 Streamlit is a quick and powerful web interface prototyping tool designed to be used for building machine learning dashboards and concepts. It allows applications to be written completely in Python and produces a modern React-powered web interface. You can even deploy the completed application quickly to the cloud or as a standalone application.
 
-## 7.2.1 Building a Streamlit chat application
+### 7.2.1 Building a Streamlit chat application
 
 Begin by opening Visual Studio Code (VS Code) to the chapter\_07 source folder. If you’ve completed the previous exercise, you should already be ready. As always, if you need assistance setting up your environment and tools, refer to appendix B.
 
@@ -7014,9 +7016,9 @@ We’ll start by opening the chatgpt\_clone\_response.py file in VS Code. The to
 Listing 7.3 chatgpt_clone_response.py (top section)
 ```
 
-## import streamlit as st
+### import streamlit as st
 
-## from dotenv import load\_dotenv
+### from dotenv import load\_dotenv
 
 from openai import OpenAI
 
@@ -7026,25 +7028,25 @@ load\_dotenv()
 
 **variables from the.env file**
 
-## st.title("ChatGPT-like clone")
+### st.title("ChatGPT-like clone")
 
 client = OpenAI()
 
 **Configures the OpenAI client**
 
-## if "openai\_model" not in st.session\_state:
+### if "openai\_model" not in st.session\_state:
 
-## st.session\_state["openai\_model"]
+### st.session\_state["openai\_model"]
 
-## = "gpt-4-1106-preview"
+### = "gpt-4-1106-preview"
 
 **Checks the internal session state for the setting, and adds it if not there**
 
-## if "messages" not in st.session\_state:
+### if "messages" not in st.session\_state:
 
-## st.session\_state["messages"] = []
+### st.session\_state["messages"] = []
 
-## Checks for the presence of the message state; if none, adds an empty list
+### Checks for the presence of the message state; if none, adds an empty list
 
 for message in st.session\_state["messages"]:
 
@@ -7052,7 +7054,7 @@ with st.chat\_message(message["role"]):
 
 st.markdown(message["content"])
 
-## Loops through messages in the state and displays them
+### Loops through messages in the state and displays them
 
 The Streamlit app itself is stateless. This means the entire Python script will reexecute all interface components when the web page refreshes or a user selects an action. The Streamlit state allows for a temporary storage mechanism. Of course, a database needs to support more long-term storage.
 
@@ -7062,7 +7064,7 @@ Scrolling down further will yield listing 7.4, which has a slightly more complex
 
 **Listing 7.4 chatgpt\_clone\_response.py (bottom section)**
 
-## The chat input control is
+### The chat input control is
 
 if prompt := st.chat\_input("What do you need?"):
 
@@ -7072,7 +7074,7 @@ st.session\_state.messages.append({"role": "user", "content": prompt}) with st.c
 
 st.markdown(prompt)
 
-## Sets the chat message control to output as the user
+### Sets the chat message control to output as the user
 
 ```python
 with st.spinner(text="The assistant is thinking..."):
@@ -7153,7 +7155,7 @@ Figure 7.5 The simple interface and the waiting spinner
 
 What is most impressive about this demonstration is how easy it is to create a singlepage application. In the next section, we’ll continue looking at this application but with a few enhancements.
 
-## 7.2.2 Creating a streaming chat application
+### 7.2.2 Creating a streaming chat application
 
 Modern chat applications, such as ChatGPT and Gemini, mask the slowness of their models by using streaming. Streaming provides for the API call to immediately start seeing tokens as they are produced from the LLM. This streaming experience also better engages the user in how the content is generated.
 
@@ -7163,17 +7165,17 @@ Open chapter\_7/chatgpt\_clone\_streaming.py in VS Code. The relevant updates
 
 to the code are shown in listing 7.6. Using the st.write\_stream control allows the UI to stream content. This also means the Python script is blocked waiting for this control to be completed.
 
-## Listing 7.6 chatgpt\_clone\_streaming.py (relevant section)
+### Listing 7.6 chatgpt\_clone\_streaming.py (relevant section)
 
-## with st.chat\_message("assistant"):
+### with st.chat\_message("assistant"):
 
-## stream = client.chat.completions.create(
+### stream = client.chat.completions.create(
 
-## model=st.session\_state["openai\_model"],
+### model=st.session\_state["openai\_model"],
 
-## messages=[{"role": m["role"], "content": m["content"]}
+### messages=[{"role": m["role"], "content": m["content"]}
 
-## for m in st.session\_state.messages
+### for m in st.session\_state.messages
 
 ], **Sets stream to True to** stream=True, **initiate streaming on the API**
 
@@ -7183,7 +7185,7 @@ to the code are shown in listing 7.6. Using the st.write\_stream control allows 
 
 {"role": "assistant", "content": response}) **the interface**
 
-## Adds the response to the message state history after the stream completes
+### Adds the response to the message state history after the stream completes
 
 Debug the page by pressing F5 and waiting for the page to load. Enter a query, and you’ll see that the response is streamed to the window in real time, as shown in figure 7.6. With the spinner gone, the user experience is enhanced and appears more responsive.
 
@@ -7200,7 +7202,7 @@ Figure 7.6 The updated interface with streaming of the text response
 
 This section demonstrated how relatively simple it can be to use Streamlit to create a Python web interface. Nexus uses a Streamlit interface because it’s easy to use and modify with only Python. As you’ll see in the next section, it allows various configurations to support more complex applications.
 
-## 7.3 Developing profiles and personas for agents
+### 7.3 Developing profiles and personas for agents
 
 Nexus uses agent profiles to describe an agent’s functions and capabilities. Figure 7.7 reminds us of the principal agent components and how they will be structured throughout this book.
 
@@ -7287,7 +7289,7 @@ agent profile.
 
 Figure 7.8 Selecting and chatting with a new persona
 
-## 7.4 Powering the agent and understanding the agent
+### 7.4 Powering the agent and understanding the agent
 
 **engine** Agent engines power agents within Nexus. These engines can be tied to specific tool platforms, such as SK, and/or even different LLMs, such as Anthropic Claude or Google Gemini. By providing a base agent abstraction, Nexus should be able to support any tool or model now and in the future.
 
@@ -7301,7 +7303,7 @@ Listing 7.9 shows the BaseAgent class functions. When creating a new agent engin
 Listing 7.9 agent_manager.py:BaseAgent
 ```
 
-## class BaseAgent:
+### class BaseAgent:
 
 def \_\_init\_\_(self, chat\_history=None):
 
@@ -7311,17 +7313,17 @@ async def get\_response(self,
 
 user\_input, thread\_id=None):
 
-## Calls the LLM and returns a response
+### Calls the LLM and returns a response
 
 raise NotImplementedError("This method should be implemented…")
 
-## async def get\_semantic\_response(self,
+### async def get\_semantic\_response(self,
 
 prompt,
 
 thread\_id=None):
 
-## Executes
+### Executes
 
 **a semantic**
 
@@ -7329,17 +7331,17 @@ raise NotImplementedError("This method should be…")
 
 **function**
 
-## def get\_response\_stream(self,
+### def get\_response\_stream(self,
 
 user\_input, thread\_id=None):
 
-## Calls the LLM
+### Calls the LLM
 
 raise NotImplementedError("This method should be…")
 
 **and returns a response**
 
-## def append\_chat\_history(self,
+### def append\_chat\_history(self,
 
 thread\_id, user\_input, response):
 
@@ -7353,17 +7355,17 @@ self.\_chat\_history.append({"role": "user",
 
 )
 
-## def load\_chat\_history(self):
+### def load\_chat\_history(self):
 
 **Loads the chat history and allows the agent to reload various histories**
 
-## raise NotImplementedError(
+### raise NotImplementedError(
 
 "This method should be implemented…")
 
-## def load\_actions(self):
+### def load\_actions(self):
 
-## raise NotImplementedError(
+### raise NotImplementedError(
 
 **Loads the actions that the agent has available to use**
 
@@ -7381,9 +7383,9 @@ async def get\_response(self, user\_input, thread\_id=None):
 
 self.messages += [{"role": "user", "content": user\_input}] response = self.client.chat.completions.create(model=self.model, messages=self.messages,
 
-## Adds the user\_input to the message stack
+### Adds the user\_input to the message stack
 
-## The client was created earlier and is now used to
+### The client was created earlier and is now used to
 
 **create chat completions.**
 
@@ -7399,7 +7401,7 @@ Like the agent profiles, Nexus uses a plugin system that allows you to place new
 
 We won’t need to run an example because we’ve already seen how the OpenAI-Agent performs. In the next section, we’ll look at agent functions that agents can develop, add, and consume.
 
-## 7.5 Giving an agent actions and tools
+### 7.5 Giving an agent actions and tools
 
 Like the SK, Nexus supports having native (code) and semantic (prompt) functions. Unlike SK, however, defining and consuming functions within Nexus is easier. All you need to do is write functions into a Python file and place them into the nexus\_
 
@@ -7407,11 +7409,11 @@ actions folder.
 
 To see how easy it is to define functions, open the Nexus/nexus/nexus\_base/ nexus\_actions folder, and go to the test\_actions.py file. Listing 7.11 shows two function definitions. The first function is a simple example of a code/native function, and the second is a prompt/semantic function.
 
-## Listing 7.11 test\_actions.py (native/semantic function definitions)
+### Listing 7.11 test\_actions.py (native/semantic function definitions)
 
-## from nexus.nexus\_base.action\_manager import agent\_action
+### from nexus.nexus\_base.action\_manager import agent\_action
 
-## @agent\_action
+### @agent\_action
 
 def get\_current\_weather(location, unit="fahrenheit"):
 
@@ -7568,9 +7570,9 @@ available\_functions = {**Proceeds if tool calls are detected in the LLM respons
 
 action["name"]: action["pointer"] for action in self.actions
 
-## } self.messages.append(
+### } self.messages.append(
 
-## response\_message
+### response\_message
 
 **Loads pointers to the actual function implementations for code execution**
 
@@ -7584,11 +7586,11 @@ function\_to\_call = available\_functions[function\_name] function\_args = json.
 
 )
 
-## self.messages.append({
+### self.messages.append({
 
 "tool\_call\_id": tool\_call.id, "role": "tool", "name": function\_name, "content": str(function\_response),
 
-## })
+### })
 
 second\_response = self.client.chat.completions.create(
 
@@ -7627,23 +7629,23 @@ The agent answered in a
 
 **Figure 7.9 How the agent can use tools in parallel and respond with a single response**
 
-## 7.6 Exercises
+### 7.6 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Explore Streamlit Basics (Easy) Objective—Gain familiarity with Streamlit by creating a simple web application that displays text input by the user.
 
-## Tasks:
+### Tasks:
 
 – Follow the Streamlit documentation to set up a basic application. – Add a text input and a button. When the button is clicked, display the text entered by the user on the screen.  Exercise 2—Create a Basic Agent Profile Objective—Understand the process of creating and applying agent profiles in Nexus.
 
-## Tasks:
+### Tasks:
 
 – Create a new agent profile with a unique persona. This persona should have a specific theme or characteristic (e.g., a historian). – Define a basic set of responses that align with this persona. – Test the persona by interacting with it through the Nexus interface.
 
  Exercise 3—Develop a Custom Action Objective—Learn to extend the functionality of Nexus by developing a custom action.
 
-## Tasks:
+### Tasks:
 
 – Develop a new action (e.g., fetch\_current\_news) that integrates with a mock API to retrieve the latest news headlines.
 
@@ -7651,7 +7653,7 @@ Use the following exercises to improve your knowledge of the material:
 
 – Test the action in the Nexus environment to ensure it works as expected.  Exercise 4—Integrate a Third-Party API Objective—Enhance the capabilities of a Nexus agent by integrating a real third-party API.
 
-## Tasks:
+### Tasks:
 
 – Choose a public API (e.g., weather or news API), and create a new action that fetches data from this API.
 
@@ -7659,13 +7661,13 @@ Use the following exercises to improve your knowledge of the material:
 
 – Test the integration thoroughly within Nexus.
 
-## Summary
+### Summary
 
  Nexus is an open source agent development platform used in conjunction with this book. It’s designed to develop, test, and host AI agents and is built on Streamlit for creating interactive dashboards and chat interfaces.  Streamlit, a Python web application framework, enables the rapid development of user-friendly dashboards and chat applications. This framework facilitates the exploration and interaction with various agent features in a streamlined manner.  Nexus supports creating and customizing agent profiles and personas, allowing users to define their agents’ personalities and behaviors. These profiles dictate how agents interact with and respond to user inputs.  The Nexus platform allows for developing and integrating semantic (promptbased) and native (code-based) actions and tools within agents. This enables the creation of highly functional and responsive agents.  As an open source platform, Nexus is designed to be extensible, encouraging contributions and the addition of new features, tools, and agent capabilities by the community.  Nexus is flexible, supporting various deployment options, including a web interface, API, and a Discord bot in future iterations, accommodating a wide range of development and testing needs.
 
-## Understanding agent memory and knowledge
+### Understanding agent memory and knowledge
 
-## This chapter covers
+### This chapter covers
 
  Retrieval in knowledge/memory in AI functions  Building retrieval augmented generation workflows with LangChain
 
@@ -7677,7 +7679,7 @@ Now that we’ve explored agent actions using external tools, such as plugins in
 
 **180**
 
-## 8.1 Understanding retrieval in AI applications
+### 8.1 Understanding retrieval in AI applications
 
 Retrieval in agent and chat applications is a mechanism for obtaining knowledge to keep in storage that is typically external and long-lived. Unstructured knowledge includes conversation or task histories, facts, preferences, or other items necessary for contextualizing a prompt. Structured knowledge, typically stored in databases or files, is accessed through native functions or plugins.
 
@@ -7740,7 +7742,7 @@ The prompt engineering strategies shown in figure 8.1 can be applied to memory a
 
 The retrieval mechanism, called retrieval augmented generation (RAG), has become a standard for providing relevant context to a prompt. The exact mechanism that powers RAG also powers memory/knowledge, and it’s essential to understand how it works. In the next section, we’ll examine what RAG is.
 
-## 8.2 The basics of retrieval augmented generation (RAG)
+### 8.2 The basics of retrieval augmented generation (RAG)
 
 RAG has become a popular mechanism for supporting document chat or questionand-answer chat. The system typically works by a user supplying a relevant document, such as a PDF, and then using RAG and a large language model (LLM) to query the document.
 
@@ -7855,13 +7857,13 @@ Figure 8.3 Memory retrieval for augmented generation uses the same embedding pat
 
 The retrieval pattern and document indexing are nuanced and require careful consideration to be employed successfully. This requires understanding how data is stored and retrieved, which we’ll start to unfold in the next section.
 
-## 8.3 Delving into semantic search and document indexing
+### 8.3 Delving into semantic search and document indexing
 
 Document indexing transforms a document’s information to be more easily recovered. How the index will be queried or searched also plays a factor, whether searching for a particular set of words or wanting to match phrase for phrase.
 
 A semantic search is a search for content that matches the searched phrase by words and meaning. The ability to search by meaning, semantically, is potent and worth investigating in some detail. In the next section, we look at how vector similarity search can lay the framework for semantic search.
 
-## 8.3.1 Applying vector similarity search
+### 8.3.1 Applying vector similarity search
 
 Let’s look now at how a document can be transformed into a semantic vector, or a representation of text that can then be used to perform distance or similarity matching. There are numerous ways to convert text into a semantic vector, so we’ll look at a simple one.
 
@@ -7871,11 +7873,11 @@ Now open the document\_vector\_similarity.py file in VS Code, and review the top
 
 **Listing 8.1 document\_vector\_similarity (transform to vector)**
 
-## import plotly.graph\_objects as go
+### import plotly.graph\_objects as go
 
-## from sklearn.feature\_extraction.text import TfidfVectorizer
+### from sklearn.feature\_extraction.text import TfidfVectorizer
 
-## from sklearn.metrics.pairwise import cosine\_similarity
+### from sklearn.metrics.pairwise import cosine\_similarity
 
 documents = [
 
@@ -7893,23 +7895,23 @@ vectorizer = TfidfVectorizer() X = vectorizer.fit\_transform(documents)
 
 Let’s break down TF–IDF into its two components using the sample sentence, “The sky is blue and beautiful,” and focusing on the word blue.
 
-## TERM FREQUENCY (TF)
+### TERM FREQUENCY (TF)
 
 Term Frequency measures how frequently a term occurs in a document. Because we’re considering only a single document (our sample sentence), the simplest form of the TF for blue can be calculated as the number of times blue appears in the document divided by the total number of words in the document. Let’s calculate it:
 
-## Number of times blue appears in the document: 1
+### Number of times blue appears in the document: 1
 
-## Total number of words in the document: 6
+### Total number of words in the document: 6
 
 ![](images/page_208_equation_7.jpg)
 
-## INVERSE DOCUMENT FREQUENCY (IDF)
+### INVERSE DOCUMENT FREQUENCY (IDF)
 
 Inverse Document Frequency measures how important a term is within the entire corpus. It’s calculated by dividing the total number of documents by the number of documents containing the term and then taking the logarithm of that quotient:
 
 IDF = log(Total number of documents ÷ Number of documents containing the word) In this example, the corpus is a small collection of eight documents, and blue appears in four of these documents.
 
-## TF–IDF CALCULATION
+### TF–IDF CALCULATION
 
 ![](images/page_208_equation_12.jpg)
 
@@ -7967,7 +7969,7 @@ Listing 8.2 shows how the cosine similarities are computed using the cosine\_sim
 
 cosine\_similarities = cosine\_similarity(X)
 
-## while True:
+### while True:
 
 **Computes the document**
 
@@ -7975,13 +7977,13 @@ cosine\_similarities = cosine\_similarity(X)
 
 selected\_document\_index = input(f"Enter a document number ➥ (0-{len(documents)-1}) or 'exit' to quit: ").strip()
 
-## The main input loop
+### The main input loop
 
-## if selected\_document\_index.lower() == 'exit':
+### if selected\_document\_index.lower() == 'exit':
 
 break
 
-## if not selected\_document\_index.isdigit() or ➥ not 0 <= int(selected\_document\_index) < len(documents):
+### if not selected\_document\_index.isdigit() or ➥ not 0 <= int(selected\_document\_index) < len(documents):
 
 print("Invalid input. Please enter a valid document number.") continue
 
@@ -7995,11 +7997,11 @@ selected\_document\_similarities =
 
 cosine\_similarities[selected\_document\_index]
 
-## # code to plot document similarities omitted
+### # code to plot document similarities omitted
 
-## Extracts the computed similarities
+### Extracts the computed similarities
 
-## against all documents
+### against all documents
 
 Figure 8.5 shows the output of running the sample in VS Code (F5 for debugging mode). After you select a document, you’ll see the similarities between the various documents in the set. A document will have a cosine similarity of 1 with itself. Note that you won’t see a negative similarity because of the TF–IDF vectorization. We’ll look later at other, more sophisticated means of measuring semantic similarity.
 
@@ -8017,7 +8019,7 @@ measure between document vectors.
 
 Figure 8.5 The cosine similarity between selected documents and the document set
 
-## 8.3.2 Vector databases and similarity search
+### 8.3.2 Vector databases and similarity search
 
 After vectorizing documents, they can be stored in a vector database for later similarity searches. To demonstrate how this works, we can efficiently replicate a simple vector database in Python code.
 
@@ -8027,13 +8029,13 @@ Open document\_vector\_database.py in VS Code, as shown in listing 8.3. This cod
 Listing 8.3 document_vector_database.py
 ```
 
-## # code above omitted
+### # code above omitted
 
-## vectorizer = TfidfVectorizer()
+### vectorizer = TfidfVectorizer()
 
 X = vectorizer.fit\_transform(documents) vector\_database = X.toarray()
 
-## def cosine\_similarity\_search(query,
+### def cosine\_similarity\_search(query,
 
 database, vectorizer, top\_n=5):
 
@@ -8047,7 +8049,7 @@ query\_vec = vectorizer.transform([query]).toarray() similarities = cosine\_simi
 
 top\_indices = np.argsort(-similarities)[:top\_n] # Top n indices return [(idx, similarities[idx]) for idx in top\_indices]
 
-## while True:
+### while True:
 
 query = input("Enter a search query (or 'exit' to stop): ") if query.lower() == 'exit':
 
@@ -8055,13 +8057,13 @@ break **The main input loop**
 
 top\_n = int(input("How many top matches do you want to see? ")) search\_results = cosine\_similarity\_search(query,
 
-## print("Top Matched Documents:")
+### print("Top Matched Documents:")
 
 vector\_database,
 
 vectorizer, top\_n)
 
-## for idx, score in search\_results: print(f"- {documents[idx]} (Score: {score:.4f})")
+### for idx, score in search\_results: print(f"- {documents[idx]} (Score: {score:.4f})")
 
 print("\n") ###Output Enter a search query (or 'exit' to stop): blue How many top matches do you want to see? 3 Top Matched Documents: - The sky is blue and beautiful. (Score: 0.4080) - Love this blue and beautiful sky! (Score: 0.3439) - The brown fox is quick and the blue dog is lazy! (Score: 0.2560)
 
@@ -8069,7 +8071,7 @@ print("\n") ###Output Enter a search query (or 'exit' to stop): blue How many to
 
 Run this exercise to see the output (F5 in VS Code). Enter any text you like, and see the results of documents being returned. This search form works well for matching words and phrases with similar words and phrases. This form of search misses the word context and meaning from the document. In the next section, we’ll look at a way of transforming documents into vectors that better preserves their semantic meaning.
 
-## 8.3.3 Demystifying document embeddings
+### 8.3.3 Demystifying document embeddings
 
 TF–IDF is a simple form that tries to capture semantic meaning in documents. However, it’s unreliable because it only counts word frequency and doesn’t understand the relationships between words. A better and more modern method uses document embedding, a form of document vectorizing that better preserves the semantic meaning of the document.
 
@@ -8081,11 +8083,11 @@ In our next scenario, we’ll use an OpenAI embedding model. These models are ty
 Listing 8.4 document_visualizing_embeddings.py (relevant sections)
 ```
 
-## load\_dotenv()
+### load\_dotenv()
 
-## api\_key = os.getenv('OPENAI\_API\_KEY')
+### api\_key = os.getenv('OPENAI\_API\_KEY')
 
-## if not api\_key:
+### if not api\_key:
 
 **Join all the items on the string ', '.**
 
@@ -8097,15 +8099,15 @@ def get\_embedding(text, model="text-embedding-ada-002"):
 
 text = text.replace("\n", " ") return client.embeddings.create(input=[text], model=model).data[0].embedding
 
-## # Sample documents (omitted)
+### # Sample documents (omitted)
 
 **Uses the OpenAI client to create the embedding**
 
 embeddings = [get\_embedding(doc) for doc in documents] print(embeddings\_array.shape)
 
-## embeddings\_array = np.array(embeddings)
+### embeddings\_array = np.array(embeddings)
 
-## pca = PCA(n\_components=3)
+### pca = PCA(n\_components=3)
 
 **Generates embeddings for each document of size 1536 dimensions**
 
@@ -8134,7 +8136,7 @@ Figure 8.6 Embeddings in 3D, showing how similar semantic documents are grouped
 
 The choice of which embedding model or service you use is up to you. The OpenAI embedding models are considered the best for general semantic similarity. This has made these models the standard for most memory and retrieval applications. With our understanding of how text can be vectorized with embeddings and stored in a vector database, we can move on to a more realistic example in the next section.
 
-## 8.3.4 Querying document embeddings from Chroma
+### 8.3.4 Querying document embeddings from Chroma
 
 We can combine all the pieces and look at a complete example using a local vector database called Chroma DB. Many vector database options exist, but Chroma DB is an excellent local vector store for development or small-scale projects. There are also plenty of more robust options that you can consider later.
 
@@ -8146,7 +8148,7 @@ Cosine Distance(A,B) = 1 – Cosine Similarity(A,B) This means that cosine dista
 
 embeddings = [get\_embedding(doc) for doc in documents] ids = [f"id{i}" for i in range(len(documents))]
 
-## chroma\_client = chromadb.Client()
+### chroma\_client = chromadb.Client()
 
 **Generates embeddings for each document and assigns an ID**
 
@@ -8158,17 +8160,17 @@ embeddings=embeddings, documents=documents, ids=ids
 
 )
 
-## def query\_chromadb(query, top\_n=2):
+### def query\_chromadb(query, top\_n=2):
 
-## query\_embedding = get\_embedding(query)
+### query\_embedding = get\_embedding(query)
 
-## results = collection.query(
+### results = collection.query(
 
-## query\_embeddings=[query\_embedding],
+### query\_embeddings=[query\_embedding],
 
-## n\_results=top\_n
+### n\_results=top\_n
 
-## Creates a Chroma DB client and a collection
+### Creates a Chroma DB client and a collection
 
 **Adds document embeddings to the collection**
 
@@ -8178,7 +8180,7 @@ embeddings=embeddings, documents=documents, ids=ids
 
 zip(results['ids'][0], results['distances'][0], results['documents'][0])]
 
-## while True:
+### while True:
 
 query = input("Enter a search query (or 'exit' to stop): ") if query.lower() == 'exit':
 
@@ -8202,7 +8204,7 @@ ID:id7 TEXT: The dog is lazy but the brown fox is quick! SCORE: 0.24 ID:id5 TEXT
 
 As the earlier scenario demonstrated, you can now query the documents using semantic meaning rather than just key terms or phrases. These scenarios should now provide the background to see how the retrieval pattern works at a low level. In the next section, we’ll see how the retrieval pattern can be employed using LangChain.
 
-## 8.4 Constructing RAG with LangChain
+### 8.4 Constructing RAG with LangChain
 
 LangChain began as an open source project specializing in abstracting the retrieval pattern across multiple data sources and vector stores. It has since morphed into much more, but foundationally, it still provides excellent options for implementing retrieval.
 
@@ -8236,7 +8238,7 @@ break the chunks
 
 We’ll examine how to implement each of these steps using LangChain and understand the nuances and details accompanying this implementation. In the next section, we’ll start by splitting and loading documents with LangChain.
 
-## 8.4.1 Splitting and loading documents with LangChain
+### 8.4.1 Splitting and loading documents with LangChain
 
 Retrieval mechanisms augment the context of a given prompt with specific information relevant to the request. For example, you may request detailed information about a local document. With earlier language models, submitting the whole document as part of the prompt wasn’t an option due to token limitations.
 
@@ -8281,27 +8283,27 @@ from langchain.text\_splitter import RecursiveCharacterTextSplitter
 
 #previous code
 
-## loader = UnstructuredHTMLLoader(
+### loader = UnstructuredHTMLLoader(
 
 "sample\_documents/mother\_goose.html")
 
-## data = loader.load
+### data = loader.load
 
 **Loads the document as HTML**
 
 text\_splitter = RecursiveCharacterTextSplitter(chunk\_size=100, chunk\_overlap=25, length\_function=len, add\_start\_index=True,
 
-## Loads the document
+### Loads the document
 
 **Splits the document into blocks of text 100 characters long with a 25-character overlap**
 
 ) documents = text\_splitter.split\_documents(data)
 
-## documents = [doc.page\_content ➥ for doc in documents] [100:350]
+### documents = [doc.page\_content ➥ for doc in documents] [100:350]
 
 **Embeds only 250 chunks, which is cheaper and faster**
 
-## embeddings = [get\_embedding(doc) for doc in documents] ids = [f"id{i}" for i in range(len(documents))]
+### embeddings = [get\_embedding(doc) for doc in documents] ids = [f"id{i}" for i in range(len(documents))]
 
 **Returns the embedding for each document**
 
@@ -8317,7 +8319,7 @@ Go ahead and run the langchain\_load\_splitting.py file in VS Code (F5). Enter a
 
 Perhaps the most critical element to building proper retrieval is the process of document splitting. You can use numerous methods to split a document, including multiple concurrent methods. More than one method passes and splits the document for numerous embedding views of the same document. In the next section, we’ll examine a more general technique for splitting documents, using tokens and tokenization.
 
-## 8.4.2 Splitting documents by token with LangChain
+### 8.4.2 Splitting documents by token with LangChain
 
 Tokenization is the process of breaking text into word tokens. Where a word token represents a succinct element in the text, a token could be a word like hold or even a symbol like the left curly brace ({), depending on what’s relevant.
 
@@ -8331,51 +8333,51 @@ Listing 8.7 langchain_token_splitting.py (relevant new code)
 
 loader = UnstructuredHTMLLoader("sample\_documents/mother\_goose.html")
 
-## data = loader.load()
+### data = loader.load()
 
 text\_splitter = CharacterTextSplitter.from\_tiktoken\_encoder(chunk\_size=50, chunk\_overlap=10
 
 )
 
-## documents = text\_splitter.split\_documents(data)
+### documents = text\_splitter.split\_documents(data)
 
 **Updates to 50 tokens and overlap of 10 tokens**
 
-## documents = [doc for doc in documents][8:94]
+### documents = [doc for doc in documents][8:94]
 
 db = Chroma.from\_documents(documents, OpenAIEmbeddings())
 
 **Selects just the documents that contain rhymes**
 
-## def query\_documents(query, top\_n=2):
+### def query\_documents(query, top\_n=2):
 
-## docs = db.similarity\_search(query, top\_n)
+### docs = db.similarity\_search(query, top\_n)
 
-## return docs
+### return docs
 
-## ###Output
+### ###Output
 
-## Created a chunk of size 68,
+### Created a chunk of size 68,
 
 **Uses the database’s similarity search**
 
-## which is longer than the specified 50
+### which is longer than the specified 50
 
-## Created a chunk of size 67,
+### Created a chunk of size 67,
 
-## which is longer than the specified 50
+### which is longer than the specified 50
 
 **Breaks into irregular size chunks because of the whitespace**
 
-## Enter a search query (or 'exit' to stop):
+### Enter a search query (or 'exit' to stop):
 
 who kissed the girls and made them cry?
 
 How many top matches do you want to see? 3 Top Matched Documents: Document 1: GEORGY PORGY
 
-## Georgy Porgy, pudding and pie,
+### Georgy Porgy, pudding and pie,
 
-## Kissed the girls and made them cry.
+### Kissed the girls and made them cry.
 
 Run the langchain\_token\_splitting.py code in VS Code (F5). You can use the query we used last time or your own. Notice how the results are significantly better than the previous exercise. However, the results are still suspect because the query uses several similar words in the same order.
 
@@ -8383,19 +8385,19 @@ A better test would be to try a semantically similar phrase but one that uses di
 
 **Listing 8.8 Query: Who made the girls cry?**
 
-## Enter a search query (or 'exit' to stop): Who made the girls cry?
+### Enter a search query (or 'exit' to stop): Who made the girls cry?
 
-## How many top matches do you want to see? 3
+### How many top matches do you want to see? 3
 
-## Top Matched Documents:
+### Top Matched Documents:
 
-## Document 1: WILLY, WILLY
+### Document 1: WILLY, WILLY
 
 Willy, Willy Wilkin…
 
 This exercise shows how various retrieval methods can be employed to return documents semantically. With this base established, we can see how RAG can be applied to knowledge and memory systems. The following section will discuss RAG as it applies to knowledge of agents and agentic systems.
 
-## 8.5 Applying RAG to building agent knowledge
+### 8.5 Applying RAG to building agent knowledge
 
 Knowledge in agents encompasses employing RAG to search semantically across unstructured documents. These documents could be anything from PDFs to Microsoft Word documents and all text, including code. Agentic knowledge also includes using unstructured documents for Q&A, reference lookup, information augmentation, and other future patterns.
 
@@ -8405,13 +8407,13 @@ To install Nexus for just this chapter, see listing 8.9. Open a terminal within 
 
 **Listing 8.9 Installing Nexus**
 
-## # to install and run pip install git+https://github.com/cxbxmxcx/Nexus.git
+### # to install and run pip install git+https://github.com/cxbxmxcx/Nexus.git
 
-## nexus run # install in development mode git clone https://github.com/cxbxmxcx/Nexus.git
+### nexus run # install in development mode git clone https://github.com/cxbxmxcx/Nexus.git
 
-## # Install the cloned repository in editable mode
+### # Install the cloned repository in editable mode
 
-## pip install -e Nexus
+### pip install -e Nexus
 
 Regardless of which method you decide to run the app in after you log in, navigate to the Knowledge Store Manager page, as shown in figure 8.9. Create a new Knowledge
 
@@ -8515,7 +8517,7 @@ class in the knowledge\_manager.py file.
 
 While the retrieval patterns for knowledge and memory are quite similar for augmentation, the two patterns differ when it comes to populating the stores. In the next section, we’ll explore what makes memory in agents unique.
 
-## 8.6 Implementing memory in agentic systems
+### 8.6 Implementing memory in agentic systems
 
 Memory in agents and AI applications is often described in the same terms as cognitive memory functions. Cognitive memory describes the type of memory we use to remember what we did 30 seconds ago or how tall we were 30 years ago. Computer memory is also an essential element of agent memory, but one we won’t consider in this section.
 
@@ -8627,7 +8629,7 @@ Figure 8.14 Basic memory retrieval and augmentation workflow
 
 Nexus provides a mechanism like the knowledge store, allowing users to create memory stores that can be configured for various uses and applications. It also supports some of the more advanced memory forms highlighted in figure 8.13. The following section will examine how basic memory stores work in Nexus.
 
-## 8.6.1 Consuming memory stores in Nexus
+### 8.6.1 Consuming memory stores in Nexus
 
 Memory stores operate and are constructed like knowledge stores in Nexus. They both heavily rely on the retrieval pattern. What differs is the extra steps memory systems take to build new memories.
 
@@ -8660,7 +8662,7 @@ Listing 8.10 shows the conversational memory function used to extract informatio
 
 **Listing 8.10 Conversational memory function**
 
-## Summarize the conversation and create a set of statements that summarize
+### Summarize the conversation and create a set of statements that summarize
 
 the conversation. Return a JSON object with the following keys: 'summary'. Each key should have a list of statements that are relevant to that category. Return only the JSON object and nothing else.
 
@@ -8683,7 +8685,7 @@ engine that supports memory.
 
 This is an example of a basic memory pattern that extracts facts/preferences from conversations and stores them in a vector database as memories. Numerous other implementations of memory follow those displayed earlier in figure 8.13. We’ll implement those in the next section.
 
-## 8.6.2 Semantic memory and applications to semantic, episodic, and procedural memory
+### 8.6.2 Semantic memory and applications to semantic, episodic, and procedural memory
 
 Psychologists categorize memory into multiple forms, depending on what information is remembered. Semantic, episodic, and procedural memory all represent different types of information. Episodic memories are about events, procedural memories are about the process or steps, and semantic represents the meaning and could include feelings or emotions. Other forms of memory (geospatial is another), aren’t described here but could be.
 
@@ -8790,7 +8792,7 @@ Figure 8.19 Comparing memories for the same information given two different memo
 
 Memory and knowledge can significantly assist an agent with various application types. Indeed, a single memory/knowledge store could feed one or multiple agents, allowing for further specialized interpretations of both types of stores. We’ll finish out the chapter by discussing memory/knowledge compression next.
 
-## 8.7 Understanding memory and knowledge compression
+### 8.7 Understanding memory and knowledge compression
 
 Much like our own memory, memory stores can become cluttered with redundant information and numerous unrelated details over time. Internally, our minds deal with memory clutter by compressing or summarizing memories. Our minds remember more significant details over less important ones, and memories accessed more frequently.
 
@@ -8864,33 +8866,33 @@ compression may take several minutes
 
 inspection of the items in a store contains repetitive or duplicate information, it’s a good time for compression. The following is a summary of use cases for applications that would benefit from compression.
 
-## THE CASE FOR KNOWLEDGE COMPRESSION
+### THE CASE FOR KNOWLEDGE COMPRESSION
 
 Knowledge retrieval and augmentation have also been shown to benefit significantly from compression. Results will vary by use case, but generally, the more verbose the source of knowledge, the more it will benefit from compression. Documents that feature literary prose, such as stories and novels, will benefit more than, say, a base of code. However, if the code is likewise very repetitive, compression could also be shown to be beneficial.
 
-## THE CASE FOR HOW OFTEN YOU APPLY COMPRESSION
+### THE CASE FOR HOW OFTEN YOU APPLY COMPRESSION
 
 Memory will often benefit from the periodic compression application, whereas knowledge stores typically only help on the first load. How frequently you apply compression will greatly depend on the memory use, frequency, and quantity.
 
-## THE CASE FOR APPLYING COMPRESSION MORE THAN ONCE
+### THE CASE FOR APPLYING COMPRESSION MORE THAN ONCE
 
 Multiple passes of compression at the same time has been shown to improve retrieval performance. Other patterns have also suggested using memory or knowledge at various levels of compression. For example, a knowledge store is compressed two times, resulting in three different levels of knowledge.
 
-## THE CASE FOR BLENDING KNOWLEDGE AND MEMORY COMPRESSION
+### THE CASE FOR BLENDING KNOWLEDGE AND MEMORY COMPRESSION
 
 If a system is specialized to a particular source of knowledge and that system also employs memories, there may be further optimization to consolidate stores. Another approach is to populate memory with the starting knowledge of a document directly.
 
-## THE CASE FOR MULTIPLE MEMORY OR KNOWLEDGE STORES
+### THE CASE FOR MULTIPLE MEMORY OR KNOWLEDGE STORES
 
 In more advanced systems, we’ll look at agents employing multiple memory and knowledge stores relevant to their workflow. For example, an agent could employ individual memory stores as part of its conversations with individual users, perhaps including the ability to share different groups of memory with different groups of individuals. Memory and knowledge retrieval are cornerstones of agentic systems, and we can now summarize what we covered and review some learning exercises in the next section.
 
-## 8.8 Exercises
+### 8.8 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Load and Split a Different Document (Intermediate) Objective—Understand the effect of document splitting on retrieval efficiency by using LangChain.
 
-## Tasks:
+### Tasks:
 
 – Select a different document (e.g., a news article, a scientific paper, or a short story).
 
@@ -8898,7 +8900,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 2—Experiment with Semantic Search (Intermediate) Objective—Compare the effectiveness of various vectorization techniques by performing semantic searches.
 
-## Tasks:
+### Tasks:
 
 – Choose a set of documents for semantic search.
 
@@ -8908,7 +8910,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 3—Implement a Custom RAG Workflow (Advanced) Objective—Apply theoretical knowledge of RAG in a practical context using LangChain.
 
-## Tasks:
+### Tasks:
 
 – Choose a specific application (e.g., customer service inquiries or academic research queries).
 
@@ -8918,11 +8920,11 @@ Use the following exercises to improve your knowledge of the material:
 
 Objective—Understand how different splitting patterns and compression affect knowledge retrieval.
 
-## Tasks:
+### Tasks:
 
 – Build a knowledge store, and populate it with a couple of documents. – Experiment with different forms of splitting/chunking patterns, and analyze their effect on retrieval. – Compress the knowledge store, and observe the effects on query performance.  Exercise 5—Build and Test Various Memory Stores (Advanced) Objective—Understand the uniqueness and use cases of different memory store types.
 
-## Tasks:
+### Tasks:
 
 – Build various forms of memory stores (conversational, semantic, episodic, and procedural).
 
@@ -8930,15 +8932,15 @@ Objective—Understand how different splitting patterns and compression affect k
 
 – Compress the memory store, and analyze the effect on memory retrieval.
 
-## Summary
+### Summary
 
  Memory in AI applications differentiates between unstructured and structured memory, highlighting their use in contextualizing prompts for more relevant interactions.  Retrieval augmented generation (RAG) is a mechanism for enhancing prompts with context from external documents, using vector embeddings and similarity search to retrieve relevant content.  Semantic search with document indexing converts documents into semantic vectors using TF–IDF and cosine similarity, enhancing the capability to perform semantic searches across indexed documents.  Vector databases and similarity search stores document vectors in a vector database, facilitating efficient similarity searches and improving retrieval accuracy.  Document embeddings capture semantic meanings, using models such as OpenAI’s models to generate embeddings that preserve a document’s context and facilitate semantic similarity searches.  LangChain provides several tools for performing RAG, and it abstracts the retrieval process, allowing for easy implementation of RAG and memory systems across various data sources and vector stores.  Short-term and long-term memory in LangChain implements conversational memory within LangChain, distinguishing between short-term buffering patterns and long-term storage solutions.
 
  Storing document vectors in databases for efficient similarity searches is crucial for implementing scalable retrieval systems in AI applications.  Agent knowledge directly relates to the general RAG pattern of performing question and answer on documents or other textual information.  Agent memory is a pattern related to RAG that captures the agentic interactions with users, itself, and other systems.  Nexus is a platform that implements agentic knowledge and memory systems, including setting up knowledge stores for document retrieval and memory stores for various forms of memory.  Semantic memory augmentation (semantic memory) differentiates between various types of memories (semantic, episodic, procedural). It implements them through semantic augmentation, enhancing agents’ ability to recall and use information relevantly specific to the nature of the memories.  Memory and knowledge compression are techniques for condensing information stored in memory and knowledge systems, improving retrieval efficiency and relevancy through clustering and summarization.
 
-## Mastering agent prompts with prompt flow
+### Mastering agent prompts with prompt flow
 
-## This chapter covers
+### This chapter covers
 
  Understanding systematic prompt engineering and setting up your first prompt flow
 
@@ -8956,7 +8958,7 @@ Test Changes Systematically is such a core facet of prompt engineering that Micr
 
 **212**
 
-## 9.1 Why we need systematic prompt engineering
+### 9.1 Why we need systematic prompt engineering
 
 Prompt engineering, by its nature, is an iterative process. When building a prompt, you’ll often iterate and evaluate. To see this concept in action, consider the simple application of prompt engineering to a ChatGPT question.
 
@@ -9111,7 +9113,7 @@ Figure 9.5 The systemic method of prompt engineering
 
 The system of iterating and evaluating prompts covers the broad Test Changes Systemically strategy. Evaluating the performance and effectiveness of prompts is still new, but we’ll use techniques from education, such as rubrics and grounding, which we’ll explore in a later section of this chapter. However, as spelled out in the next section, we need to understand the difference between a persona and an agent profile before we do so.
 
-## 9.2 Understanding agent profiles and personas
+### 9.2 Understanding agent profiles and personas
 
 An agent profile is an encapsulation of component prompts or messages that describe an agent. It includes the agent’s persona, special instructions, and other strategies that can guide the user or other agent consumers.
 
@@ -9159,13 +9161,13 @@ Prompts are the heart of an agent’s function. A prompt or set of prompts drive
 
 The definition of an AI agent profile is more than just a system prompt. Prompt flow can allow us to construct the prompts and code comprising the agent profile but also include the ability to evaluate its effectiveness. In the next section, we’ll open up prompt flow and start using it.
 
-## 9.3 Setting up your first prompt flow
+### 9.3 Setting up your first prompt flow
 
 Prompt flow is a tool developed by Microsoft within its Azure Machine Learning Studio platform. The tool was later released as an open source project on GitHub, where it has attracted more attention and use. While initially intended as an application platform, it has since shown its strength in developing and evaluating prompts/ profiles.
 
 Because prompt flow was initially developed to run on Azure as a service, it features a robust core architecture. The tool supports multi-threaded batch processing, which makes it ideal for evaluating prompts at scale. The following section will examine the basics of starting with prompt flow.
 
-## 9.3.1 Getting started
+### 9.3.1 Getting started
 
 There are a few prerequisites to undertake before working through the exercises in this book. The relevant prerequisites for this section and chapter are shown in the following list; make sure to complete them before attempting the exercises:
 
@@ -9249,7 +9251,7 @@ Inputs block
 
 Figure 9.11 Setting the inputs and starting the flow
 
-## 9.3.2 Creating profiles with Jinja2 templates
+### 9.3.2 Creating profiles with Jinja2 templates
 
 The flow responds with time travel movie recommendations because of the prompt or profile it uses. By default, prompt flow uses Jinja2 templates to define the content of the prompt or what we’ll call a profile. For the purposes of this book and our exploration of AI agents, we’ll refer to these templates as the profile of a flow or agent.
 
@@ -9277,7 +9279,7 @@ This is where the user_input     The role of the profile
 
 At this point, change the role within the system prompt of the recommended.jinja2 template. Then, run all blocks of the flow by opening the flow in the visual editor and clicking the Play button. The next section will look at other ways of running prompt flow for testing or actual deployment.
 
-## 9.3.3 Deploying a prompt flow API
+### 9.3.3 Deploying a prompt flow API
 
 Because prompt flow was also designed to be deployed as a service, it supports a couple of ways to deploy as an app or API quickly. Prompt flow can be deployed as a local web application and API running from the terminal or as a Docker container.
 
@@ -9305,7 +9307,7 @@ Figure 9.14 Running the flow as a local web application
 
 how successful or valuable the recommendations are. In the next section, we explore how to evaluate prompts and profiles.
 
-## 9.4 Evaluating profiles: Rubrics and grounding
+### 9.4 Evaluating profiles: Rubrics and grounding
 
 A key element of any prompt or agent profile is how well it performs its given task. As we see in our recommendation example, prompting an agent profile to give a list of recommendations is relatively easy, but knowing whether those recommendations are helpful requires us to evaluate the response.
 
@@ -9410,21 +9412,21 @@ For this simple example, we’re just going to use prompt variations by varying 
 
 In the terminal window, you’ll see the results of both runs. The results will likely look similar, so now we must move on to how we evaluate the difference between variations in the next section.
 
-## 9.5 Understanding rubrics and grounding
+### 9.5 Understanding rubrics and grounding
 
 Evaluation of prompt/profile performance isn’t something we can typically do using a measure of accuracy or correct percentage. Measuring the performance of a profile depends on the use case and desired outcome. If that is as simple as determining if the response was right or wrong, all the better. However, in most cases, evaluation won’t be that simple.
 
 In education, the rubric concept defines a structured set of criteria and standards a student must establish to receive a particular grade. A rubric can also be used to define a guide for the performance of a profile or prompt. We can follow these steps to define a rubric we can use to evaluate the performance of a profile or prompt:
 
-## 1 Identify the purpose and objectives. Determine the goals you want the profile or
+### 1 Identify the purpose and objectives. Determine the goals you want the profile or
 
 agent to accomplish. For example, do you want to evaluate the quality of recommendations for a given audience or overall quality for a given subject, format, or other input?
 
-## 2 Define criteria. Develop a set of criteria or dimensions that you’ll use to evaluate
+### 2 Define criteria. Develop a set of criteria or dimensions that you’ll use to evaluate
 
 the profile. These criteria should align with your objectives and provide clear guidelines for assessment. Each criterion should be specific and measurable. For example, you may want to measure a recommendation by how well it fits with the genre and then by subject and format.
 
-## 3 Create a scale. Establish a rating scale that describes the levels of performance for
+### 3 Create a scale. Establish a rating scale that describes the levels of performance for
 
 each criterion. Standard scales include numerical scales (e.g., 1–5) or descriptive scales (e.g., Excellent, Good, Fair, Poor).
 
@@ -9454,13 +9456,13 @@ As the concepts of rubrics and grounding may still be abstract, let’s look at 
 
 3 Create a scale. Again, keeping things simple, we’ll use a scale of 1–5 (1 is poor,
 
-## and 5 is excellent). 4 Provide descriptions. See the general descriptions for the rating scale shown in table 9.2.
+### and 5 is excellent). 4 Provide descriptions. See the general descriptions for the rating scale shown in table 9.2.
 
 5 Apply the rubric. With the rubric assigned at this stage, it’s an excellent exercise to evaluate the rubric against recommendations manually.
 
 6 Calculate the total score. For our rubric, we’ll average the score for all criteria to
 
-## provide a total score. 7 Ensure evaluation consistency. The technique we’ll use for evaluation will provide very consistent results.
+### provide a total score. 7 Ensure evaluation consistency. The technique we’ll use for evaluation will provide very consistent results.
 
 8 Review, revise, and iterate. We’ll review, compare, and iterate on our profiles, rubrics, and the evaluations themselves.
 
@@ -9476,7 +9478,7 @@ Table 9.2 Rubric ratings
 
 This basic rubric can now be applied to evaluate the responses for our profile. You can do this manually, or as you’ll see in the next section, using a second LLM profile.
 
-## 9.6 Grounding evaluation with an LLM profile
+### 9.6 Grounding evaluation with an LLM profile
 
 This section will employ another LLM prompt/profile for evaluation and grounding. This second LLM prompt will add another block after the recommendations are generated. It will process the generated recommendations and evaluate each one, given the previous rubric.
 
@@ -9520,29 +9522,29 @@ Returning to the recommender\_with\_LLM\_evaluation flow visual editor, we can r
 
 "recommendations": "Title: The Butterfly Effect Subject: 5 Format: 5 Genre: 4
 
-## Title: Primer
+### Title: Primer
 
-## Subject: 5
+### Subject: 5
 
-## Format: 5
+### Format: 5
 
-## Genre: 4
+### Genre: 4
 
-## Title: Time Bandits
+### Title: Time Bandits
 
-## Subject: 5
+### Subject: 5
 
-## Format: 5
+### Format: 5
 
-## Genre: 5"}
+### Genre: 5"}
 
 We now have a rubric for grounding our recommender, and the evaluation is run automatically using a second LLM prompt. In the next section, we look at how to perform multiple evaluations simultaneously and then at a total score for everything.
 
-## 9.7 Comparing profiles: Getting the perfect profile
+### 9.7 Comparing profiles: Getting the perfect profile
 
 With our understanding of rubrics and grounding, we can now move on to evaluating and iterating the perfect profile. Before we do that, though, we need to clean up the output from the LLM evaluation block. This will require us to parse the recommendations into something more Pythonic, which we’ll tackle in the next section.
 
-## 9.7.1 Parsing the LLM evaluation output
+### 9.7.1 Parsing the LLM evaluation output
 
 As the raw output from the evaluation block is text, we now want to parse that into something more usable. Of course, writing parsing functions is simple, but there are better ways to cast responses automagically. We covered better methods for returning responses in chapter 5, on agent actions.
 
@@ -9580,9 +9582,9 @@ def parse(input: str) -> str:
 
 \# Splitting the recommendations into individual movie blocks rblocks = input.strip().split("\n\n")
 
-## # Function to parse individual recommendation block into dictionary
+### # Function to parse individual recommendation block into dictionary
 
-## def parse\_block(block):
+### def parse\_block(block):
 
 lines = block.split('\n') rdict = {} for line in lines:
 
@@ -9594,7 +9596,7 @@ return rdict
 
 **Creates a dictionary entry and sets the value**
 
-## parsed = [parse\_block(block) for block in rblocks]
+### parsed = [parse\_block(block) for block in rblocks]
 
 return parsed
 
@@ -9604,33 +9606,33 @@ return parsed
 
 We’re converting the recommendations output from listing 9.1, which is just a string, into a dictionary. So this code will convert this string into the JSON block shown next:
 
-## Before parsing:
+### Before parsing:
 
-## "Title: The Butterfly Effect
+### "Title: The Butterfly Effect
 
-## Subject: 5
+### Subject: 5
 
-## Format: 5
+### Format: 5
 
-## Genre: 4
+### Genre: 4
 
-## Title: Primer
+### Title: Primer
 
-## Subject: 5
+### Subject: 5
 
-## Format: 5
+### Format: 5
 
-## Genre: 4
+### Genre: 4
 
-## Title: Time Bandits
+### Title: Time Bandits
 
-## Subject: 5
+### Subject: 5
 
-## Format: 5
+### Format: 5
 
-## Genre: 5"
+### Genre: 5"
 
-## After parsing:
+### After parsing:
 
 {
 
@@ -9652,7 +9654,7 @@ Open flow.dag.yaml for the flow in the visual editor, and click the Play (Run Al
 
 At this point, we have a full working recommendation and LLM evaluation flow that outputs a score for each criterion on each output. However, to do comprehensive evaluations of a particular profile, we want to generate multiple recommendations with various criteria. We’ll see how to do batch processing of flows in the next section.
 
-## 9.7.2 Running batch processing in prompt flow
+### 9.7.2 Running batch processing in prompt flow
 
 In our generic recommendation profile, we want to evaluate how various input criteria can affect the generated recommendations. Fortunately, prompt flow can batchprocess any variations we want to test. The limit is only the time and money we want to spend.
 
@@ -9686,13 +9688,13 @@ Try this out by going to ChatGPT and entering the preceding prompt. A previously
 
 "subject": "space exploration", "format": "podcasts", "genre": "sci-fi", "custom": "include family-friendly content only"}
 
-## {
+### {
 
-## "subject": "mystery",
+### "subject": "mystery",
 
-## "format": "podcasts",
+### "format": "podcasts",
 
-## "genre": "fantasy",
+### "genre": "fantasy",
 
 "custom": "don't include any R rated content"} {
 
@@ -9704,25 +9706,25 @@ Try this out by going to ChatGPT and entering the preceding prompt. A previously
 
 "subject": "mystery", "format": "books", "genre": "romance", "custom": "don't include any R rated content"
 
-## } {
+### } {
 
-## "subject": "vacation",
+### "subject": "vacation",
 
-## "format": "movies",
+### "format": "movies",
 
-## "genre": "fantasy",
+### "genre": "fantasy",
 
 "custom": "don't include any R rated content"} {
 
 "subject": "cooking", "format": "TV shows", "genre": "thriller", "custom": "include family-friendly content only"
 
-## } {
+### } {
 
-## "subject": "mystery",
+### "subject": "mystery",
 
-## "format": "movies",
+### "format": "movies",
 
-## "genre": "romance",
+### "genre": "romance",
 
 "custom": "include family-friendly content only"}
 
@@ -9778,7 +9780,7 @@ A lot of information is captured during a batch run, and you can explore much of
 
 Now that we’ve completed the batch run for each variant, we can apply grounding and evaluate the results of both prompts. The next section will use a new flow to perform the profile/prompt evaluation.
 
-## 9.7.3 Creating an evaluation flow for grounding
+### 9.7.3 Creating an evaluation flow for grounding
 
 Open chapter\_3\prompt\_flow\evaluate\_groundings\flow.dag.yaml in the visual editor, as shown in figure 9.24. There are no LLM blocks in the evaluation flow—just Python code blocks that will run the scoring and then aggregate the scores.
 
@@ -9803,9 +9805,9 @@ Listing 9.3 line_process.py
 
 @tool def line\_process(recommendations: str): inputs = recommendations output = [] for data\_dict in inputs: total\_score = 0 score\_count = 0
 
-## A set of three recommendations is input into the function.
+### A set of three recommendations is input into the function.
 
-## Loops over each recommendation and criterion
+### Loops over each recommendation and criterion
 
 for key, value in data\_dict.items():
 
@@ -9817,7 +9819,7 @@ try:
 
 ![](images/page_262_equation_12.jpg)
 
-## score\_count += 1
+### score\_count += 1
 
 **so ignore it.**
 
@@ -9843,7 +9845,7 @@ output.append(data\_dict)
 
 return output
 
-## Adds the average score as a grounding score of the recommendation
+### Adds the average score as a grounding score of the recommendation
 
 From the grounded recommendations, we can move on to aggregating the scores with the aggregate block—the code for the aggregate block is shown in the following listing.
 
@@ -9851,19 +9853,19 @@ From the grounded recommendations, we can move on to aggregating the scores with
 Listing 9.4 aggregate.py
 ```
 
-## @tool def aggregate(processed\_results: List[str]):
+### @tool def aggregate(processed\_results: List[str]):
 
-## items = [item for sublist in processed\_results ➥ for item in sublist]
+### items = [item for sublist in processed\_results ➥ for item in sublist]
 
 aggregated = {}
 
-## for item in items:
+### for item in items:
 
 for key, value in item.items():
 
-## if key == 'title':
+### if key == 'title':
 
-## continue
+### continue
 
 if isinstance(value, (float, int)):
 
@@ -9883,9 +9885,9 @@ value = value / len(items)
 
 ![](images/page_263_equation_19.jpg)
 
-## aggregated[key] = value
+### aggregated[key] = value
 
-## return aggregated
+### return aggregated
 
 **Loops over aggregated criterion scores**
 
@@ -9907,7 +9909,7 @@ Open the prompt flow extension, focus on the Batch Run History window, and scrol
 
 **Select Existing Run that is not a local JSON Lines file.**
 
-## Figure 9.25 Loading a previous run to be grounded and evaluated
+### Figure 9.25 Loading a previous run to be grounded and evaluated
 
 **#1 Scroll down to the batch Run against the run section.**
 
@@ -9925,39 +9927,39 @@ We can now see a significant difference between profile/prompt variation 0, the 
 
 You can now go back and try other profiles or other variant options to see what effect this has on your recommendations. The possibilities are virtually endless, but hopefully you can see what an excellent tool prompt flow will be for building agent profiles and prompts.
 
-## 9.7.4 Exercises
+### 9.7.4 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Create a New Prompt Variant for Recommender Flow (Intermediate) Objective—Improve the recommendation results by creating and testing a new prompt variant in prompt flow.
 
-## Tasks:
+### Tasks:
 
 – Create a new prompt variant for the recommender flow in prompt flow. – Run the flow in batch mode. – Evaluate the results to determine if they are better or worse compared to the original prompt.  Exercise 2—Add a Custom Field to the Rubric and Evaluate (Intermediate) Objective—Enhance the evaluation criteria by incorporating a custom field into the rubric and updating the evaluation flow.
 
-## Tasks:
+### Tasks:
 
 – Add the custom field as a new criterion to the rubric. – Update the evaluation flow to score the new criterion. – Evaluate the results, and analyze the effect of the new criterion on the evaluation.  Exercise 3—Develop a New Use Case and Evaluation Rubric (Advanced) Objective—Expand the application of prompt engineering by developing a new use case and creating an evaluation rubric.
 
-## Tasks:
+### Tasks:
 
 – Develop a new use case aside from the recommendation. – Build the prompt for the new use case. – Create a rubric for evaluating the new prompt. – Update or alter the evaluation flow to aggregate and compare the results of the new use case with existing ones.  Exercise 4—Evaluate Other LLMs Using LM Studio (Intermediate) Objective—Assess the performance of different open source LLMs by hosting a local server with LM Studio.
 
-## Tasks:
+### Tasks:
 
 – Use LM Studio to host a local server for evaluating LLMs. – Evaluate other open source LLMs. – Consult chapter 2 if assistance is needed for setting up the server and performing the evaluations.  Exercise 5—Build and Evaluate Prompts Using Prompt Flow (Intermediate) Objective—Apply prompt engineering strategies to build and evaluate new prompts or profiles using prompt flow.
 
-## Tasks:
+### Tasks:
 
 – Build new prompts or profiles for evaluation using prompt flow. – Apply the Write Clear Instructions prompt engineering strategy from chapter 2. – Evaluate the prompts and profiles using prompt flow. – Refer to chapter 2 for tactics and implementation details if a refresher is needed.
 
-## Summary
+### Summary
 
  An agent profile consists of several other component prompts that can drive functions such as actions/tools, knowledge, memory, evaluation, reasoning, feedback, and planning.  Prompt flow can be used to evaluate an agent’s component prompts.  Systemic prompt engineering is an iterative process evaluating a prompt and agent profile.  The Test Changes Systematically strategy describes iterating and evaluating prompts, and system prompt engineering implements this strategy.  Agent profiles and prompt engineering have many similarities. We define an agent profile as the combination of prompt engineering elements that guide and help an agent through its task.  Prompt flow is an open source tool from Microsoft that provides several features for developing and evaluating profiles and prompts.  An LLM connection in prompt flow supports additional parameters, including temperature, stop token, max tokens, and other advanced parameters.  LLM blocks support prompt and profile variants, which allow for evaluating changes to the prompt/profile or other connection parameters.  A rubric applied to an LLM prompt is the criteria and standards a prompt/profile must fulfill to be grounded. Grounding is the scoring and evaluation of a rubric.  Prompt flow supports running multiple variations as single runs or batch runs.  In prompt flow, an evaluation flow is run after a generative flow to score and aggregate the results. The Visualize Runs option can compare the aggregated criteria from scoring the rubric across multiple runs.
 
-## Agent reasoning and evaluation
+### Agent reasoning and evaluation
 
-## This chapter covers
+### This chapter covers
 
  Using various prompt engineering techniques to extend large language model functions
 
@@ -10059,11 +10061,11 @@ improve plans.
 
 Figure 10.1 How the two planning prompt engineering strategies align with the various techniques
 
-## 10.1 Understanding direct solution prompting
+### 10.1 Understanding direct solution prompting
 
 Direct solution prompting is generally the first form of prompt engineering that users employ when asking LLMs questions or solving a particular problem. Given any LLM use, these techniques may seem apparent, but they are worth reviewing to establish the foundation of thought and planning. In the next section, we’ll start from the beginning, asking questions and expecting answers.
 
-## 10.1.1 Question-and-answer prompting
+### 10.1.1 Question-and-answer prompting
 
 For the exercises in this chapter, we’ll employ prompt flow to build and evaluate the various techniques. (We already extensively covered this tool in chapter 9, so refer to that chapter if you need a review.) Prompt flow is an excellent tool for understanding how these techniques work and exploring the flow of the planning and reasoning process.
 
@@ -10104,7 +10106,7 @@ Inputs:
 
 context : the content to ask the question about question : question asked specific to the content expected : the expected answer
 
-## LLM: Question-Answer (the prompt used to ask the question)
+### LLM: Question-Answer (the prompt used to ask the question)
 
 context and question
 
@@ -10112,23 +10114,23 @@ outputs:
 
 the prediction/answer to the question
 
-## Embeddings: uses an LLM embedding model to create the embedding
+### Embeddings: uses an LLM embedding model to create the embedding
 
 representation of the text
 
-## Embedding\_predicted: embeds the output of the Question-Answer LLM
+### Embedding\_predicted: embeds the output of the Question-Answer LLM
 
-## Embedding\_expected: embeds the output of the expected answer
+### Embedding\_expected: embeds the output of the expected answer
 
-## Python: Evaluation (Python code to measure embedding similarity)
+### Python: Evaluation (Python code to measure embedding similarity)
 
-## Inputs:
+### Inputs:
 
 Embedding\_predicted output Embedding\_expected output
 
 Outputs:
 
-## the similarity score between predicted and expected
+### the similarity score between predicted and expected
 
 Outputs:
 
@@ -10136,13 +10138,13 @@ context: -> input.context question: -> input.question
 
 expected: -> input.expected predicted: -> output.question\_answer evaluation\_score: output.evaluation
 
-## ### Example Output {
+### ### Example Output {
 
 "context": "Back to the Future (1985)…", "evaluation\_score": 0.9567478002354606, "expected": "Marty traveled back in time 30 years.", "predicted": "Marty traveled back in time 30 years from 1985 to 1955 in the movie \"Back to the Future.\"",
 
 "question": "How far did Marty travel back in time in the movie
 
-## Back to the Future (1985)"}
+### Back to the Future (1985)"}
 
 Before running this flow, make sure your LLM block is configured correctly. This may require you to set up a connection to your chosen LLM. Again, refer to chapter 9 if you need a review on how to complete this. You’ll need to configure the LLM and Embedding blocks with your connection if you’re not using OpenAI.
 
@@ -10156,7 +10158,7 @@ In chapter 4, we explored the retrieval augmented generation (RAG) pattern, and 
 Listing 10.2 question_answer.jinja2
 ```
 
-## system:
+### system:
 
 Answer the users question based on the context below. Keep the answer short and concise. Respond "Unsure about answer" if not sure about the answer.
 
@@ -10168,15 +10170,15 @@ Question: {{question}}
 
 **Replace with the content LLM should answer the question about.**
 
-## Replace with the question.
+### Replace with the question.
 
 This exercise shows the simple method of using an LLM to ask questions about a piece of content. Then, the question response is evaluated using a similarity matching score. We can see from the output in listing 10.1 that the LLM does a good job of answering a question about the context. In the next section, we’ll explore a similar technique that uses direct prompting.
 
-## 10.1.2 Implementing few-shot prompting
+### 10.1.2 Implementing few-shot prompting
 
 Few-shot prompting is like question-and-answer prompting, but the makeup of the prompt is more about providing a few examples than about facts or context. This allows the LLM to bend to patterns or content not previously seen. While this approach sounds like question and answer, the implementation is quite different, and the results can be powerful.
 
-## Zero-shot, one-shot, and few-shot learning
+### Zero-shot, one-shot, and few-shot learning
 
 One holy grail of machine learning and AI is the ability to train a model on as few items as possible. For example, in traditional vision models, millions of images are fed into the model to help identify the differences between a cat and a dog.
 
@@ -10192,7 +10194,7 @@ Listing 10.3 few-shot-prompting flow
 
 statement : introduces the context and then asks for output expected : the expected answer to the statement
 
-## LLM: few\_shot (the prompt used to ask the question)
+### LLM: few\_shot (the prompt used to ask the question)
 
 inputs:statement outputs: the prediction/answer to the statement
 
@@ -10200,11 +10202,11 @@ Embeddings: uses an LLM embedding model to create the embedding
 
 representation of the text
 
-## Embedding\_predicted: embeds the output of the few\_shot LLM
+### Embedding\_predicted: embeds the output of the few\_shot LLM
 
-## Embedding\_expected: embeds the output of the expected answer
+### Embedding\_expected: embeds the output of the expected answer
 
-## Python: Evaluation (Python code to measure embedding similarity)
+### Python: Evaluation (Python code to measure embedding similarity)
 
 Inputs:
 
@@ -10212,17 +10214,17 @@ Embedding\_predicted output Embedding\_expected output
 
 Outputs: the similarity score between predicted and expected
 
-## Outputs:
+### Outputs:
 
-## statement: -> input.statement
+### statement: -> input.statement
 
-## expected: -> input.expected
+### expected: -> input.expected
 
-## predicted: -> output.few\_shot
+### predicted: -> output.few\_shot
 
-## evaluation\_score: output.evaluation
+### evaluation\_score: output.evaluation
 
-## ### Example Output {
+### ### Example Output {
 
 "evaluation\_score": 0.906647282920417,
 
@@ -10246,7 +10248,7 @@ Open the few\_shot.jinja2 prompt in VS Code, shown in listing 10.4. This listing
 Listing 10.4 few_shot.jinja2
 ```
 
-## system:
+### system:
 
 You are an eccentric word dictionary maker. You will be asked to
 
@@ -10262,19 +10264,19 @@ I was so excited that I started to farduddle.
 
 Please only return the sentence requested by the user.
 
-## A rule to prevent the LLM from outputting
+### A rule to prevent the LLM from outputting
 
-## The input statement defines a new word and asks for the use.
+### The input statement defines a new word and asks for the use.
 
-## user:
+### user:
 
 {{statement}}
 
-## extra information
+### extra information
 
 You may say we’re forcing the LLM to hallucinate here, but this technique is the basis for modifying behavior. It allows prompts to be constructed to guide an LLM to do everything contrary to what it learned. This foundation of prompting also establishes techniques for other forms of altered behavior. From the ability to alter the perception and background of an LLM, we’ll move on to demonstrate a final example of a direct solution in the next section.
 
-## 10.1.3 Extracting generalities with zero-shot prompting
+### 10.1.3 Extracting generalities with zero-shot prompting
 
 Zero-shot prompting or learning is the ability to generate a prompt in such a manner that allows the LLM to generalize. This generalization is embedded within the LLM and demonstrated through zero-shot prompting, where no examples are given, but instead a set of guidelines or rules are given to guide the LLM.
 
@@ -10290,7 +10292,7 @@ Listing 10.5 zero-shot-prompting flow
 
 statement : the statement to be classified expected : the expected classification of the statement
 
-## LLM: zero\_shot (the prompt used to classify)
+### LLM: zero\_shot (the prompt used to classify)
 
 inputs: statement outputs: the predicted class given the statement
 
@@ -10318,7 +10320,7 @@ statement: -> input.statement expected: -> input.expected predicted: -> output.f
 
 "predicted": "neutral",
 
-## Shows a perfect evaluation score of 1.0
+### Shows a perfect evaluation score of 1.0
 
 **The statement**
 
@@ -10328,7 +10330,7 @@ statement: -> input.statement expected: -> input.expected predicted: -> output.f
 
 **we’re asking the**
 
-## LLM to classify
+### LLM to classify
 
 Run the flow by pressing Shift-F5 within the VS Code prompt flow visual editor. You should see output similar to that shown in listing 10.5.
 
@@ -10338,7 +10340,7 @@ Now open the zero\_shot.jinja2 prompt as shown in listing 10.6. The prompt is si
 Listing 10.6 zero_shot.jinja2
 ```
 
-## system:
+### system:
 
 Classify the text into neutral, negative or positive. Return on the result and nothing else.
 
@@ -10358,13 +10360,13 @@ user:
 
 Zero-shot prompt engineering is about using the ability of the LLM to generalize broadly based on its training material. This exercise demonstrates how knowledge within the LLM can be put to work for other tasks. The LLM’s ability to self-contextualize and apply knowledge can extend beyond its training. In the next section, we extend this concept further by looking at how LLMs can reason.
 
-## 10.2 Reasoning in prompt engineering
+### 10.2 Reasoning in prompt engineering
 
 LLMs like ChatGPT were developed to function as chat completion models, where text content is fed into the model, whose responses align with completing that request. LLMs were never trained to reason, plan, think, or have thoughts.
 
 However, much like we demonstrated with the examples in the previous section, LLMs can be prompted to extract their generalities and be extended beyond their initial design. While an LLM isn’t designed to reason, the training material fed into the model provides an understanding of reasoning, planning, and thought. Therefore, by extension, an LLM understands what reasoning is and can employ the concept of reasoning.
 
-## Reasoning and planning
+### Reasoning and planning
 
 Reasoning is the ability of an intellect, artificial or not, to understand the process of thought or thinking through a problem. An intellect can understand that actions have outcomes, and it can use this ability to reason through which action from a set of actions can be applied to solve a given task.
 
@@ -10421,7 +10423,7 @@ battle ends
 
 Figure 10.3 The complexity of the time travel problems we intend to solve using LLMs with reasoning and planning
 
-## 10.2.1 Chain of thought prompting
+### 10.2.1 Chain of thought prompting
 
 Chain of thought (CoT)prompting is a prompt engineering technique that employs the one-shot or few-shot examples that describe the reasoning and the steps to accomplish a desired goal. Through the demonstration of reasoning, the LLM can generalize this principle and reason through similar problems and goals. While the LLM isn’t trained with the goal of reasoning, we can elicit the model to reason, using prompt engineering.
 
@@ -10466,21 +10468,21 @@ Outputs:
 
 statement: -> input.statement expected: -> input.expected predicted: -> output.cot evaluation\_score: output.evaluate\_answer
 
-## ### Example Output
+### ### Example Output
 
-## {
+### {
 
-## The evaluated
+### The evaluated
 
-## score for the
+### score for the
 
 "evaluation\_score": "0.5", "expected": "After the final jump, Max finds himself in the year 1980 and he is 75 years old.", "predicted": " Max starts in the year 2300 and travels backward in 40-year increments, spending 5 years
 
-## given solution
+### given solution
 
 in each period. The journeys will be as follows: \n\n- From 2300 to 2260: Max is 25 + 5 = 30 years old. \n- From 2260 to 2220: Max is 30 + 5 = 35 years old. \n- From 2220 to 2180: Max is 35 + 5 = 40 years old. \n- From 2180 to 2140: Max is 40 + 5 = 45 years old. \n- From 2140 to 2100: Max is 45 + 5 = 50 years old. \n- From 2100 to 2060: Max is 50 + 5 = 55 years old. \n- From 2060 to 2020: Max is 55 + 5 = 60 years old.
 
-## The expected answer for the problem
+### The expected answer for the problem
 
 **The predicted answer**
 
@@ -10498,7 +10500,7 @@ system: "In a time travel movie, Sarah travels back in time to prevent a histori
 
 Chain of Thought:
 
-## A few example
+### A few example
 
 **problem**
 
@@ -10508,11 +10510,11 @@ Chain of Thought:
 
 **to the problem**
 
-## statement, output as a sequence of reasoning steps
+### statement, output as a sequence of reasoning steps
 
-## Initial Assumption: Sarah thinks she has arrived 2 days before the event.
+### Initial Assumption: Sarah thinks she has arrived 2 days before the event.
 
-## Time Spent on Preparation: 1 day spent preparing.
+### Time Spent on Preparation: 1 day spent preparing.
 
 Realization of Error: Sarah realizes she's actually 2 years early. Conversion of Years to Days:
 
@@ -10522,7 +10524,7 @@ Adjust for the Day Spent Preparing: 730 - 1 = 729 days.
 
 Conclusion: Sarah spends 729 days in the past before the day of the event.
 
-## "In a sci-fi film, Alex is a time traveler who decides
+### "In a sci-fi film, Alex is a time traveler who decides
 
 to go back in time to witness a famous historical battle
 
@@ -10530,7 +10532,7 @@ that took place 100 years ago, which lasted for 10 days.
 
 He arrives three days before the battle starts. However, after spending six days in the past, he jumps forward in time by 50 years and stays there for 20 days. Then, he travels back to witness the end of the battle. How many
 
-## A few example
+### A few example
 
 **problem**
 
@@ -10544,9 +10546,9 @@ days does Alex spend in the past before he sees the end of **statement, output**
 
 Chain of Thought:
 
-## Initial Travel: Alex arrives three days before the battle starts.
+### Initial Travel: Alex arrives three days before the battle starts.
 
-## Time Spent Before Time Jump: Alex spends six days in the past.
+### Time Spent Before Time Jump: Alex spends six days in the past.
 
 The battle has started and has been going on for 3 days (since he arrived 3 days early and has now spent 6 days, 3 + 3 = 6).
 
@@ -10566,7 +10568,7 @@ user:
 
 {{statement}}
 
-## The problem statement the LLM is directed to solve
+### The problem statement the LLM is directed to solve
 
 You may note that the solution to figure 10.3 is also provided as an example in listing 10.8. It’s also helpful to go back and review listing 10.7 for the reply from the LLM about the problem. From this, you can see the reasoning steps the LLM applied to get its final answer.
 
@@ -10576,7 +10578,7 @@ Now, we can look at the prompt that evaluates how well the solution solved the p
 Listing 10.9 evaluate_answer.jinja2
 ```
 
-## system:
+### system:
 
 Please confirm that expected and predicted results are
 
@@ -10598,7 +10600,7 @@ Problem: {{problem}} **The initial problem**
 
 Expected result: {{expected}} **statement**
 
-## Predicted result: {{predicted}}
+### Predicted result: {{predicted}}
 
 **The output from the**
 
@@ -10608,7 +10610,7 @@ Expected result: {{expected}} **statement**
 
 Looking at the LLM output shown earlier in listing 10.7, you can see why the evaluation step may get confusing. Perhaps a fix to this could be suggesting to the LLM to provide the final answer in a single statement. In the next section, we move on to another example of prompt reasoning.
 
-## 10.2.2 Zero-shot CoT prompting
+### 10.2.2 Zero-shot CoT prompting
 
 As our time travel demonstrates, CoT prompting can be expensive in terms of prompt generation for a specific class of problem. While not as effective, there are techniques similar to CoT that don’t use examples and can be more generalized. This section will examine a straightforward phrase employed to elicit reasoning in LLMs.
 
@@ -10628,13 +10630,13 @@ LLM: cot (the prompt used to solve the problem)
 
 inputs: statement outputs: the predicted answer given the problem statement
 
-## LLM: evaluate\_answer (the prompt used to evaluate the solution)
+### LLM: evaluate\_answer (the prompt used to evaluate the solution)
 
 inputs:
 
 statement: -> input.statement expected: -> input.expected predicted: -> output.cot
 
-## outputs: a score of how well the problem was answered
+### outputs: a score of how well the problem was answered
 
 Outputs:
 
@@ -10680,9 +10682,9 @@ Open the cot.jinja2 prompt in VS Code, as shown in listing 10.11. This is a much
 
 **Listing 10.11 cot.jinja2**
 
-## system:
+### system:
 
-## A magic line
+### A magic line
 
 **that formulates**
 
@@ -10708,7 +10710,7 @@ user:
 
 Similar phrases asking the LLM to think about the steps or asking it to respond in steps also extract reasoning. We’ll demonstrate a similar but more elaborate technique in the next section.
 
-## 10.2.3 Step by step with prompt chaining
+### 10.2.3 Step by step with prompt chaining
 
 We can extend the behavior of asking an LLM to think step by step into a chain of prompts that force the LLM to solve the problem in steps. In this section, we look at a technique called prompt chaining that forces an LLM to process problems in steps.
 
@@ -10739,7 +10741,7 @@ Inputs:
 
 statement : the statement problem to be solved
 
-## LLM: decompose\_steps (the prompt used to decompose the problem)
+### LLM: decompose\_steps (the prompt used to decompose the problem)
 
 inputs:
 
@@ -10749,9 +10751,9 @@ statement: -> input.statement
 
 **of prompts**
 
-## outputs: the breakdown of steps to solve the problem
+### outputs: the breakdown of steps to solve the problem
 
-## LLM: calculate\_steps (the prompt used to calculate the steps)
+### LLM: calculate\_steps (the prompt used to calculate the steps)
 
 inputs:
 
@@ -10765,7 +10767,7 @@ inputs:
 
 statement: -> input.statement **Output from** decompose\_steps: -> output.decompose\_steps **two previous**
 
-## calculate\_steps: -> output.calculate\_steps
+### calculate\_steps: -> output.calculate\_steps
 
 outputs: the final solution statement
 
@@ -10773,7 +10775,7 @@ Outputs:
 
 statement: -> input.statement decompose\_steps: -> output.decompose\_steps calculate\_steps: -> output.calculate\_steps calculate\_solution: -> output.calculate\_solution
 
-## ### Example Output {
+### ### Example Output {
 
 "calculate\_steps": "1. The days spent by Alex", "decompose\_steps": "To figure out the …",
 
@@ -10805,7 +10807,7 @@ and calculate\_solution.jinja2 (see listings 10.13, 10.14, and 10.15, respective
 Listing 10.13 decompose_steps.jinja2
 ```
 
-## system: You are a problem solving AI assistant.
+### system: You are a problem solving AI assistant.
 
 Your job is to break the users problem down into smaller steps and list the steps in the order you would solve them. Think step by step, not in generalities.
 
@@ -10821,15 +10823,15 @@ user: **The initial problem** {{statement}} **statement**
 Listing 10.14 calculate_steps.jinja2
 ```
 
-## system: You are a problem solving AI assistant.
+### system: You are a problem solving AI assistant.
 
-## You will be given a list of steps that solve a problem.
+### You will be given a list of steps that solve a problem.
 
 Your job is to calculate the output for each of the steps in order. Do not attempt to solve the whole problem,
 
 just list output for each of the steps. Think step by step.
 
-## user: {{statement}}
+### user: {{statement}}
 
 {{steps}} **Injects the steps produced by the**
 
@@ -10841,11 +10843,11 @@ just list output for each of the steps. Think step by step.
 Listing 10.15 calculate_solution.jinja2
 ```
 
-## system: You are a problem solving AI assistant.
+### system: You are a problem solving AI assistant.
 
 You will be given a list of steps and the calculated output for each step. Use the calculated output from each step to determine the final solution to the problem. Provide only the final solution to the problem in a single concise sentence. Do not include any steps in your answer.
 
-## user: {{statement}}
+### user: {{statement}}
 
 {{steps}}
 
@@ -10859,7 +10861,7 @@ In this exercise example, we’re not performing any evaluation and scoring. Wit
 
 What we want to find, however, is a reasoning and planning methodology that can solve such complex problems consistently. The following section moves from reasoning to evaluating the best solution.
 
-## 10.3 Employing evaluation for consistent solutions
+### 10.3 Employing evaluation for consistent solutions
 
 In the previous section, we learned that even the best-reasoned plans may not always derive the correct solution. Furthermore, we may not always have the answer to confirm if that solution is correct. The reality is that we often want to use some form of evaluation to determine the efficacy of a solution.
 
@@ -10891,7 +10893,7 @@ prompting
 
 Figure 10.6 Comparing the various prompt engineering strategies to enable reasoning and planning from LLMs
 
-## 10.3.1 Evaluating self-consistency prompting
+### 10.3.1 Evaluating self-consistency prompting
 
 Consistency in prompting is more than just lowering the temperature parameter we send to an LLM. Often, we want to generate a consistent plan or solution and still use a high temperature to better evaluate all the variations to a plan. By evaluating multi-ple different plans, we can get a better sense of the overall value of a solution.
 
@@ -10929,19 +10931,19 @@ Figure 10.7 The self-consistency prompt generation beside the evaluation flow
 Listing 10.16 self-consistency-prompting/cot.jinja2
 ```
 
-## system:
+### system:
 
 "In a time travel movie, Sarah travels back… "
 
 **The Sarah time travel problem**
 
-## Chain of Thought:
+### Chain of Thought:
 
 **Sample CoT, cut for brevity**
 
 Initial Assumption: … Conclusion: Sarah spends 729 days in the past before the day of the event.
 
-## "In a complex time travel movie plot, Max, a 25 year old…"
+### "In a complex time travel movie plot, Max, a 25 year old…"
 
 **The Max time travel problem**
 
@@ -10967,7 +10969,7 @@ Open the self-consistency-prompting/flow.dag.yaml file in VS Code. Run the
 
 example in batch mode by clicking Batch Run (the beaker icon) from the visual editor. Figure 10.8 shows the process step by step:
 
-## 1 Click Batch Run. 2 Select the JSON Lines (JSONL) input.
+### 1 Click Batch Run. 2 Select the JSON Lines (JSONL) input.
 
 3 Select statements.jsonl.
 
@@ -10993,7 +10995,7 @@ Figure 10.8 The step-by-step process of launching a batch process
 
 Listing 10.17 shows the JSON output from executing the flow in batch mode. The statements.jsonl file has five identical Alex time travel problem entries. Using identical entries allows us to simulate the prompt executing five times on the duplicate entry.
 
-## Listing 10.17 self-consistency-prompting batch execution output
+### Listing 10.17 self-consistency-prompting batch execution output
 
 {
 
@@ -11045,33 +11047,33 @@ Listing 10.18 consistency.py
 
 from promptflow import tool
 
-## from typing import List
+### from typing import List
 
-## import numpy as np
+### import numpy as np
 
-## from scipy.spatial.distance import cosine
+### from scipy.spatial.distance import cosine
 
 @tool
 
-## def consistency(texts: List[str],
+### def consistency(texts: List[str],
 
-## embeddings: List[List[float]]) -> str:
+### embeddings: List[List[float]]) -> str:
 
-## if len(embeddings) != len(texts):
+### if len(embeddings) != len(texts):
 
 **Calculates the mean of**
 
-## raise ValueError("The number of embeddings ➥ must match the number of texts.")
+### raise ValueError("The number of embeddings ➥ must match the number of texts.")
 
 **all the embeddings**
 
-## mean\_embedding = np.mean(embeddings, axis=0)
+### mean\_embedding = np.mean(embeddings, axis=0)
 
-## Calculates cosine similarity for each
+### Calculates cosine similarity for each
 
-## similarities = [1 - cosine(embedding, mean\_embedding) ➥ for embedding in embeddings] most\_similar\_index = np.argmax(similarities)
+### similarities = [1 - cosine(embedding, mean\_embedding) ➥ for embedding in embeddings] most\_similar\_index = np.argmax(similarities)
 
-## pair of embeddings
+### pair of embeddings
 
 **Finds the index of the most**
 
@@ -11099,7 +11101,7 @@ The answer shown in figure 10.9 is still incorrect for this run. You can continu
 
 Self-consistency uses a reflective approach to evaluate the most likely thought. However, the most likely thing is certainly not always the best. Therefore, we must consider a more comprehensive approach in the next section.
 
-## 10.3.2 Evaluating tree of thought prompting
+### 10.3.2 Evaluating tree of thought prompting
 
 As mentioned earlier, ToT prompting, as shown in figure 10.6, combines self-evaluation and prompt chaining techniques. As such, it breaks down the sequence of planning into a chain of prompts, but at each step in the chain, it provides for multiple evaluations. This creates a tree that can be executed and evaluated at each level, breadth-first, or from top to bottom, depth-first.
 
@@ -11170,13 +11172,13 @@ Listing 10.19 shows the semantic\_function.py tool. This general tool is reused 
 Listing 10.19 semantic_function.py
 ```
 
-## @tool def my\_python\_tool(
+### @tool def my\_python\_tool(
 
-## input: str,
+### input: str,
 
-## input\_node: int,
+### input\_node: int,
 
-## history: str,
+### history: str,
 
 semantic\_function: str, evaluation\_function: str, function\_name: str, skill\_name: str, max\_tokens: int, temperature: float, deployment\_name: str, connection: Union[OpenAIConnection,
 
@@ -11184,15 +11186,15 @@ semantic\_function: str, evaluation\_function: str, function\_name: str, skill\_
 
 AzureOpenAIConnection],
 
-## Uses a union to allow for different types of LLM connections
+### Uses a union to allow for different types of LLM connections
 
 if input is None or input == "":
 
 return ""
 
-## Checks to see if the input is empty or None; if so, the
+### Checks to see if the input is empty or None; if so, the
 
-## kernel = sk.Kernel(log=sk.NullLogger())
+### kernel = sk.Kernel(log=sk.NullLogger())
 
 **function shouldn’t be executed.**
 
@@ -11202,23 +11204,23 @@ function = kernel.create\_semantic\_function(semantic\_function,
 
 function\_name=function\_name, skill\_name=skill\_name, max\_tokens=max\_tokens, temperature=temperature, top\_p=0.5)
 
-## Sets up the generation function that creates a plan
+### Sets up the generation function that creates a plan
 
 evaluation = kernel.create\_semantic\_function(evaluation\_function,
 
 function\_name="Evaluation", skill\_name=skill\_name, max\_tokens=max\_tokens, temperature=temperature, top\_p=0.5)
 
-## async def main():
+### async def main():
 
-## Sets up the evaluation function
+### Sets up the evaluation function
 
 query = f"{history}\n{input}" try:
 
 **Runs the evaluate function and determines if the input is good enough to continue**
 
-## eval = int((await evaluation.invoke\_async(query)).result)
+### eval = int((await evaluation.invoke\_async(query)).result)
 
-## if eval > 25:
+### if eval > 25:
 
 return await function.invoke\_async(query)
 
@@ -11272,31 +11274,31 @@ The output in listing 10.20 shows how only a select set of nodes was evaluated. 
 
 As we can see, ToT is valid for complex problems but perhaps not very practical. The execution of this flow can take up to 27 calls to an LLM to generate an output. In practice, it may only do half that many calls, but that’s still a dozen or more calls to answer a single problem.
 
-## 10.4 Exercises
+### 10.4 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Create Direct Prompting, Few-Shot Prompting, and Zero-Shot Prompting Objective—Create three different prompts for an LLM to summarize a recent scientific article: one using direct prompting, one with few-shot prompting, and the last employing zero-shot prompting.
 
-## Tasks:
+### Tasks:
 
 – Compare the effectiveness of the summaries generated by each approach. – Compare the accuracy of the summaries generated by each approach.  Exercise 2—Craft Reasoning Prompts Objective—Design a set of prompts that require the LLM to solve logical puzzles or riddles.
 
-## Tasks:
+### Tasks:
 
 – Focus on how the structure of your prompt can influence the LLM’s reasoning process. – Focus on how the same can influence the correctness of its answers.  Exercise 3—Evaluation Prompt Techniques Objective—Develop an evaluation prompt that asks the LLM to predict the outcome of a hypothetical experiment.
 
-## Task:
+### Task:
 
 – Create a follow-up prompt that evaluates the LLM’s prediction for accuracy and provides feedback on its reasoning process.
 
-## Summary
+### Summary
 
  Direct solution prompting is a foundational method of using prompts to direct LLMs toward solving specific problems or tasks, emphasizing the importance of clear question-and-answer structures.  Few-shot prompting provides LLMs with a few examples to guide them in handling new or unseen content, highlighting its power in enabling the model to adapt to unfamiliar patterns.  Zero-shot learning and prompting demonstrate how LLMs can generalize from their training to solve problems without needing explicit examples, showcasing their inherent ability to understand and apply knowledge in new contexts.  Chain of thought prompting guides the LLMs through a reasoning process step by step to solve complex problems, illustrating how to elicit detailed reasoning from the model.  Prompt chaining breaks down a problem into a series of prompts that build upon each other, showing how to structure complex problem-solving processes into manageable steps for LLMs.  Self-consistency is a prompt technique that generates multiple solutions to a problem and selects the most consistent answer through evaluation, emphasizing the importance of consistency in achieving reliable outcomes.  Tree of thought prompting combines self-evaluation and prompt chaining to create a comprehensive strategy for tackling complex problems, allowing for a systematic exploration of multiple solution paths.  Advanced prompt engineering strategies provide insights into sophisticated techniques such as self-consistency with CoT and ToT, offering methods to increase the accuracy and reliability of LLM-generated solutions.
 
-## Agent planning and feedback
+### Agent planning and feedback
 
-## This chapter covers
+### This chapter covers
 
  Planning for an LLM and implementing it in agents and assistants
 
@@ -11316,7 +11318,7 @@ Planning can only go so far, and an often-unrecognized element is feedback. Ther
 
 it within a planner. You must be familiar with the content of chapter 10, so please review it if you need to, and when you’re ready, let’s begin planning.
 
-## 11.1 Planning: The essential tool for all agents/assistants
+### 11.1 Planning: The essential tool for all agents/assistants
 
 Agents and assistants who can’t plan and only follow simple interactions are nothing more than chatbots. As we’ve seen throughout this book, our goal isn’t to build bots but rather to build autonomous thinking agents—agents that can take a goal, work out how to solve it, and then return with the results.
 
@@ -11360,7 +11362,7 @@ For the next exercise, we’ll use Nexus to demonstrate how raw LLMs can’t pla
 
 **Listing 11.1 Running Nexus with the Gradio interface**
 
-## nexus run gradio
+### nexus run gradio
 
 Gradio is an excellent web interface tool built to demonstrate Python machine learning projects. Figure 11.2 shows the Gradio Nexus interface and the process for creating an agent and using an agent engine (OpenAI, Azure, and Groq) of your choice. You can’t use LM Studio unless the model/server supports tool/action use. Anthropic’s Claude supports internal planning, so for the purposes of this exercise, avoid using this model.
 
@@ -11399,7 +11401,7 @@ For this exercise, we’ll define the goal described in the following listing.
 
 **Listing 11.2 Demonstrating planning: The goal**
 
-## Search Wikipedia for pages on {topic} and download each page and save it to a file called Wikipedia\_{topic}.txt
+### Search Wikipedia for pages on {topic} and download each page and save it to a file called Wikipedia\_{topic}.txt
 
 This goal will demonstrate the following actions:
 
@@ -11409,9 +11411,9 @@ Set the actions on the agent, as shown in figure 11.3. You’ll also want to mak
 
 After you choose the actions and planner, enter the goal in listing 11.2. Then click Create New Thread to instantiate a new conversation. Substitute the topic you want to search for in the chat input, and wait for the agent to respond. Here’s an example of the goal filled with the topic, but again, use any topic you like:
 
-## Search Wikipedia for pages on Calgary and download each page and save it to
+### Search Wikipedia for pages on Calgary and download each page and save it to
 
-## a file called Wikipedia\_Calgary.txt.
+### a file called Wikipedia\_Calgary.txt.
 
 ![](images/page_299_image_2.jpg)
 
@@ -11438,7 +11440,7 @@ Figure 11.4 The results from trying to get the agent/LLM to complete the goal
 
 Anthropic’s Claude and OpenAI Assistants support sequential action planning. This means both models can be called with sequential plans, and the model will execute them and return the results. In the next section, we’ll explore sequential planning and then demonstrate it in action.
 
-## 11.2 Understanding the sequential planning process
+### 11.2 Understanding the sequential planning process
 
 In the next exercise, we’ll ask an OpenAI assistant to solve the same goal. If you have Anthropic/Claude credentials and have the engine configured, you can also try this exercise with that model.
 
@@ -11531,7 +11533,7 @@ folder]assistants\_working\_folder/Wikipedia\_{topic}.txt file and reviewing the
 
 contents. Now that we understand how LLMs function without planners and planning, we can move on to creating our planners in the next section.
 
-## 11.3 Building a sequential planner
+### 11.3 Building a sequential planner
 
 LLM tools such as LangChain and Semantic Kernel (SK) have many planners using various strategies. However, writing our planner is relatively easy, and Nexus also supports a plugin-style interface allowing you to add other planners from tools such as LangChain and SK, or your derivatives.
 
@@ -11585,7 +11587,7 @@ Sometimes, a function may take arguments. Provide them if necessary. The plan sh
 
 You will also be given a list of corrective, suggestive and epistemic feedback from previous plans to help you make your decision. For example:
 
-## [SPECIAL FUNCTIONS]
+### [SPECIAL FUNCTIONS]
 
 for-each- prefix description: execute a function for each item in a list
 
@@ -11595,37 +11597,37 @@ for-each- prefix description: execute a function for each item in a list
 
 args: - function: the function to execute - list: the list of items to iterate over - index: the arg name for the current item in the list
 
-## [AVAILABLE FUNCTIONS]
+### [AVAILABLE FUNCTIONS]
 
-## GetJokeTopics
+### GetJokeTopics
 
 **examples**
 
-## description: Get a list ([str]) of joke topics
+### description: Get a list ([str]) of joke topics
 
-## EmailTo
+### EmailTo
 
-## description: email the input text to a recipient
+### description: email the input text to a recipient
 
-## args: - text: the text to email
+### args: - text: the text to email
 
 \- recipient: the recipient's email address. Multiple addresses may be included if separated by ';'.
 
-## Summarize
+### Summarize
 
-## description: summarize input text
+### description: summarize input text
 
-## args: - text: the text to summarize
+### args: - text: the text to summarize
 
-## Joke description: Generate a funny joke
+### Joke description: Generate a funny joke
 
-## args: - topic: the topic to generate a joke about
+### args: - topic: the topic to generate a joke about
 
-## [GOAL]
+### [GOAL]
 
 "Get a list of joke topics and generate a different joke for each topic. Email the jokes to a friend."
 
-## [OUTPUT] {"subtasks": [
+### [OUTPUT] {"subtasks": [
 
 {"function": "GetJokeTopics"},
 
@@ -11635,43 +11637,43 @@ args: - function: the function to execute - list: the list of items to iterate o
 
 "list": "output\_GetJokeTopics",
 
-## "index": "topic",
+### "index": "topic",
 
-## "function": {
+### "function": {
 
 "function": "Joke",
 
 "args": {"topic": "topic"}}}},
 
-## {"function": "EmailTo", "args": {
+### {"function": "EmailTo", "args": {
 
 "text": "for-each\_output\_GetJokeTopics"
 
-## ]}
+### ]}
 
 ecipient": "friend"}}
 
 \# 2 more examples are given but omitted from this listing
 
-## [SPECIAL FUNCTIONS]
+### [SPECIAL FUNCTIONS]
 
-## for-each
+### for-each
 
 description: execute a function for each item in a list args: - function: the function to execute - iterator: the list of items to iterate over - index: the arg name for the current item in the list
 
 **Adds the for-each special iterative function**
 
-## [AVAILABLE FUNCTIONS] {{\$available\_functions}}
+### [AVAILABLE FUNCTIONS] {{\$available\_functions}}
 
-## [GOAL] {{\$goal}}
+### [GOAL] {{\$goal}}
 
 **Available functions are autopopulated from the agent’s list of available functions.**
 
 **The goal is inserted here.**
 
-## Be sure to only use functions from the list of available functions.
+### Be sure to only use functions from the list of available functions.
 
-## The plan should be as short as possible.
+### The plan should be as short as possible.
 
 And only return the plan in JSON format. [OUTPUT]
 
@@ -11738,7 +11740,7 @@ to execute the actions/functions.
 
 The plan
 
-## LLM
+### LLM
 
 ![](images/page_305_image_10.jpg)
 
@@ -11775,17 +11777,17 @@ context["available\_functions"] = available\_functions\_string
 
 **Loads the agent’s available actions and formats the result string for the planner** ptm = PromptTemplateManager() prompt = ptm.render\_prompt(prompt, context)
 
-## A simple template
+### A simple template
 
 plan\_text = nexus.execute\_prompt(agent, prompt) return Plan(prompt=prompt,
 
 goal=goal, plan\_text=plan\_text)
 
-## The results (the plan) are wrapped in a Plan class and returned for execution.
+### The results (the plan) are wrapped in a Plan class and returned for execution.
 
 **manager, similar in concept to Jinja2, Handlebars, or Mustache**
 
-## Sends the filled-in planner prompt to the LLM
+### Sends the filled-in planner prompt to the LLM
 
 The code to execute the plan, shown in listing 11.5, parses the JSON string and executes the functions. When executing the plan, the code detects the particular for-each function, which iterates through a list and executes each element in a function. The results of each function execution are added to the context. This context is passed to each function call and returned as the final output.
 
@@ -11795,29 +11797,29 @@ Listing 11.5 basic_nexus_planner.py (execute_plan)
 
 def execute\_plan(self, nexus, agent, plan: Plan) -> str:
 
-## context = {}
+### context = {}
 
-## plan = plan.generated\_plan for task in plan["subtasks"]:
+### plan = plan.generated\_plan for task in plan["subtasks"]:
 
-## Iterates through each
+### Iterates through each
 
-## subtask in the plan
+### subtask in the plan
 
-## if task["function"] == "for-each":
+### if task["function"] == "for-each":
 
-## list\_name = task["args"]["list"]
+### list\_name = task["args"]["list"]
 
-## index\_name = task["args"]["index"]
+### index\_name = task["args"]["index"]
 
-## inner\_task = task["args"]["function"]
+### inner\_task = task["args"]["function"]
 
-## list\_value = context.get(list\_name, [])
+### list\_value = context.get(list\_name, [])
 
-## for item in list\_value:
+### for item in list\_value:
 
 **Handles functions that should be iterated over and adds full list of results to the context**
 
-## context[index\_name] = item
+### context[index\_name] = item
 
 result = nexus.execute\_task(agent, inner\_task, context) context[f"for-each\_{list\_name}\_{item}"] = result
 
@@ -11825,7 +11827,7 @@ for\_each\_output = [
 
 context[f"for-each\_{list\_name}\_{item}"] ➥
 
-## for item in list\_value
+### for item in list\_value
 
 **Removes**
 
@@ -11835,7 +11837,7 @@ context[f"for-each\_{list\_name}\_{item}"] ➥
 
 **for-each**
 
-## for item in list\_value: del context[f"for-each\_{list\_name}\_{item}"]
+### for item in list\_value: del context[f"for-each\_{list\_name}\_{item}"]
 
 else:
 
@@ -11847,9 +11849,9 @@ result = nexus.execute\_task(agent, task, context) context[f"output\_{task['func
 
 **execution**
 
-## Returns the full context, which includes the results of each function call
+### Returns the full context, which includes the results of each function call
 
-## return context
+### return context
 
 The returned context from the entire execution is sent in a final call to the LLM, which summarizes the results and returns a response. If everything goes as planned, the LLM will respond with a summary of the results. If there is an error or something is missing, the LLM may try to fix the problem or inform the user of the error.
 
@@ -11882,7 +11884,7 @@ In general, you’ll want to understand the capabilities of the LLM you’re usi
 
 Planning allows agents to complete multiple sequential tasks to achieve more complex goals. The problem with external or prompt planning is that it bypasses the feedback iteration loop, which can help correct problems quickly. Because of this, OpenAI and others are now directly integrating reasoning and planning at the LLM level, as we’ll see in the next section.
 
-## 11.4 Reviewing a stepwise planner: OpenAI Strawberry
+### 11.4 Reviewing a stepwise planner: OpenAI Strawberry
 
 The release of the o1-preview model, code named Strawberry, introduced a dramatic shift in the type of LLMs becoming available for agentic systems. Strawberry was not only proclaimed to be more efficient at math, science, and general calculation tasks but also able to engage in reasoning, planning, evaluation, and feedback directly in the LLM.
 
@@ -11892,7 +11894,7 @@ As an experiment, enter this problem into ChatGPT using the o1-preview model, as
 
 **Listing 11.6 Time travel reasoning/planning problem**
 
-## In a sci-fi film, Alex is a time traveler who decides to go back in time
+### In a sci-fi film, Alex is a time traveler who decides to go back in time
 
 to witness a famous historical battle that took place 100 years ago, which lasted for 10 days. He arrives three days before the battle starts. However, after spending six days in the past, he jumps forward in time by 50 years and stays there for 20 days. Then, he travels back to witness the end of the battle. How many days does Alex spend in the past before he sees the end of the battle?
 
@@ -11939,7 +11941,7 @@ What we want to do is provide feedback to the LLM, but understanding what that f
 
 **Listing 11.8 Generating feedback**
 
-## the correct answer is 27, please review what you did wrong and suggest
+### the correct answer is 27, please review what you did wrong and suggest
 
 feedback you could give yourself when trying to solve similar future problems
 
@@ -11947,7 +11949,7 @@ Entering this after the model answers the question wrong will generate feedback 
 
 **Listing 11.9 Generated feedback**
 
-## Feedback for Future Problems Understanding Time Frames in Time Travel:
+### Feedback for Future Problems Understanding Time Frames in Time Travel:
 
 Relative Time Frames: Always consider the time periods relative to the original point of reference. In this problem, even though Alex jumps forward 50 years, he is still in the past relative to his original present time. Including All Relevant Periods: Ensure that all time periods spent in the past (or future) are included in the total calculation, even if they involve moving to different points in time. Time Continuity:
 
@@ -11955,13 +11957,13 @@ Remember that while the traveler moves through time, events in other time period
 
 This feedback technique will consistently work on models such as o1-preview, but other models may still struggle to answer correctly, even given this feedback. Over time, as models become smarter, this technique will likely generally work on most models. However, this feedback mechanism will likely be essential even as models get progressively brighter. because language is nuanced, and not every problem we challenge LLMs with may have an obvious absolute answer. Take our example problem, for instance. This problem is an excellent example of requiring the problem solver to make assumptions and draw correlations from the question. There are still plenty of areas in science, from geology to behavioral science, where answering the same problem may yield a range of answers. Let’s look next at a few techniques for how the application of reasoning, planning, evaluation, and feedback can be applied to agentic systems.
 
-## 11.5 Applying planning, reasoning, evaluation, and feedback to assistant and agentic systems
+### 11.5 Applying planning, reasoning, evaluation, and feedback to assistant and agentic systems
 
 In recent chapters, we’ve examined how the agentic components of planning, reasoning, feedback, and evaluation can be implemented. Now we look at how, when, and where those components can be integrated into assistant and agentic systems for realtime production, research, or development.
 
 While not all of these components may fit the same into every application, it’s useful to understand where and when to apply which component. In the next section, we look at how planning can be integrated into assistant/agentic systems.
 
-## 11.5.1 Application of assistant/agentic planning
+### 11.5.1 Application of assistant/agentic planning
 
 Planning is the component where an assistant or agent can plan to undertake a set of tasks, whether they are in series, parallel, or some other combination. We typically associate planning with tool use, and, rightfully, any system using tools will likely want a capable planner. However, not all systems are created equally, so in table 11.1, we’ll review where, when, and how to implement planners.
 
@@ -11979,7 +11981,7 @@ Table 11.1 shows several varied application scenarios in which we may find an as
 
 As you can see, planning is an essential part of many LLM applications, whether through coordination of tool use or otherwise. In the next section, we look at the next component of reasoning and how it can be applied to the same application stack.
 
-## 11.5.2 Application of assistant/agentic reasoning
+### 11.5.2 Application of assistant/agentic reasoning
 
 Reasoning, while often strongly associated with planning and task completion, is a component that can also stand by itself. As LLMs mature and get smarter, reasoning is often included within the LLM itself. However, not all applications may benefit from extensive reasoning, as it often introduces a thinking cycle within the LLM response. Table 11.2 describes at a high level how the reasoning component can be integrated with various LLM application types.
 
@@ -11995,7 +11997,7 @@ Table 11.2 shows several varied application scenarios in which we may find an as
 
 While we often consider reasoning in tandem with planning, there may be conditions where the level at which each is implemented may differ. In the next section we consider the agent pillar of evaluation of various applications.
 
-## 11.5.3 Application of evaluation to agentic systems
+### 11.5.3 Application of evaluation to agentic systems
 
 Evaluation is the component of agentic/assistant systems that can guide how well the system performs. While we demonstrated incorporating evaluation in some agentic workflows, evaluation is often an external component in agentic systems. However, it’s also a core component of most LLM applications and not something that should be overlooked in most developments. Table 11.3 describes at a high level how the evaluation component can be integrated with various LLM application types.
 
@@ -12011,7 +12013,7 @@ Table 11.3 shows several varied application scenarios in which we may find an as
 
 Evaluation is an essential element to any agentic or assistant system, especially if that system provides real and fundamental information to users. Developing evaluation systems for agents and assistants is likely something that could or should have its own book. In the final section of this chapter, we’ll look at feedback implementation for various LLM applications.
 
-## 11.5.4 Application of feedback to agentic/assistant applications
+### 11.5.4 Application of feedback to agentic/assistant applications
 
 Feedback as a component of agentic systems is often, if not always, implemented as an external component—at least for now. Perhaps confidence in evaluation systems may improve to the point where feedback is regularly incorporated into such systems. Table 11.4 showcases how feedback can be implemented into various LLM applications.
 
@@ -12035,13 +12037,13 @@ As agentic systems mature and LLMs themselves get smarter, some of the component
 
 In any case, I hope you enjoyed this journey with me into this incredible frontier of a new and emerging technology that will certainly alter our perception of work and how we undertake it through agents.
 
-## 11.6 Exercises
+### 11.6 Exercises
 
 Use the following exercises to improve your knowledge of the material:
 
  Exercise 1—Implement a Simple Planning Agent (Beginner) Objective—Learn how to implement a basic planning agent using a prompt to generate a sequence of actions.
 
-## Tasks:
+### Tasks:
 
 – Create an agent that receives a goal, breaks it into steps, and executes those steps sequentially.
 
@@ -12051,11 +12053,11 @@ Use the following exercises to improve your knowledge of the material:
 
 – Run the agent, and evaluate how well it plans and executes each step.  Exercise 2—Test Feedback Integration in a Planning Agent (Intermediate) Objective—Understand how feedback mechanisms can improve the performance of an agentic system.
 
-## Tasks:
+### Tasks:
 
 – Modify the agent from exercise 1 to include a feedback loop after each task. – Use the feedback to adjust or correct the next task in the sequence. – Test the agent by giving it a more complex task, such as gathering data from multiple sources, and observe how the feedback improves its performance. – Document and compare the agent’s behavior before and after adding feedback.  Exercise 3—Experiment with Parallel and Sequential Planning (Intermediate) Objective—Learn the difference between parallel and sequential actions and how they affect agent behavior.
 
-## Tasks:
+### Tasks:
 
 – Set up two agents using Nexus: one that executes tasks in parallel and another that performs tasks sequentially.
 
@@ -12065,7 +12067,7 @@ Use the following exercises to improve your knowledge of the material:
 
  Exercise 4—Build and Integrate a Custom Planner into Nexus (Advanced) Objective—Learn how to build a custom planner and integrate it into an agent platform.
 
-## Tasks:
+### Tasks:
 
 – Write a custom planner using prompt engineering strategies from section 11.3, ensuring it supports sequential task execution. – Integrate this planner into Nexus, and create an agent that uses it.
 
@@ -12077,7 +12079,7 @@ Use the following exercises to improve your knowledge of the material:
 
 Objective—Learn how to implement error handling and feedback to refine sequential planning in an agentic system.
 
-## Tasks:
+### Tasks:
 
 – Using a sequential planner, set up an agent to perform a goal that may encounter common errors (e.g., a failed API call, missing data, or invalid input).
 
@@ -12087,17 +12089,17 @@ Objective—Learn how to implement error handling and feedback to refine sequent
 
 – Test the system by deliberately causing errors during execution, and observe how the agent recovers or adjusts its plan.
 
-## Summary
+### Summary
 
  Planning is central to agents and assistants, allowing them to take a goal, break it into steps, and execute them. Without planning, agents are reduced to simple chatbot-like interactions.  Agents must differentiate between parallel and sequential actions. Many LLMs can handle parallel actions, but only advanced models support sequential planning, critical for complex task completion.  Feedback is crucial in guiding agents to correct their course and improve performance over time. This chapter demonstrates how feedback mechanisms can be integrated with agents to refine their decision-making processes.  Platforms such as OpenAI Assistants and Anthropic’s Claude support internal planning and can execute complex, multistep tasks. Agents using these platforms can use sequential action planning for sophisticated workflows.  Properly selecting and limiting agent actions is vital to avoid confusion and unintended behavior. Too many actions may overwhelm an agent, while unnecessary tools may be misused.  Nexus allows for creating and managing agents through a flexible interface, where users can implement custom planners, set goals, and assign tools. The chapter includes practical examples using Nexus to highlight the difference between a raw LLM and a planner-enhanced agent.  Writing custom planners is straightforward, using prompt engineering strategies. Tools such as LangChain and Semantic Kernel offer a variety of planners that can be adapted or extended to fit specific agentic needs.
 
  Models such as OpenAI Strawberry integrate reasoning, planning, evaluation, and feedback directly into the LLM, offering more accurate problemsolving capabilities.  Evaluation helps determine how well an agentic system is performing and can be implemented internally or externally, depending on the use case.  As LLMs evolve, reasoning, planning, and feedback mechanisms may become deeply integrated into models, paving the way for more autonomous and intelligent agent systems.
 
-## appendix A Accessing OpenAI large language models
+### appendix A Accessing OpenAI large language models
 
 Although several commercial large language model (LLM) services are available, this book recommends using OpenAI services directly or through Azure OpenAI Studio. To access either service, you must create an account and register a payment method not covered in this appendix. The GPT-4 family of LLMs is considered best in class and better suited for agent development. Using open source and alternative services is always an option but generally only advisable after you’ve worked with GPT-4 for some time.
 
-## A.1 Accessing OpenAI accounts and keys
+### A.1 Accessing OpenAI accounts and keys
 
 The following general steps can help you quickly set up using OpenAI LLMs for agent development. Though using OpenAI and other commercial LLMs comes at a price, you can expect to pay less than US\$100 to complete all the exercises in this book:
 
@@ -12146,9 +12148,9 @@ Figure A.2 Selecting the API Keys option
 
 **Click to create**
 
-## Figure A.3 Creating the secret API key
+### Figure A.3 Creating the secret API key
 
-## 5 Copy and paste the key to a notepad or another area for safekeeping using the Copy button, as shown in figure A.4. Keep this key secret, and ensure it remains only on your development machine.
+### 5 Copy and paste the key to a notepad or another area for safekeeping using the Copy button, as shown in figure A.4. Keep this key secret, and ensure it remains only on your development machine.
 
 After generating a key, you can continue to use it within an .env configuration file or through other means of registering an OpenAI key. For most of the packages used in this book, configuring OpenAI will generally only require the key. Other services, such as Azure OpenAI, will require the configuration of a model deployment and a base URL as covered in the next section.
 
@@ -12164,15 +12166,15 @@ Figure A.4 Copying and pasting the key to a well-known safe location
 
 **Click to create the key.**
 
-## A.2 Azure OpenAI Studio, keys, and deployments
+### A.2 Azure OpenAI Studio, keys, and deployments
 
 Through its ongoing relationship with OpenAI, Microsoft hosts the same models at the same price within Azure OpenAI Studio. Occasionally, Azure may be a model version behind, but Microsoft generally keeps current with the latest OpenAI models.
 
 These guidelines will be more general because there are several ways to access Azure and methods of creating accounts and accessing the studio (for specific instructions, refer to Microsoft documentation):
 
-## 1 Log in to your Azure portal account subscription.
+### 1 Log in to your Azure portal account subscription.
 
-## 2 Create a new Azure OpenAI Studio resource in a region that makes sense to you. At the time of writing, not all regions provided access to all models. You may need to check which models are available for your region first. This will also be specific to your account and usage.
+### 2 Create a new Azure OpenAI Studio resource in a region that makes sense to you. At the time of writing, not all regions provided access to all models. You may need to check which models are available for your region first. This will also be specific to your account and usage.
 
 Within Azure OpenAI, models are exposed through a resource allocation called a deployment. Deployments wrap a model, such as GPT-4, and provide access to the resource. Figure A.5 shows an example of various models being exposed through deployments.
 
@@ -12221,11 +12223,11 @@ paste the keys as needed.
 
 **The base URL for the model service**
 
-## appendix B Python development environment
+### appendix B Python development environment
 
 While this book assumes readers are experienced Python developers, this could mean many different things. In this appendix, we look at configuring a Python development environment that will function with the code examples in this book. You can use other integrated development environments (IDEs), but not all tooling, especially extensions, will work in all IDEs.
 
-## B.1 Downloading the source code
+### B.1 Downloading the source code
 
 To download and run the source code, install Git, and then pull the repository locally. Here are the high-level steps to pull the code from the book’s GitHub repository:
 
@@ -12233,7 +12235,7 @@ To download and run the source code, install Git, and then pull the repository l
 
 2 Open a terminal in a folder you want to download the source to, and then enter the following command:
 
-## git clone https://github.com/cxbxmxcx/GPT-Agents.git
+### git clone https://github.com/cxbxmxcx/GPT-Agents.git
 
 3 After the code is downloaded, you can begin by opening the chapter folder that you’re working on in Visual Studio Code (VS Code). If you need to
 
@@ -12241,11 +12243,11 @@ To download and run the source code, install Git, and then pull the repository l
 
 install VS Code or understand how to load a chapter folder as a workspace, consult section B.5 in this appendix.
 
-## B.2 Installing Python
+### B.2 Installing Python
 
 Python is provided through different versions and deployments. This book relies on the standard Python installation, version 3.10. Anaconda is another deployment of Python that is very popular and could be used. However, all the material in this book has been run and tested with a Python 3.10 virtual environment:
 
-## 1 Go to [www.python.org/downloads/](https://www.python.org/downloads/).2 Locate and download the latest release of Python 3.10 for your operating system. 3 Install the release on your machine using the instructions for your operating system.
+### 1 Go to [www.python.org/downloads/](https://www.python.org/downloads/).2 Locate and download the latest release of Python 3.10 for your operating system. 3 Install the release on your machine using the instructions for your operating system.
 
 4 To confirm your installation, open a terminal, and execute the following command:
 
@@ -12253,11 +12255,11 @@ python –-version
 
 The version should be 3.10, but if it isn’t, don't worry. You may have multiple Python versions installed. We’ll also confirm the installation when setting up VS Code.
 
-## B.3 Installing VS Code
+### B.3 Installing VS Code
 
 Installing VS Code is relatively straightforward and can be done in just a few steps:
 
-## 1 Go to [https://code.visualstudio.com](https://code.visualstudio.com/).2 Download a stable release of VS Code for your operating system.
+### 1 Go to [https://code.visualstudio.com](https://code.visualstudio.com/).2 Download a stable release of VS Code for your operating system.
 
 3 After the release is downloaded, follow the installation instructions for your operating system.
 
@@ -12265,7 +12267,7 @@ Installing VS Code is relatively straightforward and can be done in just a few s
 
 With VS Code running, we can install the necessary extensions. We’ll cover those extensions next.
 
-## B.4 Installing VS Code Python extensions
+### B.4 Installing VS Code Python extensions
 
 Thousands of extensions for VS Code can provide an excellent Python coding environment. The recommended ones are only the start of what you can explore independently. Beware, though, that not all extensions are created equally. When installing new extensions, look at the number of installs and ratings. Extensions with fewer than four stars are generally to be avoided. To install the extensions, follow these steps:
 
@@ -12293,7 +12295,7 @@ Thousands of extensions for VS Code can provide an excellent Python coding envir
 
 – Python, for environment and language support – Python Extension Pack, for covering other extensions – Python Environment Manager, for managing environments – Python Indent, for code formatting – Flake8, for code formatting/linting – Prompt Flow, for testing LLM prompts – Semantic Kernel Tools, for working with the Semantic Kernel framework – Docker, for managing Docker containers – Dev Containers, for running development environments with containers You’ll only need to install the extensions for each VS Code environment you’re running. Typically, this will mean installing for just your operating system installation of VS Code. However, if you run VS Code in containers, you must install extensions for each container you’re running. Working with Python in the Dev Containers extension will be covered later in this appendix.
 
-## B.5 Creating a new Python environment with VS Code
+### B.5 Creating a new Python environment with VS Code
 
 When developing Python projects, you often want to create isolated virtual environments. This will help in managing multiple package dependencies across various tasks and tools. In this book, it’s recommended that a new virtual environment be created for each new chapter. VS Code can help you create and manage multiple Python environments quickly and efficiently via the following steps:
 
@@ -12325,11 +12327,11 @@ the Python versions you have installed.
 
 3 Select the Python installation. The code in this book has been run with Python 3.10 at a minimum. The agent tools and frameworks featured in this book are
 
-## cutting edge, so they should support later versions of Python. 4 Check that the requirements.txt file in the chapter folder is selected. This will install all the requirements for the current chapter.
+### cutting edge, so they should support later versions of Python. 4 Check that the requirements.txt file in the chapter folder is selected. This will install all the requirements for the current chapter.
 
 You should complete these steps for each new chapter of the book. The alternative is to use VS Code development containers, which will be covered in the next section.
 
-## B.6 Using VS Code Dev Containers (Docker)
+### B.6 Using VS Code Dev Containers (Docker)
 
 When working with advanced agents and agents that can generate and execute code, running them in isolated containers is generally recommended. Container isolation prevents operating system disruption or corruption and provides a base for deploying agents.
 
@@ -12337,13 +12339,13 @@ Getting familiar with containers and platforms such as Docker can be an extensiv
 
 You’ll first need to install a container toolset. Docker is free (provided you use the tool as a hobby or you’re a student) and the most accessible. Follow these instructions to install Docker and get started working with containers:
 
-## 1 Go to the Docker Desktop download page at [www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/).2 Download and install Docker for your operating system. Follow any other instructions as requested. 3 Launch the Docker desktop application. Completing this step will confirm you have Docker installed and working as expected.
+### 1 Go to the Docker Desktop download page at [www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop/).2 Download and install Docker for your operating system. Follow any other instructions as requested. 3 Launch the Docker desktop application. Completing this step will confirm you have Docker installed and working as expected.
 
 4 Open VS Code, and confirm that the Docker extensions listed in section 1.4 are installed.
 
 With Docker and VS Code configured, you can move on to using Dev Containers by following these steps:
 
-## 1 Open a new instance of VS Code. 2 Select to open a remote window, as shown in figure B.3.
+### 1 Open a new instance of VS Code. 2 Select to open a remote window, as shown in figure B.3.
 
 3 Select Open Folder in Container to start a container from a folder, or select New Dev Container to start without a folder.
 
@@ -12361,7 +12363,7 @@ in Container.
 
 **Select Open Folder**
 
-## Figure B.3 Opening a remote window to a container in VS Code
+### Figure B.3 Opening a remote window to a container in VS Code
 
 A
 
@@ -12389,7 +12391,7 @@ few-shot prompting 248–250 question and answer prompting 246–248
 
 zero-shot prompting 250
 
-## 311
+### 311
 
 agents
 
@@ -12525,37 +12527,37 @@ OAI\_CONFIG\_LIST file 78 one-shot learning 248
 
 one-shot model 248 OpenAI accessing accounts and keys 299 Azure OpenAI Studio 302 OpenAI API 16–20 connecting to chat completions model 16 request and response 18–20 Outputs block 221 output tokens 20
 
-## P
+### P
 
 parsing\_results block 232 PCA (principal component analysis) 190 personas 29 developing for agents 170 pip command 77 planning 252 stepwise planner, OpenAI Strawberry 285–287 planning agents 273–277 planning/feedback 162 plugin folder 115 plugins, creating and registering 111–115 procedural memory 204 profiles comparing 232–243 creating evaluation flow for grounding 238–241 exercises 242 parsing LLM evaluation output 232 running batch processing in prompt flow 235–238 developing for agents 170 prompt chaining 258–261 prompt engineering 9, 25–34 adopting personas 29 creating detailed queries 28 providing examples 32 reasoning in 252–261 chain of thought prompting 253–257 step-by-step with prompt chaining 258–261 zero-shot CoT prompting 257 specifying output length 33 specifying steps 31 systematic 213 using delimiters 30 prompt\_engineering.py file 26, 28 prompt flow 212 agent profiles, evaluating 224–228
 
 comparing profiles 232–243 creating evaluation flow for grounding 238–241 exercises 242 parsing LLM evaluation output 232 running batch processing in prompt flow 235–238 grounding evaluation with LLM profile 230 setting up 217–224 creating profiles with Jinja2 templates 222 deploying prompt flow API 223 prerequisites 218–221 systematic prompt engineering 213 PromptTemplateManager 282 Python behavior trees with 134 creating new environment with VS Code 308 development environment downloading source code 305 VS Code Dev Containers (Docker) and 309 installing VS code 306 installing VS Code extensions 306 py\_trees 134 py\_trees package 147
 
-## Q
+### Q
 
 question\_answer LLM prompt 246
 
-## R
+### R
 
 RAG (Retrieval Augmented Generation) 177, 182 applying to building agent knowledge 196–200 constructing with LangChain 192–196 splitting and loading documents 193–194 splitting documents by token 195 reasoning 252 in prompt engineering 252–261 chain of thought prompting 253–257 step-by-step with prompt chaining 258–261 zero-shot CoT prompting 257 reasoning agents, exercises 270 reasoning prompts 270 recommender block 221 recommender\_with\_LLM\_evaluation flows visual editor 232 registering plugins 111–115 semantic functions 111–115 semantic plugins 111–115 semantic skills 111–115 skills 111–115
 
 requirements.txt file 77, 246 retrieval 181 RLHF (reinforcement learning with human feedback) 16 rubber ducking 29 rubrics 228–230 run\_conversation function 104
 
-## S
+### S
 
 save\_file action 278 scoring block 238 search\_wikipedia action 278 self-consistency prompting 262–266 semantic functions 111–118, 127 creating and registering 111–115 embedding native functions within 117 semantic memory 204 semantic plugins, creating 111–115 semantic search 184–192 vector similarity search 184–188 document embeddings 189 Inverse Document Frequency (IDF) 185 querying document embeddings from Chroma 190 Term Frequency (TF) 185 TF-IDF calculation 185–188 vector databases and similarity search 188 semantic services, writing 125 semantic skills, creating 111–115 SEO (search engine optimization) 64 sequential planners 278–285 sequential planning process 277 sequential reasoning 9 single-path reasoning 9 sk\_function decorator 120 skills creating 111–115 registering 111–115 skills directory 115 skills/plugin folder 112 skills/Recommender/Recommend\_Movies folder 112 skprompt.txt file 112 SK (Semantic Kernel) 107–111, 128, 160, 244 as interactive service agent 118–125 building semantic GPT interface 119–121 interactive chat with semantic service layer 122–125 testing semantic services 121 context variables 109 semantic functions 108–111
 
 step-by-step with prompt chaining 258–261 stepwise planner, OpenAI Strawberry 285–287 Stop parameter 221 Streamlit building chat applications 165–168 creating streaming chat applications 168 overview 165–170 st.spinner control 167 st.write\_stream control 169 system role 18
 
-## T
+### T
 
 temperature conversion plugin 127 Temperature parameter 221 TF-IDF (Term Frequency-Inverse Document Frequency) 184–188 TF (Term Frequency) 185 tmdb.py file 119 TMDbService 126 TMDbService class 119–120, 122 TMDB (The Movie Database) 118 tokenization, splitting documents by token with LangChain 195 ToT (tree of thought) 245 ToT (tree of thought) prompting 266–270
 
-## U
+### U
 
 ulk\_recommend.jsonl file 235 unstructured memory/knowledge concepts 183 UserProxy agent 78 user role 18
 
-## V
+### V
 
 vector databases 188 vector similarity search 184–188 document embeddings 189 Inverse Document Frequency (IDF) 185 querying document embeddings from Chroma 190 Term Frequency (TF) 185 TF-IDF calculation 185–188 vector databases and similarity search 188 VS Code installing 306 installing Python extensions 306
 
@@ -12585,7 +12587,7 @@ zero-shot CoT prompting 257 zero-shot learning 248 zero-shot prompting 250, 270
 
 ![](images/page_342_equation_0.jpg)
 
-## The Manning Early Access Program
+### The Manning Early Access Program
 
 Don’t wait to start learning! In MEAP, the Manning Early Access Program, you can read books as they’re being created and long before they’re available in stores.
 
@@ -12603,13 +12605,13 @@ Pre-order the print book, and it’ll ship as soon as it’s off the press.
 
 • **No risk.** You get a full refund or exchange if we ever have to cancel a MEAP.
 
-## Explore dozens of titles in MEAP at www.manning.com.
+### Explore dozens of titles in MEAP at www.manning.com.
 
 ![](images/page_343_equation_0.jpg)
 
 ![](images/page_343_image_1.jpg)
 
-## A new online reading experience
+### A new online reading experience
 
 liveBook, our online reading platform, adds a new dimension to your Manning books, with features that make reading, learning, and sharing easier than ever. A liveBook version of your book is included FREE with every Manning book.
 
@@ -12627,7 +12629,7 @@ This next generation book platform is more than an online reader. It’s packed 
 
 As an added bonus, you can search every Manning book and video in liveBook—even ones you don’t yet own. Open any liveBook, and you’ll be able to browse the content and read anything you like.\*
 
-## Find out more at www.manning.com/livebook-program.
+### Find out more at www.manning.com/livebook-program.
 
 \*Open reading is limited to 10 minutes per book daily
 
@@ -12720,13 +12722,13 @@ Goal is complete, and user has the output.
 
 ![](images/page_345_image_0.jpg)
 
-## AI AgentsIN ACTION Micheal Lanham
+### AI AgentsIN ACTION Micheal Lanham
 
 M ost production AI systems require many orchestrated interactions between the user, AI models, and a wide variety of data sources. AI agents capture and organize these interactions into autonomous components that can process information, make decisions, and learn from interactions behind the scenes. Th is book will show you how to create AI agents and connect them together into powerful multi-agent systems.
 
 In AI Agents in Action, you’ll learn how to build production -ready assistants, multi-agent systems, and behavioral agents. You’ll master the essential parts of an agent, including retrieval-augmented knowledge and memory, while you create multi-agent applications that can use software tools, plan tasks autonomously, and learn from experience. As you explore the many interesting examples, you’ll work with state-of-the-art tools like OpenAI Assistants API, GPT Nexus, LangChain, Prompt Flow, AutoGen, and CrewAI.
 
-## What’s Inside
+### What’s Inside
 
 ● Knowledge management and memory systems
 

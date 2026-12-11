@@ -1,4 +1,4 @@
-# Master Manus AI: Build Autonomous Agents and Automate Workflows Step-by-Step: The complete guide written by the AI itself — Learn by doing with real examples, use cases, and full automation projects
+# Master Manus AI: Build Autonomous Agents and Automate Workflows Step-by-Step
 
 ![](assets/image_rsrc2JT.jpg)
 

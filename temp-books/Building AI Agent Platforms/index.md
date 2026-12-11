@@ -2,7 +2,7 @@
 
 ![](assets/cover.png)
 
-# Building AI Agent Platforms
+# Building AI Agent Platforms: Tools and Tactics to Scale AI Applications Across the Enterprise
 
 by Ben O’Mahony and Fabian Nonnenmacher
 
@@ -24,7 +24,7 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 
 <!--Add additional revdate spans below as needed.-->
 
-# Revision History for the Early Release
+## Revision History for the Early Release
 
 - 2026-01-15: First Release
 
@@ -41,7 +41,7 @@ The views expressed in this work are those of the authors and do not represent t
 
 \[LSI\]
 
-# Brief Table of Contents (*Not Yet Final*)
+## Brief Table of Contents (*Not Yet Final*)
 
 Chapter 1: AI Applications and Their Lifecycle (available)
 
@@ -79,11 +79,11 @@ Chapter 2: What Is a Platform? (available)
 
 *Chapter 18: Platform Evolution Strategies - Staying Ahead of the AI Curve* (unavailable)
 
-# Chapter 1. AI Applications and Their Lifecycle
+## Chapter 1. AI Applications and Their Lifecycle
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# A Note for Early Release Readers
+## A Note for Early Release Readers
 
 With Early Release ebooks, you get books in their earliest form—the authors’ raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
@@ -109,7 +109,7 @@ An effective AI applications platform cuts through the hype, enabling your organ
 
 This chapter begins by defining AI applications, use cases in which they are used, and typical architecture patterns they follow. Next, it compares the application’s lifecycle and that of a traditional software application. It explains how the discipline of AI Engineering can be seen as the continuation of the DevOps principles. Finally, it highlights key similarities and differences to software and outlines how AI Engineering specific challenges are best addressed, contrasting them with common anti-patterns.
 
-# What is an AI application?
+## What is an AI application?
 
 At its core, an AI application is any software application that provides features built on top of artificial intelligence models. This means that building AI applications is a cross-functional activity, requiring developers, data scientists, and domain experts to work together.
 
@@ -121,7 +121,7 @@ It’s also important to clarify that we are not referring to applications that 
 
 An AI application fundamentally leverages Generative AI capabilities to provide user-facing features and can be anything from a simple script or chatbot, to image generators, to complex assistant systems. Importantly, the process that leverages Generative AI doesn’t necessarily need to be exposed to the end user for an application to be an AI Application (Though maybe don’t market it as so unless the AI is relatively obvious).
 
-## Foundational Models
+### Foundational Models
 
 In the context of AI applications as discussed in this book, a more widely used term for generative models is often *‘foundation models’*. It’s important to note that while many large generative models are foundation models, the latter term is broader, encompassing any large, pre-trained model designed for adaptation to a wide range of tasks.
 
@@ -129,7 +129,7 @@ Different from traditional machine learning models that are trained and optimise
 
 While Large Language Models (LLMs) are the most well-known example, foundation models are not limited to just text. They can be multimodal, meaning they can both understand and generate content across different data types, such as text, images, audio, and video.
 
-## Large Language Models
+### Large Language Models
 
 As LLMs are the most prominent example of foundation models, this section takes a deeper look at them. They focus exclusively on text, so they are easier to grasp than the more complex multimodal models. At the same time, other multimodal models work similarly.
 
@@ -171,11 +171,11 @@ This creativity comes with a downside. It might lead to more *inconsistencies* (
 
 While LLMs *just* being a completion engine might sound simple, text generation actually is an extremely powerful capability. This capability already enables many other use cases, such as translation, summarization, or generating code. As those tasks often can be reframed into a completion challenge. For example, the prompt *In Python, a hello world program looks like…​* might be completed with the output *print('Hello World*)', effectively being a code generation.
 
-# Use Cases of AI Applications
+## Use Cases of AI Applications
 
 While the pace of model development continues to scale, along with their capabilities, the number of use cases for AI applications is growing but lagging behind. Many enterprises have gone all in on AI without the deep focus on use cases required to drive adoption. Therefore, shifting the emphasis to identifying and prioritizing adoption-driving use cases is a vital strategic imperative.
 
-## Coding
+### Coding
 
 One of the breakthrough use cases for GenAI is coding assistance. Code has many elements that have made this an excellent use case for AI. Firstly, it is a very expensive, but also valuable process; this means that any improvements will have a significant impact on the organisation’s bottom line. Secondly, there are many ways of validating poor quality AI output, ranging from basic functional checks (like whether the code runs or compiles) to a plethora of advanced code quality tools and metrics. Finally, there is a motivated human in the loop to ensure the quality of the output and to provide feedback on the AI’s output, either directly or indirectly.
 
@@ -193,7 +193,7 @@ Still looking for more efficiency the next category created was Autonomous Codin
 
 Later chapters provide much more detail about the specifics of these Agents and how they can be used to build and maintain the platform.
 
-## Image and video production
+### Image and video production
 
 Content Generation was one of the first use cases for image / video generative AI applications. While they have often struggled keeping context consistently over long videos, this is something that is being solved by the frontier labs. Much of the content now consumed online has, at least in part, been generated by AI.
 
@@ -201,7 +201,7 @@ Content moderation is the ying to the yang of content generation. Being able to 
 
 Clip creation is slightly more simple than full content generation. With the rise of TikTok and other short form video platforms, short form content is on the rise. Re-using existing content is a key strategy for content creators. Enabling this quickly and easily is clearly a lucrative market and quality can be quickly understood based on the taste of the content creator or just the views that the content receives.
 
-## Writing
+### Writing
 
 Writing is a humongous field with a wide range of niches and sub-fields. Of course LLMs are applicable here given their focus on text and language. However, because of the size of the field there is no such thing as a global writing quality. Each area has its own unique challenges and requirements and different styles of content for those areas will have their own preferences and eccentricities.
 
@@ -211,7 +211,7 @@ Technical writing is closely related to coding, where there are many hard rules 
 
 Creative writing is a much more loosely defined field. Still there are narrative structures that can be applied to this. There are definitely some use cases here, but it is probably not applicable to the likely readership of this book.
 
-## Transcription and Translation
+### Transcription and Translation
 
 Again given the *language* element of LLMs, it is very easy to see how they can be used to transcribe and translate audio and video. This was already an area of research for machine learning and so there are lots of excellent datasets and tools available to help with this.
 
@@ -219,25 +219,25 @@ Almost every video conferencing app build in some kind of meeting summarization 
 
 Translation is another area where LLMs have had a large impact. The complex nature of translation has made *perfect* translations a challenge, if they even exist. However, LLMs have made machine translation a lot easier and more accessible to many more people. Still, users would be better served by leveraging specific translation models and ideally incorporating validation from a native speaker to ensure quality.
 
-## Education
+### Education
 
 GenAI is excellent for learning using Socratic methods. You can ask questions and get answers from the model. The possibility, to ask follow up questions and dive in deeper, allows for a hugely customizable learning experience. There is also zero risk of humiliation for asking *stupid* questions. This has led to the development of AI Tutors in many different fields.
 
 There is a lot of research into the use of GenAI for education. Without an expert to guide the learning process, it is very easy to go down rabbit holes and get lost. However, combined with many other learning methods this can be a very powerful tool.
 
-## Information aggregation
+### Information aggregation
 
 Chat with your Documents was one of the first use cases for GenAI. The ability to upload several documents and ask questions about them is a very powerful capability. It was also relatively easy to build simple Proof oc Concepts (POCs) of this. Nowadays, this has entered the enterprise search space with all the problems that come with that field.
 
 Deep Research seems to be a promising use case for GenAI. Computers can read and write significantly faster than humans. This allows the aggregation of huge amounts of unstructured data to answer research questions. This capability has proven incredibly useful and valuable in practice.
 
-## Data organization
+### Data organization
 
 Structuring unstructured data is an area where AI applications shine. There are too many examples to mention including an agent to extract data from internal contracts for the legal team that would dramatically reduce manual effort.
 
 Using an AI Application to really *understand* the business domain and to create an Ontology of the data is a very powerful capability. Using this Ontology as a semantic layer for the organisations data can unlock a much more nuanced analysis. Development of this capability is still relatively early, but it is definitely something that merits further exploration.
 
-## Workflow automation
+### Workflow automation
 
 This is where many enterprises have focused their efforts, hoping to automate their workflows and reap the efficiency gains. As with Robotic Process Automation (RPA), the worst thing to automate is something that should never have existed in the first place. Enterprises should begin with mapping processes and value streams, and then build the workflows that will drive the value. Going directly to full auto is often an error but engaging with the business to co-build tools and workflows is a great way to get started.
 
@@ -245,11 +245,11 @@ Automating Customer Support was an early use case for GenAI. Despite the fact th
 
 There will be many more of these use cases in the future, and with the benefit of experience using AI they have a much higher likelihood of success.
 
-# Common AI Application Patterns
+## Common AI Application Patterns
 
 After having discussed foundational models, the basic building block of AI applications, let’s see how those are integrated into applications through common patterns.
 
-## LLM Chat Interfaces
+### LLM Chat Interfaces
 
 LLMs are text completion engines, you provide them with a snippet of text, and they continue it. For humans, that is not a very intuitive interaction. A human user would have to frame a question like, *What is your favorite food?* into the beginning of a text such as *My favorite food is…​*.
 
@@ -275,7 +275,7 @@ Instead of just passing the latest user message to the LLM, it’s common practi
 
 As there are many LLM providers or open source solutions offering those chat interfaces out of the box, there typically is little value in building a dedicated AI application that only wraps the plain LLM interactions with such a chat interface. However, chat interfaces are still an important pattern, as they have become a common interaction pattern also used in more complex AI applications.
 
-## Retrieval Augmented Generation applications
+### Retrieval Augmented Generation applications
 
 LLMs are limited to the knowledge that they have seen during training time. This *general knowledge* often does not contain the knowledge necessary for a specific domain or problem space in which the AI application is operating. Consider you want to build an application that can support interacting with an internal system, then typically the documentation of this system is domain-specific knowledge which probably was not included in the LLM’s training data.
 
@@ -297,7 +297,7 @@ As of today, there are many off-the-shelf (or low code) solutions that build RAG
 
 Those off-the-shelf solutions are proven valuable for simple Q&A chatbots. However, once the domain data moves beyond simple tabular data, and more complex understanding and data modeling is required, those solutions quickly reach their limits. Additionally, RAG is a very fundamental pattern that is used in variations in more complex AI applications. Those variations often come by their own names such as Agentic RAG, multimodal RAG, adaptive RAG, or speculative RAG to just name a few.
 
-## AI Agents
+### AI Agents
 
 As of today, AI agents are currently viewed as the most promising frontier in AI application development. While some AI evangelists may overstate their immediate potential to replace human labor completely, they are indeed a powerful technology. They allow automating complex, open-ended tasks that before were hard to automate efficiently.
 
@@ -307,7 +307,7 @@ From a software engineering perspective, this can be reformulated to mean an AI 
 
 A very simple agent designed to process incoming emails might look like this:
 
-##### Example 1-1. A simple email processor AI Agent
+###### Example 1-1. A simple email processor AI Agent
 
 ```
 def process(email):
@@ -337,7 +337,7 @@ Moreover, the need to write custom logic for connecting the LLM with software fu
 
 To show how the need for manual *glue code* is eliminated, our previous Example 1-1 could be rewritten using Pydantic AI as follows:
 
-##### Example 1-2. A simple email processor AI Agent with Pydantic AI
+###### Example 1-2. A simple email processor AI Agent with Pydantic AI
 
 ```
 from pydantic_ai import Agent, RunContext
@@ -360,7 +360,7 @@ def mark_as_spam():
 email_agent.run(email)
 ```
 
-## Graph-based AI Agents
+### Graph-based AI Agents
 
 AI agents, in their raw form, autonomously determine on the control-flow and which tools to invoke. While this pattern opens up many powerful new opportunities, it also introduces significant downsides.
 
@@ -376,7 +376,7 @@ As described in Figure 1-4, by defining a graph-flow it can be ensured the agen
 
 ###### Figure 1-4. Example of a Deep Research Agent
 
-## Orchestrated AI Workflows
+### Orchestrated AI Workflows
 
 A workflow is a set of steps that are executed in a specific order. While some, or even every step, might have an Agentic correction loop, this wouldn’t normally be categorised as an Agent.
 
@@ -386,13 +386,13 @@ Workflows and graph-based control flows are very similar. The only differences a
 
 An excellent example of this would be an unstructured data extraction workflow using an LLM to extract data from internal docs. This could easily be run in something like Airflow or Argo Workflows simply and safely.
 
-## Composite AI Architectures
+### Composite AI Architectures
 
 While these patterns might sound fairly simple, they are still strong building blocks for most AI applications. In practice, however, these patterns are not distinct. Often even the most complex AI applications are still a combination of these fundamental elements. For example, it is very common to have a graph-based agent that implements the RAG pattern in one of its stages and additionally provides a chat interface for user interaction.
 
 Another variation is to have multiple agents collaborating to solve a complex task. For these *multi-agent applications*, the complex task is composed of smaller sub-tasks that are processed by individual optimised agents. For orchestrating multiple agents, several strategies and standardised protocols exist that Chapter 8 explores further.
 
-# AI Application Development Lifecycle
+## AI Application Development Lifecycle
 
 Having examined the basic AI application patterns, the next topic is the development lifecycle of an AI application.
 
@@ -404,17 +404,17 @@ While there *are* three or four key differences, the vast majority of the effort
 
 ###### Figure 1-5. The AI Application Development Lifecycle
 
-## Discovery and Planning
+### Discovery and Planning
 
 The *Discovery and Planning* phase initiates the cycle. Unsurprisingly, this is where the purpose and business value of the AI application are defined. Similar to traditional software development, cross-functional requirements must also be collected. Given the non-deterministic and often unpredictable nature of AI systems, it is critical to align early on aspects like compliance, required accuracy targets, and security and safety needs. It is important to remember that the development lifecycle is fundamentally iterative, meaning that the first Minimum Viable Product (MVP) version of the application does not require every detail to be finalized right from the beginning.
 
-## Design and Development
+### Design and Development
 
 Following the planning comes the *Design and Development* phase. As in traditional software engineering, this begins with defining the architecture and design of an application. For AI applications, this includes defining the interfaces for users and other systems, and breaking the solution down into manageable components. Considering AI agents, this includes defining the necessary tools and knowledge bases (RAG sources).
 
 Furthermore, critical technology choices need to be made, such as the programming language, selection of (agent) frameworks, but also the LLM providers including the LLMs to use. On top of writing code, the actual development work also includes prompt engineering, which describes the iterative and experimental process of crafting effective prompts to achieve the desired responses from LLMs.
 
-## Testing
+### Testing
 
 The next phase, *Testing*, arguably is the most different from traditional software. Software tests can either pass or fail. Working with AI applications is fundamentally different. The open-ended, non-deterministic nature of the output makes systematic assessment far more challenging, marking this as one of the hardest problems in AI Engineering.
 
@@ -422,11 +422,11 @@ The systematic techniques used to measure the performance, quality, and behavior
 
 Due to the black-box nature and complexity of LLMs, the relationship between an implementation change, such as modifying a prompt or changing the model, and the resulting Evaluation scores is often non-obvious. Consequently, achieving better scores requires an experimentation loop (indicated in Figure 1-5) in which developers systematically test numerous potential solutions and iteratively refine their approach based on the evaluation results.
 
-## Deployment
+### Deployment
 
 The *Deployment* phase is again very similar to established software practices, with minimal AI-specific differences. For example, an AI application can be architected and treated as an independent microservice. This self-contained structure allows it to be deployed and scaled independently. As the AI application matures and moves toward production, standard advanced deployment methods such as (horizontal) autoscaling or canary releases must be considered.
 
-## Operations and Monitoring
+### Operations and Monitoring
 
 Once the application is successfully deployed and running in production, the Operations and Monitoring phase becomes important. Initial monitoring begins with operational metrics inherited from traditional software engineering, such as health checks, latency, or resource consumption (e.g., memory). A crucial AI-specific technical metric is the token consumption on LLM APIs, which often represents the largest variable cost of operating an AI application.
 
@@ -436,7 +436,7 @@ These insights allow the development team to iteratively improve the application
 
 To increase the explainability and auditability of what are often black-box AI applications, it is an established best practice to record the complete history of internal interactions (e.g., input prompts, model responses, and tool calls). This is most effectively managed via a dedicated tracing system, which Chapter 5 explores further.
 
-# Connecting AI Engineering to DevOps
+## Connecting AI Engineering to DevOps
 
 This complete lifecycle, from discovery through operations, mirrors traditional software engineering but introduces new AI-specific complexities at each stage. To manage this new reality effectively and at scale, the industry has naturally adapted the proven principles of DevOps, leading to the emerging discipline of AI Engineering.
 
@@ -458,7 +458,7 @@ While MLOps focuses heavily on the training and operationalization of predictive
 
 Following the DevOps philosophy, it’s best practice to make an autonomous team responsible for the entire lifecycle of an AI application. However, managing this complexity is a significant challenge, as AI Engineering demands expertise across data engineering, AI modeling, software engineering, and DevOps practices. Building a golden path that works for the wide variety of users and use cases is a challenge that is not easy to solve. This is why sensible defaults and a central platform offering are so important. It allows users to focus on the core value proposition of their application, while the platform takes care of the rest.
 
-# AI Applications vs Microservices
+## AI Applications vs Microservices
 
 Considering their base architecture patterns and their lifecycle, AI applications are not that different from traditional software. To tease out these similarities and differences further, it is necessary to compare AI applications (keeping workflows aside) to microservices, as shown on Figure 1-6.
 
@@ -466,7 +466,7 @@ Considering their base architecture patterns and their lifecycle, AI application
 
 ###### Figure 1-6. AI Applications vs Microservices
 
-## Similarities
+### Similarities
 
 Microservices are an independently deployable unit that model a specific business capability. And in this regard, AI applications are no different.<sup>9</sup>
 
@@ -476,7 +476,7 @@ Additionally, microservices typically expose a defined API interface (e.g., REST
 
 A well-known challenge of microservices is that errors might propagate through the system. Often addressed with circuit breakers, retries, and fallback strategies. AI applications face the same challenge, but as the quality of their answers might vary significantly, this challenge is even more pronounced and needs to be addressed similarly.
 
-## AI-specific characteristics
+### AI-specific characteristics
 
 While not strictly incompatible with the definition of microservices, AI applications have some unique characteristics that differentiate them from typical microservices. First of all, as they are inherently non-deterministic and probabilistic, they produce an *unreliable output*. A characteristic that each software engineer would normally avoid at all costs.
 
@@ -488,11 +488,11 @@ There is also the issue of managing the large *black-box* that is an LLM. The hi
 
 Furthermore, AI applications typically have different performance characteristics to microservices. Especially, the latency of LLM calls is significantly higher than typical API calls.
 
-# AI-specific challenges
+## AI-specific challenges
 
 Having identified the unique challenges of AI Engineering, we will outline established strategies to address them. These strategies are crucial from a platform perspective, because the platform must provide the necessary tooling and services to facilitate them. Consequently, we’ll explore them and the necessary platform offering in greater detail in later chapters of the book.
 
-## Difficulty in Articulating Business Value
+### Difficulty in Articulating Business Value
 
 Predicting the performance and eventual accuracy of a novel AI application upfront is inherently challenging. This technical uncertainty makes it difficult to articulate and quantify the final business value and return on investment (ROI) before the development cycle begins.
 
@@ -500,7 +500,7 @@ To overcome this core uncertainty, it is essential to validate the central busin
 
 In this early phase, there is no need to optimize prematurely for costs (e.g., using cheaper foundation models) or maximum accuracy. By restricting the first release to a small (possibly internal) audience, the impact of any undesired behavior can be minimized.
 
-## Imperfect accuracy
+### Imperfect accuracy
 
 The inherent unreliability of AI applications remains the core challenge. While there are technical strategies to mitigate this, it is essential to accept that AI applications will never be perfect. Therefore, this is something that needs to be addressed holistically, also involving the business stakeholders. Depending on the use case, for example, this might be accepting the (financial) risk of potential errors or by including human review steps (human-in-the–loop) into the user journey. Considering an agent that helps in planning travels, it probably is a good idea to ask the user to confirm the final plan before executing any booking.
 
@@ -512,7 +512,7 @@ When knowledge in a specific domain or recent information is required, *RAG*, wh
 
 And finally, for applications executing highly specific tasks, *fine-tuning an LLM* on domain-specific data can be an additional strategy. However, as this requires significant expertise and resources, it should only be considered when other strategies are insufficient.
 
-## Challenges in Testing
+### Challenges in Testing
 
 Applying all the strategies to improve accuracy makes sense if their impact can be measured reliably. As outlined earlier, the open-ended output makes traditional software tests not suitable. Instead, the application needs to be *evaluated* systematically.
 
@@ -520,23 +520,23 @@ This requires defining an evaluation dataset with example inputs and expected re
 
 A key best practice is *Evaluation Driven Development*, which describes defining the evaluation criteria upfront and using them to guide the development process. This ensures that every change made to the application is directly assessed based on its impact on the defined metrics and avoids aimless, time-consuming development which at the end does not improve the application.
 
-## Explainability and auditability
+### Explainability and auditability
 
 While evaluations are essential, they alone are not sufficient to provide insights on the AI application’s behavior in production. The real system inputs might differ significantly from the evaluation dataset, and consequently, it is essential to monitor and gather insights on the real production behavior.
 
 Besides *logging*, the established best practice to achieve this is to implement a dedicated *Tracing* system, which records all internal interactions of the AI application (e.g., input prompts, model responses, and tool calls). This helps in debugging issues, understanding real user behavior, and storing necessary information for compliance and audit purposes.
 
-## Rapidly evolving ecosystem
+### Rapidly evolving ecosystem
 
 As AI Engineering is a young discipline, the ecosystem is still evolving rapidly. New LLMs, frameworks, and best practices are emerging constantly, and technology choices made today might not make sense in a few months’ time.
 
 Therefore, for teams building AI applications, it is essential to *embrace change*. A *modular application design* that allows swapping components (e.g., LLM providers) easily is a key best practice. Furthermore, *team autonomy* as discussed in Section “Connecting AI Engineering to DevOps” is crucial, as it allows teams to react quickly to new developments without lengthy coordination.
 
-# Anti-patterns in the Application Development Lifecycle
+## Anti-patterns in the Application Development Lifecycle
 
 As with any new Technology, there is a lot of hype and misconceptions. In practice, the presented patterns and strategies are often wrongly applied. To strengthen the understanding of them, this section contrasts them with commonly observed anti-patterns.
 
-## AI for AI’s Sake
+### AI for AI’s Sake
 
 People being exposed for the first time to the powerful capabilities of LLMs often fall into the trap of using them for everything. In practice, prompts are often used where if statements would suffice. LLMs are sometimes used for expanding acronyms when text expansion would give perfect accuracy.
 
@@ -546,13 +546,13 @@ As a simple rule of thumb, if you can write deterministic software to solve the 
 >
 > Abraham Maslow
 
-## Reimplementing orchestration within applications
+### Reimplementing orchestration within applications
 
 Orchestrating a deterministic set of tasks is a solved problem. Many cases exist where teams try to reimplement orchestration within the applications, or worse within a non-deterministic agent.
 
 If you need to orchestrate multiple tasks following a fixed order, look first into existing workflow or pipeline orchestration engines, as they provide a lot of capabilities that you will need sooner or later out of the box. In other words, if the control flow is strictly deterministic and follows a fixed order, you should favor the “Orchestrated AI Workflows” pattern. However, for scenarios requiring guided, LLM-driven decision-making within a structured flow, “Graph-based AI Agents” are the appropriate choice..
 
-## The *God* Agent
+### The *God* Agent
 
 Many AI enthusiasts dream of building a single *God* agent that can solve any problem given to it. This is a seductive concept, and maybe will work at some point in the future. However, for now (in 2026) this approach typically produces poor results. Any sufficiently valuable domain to build an application in is likely to be too complex for a single *God* application to effectively choose the most correct action.
 
@@ -564,7 +564,7 @@ For now, a much more effective approach is to use a combination of applications,
 >
 > J R R Tolkien
 
-## The applications that should just be a tool
+### The applications that should just be a tool
 
 At the other end of the spectrum, AI agents are often built for every small task. Often it is much more efficient to just build a simple tool that does one thing well and which then can be used by higher-level agents. If this tool needs to be shared within an organisation, then building it as a Model Context Protocol (MCP) server makes a lot of sense, which Chapter 8 further explores.
 
@@ -572,7 +572,7 @@ At the other end of the spectrum, AI agents are often built for every small task
 >
 > Regina George
 
-## Technology-Driven (Not Problem-Driven) Development
+### Technology-Driven (Not Problem-Driven) Development
 
 As sure as night follows day, with each new technology craze people will try to integrate it into every application. For example, Multi-agent systems or graph-based agents are very powerful and exciting patterns, but they are only valuable for specific use cases. Implementing such a system is not a goal in itself and comes with significant complexity and overhead.
 
@@ -580,17 +580,17 @@ While exploring new technologies is encouraged, always keep the end goal in mind
 
 Focus on the real value.
 
-## The Chatbot-Only Mindset
+### The Chatbot-Only Mindset
 
 While chatbots are a very popular interface of LLMs, they are by no means the only one. In fact, the more and more complex applications become, the less likely it is that a chatbot interface is the best way to interact with them.
 
 Instead, in the near future, the majority of AI interactions will happen under the surface. Which requires deep integration into existing user-journeys with innovative ideas on the user experience.
 
-## Aimless development without Evals
+### Aimless development without Evals
 
 One of the major issues with AI development is that you need to have an incredibly nuanced opinion on quality aligned with the business goal. More often than not, you have a huge potential space of inputs and outputs, and it isn’t always clear whether you are improving things. When everything is changing all the time, it’s very easy to drift along without any direction, just coasting on vibes. This is clearly not ideal, so bring in evaluations as early as possible. Ideally, you begin with the end in mind and do *Evaluation Driven Development*, which means defining your evaluation criteria upfront before writing any code.
 
-## Analysis Paralysis from Evaluation Challenges
+### Analysis Paralysis from Evaluation Challenges
 
 At the opposite end of the spectrum is delaying the release of your application because you can’t perfectly evaluate it yet. Evaluating AI applications is admittedly difficult, especially at the start. Striving for perfection brings a huge risk of just wasting resources and money. No evaluation approach can guarantee that your application will provide real business value.
 
@@ -598,7 +598,7 @@ Imagine a team that builds an internal summarization tool. They might define an 
 
 Make sure incomplete evaluation does not paralyse you and aim for releasing early. Do it in a safe way though, either by rolling it out to a small user group or by providing it as an optional add-on. As soon as you collect the first user feedback, you can use this to improve upon your evaluation and make your baseline for future iterations more solid.
 
-# Conclusion
+## Conclusion
 
 In this chapter, a comprehensive overview of AI applications and their development lifecycle has been provided. When building an AI application platform, this understanding helps to derive the most critical capabilities the platform must provide.
 
@@ -630,11 +630,11 @@ The next chapter will introduce the concept of platforms and their value proposi
 
 <sup>9</sup> Admittedly, it is not strictly necessary for an AI application to be a separately deployable unit. However, encapsulating them well from the rest of the greater application is recommended, though this can also be achieved by following different approaches, such as a modulith.
 
-# Chapter 2. What Is a Platform?
+## Chapter 2. What Is a Platform?
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# A Note for Early Release Readers
+## A Note for Early Release Readers
 
 With Early Release ebooks, you get books in their earliest form—the authors’ raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
@@ -660,7 +660,7 @@ You might wonder with the extensive offering of cloud providers, why is there a 
 
 This chapter provides a foundational understanding of platforms, and how AI Engineering platforms fit into the broader platform ecosystem within an organisation. It describes the key success factors for building and maintaining effective platforms, as well as common anti-patterns to avoid.
 
-# The Platform Definition
+## The Platform Definition
 
 Let’s start with defining what a platform is. Evan Bottcher, a leading voice in modern software architecture best known for defining the digital platform as a compelling internal product, puts it this way:
 
@@ -674,35 +674,35 @@ Additionally, a platform should be treated as a *compelling internal product*. <
 
 Finally, the definition closes by highlighting the central goal of a platform: accelerating the development and delivery of applications by ensuring real team autonomy.
 
-# Platform Anti-Patterns
+## Platform Anti-Patterns
 
 Before diving into what a good platform looks like, let’s look at some of the common platform anti-patterns that are often seen in the wild. These will help you to understand the challenges of building a platform and how to overcome them. You may recognise some of these patterns from your own experiences.
 
-## The Golden Cage
+### The Golden Cage
 
 The *golden cage* occurs when the *golden path* for building on the platform doesn’t allow for any deviation from the platform’s core capabilities. This happens when platforms impose a rigid *golden path* without allowing for necessary deviations, effectively preventing value stream teams from innovating or solving problems in ways the platform didn’t anticipate.
 
-## Enforcing Mandates instead of Winning Adoption
+### Enforcing Mandates instead of Winning Adoption
 
 Unfortunately, this is something that happens all too often. If you need to mandate a feature instead of winning adoption, then you are likely missing some key user needs. Sometimes mandates can be used to reduce the cognitive load of the platform, but they often mask poor product decisions. Investigate the user needs and see if there are any gaps in the platform that can be filled. Platforms rarely get enough user feedback to easily determine what they need to improve. When you are getting this feedback, you need to listen to it and make changes.
 
-## *Self-service* with Approval
+### *Self-service* with Approval
 
 Users should be able to self-service the vast majority of their needs. This means that there should be no need for approvals or approval processes. Every approval slows down the ability of stream-aligned teams to deliver value.
 
-## Obscure *Self-service*
+### Obscure *Self-service*
 
 Another anti-pattern for self-service is when it is so complex, poorly documented, or unintuitive that users struggle to find or use the self-service capabilities effectively. This can also happen when the underlying pipelines take too long or are flaky. In these cases, the self-service capabilities are not effective and users must use the platform as a black box.
 
-## Backlog Coupling
+### Backlog Coupling
 
 Coupled backlogs are a common anti-pattern in software development, not just in the context of platforms. Platforms should aim to reduce the coupling between backlogs. The clearest way to do this is to ensure that stream-aligned teams are not constrained by the platform’s backlogs.
 
-## A Separate *Special* Runtime for AI Applications
+### A Separate *Special* Runtime for AI Applications
 
 Given that AI applications behave like services calling a Large Language Model (LLM), why is a separate runtime needed for AI applications? This is another example of reinventing the wheel for applications. There is no compelling reason for this, but there are downsides. Firstly, it is a significant amount of work to build and maintain a runtime for applications. More importantly, it forces developers to learn a new set of sensible defaults, none of which help them deliver faster. In the worst case, if you use all the same sensible defaults, then you have completely duplicated the existing runtime, so you might as well have just used that!
 
-## Over-Focusing on Prompt Management
+### Over-Focusing on Prompt Management
 
 Many organisations focus on sharing prompts within the whole organisation.
 
@@ -716,19 +716,19 @@ This does mean that non-technical people cannot edit them, but if the technical 
 
 One exception to this is providing prompt hints to users so that they can get started. Doing this with a Model Context Protocol (MCP) server is relatively trivial.
 
-## Delegating Complexity to Users
+### Delegating Complexity to Users
 
 This is, unfortunately, a common anti-pattern. Fundamentally, the most valuable thing a platform can do is reduce the cognitive load for the stream-aligned teams. If the platform team is not able to do that, then it’s not a platform.
 
 In large enterprises, this complexity may come from many different sources. The temptation to delegate complex tasks to the user because it’s too complex for the platform team is very strong.
 
-## Using a Platform to Hide Organisational Issues
+### Using a Platform to Hide Organisational Issues
 
 Another common anti-pattern is to paper over the real problems of the organisation. A good example would be data governance that locks down metadata about data products. This means that discovery and access to data products are not possible without the proper permissions. You could have a solution that allows users of your platform to discover data products with your elevated permissions, but this is clearly subverting the data governance.
 
 The real problem is that data governance is not fit for purpose. Rather than passing this responsibility to the users of your platform, focus on lobbying for better sensible defaults that benefit the entire organisation, not just the Data Governance team.
 
-## Reimplementing Existing Tools and Frameworks
+### Reimplementing Existing Tools and Frameworks
 
 Reimplementation has a lot to do with prioritisation; yes, you could probably improve the existing tools and frameworks, but it’s not the right thing to do.
 
@@ -736,7 +736,7 @@ Your first step should be to identify the real problem that the existing tools a
 
 Only look at reimplementing existing tools and frameworks if you come across a major gap in the existing offering. If you are able to improve the current offering, you should do that.
 
-# Success Factors for a Platform
+## Success Factors for a Platform
 
 > Those are my principles, and if you don’t like them…​ well, I have others.
 >
@@ -746,13 +746,13 @@ As outlined in the preceding section, building an effective platform requires a 
 
 However, there are some specific success factors that are particularly important for platforms, which the following sections outline.
 
-## Adopting a Product-Based Funding Model
+### Adopting a Product-Based Funding Model
 
 If the organisation is unwilling or unable to invest in a product team for a platform, then unfortunately the platform is doomed from the start. One of the well-known facts about technology is that it’s hard to predict how it will evolve. Without a product team, the platform will be stuck in a state of *legacy* and will not be able to grow.
 
 One of the best ways to change this mindset is to highlight some of the benefits of a platform to Leadership.
 
-## Identifying Core Platform Capabilities
+### Identifying Core Platform Capabilities
 
 When defining the platform’s capabilities, the key is optimising for global efficiency rather than local optimisation of individual teams or functions. A different way to think about this is the well-known Pareto principle (80/20 rule). Freely adapted to platforms, this means: by focusing on the 20% of needed capabilities that are used by 80% of teams, platforms can provide significant value while minimising complexity and maintenance overhead.
 
@@ -772,7 +772,7 @@ Finally, as with any other software product, it’s important to start small and
 
 Over time, this will expand the platform capabilities to a point where you have an extensive catalogue of services, tools, and documentation.
 
-## Integrating Capabilities Effectively
+### Integrating Capabilities Effectively
 
 Just identifying and providing those necessary capabilities is not enough. Such a platform quickly devolves into a fragmented collection of guides, tools, and services. Ultimately, this forces teams to waste time manually *stitching together* components.
 
@@ -786,7 +786,7 @@ Having platform components readily available for effective integration is called
 
 This principle is borrowed from the culinary world. It originated within the French cuisine and translates to *everything in its place*. It describes chefs preparing and organizing all their ingredients and tools before starting to cook. This includes chopping vegetables, measuring spices, and arranging utensils. Following this metaphor, that is what a platform should strive for. All components should not only be available, but also organized and arranged in a way that makes building applications efficient. Not each dish needs all ingredients, but having them ready and available makes the cooking process much smoother and faster. That’s not different for AI platforms. Not every team will need all capabilities, but an offering that covers the whole lifecycle and the needs of different application types will allow teams to pick and choose what they need in their current context, while always having the option to extend and grow into other capabilities over time.
 
-## Avoiding Technology Lock-in
+### Avoiding Technology Lock-in
 
 As described in the previous chapter, an additional challenge is the fast evolving and highly dynamic nature of the AI Engineering ecosystem. A tool or framework that is popular today might be completely obsolete in a few months. This poses a crucial challenge for AI platforms, because as soon as users rely on a specific tool or framework, it becomes very hard to change or remove it without breaking existing applications.
 
@@ -804,7 +804,7 @@ Besides the actual capabilities of the platform, the most crucial factor contrib
 
 DevEx, describes the overall experience and satisfaction throughout the full application lifecycle of developers when interacting with the platform. Imagine, you have the most powerful platform with all the capabilities you could wish for, but nobody engages with it because it’s hard to use, poorly documented, or just unreliable. This would make the platform useless and a waste of the investment. Therefore, it is essential to focus not only capabilities, but also ensure a great DevEx.
 
-## Comprehensive Documentation
+### Comprehensive Documentation
 
 Starting with the most obvious aspect of DevEx, the capabilities and usage of the platform should be well documented. And no doubt, this is easier said than done. The platform is often developed by engineers, and documentation is often seen as a secondary task. Additionally, as outlined in the previous chapter, AI Engineering is a young discipline with many engineers being new to the field. This means the documentation needs to be targeted to a diverse audience with varying levels of expertise.
 
@@ -816,7 +816,7 @@ Besides structuring the documentation effectively, it’s also important to ensu
 
 Especially when the platform is developed by multiple teams or when there are multiple (integrated) platforms in the organisation, it’s important to make sure the documentation is hosted in a central portal and is easily searchable. This does not only help users to find the information they need quickly, but also lays a good foundation for using AI-based tools making the documentation even more accessible, which will be covered in Chapter 12.
 
-## Intuitive API design
+### Intuitive API design
 
 An intuitive API design is even better than good documentation. If the APIs are designed following clear conventions, users can often figure out how to use them without having to read the documentation.
 
@@ -826,7 +826,7 @@ The key to good API design, however, is to think from the user’s perspective. 
 
 For example, if the platform allows deploying an agent through an SDK, it is helpful to enable this with a default resource configuration (e.g., memory) balancing costs and providing sufficient resources.
 
-## Team Autonomy and Sharp Tools
+### Team Autonomy and Sharp Tools
 
 While optimising APIs for the most common user journey is important, there is a risk of creating a *golden cage* that prevents teams from innovating or solving problems in ways the platform didn’t anticipate.
 
@@ -848,7 +848,7 @@ Additionally, such openness helps in navigating the fast-evolving AI ecosystem. 
 
 Naturally, as often in software engineering, this is a trade-off. This section should not be misinterpreted as advocating for building a platform that tries to be everything for everyone. Restricting the platform’s capabilities and providing sensible defaults - which will always be an opinionated decision - is the central idea for reducing complexity. Escape hatches are an elegant way to allow deviations without bloating the platform itself. But teams that constantly need to use those escape hatches - or are only cooking with their own ingredients - are likely better served by not using the platform and using other tools directly.
 
-## Templates and Golden Path
+### Templates and Golden Path
 
 While the selection of ingredients - the platform’s capabilities - is already the first step in reducing complexity, it can still be an overwhelming offering for teams. The provided tools and services are often complex and might not be needed in every use case.
 
@@ -876,7 +876,7 @@ This principle, for instance, served as the foundation for Ruby on Rails.<sup>16
 
 Naturally, over time, teams will gain more experience and develop their own *taste* for perhaps more advanced ingredients, something the chefs didn’t include in the initial meal. This is where the earlier discussed *mise-en-place* principle becomes valuable. They can just pick and extend their use case based on the other ingredients, readily prepared by the chefs.
 
-## Developer Experience Joy
+### Developer Experience Joy
 
 Lastly, in the context of DevEx, the aspect of joy should not be overlooked. Research clearly indicates that happy developers are more productive and more likely to stay with the company.<sup>17</sup>
 
@@ -898,7 +898,7 @@ Finally, there is the joy of pure delight. This is not about productivity, but a
 
 This is why Developer Joy is a higher bar than good DevEx. Developer Joy is the active addition of satisfaction, whimsy, and empowerment. It’s the difference between a tool that is merely usable and a tool that is loveable. It’s the ultimate sign that the individuals and their interactions have truly been prioritised over the mere processes and tools.
 
-## Cross-functional Requirements
+### Cross-functional Requirements
 
 For a platform to be valuable to stream-aligned teams, it must adhere to the cross-functional requirements of those teams. Without diving deep into this area, typical aspects to consider are performance, reliability, and availability of the platform services. But also security and compliance requirements. Naturally, all data stored by the platform must be handled securely and in compliance with organisational policies (e.g., data privacy). Again, the *platform as a product* mindset is crucial here. The platform team is responsible for running the platform services in production. This includes monitoring, alerting, incident management, and postmortems on the platform.
 
@@ -906,7 +906,7 @@ Platform teams should define, measure, and communicate Service Level Agreements 
 
 A particular challenge for platforms is the so-called *noisy neighbour* problem. As multiple teams will share the same platform services, it is possible that one team consumes a disproportionate amount of resources, negatively impacting the performance and reliability for other teams. It’s the platform team’s responsibility to monitor and mitigate such issues, for example, by implementing rate limits, resource quotas, or prioritisation mechanisms.
 
-## Simplifying Compliance
+### Simplifying Compliance
 
 Having a platform on which all applications are running might give decision makers the false idea of using the platform as a tool for enforcing compliance throughout the organisation. However, this quickly might go against the platform’s primary goal of speeding up delivery. If a platform starts gatekeeping and only allows compliant applications to be deployed, it quickly becomes a bottleneck. In reality, compliance is often a complex topic, with not each requirement being applicable to each application. The platform team is unlikely to have the right context and knowledge to make those decisions for individual applications. Especially, a self-service that requires the platform team to review and approve each application before deployment, is not a real self-service anymore and will quickly lead to frustration. Many teams won’t see the difference between a platform and central compliance enforcement, and finally will blame the platform for slowing them down, which ultimately hinders adoption.
 
@@ -916,7 +916,7 @@ This naturally also includes the previously discussed escape hatches - if teams 
 
 Besides defining this shared responsibility model, the platform can do more to help teams be compliant. The goal is to make it easy for teams to be compliant. No team will complain if they adhere to compliance requirements automatically. This means the platform should provide sensible defaults that are compliant out-of-the-box, for both the platform services and the provided templates. For example, the platform could provide default logging and observability setups that adhere to data privacy requirements and make it easy to fulfill audit requirements.
 
-## Fostering Enablement and Community
+### Fostering Enablement and Community
 
 Finally, beyond the technical aspects of the platform, it’s crucial to invest in organizational aspects as well.
 
@@ -926,23 +926,23 @@ Besides that, it is also an established practice to form Communities of Practice
 
 You will know that you are doing something right when you see people contributing back to the platform. This is often referred to as internal open source and is a great way to encourage collaboration and knowledge sharing. This is the pinnacle of the platform’s success. Not only do users benefit from the platform but they see the value so much that they contribute back to the platform for the benefit of all. Whenever you see this make sure that you engage quickly and encourage the contributor. These are great opportunities to shout out to the organisation and thank the contributor for their contribution.
 
-# The Additional Benefits of a Successful Platform
+## The Additional Benefits of a Successful Platform
 
 As the earlier discussed definition shows, the main goal of a platform is to accelerate the development and delivery of applications. This is without doubt the primary value proposition of a platform, and alone justifies the investment in building and maintaining a platform for large enough organizations.
 
 However, there are additional advantages and values that a platform can help achieving, which will be outlined in the following sections.
 
-## Reducing Operational Overhead
+### Reducing Operational Overhead
 
 Reducing the cognitive load is not limited to the pure development and delivery of applications. This principle can also be extended to the operational side of applications.
 
 The platform contributes to reducing the operational overhead in two ways. Firstly, providing tools and services (e.g., logging, tracing, alerting) makes it easier for teams to operate their own applications. Secondly, operating central services (e.g., orchestration tools, LLM providers) centrally by the platform team can further reduce the operational burden on individual teams. A prerequisite for this is that the SLOs and performance of those central services meet the needs of the teams, as discussed earlier.
 
-## Driving Innovation
+### Driving Innovation
 
 As outlined in Chapter 1 in the context of AI applications, experimentation and rapid prototyping are crucial for exploring potential business opportunities. Platforms can play a key role in enabling and accelerating those activities by providing easy on-ramps and sensible defaults for rapid prototyping (e.g. through the earlier outlined templates). Those early experiments likely have fewer non-functional requirements (e.g., load capacity, availability), which should be reflected in the provided templates. Those experiments should not be slowed down by complex configurations and setups that are not needed in the early stages. Nevertheless, having those early experiments already on the platform is a huge advantage, as they can evolve into more mature applications by gradually incorporating more of the platform’s offering.
 
-## Organisational Upskilling and Enablement
+### Organisational Upskilling and Enablement
 
 AI Engineering is an exciting and strategically important field for many organisations. It is very common that organisations want to enable and upskill the engineering teams within their organisation. Platforms can contribute to this goal in multiple ways.
 
@@ -950,7 +950,7 @@ By integrating into already existing platforms (see section “Existing Platform
 
 Finally, by having enablement teams and building a community around the platform, the platform team can facilitate knowledge sharing and learning across the organization’s teams.
 
-## Driving Governance and Security Standards
+### Driving Governance and Security Standards
 
 Throughout the AI application lifecycle, governance and security are crucial aspects that stream-aligned teams need to address, often defined by central organisational policies and standards.
 
@@ -960,11 +960,11 @@ As with other aspects, this leads to high cognitive load. Thus, many teams delay
 
 ###### Figure 2-5. XKCD: AI Hiring Algorithm - [*https://xkcd.com/2237*](https://xkcd.com/2237)
 
-# Existing Platform Ecosystem
+## Existing Platform Ecosystem
 
 As the previous chapter has shown, AI Engineering has a significant overlap with traditional software engineering practices. Therefore, it’s not surprising, that many of the existing platforms in the organisation are likely to already provide capabilities that are relevant for AI applications, as well. To avoid building parallel and potentially competing platforms, it is crucial to evaluate the existing platform ecosystem and identify which capabilities can be reused or extended for AI applications. The following sections outline the most common platform types and their core capabilities and discuss how AI platforms can benefit from and fit into this already existing ecosystem.
 
-## Internal Development Platform
+### Internal Development Platform
 
 The most common platform in an organisation is the Internal Development Platform (IDP). It is targeted at Software Engineers and enables them to build and run software applications (for simplicity think microservices).
 
@@ -974,13 +974,13 @@ Often they are built on top of cloud providers and provide a runtime for applica
 
 Although, their sensible defaults and templates are not necessarily tailored to AI applications. But before building similar capabilities again from scratch, it is likely a better approach to evaluate the existing IDP and potentially extended them and define new sensible defaults for AI applications.
 
-## Data Platforms
+### Data Platforms
 
 Data platforms are the next most common platform in the organisation. They often originated from an organisation’s goal to become more data-driven and to derive insights from their data assets. Those platforms target data analysts, engineers, and scientists. Typically, they provide capabilities for managing and processing large volumes of data. This often includes orchestrators for data ingestion pipelines, data storage solutions, and data processing frameworks (e.g., ETL/ELT tools, big data processing engines), but also tools for data governance, data quality, and data security.
 
 Considering that data organisation and workflow automation are common AI use cases, it becomes clear that those capabilities might be beneficial for certain AI applications.
 
-## Data Mesh Platforms
+### Data Mesh Platforms
 
 After the initial wave of data platforms, the large data lakes became monolithic and hard to manage. Often those data lakes turned into data swamps, with low data quality and little trust in the data. To address those challenges, many organisations started adopting the data mesh paradigm, which decentralised the data management and advocates for maintaining several smaller data products instead of one central storage.<sup>25</sup>
 
@@ -988,19 +988,19 @@ Data Mesh Platforms are often an extension to the data platforms and provide cap
 
 Here too, it goes without saying that those capabilities can be beneficial for AI applications, as AI applications can be both consumers and producers of data products.
 
-## MLOps Platforms
+### MLOps Platforms
 
 While Data Platforms focus on managing data, MLOps Platforms target data scientists and ML engineers. They are designed to support the whole (traditional) MLOps lifecycle, from data preparation, over model training and evaluation to model deployment, all optimised for scale. Depending on the maturity of the platform, this includes capabilities for distributed training, feature stores, experiment tracking, model registries, but also monitoring solutions for detecting data and model drift.
 
 Given that LLMs and other AI models are at the core of AI applications, those capabilities can also be highly relevant for AI applications.
 
-## Comparison with Low Code/No Code Platforms
+### Comparison with Low Code/No Code Platforms
 
 There are many Low Code/No Code AI platforms available, and certainly there are more to come. Many of these are targeted to specific use cases and are not general-purpose platforms. However, the main difference between these platforms and the platforms discussed so far is that they are almost explicitly golden cages. They only provide a limited set of capabilities and are not open to the full customisation available with code. While this can be very enabling for organisations lacking coding expertise, it is no substitute for the customisation available on more general-purpose platforms.
 
 Given how effective AI is at assisting with coding, there has never been a better time for a greater number of people to use code for their work. It is worth bearing in mind that you may well have more and more people using code to solve their issues and make sure the platform is intuitive for inexperienced users. Having an onboarding process that is as simple as possible is a key factor in ensuring that the platform is accessible to everyone. This can include literally teaching employees how to code. You will be surprised at how many people are willing to learn how to code, and how quickly they can pick up the skills needed to be productive.
 
-# Integrating Agent Platforms into the Existing Ecosystem
+## Integrating Agent Platforms into the Existing Ecosystem
 
 Before diving into the specific capabilities of an AI Agent Platform in the next chapter, it is already clear that many of the existing platforms might provide capabilities that are also relevant for AI applications. Naturally, within an organisation, those platforms are not isolated silos, but rather an integrated ecosystem.
 
@@ -1018,7 +1018,7 @@ Considering all this, rebuilding existing functionalities is a massive undertaki
 
 Nevertheless, existing platforms also have their limitations and shortcomings. They have grown over time and often include tech debt that hinders adoption and slows down delivery. Looking at the previously outlined success factors, it is far from trivial to fulfil all of them. Therefore, it’s crucial to prioritise capabilities unique to AI applications and agents and validate them against the existing ones. AI applications might have a new strategic relevance for the organisation, and existing capabilities might not be sufficient to satisfy the new needs. In this case, a strategy for gradually replacing existing platform capabilities might be required.
 
-# Conclusion
+## Conclusion
 
 The hardest thing about building a platform is resisting the urge to build everything at once. The temptation to create the perfect, comprehensive solution is strong, especially when faced with the breadth of capabilities that AI applications might need. But platforms that succeed are the ones that start small, win genuine adoption through value, and grow organically based on real user needs.
 
@@ -1080,7 +1080,7 @@ The next chapter moves from these organizational and product considerations to t
 
 <sup>25</sup> Data Mesh Principles and Logical Architecture by Zhamak Dehghani. [*https://martinfowler.com/articles/data-mesh-principles.html*](https://martinfowler.com/articles/data-mesh-principles.html)
 
-# About the Authors
+## About the Authors
 
 **Ben O’Mahony** is Principal AI Engineer at Thoughtworks. He is a results-driven AI/Engineering leader with a track record of building high-performing teams and shipping business-critical AI, ML and data products and platforms at scale. He has deep expertise across the full Engineering and Data lifecycle from research to production deployment. Ben is adept at defining technical strategy, driving execution and partnering cross-functionally to deliver measurable impact. Recently Ben has been intensely focused on building Generative AI platforms, models and agents.
 

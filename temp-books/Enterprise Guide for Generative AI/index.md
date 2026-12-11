@@ -1,12 +1,14 @@
+# Enterprise Guide for Implementing Generative AI and Agentic AI: A Practical Guide to Developing, Deploying, and Operationalizing AI-Driven Applications for Enterprise Use
+
 ![](images/page_0_image_0.jpg)
 
 **Enterprise Guide for Implementing Generative AI and Agentic AI**
 
-# A Practical Guide to Developing, Deploying, and Operationalizing AI-Driven Applications for Enterprise Use
+## A Practical Guide to Developing, Deploying, and Operationalizing AI-Driven Applications for Enterprise Use
 
-## Shakuntala Gupta Edward Rahul Bhattacharya Vikas Sinha
+### Shakuntala Gupta Edward Rahul Bhattacharya Vikas Sinha
 
-## Enterprise Guide for Implementing Generative AI and Agentic AI: A Practical Guide to Developing, Deploying, and Operationalizing AI-Driven Applications for
+### Enterprise Guide for Implementing Generative AI and Agentic AI: A Practical Guide to Developing, Deploying, and Operationalizing AI-Driven Applications for
 
 **Enterprise Use**
 
@@ -52,21 +54,21 @@ If disposing of this product, please recycle the paper
 
 To the quiet prayers always whispered in silence, to the hands that held me steady when in doubt, to the smiles, gossips, and patient returns that waited while I worked, and to the love that never asked for credit— this is for you. Dedicated to my family—my compass, my anchor, and my constant, always. You are my reason and my balance. And to God,
 
-# who gently guides every step of my journey. —Shakuntala Gupta Edward
+## who gently guides every step of my journey. —Shakuntala Gupta Edward
 
 In loving memory of my mother, Late Smt. Purnima Bhattacharya, and my sister, Late Smt. Purabi Bhattacharya. Ma, Didibhai—I have inherited a deep-seated love for the written word from you, and for that, I am eternally grateful. This book is my humble offering to
 
-## your memory.
+### your memory.
 
-## —Rahul Bhattacharya
+### —Rahul Bhattacharya
 
 To my daughter, Aaranya—the lighthouse of my life, whose love and innocence gave me strength throughout this journey; to my wife, Anvita—my unwavering support, constant source of encouragement, and companion through every chapter of life; to my mother, Mrs. Kumkum Sinha—whose blessings, sacrifices, and quiet strength have always guided me; and to the loving memory of my father, Late Dr. V.K. Sinha—whose values, vision, and silent guidance continue to shape
 
-## the person I am today.
+### the person I am today.
 
-## —Vikas Sinha
+### —Vikas Sinha
 
-## Table of Contents
+### Table of Contents
 
 - **About the Authors���������������������������������������������������������������������������������������������������� ix**
 - **About the Technical Reviewer ��������������������������������������������������������������������������������� xi**
@@ -180,7 +182,7 @@ To my daughter, Aaranya—the lighthouse of my life, whose love and innocence ga
 - [Conclusion �������������������������������������������������������������������������������������������������������������������������������� 397](https://doi.org/10.1007/979-8-8688-1603-1_8#Sec15)
 - **Index��������������������������������������������������������������������������������������������������������������������� 399**
 
-## About the Authors
+### About the Authors
 
 **Shakuntala Gupta Edward** is a thought leader and consultant in the areas of AI, ML, NLP, big data analytics, and product development. In her current role as the AI and data leader, she helps deliver transformative AI programs for clients across various industries and functions. With over two decades of diverse experience in implementing advanced analytics solutions for real-world business challenges using AI, data, and machine learning, Shakuntala is a true technology enthusiast. With a master’s degree in computer science, she defines herself as a continuous learner. Outside of her technical work, she loves exploring new cuisines, indulges herself in fiction books, and cherishes her time at the beach whenever possible.
 
@@ -196,13 +198,13 @@ About the Authors
 
 ![](images/page_9_image_2.jpg)
 
-# About the Technical Reviewer
+## About the Technical Reviewer
 
 **Anil Madithati** is an enterprise systems architect and business systems leader with close to two decades of experience driving digital transformation across go-to-market (GTM) platforms. As a Director of Business Systems, he specializes in Salesforce and CPQ architecture, AI-driven automation, scalable quote-to-cash (Q2C) systems, iPaaS integrations, and microservices-based enterprise design. Anil is a Salesforce Certified Application Architect and a Microsoft Certified Technology Specialist. He also serves as a reviewer and judge for technical publications and innovation programs, including the Society of Women Engineers (SWE) annual competitions. He is currently developing two AI-focused patents related to enterprise system automation.
 
 ![](images/page_10_image_2.jpg)
 
-## Acknowledgments
+### Acknowledgments
 
 Writing this book, Enterprise Guide for Implementing Generative AI and Agentic AI, has been a journey of exploration, collaboration, and discovery. It would not have been possible without the support and contributions of many individuals.
 
@@ -218,7 +220,7 @@ Lastly, we extend our gratitude to our readers. Your curiosity and enthusiasm fo
 
 xiii
 
-## Introduction
+### Introduction
 
 The advent of generative AI is reshaping the way we design our systems today. Unlike traditional AI/ML-based systems that analyze and predict, generative AI creates, whether it's text, images, video, audio, or code; it’s changing the way we interact with data and solve problems. Fueled by large language models (LLMs), it represents a massive shift in the way enterprises now approach AI-based problem-solving.
 
@@ -230,13 +232,13 @@ Time is valuable more so in today's fast-paced world. We thank you for choosing 
 
 xv
 
-## CHAPTER 1
+### CHAPTER 1
 
-# Evolution of AI and Large
+## Evolution of AI and Large
 
-## Language Models
+### Language Models
 
-## Generative AI has hit the ground running – so fast that it can feel hard to keep up.
+### Generative AI has hit the ground running – so fast that it can feel hard to keep up.
 
 —McKinsey report on future of GenAI
 
@@ -252,17 +254,17 @@ Figure 1-1. % change in acknowledgment of AI benefits across countries<sup>1</su
 
 The above figure shows how perception is changing toward AI—specifically, the interest in understanding AI and its potential benefits. It highlights a shift from initial curiosity or uncertainty to awareness. Generative AI and large language models are accelerating the general public's shifting perception of AI while also impacting the AI adoption across various sectors and industries, pushing the boundaries of what an AI-enabled system can achieve. Investments in AI space are increasing, and projections indicate that it will surpass \$1 trillion in the coming year.
 
-# 1. The market size in the Generative AI market is projected to reach
+## 1. The market size in the Generative AI market is projected to reach
 
-## US\$36.06bn in 2024.
+### US\$36.06bn in 2024.
 
 2. The market size is expected to show an annual growth rate
 
-## (CAGR 2024-2030) of 46.47%, resulting in a market volume of US\$356.10bn by 2030.
+### (CAGR 2024-2030) of 46.47%, resulting in a market volume of US\$356.10bn by 2030.
 
 3. In global comparison, the largest market size will be in the United
 
-## States (US\$11.66bn in 2024).
+### States (US\$11.66bn in 2024).
 
 —Generative AI worldwide<sup>2</sup>
 
@@ -274,7 +276,7 @@ AI has come a long way from the foundational work of researchers and visionaries
 
 In this chapter, we will explore several important developments; however, before we delve deeper into history, let’s first briefly define AI.
 
-## Artificial Intelligence (AI)
+### Artificial Intelligence (AI)
 
 Artificial intelligence is a machine’s ability to perform human-like cognitive functions and actions. Machines demonstrate skills that were once unique to humans. When most people refer to the term artificial intelligence (AI) today, they are referring to a collection of technologies that include natural language processing (NLP), machine learning (ML), and deep learning (DL). AI is an umbrella term used to define the technologies which enhance the capabilities of computers to perform tasks which typically require human cognition.
 
@@ -292,7 +294,7 @@ Twentieth-century mathematicians, researchers, and scientists envisioned a futur
 
 Figure 1-3. Evolution of AI
 
-## Journey of AI
+### Journey of AI
 
 The journey began with the study of mathematical logic, which provided the theoretical foundation for reasoning systems. This study provided the relevant insights and breakthroughs that made the concept of artificial intelligence seem possible.
 
@@ -300,15 +302,15 @@ In the 1920s, David Hilbert, a German mathematician, challenged mathematicians o
 
 The **Turing machine,** among other developments, emerged as an answer to Hilbert’s challenge. This work suggested that, within the limits of mathematical logic’s capabilities, it was possible to program and automate any form of mathematical reasoning.
 
-## Inception of AI
+### Inception of AI
 
-# The 1940s and 1950s witnessed the formalization of AI.
+## The 1940s and 1950s witnessed the formalization of AI.
 
 The beginning of AI is often dated back to the 1940s and 1950s, a period that saw the formalization of the AI field. During the 1940s, AI’s usage was primarily confined to government, academic, and scientific research. One of the significant developments of the era was the Turing machine, a machine capable of executing multiple different tasks that could be programmed without altering its machinery. The realization of the concept and promise of AI began with the advent of the first programmable digital computers. Though primitive by today’s standards, these computers enabled the implementation of the first generation of AI methods through their ability to perform complex calculations with speed and accuracy. In the subsequent sections, we will explore few of the key advancements of the 1940s and 1950s which transformed the theoretical concept of AI into a dynamic field of research and practical applications.
 
-## Turing Machine
+### Turing Machine
 
-## A machine that can execute multiple tasks, each of which can be programmed with a set of instructions without making any changes in the
+### A machine that can execute multiple tasks, each of which can be programmed with a set of instructions without making any changes in the
 
 physical machinery.
 
@@ -342,9 +344,9 @@ It was able to solve a large class of numerical problems through reprogramming, 
 
 Figure 1-6. ENIAC, the first computer
 
-## Test for Machine Intelligence
+### Test for Machine Intelligence
 
-# “Computers as intelligent as humans.” The Turing test opened doors for AI.
+## “Computers as intelligent as humans.” The Turing test opened doors for AI.
 
 Alan Turing’s vision extended beyond the creation of computers to the field of artificial intelligence. In 1950, Alan Turing went ahead and published a paper called “Computing Machinery and Intelligence,” in which he envisaged a future where artificial intelligence (AI) would become a reality. He proposed the idea that computers would become so powerful that they would be capable of thinking.
 
@@ -352,21 +354,21 @@ To prove that a machine is intelligent, he devised the **Turing test**. The core
 
 ![](images/page_21_image_3.jpg)
 
-## Figure 1-7. Turing test, visual representation
+### Figure 1-7. Turing test, visual representation
 
 While the Turing test laid the conceptual foundation, it was the Dartmouth workshop that marked a major leap forward in the formal development of the field.
 
-## Birth of the Discipline
+### Birth of the Discipline
 
 The birth of artificial intelligence as an academic discipline happened in the **Dartmouth workshop,** which was organized by Marvin Minsky and John McCarthy in 1956. This event marked the formal inception of AI and brought together the brightest minds and key figures in mathematics and computer science to explore the potential and possibilities.
 
 The proposal set forward in the conference was the testing of the assertion that every aspect of learning or any feature of intelligence can be so precisely described that a machine can be made to simulate it. It was in this conference that John McCarthy coined the term artificial intelligence. This workshop set the stage for the next several decades of research in the field of AI. It was believed that, with enough time, effort, and resources, a machine could be created which will not only compute faster but will also learn and identify patterns. In the following years, AI research flourished. LISP, a new programming language, was created by McCarthy which became the standard tool for AI research for decades.
 
-## Early Programs
+### Early Programs
 
 Following the Dartmouth workshop, in the late 1950s and 1960s, continued innovations and explorations happened in the field and several programs were developed. AI research branched out into various subfields, each focusing on different aspects of learning and intelligence simulation. In the next few sections, we will highlight a few of these notable developments that happened during this era.
 
-## Problem-Solving
+### Problem-Solving
 
 This era saw the development of many early programs that used basic algorithms to achieve a goal, like in a game or while solving a theorem. It followed a step-by-step approach by making a move as if searching through a maze and backtracking, i.e., moving back whenever a dead end is reached.
 
@@ -388,7 +390,7 @@ These programs proved that alongside routine calculations, computers can perform
 
 The 1960s also saw the development of the first natural language processing (NLP) programs, which aimed to enable computers to understand human language.
 
-## Natural Language Processing
+### Natural Language Processing
 
 A significant objective of AI researchers was to develop a program that enhances a computer’s capability to understand and communicate in a natural language such as English. One of the early successes in this area was the creation of **STUDENT**, a program which could be considered as a precursor to modern-day question-and-answer software.
 
@@ -414,9 +416,9 @@ This methodology allowed the program to recognize certain patterns in the input 
 
 Sample pseudocode:
 
-## function ELIZA GENERATOR (user sentence) returns response
+### function ELIZA GENERATOR (user sentence) returns response
 
-# Let w be the word in sentence that has the highest keyword rank
+## Let w be the word in sentence that has the highest keyword rank
 
 if w exists
 
@@ -432,7 +434,7 @@ Or response ← Pop the oldest response from the memory queue Return response
 
 This ability to process natural language was a significant leap forward for AI, laying the groundwork for the development of more advanced and sophisticated natural language processing systems and intelligent assistants that we see today.
 
-## Early Neural Networks
+### Early Neural Networks
 
 In the previous sections, we discussed few implementations of symbolic AI, which was the prime focus of AI research during the 1960s. This is also referred to as classical AI or GOFAI (good old-fashioned AI), and, as we saw, it was primarily based on the explicit programming of logic and knowledge to solve problems, requiring all the knowledge to be manually entered into the system. This is effective for rule-based, well-defined tasks but less adept in handling complex real-world problems as the system was not programmed to observe and learn.
 
@@ -452,19 +454,19 @@ However, it was soon discovered that the single-layer perceptron had significant
 
 As research progressed, it became evident that programs require significant computing power for running complex calculations. In the early 1970s, the capabilities of AI were limited due to the compute power available at the time. The hardware was not ready to meet the demanding requirements of the programs being researched, which required vast number of computational steps to prove theorems and process data.
 
-## AI Revolutionary Leap
+### AI Revolutionary Leap
 
-## Resurrection in the 1980s marked a revolutionary leap in AI research, paving the way for today’s intelligent systems. This era led to creation of expert
+### Resurrection in the 1980s marked a revolutionary leap in AI research, paving the way for today’s intelligent systems. This era led to creation of expert
 
-# systems, knowledge databases, parallel processing and neural network
+## systems, knowledge databases, parallel processing and neural network
 
-## reinvention.
+### reinvention.
 
 From the 1980s till the year 2000, the AI field saw significant advancements. It began with rule-based expert systems that encapsulated the knowledge of a human expert in a specific domain to mimic their decision-making abilities. Parallel processing emerged as a solution to the computational limits that previously limited AI experimentation. Knowledge databases grew in importance, enabling AI to learn from vast amounts of information. The resurgence of neural networks was a pivotal development that led to the emergence of algorithms that could not only learn patterns from data but also improve over time. Probabilistic model also came to the forefront, enabling the AI
 
 systems to deal with uncertainties and make predictions based on probabilities. This was a transformative period, laying the groundwork for the sophisticated AI technologies of today. The following section will delve into the key developments of this period.
 
-## Knowledge-Based Systems
+### Knowledge-Based Systems
 
 Expert systems were created in the 1970s but truly flourished in the 1980s, becoming one of the first widely implemented AI applications. These systems emulated human decision-making abilities within a specific domain, addressing and answering complex problems by reasoning through extensive bodies of knowledge, represented primarily as if-then rules.
 
@@ -480,11 +482,11 @@ The hypothesis was that by encoding all the knowledge into databases, the AI sys
 
 Researchers started creating massive databases filled with mundane facts that an average person knows which is crucial for understanding, making inferences, reasoning, and acting.
 
-## The only way for machines to know the meaning of human concepts is to teach them, one concept at a time in granular and systematic way, similar
+### The only way for machines to know the meaning of human concepts is to teach them, one concept at a time in granular and systematic way, similar
 
 to how humans learn over time.
 
-## —Douglas Lenat
+### —Douglas Lenat
 
 One of the most significant efforts in this direction was the initiation of the **Cyc** project by **Douglas Lenat,** where he and his team manually entered facts and rules into the Cyc database. The Cyc project captured not only facts but also relationships and contexts that govern their application, for example, where the system needed to know that birds typically fly, but penguins are an exception to that fact.
 
@@ -492,7 +494,7 @@ Other notable projects include WordNet, which groups words into synonym sets (sy
 
 Despite their successes, these systems had limitations, including expensive and time-consuming efforts required for build and maintenance. Consequently, other approaches were explored and gained significant momentum during this period, which we will discuss in the upcoming sections.
 
-# Neural Network Revival—The Connectionist Approach
+## Neural Network Revival—The Connectionist Approach
 
 The 1980s saw a pivotal revival in neural network research. This was driven by two key developments: the publication of the “Parallel Distributed Processing” paper by David Rumelhart, James McClelland, and their colleagues and the influential work of John Hopfield. Together, they addressed the limitations of the earlier neural network model, the single-layer perceptron, and reignited interest in the field.
 
@@ -516,7 +518,7 @@ Figure 1-12. Hopfield network
 
 This new field, often referred to as the connectionist approach, emphasized on the importance of learning from data, setting the stage for the subsequent developments in deep learning, which has since revolutionized the field of AI by enabling creation of systems which can perform different tasks by learning complex representations.
 
-## Probabilistic Reasoning
+### Probabilistic Reasoning
 
 In the later part of the last century, research in the AI field began to embrace soft computing methodologies, marking a shift from deterministic models which rely on exact logic to probabilistic models capable of dealing with ambiguity and uncertainty.
 
@@ -528,7 +530,7 @@ In the 1990s and early 2000s, many soft computing models were developed and put 
 
 The main objective of these developments was to develop AI systems which are robust and adaptable and are capable of learning from experience and make probabilistic inferences. This foundation laid the groundwork for modern-day AI where probabilistic reasoning is integral in many AI applications, from natural language processing systems that interpret human language with a degree of uncertainty to that of machine learning algorithms which classify and predict based on likelihoods.
 
-## Compute Advancements
+### Compute Advancements
 
 The expanding AI field led to the growth of both hardware and software companies to support these AI systems. The period saw significant initiatives launched to develop computer systems based on massively parallel computing architectures. This approach refers to the use of large number of processors or separate computers simultaneously to perform computation in parallel.
 
@@ -538,9 +540,9 @@ The evolution of computing hardware can be categorized into generations, each ma
 
 The shift toward massively parallel computing laid the foundation for multicore processors and specialized hardware such as GPUs (graphic processing unit) and TPUs (tensor processing unit) which are prevalent today. These developments collectively contributed to the development of the AI we see today by enabling the efficient handling of complex algorithms and large datasets, which are fundamental for modern-day AI applications.
 
-## Big Data
+### Big Data
 
-## Big data fuels the engine of modern AI.
+### Big data fuels the engine of modern AI.
 
 As we entered the new millennium (2000s), the AI landscape underwent significant transformation, driven by the explosion of big data, continued advancement in computing power, and other key developments. This section will explore few of these developments that happened during this period.
 
@@ -558,11 +560,11 @@ In addition to these developments, we also saw the rise of data storage and proc
 
 As we proceed, in the final section, we will delve into the architecture and important milestones of large language models.
 
-## Large Language Models
+### Large Language Models
 
 The Transformer architecture and the development of large language models (LLMs) represent a significant advancement in the AI field specifically in natural language processing (NLP). These are built upon the earlier progress in computing power, big data, and neural network research which we have covered in the previous sections.
 
-## Transformer Architecture
+### Transformer Architecture
 
 A team of data scientists at Google in 2017 authored a research paper "Attention is All You Need," introducing the Transformer architecture, which revolutionized the field of natural language processing (NLP) and became a cornerstone of modern AI. Focus of the research at that time was to address the limitations of sequence-to-sequence (Seq2Seq) models used for tasks like machine translation.
 
@@ -574,7 +576,7 @@ The Google paper introduced a new deep learning architecture known as Transforme
 
 This transformer architecture has found many applications since. It led to the development of pretrained models like Generative Pretrained Transformers (GPTs) and Bidirectional Encoder Representation from Transformers (BERT) by Google. These were foundational models trained on massive corpus of text data. Next, we will look at the timeline of the model releases.
 
-## Timeline of LLM Models
+### Timeline of LLM Models
 
 OpenAI published a research paper “Improving Language understanding by Generative Pretraining” in 2016 which introduced the concept of a Generative Pretrained Transformer (GPT). This laid the architectural foundation for its early language models GPT-1 and GPT-2.
 
@@ -604,17 +606,17 @@ Figure 1-13. Major developments timeline
 
 The ongoing evolution of these technologies continues to shape the future of AI, with improved architectures and intuitive interfaces driving widespread adoption across industries and applications.
 
-## Conclusion
+### Conclusion
 
 In this chapter, we explored the journey of artificial intelligence (AI) from its early days of rule-based systems to the present-day large language models (LLMs). The journey reflects not only the technological advancements but also the limitless possibility that lie ahead in the realm of AI. The LLMs are not only changing our understanding of AI’s potential but are also set to revolutionize the way we interact with AI-enabled systems. Its application extends across sectors and industries. From assisting in disease diagnosis and parsing medical records in healthcare to that of personalizing learning in education sector, LLMs hold significant promise. As the capability of AI technology continues to evolve and advance, so will its applications. In the next chapter, we will cover applications of the technology.
 
-## CHAPTER 2
+### CHAPTER 2
 
-# Generative AI in Business
+## Generative AI in Business
 
-## Unlocking Value
+### Unlocking Value
 
-## Generative AI opens new opportunities, expanding the possibilities of what AI can achieve.
+### Generative AI opens new opportunities, expanding the possibilities of what AI can achieve.
 
 We are rapidly moving toward a world where marketing copy, emails, and financial reports practically write themselves, and product designs materialize from a single sentence. This isn’t science fiction; it’s the evolution of AI. Generative AI and large language models are revolutionizing the way businesses and industries operate, fundamentally transforming industries as diverse as finance and fashion.
 
@@ -628,7 +630,7 @@ In this chapter, we will explore the many possible applications of generative AI
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
-## Applications and Value of Generative AI
+### Applications and Value of Generative AI
 
 The previous chapter highlighted the rapid development of large language models (LLMs). Each LLM is distinguished by its architecture, training methodologies and areas of specialization. Few prominent examples are OpenAI’s ChatGPT, GPT 3, GPT-4, Codex, Google’s BERT, Gemini, Meta’s LLaMA, Hugging Face’s Falcon, and many others. The applications of these models can be primarily categorized into the following areas:
 
@@ -644,9 +646,9 @@ The previous chapter highlighted the rapid development of large language models 
 
 In this section, we explore the applications of these models, categorized by their primary use cases.
 
-# General-Purpose Chat—Conversational Interactions
+## General-Purpose Chat—Conversational Interactions
 
-## Ability to engage in a conversational (question-and-answer) interaction is the foundation of Generative AI (GenAI) design. These models understand user queries and provide coherent, contextually relevant human-like answers.
+### Ability to engage in a conversational (question-and-answer) interaction is the foundation of Generative AI (GenAI) design. These models understand user queries and provide coherent, contextually relevant human-like answers.
 
 LLMs like OpenAI's ChatGPT have demonstrated remarkable capabilities in conversational interactions. As a language model, it’s designed to understand and interpret statements presented in natural language and generate a response. It excels in generating human-like responses and effectively answering a wide range of questions.
 
@@ -666,15 +668,15 @@ The applications of LLMs in conversational interactions are diverse and widespre
 
 Similarly, in the healthcare domain, it can help customer service reps handle patients’ concerns faster with relevant and contextual information on symptoms and treatments. These applications help handle routine tasks, freeing up human professionals to focus on more complex issues. For many industries, it’s revolutionizing the entire customer operation function, not only improving the customer experience but enhancing employee productivity as well.
 
-## Research found that at one company with 5,000 customer service agents,
+### Research found that at one company with 5,000 customer service agents,
 
-# the application of generative AI increased issue resolution rate by 14 per- cent and reduced the time spent handling an issue by 9 percent. It also reduced agent attrition and requests to speak to a manager by 25 percent.
+## the application of generative AI increased issue resolution rate by 14 per- cent and reduced the time spent handling an issue by 9 percent. It also reduced agent attrition and requests to speak to a manager by 25 percent.
 
 By leveraging the question-and-answer capability of LLMs, businesses and organizations can offer immediate, accurate, and context-aware responses to a wide array of enquiries, revolutionizing the way we access information.
 
-## Insights Discovery and Data Analysis
+### Insights Discovery and Data Analysis
 
-## While LLMs excel in conversational interactions, they can also analyze large unstructured datasets much faster than humans, enabling insights, trends, and patterns.
+### While LLMs excel in conversational interactions, they can also analyze large unstructured datasets much faster than humans, enabling insights, trends, and patterns.
 
 Having covered the foundational ability of the LLMs to understand, interpret, analyze, and respond effectively and appropriately to questions, we will next explore the ways they facilitate in-depth analysis of unstructured data. In this section, we aim to showcase a series of examples which will highlight the ways in which these models drive value across various applications.
 
@@ -682,37 +684,37 @@ The power of LLMs lies in their ability to rapidly process vast amount of data o
 
 Industries such as finance, healthcare, and marketing, where analyzing large unstructured datasets is crucial and timely insights can have significant impact on decision-making, stand to benefit immensely from this capability. Some of the practical benefits include
 
-## • Finance: Real-time analysis of unstructured financial reports, assessing risks, and detecting market trends
+### • Finance: Real-time analysis of unstructured financial reports, assessing risks, and detecting market trends
 
 • **Marketing**: Understanding customer sentiment, identifying
 
-# emerging preferences, and based on the unstructured feedback’s
+## emerging preferences, and based on the unstructured feedback’s
 
-## optimizing the campaign strategies
+### optimizing the campaign strategies
 
 • **Healthcare**: Analyze clinical notes and medical theses and support faster diagnosis and treatment planning
 
 Let’s now look at a few use cases where organizations are leveraging generative AI for insights generation.
 
-## Generative AI–Powered Sentiment Analysis
+### Generative AI–Powered Sentiment Analysis
 
 Companies receive a substantial volume of customer feedback daily, including reviews from social media or other channels and support tickets, which, if analyzed correctly, can provide actionable insights. In customer-centric businesses, it becomes important to quickly perform this analysis so that relevant actions can be taken to influence customer retention, help save brand reputation, and drive overall growth. This data not only helps uncover sentiments but also helps in identify emerging trends. Manually parsing such a huge amount of information is time-consuming and is susceptible to human error. Generative AI can efficiently sift through this massive amount of feedback and use its ability to identify meaning and patterns in text to identify positive, negative, and neutral sentiments and help flag emerging trends, enabling businesses to quickly mitigate customer concerns and identify new opportunities.
 
 For example, an ecommerce company implemented real-time sentiment analysis across customer reviews, support tickets, and social media and automated alert generation on any negative feedback related to shipping delays and service issues. This enabled the company to respond proactively, optimize its operations, and improve its response strategy—reducing the shipping delays and increasing customer satisfaction and also boosting its repeat purchases.
 
-## GenAI-Driven Personalization
+### GenAI-Driven Personalization
 
 Generative AI’s capability extends beyond understanding customer emotions and sentiments to actively enhancing their experience. Its rapid data processing ability enables it to analyze data on customer’s behavior and browsing histories, to further offer personalized product suggestions and deals tailored to individual customer preferences, thereby enhancing customer experience.
 
-## Industry Personalization benefit
+### Industry Personalization benefit
 
 Healthcare Tailored wellness programs, lifestyle-based recommendations improve users' adherence and engagement Banking Customized investment advice increases trust and wallet share Retail Personalized product recommendations based on users purchases and browsing history leads to higher conversion and repeat purchase
 
-## GenAI-Driven QA and Coaching
+### GenAI-Driven QA and Coaching
 
 Additionally, generative AI’s role in quality assurance and coaching contributes significant value to the business’s customer service operations area. By gathering insights from transcripts or recordings of customer conversations, it can assess the effectiveness of individual agents and identify areas of improvement, suggesting recommended best practices and actionable coaching mechanisms for them.
 
-## GenAI-Based Marketing
+### GenAI-Based Marketing
 
 Ongoing beyond sentiment analysis and personalized experiences, generative AI’s capabilities are also driving significant value in the realm of marketing.
 
@@ -722,7 +724,7 @@ The ability of generative AI to process and make sense of unstructured data is p
 
 By identifying these insights, marketers can anticipate market shifts, understand the competitive landscape, and tailor their strategies to meet the evolving demands of their target audience.
 
-## GenAI-Powered Regulatory Compliance
+### GenAI-Powered Regulatory Compliance
 
 Ensuring compliance with ever-changing regulatory requirements is a complex, labor-intensive, and time-consuming process for businesses. Generative AI capabilities are equally transformative in the domain of regulatory compliance. Given the required inputs, it can expedite the compliance review process, quickly performing the necessary checks and providing actionable recommendations to address any discrepancies.
 
@@ -732,11 +734,11 @@ Unlike traditional systems which are rules-based and rely heavily on static chec
 
 This ability of generative AI makes it an invaluable asset for the legal and compliance teams and helps businesses to navigate the complexities of regulatory compliance effectively and timely. By leveraging its analytical capability, businesses can not only respond to immediate challenges but also predict future trends, fostering innovation and securing a competitive advantage in the market.
 
-## Content Generation and Drafting
+### Content Generation and Drafting
 
-# Models like GPT-3 and its successors are adept at generating high-quality
+## Models like GPT-3 and its successors are adept at generating high-quality
 
-## content based on specific prompts.
+### content based on specific prompts.
 
 In the previous sections, we explored the ways in which LLMs are driving value through conversational interactions, unstructured data analysis, and insights discovery capabilities. Building upon these capabilities, we will now look at the ways LLMs are transforming the field of content generation and drafting.
 
@@ -748,7 +750,7 @@ Whether it’s producing technical manuals with precise specifications or compos
 
 In this section, we will explore a variety of examples which will highlight the ways in which LLMs are driving value across different areas. We will see the ways their ability to generate text streamlines the creative process and enhances the quality and effectiveness of the materials produced.
 
-## Generative AI–Enabled Document Creation
+### Generative AI–Enabled Document Creation
 
 Document creation within specific industries often requires adherence to stringent standards and formats to ensure consistency and reliability.
 
@@ -758,7 +760,7 @@ Traditionally, this process is not only time-consuming but also demands attentio
 
 The conversational capabilities of LLMs offer a solution to this challenge. It enables users to describe their requirements in natural language, which is then leveraged by the AI solution to search across databases for compiling the necessary information. For example, an analyst might start with a prompt such as
 
-# “Create a requirements document following INCOSE format for a new smart meter that supports remote monitoring, real-time usage alerts, and
+## “Create a requirements document following INCOSE format for a new smart meter that supports remote monitoring, real-time usage alerts, and
 
 integration with mobile applications.”
 
@@ -766,7 +768,7 @@ With the relevant details in place, LLMs can then prefill documents following th
 
 This collaborative approach significantly reduces the manual effort traditionally involved in the drafting process, allowing professionals to focus on higher-level analytical and creative tasks. By accelerating the drafting process and reducing the potential for human error, LLMs are enhancing productivity and efficiency in these technical fields.
 
-## Generative AI–Powered Financial Reports
+### Generative AI–Powered Financial Reports
 
 The generation capability of LLMs is also revolutionizing the domain of financial reporting, particularly generation of complex documents such as Form 10-K and 10-Q filings.
 
@@ -778,7 +780,7 @@ LLM-based applications—powered by models such as GPT, LLaMa, or Claude—can s
 
 In addition, LLMs can be updated with the latest regulatory changes ensuring that the generated reports remain compliant with the evolving guidelines. This adaptability is particularly valuable in the dynamic regulatory environment of financial reporting, where staying current with new regulations is essential. By leveraging LLMs, companies can enhance their financial reporting processes, reducing the risk of compliance issues and ensuring reliable information is provided to shareholders and regulators.
 
-## Generative AI–Enabled Marketing Content Creation
+### Generative AI–Enabled Marketing Content Creation
 
 Beyond these extensive documentations, content generation capability of generative AI has a significant application in marketing where there’s a continuous demand for engaging and informative content.
 
@@ -796,11 +798,11 @@ For a company with a vast inventory, generative AI can produce hundreds of uniqu
 
 As we continue to explore the transformative impact of LLMs, it becomes clear that their impact extends well beyond simple question-and-answer tasks. Businesses across various sectors can leverage these models to address their content needs efficiently, positioning them as a pivotal tool for content generation across sectors and businesses. Organizations can not only streamline their complex documentation processes but also enhance the overall quality of their content.
 
-## Beyond Text—Multimodal Functionality
+### Beyond Text—Multimodal Functionality
 
-# Multimodal LLMs can process and generate content across various modali-
+## Multimodal LLMs can process and generate content across various modali-
 
-## ties including text, images, video and audio.
+### ties including text, images, video and audio.
 
 In the previous sections, we focused on the text-based application of LLMs. In this section, we will explore the multimodal capabilities and applications of LLMs. With multimodal capability, LLMs can process and generate content across various modalities, including text, images, videos, and audio, significantly expanding their applications and usefulness.
 
@@ -816,13 +818,13 @@ In the following subsections, we will explore few examples which will highlight 
 
 Generative AI acts as a catalyst for creative innovation, especially in the field of product development.
 
-## GenAI-Enabled Product Development
+### GenAI-Enabled Product Development
 
 Multimodal generative models have the potential to transform research and development (R&D) units across industries. It enhances the product development process by enabling digital creation of innovative new designs. By fine-tuning models with an organizations proprietary data, GenAI can significantly reduce the time to market for new products by accelerating production of a diverse set of design candidates.
 
 With the ability to converse with GenAI using natural language, designers can generate and visualize their designs in real time, enabling an environment conducive to rapid prototyping and iteration. A designer can generate designs from scratch or build upon an existing design to generate variations, expanding the scope of possibilities. This capability enables designers to bring their ideas to life more effectively and efficiently.
 
-## GenAI-Augmented Design Improvements
+### GenAI-Augmented Design Improvements
 
 In addition to quickly generating design candidates, these models are also contributing to the iterative design process by recommending improvements and optimizations.
 
@@ -830,7 +832,7 @@ For example, in the pursuit of sustainable product innovation, GenAI can assist 
 
 This capability is crucial for companies aiming to meet their sustainability goals without compromising on product quality or profitability.
 
-## GenAI-Accelerated Testing
+### GenAI-Accelerated Testing
 
 In the testing and trial phases of product development, which are traditionally time- and resource-intensive, generative AI can streamline the process by automating the drafting of testing scenarios and the profiling of testing candidates, thereby significantly reducing the testing time and reducing the time to customer trials and market launch.
 
@@ -838,11 +840,11 @@ This is particularly beneficial in industries which heavily rely on computer-aid
 
 This can identify potential issues early in the design process, reducing the likelihood of costly revisions later. This ultimately leads to higher quality products and shorter time to market.
 
-## Extending its capability beyond product development processes, Generative
+### Extending its capability beyond product development processes, Generative
 
 AI’s capability can also be leveraged to develop digital marketing materials.
 
-## GenAI-Developed Marketing Material
+### GenAI-Developed Marketing Material
 
 Leveraging its text-to-video generation functionality, GenAI can produce engaging multimedia marketing campaigns that are customizable for different audiences and platforms. This ability to generate videos from written content enables marketing teams to quickly generate high-quality visual content which captures the essence of their message.
 
@@ -850,11 +852,11 @@ Whether it's an email campaign or digital advertisements for social media sites,
 
 In addition, GenAI can be programmed to ensure that it is compatible to product guidelines and regional compliance standards, to ensure that the generated marketing material is compliant with the industry regulations, safeguarding the brand’s integrity and commitment of delivering responsible and trustworthy content to its audience.
 
-# Building on the compliance checks which we discussed in an earlier section on data analysis, the inclusion of multimodal analysis represents a signifi-
+## Building on the compliance checks which we discussed in an earlier section on data analysis, the inclusion of multimodal analysis represents a signifi-
 
 cant advancement in the field.
 
-## Multimodal Analysis of Compliance Check
+### Multimodal Analysis of Compliance Check
 
 With the ability to interpret images, multimodal GenAI can now extend beyond textbased compliance checks to ensure that visual content also meets brand and regulatory standards.
 
@@ -868,27 +870,27 @@ Traditionally, ensuring adherence to these numerous regulations is a timeconsumi
 
 It can recommend actionable suggestions for identified gaps, accelerating the review process, ensuring accuracy and reducing likelihood of costly mistakes due to noncompliance penalties.
 
-# Furthermore, the capabilities of multimodal Generative AI can streamline the claim processing workflow within the Insurance industry.
+## Furthermore, the capabilities of multimodal Generative AI can streamline the claim processing workflow within the Insurance industry.
 
-## Insurance Claim Processing Streamlining
+### Insurance Claim Processing Streamlining
 
 Insurance companies can utilize these models to reconstruct the accident scenes from call transcripts or written accident reports. This can significantly aid in the assessment and processing of insurance claims. This innovative approach allows for a more accurate estimation of repair costs and damages by providing a visual representation of the incidents, enhancing the understanding of the claim processors, leading to more informed decisions regarding claim settlements.
 
 As these technologies continue to evolve, we can expect them to unlock new possibilities and drive competitive advantages across a broad spectrum of industries.
 
-## Software Development
+### Software Development
 
-## LLMs like OpenAI’s Codex interpret natural language requests and convert them into code.
+### LLMs like OpenAI’s Codex interpret natural language requests and convert them into code.
 
 In this section, we will delve into the ways in which LLMs are revolutionizing the landscape of software development and service delivery within organizations. LLMs, like OpenAI’s Codex, interpret natural language requests and convert them into code across various programming languages, enabling developers to focus on creative and problemsolving aspects of projects, rather than getting bogged down by the intricacies of syntax.
 
 The value driven by this capability is multifaceted, significantly reducing time spent on routine activities. Developers can leverage LLMs to generate initial code drafts which streamline the starting phase. Additionally, LLMs can provide code correction and refactoring suggestions enhancing the quality and maintainability of the code base. They can also assist in root cause analysis during the debugging process, identifying the source of issues more efficiently. We will next explore few examples which will highlight the ways in which this functionality of LLMs is driving value.
 
-## Generative AI–Enabled Code Documentation
+### Generative AI–Enabled Code Documentation
 
 Code documentation is one of the most time-consuming and expertise dependent tasks in software development. Traditionally, developers have had to manually parse through the code to annotate and explain each function and module, a process that requires significant time, effort, technical expertise, and a deep understanding of the codebase. Generative AI can significantly accelerate this process. It can rapidly generate comprehensive documentation by adding relevant comments and segmenting the code into well-defined sections. This not only speeds up the documentation process but also standardizes the way code is annotated across an organization leading to a more consistent and understandable code base.
 
-## Understanding Legacy Code
+### Understanding Legacy Code
 
 Understanding and working with legacy code is a significant challenge for many organizations, particularly when faced with the need to modernize outdated systems. Legacy applications often carry a substantial amount of technical debt, having evolved over time with minimal documentation on the original requirements or the subsequent change requests that have shaped their current state. As organizations embark on modernization journeys, it becomes important to understand and preserve the critical functionalities of these systems during the migration process.
 
@@ -898,7 +900,7 @@ Generative AI significantly reduces these dependencies and automates the creatio
 
 In addition, GenAI can highlight redundancies and outdated inefficient coding practices within the legacy system, offering opportunities for streamlining and improvements as the system is migrated to newer platforms. This not only accelerates the overall migration project but also ensures that the modernized system is maintainable and aligned with best practices.
 
-## GenAI-Augmented Code Standardization
+### GenAI-Augmented Code Standardization
 
 Code standardization is a critical aspect of delivering high-quality and secure software. Organizations and projects typically establish coding standards and best practices, often adhering to security processes and industry guidelines relevant to their work. Developers are required to comply with these standards, and code typically undergoes a review process before being merged into the main branch of a repository to ensure compliance.
 
@@ -910,7 +912,7 @@ In addition to identifying gaps and suggesting fixes, GenAI can also assist in t
 
 GenAI is not only enhancing custom software development, but it’s also revolutionizing the support and delivery of commercial off-the-shelf (COTS) products.
 
-## GenAI-Enabled COTS Delivery Accelerators
+### GenAI-Enabled COTS Delivery Accelerators
 
 Many organizations have commercial off-the-shelf (COTS) products like customer information systems (CIS) or enterprise resource planning (ERP) systems such as SAP to manage their business operations. These systems are complex and often require specialized knowledge to configure, customize, and maintain.
 
@@ -930,7 +932,7 @@ As these technologies continue to evolve, these solutions are reshaping the indu
 
 These GenAI-based innovative applications will impact industries across sectors. Having explored the potential applications of GenAI by its primary capabilities, let’s briefly look at the impact it has on the industry. As we explore these impacts, we will gain a clear understanding of the transformative role GenAI is playing in shaping the future of business and technology.
 
-# Impacts of GenAI Across Business Functions
+## Impacts of GenAI Across Business Functions
 
 The impact of generative AI varies across business functions and industries. In the retail sector, GenAI drives maximum value by augmenting the marketing and customer interaction functions. It enables personalized marketing material generation and campaigns, sentiment analysis from customer feedback, and tailored product recommendations, all of which contribute to engaging and satisfying customer experiences. In the high-tech industry, it drives value primarily from its ability to increase the efficiency and speed of software development and maintenance. It automates code generation, understanding and modernization of legacy system, and other routine software development tasks. Figure 2-1 shows value impact of GenAI across business functions for different sectors.<sup>1</sup>
 
@@ -973,7 +975,7 @@ Let’s conclude the section by looking at two practical implementations of gene
 
 This implementation aims to enhance the efficiency of wealth managers by enabling them with quick access to the relevant data, allowing them to make informed decisions and better support their clients.
 
-## <sup>3</sup>[Economic potential of generative AI | McKinsey](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier#industry-impacts)
+### <sup>3</sup>[Economic potential of generative AI | McKinsey](https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier#industry-impacts)
 
 **Stitch Fix’s style visualization**: Stitch Fix, a personal styling service, has experimented with OpenAI’s DALL-E to generate visual representation of products based on customer preferences such as color, fabric, and style.
 
@@ -981,17 +983,17 @@ By using text-to-image generation, the company’s stylists can quickly visualiz
 
 Both examples showcase the ways in which businesses are leveraging GenAI to improve its service delivery and customer experience, demonstrating the shift from experimental pilots to practical high impact use cases that is driving value across industries.
 
-## Conclusion
+### Conclusion
 
 Generative AI is no longer a futuristic concept; it's a powerful reality, transforming businesses across industries. By automating tasks, augmenting human capabilities, and unlocking new insights, GenAI empowers organizations to operate more efficiently, innovate more rapidly, and deliver more personalized experiences.
 
 While generative AI excels at creating content and automating specific tasks, businesses need AI systems that can not only create but can also act. This is where a new paradigm is emerging: agentic AI. Agentic AI takes this a step further by enabling AI systems to act autonomously, making decisions and adjusting strategies based on realtime data and feedback. This enhanced autonomy unlocks even greater potential for efficiency, personalization, and innovation across a wide range of business functions. In the next chapter, we will delve into the design principles of developing effective, ethical, and reliable GenAI and agentic AI systems.
 
-## CHAPTER 3
+### CHAPTER 3
 
-## Design Patterns
+### Design Patterns
 
-# for Developing Enterprise GenAI Applications
+## for Developing Enterprise GenAI Applications
 
 Building enterprise-wide GenAI applications requires a balanced approach—AI systems must be scalable, modular, and performant while also being ethical, secure, and compliant. In the previous chapter, we covered the applications of generative AI across industries and sectors. This chapter delves into the design patterns required for building enterprise-grade generative AI solutions.
 
@@ -999,7 +1001,7 @@ Building an enterprise-wide application requires a balanced approach between sca
 
 • Grasp the fundamental concept of design patterns and understand
 
-## their importance in creating efficient, maintainable, reusable, and scalable Generative AI applications.
+### their importance in creating efficient, maintainable, reusable, and scalable Generative AI applications.
 
 • Identify and categorize various design patterns used throughout the generative AI life cycle, from data handling to model deployment and user interaction.
 
@@ -1011,13 +1013,13 @@ Building an enterprise-wide application requires a balanced approach between sca
 
 • Navigate the complexities of security, compliance, and ethical AI
 
-## considerations, and learn how design patterns can help mitigate risks related to privacy, bias, and regulatory adherence in generative AI systems.
+### considerations, and learn how design patterns can help mitigate risks related to privacy, bias, and regulatory adherence in generative AI systems.
 
-## Introduction
+### Introduction
 
 Design patterns are reusable solutions to common problems in software design, providing a structured approach to solving recurring issues, offering
 
-# reusable templates that can be applied across various scenarios.
+## reusable templates that can be applied across various scenarios.
 
 In the ever-evolving world of software development, maintaining a high-quality code is crucial. To achieve this, developers rely on best practices that are defined and continue to be refined over time; these practices are built into design patterns, which serve as a foundational framework for writing software that is reusable, configurable, readable, scalable, and maintainable for a longer period.
 
@@ -1027,7 +1029,7 @@ Software development remains no longer a “local” team development confined t
 
 When terms like “Singleton,” “Factory,” or “Observer” are used, developers worldwide easily understand the approach taken to solve the problem, reducing the need to understand individual coding styles and approach, enabling better understanding and collaboration.
 
-## Design Patterns in Enterprise Generative AI Applications
+### Design Patterns in Enterprise Generative AI Applications
 
 Like traditional software applications, developing “enterprise-wide generative AI applications” also requires a guiding framework which ensures high-quality, reusable, scalable, maintainable, and configurable generative AI solutions.
 
@@ -1037,7 +1039,7 @@ Applications built using well-chosen design patterns (as shown in Figure 3-1 bel
 
 Figure 3-1. GenAI life cycle phase mapped with relevant design patterns
 
-## Key Building Blocks
+### Key Building Blocks
 
 Enterprise generative AI solutions comprise of multiple key components (as shown in Figure 3-2 below), including
 
@@ -1058,13 +1060,13 @@ Figure 3-2. Building blocks of AI/GenAI solutions
 
 If the right design patterns are not applied at each of these stages, then systems may encounter more instances of failures or “gaps.” Design patterns address these issues that may not be immediately evident, in particular to less experienced developers. They help prevent subtle issues that can lead to major failures in AI application development.
 
-## Optimizing Pipeline with Design Patterns
+### Optimizing Pipeline with Design Patterns
 
 AI-driven solutions often require extensive data pipelines, which include processes like data collection, cleaning, harmonization, transformation, feature extraction, and many others. Developers must also decide whether data should be streamed or processed in batches and handle different modalities in the data such as audio, video, and text. Failing to implement best practices to handle each of these leads to higher chances of the system failing at the data ingestion layer itself, making it difficult to adapt/scale to future needs.
 
 The “**Pipeline Pattern**” addresses these challenges by organizing the data ingestion pipeline into a structured, sequential workflow, ensuring efficient, reliable, and scalable data processing.
 
-## Model Scalability and Maintainability
+### Model Scalability and Maintainability
 
 Another common problem in AI-driven applications is model scalability and maintainability in the production environment. AI models in production need to handle increasing workloads, frequent updates, and seamless integration with other systems.
 
@@ -1088,7 +1090,7 @@ For example, consider a customer service chatbot used by a telecommunications co
 
 Each of these services can be scaled and updated independently—for instance, deploying a newer version of the inference model without touching the ingestion service.
 
-## AI Testing and Reliability
+### AI Testing and Reliability
 
 Testing of AI applications can be challenging due to the probabilistic nature of predictions. Design patterns, such as “**A/B Testing Pattern**” and “**Shadow Testing Pattern**,” ensure reliability by providing structured testing methodologies.
 
@@ -1107,7 +1109,7 @@ Table 3-1. A/B testing vs. shadow testing
 | Deployment considerations | Requires load balancing and routing for real-time testing | Requires dual inference pipelines |
 | Common usage | UI improvements, content ranking models | Upgrading language models, compliance-sensitive systems |
 
-## Security and Privacy in AI Solutions
+### Security and Privacy in AI Solutions
 
 AI solutions often deal with sensitive data that must be protected from any adversarial attacks or privacy breaches. The “**Federated Learning Pattern**” enables training models without transferring raw data outside predefined boundaries, ensuring data privacy and security.
 
@@ -1129,17 +1131,17 @@ There is another pattern known as “**Differential Privacy**” which is A meth
 
 Figure 3-4. Differential privacy as a pattern
 
-## Handling Model and Data Drifts
+### Handling Model and Data Drifts
 
 Yet another common challenge faced with AI applications is handling models and data drifts which leads to a decrease in effectiveness of the model over a period.
 
 The “**Monitoring & Feedback Loop Pattern**” continuously tracks model performance and triggers retraining pipelines whenever data or concept drifts are detected.
 
-## Model Deployments
+### Model Deployments
 
 Deploying models into production and managing multiple versions is another critical challenge in AI application development. The two most common model deployment and version control patterns are
 
-# • “Blue-Green Deployment Pattern”: A new model (blue) is deployed alongside an existing one (green) to ensure zero downtime and smooth rollbacks in case of issues, depicted in Figure 3-5.
+## • “Blue-Green Deployment Pattern”: A new model (blue) is deployed alongside an existing one (green) to ensure zero downtime and smooth rollbacks in case of issues, depicted in Figure 3-5.
 
 ![](images/page_68_image_8.jpg)
 
@@ -1151,7 +1153,7 @@ Figure 3-5. Blue-Green Deployment strategy
 
 Figure 3-6. Canary Deployment strategy
 
-## Orchestration
+### Orchestration
 
 Complex AI applications often involve more than one model. Right orchestration and composition are crucial for efficiency and accuracy.
 
@@ -1161,7 +1163,7 @@ Complex AI applications often involve more than one model. Right orchestration a
 
 • For these systems, it’s also important that models are optimized in size in order to reduce computational cost without impacting performance. The “**Model Compression Pattern**” applies techniques such as pruning, quantization, and knowledge distillation to reduce model size and computation requirements without significant loss in accuracy.
 
-## Prompt Engineering
+### Prompt Engineering
 
 There are no formalized design patterns specifically for “Prompt Engineering” in generative AI or “agentic AI” as a structured pattern. However, existing design patterns can be adapted to the unique challenges of generative AI. Few examples are listed below. Deciding which prompt structure to use could be guided through the decision tree shown below in Figure 3-7 below. Also more such guided questions are mentioned in Table 3-2.
 
@@ -1179,7 +1181,7 @@ Figure 3-7. Decision tree: choosing a prompt engineering pattern
 
 Here is an example of simple vs. dynamic prompting.
 
-## Simple prompt example: (python)
+### Simple prompt example: (python)
 
 prompt = "You are an assistant helping with customer sentiment analysis. Analyze the following review: Delivery was quick, but the product quality is poor. Not satisfied at all."
 
@@ -1189,9 +1191,9 @@ user\_input = "Review: Great service but the food was cold." dynamic\_prompt = f
 
 In our subsequent chapters, we will cover prompt designing and engineering in detail.
 
-# Table 3-2. Checklist for choosing different prompt engineering patterns
+## Table 3-2. Checklist for choosing different prompt engineering patterns
 
-## Question
+### Question
 
 **Preferable pattern**
 
@@ -1201,19 +1203,19 @@ Is your prompt composed of multiple sections (context, examples, etc.)? Builder 
 
 Builder Pattern
 
-## Design Patterns for Agentic AI
+### Design Patterns for Agentic AI
 
 Agentic AI refers to AI systems that can act autonomously and make decisions without human intervention. While “**agentic AI**” itself is not a design pattern, the development of such systems could benefit from several well-established design patterns, particularly those that support modularity, decision-making, and autonomous behavior. Key design patterns applicable to Agentic AI include
 
 • “**Observer Pattern”**: The “Observer Pattern” enables an AI agent to monitor changes in its environment and react to it accordingly. This pattern is crucial for real-time decision-making in dynamic environments.
 
-# • “State Pattern”: The “State Pattern” enables an object to alter its behavior when its internal state changes. State management is a critical component in any multiagent system ensuring smooth transitions between different operational modes.
+## • “State Pattern”: The “State Pattern” enables an object to alter its behavior when its internal state changes. State management is a critical component in any multiagent system ensuring smooth transitions between different operational modes.
 
 • “**Chain of Responsibility Pattern**”: The “Chain of Responsibility Pattern” patterns allow to pass requests along a chain of handlers where each handler processes information or makes decisions based on predefined criteria. In agentic AI, this pattern can be used to build a structured decision-making pipeline ensuring adaptability and modularity.
 
 In the subsequent chapters, we will explore ways in which these design patterns work in combination in practical use cases.
 
-## Categorized View
+### Categorized View
 
 In the previous section, we explained different design patterns. In this section, we will organize everything we discussed into structured categories. Organizing design patterns into categories based on their purpose helps provide clarity and structure, making it easier to apply them in specific phases of developing generative AI solutions. Table 3-3 showcases the categorized view.
 
@@ -1236,21 +1238,21 @@ It’s important to note that not all the concepts we discuss fall strictly unde
 
 • Best practices and strategies, e.g., ensuring modularity in AI
 
-## applications and prompt creation strategies
+### applications and prompt creation strategies
 
 • Architectural principles, e.g., multiagent system orchestration By integrating these, we lay the foundation for developing enterprise GenAI solutions which will be scalable, reusable, and adaptable to future advancements.
 
-# Beyond Design Patterns: Best Practices for Generative AI
+## Beyond Design Patterns: Best Practices for Generative AI
 
 To create impactful, reliable, and scalable generative AI systems, following proven strategies/best practices is as important as selecting the right design patterns. While design patterns help structure the AI system, these best practices unlock value across every stage of your AI journey, ensuring performance, fairness, user satisfaction, security, and long-term adaptation. In the previous sections, we discussed design patterns. In this section, we will list a set of best practices that work alongside the design patterns to ensure the best designed GenAI systems.
 
 To set the stage, Table 3-4 presents mapping between common challenges in generative AI to the best practices that directly address them—highlighting the practical value of each recommendation.
 
-## Table 3-4. Best practices vs. key GenAI challenge it addresses
+### Table 3-4. Best practices vs. key GenAI challenge it addresses
 
-## Best practice
+### Best practice
 
-## Key GenAI challenges addressed
+### Key GenAI challenges addressed
 
 Prioritize data quality Handling bias Preserving privacy by design
 
@@ -1264,35 +1266,35 @@ Misinterpretation of user inputs, poor context resolution Model drift, latency, 
 
 Let us delve into brief details of each of them below.
 
-## Prioritize Data Quality
+### Prioritize Data Quality
 
 Generative AI thrives on data quality. The higher the data quality, the better the results are. Clean, diverse, and representative datasets are the source of powerful models. Implement version control for datasets and verify inputs rigorously to eliminate noise and inconsistencies.
 
-## Handling Bias
+### Handling Bias
 
 Conduct bias audits, balance datasets to reflect diversity, and enforce fairness constraints during training. Leverage tools like SHAP or LIME are used for transparency and to uncover hidden biases.
 
-## Preserving Privacy by Design
+### Preserving Privacy by Design
 
 Incorporate privacy-preserving methods such as data anonymization, federated learning, and differential privacy. Keep sensitive data local and secure with robust encryption and minimal exposure.
 
-## Build Modular, Flexible Systems
+### Build Modular, Flexible Systems
 
 Design AI systems as modular pipelines, separating data preprocessing, model training, and implementation. Modular architectures simplify scaling, maintenance, and adaptation to evolving requirements.
 
-## Effective Prompt Engineering
+### Effective Prompt Engineering
 
 The development of effective prompts is as crucial as designing algorithms. Establish standards for prompt engineering to handle ambiguous inputs and edge cases with precision.
 
-## Monitor, Iterate, and Improve
+### Monitor, Iterate, and Improve
 
 Establish real-time monitoring for output relevance and latency. Collect user feedback to improve models and build pipelines for continuous learning and performance upgrades.
 
-## Ethical Considerations
+### Ethical Considerations
 
 Embed responsible AI principles at every stage. Evaluate misuse scenarios, disclose AI usage to users, and ensure transparent decisions with interpretable models.
 
-## Design for Scale and Speed
+### Design for Scale and Speed
 
 Use containerized deployments and load testing to handle spikes in demand. Employ caching and efficient serving frameworks to deliver lightning-fast responses.
 
@@ -1309,19 +1311,19 @@ Table 3-5. Best practices across generative AI life cycle
 | Monitoring and maintenance | Performance metrics Logging and auditing Model updating Feedback loops |
 | Ethical considerations | Transparency Consent and regulatory adherence |
 
-## Scalability and Performance
+### Scalability and Performance
 
 In the previous sections, we covered design patterns and best practices that help develop modular, reusable, and well-structured AI systems. However, in addition to being well structured, enterprise-grade generative AI applications must be able to perform reliably and efficiently under heavy load and scale seamlessly with increasing demands.
 
 Scalability is not an afterthought; it’s a fundamental requirement. A system that cannot scale fails under high demands, suffers latency issues, or becomes too costly to maintain. Each design pattern addresses scalability and performance in their unique way. Let’s review a few of them.
 
-## Observer Pattern
+### Observer Pattern
 
-# Implements event driven updates, reducing unnecessary computation and
+## Implements event driven updates, reducing unnecessary computation and
 
-## improving real time responsiveness.
+### improving real time responsiveness.
 
-## The Observer Pattern is built upon the publisher-subscriber principle.
+### The Observer Pattern is built upon the publisher-subscriber principle.
 
 • The subscribers are also known as “subjects”—the object that is being observed. The subject maintains a list of observers that are interested in its state and notifies all of them whenever its state changes.
 
@@ -1329,15 +1331,15 @@ Scalability is not an afterthought; it’s a fundamental requirement. A system t
 
 • On the other hand, the “observer” implements an update method
 
-## that is called by the subject when its state changes and takes appropriate actions based on the received state update.
+### that is called by the subject when its state changes and takes appropriate actions based on the received state update.
 
 A single subject can have multiple observers listening to its state and is loosely coupled, i.e., a subject doesn’t need to know the specific implementation details of its observer or what action it takes upon receiving the subjects’ state change notification. Decoupling the subject and observer ensures the system handles dynamic changes in components without requiring a full redesign.
 
 Further, instead of constant polling, notifications are sent only when necessary. Event occurs, reducing computational usage and overhead.
 
-## Strategy Pattern
+### Strategy Pattern
 
-# Dynamically switches between lightweight and heavyweight models, opti-
+## Dynamically switches between lightweight and heavyweight models, opti-
 
 mizing resource usage and performance based on varying load.
 
@@ -1349,9 +1351,9 @@ swapped based on context.
 
 • For example, a student model (compressed version of a full-fledged model) can be used for quick predictions while the more advanced full model is reserved for high-accuracy scenarios.
 
-## Federated Learning Pattern
+### Federated Learning Pattern
 
-## Distributes training across decentralized devices, reducing infrastructure strain and improving data privacy.
+### Distributes training across decentralized devices, reducing infrastructure strain and improving data privacy.
 
 Federated learning is a decentralized approach to training machine learning models.
 
@@ -1363,9 +1365,9 @@ Federated learning is a decentralized approach to training machine learning mode
 
 • Performance is also improved as local training minimized data transfer, reducing latency and improving real-time performance in distributed systems.
 
-## Ensemble Pattern
+### Ensemble Pattern
 
-## Runs multiple models in parallel, combining their strengths for faster and more accurate decision-making.
+### Runs multiple models in parallel, combining their strengths for faster and more accurate decision-making.
 
 Many AI/ML implementations may require using ensemble of models to arrive at a final solution.
 
@@ -1377,11 +1379,11 @@ Many AI/ML implementations may require using ensemble of models to arrive at a f
 
 • All these intermediate modeling approaches must run in parallel as far as possible to improve fault tolerance and manage increased demand. Aggregating results from specialized models ensures robust and faster decision-making compared to a single monolithic model.
 
-## Microservice Pattern
+### Microservice Pattern
 
-# Breaks down monolithic AI systems into modular services, allowing inde-
+## Breaks down monolithic AI systems into modular services, allowing inde-
 
-## pendent scaling of critical components.
+### pendent scaling of critical components.
 
 A monolithic AI system could be broken down into smaller, independently deployable services/modules.
 
@@ -1395,11 +1397,11 @@ A monolithic AI system could be broken down into smaller, independently deployab
 
 • Example, AI chatbot leveraging separate microservices for language processing, response generation, sentiment analysis, and intent recognition.
 
-## Agentic AI Pattern
+### Agentic AI Pattern
 
-# Uses multi-agent collaboration, enabling efficient task distribution and
+## Uses multi-agent collaboration, enabling efficient task distribution and
 
-## improved adaptability in complex AI workflows.
+### improved adaptability in complex AI workflows.
 
 A multiagent system architecture employs multiple independent agents collaborating to solve complex tasks.
 
@@ -1417,7 +1419,7 @@ A multiagent system architecture employs multiple independent agents collaborati
 
 Scalability and performance are fundamental for the success of generative AI applications to last longer.
 
-## Security, Compliance, and Ethical AI Challenges
+### Security, Compliance, and Ethical AI Challenges
 
 In previous sections, we explored design patterns to optimize AI models for speed, efficiency, scalability, and modularity to address challenges such as performance bottlenecks, model selections to help develop AI systems that scale effectively and operate efficiently in dynamic environments. However, for AI to be trustable and sustainable, it’s important that it’s secure, compliant, and ethically sound. In this section, we will cover design patterns focusing primarily on privacy, fairness, security, and regulatory compliance ensuring that the final AI systems are safe, ethical, and trustworthy.
 
@@ -1472,11 +1474,11 @@ mitigation               in outcomes                                Guidelines
 
 **Note** It’s important to note that design patterns alone are not sufficient to ensure ethical AI. They must be combined with **ethical guidelines, stakeholder engagement, diverse team composition, and ongoing monitoring** to address the dynamic and context-specific nature of ethical challenges in AI.
 
-## Conclusion
+### Conclusion
 
-## To create enterprise AI solutions, we must adopt a holistic strategy:
+### To create enterprise AI solutions, we must adopt a holistic strategy:
 
-# • Start with scalable AI architecture leveraging patterns like microservices, federated learning, observer, and multiagent AI. • Ensure fairness, security, and compliance using patterns like explainability, differential privacy, and zero trust.
+## • Start with scalable AI architecture leveraging patterns like microservices, federated learning, observer, and multiagent AI. • Ensure fairness, security, and compliance using patterns like explainability, differential privacy, and zero trust.
 
 • Continuously monitor and improve AI performance using feedback loops and bias mitigation.
 
@@ -1484,9 +1486,9 @@ By incorporating all these patterns into the AI design life cycle, we can build 
 
 In conclusion, this chapter has provided a comprehensive introduction to design patterns and their crucial role in building robust, scalable, and ethical generative AI applications. Understanding these foundational concepts and exploring the best practices enables us to make informed decisions in designing and implementation of AI solutions. As we move forward in this book, we will uncover the patterns and discover the ways in which these can be applied to complex, real-world scenarios in the ever-changing field of generative AI.
 
-## CHAPTER 4
+### CHAPTER 4
 
-# Introduction to Agentic AI
+## Introduction to Agentic AI
 
 In the previous chapter, we explored design patterns essential for building an enterprise-grade AI application that ensures stability, scalability, modularity, performance, and security throughout the development life cycle—from data preprocessing to model deployment to inference.
 
@@ -1504,7 +1506,7 @@ By the end of this chapter, you will
 
 • Learn about agent registry and discovery process essential for
 
-## orchestrating agent ecosystems.
+### orchestrating agent ecosystems.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
@@ -1514,43 +1516,43 @@ characteristics of agentic workflows.
 
 • Explore a case study illustrating the application of agentic AI in
 
-## manufacturing processes.
+### manufacturing processes.
 
 • Understand the architectural considerations crucial for
 
-## implementing effective agentic workflows.
+### implementing effective agentic workflows.
 
-# • Identify common technical, organizational, and ethical challenges,
+## • Identify common technical, organizational, and ethical challenges,
 
-## and discover strategies for overcoming them.
+### and discover strategies for overcoming them.
 
 • Get introduced to the concept of self-reflection in AI and appreciate its importance for continuous learning and improvement.
 
 • Understand the evolving concept of the Model Context Protocol and its role in enabling context-aware agents.
 
-## Agentic Workflows and Its Inception
+### Agentic Workflows and Its Inception
 
 The automation process has come a long way from manual labor to today’s increasingly autonomous and intelligent systems. To understand the significance of agentic workflow, it’s important to understand the evolution that led us here.
 
 Agentic workflows are a modern automation paradigm driven by AI agents capable of perceiving, reasoning, acting, and adapting, and this represents a significant shift to dynamic, autonomous AI systems.
 
-## From Manual to Robotic Process Automation
+### From Manual to Robotic Process Automation
 
 In the early days, business processes were carried out manually, requiring significant human efforts and collaboration for repetitive tasks such as data entry, status tracking, invoice processing, etc. The emergence of rule-based systems such as Robotic Process Automation (RPA) marked the first major wave of automation. This development led to automation of many of these well-structured repetitive rule-based tasks by mimicking human interactions with digital systems. These systems worked well and brought efficiency gains in environments where the inputs and outcomes were predictable.
 
 However, RPA systems came with limitations. They lacked flexibility, couldn’t handle unstructured data, and were not very adaptable when underlying systems or formats changed.
 
-## Integration of AI with RPA
+### Integration of AI with RPA
 
 To overcome these limitations, businesses began integrating artificial intelligence (AI) into these RPA systems which brought significant advancements enabling them to address these shortcomings. This hybrid solution is often referred to as intelligent automation. AI techniques such as optical character recognition (OCR), natural language processing (NLP), and machine learning (ML) enabled these systems to process unstructured data and take basic decisions through predictive models providing a degree of adaptability.
 
 Despite these advancements, systems still had several limitations, and it remained largely static. Though they were able to perform additional tasks and respond to variations with limitations, they often lacked deeper contextual or domain-specific understanding and reasoning capabilities. Most importantly, they still lacked adaptability in evolving or changing situations.
 
-## Emergence of AI Agents
+### Emergence of AI Agents
 
 The next major leap came with the emergence of “AI agents” which began to transform automation. Unlike traditional systems that follow fixed logic, AI agents are autonomous. In its simplest form, an AI agent is an “intelligent entity” powered by large language models (LLMs). LLMs act as the reasoning, planning, and execution engine to perform complex tasks. This enables the AI agents to understand its goals, reason through complex situations, and take actions. These agents brought a higher level of intelligence enabling systems to perceive their environments and adapt to changing needs.
 
-## Rise of Multiagent Systems
+### Rise of Multiagent Systems
 
 Initially, single AI agent systems were deployed by enterprises to perform focused, narrowly scoped tasks. However, to cater to complex enterprise needs where multitude of tasks must be performed simultaneously, multiagent systems emerged where multiple specialized agents collaborate, communicate, share context, and dynamically coordinate to achieve shared goals. The advancement in generative AI models enables these agents to not only analyze data but also generate content, define strategies, and derive and deliver contextual and meaningful insights.
 
@@ -1560,7 +1562,7 @@ As the capabilities of individual agents matured and it became clear that to sol
 
 These protocols enabled the agents to divide the work among themselves, exchange intermediate results with each other, and optimize the workflows through dynamic adjustments.
 
-## Orchestration Frameworks
+### Orchestration Frameworks
 
 To implement multiagent systems effectively, researchers and AI practitioners began focusing on how to orchestrate, structure, and operationalize these systems which laid foundation for frameworks that could manage the communication, task dependencies, role allocations, and decision hierarchies between the agents. This led to the creation of many frameworks such as Lang Graph, LangChain, and Autogen - as shown in Table 4-1 below. These frameworks enabled the developers to design and implement modular agentic workflows where agents interact seamlessly and autonomously.
 
@@ -1579,7 +1581,7 @@ Lang Graph Stateful, multiagent          Medium to high-requires   Moderate-easi
             and coordination             structure                 still maturing
 ```
 
-## What makes the agent workflow different?
+### What makes the agent workflow different?
 
 Agentic Workflows embodies the convergence of AI agents, language models, and orchestration frameworks, all working in harmony to manage complex processes with high level of efficiency and autonomy. The true strength of an agentic AI system lies in its
 
@@ -1591,7 +1593,7 @@ Agentic Workflows embodies the convergence of AI agents, language models, and or
 
 Figure 4-1 shows these key capabilities of agentic AI system. With dynamic reasoning and decision-making, these agents analyze, deliberate, and apply their learning to solve problems with a high level of efficiency. These autonomous intelligent agents make decisions, execute actions, and coordinate tasks with minimal human intervention and use tools to execute complex tasks efficiently.
 
-## Sample Agentic Workflow
+### Sample Agentic Workflow
 
 An agentic workflow might have the following agents working together:
 
@@ -1617,7 +1619,7 @@ They sometimes are also referred to as “agentic processes” where emphasis is
 
 As the adoption of agentic workflows and businesses develop hundreds and thousands of agents across domains, managing them at scale brings in a new challenge. This brings us to agent registry and discovery, the next foundational layer of agentic systems which forms the backbone of scalable, modular, interoperable, and reusable agentic systems. We will discuss the layer in the upcoming section.
 
-## Agent Registry and Discovery
+### Agent Registry and Discovery
 
 As agentic systems evolve into enterprise scale systems and continue to grow in scale, complexity, and distribution, it becomes essential to have efficient ways to catalog, register, search, select, and orchestrate these multiple agents developed for specific purposes. Without a centralized system to register and discover agents, it becomes difficult to know what agents already exist, limiting reusability and leading to duplication of development efforts. In addition, it limits the adaptability of orchestrators to search for agents based on capabilities/input/output and plug agents into the workflow dynamically. This is where the concept of agent registry and agent discovery comes into play, which is our topic of discussion in this section.
 
@@ -1688,13 +1690,13 @@ In summary, as the agentic system scales, the agent registry and discovery syste
 
 • Enables reuse and modularity
 
-# • Ensures compliance and performance in distributed environments • Enables dynamic orchestration across agent frameworks and
+## • Ensures compliance and performance in distributed environments • Enables dynamic orchestration across agent frameworks and
 
-## providers
+### providers
 
 Having explored how agents are deployed, they cataloged and discovered across large-scale systems. Let’s next look at the major building blocks that power an agentic workflow.
 
-## Key Components of Agentic Workflows
+### Key Components of Agentic Workflows
 
 To understand the way the agentic system operates, it becomes crucial to look at their key building blocks, as shown in Figure 4-4. These components enable the intelligence and end-to-end functionality of agent workflows.
 
@@ -1712,7 +1714,7 @@ To understand the way the agentic system operates, it becomes crucial to look at
 
 Figure 4-4. Building blocks of agentic AI system
 
-## Memory
+### Memory
 
 Memory plays a critical role in ensuring agents behave intelligently over time. Like humans, agents also need memory structures to retain and recall and use relevant information during reasoning, interactions, or task executions.
 
@@ -1728,9 +1730,9 @@ To address these limitations, agentic systems often complement working memory wi
 
 **Long-term memory**: Long-term memory stores information or context that resides outside the working memory of an agent and is not provided in the system prompt. It can be retrieved on demand at any point in time of the flow by the orchestrator or the agent. Examples include
 
-# • Vector databases (such as Pinecone, FAISS, Chroma, Elastic,
+## • Vector databases (such as Pinecone, FAISS, Chroma, Elastic,
 
-## Redis Vector)
+### Redis Vector)
 
 • Any private knowledge database
 
@@ -1740,7 +1742,7 @@ Long-term memory enables agents to access historical or broader domainspecific k
 
 Having understood the key components, it's now important to understand the key capabilities that make these agentic workflows effective, scalable, intelligent, and powerful.
 
-## Core Capabilities of Agentic Workflows
+### Core Capabilities of Agentic Workflows
 
 Agentic workflows comprise powerful operational capabilities that differentiate them from traditional automation systems (highlighted in Table 4-3) and even basic AI systems and enable them to handle complex tasks with minimal to no human intervention and operate with intelligence. These capabilities define how agentic AI systems behave in real-world settings and what makes them uniquely suited for these complex real-world scenarios.
 
@@ -1773,7 +1775,7 @@ Table 4-3. Traditional automation vs. agentic workflow
 
 Having covered the core capabilities, let’s now understand how these translate into real-world value. Let’s next focus on a practical scenario. In the next section, let us explore a miniature version of the manufacturing plant process flow and identify areas of automation. We will also look at how implementation of such systems could be made more efficient, intelligent, and robust through the agentic AI approach.
 
-## Agentic AI Uses in Industry
+### Agentic AI Uses in Industry
 
 There are many enterprise-wide problem statements that could be effectively addressed using an agentic AI framework. Few examples use cases that can benefit from an agentic AI approach including
 
@@ -1921,7 +1923,7 @@ The “**LLM utility**” column in the table indicates the applicability of LLM
 
 Please note that not all agents require LLMs to be used. In fact, force-fitting LLMs into tasks which can be achieved using simpler solutions can lead to overengineering resulting in complex, unnecessarily slow, and less accurate solutions. Choosing the right solution for the right task—be it an LLM, a traditional ML model, a rule engine, or a utility function—is essential to building efficient and maintainable agentic systems.
 
-## The Orchestrator Layer
+### The Orchestrator Layer
 
 As we see in the above figures - Figure 4-5a and Figure 4-5b, we have identified the need for 14 agents that will be required in executing the complete workflow of the manufacturing process. It will be challenging to coordinate without an orchestration layer. As we saw in the capabilities section, the orchestrator layer serves as the “brain” of the agentic AI system.
 
@@ -1943,23 +1945,23 @@ Several frameworks are available to assist with orchestration, and the choice de
 
 • Apache Airflow: Ideal for task scheduling and dependency
 
-## management.
+### management.
 
 • Kubernetes: Useful for containerized agent orchestration.
 
 • Lang Graph and AutoGen: These are designed for orchestrating
 
-## complex multiagentic systems.
+### complex multiagentic systems.
 
 Finally, **prompt engineering** plays a key role when building an agentic application. A well-defined system prompt containing the execution context, available tool definitions, expected output formats and/or example enhances the orchestrator’s capability, enabling it to plan and coordinate effectively.
 
 Let's now move from theory to practice.
 
-## The Implementation
+### The Implementation
 
 Now that we understand key capabilities and components, looked, and understood how memory is managed and how orchestration is done, let’s now try to implement part of the manufacturing process we discussed above using an agentic AI system.
 
-## Agents
+### Agents
 
 We will focus on a few selected ones out of the 14 agents we listed above to show the design and execution of an agentic system. The agents we will implement are
 
@@ -1973,21 +1975,21 @@ We will focus on a few selected ones out of the 14 agents we listed above to sho
 
 • We have one centralized orchestrator which acts as the brain of the system and designs and plans the sequence in which the agents must be called.
 
-## For each of these agents, we created the following set of files:
+### For each of these agents, we created the following set of files:
 
 • **\_\_init\_\_.py**: This file is always kept empty, but it helps convert code into module.
 
-# • app.py: In this file, we create FAST API application for each of the agent so that it could be exposed as real-time endpoint which could be consumed by the orchestrator (in the centralized setting) or directly by other agents (in a decentralized setting).
+## • app.py: In this file, we create FAST API application for each of the agent so that it could be exposed as real-time endpoint which could be consumed by the orchestrator (in the centralized setting) or directly by other agents (in a decentralized setting).
 
-## • Dockerfile: To create the image to be deployed later.
+### • Dockerfile: To create the image to be deployed later.
 
 • **requirements.txt**: To hold all required dependencies.
 
 • **&lt;agent&gt;\_logic.py**: This file holds the actual logic/algorithm of the agent.
 
-# • tool.py: Holds the agentic tool function and its definition to be
+## • tool.py: Holds the agentic tool function and its definition to be
 
-## infused later into LLM.
+### infused later into LLM.
 
 The figure below shows how the folder structure looks like for each of the agent.
 
@@ -1995,13 +1997,13 @@ The figure below shows how the folder structure looks like for each of the agent
 
 Let’s start building the code for each of the selected agents.
 
-## Supplier Matching Agent
+### Supplier Matching Agent
 
 **Purpose**: Matches and finds the best supplier against the user-provided score threshold.
 
 supplier\_logic.py file code block:
 
-## # Single Responsibility: Supplier Matching Logic class SupplierMatcher: def \_\_init\_\_(self):
+### # Single Responsibility: Supplier Matching Logic class SupplierMatcher: def \_\_init\_\_(self):
 
 \# define some fictional suppliers, their locations along with their scores self.suppliers = [
 
@@ -2021,19 +2023,19 @@ We have kept the code simple for demonstration purposes. You may extend this log
 
 app.py file code block:
 
-## import os from fastapi import FastAPI import uvicorn from supplier\_logic import SupplierMatcher
+### import os from fastapi import FastAPI import uvicorn from supplier\_logic import SupplierMatcher
 
-## app = FastAPI(title="Supplier Matching Agent", version="1.0", contact={"author": "Vikas Sinha"})
+### app = FastAPI(title="Supplier Matching Agent", version="1.0", contact={"author": "Vikas Sinha"})
 
 \# We are exposing this agent as FAST API endpoint to be consumed directly in orchestrator (i.e. centralized orchestration) or from any other agent (i.e. decentralized orchestration) @app.post("/match-supplier")
 
-## def match\_supplier(criteria: dict): agent = SupplierMatcher() threshold = criteria.get("score\_threshold", 75) if threshold is None:
+### def match\_supplier(criteria: dict): agent = SupplierMatcher() threshold = criteria.get("score\_threshold", 75) if threshold is None:
 
 return {'error': 'score\_threshold parameter is required. Example, {"score\_threshold" : 75}'}
 
 best\_supplier = agent.find\_best\_supplier(int(threshold)) # type: ignore return {"best\_supplier": best\_supplier}
 
-## if \_\_name\_\_ == "\_\_main\_\_":
+### if \_\_name\_\_ == "\_\_main\_\_":
 
 uvicorn.run(app, host="localhost", port=int(os.getenv("PORT", 8000))) In this file, we expose our supplier matching agent as FAST API endpoint to be consumed directly by orchestrator (i.e., centralized orchestration) or from any other agent (i.e., decentralized orchestration).
 
@@ -2041,9 +2043,9 @@ The match\_supplier method accepts threshold value from the user and invokes fin
 
 tool.py file code block:
 
-## import requests import json import os from dotenv import load\_dotenv
+### import requests import json import os from dotenv import load\_dotenv
 
-## def supplier\_matching\_tool\_func(score\_threshold): load\_dotenv()
+### def supplier\_matching\_tool\_func(score\_threshold): load\_dotenv()
 
 url = os.getenv('predict\_supplier\_uri') # Replace with your AKS service endpoint for production in the environment file response = requests.post(url, json={"score\_threshold": score\_ threshold}) # type: ignore if response.status\_code == 200:
 
@@ -2053,11 +2055,11 @@ else:
 
 return json.dumps({"best\_supplier": None, "Error": response.text})
 
-## # Interface Segregation supplier\_matching\_tool = {"type": "function", "function": {"name": "supplier\_matching\_tool\_func", "description": "Matches and finds the best supplier against the user provided score threshold.", "parameters": {"type": "object",
+### # Interface Segregation supplier\_matching\_tool = {"type": "function", "function": {"name": "supplier\_matching\_tool\_func", "description": "Matches and finds the best supplier against the user provided score threshold.", "parameters": {"type": "object",
 
-## },}}
+### },}}
 
-## "properties": {"score\_threshold": {"type": "string", "description": '''The score threshold provided by the user, e.g. 75''',},}, "required": ["score\_threshold"],
+### "properties": {"score\_threshold": {"type": "string", "description": '''The score threshold provided by the user, e.g. 75''',},}, "required": ["score\_threshold"],
 
 In this file, we define the agentic AI tool function which will be invoked by the orchestrator (basis the planning schedule) as required. The supplier\_matching\_tool\_ func is the method that calls the deployed endpoint of the supplier matching agent. The variable 'predict\_supplier\_uri’ is the actual URI of the deployed supplier matching agent. This URI can be stored in an environment variable, Azure Key Vault or any other secure location and fetched from there. Since this code is written for demo purposes only, we choose to hard-code it in this file itself, but it’s not recommended as it will lead to frequent updates in the code whenever the endpoint or its versions change.
 
@@ -2071,7 +2073,7 @@ The “function“ field contains the following key-value pair:
 
 • **Name**: Name of the function to be executed whenever this tool is
 
-## selected by the LLM.
+### selected by the LLM.
 
 • **Description**: A brief description of what this function does.
 
@@ -2079,43 +2081,43 @@ The “function“ field contains the following key-value pair:
 
 requirements.txt code block:
 
-## fastapi uvicorn pandas numpy
+### fastapi uvicorn pandas numpy
 
 This file contains all the dependencies required for this agent to execute.
 
-## # Dockerfile code block
+### # Dockerfile code block
 
-## # Use Python slim image FROM python:3.10-slim
+### # Use Python slim image FROM python:3.10-slim
 
-## # Set the working directory WORKDIR /app
+### # Set the working directory WORKDIR /app
 
-## # Copy the requirements file COPY requirements.txt .
+### # Copy the requirements file COPY requirements.txt .
 
-## # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
+### # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
 
-## # Copy the agent code COPY . .
+### # Copy the agent code COPY . .
 
-## # Expose the port where the agent will run EXPOSE 8000
+### # Expose the port where the agent will run EXPOSE 8000
 
-## # Run the app CMD ["python", "app.py"]
+### # Run the app CMD ["python", "app.py"]
 
 This file contains the code to generate the docker image of the agent so that it could be deployed in isolation using deployment platforms such as Kubernetes.
 
-## Price Prediction Agent
+### Price Prediction Agent
 
 **Purpose**: Predicts the price of raw materials based on the input day which must be one of the valid values, i.e., 1, 2, or 3.
 
 price\_logic.py file code block:
 
-## from sklearn.linear\_model import LinearRegression import numpy as np
+### from sklearn.linear\_model import LinearRegression import numpy as np
 
-## class PricePredictionAgent: def \_\_init\_\_(self, historical\_data): self.model = LinearRegression() self.historical\_data = historical\_data self.\_train\_model()
+### class PricePredictionAgent: def \_\_init\_\_(self, historical\_data): self.model = LinearRegression() self.historical\_data = historical\_data self.\_train\_model()
 
 ![](images/page_112_equation_5.jpg)
 
-## self.model.fit(days, prices)
+### self.model.fit(days, prices)
 
-## def predict\_price(self, day):
+### def predict\_price(self, day):
 
 predicted\_price = self.model.predict([[day]])[0] # type: ignore return round(predicted\_price, 2)
 
@@ -2125,21 +2127,21 @@ You can extend this logic to implement your own custom price prediction dependin
 
 app.py file code block:
 
-## import os from fastapi import FastAPI import uvicorn from price\_logic import PricePredictionAgent
+### import os from fastapi import FastAPI import uvicorn from price\_logic import PricePredictionAgent
 
-## app = FastAPI(title="Price Prediction Agent", version="1.0", contact={"author": "Vikas Sinha"})
+### app = FastAPI(title="Price Prediction Agent", version="1.0", contact={"author": "Vikas Sinha"})
 
-## @app.post("/predict-price") def predict\_price(data: dict):
+### @app.post("/predict-price") def predict\_price(data: dict):
 
-## historical\_price\_day\_wise = [(1, 100), (2, 105), (3, 110)]
+### historical\_price\_day\_wise = [(1, 100), (2, 105), (3, 110)]
 
-# agent = PricePredictionAgent(historical\_price\_day\_wise)
+## agent = PricePredictionAgent(historical\_price\_day\_wise)
 
-## day = data.get('day') if day is None:
+### day = data.get('day') if day is None:
 
 return {'error': 'Day parameter is required. Example, {"day" : 3}'} predicted\_price = agent.predict\_price(int(day)) return {'predicted\_price': predicted\_price}
 
-## if \_\_name\_\_ == "\_\_main\_\_":
+### if \_\_name\_\_ == "\_\_main\_\_":
 
 uvicorn.run(app, host="localhost", port=int(os.getenv("PORT", 8001))) In this file, we expose our price prediction agent as a FAST API endpoint, which can be consumed directly by orchestrators (i.e., centralized orchestration) or by any other agents (i.e., decentralized orchestration).
 
@@ -2151,9 +2153,9 @@ The predict\_price method accepts user input as a dictionary and passes it to th
 
 tool.py file code block:
 
-## import requests import json import os from dotenv import load\_dotenv
+### import requests import json import os from dotenv import load\_dotenv
 
-## def price\_prediction\_tool\_func(day): load\_dotenv()
+### def price\_prediction\_tool\_func(day): load\_dotenv()
 
 url = os.getenv('predict\_price\_uri') # Replace with your AKS service endpoint for production
 
@@ -2165,13 +2167,13 @@ else:
 
 return json.dumps({"predicted\_price": None, "Error": response.text})
 
-## price\_prediction\_tool = {"type": "function", "function": {"name": "price\_prediction\_tool\_func",
+### price\_prediction\_tool = {"type": "function", "function": {"name": "price\_prediction\_tool\_func",
 
-# "description": "Predicts the price of raw materials based on the input day: either 1 or 2 or 3 as valid values",
+## "description": "Predicts the price of raw materials based on the input day: either 1 or 2 or 3 as valid values",
 
-## "parameters": {"type": "object", "properties": {"day": {"type": "string", "description": '''The day number for which price needs to be predicted, e.g. 1''',},}, "required": ["day"],
+### "parameters": {"type": "object", "properties": {"day": {"type": "string", "description": '''The day number for which price needs to be predicted, e.g. 1''',},}, "required": ["day"],
 
-## },}}
+### },}}
 
 In this file, we define the agentic AI tool function which will be invoked whenever required by the orchestrator, based on the planning schedule. The price\_prediction\_ tool\_func is the method which invokes the deployed endpoint of the price prediction agent. The 'predict\_price\_uri’ variable holds the URI of the deployed price prediction agent. As we mentioned above though we have hardcoded the variable in the file for demo purposes, it's always recommended to store this in an environment variable or any secure location and fetch it from there.
 
@@ -2181,9 +2183,9 @@ This is a JSON variable comprising of the following two fields: • Type • Fun
 
 where “function” contains the following key-value pair:
 
-# • Name: This contains the name of the function to be executed
+## • Name: This contains the name of the function to be executed
 
-## whenever this tool is invoked by the LLM.
+### whenever this tool is invoked by the LLM.
 
 • **Description**: This stores the description of what this function can do.
 
@@ -2191,19 +2193,19 @@ where “function” contains the following key-value pair:
 
 requirements.txt code block:
 
-## fastapi uvicorn scikit-learn pandas numpy
+### fastapi uvicorn scikit-learn pandas numpy
 
 As we seen before, this file holds all the dependencies which are required by this agent to execute.
 
-## # Dockerfile code block
+### # Dockerfile code block
 
-## # Use Python slim image FROM python:3.10-slim
+### # Use Python slim image FROM python:3.10-slim
 
-## # Set the working directory WORKDIR /app
+### # Set the working directory WORKDIR /app
 
-## # Copy the requirements file COPY requirements.txt .
+### # Copy the requirements file COPY requirements.txt .
 
-## # Install dependencies
+### # Install dependencies
 
 RUN pip install --no-cache-dir -r requirements.txt # Copy the agent code COPY . .
 
@@ -2213,7 +2215,7 @@ RUN pip install --no-cache-dir -r requirements.txt # Copy the agent code COPY . 
 
 This file has the code to generate the docker image of an agent which can be used for deployment using platforms such as Kubernetes.
 
-## Predictive Maintenance Agent
+### Predictive Maintenance Agent
 
 **Purpose**: Predicts whether maintenance is required for a machine based on its sensor data.
 
@@ -2229,13 +2231,13 @@ As we mentioned above, this logic is a simple custom code for demo purposes only
 
 app.py file code block:
 
-## import os from fastapi import FastAPI import uvicorn import json from maintenance\_logic import PredictiveMaintenanceAgent
+### import os from fastapi import FastAPI import uvicorn import json from maintenance\_logic import PredictiveMaintenanceAgent
 
 app = FastAPI(title="Predictive Maintenance Agent", version="1.0", contact={"author": "Vikas Sinha"})
 
-## @app.post("/predict-maintenance") def predict\_maintenance(machine\_data: dict):
+### @app.post("/predict-maintenance") def predict\_maintenance(machine\_data: dict):
 
-# training\_data = [[70, 30, 50], [60, 25, 45], [80, 35, 55]] # Example
+## training\_data = [[70, 30, 50], [60, 25, 45], [80, 35, 55]] # Example
 
 sensor readings
 
@@ -2251,7 +2253,7 @@ failure = agent.predict\_failure(parsed\_data)
 
 return {"needs\_maintenance": int(failure)}
 
-## if \_\_name\_\_ == "\_\_main\_\_":
+### if \_\_name\_\_ == "\_\_main\_\_":
 
 uvicorn.run(app, host="localhost", port=int(os.getenv("PORT", 8002))) In this file, we expose our predictive maintenance agent as FAST API endpoint, which can be consumed either by orchestrator (i.e., centralized orchestration) or by any other agent (i.e., decentralized orchestration).
 
@@ -2261,9 +2263,9 @@ The predict\_maintenance method accepts sensor data as user input as showcased i
 
 tool.py file code block:
 
-## import requests import json import os from dotenv import load\_dotenv
+### import requests import json import os from dotenv import load\_dotenv
 
-## def predict\_maintenance\_tool\_func(sensor\_data): load\_dotenv()
+### def predict\_maintenance\_tool\_func(sensor\_data): load\_dotenv()
 
 url = os.getenv('predict\_maintenance\_uri') # Replace with your AKS service endpoint for production
 
@@ -2275,9 +2277,9 @@ else:
 
 return json.dumps({"needs\_maintenance": None, "Error": response.text})
 
-## predict\_maintenance\_tool = {"type": "function", "function": {"name": "predict\_maintenance\_tool\_func", "description": "Predicts whether maintenance is required on the machine or not by reading it's sensor data",
+### predict\_maintenance\_tool = {"type": "function", "function": {"name": "predict\_maintenance\_tool\_func", "description": "Predicts whether maintenance is required on the machine or not by reading it's sensor data",
 
-## "parameters": {"type": "object", "properties": {"sensor\_data": {"type": "string", "description": '''The sensor data e.g. [75, 28, 52]''',},}, "required": ["sensor\_data"],},}}
+### "parameters": {"type": "object", "properties": {"sensor\_data": {"type": "string", "description": '''The sensor data e.g. [75, 28, 52]''',},}, "required": ["sensor\_data"],},}}
 
 In this file, we define the agentic AI tool function which will be invoked by the orchestrator as required based on its planning schedule. The predict\_maintenance\_ tool\_func is the method which invokes the deployed endpoint of the agent. The 'predict\_ maintenance\_uri' variable stores the URI of the deployed maintenance prediction agent. As we have mentioned above, it's always recommended to store this in an environment variable of similar secure location instead of hard coding it.
 
@@ -2285,33 +2287,33 @@ Like in all the above codes we covered, in this code as well, we have defined th
 
 requirements.txt code block:
 
-## fastapi uvicorn scikit-learn pandas numpy
+### fastapi uvicorn scikit-learn pandas numpy
 
 As we already described in previous agent implementations, this file contains all the dependencies required for this agent to execute.
 
-## # Dockerfile code block # Use Python slim image FROM python:3.10-slim
+### # Dockerfile code block # Use Python slim image FROM python:3.10-slim
 
-## # Set the working directory WORKDIR /app
+### # Set the working directory WORKDIR /app
 
-## # Copy the requirements file COPY requirements.txt .
+### # Copy the requirements file COPY requirements.txt .
 
-## # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
+### # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
 
-## # Copy the agent code COPY . .
+### # Copy the agent code COPY . .
 
-## # Expose the port where the agent will run EXPOSE 8002
+### # Expose the port where the agent will run EXPOSE 8002
 
-## # Run the app CMD ["python", "app.py"]
+### # Run the app CMD ["python", "app.py"]
 
 As we described for the other agents, this file contains code to generate the docker image for the agent enabling it to be deployed in isolation using any deployment services such as Kubernetes.
 
-## Sentiment Analysis Agent
+### Sentiment Analysis Agent
 
 **Purpose**: Determines if the sentiments in the user-provided comments related to the machine is positive, negative, or neutral.
 
 sentiment\_logic.py file code block:
 
-## import os, sys from dotenv import load\_dotenv from azure.identity import ClientSecretCredential from azure.keyvault.secrets import SecretClient from openai import AzureOpenAI
+### import os, sys from dotenv import load\_dotenv from azure.identity import ClientSecretCredential from azure.keyvault.secrets import SecretClient from openai import AzureOpenAI
 
 class SentimentAnalysisAgent:
 
@@ -2319,17 +2321,17 @@ def \_\_init\_\_(self):
 
 ![](images/page_121_equation_4.jpg)
 
-## client\_id = os.getenv('client\_id')
+### client\_id = os.getenv('client\_id')
 
-# client\_secret = os.getenv('client\_secret') key\_vault\_uri = os.getenv('key\_vault\_uri') # Initialize a ClientSecretCredential object
+## client\_secret = os.getenv('client\_secret') key\_vault\_uri = os.getenv('key\_vault\_uri') # Initialize a ClientSecretCredential object
 
-## try:
+### try:
 
 credential = ClientSecretCredential(tenant\_id, client\_id, client\_secret) # type: ignore except Exception as ex:
 
 print(f'Ensure proper service principal details are provided. Current except details: {ex}') sys.exit()
 
-## # Initialize a SecretClient object secret\_client = SecretClient(vault\_url=key\_vault\_uri, credential=credential) # type: ignore
+### # Initialize a SecretClient object secret\_client = SecretClient(vault\_url=key\_vault\_uri, credential=credential) # type: ignore
 
 azure\_endpoint = secret\_client.get\_secret("AzureOpenAIEndpoint").value api\_key = secret\_client.get\_secret("AzureOpenAIKey").value api\_version = secret\_client.get\_secret("AzureOpenAIVersion").value self.deployment\_id = secret\_client.get\_secret("AzureOpenAIDeploymen tId").value self.openai\_client = AzureOpenAI(azure\_endpoint= azure\_endpoint, api\_key= api\_key, api\_version= api\_version) # type: ignore
 
@@ -2337,21 +2339,21 @@ def analyze\_sentiment(self, comments):
 
 messages = [{"role": "system", "content": '''You're an AI assistant designed to identify the sentiments from the given text. You will be provided the user input comments and your task to best determine the sentiment out of it.'''}, {"role": "user", "content": comments}]
 
-## response = self.openai\_client.chat.completions.create(model=self.deployment\_id, # type: ignore messages=messages, # type: ignore temperature= 0.2)
+### response = self.openai\_client.chat.completions.create(model=self.deployment\_id, # type: ignore messages=messages, # type: ignore temperature= 0.2)
 
-## # Process the model's response sentiment = response.choices[0].message return sentiment.content
+### # Process the model's response sentiment = response.choices[0].message return sentiment.content
 
 In this logic, we will be using Azure OpenAI’s large language model to determine the sentiment of the input comments. In the \_\_init\_\_ method, we initialized the Azure OpenAI client, which is then used to make a chat completion call within the analyze\_ sentiment method. The system and user prompts are defined as shown in the code. The user-provided machine-related comments are passed to the “user” in the prompt. The Azure OpenAI model’s response is captured and passed back to the caller function. The Azure OpenAI model we are using here is GPT-4o. As mentioned above, we have kept the code simple for demo purposes, and you can extend or customize this logic to implement alternative sentiment analysis strategy based on your use case.
 
 app.py file code block:
 
-## import os from fastapi import FastAPI import uvicorn from sentiment\_logic import SentimentAnalysisAgent
+### import os from fastapi import FastAPI import uvicorn from sentiment\_logic import SentimentAnalysisAgent
 
-## app = FastAPI(title="Sentiment Analysis Agent", version="1.0", contact={"author": "Vikas Sinha"})
+### app = FastAPI(title="Sentiment Analysis Agent", version="1.0", contact={"author": "Vikas Sinha"})
 
-## @app.post("/analyze-sentiment") def analyze\_sentiment(feedback: dict): agent = SentimentAnalysisAgent() comments = feedback.get("comments") if comments is None: return {'error': 'comments parameter is required. Example, {"comments" : "This is a good tea."}'} sentiment = agent.analyze\_sentiment(comments) return {"sentiment": sentiment}
+### @app.post("/analyze-sentiment") def analyze\_sentiment(feedback: dict): agent = SentimentAnalysisAgent() comments = feedback.get("comments") if comments is None: return {'error': 'comments parameter is required. Example, {"comments" : "This is a good tea."}'} sentiment = agent.analyze\_sentiment(comments) return {"sentiment": sentiment}
 
-## if \_\_name\_\_ == "\_\_main\_\_":
+### if \_\_name\_\_ == "\_\_main\_\_":
 
 uvicorn.run(app, host="localhost", port=int(os.getenv("PORT", 8003))) In this file, we expose our sentiment analysis agent as FAST API endpoint which can be consumed either by an orchestrator (i.e., centralized orchestration) or by other agents (i.e., decentralized orchestration) based on the orchestration setup.
 
@@ -2359,9 +2361,9 @@ The feedback parameter is a dictionary object which holds the users comments abo
 
 tool.py file code block:
 
-## import requests import json import os from dotenv import load\_dotenv
+### import requests import json import os from dotenv import load\_dotenv
 
-## def sentiment\_analysis\_tool\_func(comments): load\_dotenv()
+### def sentiment\_analysis\_tool\_func(comments): load\_dotenv()
 
 url = os.getenv('predict\_sentiments\_uri') # Replace with your AKS
 
@@ -2369,21 +2371,21 @@ service endpoint for production response = requests.post(url, json={"comments": 
 
 type: ignore if response.status\_code == 200: output = response.json()['sentiment'] return json.dumps({"sentiment": output, "Error": None}) else: return json.dumps({"sentiment": None, "Error": response.text})
 
-## sentiment\_tool = {"type": "function", "function": {
+### sentiment\_tool = {"type": "function", "function": {
 
 "name": "sentiment\_analysis\_tool\_func", "description": "Determines if the sentiments are positive or negative or neutral around the machine from the user provided comments", "parameters": {
 
 "type": "object",
 
-## },}}
+### },}}
 
-## "properties": {"comments": {"type": "string", "description": '''The comments provided by the user''',},}, "required": ["comments"],
+### "properties": {"comments": {"type": "string", "description": '''The comments provided by the user''',},}, "required": ["comments"],
 
 In this file, we define the agentic AI tool function which will be invoked by the orchestrator as required based on the planning schedule. The sentiment\_analysis\_tool\_ func is the method which invokes the deployed endpoint of the agent. The 'predict\_ sentiments\_uri' holds the actual URI of the deployed agent. As mentioned earlier, the hard coding here is done for demo purposes; in actual development, you must always store it in an environment variable, Azure Vault, or similar secure places and invoke as needed. The key variable which is defined here in this file is sentiment\_too which registers this agent as one of the “agentic tools.” This global variable will be then passed as an input to the underlying LLM in the orchestrator layer.
 
 The structure of the variable follows the same format; it is a JSON variable with following fields: • Type • Function
 
-## where “function” in turn contains the following key-value pair:
+### where “function” in turn contains the following key-value pair:
 
 • **Name**: The function’s name as used by the LLM
 
@@ -2393,41 +2395,41 @@ The structure of the variable follows the same format; it is a JSON variable wit
 
 requirements.txt code block:
 
-## fastapi uvicorn pandas numpy openai azure-identity azure-keyvault-secrets
+### fastapi uvicorn pandas numpy openai azure-identity azure-keyvault-secrets
 
 As seen above for other agents, this file contains all the dependencies required by this agent to execute.
 
-## # Dockerfile code block # Use Python slim image FROM python:3.10-slim
+### # Dockerfile code block # Use Python slim image FROM python:3.10-slim
 
-## # Set the working directory WORKDIR /app
+### # Set the working directory WORKDIR /app
 
-## # Copy the requirements file COPY requirements.txt .
+### # Copy the requirements file COPY requirements.txt .
 
-## # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
+### # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
 
-## # Copy the agent code COPY . .
+### # Copy the agent code COPY . .
 
-## # Expose the port where the agent will run EXPOSE 8003
+### # Expose the port where the agent will run EXPOSE 8003
 
-## # Run the app CMD ["python", "app.py"]
+### # Run the app CMD ["python", "app.py"]
 
 In line with the approach outlined for the other agents, this file contains the code to build the docker image for the sentiment analysis agent so that it could be deployed in isolation through any deployment platform such as Kubernetes.
 
-## Orchestrator
+### Orchestrator
 
 With the individual agents defined and exposed via its own API lets now focus on the orchestrator layer. It is the orchestrator which will manage the execution of the tools. The orchestrator is LLM-based powered by Azure OpenAI GPT-4o model.
 
 In the orchestrator.py file, we begin with importing all essential libraries and tools shown as below:
 
-## import os, sys import json from dotenv import load\_dotenv from azure.identity import ClientSecretCredential from azure.keyvault.secrets import SecretClient from openai import AzureOpenAI
+### import os, sys import json from dotenv import load\_dotenv from azure.identity import ClientSecretCredential from azure.keyvault.secrets import SecretClient from openai import AzureOpenAI
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(\_\_file\_\_), "../agents")))
 
 from supplier\_matching\_agent.tool import supplier\_matching\_tool, supplier\_ matching\_tool\_func from price\_prediction\_agent.tool import price\_prediction\_tool, price\_ prediction\_tool\_func from predictive\_maintenance\_agent.tool import predict\_maintenance\_tool, predict\_maintenance\_tool\_func from sentiment\_analysis\_agent.tool import sentiment\_tool,sentiment\_ analysis\_tool\_func
 
-## load\_dotenv()
+### load\_dotenv()
 
-## tenant\_id = os.getenv('tenant\_id') client\_id = os.getenv('client\_id') client\_secret = os.getenv('client\_secret') key\_vault\_uri = os.getenv('key\_vault\_uri')
+### tenant\_id = os.getenv('tenant\_id') client\_id = os.getenv('client\_id') client\_secret = os.getenv('client\_secret') key\_vault\_uri = os.getenv('key\_vault\_uri')
 
 As you may notice in this code, all the tools which we defined above in their respective modules have been imported into this file. The load\_dotenv() method reads the environment file variables which are tenant id, client id, client secret, and key vault uri.
 
@@ -2439,7 +2441,7 @@ print(f'Ensure proper service principal details are provided. Current except det
 
 sys.exit()
 
-## # Initialize a SecretClient object secret\_client = SecretClient(vault\_url=key\_vault\_uri, credential=credential) # type: ignore
+### # Initialize a SecretClient object secret\_client = SecretClient(vault\_url=key\_vault\_uri, credential=credential) # type: ignore
 
 azure\_endpoint = secret\_client.get\_secret("AzureOpenAIEndpoint").value api\_key = secret\_client.get\_secret("AzureOpenAIKey").value api\_version = secret\_client.get\_secret("AzureOpenAIVersion").value deployment\_id = secret\_client.get\_secret("AzureOpenAIDeploymentId").value openai\_client = AzureOpenAI(azure\_endpoint= azure\_endpoint, api\_key= api\_ key, api\_version= api\_version) # type: ignore
 
@@ -2451,21 +2453,21 @@ The core is defined in the run\_workflow method which defines two OpenAI calls:
 
 • The next OpenAI call is the execution call which will actually invoke the tools based on the plan and consolidate all the outputs to produce the final response from the model.
 
-## def run\_workflow(system\_prompt, prompt): messages = [{"role": "system", "content": system\_prompt}, {"role": "user", "content": prompt}]
+### def run\_workflow(system\_prompt, prompt): messages = [{"role": "system", "content": system\_prompt}, {"role": "user", "content": prompt}]
 
 tools = [supplier\_matching\_tool, price\_prediction\_tool, predict\_ maintenance\_tool, sentiment\_tool]
 
-## # First API call: Ask the model to use the function response = openai\_client.chat.completions.create(model=deployment\_id, # type: ignore messages=messages, # type: ignore tools=tools, tool\_choice="auto", temperature= 0)
+### # First API call: Ask the model to use the function response = openai\_client.chat.completions.create(model=deployment\_id, # type: ignore messages=messages, # type: ignore tools=tools, tool\_choice="auto", temperature= 0)
 
-## # Process the model's response response\_message = response.choices[0].message messages.append(response\_message) # type: ignore
+### # Process the model's response response\_message = response.choices[0].message messages.append(response\_message) # type: ignore
 
 print("Model's response:") print(response\_message)
 
-## # Handle function calls if response\_message.tool\_calls: for tool\_call in response\_message.tool\_calls: function\_name = tool\_call.function.name
+### # Handle function calls if response\_message.tool\_calls: for tool\_call in response\_message.tool\_calls: function\_name = tool\_call.function.name
 
 ![](images/page_128_equation_7.jpg)
 
-## response = supplier\_matching\_tool\_func(score\_threshold=function\_args.get("score\_threshold")
+### response = supplier\_matching\_tool\_func(score\_threshold=function\_args.get("score\_threshold")
 
 ) elif function\_name == "price\_prediction\_tool\_func":
 
@@ -2489,15 +2491,15 @@ else:
 
 response = json.dumps({"error": "Unknown function"})
 
-## messages.append({"tool\_call\_id": tool\_call.id, "role": "tool", "name": function\_name, "content": response,}) else: print("No tool calls were made by the model.")
+### messages.append({"tool\_call\_id": tool\_call.id, "role": "tool", "name": function\_name, "content": response,}) else: print("No tool calls were made by the model.")
 
-## # Get the final response from the model for all the messages appended so far from each of the tool
+### # Get the final response from the model for all the messages appended so far from each of the tool
 
-# final\_response = openai\_client.chat.completions.create( model=deployment\_id, # type: ignore messages=messages, # type: ignore
+## final\_response = openai\_client.chat.completions.create( model=deployment\_id, # type: ignore messages=messages, # type: ignore
 
-## )
+### )
 
-## return final\_response.choices[0].message.content
+### return final\_response.choices[0].message.content
 
 Let us review the above code in detail now. To begin with, a message body is created which will be sent to the LLM. This message body consists of a **system\_prompt** and a **user\_prompt**. You may notice that later in this method, the messages get appended with multiple other information. We will discuss in the upcoming section the importance of a well-crafted and elaborate prompt with examples. Next, a **tools** variable is defined to hold the list of all available tools.
 
@@ -2525,35 +2527,35 @@ Finally, toward the end, a final Azure OpenAI API call is prepared by passing in
 
 requirements.txt file content would be
 
-## requests python-dotenv azure-identity azure-keyvault Openai
+### requests python-dotenv azure-identity azure-keyvault Openai
 
 Docker file content will be as below:
 
-## # Use Python slim image FROM python:3.10-slim
+### # Use Python slim image FROM python:3.10-slim
 
-## # Set the working directory WORKDIR /app
+### # Set the working directory WORKDIR /app
 
-## # Copy the requirements file COPY requirements.txt .
+### # Copy the requirements file COPY requirements.txt .
 
-## # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
+### # Install dependencies RUN pip install --no-cache-dir -r requirements.txt
 
-## # Copy the orchestrator code COPY . .
+### # Copy the orchestrator code COPY . .
 
-## # Run the orchestrator CMD ["python", "orchestrator.py"]
+### # Run the orchestrator CMD ["python", "orchestrator.py"]
 
-# The docker-compose.yml file would look like something below:
+## The docker-compose.yml file would look like something below:
 
-## version: "3.8" services: supplier\_matching\_agent: build: ./agents/supplier\_matching\_agent ports: ["8000:8000"]
+### version: "3.8" services: supplier\_matching\_agent: build: ./agents/supplier\_matching\_agent ports: ["8000:8000"]
 
-## price\_prediction\_agent: build: ./agents/price\_prediction\_agent ports: ["8001:8001"]
+### price\_prediction\_agent: build: ./agents/price\_prediction\_agent ports: ["8001:8001"]
 
-## predictive\_maintenance\_agent: build: ./agents/predictive\_maintenance\_agent ports: ["8002:8002"]
+### predictive\_maintenance\_agent: build: ./agents/predictive\_maintenance\_agent ports: ["8002:8002"]
 
-## sentiment\_analysis\_agent: build: ./agents/sentiment\_analysis\_agent ports: ["8003:8003"]
+### sentiment\_analysis\_agent: build: ./agents/sentiment\_analysis\_agent ports: ["8003:8003"]
 
 Having looked at the design and implementation of individual agents and the orchestrator, the next important component is prompt design. The effectiveness of the orchestrator and the entire agentic system heavily depends on how well the prompt is crafted.
 
-## Role of Prompt
+### Role of Prompt
 
 The agent will only perform well if you are able to provide the system with a wellconstructed definition of available tools, along with clearly articulated expected outputs, either in the form of planned actions or raw responses. The GPT model family, especially Azure OpenAI’s GPT-4o which we are leveraging in our examples, performs better when the input prompts are formatted and structured as JSON. System prompt is the most important element in the prompt message to the LLM as it serves as a blueprint which governs the behavior and understanding of the model. Let us build the system prompt step by step.
 
@@ -2637,11 +2639,11 @@ decide on:
 
 We can keep the user prompt simple as the following:
 
-## sensor\_data = "[75, 28, 52]" day = 2 score = 90
+### sensor\_data = "[75, 28, 52]" day = 2 score = 90
 
 comment = 'Machine is functioning not good so far but has expected lifetime of 10 more years with two paid services.'
 
-## user\_prompt = f'''
+### user\_prompt = f'''
 
 I have purchased a second hand Manufacturing machine from a supplier whose rating score is more than {score}.
 
@@ -2667,7 +2669,7 @@ Finally, at the end of the orchestrator.py file, we just need to call the run\_w
 
 ![](images/page_136_equation_17.jpg)
 
-## Code Structure
+### Code Structure
 
 After defining all the agents and orchestrator, the final code structure would look something like below.
 
@@ -2683,7 +2685,7 @@ The content of “.env” file is as below:
 
 Now that we have defined the agents and orchestrator, it's time to focus on the execution flow and the output produced. The “orchestrator” expects all the agents to be already deployed and actively running. Each agent will act as a black box for the orchestrator which means it will just send input and expects an output without knowing the internal functioning of the agents. Make sure all your agents are correctly deployed, executing and accessible via their own unique endpoint as shown below. In our setup for the demo perspective, we have hosted all our agents locally, each running on different ports. Each of them is producing results as shown below:
 
-## Supplier Matching Agent
+### Supplier Matching Agent
 
 ![](images/page_138_image_7.jpg)
 
@@ -2703,7 +2705,7 @@ The request body contains the “day” parameter such as below:
 
 ![](images/page_140_image_3.jpg)
 
-## The response looks as below:
+### The response looks as below:
 
 ![](images/page_140_image_5.jpg)
 
@@ -2715,7 +2717,7 @@ The request body would be the sensor data JSON as shown below:
 
 ![](images/page_141_image_3.jpg)
 
-## The response looks as below:
+### The response looks as below:
 
 ![](images/page_141_image_5.jpg)
 
@@ -2723,7 +2725,7 @@ The request body would be the sensor data JSON as shown below:
 
 ![](images/page_141_image_7.jpg)
 
-## The request would be comments JSON Object as shown below:
+### The request would be comments JSON Object as shown below:
 
 ![](images/page_142_image_3.jpg)
 
@@ -2737,7 +2739,7 @@ Any new agentic AI system must discover the appropriate agent from the agent reg
 
 Complete user prompt is
 
-## user\_prompt = f'''
+### user\_prompt = f'''
 
 I have purchased a second hand Manufacturing machine from a supplier whose rating score is more than {score}.
 
@@ -2745,7 +2747,7 @@ He was running a sales promotion and I purchased it from them on their day {day}
 
 The current sensor data of the machine is {sensor\_data} and the feedback provided by the supplier at the time of sale was {comment}. '''
 
-# where the four highlighted placeholders value are as follows:
+## where the four highlighted placeholders value are as follows:
 
 ![](images/page_143_equation_9.jpg)
 
@@ -2757,7 +2759,7 @@ Notice how execution of all the four available tools (i.e., supplier matching to
 
 Let’s now look at how, by changing the prompt a bit, the agent automatically replans the set of tools required.
 
-## user\_prompt = f'''
+### user\_prompt = f'''
 
 I have purchased a second hand Manufacturing machine from a supplier whose rating score is more than {score}.
 
@@ -2773,19 +2775,19 @@ The agent is intelligent enough to decide which tools to execute and which not t
 
 If we further reduce the prompt to just two instructions, the agent will appropriately invoke only the two required tools out of the four available.
 
-## user\_prompt = f'''
+### user\_prompt = f'''
 
 I have purchased a second hand Manufacturing machine from a supplier whose rating score is more than {score}.
 
 The current sensor data of the machine is {sensor\_data}. '''
 
-## The model response is as follows:
+### The model response is as follows:
 
 ![](images/page_145_image_10.jpg)
 
 Providing just one instruction in the prompt only ends up invoking one required tool.
 
-## user\_prompt = f''' The current sensor data of the machine is {sensor\_data}. '''
+### user\_prompt = f''' The current sensor data of the machine is {sensor\_data}. '''
 
 ![](images/page_146_image_3.jpg)
 
@@ -2803,7 +2805,7 @@ Figure 4-6. Agentic AI solution architecture for manufacturing process
 
 In the Figure 4-6 above, we have shown the Agentic AI architecture for the manufacturing process. At the center is the orchestrator which interacts with all the available tools (four in this case). Each of these tools can be any type of productivity tool, and they are not limited to being LLM-based, or ML-based. They could even be simple rule-based logic tools. There are no boundaries of what these tools are capable of or how they are built. To orchestrator, they act as “black box” productivity tools. The orchestrator only needs to be aware of their existence, their input, and what they can do. The orchestrator is LLM-based which gives it the “thinking” capability leveraging properties of underlying model. In our case, we use “chat.completions” API to invoke Azure OpenAI model which has knowledge of all available tools supplied through the “tools” parameter.
 
-## response = openai\_client.chat.completions.create(model=deployment\_id, # type: ignore messages=messages, # type: ignore tools=tools, tool\_choice="auto", temperature= 0)
+### response = openai\_client.chat.completions.create(model=deployment\_id, # type: ignore messages=messages, # type: ignore tools=tools, tool\_choice="auto", temperature= 0)
 
 In our solution, we have designed and developed all tools as independent solutions, each deployed at its own endpoints (e.g., Kubernetes endpoints/fast API endpoints). Our tools are interacting exclusively with the orchestrator and not communicating directly with each other. This agentic system is referred to as the centralized agentic system, and the orchestrator is known as centralized orchestrator.
 
@@ -2819,7 +2821,7 @@ This ability of the orchestrator to seamlessly coordinate across heterogeneous s
 
 Having covered the architecture and modular design of agentic AI systems, it's also crucial to understand the challenges that come along. In the next section, we will cover a few of the challenges that an enterprise must consider to effectively manage the system.
 
-## Challenges with Agentic Implementation
+### Challenges with Agentic Implementation
 
 While the design of agentic AI system offers flexibility and reusability, there’s no doubt that leveraging agentic AI systems could significantly improve operational efficiency, enables data-driven decision-making, improves customer experience, etc., but it
 
@@ -2844,7 +2846,7 @@ Table 4-5. Different challenges of agentic AI systems
 
 Enterprises can effectively utilize agentic systems’ transformative power by proactively addressing challenges and embracing best practices. Now that we have looked at the potential challenges and considerations that an organization must embrace for effective agentic system implementations, let’s next explore the internal mechanisms that can make this system more reliable and adaptable. One such mechanism is self-reflection. It enables the agents to mimic a human-like reasoning loop where they evaluate their own response before finalizing them. We will explore the implementation of self-reflection in the next section.
 
-## Implementing Self-Reflection Pattern
+### Implementing Self-Reflection Pattern
 
 Self-reflection pattern enables to improve the output quality and reliability of the agentic AI systems. Let’s begin by understanding the core idea behind the “self-reflection” pattern in an agentic AI system via the Figure 4-8 shown below.
 
@@ -2874,19 +2876,19 @@ In this case, here’s how the self-reflective pattern works:
 
 • Based on the review exercise, the reviewer provides
 
-## recommendations for improving code.
+### recommendations for improving code.
 
-# • Sends back the recommendation to “code developer” agent which then regenerates the code incorporating the recommendations by the “code reviewer” agent. • In this case, “code reviewer” agent acts as the “self-reflection”
+## • Sends back the recommendation to “code developer” agent which then regenerates the code incorporating the recommendations by the “code reviewer” agent. • In this case, “code reviewer” agent acts as the “self-reflection”
 
-## agent/module.
+### agent/module.
 
 • Until a predefined quality threshold is met, e.g., eight out of ten
 
-## coding standards being followed, the “code developer” and “code reviewer” agents work iteratively with each other.
+### coding standards being followed, the “code developer” and “code reviewer” agents work iteratively with each other.
 
 • Once the threshold is met, the final code generated by the “code
 
-## developer” agent is sent to the central orchestrator for further processing.
+### developer” agent is sent to the central orchestrator for further processing.
 
 There is no defined rule that a reflection agent could only occur once in the overall flow of the agentic AI system. It can be inserted at any point in the workflow where it helps improve the output quality without significantly impacting the overall performance. For instance, we may have one “reflection” agent immediately after the “planning” module to refine and create an accurate plan. As long as these reflections modules are not hindering the system’s performance, we can continue to insert them into our workflows to improve the system’s accuracy and reliability.
 
@@ -2898,7 +2900,7 @@ To automate complex organizational processes, agentic AI systems are often built
 
 • **Efficient with small models**: Enables small models to produce highquality output through iterative feedback loops.
 
-## Disadvantages:
+### Disadvantages:
 
 • **Increased system complexity**: Additional layers add complexity to the application.
 
@@ -2908,11 +2910,11 @@ To automate complex organizational processes, agentic AI systems are often built
 
 Let us see one simple before and after example on adding self-reflection pattern in the agentic system. Consider an enterprise using an agentic AI assistant to summarize long policy documents and extract key compliance risks.
 
-## Before Self-Reflection Pattern
+### Before Self-Reflection Pattern
 
-# • Input prompt: “Summarize this document and list top 5
+## • Input prompt: “Summarize this document and list top 5
 
-## compliance risks.”
+### compliance risks.”
 
 • Output:
 
@@ -2924,31 +2926,31 @@ Let us see one simple before and after example on adding self-reflection pattern
 
 • Limited confidence in accuracy.
 
-## After Self-Reflection Pattern Is Applied
+### After Self-Reflection Pattern Is Applied
 
 • Agent behavior: • After initial generation, the agent critiques its own response using
 
-## a checklist (e.g., “Did I check all compliance sections?”, “Did I miss risk keywords?”).
+### a checklist (e.g., “Did I check all compliance sections?”, “Did I miss risk keywords?”).
 
 • It finds a missing GDPR clause and an outdated policy reference.
 
-# • It regenerates the answer and adds justifications for each
+## • It regenerates the answer and adds justifications for each
 
-## identified risk.
+### identified risk.
 
 • Improved output: • More complete and accurate summary.
 
 • Each risk is explained with supporting references from the
 
-## document.
+### document.
 
 • The agent reports higher confidence score due to alignment with
 
-## internal checklist.
+### internal checklist.
 
 While self-reflection pattern enables agents to assess their output and introduces iterative improvements, but it also adds to complexity and as system grows it becomes extremely important to manage the growing contextual knowledge, this is where Model Context Protocol (MCP) comes into play. Let’s next explore MCP and understand how it fits in the agentic workflow.
 
-## Model Context Protocol (MCP)
+### Model Context Protocol (MCP)
 
 Model Context Protocol (MCP) is an emerging design pattern in AI/ML especially for systems that involve multiagent frameworks, orchestrator, or large-scale model deployments. It refers to a systematic and structure method of defining, sharing, and maintaining contextual information across the different models, agents, or tools involved in the AI system. In our manufacturing agents solutions, MCP could play a crucial role to ensure that each agent has access to the right and relevant contextual metadata to perform its task effectively.
 
@@ -3032,7 +3034,7 @@ uri: “file://egforbook.txt”; text?: ”the file content”; // For text reso
 
 Underlying data keeps frequently changing, and ensuring that the client is communicated about the changes is important so that they could fetch the latest data. So, in this section, we will look at the way clients know when a resource is updated on the servers so that it fetches the most recent version. This is enabled via a dedicated endpoint for sending notifications. The servers expose the following endpoint, enabling the clients to subscribe to it so that they are aware of changes for specific resources.
 
-## notifications/resources/updated
+### notifications/resources/updated
 
 Clients calls the “resources/subscribe” endpoint to subscribe and provides the resource URI it wants to track. As a client is subscribed, server sends a notification every time the resource gets updated. This triggers the client to fetch the latest content of the resource using the “resources/read” endpoint exposed by the server.
 
@@ -3044,7 +3046,7 @@ Figure 4-11 shows client-server message cycle. Client begins by sending an initi
 
 In addition to be able to read the updated content from the server, we have tools also available in MCP. These tools enable the servers to expose executable functionalities to the clients so that they can invoke it to perform actions. Through tools, clients can interact with external systems, perform computations, and can take actions. Clients can discover all available tools registered in MCP servers by querying the “tools/list” endpoint (**discovery of tools)** and can invoke them via the “tools/calls” endpoint. Server performs the requested execution and returns the results back to the client. Like resources, tools are also uniquely identified by a name and must have a clear description of its capabilities.
 
-## Chapter 4 Introduction to Agentic AI
+### Chapter 4 Introduction to Agentic AI
 
 For effective usage of tool, each tool must be defined with following properties:
 
@@ -3087,11 +3089,11 @@ As with resources, to stay updated about any changes to their tools, clients can
 
 Let us see a real-world example of MCP.
 
-## Use Case
+### Use Case
 
 An enterprise uses an agentic AI assistant to help DevOps teams resolve engineering issues faster by automatically triaging incoming tickets.
 
-## Challenge Without MCP
+### Challenge Without MCP
 
 • The assistant struggles with context switching across teams.
 
@@ -3099,11 +3101,11 @@ An enterprise uses an agentic AI assistant to help DevOps teams resolve engineer
 
 architecture or previous ticket history.
 
-## How MCP Helps
+### How MCP Helps
 
 Model Context Protocol (MCP) provides structured access to context from multiple sources. Here's how it’s used: • **Initial trigger:**
 
-# • A new Jira ticket is filed with error logs and stack trace.
+## • A new Jira ticket is filed with error logs and stack trace.
 
 • The assistant receives the task: "Identify possible root cause and suggest resolution."
 
@@ -3123,9 +3125,9 @@ Model Context Protocol (MCP) provides structured access to context from multiple
 
 • Reference a previous fix that resolved a similar issue
 
-# Suggest a specific code diff that might address the problem
+## Suggest a specific code diff that might address the problem
 
-## Benefits:
+### Benefits:
 
 • Deep, situationally aware answers tailored to environmentspecific issues
 
@@ -3141,7 +3143,7 @@ Next let’s look at the security practices which are critical to incorporate wh
 
 • Implement proper access control to protect against
 
-## unauthorized access
+### unauthorized access
 
 • Implement authorization and authentication mechanism for external APIs
 
@@ -3163,15 +3165,15 @@ Next let’s look at the security practices which are critical to incorporate wh
 
 In summary, MCP enables a structured and standardized way for a client to access data and invoke external tools. It simplifies integration and enhances modularity and enables scalability and adaptability. As agentic AI system scales, protocols like MCP will be foundational in enabling intelligent, maintainable and reliable orchestration.
 
-## Conclusion
+### Conclusion
 
 In this chapter, we explored the evolution of agentic AI systems. We first looked at the way agent discovery and registration are managed, followed by a deep dive into the core components of an agentic architecture. We then discussed the core capabilities of these systems, demonstrated an example implementation for better understanding, and covered operational challenges that an enterprise must consider. Next, we looked at the self-reflection solution pattern to enhance system accuracy. Finally, we concluded with the Model Context Protocol, which can be foundational for managing interoperability, scalability, and security as agentic systems scale and interact with increasingly complex environments.
 
 Agentic workflow is a transformative approach for building adaptive AI systems by combining autonomy with structured design patterns. By leveraging agent registries, scalable architectures, and security considerations, these workflows enable AI models to operate dynamically within complex environments. As organizations increasingly adopt agentic strategies, understanding the balance between control and flexibility becomes essential. Embracing self-reflection mechanisms and emerging standards like the Model Context Protocol will further enhance system resilience and performance. By integrating these principles, businesses can unlock intelligent, context-aware solutions that continuously evolve to meet changing demands.
 
-## CHAPTER 5
+### CHAPTER 5
 
-# End-to-End Implementation of a Practical Use Case
+## End-to-End Implementation of a Practical Use Case
 
 In the previous chapter, we explored agentic AI and discussed the ways in which autonomous, goal-oriented agents can orchestrate tasks, collaborate, and self-reflect to achieve complex objectives. It laid the foundation, outlining the architectural considerations, challenges, and outlook for building intelligent agents in enterprise environments. In this chapter, we illustrate the ways in which GenAI, when thoughtfully engineered, transforms manual, error-prone processes into accelerated, automated workflows. From model selection and prompt refinement to evaluation and secure deployment, the focus remains on practical, outcome-driven ways, offering a replicable blueprint for GenAI solutions. This chapter walks you through a hands-on, end-to-end implementation of a real-world use case using generative AI.
 
@@ -3179,21 +3181,21 @@ By the end of this chapter, you will
 
 • Learn how generative AI can be applied to track data flow across
 
-## complex data ecosystems
+### complex data ecosystems
 
 • Discover how to choose the right foundational model
 
 • Gain practical skills in prompt designing and tuning and learn
 
-## effective prompt management techniques
+### effective prompt management techniques
 
 • Understand how enterprise-grade security mechanism such as
 
-## Encryption, Masking, RBAC, Azure Key Vault, Entra ID, etc., can protect GenAI solution
+### Encryption, Masking, RBAC, Azure Key Vault, Entra ID, etc., can protect GenAI solution
 
 • Develop an end-to-end perspective on designing, developing, and
 
-## deploying generative AI solutions
+### deploying generative AI solutions
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
@@ -3221,7 +3223,7 @@ Enterprise-level use cases are complex, requiring solutions that balance scalabi
 
 We will follow best practices across to ensure a scalable and secure outcome. In the following sections, we will walk through each of these steps in detail. Focus will be on practical application, design considerations, and implementations that can be generalized. This chapter centers around the real-world development of an enterprise data provenance use case. We will explore the evaluation and deployment in detail in the upcoming chapter(s) given their critical importance.
 
-## Solving an Enterprise-Grade Business Problem Defining the Problem
+### Solving an Enterprise-Grade Business Problem Defining the Problem
 
 A common problem an enterprise faces is the lack of clarity around the way data transitions or transforms across its various systems. As organizations mature, they accumulate massive amounts of structured and unstructured data across their various business units, which are spread across different databases, workflows, and tools. With years of customizations, custom modifications, and lack of consistent documentation, it becomes increasingly difficult to trace the way different data elements are connected or transformed.
 
@@ -3255,7 +3257,7 @@ In this chapter, we will develop a generative AI–powered solution that helps i
 
 • Assists in root cause analysis of data quality issues. In the next section, we’ll define the business and technical objective to ensure that the solution designed delivers measurable goals. For this book, we will title the solution **IDFE** which stands for “**Intelligent Data Flow Explorer**.”
 
-## Business and Technical Objectives
+### Business and Technical Objectives
 
 Once we have the problem identified or scoped, the next critical step is to establish clear objectives both from a business as well as from a technical perspective.
 
@@ -3283,7 +3285,7 @@ Top five business and technical objectives for our use case are as follows:
 
 • Improve reporting and dashboarding by ensuring minimum
 
-## accuracy of 80%
+### accuracy of 80%
 
 • Enable quicker and right identification of all underlying transformations, calculations etc., reducing incident resolution time by 60–70%
 
@@ -3291,7 +3293,7 @@ Top five business and technical objectives for our use case are as follows:
 
 • Ensuring high traceability and transparency of the system for compliance purposes
 
-## Technical objectives:
+### Technical objectives:
 
 • Implement a generative AI–based model to automatically extract information from underlying DDL and DML scripts consisting of stored procedures, functions, views, definitions, etc.
 
@@ -3326,11 +3328,11 @@ trust                                                    User adoption: Percenta
                                                          the integrated solution
 ```
 
-## Requirement Gathering
+### Requirement Gathering
 
 With business and technical objectives defined, the next step is to engage key stakeholders and gather detailed requirements both functional and nonfunctional. It helps define what needs to be built and how it should work. This lays the foundation step and involves identifying, analyzing, documenting, and validating the needs of stakeholders, business processes, and technical constraints. There are many tools available that helps with requirements management, collaboration, and documentation such as Azure DevOps, Jira, Confluence, GitLab, Microsoft 365, etc. Requirement gathering phase ensures that all important functionalities and performance standards are well understood and signed off.
 
-## Understanding Functional Requirements
+### Understanding Functional Requirements
 
 • This defines what the system must do/perform.
 
@@ -3352,9 +3354,9 @@ scripts.
 
 • Provide visual representation in the form of graphs.
 
-# Understanding Nonfunctional Requirements (Robustness,
+## Understanding Nonfunctional Requirements (Robustness,
 
-## Scalability, Security, Compliance, and Risks)
+### Scalability, Security, Compliance, and Risks)
 
 • This defines how the system should perform.
 
@@ -3372,7 +3374,7 @@ query latency per object identification.
 
 System must be exposed as RESTful APIs and be available 99.99% of the time.
 
-# • Highest performance for low- to medium-complexity objects.
+## • Highest performance for low- to medium-complexity objects.
 
 There are a few instruments which could be used to capture requirements, such as shown in Table 5-2.
 
@@ -3469,9 +3471,9 @@ Table 5-4. RTM
 
 Capturing changes in requirements.
 
-# As requirements are ever-evolving, there are expected changes which must be captured clearly and all downstream impact to business outcome, timelines, budgets, etc., must be recalculated and showcased to stakeholders. An example of change request
+## As requirements are ever-evolving, there are expected changes which must be captured clearly and all downstream impact to business outcome, timelines, budgets, etc., must be recalculated and showcased to stakeholders. An example of change request
 
-## matrix is shown in the Table 5-5 below.
+### matrix is shown in the Table 5-5 below.
 
 • The usual process would be something like
 
@@ -3481,7 +3483,7 @@ Capturing changes in requirements.
 
 • Getting approval from stakeholders before implementation
 
-## is needed.
+### is needed.
 
 Table 5-5. Change request matrix
 
@@ -3496,7 +3498,7 @@ CR-02        Add a pane to showcase user        Low impact on development    In 
 
 By investing time in this step, we ensure that the solution is built correctly for the right problem in the right way.
 
-## Solution Architecture
+### Solution Architecture
 
 Once we have the requirements validated, the next step is defining the architecture which covers and represents all business and technical objectives. Architecting an enterprisegrade solution requires a methodological approach to designing, implementing, and maintaining scalable, secure, high performing, and robust/resilient systems. All the functional and nonfunctional requirements must be well represented in architectural documents. This document must be clearly crafted as it involves making high-level design choices; selecting tools, technologies, frameworks, and design patterns; and defining interactions between system components while ensuring seamless integrations with existing systems and helps develop scalable, robust, and secure system.
 
@@ -3578,11 +3580,11 @@ Storage—Azure Blob Storage
 
 • A production-grade solution requires automated and observable deployments. Implement continuous integration and deployment pipelines. Use monitoring tools for performance tracking.
 
-## We have automated the deployment process of IDFE solution by implementing CI/CD pipelines on Azure DevOps, using Azure Git for code integration and versioning.
+### We have automated the deployment process of IDFE solution by implementing CI/CD pipelines on Azure DevOps, using Azure Git for code integration and versioning.
 
 Together, these design decisions ensure enterprise ready production-grade solutions. In the next section, we will walk you through the solution overview.
 
-# Solution Overview: IDFE (Intelligent Data Flow Explorer)
+## Solution Overview: IDFE (Intelligent Data Flow Explorer)
 
 As we discussed at the start of the chapter, ability to trace the data journey is critical to ensure data quality, enable impact analysis, and help us remain compliant in a regulated environment, supports AI adoption, and helps maintain business transparency. In an enterprise and complex environment where data flows across multiple distributed systems, it becomes extremely crucial to understand the complete life cycle. In this section, we will provide an overview of the IDFE solution implementation that is designed to supports complex, multisystem landscape where data originates from distributed sources, undergoes numerous transformations, and is consumed by reporting systems, analytical platforms, or dashboards.
 
@@ -3590,13 +3592,13 @@ The primary goal of the solution is to help
 
 • Trace the journey of data elements across databases, tables, views,
 
-## and procedures
+### and procedures
 
 • Automate the extraction of data flow from SQL based DDL and DML scripts across business units
 
 • Capture data transformations logic including calculations,
 
-## aggregations, etc.
+### aggregations, etc.
 
 • Support compliance and impact analysis requirements
 
@@ -3604,9 +3606,9 @@ Table 5-7 showcases the key capabilities of the solution.
 
 **Table 5-7.** Capabilties of the solution
 
-## Capability
+### Capability
 
-## Description
+### Description
 
 Automated SQL parsing Extraction data flow metadata from DDL and DML scripts Incremental data ingestion Ability to process new data anytime Azure search integration Indexes metadata into Azure Search to enable hybrid (semantic + vector) retrieval Contextual enrichment Enhancing output with business context RBAC and auditing Enables fine-grained access control and auditability of data interactions Data privacy Identified and mask PII using Azure Language Service Safety and security Encryption, decryption, and controlled private network access enabled API integration RESTful APIs for downstream applications to query and consume the output data
 
@@ -3677,11 +3679,11 @@ Figure 5-3. Architecture of the solution
 
 Let’s now walk through each component of the detailed architecture, shown in Figure 5-3, to understand and analyze in detail.
 
-## Data Source and Ingestion
+### Data Source and Ingestion
 
 The solution begins with ingestion of database dump files (DDL and DML scripts) from various SQL based systems such as T-SQL, Oracle PL/SQL, etc. These scripts comprise of stored procedures, views, functions, table schemas, triggers, packages, packages body definition, etc., which are critical to understand the data flow. To maintain processing efficiency, files of similar type from a database are kept and ingested as one file, e.g., procedures from database 1 into one file, functions in another file, and so on. This approach improves parsing accuracy and performance as it enables predictable input type format at one time. This process supports both batch file upload and live connection to the source systems.
 
-## Data Processing Layers
+### Data Processing Layers
 
 Once the database files are ingested, the solution processes and stores the data in Azure BLOB Storage—based medallion architecture. This comprises of four layers:
 
@@ -3725,13 +3727,13 @@ Table 5-8. Tokenized and embedded representation
 
 These are indexed in Azure cognitive search which supports hybrid search to improve query recall and relevance. Hybrid search is a combination of semantic search and keyword-based search. Semantic search happens via embeddings for capturing conceptual matches and intent, whereas keyword-based search is performed via Lucene for precision on exact terms or syntax.
 
-## Query Processing, Response Generation, and Consumption layer
+### Query Processing, Response Generation, and Consumption layer
 
 The final component enables the end users to interact with the processed data both using API as well as natural language querying. RESTful APIs expose the indexed metadata for downstream integration with BI tools, reporting dashboards, or governance platforms. GenAI-powered natural language interface enables users to ask contextual questions such as “What reports will be impacted by changes in Table A?”. A user query such as “Find the impact of Proc1” is processed in two stages:
 
-# • Azure AI Search retrieves relevant SQL objects using hybrid search
+## • Azure AI Search retrieves relevant SQL objects using hybrid search
 
-## (vector and text search).
+### (vector and text search).
 
 • Azure OpenAI LLM processes the search results and reconstructs the data flow and its impact.
 
@@ -3739,7 +3741,7 @@ The final output is a blend of metadata, traceable data paths, and business cont
 
 The solution follows a modular design approach, with an architecture that is scalable, secure, and optimized for incremental data processing. This ensures seamless integration of new data into the existing index to enhance functionality without disrupting the existing operations. Now that we have understanding of the various components, next we will deep dive into the data pipeline that powers the ingestion, transformation, and storage of the SQL objects.
 
-## Data Pipeline Implementation
+### Data Pipeline Implementation
 
 A robust data pipeline must be implemented as it forms the operational backbone which helps with structured movement, transformation, and management of data from different sources to the designated end storage. At its core, a data pipeline is an automated workflow that extracts, processes, and loads data from multiple sources to a target system of choice in a methodological, reliable, and efficient manner.
 
@@ -3753,7 +3755,7 @@ The Figure 5-4 below shows a quick view of these essential stages of the data pi
 
 Figure 5-4. Data pipeline implementation details
 
-## 1. Data Ingestion and Source Integration
+### 1. Data Ingestion and Source Integration
 
 Data ingestion is the process of collecting raw data from multiple diverse enterprise repositories and integrating it into a centralized storage system for downstream processing. The type of sources may include
 
@@ -3769,23 +3771,23 @@ PostgreSQL, and Oracle
 
 • Implementation of **Change Data Capture (CDC)** for incremental updates
 
-## • Ensure schema validation and integrity checks at extraction
+### • Ensure schema validation and integrity checks at extraction
 
 Common tools and platforms: **Azure Data Factory, Apache NiFi, Kafka, and Snowflake**
 
-# 2. Data Lake Architecture (Raw Storage—Bronze Layer)
+## 2. Data Lake Architecture (Raw Storage—Bronze Layer)
 
 As the data is ingested, it’s stored in its original form in a centralized data lake, ensuring that the original dataset remains accessible for reprocessing; this is helpful in case of any downstream errors or pipeline changes and ensures traceability and auditability. This forms the bronze layer of the medallion architecture serving as the foundational unprocessed storage tier. Best practices:
 
 • Maintain **source-wise partitioning** to streamline retrieval
 
-## • Store data in open formats (Parquet, Avro) for flexibility and performance
+### • Store data in open formats (Parquet, Avro) for flexibility and performance
 
 • Implement fine-grained **access control and encryption** for data security
 
 Common raw storage options: **Azure Data Lake Storage (ADLS Gen 2), Amazon S3, and Google Cloud Storage**
 
-# 3. Data Transformation and Standardization (Silver Layer)
+## 3. Data Transformation and Standardization (Silver Layer)
 
 After the raw data is securely stored in the bronze layer, next stage is to clean, standardize, and transform it for downstream consumption—this forms the silver layer. At this layer, data undergoes a series of transformation (shown in Table 5-9) to improve its quality, consistency, and usability ensuring that the downstream applications work with high-quality, unified datasets across the enterprise. The silver layer includes various data processing activities.
 
@@ -3813,7 +3815,7 @@ Cataloging       Maintains metadata for discoverability       Data catalog tools
                                                               Purview, Collibra
 ```
 
-## 4. Curated Data Storage (Gold Layer)
+### 4. Curated Data Storage (Gold Layer)
 
 Following transformation, cleaning, and standardization, data is moved to the gold layer, where it is structured for efficient querying and retrieval. Types of curated outputs:
 
@@ -3831,7 +3833,7 @@ Best practices include
 
 • Defining **retention policies** to manage historical data
 
-## 5. Vectorization and Indexing
+### 5. Vectorization and Indexing
 
 The final stage in the data pipeline involves preparing data for LLM-based consumption through a combination of vectorization and indexing.
 
@@ -3888,7 +3890,7 @@ The scripts are downloaded from raw zone, decrypted, and then anonymized using t
 
 • **Segmented zone**: In this zone, the data is chunked and segmented for granular processing. The masked data from the masking zone is downloaded, decrypted, and chunked. We applied custom chunking strategies tailored specifically for SQL scripts instead of relying on predefined methods such as fixed length, delimiter, or stop-words based segmentations. Objects such as procedures, functions, and views were separated and stored in individual files categorized by type and maximum file size of 2MB. In scenarios where a single object exceeded the 2MB threshold, it’s extracted in full and stored in a dedicated file overriding the size limit. This logic ensures that no object is truncated midway while maintaining completeness and semantic coherence. This approach allows multiple smaller SQL scripts to be chunked and bundled into one single file of maximum size 2MB, and for any large object a separate file ensures, it’s stored in full. Regular expressions were used to detect logical endings, preventing objects from getting truncated midway. Each chunked file is then encrypted and stored in this segmented zone.
 
-## SQLToText zone: This SQLToText zone serves as the silver layer in our data pipeline architecture where cleaned, standardized, and enriched SQL objects are prepared for downstream indexing and retrieval. This layer consolidates and implements the key transformation steps which we discussed to make the data AI-ready.
+### SQLToText zone: This SQLToText zone serves as the silver layer in our data pipeline architecture where cleaned, standardized, and enriched SQL objects are prepared for downstream indexing and retrieval. This layer consolidates and implements the key transformation steps which we discussed to make the data AI-ready.
 
 • Standardization such as lower casing entire text.
 
@@ -3896,13 +3898,13 @@ The scripts are downloaded from raw zone, decrypted, and then anonymized using t
 
 • Transformations such as removing commented lines of code,
 
-## removing SQL/ORACLE stop-words such as SET NULLS, TRY…CATCH, SET. etc., introducing consistent token after end of every object etc.
+### removing SQL/ORACLE stop-words such as SET NULLS, TRY…CATCH, SET. etc., introducing consistent token after end of every object etc.
 
 • Anonymization such as masking of all PIIs.
 
-# • Enrichment such as extracting the important metadata from the scripts is all done in this layer. Important metadata of any script involves fetching any other object that is being used within the current object such as other procedures which are being called or all tables involved, any function call, etc. It also consists of details on any common table expression which is defined within the script of the object or names of any dynamic query statement
+## • Enrichment such as extracting the important metadata from the scripts is all done in this layer. Important metadata of any script involves fetching any other object that is being used within the current object such as other procedures which are being called or all tables involved, any function call, etc. It also consists of details on any common table expression which is defined within the script of the object or names of any dynamic query statement
 
-## used within it.
+### used within it.
 
 After completing the above mentioned four steps transformation process, each SQL object along with its extracted metadata is stored in Azure Search Index. Azure Search Index helps index these details for faster retrieval. We are using “text-embedding-3- large” model from Azure OpenAI to generate embeddings for the SQL scripts text body, chosen for its balance between performance and efficiency. Also, the embedding dimensions have been limited to 256 as this is a “code” based solution and tokens proximity helps improve the retrieval accuracy.These DDL and DML scripts are extracted from various databases and schemas and are rarely provided as a single batch. In realworld enterprise environment businesses continuously introduce new tables, views, stored procedures, and schemas as the systems evolve. To maintain an up-to-date data flow map, our custom data pipeline is designed to handle incremental data processing efficiently. The new objects are rerun through the same processing pipeline as discussed above from ingestion and masking to chunking and enrichment and the resulting new
 
@@ -3912,25 +3914,25 @@ All these steps collectively contribute to building a “**contextual layer**”
 
 Below, we present pseudocode snippets (abstracted implementations) for some of the critical data processing stages discussed above. These code blocks illustrate how various components such as chunking, masking, metadata extraction, and indexing are orchestrated to build the contextual layer effectively:
 
-## ## START IMPORT necessary standard libraries IMPORT required cloud service libraries
+### ## START IMPORT necessary standard libraries IMPORT required cloud service libraries
 
-# IMPORT custom utility modules (e.g., StorageManager, Security, NLP,
+## IMPORT custom utility modules (e.g., StorageManager, Security, NLP,
 
 Embedding, etc.)
 
-## DISABLE warnings
+### DISABLE warnings
 
-## --------------------------- STEP 1: SETUP ENVIRONMENT --------------------------- FUNCTION setup\_environment: LOAD environment variables INITIALIZE credential and secret manager RETURN environment config and secrets client
+### --------------------------- STEP 1: SETUP ENVIRONMENT --------------------------- FUNCTION setup\_environment: LOAD environment variables INITIALIZE credential and secret manager RETURN environment config and secrets client
 
-## --------------------------- STEP 2: LOAD CONFIGURATION --------------------------- FUNCTION get\_config(secret\_client, use\_case): FOR the selected use case:
+### --------------------------- STEP 2: LOAD CONFIGURATION --------------------------- FUNCTION get\_config(secret\_client, use\_case): FOR the selected use case:
 
 FETCH relevant secrets like script lists, index name, token limits, keys
 
 RETURN combined configuration dictionary
 
-## ------------------------------- STEP 3: INITIALIZE SERVICES ------------------------------- FUNCTION initialize\_services(config): INITIALIZE storage manager with cloud credentials INITIALIZE encryption/decryption security service
+### ------------------------------- STEP 3: INITIALIZE SERVICES ------------------------------- FUNCTION initialize\_services(config): INITIALIZE storage manager with cloud credentials INITIALIZE encryption/decryption security service
 
-# RETURN service handles (e.g., storage, security, blob client)
+## RETURN service handles (e.g., storage, security, blob client)
 
 ----------------------------- STEP 4: DATA MASKING ----------------------------- FUNCTION mask\_raw\_files(rai\_module, storage, security, blob\_client, input\_ folder, output\_folder):
 
@@ -3940,7 +3942,7 @@ DOWNLOAD and DECRYPT file APPLY masking using RAI module ENCRYPT masked output U
 
 RETURN list of any unprocessed files
 
-## ----------------------------- STEP 5: FILE SEGMENTATION -----------------------------
+### ----------------------------- STEP 5: FILE SEGMENTATION -----------------------------
 
 FUNCTION segment\_files(segmentation\_module, storage, security, blob\_client, input\_folder, output\_folder):
 
@@ -3948,7 +3950,7 @@ FOR each masked file:
 
 DOWNLOAD and DECRYPT SPLIT into smaller chunks ENCRYPT each chunk UPLOAD chunks to output\_folder
 
-## ---------------------------------- STEP 6: SQL TO TEXT CLEANING ----------------------------------
+### ---------------------------------- STEP 6: SQL TO TEXT CLEANING ----------------------------------
 
 FUNCTION clean\_segmented\_files(cleaner\_module, storage, security, blob\_ client, input\_folder, output\_folder):
 
@@ -3956,7 +3958,7 @@ FOR each segmented chunk:
 
 DECRYPT content CLEAN and CONVERT SQL to natural text ENCRYPT and UPLOAD cleaned output
 
-## ----------------------------------- STEP 7: NLP PROCESSING & EXTRACTION -----------------------------------
+### ----------------------------------- STEP 7: NLP PROCESSING & EXTRACTION -----------------------------------
 
 FUNCTION perform\_text\_analytics(nlp\_module, storage, security, blob\_client, input\_folder, use\_case):
 
@@ -3964,35 +3966,35 @@ FOR each cleaned file:
 
 DECRYPT content EXTRACT metadata (e.g., object name, text body) OPTIONAL: IDENTIFY relationships, tags, lineage, etc. RETURN structured dataframe with extracted insights
 
-## ------------------------------- STEP 8: SAVE TO SEARCH INDEX -------------------------------
+### ------------------------------- STEP 8: SAVE TO SEARCH INDEX -------------------------------
 
 FUNCTION save\_to\_search\_index(dataframe, config, use\_case, storage, blob\_ client):
 
 INITIALIZE search index module CREATE index schema based on use\_case UPLOAD dataframe into cloud search engine SAVE local Excel copy to storage
 
-## -------------------------- MAIN EXECUTION LOGIC -------------------------- FUNCTION main: LOAD environment and secrets LOAD configuration for the selected use case INITIALIZE core services
+### -------------------------- MAIN EXECUTION LOGIC -------------------------- FUNCTION main: LOAD environment and secrets LOAD configuration for the selected use case INITIALIZE core services
 
-## DEFINE logical folder paths (raw, masked, segmented, cleaned)
+### DEFINE logical folder paths (raw, masked, segmented, cleaned)
 
 INSTANTIATE required processing modules:
 
 \- RAI for masking - Segmentation logic - SQL to Text converter - NLP Processor
 
-## EXECUTE processing steps in sequence: - MASK raw files - SEGMENT masked files - CLEAN segmented chunks - EXTRACT metadata with NLP
+### EXECUTE processing steps in sequence: - MASK raw files - SEGMENT masked files - CLEAN segmented chunks - EXTRACT metadata with NLP
 
-# - UPLOAD processed results to search index
+## - UPLOAD processed results to search index
 
-## IF script is run directly: CALL main()
+### IF script is run directly: CALL main()
 
-## ## END
+### ## END
 
 A more Pythonic implementation of the above would look as below:
 
-## # core\_data\_pipeline.py
+### # core\_data\_pipeline.py
 
-## import os from typing import Tuple
+### import os from typing import Tuple
 
-## # Placeholder for all your core modules from modules.environment import EnvironmentManager from modules.config import ConfigManager from modules.services import ServiceInitializer from modules.masking import MaskingProcessor from modules.segmentation import SegmentationProcessor from modules.cleaning import SQLCleaner from modules.nlp\_processing import NLPProcessor from modules.indexing import IndexUploader
+### # Placeholder for all your core modules from modules.environment import EnvironmentManager from modules.config import ConfigManager from modules.services import ServiceInitializer from modules.masking import MaskingProcessor from modules.segmentation import SegmentationProcessor from modules.cleaning import SQLCleaner from modules.nlp\_processing import NLPProcessor from modules.indexing import IndexUploader
 
 class DataPipeline:
 
@@ -4006,11 +4008,11 @@ def initialize\_services(self): """Initializes cloud services like storage, secu
 
 def process\_pipeline(self): """Executes the full AI data preparation pipeline.""" use\_case = self.env["use\_case"] folders = self.\_define\_paths(use\_case)
 
-## # Instantiate modular processors
+### # Instantiate modular processors
 
-# masking = MaskingProcessor(self.config, folders) segmentation = SegmentationProcessor(self.config, folders)
+## masking = MaskingProcessor(self.config, folders) segmentation = SegmentationProcessor(self.config, folders)
 
-## cleaner = SQLCleaner(self.config, folders) nlp = NLPProcessor(self.config, folders, use\_case) uploader = IndexUploader(self.config, folders, use\_case)
+### cleaner = SQLCleaner(self.config, folders) nlp = NLPProcessor(self.config, folders, use\_case) uploader = IndexUploader(self.config, folders, use\_case)
 
 \# Pipeline Steps masking.mask\_raw\_files(self.services) segmentation.segment\_files(self.services) cleaner.clean\_segmented\_files(self.services) processed\_df = nlp.extract\_and\_enrich(self.services) uploader.upload\_to\_index(processed\_df, self.services) def \_define\_paths(self, use\_case: str) -> dict: """Defines logical folder paths used in the pipeline.""" base = f"{use\_case}" return {
 
@@ -4018,25 +4020,25 @@ def process\_pipeline(self): """Executes the full AI data preparation pipeline."
 
 }
 
-## "cleaned": f"{base}/SQLToText"
+### "cleaned": f"{base}/SQLToText"
 
-## def run(self):
+### def run(self):
 
 """Main execution function.""" self.setup\_environment() self.initialize\_services() self.process\_pipeline()
 
 ![](images/page_198_equation_6.jpg)
 
-## pipeline = DataPipeline() pipeline.run()
+### pipeline = DataPipeline() pipeline.run()
 
 Suggested code structure is:
 
 .
 
-## ├── core\_data\_pipeline.py └── modules/ ├── \_\_init\_\_.py
+### ├── core\_data\_pipeline.py └── modules/ ├── \_\_init\_\_.py
 
-# ├── environment.py # Handles .env & secret loading
+## ├── environment.py # Handles .env & secret loading
 
-## ├── config.py # Loads configs based on use case ├── services.py # Initializes storage, security ├── masking.py # File masking logic (RAI) ├── segmentation.py # File chunking logic ├── cleaning.py # SQL to text cleaning logic ├── nlp\_logic.py # Text enrichment & extraction └── indexing.py # Upload to search index
+### ├── config.py # Loads configs based on use case ├── services.py # Initializes storage, security ├── masking.py # File masking logic (RAI) ├── segmentation.py # File chunking logic ├── cleaning.py # SQL to text cleaning logic ├── nlp\_logic.py # Text enrichment & extraction └── indexing.py # Upload to search index
 
 Each of these mentioned module functions as a plug-and-play unit in the following pseudocode, adhering to clean architecture principles. This design ensures separation of concerns, making it easy to swap implementations inside each component without affecting the overall pipeline.
 
@@ -4074,11 +4076,11 @@ self.storage = {
 
 } self.use\_case = "DataProvenance" self.vector\_enabled = False # Toggle between semantic vs hybrid search
 
-## # services.py
+### # services.py
 
-## from azure.storage.blob import BlobServiceClient from utils.crypto\_utils import AESCrypto from utils.storage\_utils import StorageUtils from ai\_engines.rai import ResponsibleAIEngine from ai\_engines.segmenter import SegmenterEngine from ai\_engines.cleaner import CleanerEngine from ai\_engines.nlp import NLPEngine
+### from azure.storage.blob import BlobServiceClient from utils.crypto\_utils import AESCrypto from utils.storage\_utils import StorageUtils from ai\_engines.rai import ResponsibleAIEngine from ai\_engines.segmenter import SegmenterEngine from ai\_engines.cleaner import CleanerEngine from ai\_engines.nlp import NLPEngine
 
-## class ServiceFactory: def \_\_init\_\_(self, config): self.config = config self.\_initialize\_core\_services()
+### class ServiceFactory: def \_\_init\_\_(self, config): self.config = config self.\_initialize\_core\_services()
 
 def \_initialize\_core\_services(self):
 
@@ -4090,13 +4092,13 @@ self.config.storage["connection\_string"]
 
 ) self.output\_blob\_client = self.blob\_service\_client.get\_ container\_client(self.config.storage["output\_container"])
 
-## self.crypto = AESCrypto() self.storage\_utils = StorageUtils()
+### self.crypto = AESCrypto() self.storage\_utils = StorageUtils()
 
-## # Engines (abstracted per use case)
+### # Engines (abstracted per use case)
 
-# self.rai\_engine = ResponsibleAIEngine(self.config.azure\_openai)
+## self.rai\_engine = ResponsibleAIEngine(self.config.azure\_openai)
 
-## self.segmenter\_engine = SegmenterEngine() self.cleaner\_engine = CleanerEngine() self.nlp\_engine = NLPEngine(self.config.use\_case)
+### self.segmenter\_engine = SegmenterEngine() self.cleaner\_engine = CleanerEngine() self.nlp\_engine = NLPEngine(self.config.use\_case)
 
 def get\_services(self):
 
@@ -4170,7 +4172,7 @@ def clean\_segmented\_files(self):
 
 ![](images/page_203_equation_12.jpg)
 
-## for blob in blobs: try: raw\_content = self.\_decrypt\_blob(blob) cleaned\_text = self.cleaner.clean(raw\_content)
+### for blob in blobs: try: raw\_content = self.\_decrypt\_blob(blob) cleaned\_text = self.cleaner.clean(raw\_content)
 
 self.\_upload\_cleaned(blob.name, cleaned\_text)
 
@@ -4194,21 +4196,21 @@ def process\_files(self):
 
 ![](images/page_204_equation_13.jpg)
 
-## for blob in blobs: try: text = self.\_decrypt(blob) scripts = self.\_split\_by\_go(text) records.extend(self.\_extract\_features(scripts))
+### for blob in blobs: try: text = self.\_decrypt(blob) scripts = self.\_split\_by\_go(text) records.extend(self.\_extract\_features(scripts))
 
 continue
 
 df = self.\_structure\_dataframe(records) return df
 
-## def \_decrypt(self, blob): raw = self.storage.download\_blob(self.blob\_client, blob) return self.security.decrypt(raw)
+### def \_decrypt(self, blob): raw = self.storage.download\_blob(self.blob\_client, blob) return self.security.decrypt(raw)
 
-## def \_split\_by\_go(self, text): return text.split("go\n\n")
+### def \_split\_by\_go(self, text): return text.split("go\n\n")
 
-## def \_extract\_features(self, scripts):
+### def \_extract\_features(self, scripts):
 
-# return [{"object\_name": self.nlp.extract\_object\_name(s), "text": s}
+## return [{"object\_name": self.nlp.extract\_object\_name(s), "text": s}
 
-## for s in scripts]
+### for s in scripts]
 
 ![](images/page_205_equation_10.jpg)
 
@@ -4248,11 +4250,11 @@ self.blob\_client, f"{self.use\_case}/AllSQLElements", "all\_sql\_elements.xlsx"
 
 A high-level view of the modules is given in Table 5-12 below.
 
-## Table 5-12. Code modules and their high-level purpose
+### Table 5-12. Code modules and their high-level purpose
 
-## File name
+### File name
 
-## High-level purpose
+### High-level purpose
 
 environment.py Loads environment variables securely from. env or system settings config.py Central configuration hub for setting environment-based values (e.g., Azure keys, index names)
 
@@ -4356,7 +4358,7 @@ Figure 5-6. High-level data flow block diagram
 
 All the data within these storage layers are highly secured through a combination of RBAC (role-based access control) implementation and encryption techniques applied at rest and in transit. Additionally, the PIIs within the scripts are handled by anonymizing data using Azure Language Services. This ensures that our “contextual layer” is highly secured and compliant. The Figure 5-6, shows high level of data flow in the IDFE solution with the first three boxes showing the preparation of “contextual layer” and last three boxes showing the “consumption layer”.
 
-## Generalization vs. Specialization
+### Generalization vs. Specialization
 
 In an enterprise-grade AI system, effective contextualization is crucial to ensure that both models and data retrieval mechanisms provide relevant, precise, and actionable insights. However, achieving this right contextualization is a game of striking the right balance between generalization and specialization.
 
@@ -4364,15 +4366,15 @@ A generalized approach focuses on adaptability. Such as in IDFE solution, input 
 
 A specialized approach on the other hand ensures building a solution for focused use optimized for a specific use case. In our case, once the generalized pipeline handled ingestion and parsing, the data was funneled and indexed into Azure Search using a consistent metadata schema. The metadata extraction stage helped a lot in extracting the specific, well-defined fields for all the input objects—be it coming from SQL or Oracle. Specialization ensures precision and compliance.
 
-## Contextual Enrichment
+### Contextual Enrichment
 
 Contextual enrichment plays a vital role by adding semantic and business understanding, making the metadata more insightful, searchable, and compliant. By leveraging metadata augmentation and AI-driven embeddings, data flow tracking is made technically robust as well as business relevant. With Azure search Service supporting hybrid search combining both semantic and vector search, the contextual layer becomes the backbone of accurate, intelligent retrieval. To ensure that the contextual layer adds meaningful value both from business as well as technical structured, methodical way must be followed for contextual enrichment. Below are some high-level steps to implement effective contextualization, with references to how each was applied in our IDFE solution:
 
-# • Define business objectives—clarify the business expectation from contextualization by answering questions such as what level of granularity is required for tracking data flow, for example, • Table level granularity is needed, e.g., tracing flows across
+## • Define business objectives—clarify the business expectation from contextualization by answering questions such as what level of granularity is required for tracking data flow, for example, • Table level granularity is needed, e.g., tracing flows across
 
-## systems.
+### systems.
 
-## • Column-level granularity is needed, e.g., identifying transformations on individual fields.
+### • Column-level granularity is needed, e.g., identifying transformations on individual fields.
 
 • Identify available data sources—determine the data types in scope for enrichment.
 
@@ -4398,7 +4400,7 @@ Contextual enrichment plays a vital role by adding semantic and business underst
 
 • Using embedding for AI-based contextual matching. This structured contextual enrichment ensures that the system evolves from just tracking data flow to enabling intelligent search, actionable insight, and stronger governance. With a robust contextual layer in place, the next critical step is to develop the AI-powered model.
 
-## Developing the AI-Powered Model
+### Developing the AI-Powered Model
 
 In the context of AI and machine learning, modeling refers to the process of creating mathematical or algorithmic representation of a real-world process, system, or entity that a machine can learn from and make decisions/predictions. It is the core process wherein data is used to train algorithms, enabling the machines to recognize patterns, make predictions, generate outcomes, and support reasoning. In more formal terms, modeling is the practice of designing, training, validating, and refining algorithms that captures patterns or relationship in data to solve a given problem.
 
@@ -4488,9 +4490,9 @@ FROM booking.aggregated\_passenger\_bookings pb JOIN operations.aggregated\_crew
 
 )
 
-## -- Insert into aggregated cruise operations table INSERT INTO operations.aggregated\_cruise\_operations(cruise\_id, total\_
+### -- Insert into aggregated cruise operations table INSERT INTO operations.aggregated\_cruise\_operations(cruise\_id, total\_
 
-# bookings, confirmed\_bookings, total\_crew, total\_captains, total\_engineers)
+## bookings, confirmed\_bookings, total\_crew, total\_captains, total\_engineers)
 
 SELECT
 
@@ -4506,13 +4508,13 @@ co.cruise\_id, co.total\_crew, pf.feedback\_rating, pf.feedback\_comment
 
 FROM operations.aggregated\_cruise\_operations co LEFT JOIN feedback.passenger\_feedback pf ON co.cruise\_id = pf.cruise\_id)
 
-## -- Insert into aggregated feedback table INSERT INTO feedback.aggregated\_crew\_feedback
+### -- Insert into aggregated feedback table INSERT INTO feedback.aggregated\_crew\_feedback
 
-## cruise\_id, total\_crew, feedback\_rating, feedback\_comment)
+### cruise\_id, total\_crew, feedback\_rating, feedback\_comment)
 
-# cruise\_id, total\_crew, feedback\_rating, feedback\_comment
+## cruise\_id, total\_crew, feedback\_rating, feedback\_comment
 
-## FROM cte\_feedback;
+### FROM cte\_feedback;
 
 **END GO**
 
@@ -4540,13 +4542,13 @@ The input element for which provenance is requested:
 
 ![](images/page_221_image_9.jpg)
 
-## And the outcome from IDFE solution in form of hierarchy is
+### And the outcome from IDFE solution in form of hierarchy is
 
 ![](images/page_222_image_3.jpg)
 
 Next, we will deep dive into the model selection strategy.
 
-## Model Selection and Benchmarking
+### Model Selection and Benchmarking
 
 Choosing the right foundational model is an important step in developing AI-powered applications. This influences the system’s performance, bottlenecks, salability, cost, and overall effectiveness. In our example where the objective is to identify relationships between the SQL/Oracle objects and trace the flow of data from the source till the time of its consumption, the foundational model selection is important for understanding the logic, implicit dependencies, and structure in the scripts.
 
@@ -4659,7 +4661,7 @@ The list is exhaustive and dynamic, and almost all the major providers are build
 
 While model selection lays the groundwork, effectiveness is realized when the model is prompted accurately. Prompting becomes as important as model selection.
 
-## Prompts Design, Tuning, Management, and Compression
+### Prompts Design, Tuning, Management, and Compression
 
 Language models, especially large-scale foundation models like GPT-4o, respond based on the instructions or queries provided to them. The quality of these responses is highly dependent on how effectively the prompts are designed. In enterprise-grade use cases like IDFE, where precision, contextual relevance, and scale are critical, effective prompting becomes both an art and a science.
 
@@ -4667,13 +4669,13 @@ This section explores two core aspects of working with generative models:
 
 **Prompt design**: Crafting high-quality prompts for optimal model response **Prompt tuning**: Iteratively improving prompts for performance and consistency
 
-## 1. Prompt design
+### 1. Prompt design
 
-## Prompt design is the process of crafting effective, context-aware, and outcome-driven instructions to guide a language model’s response. The clarity and structure of the prompt directly influence the model’s output, and writing prompt clearly is a foundational skill when working with large language models (LLMs). Some of the key principles of prompt designing are shown in Table 5-17.
+### Prompt design is the process of crafting effective, context-aware, and outcome-driven instructions to guide a language model’s response. The clarity and structure of the prompt directly influence the model’s output, and writing prompt clearly is a foundational skill when working with large language models (LLMs). Some of the key principles of prompt designing are shown in Table 5-17.
 
 **Table 5-17.** Prompt design priciples
 
-## Design principle Description
+### Design principle Description
 
 The prompt must clearly express the task. Avoid vague language and ensure all key components are addressed. For example, “list all tables in this procedure” is more effective than “understand the SQL” which is vague and not clear with the expectations.
 
@@ -4705,7 +4707,7 @@ instructions
 
 Prompt design is rarely perfect on the first attempt. Even wellstructured prompts lead to suboptimal results based on the model’s interpretation, input variations, or context length necessitating the need for an iterative refinement process known as prompt tuning. It’s a disciplined approach for improving prompts based on observed model behavior and response quality.
 
-## 2. Prompt tuning
+### 2. Prompt tuning
 
 Prompt tuning is the process of iteratively refining the instructions provided to a language model (LM) to optimize its outputs for a specific task or domain. Unlike full-scale fine-tuning, which requires updating model weights using labeled datasets, prompt tuning is parameter-free—it adjusts only the inputs, not the underlying model.
 
@@ -4835,13 +4837,13 @@ To reinforce the importance of prompt refinement, look below for a generic examp
 
 **Suppose the goal is to generate a marketing copy of a new product. Before: The vague prompt The prompt:**
 
-## “Write a product description for our new smart water bottle.”
+### “Write a product description for our new smart water bottle.”
 
-## Resulting AI output:
+### Resulting AI output:
 
 “Introducing the new Smart Water Bottle! This innovative bottle tracks your water intake to help you stay hydrated. With a sleek design and advanced technology, it’s the perfect companion for a healthier lifestyle. Sync it with our app to set goals and monitor your progress. Get yours today and drink smarter!”.
 
-## Why it's ineffective:
+### Why it's ineffective:
 
 • **Generic and soulless**: The description could apply to any smart water bottle on the market. It lacks a unique brand name or personality.
 
@@ -4863,7 +4865,7 @@ We are launching a new product: the ’AquaFlow Wave’ smart water bottle.
 
 **Target audience:** Busy professionals and entrepreneurs aged 25–45 who value productivity and wellness. They see hydration as a key part of their performance.
 
-## Key features to highlight:
+### Key features to highlight:
 
 • A soft-glow reminder every hour (not an annoying beep)
 
@@ -4875,13 +4877,13 @@ We are launching a new product: the ’AquaFlow Wave’ smart water bottle.
 
 **Format:**
 
-## Headline
+### Headline
 
-## Body paragraph
+### Body paragraph
 
-## Call to action”
+### Call to action”
 
-## Resulting AI output:
+### Resulting AI output:
 
 **Headline:** Hydration, Optimized. Performance, Unleashed.
 
@@ -4889,7 +4891,7 @@ We are launching a new product: the ’AquaFlow Wave’ smart water bottle.
 
 **Call to action:** Join the future of wellness. Order the AquaFlow Wave today and use code LAUNCH15 at checkout to receive an exclusive 15% discount. This offer is only valid for the first week.
 
-## Why it's effective:
+### Why it's effective:
 
 • **Targeted language**: Words like “optimized,” “performance,” “unleashed,” “asset,” and “workspace” speak directly to the busy professional.
 
@@ -4983,25 +4985,25 @@ print(f"Error generating OpenAI response: {e}") return None
 
 processor = Processor(openai\_api\_key="your-openai-api-key", azure\_endpoint="your-azure-endpoint", azure\_api\_key="your-azure-api-key")
 
-## # 1. Generate Embeddings text = "Sample text to generate embeddings."
+### # 1. Generate Embeddings text = "Sample text to generate embeddings."
 
 ![](images/page_237_equation_7.jpg)
 
-## # 2. Perform Semantic Search query = "Find related documents about AI models"
+### # 2. Perform Semantic Search query = "Find related documents about AI models"
 
-# data\_corpus = ["AI models are used in a variety of industries.", "Machine Learning is a subset of AI.", "Generative AI is transforming
+## data\_corpus = ["AI models are used in a variety of industries.", "Machine Learning is a subset of AI.", "Generative AI is transforming
 
 industries."]
 
 ![](images/page_237_equation_11.jpg)
 
-## # 3. SQL Provenance Query target\_table = "aggregated\_sales\_data"
+### # 3. SQL Provenance Query target\_table = "aggregated\_sales\_data"
 
-## # 4. Generate OpenAI Response messages = [{"role": "user", "content": "Tell me about Generative AI."}]
+### # 4. Generate OpenAI Response messages = [{"role": "user", "content": "Tell me about Generative AI."}]
 
 ![](images/page_237_equation_14.jpg)
 
-## Prompt Management in Enterprise Systems
+### Prompt Management in Enterprise Systems
 
 In the context of deploying language models (LMs) like Azure OpenAI for productiongrade solutions, prompt management becomes a strategic discipline. While prompt tuning ensures individual prompt effectiveness, prompt management enables the systematic development, deployment, monitoring, and governance of prompts at scale. Just as code is versioned, tested, and deployed through DevOps practices, prompts too must be managed with rigor and discipline in an LLMOps life cycle. By investing in prompt versioning, prompt templates, caching, and deployment pipelines, enterprises can
 
@@ -5089,7 +5091,7 @@ violations). But it is also important to validate that caching does not introduc
 
 Prompt management extends beyond just storing and versioning— it requires controlled deployment, testing, monitoring, and governance.
 
-## • Deployment pipelines:
+### • Deployment pipelines:
 
 • Use CI/CD pipelines to promote prompt templates from development → staging → production.
 
@@ -5121,7 +5123,7 @@ Table 5-19. Common prompt management techniques along with example tools Prompt 
 | Caching | Redis, Azure Cache, NGINX |
 | Monitoring and logging | Azure Monitor, Datadog, Prometheus |
 
-## Prompt Compression
+### Prompt Compression
 
 Prompt compression is the practice of rewriting long, detailed prompts into shorter, semantically equivalent versions that achieve the same output from a large language model (LLM). It helps retain the core intent and functional accuracy of the original prompt while significantly reducing token usage.
 
@@ -5135,15 +5137,15 @@ LLMs like those from OpenAI charge based on token usage and longer prompts also 
 
 • Optimize for downstream orchestration and reuse
 
-## Original Prompt (Token-Heavy)
+### Original Prompt (Token-Heavy)
 
 "You are a financial advisor assistant. Your task is to help users plan their retirement. First, ask for their age, annual income, expected retirement age, and current savings. Then calculate their savings gap based on a 6% annual return, suggest a monthly savings goal, and present it in a friendly and encouraging tone."
 
-## Compressed Prompt
+### Compressed Prompt
 
 "Act as a retirement advisor. Collect age, income, target retirement age, current savings. Use 6% return to estimate savings gap & recommend monthly goal — friendly tone."
 
-## Same output behavior, 45% fewer tokens.
+### Same output behavior, 45% fewer tokens.
 
 Compressing the prompt helps with
 
@@ -5157,17 +5159,17 @@ Compressing the prompt helps with
 
 As prompt design matures, prompt compression is becoming a key optimization step—helping developers build faster, cheaper, and smarter GenAI-powered systems.
 
-## Data Privacy and Security in the Generative AI–Powered Solution
+### Data Privacy and Security in the Generative AI–Powered Solution
 
 In enterprise-grade AI applications, data privacy and security cannot be an afterthought. Our AI-powered IDFE solution, deployed using Azure OpenAI and a robust cloudnative architecture, is designed with foundational principles of security, isolation, and compliance. This part outlines the critical mechanisms implemented across storage, identity, networking, model deployment, and operational governance to safeguard data and ensure enterprise-grade protection throughout the AI life cycle.
 
-# 1. Role-based access control (RBAC) for secure data handling
+## 1. Role-based access control (RBAC) for secure data handling
 
 To prevent unauthorized access to sensitive assets—such as SQL dumps, vector embeddings, and outputs—Azure role-based access control (RBAC) is enforced across multiple layers. The most critical of these is Azure Blob Storage, which serves as the central repository for all input and output artifacts of the IDFE solution. RBAC policies are meticulously crafted to enforce the principle of least privilege, ensuring that users and services only access resources necessary for their roles. Access permissions are scoped at the resource group, storage container, and individual folder/object levels, enabling fine-grained control. Furthermore, operational activities such as uploading SQL dumps, retrieving provenance results, or reading vector embeddings are governed by Entra ID-authenticated roles,
 
 reducing the risk of credential mismanagement or unintended access. By enforcing RBAC policies across storage and compute resources, enterprises can ensure internal and external data exposure risks are significantly minimized.
 
-# 2. Secrets and credential management via Azure Key Vault
+## 2. Secrets and credential management via Azure Key Vault
 
 The solution integrates Azure Key Vault to securely store and manage confidential credentials, keys, and access tokens. This includes
 
@@ -5179,7 +5181,7 @@ The solution integrates Azure Key Vault to securely store and manage confidentia
 
 • User-defined data encryption keys (DEKs) Access to Key Vault secrets is brokered via managed identities (service principal account), ensuring that secrets are never exposed in code or deployment pipelines. Automatic secret rotation policies are enforced, and access logs are routed to Azure Monitor for ongoing audits. All this helps improve system integrity, enforce compliance policies, and reduce the attack surface for credential leakage.
 
-## 3. Identity and access management with Azure Entra ID
+### 3. Identity and access management with Azure Entra ID
 
 Azure Entra ID (formerly Azure Active Directory) serves as the identity fabric across all solution components. All user authentication and service-to-service authorization flows are routed through Entra’s secure identity plane.
 
@@ -5191,7 +5193,7 @@ Security controls include
 
 By centralizing identity management, the solution aligns with enterprise IAM policies and facilitates secure collaboration without compromising control.
 
-## 4. Data encryption and masking at rest and in transit
+### 4. Data encryption and masking at rest and in transit
 
 To protect sensitive metadata and output artifacts, our solution employs end-to-end encryption across all stages of data handling.
 
@@ -5203,7 +5205,7 @@ To protect sensitive metadata and output artifacts, our solution employs end-to-
 
 The encryption and masking strategy ensure compliance with regulatory frameworks such as GDPR, HIPAA, and ISO 27001, while minimizing operational risk.
 
-## 5. Secure, isolated deployment using dockerized containers on AKS
+### 5. Secure, isolated deployment using dockerized containers on AKS
 
 The foundation model—GPT-4o via Azure OpenAI—is accessed from within a containerized orchestration layer deployed on Azure Kubernetes Service (AKS). This architecture allows for both isolation and scalability in a secure compute environment with the following security best practices:
 
@@ -5219,7 +5221,7 @@ The foundation model—GPT-4o via Azure OpenAI—is accessed from within a conta
 
 Dockerized deployments provide reproducibility and sandboxing, reducing the risk of model interference or multitenancy vulnerabilities.
 
-## 6. Network security and endpoint restriction
+### 6. Network security and endpoint restriction
 
 To prevent data exfiltration or unauthorized access, the system is deployed within a secure, private network topology with following implementations:
 
@@ -5233,9 +5235,9 @@ To prevent data exfiltration or unauthorized access, the system is deployed with
 
 These network controls embody zero-trust principles by minimizing surface exposure and enforcing policy-driven serviceto-service interaction.
 
-## 7. Logging, auditing, and compliance monitoring
+### 7. Logging, auditing, and compliance monitoring
 
-# Transparency and accountability are maintained via a comprehensive logging and monitoring pipeline integrated with
+## Transparency and accountability are maintained via a comprehensive logging and monitoring pipeline integrated with
 
 Azure Monitor, Log Analytics, and Microsoft Defender for Cloud. Logging is enabled for
 
@@ -5257,27 +5259,27 @@ The path derived from SQL analysis.
 
 • Reconciliation results hold basic checks such as code snippets
 
-## where the output was generated.
+### where the output was generated.
 
 These telemetries are critical for governance and explainability from point of view and help with further analysis. The auditing framework ensures the solution is not only secure, but also traceable and trustworthy—essential for regulated enterprises.
 
-## Evaluation of the System
+### Evaluation of the System
 
 To evaluate the reliability of the AI-generated output, we started with a well-curated baseline dataset consisting of manually verified data flow records. These objects were carefully selected from across multiple databases and schemas ensuring that the evaluation represented the diversity and complexity of the enterprise data landscape. Also, each object (i.e., tables) was categorized into three tiers of complexity:
 
 • Low-complexity objects
 
-## Simple one-to-one mappings or direct aggregations—e.g., summary views based on a single source table
+### Simple one-to-one mappings or direct aggregations—e.g., summary views based on a single source table
 
 • Medium-complexity objects
 
-## Multitable joins, CTEs (common table expressions), and nested logic with identifiable transformations
+### Multitable joins, CTEs (common table expressions), and nested logic with identifiable transformations
 
 • High-complexity objects
 
-# Deeply nested stored procedures, multiple-layered CTEs, interdatabase joins, dynamic SQL, and business rule heavy logic that
+## Deeply nested stored procedures, multiple-layered CTEs, interdatabase joins, dynamic SQL, and business rule heavy logic that
 
-## spans various domains
+### spans various domains
 
 This tiering helped establish realistic expectations and performance thresholds for the generative AI solution. To evaluate the AI outputs, we employed a classic information retrieval framework using the following metrics:
 
@@ -5289,11 +5291,11 @@ This tiering helped establish realistic expectations and performance thresholds 
 
 Each generated output was cross-checked against the ground truth by domain experts. For structured comparison, we used reconciliation scripts that provided codelevel evidence for every path, mapping the AI-generated results back to specific lines in SQL scripts. Some of our findings were
 
-## 1. High accuracy for low and medium complexity
+### 1. High accuracy for low and medium complexity
 
 The system consistently achieved 90–95% accuracy for low- and medium-complexity objects. The clear, deterministic nature of these codebases allowed the model—equipped with embeddings, indexed context, and prompt instructions—to trace paths effectively. These results were often ready for immediate use, requiring minimal user intervention, particularly for noncritical use cases such as audit documentation or report impact analysis.
 
-# 2. Acceptable performance on high-complexity objects
+## 2. Acceptable performance on high-complexity objects
 
 For high-complexity objects, performance dipped modestly to 80–85% accuracy, with noticeable gaps in
 
@@ -5315,15 +5317,15 @@ Understanding the probabilistic nature of large language models, we implemented 
 
 This approach significantly reduced user effort. Instead of spending hours manually tracing paths, users now focus their time on reviewing edge cases, thereby accelerating delivery cycles for audits, report migrations, and impact analyses.
 
-## Deployment Strategy for the Solution
+### Deployment Strategy for the Solution
 
 Deploying an AI-powered solution in an enterprise environment extends beyond code shipping—it involves setting up scalable infrastructure, ensuring security, preparing for observability, optimizing compute costs, and orchestrating resources for reliable uptime. For our solution, which leverages Azure OpenAI GPT-4o, handling large-scale context ingestion and asynchronous evaluations, we adopted a containerized microservices architecture deployed on Azure Kubernetes Service (AKS). This section outlines why AKS was chosen, how deployment was structured, and what key considerations should be made before, during, and after deployment.
 
 AKS provides a managed Kubernetes environment that is deeply integrated into the Azure ecosystem, offering powerful features ideal for running production-grade AI applications: • Scalability
 
-# • Autoscaling pods and nodes ensure that the workload can dynamically scale based on request volume. • Horizontal pod autoscaler (HPA) adjusts the number of pods
+## • Autoscaling pods and nodes ensure that the workload can dynamically scale based on request volume. • Horizontal pod autoscaler (HPA) adjusts the number of pods
 
-## based on CPU/memory or custom metrics. • Cluster autoscaler adds or removes nodes based on scheduled and bursty workloads.
+### based on CPU/memory or custom metrics. • Cluster autoscaler adds or removes nodes based on scheduled and bursty workloads.
 
 Integration with Azure ecosystem
 
@@ -5331,7 +5333,7 @@ Integration with Azure ecosystem
 
 • Supports identity federation and role-based access control (RBAC) directly within Azure AD.
 
-## • Operational excellence
+### • Operational excellence
 
 • Offers rolling updates, self-healing, and high availability
 
@@ -5361,7 +5363,7 @@ This setup has allowed our solution to
 
 • Adapt and evolve through iterative feedback
 
-## Conclusion
+### Conclusion
 
 This chapter presented a comprehensive journey into the design, development, evaluation, and deployment of an AI-powered data provenance solution, offering a modern approach to solving one of the most intricate problems in enterprise data management. We began by demystifying modeling strategies, carefully evaluating foundational models like Azure OpenAI GPT-4o, and highlighting trade-offs between token limits, latency, cost, and accuracy.
 
@@ -5373,9 +5375,9 @@ Finally, we explored the deployment strategies, where the agility of Azure Kuber
 
 In summary, this chapter has laid out a full-stack blueprint for building an enterprise-grade, AI-powered solution—one that balances performance, contextual relevance, scalability, and governance. In the next chapter, we will explore in detail the validation and evaluation framework which will help us in establishing trust in AI systems and operationalize continuous learning in enterprise environments.
 
-## CHAPTER 6
+### CHAPTER 6
 
-# Evaluation and Deployment
+## Evaluation and Deployment
 
 Building upon the comprehensive walkthrough of end-to-end implementation in the previous chapter, we now shift our focus to two of the most critical phases in the generative AI life cycle—evaluation and deployment.
 
@@ -5389,37 +5391,37 @@ By the end of this chapter, you will
 
 • Learn about the four foundational pillars that underpin any effective
 
-## GenAI evaluation process, regardless of use case or modality.
+### GenAI evaluation process, regardless of use case or modality.
 
 • Follow a step-by-step guide for conducting GenAI evaluations—from initial planning through to analysis and reporting.
 
 • Explore the key evaluation metrics for major GenAI modalities
 
-## (text, image, and code), including traditional metrics such as precision, recall, and GenAI specific metrics such as faithfulness and hallucination rate.
+### (text, image, and code), including traditional metrics such as precision, recall, and GenAI specific metrics such as faithfulness and hallucination rate.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
 • Distinguish between functional and nonfunctional evaluation
 
-## parameters such as accuracy vs. latency.
+### parameters such as accuracy vs. latency.
 
-# • Understand the importance of ethical and risk-aware evaluation, including the prioritization of metrics that support responsible AI
+## • Understand the importance of ethical and risk-aware evaluation, including the prioritization of metrics that support responsible AI
 
-## development.
+### development.
 
 • Gain practical understanding on LLMOps.
 
 • Look at various deployment strategies, their benefits, and their
 
-## challenges.
+### challenges.
 
 • Understand various deployment topologies such as single-node,
 
-## multinode, microservice, serverless, distributed, and cloudedge hybrid.
+### multinode, microservice, serverless, distributed, and cloudedge hybrid.
 
 • Have hands on deployment of GenAI solution as docker image onto Azure Kubernetes service.
 
-## Part 1: Evaluation
+### Part 1: Evaluation
 
 Generative artificial intelligence (GenAI) is rapidly emerging as a transformative technology, capable of producing content across a wide range of modalities—including text, images, and code. By being trained on large-scale datasets, these models can identify complex patterns and generate new, contextually relevant content/outputs. As we have seen earlier in the book, this capability has opened extensive opportunities across industries such as marketing, sales, product development, customer service, and software engineering. GenAI is increasingly being leveraged to automate tasks, streamline workflows, and integrate efficiently within existing technology ecosystems to enhance productivity.
 
@@ -5429,7 +5431,7 @@ Additionally, concerns around intellectual property infringement may arise if mo
 
 frameworks has become essential. These frameworks must not only assess model performance and utility, but also address ethical considerations, risk mitigation, and the principles of responsible deployment. The revolutionary nature of GenAI, aiming to mimic and even surpass human intelligence, underscores the paramount importance of establishing robust evaluation methodologies to ensure the reliability, trustworthiness, and alignment of these systems with their intended purposes. Some of the underlying challenges are ensuring below critical measures:
 
-# • Performance: How well the generative AI system produces high- quality, diverse, and relevant outputs according to its design goals • Robustness: The generative AI system’s ability to maintain its performance and produce consistent, expected outputs even when faced with variations or unexpected inputs, or adversarial attacks • Fairness: The generative AI system’s characteristic of generating outputs that do not perpetuate or amplify harmful biases, discrimination, or stereotypes across different demographic groups
+## • Performance: How well the generative AI system produces high- quality, diverse, and relevant outputs according to its design goals • Robustness: The generative AI system’s ability to maintain its performance and produce consistent, expected outputs even when faced with variations or unexpected inputs, or adversarial attacks • Fairness: The generative AI system’s characteristic of generating outputs that do not perpetuate or amplify harmful biases, discrimination, or stereotypes across different demographic groups
 
 • **Reliability**: The generative AI system’s consistent and dependable operation over time, producing expected outcomes under specified conditions without frequent failures or unpredictable behavior Conventional evaluation techniques—typically based on comparisons with humanauthored references—are often inadequate when it comes to assessing the nuanced capabilities and inherent risks of advanced generative AI systems. As these models grow in complexity and influence, traditional benchmarks may fail to capture critical aspects such as contextual relevance, factual accuracy, ethical alignment, and unintended outputs. Consequently, there is a growing need for more advanced and comprehensive evaluation frameworks that can reliably measure both performance and risk, ensuring the responsible and effective use of generative AI in real-world applications.
 
@@ -5437,9 +5439,9 @@ One of the defining characteristics of many generative AI models is their nondet
 
 This section of the chapter explores how stakeholders assess correctness, trust, and utility of generative AI applications in general.
 
-# Fundamental Design Principles for Evaluating Generative
+## Fundamental Design Principles for Evaluating Generative
 
-## AI Solutions
+### AI Solutions
 
 The evaluation of generative AI (GenAI) solutions can be guided by foundational principles from traditional AI assessments. However, the inherent variability, subjectivity, and creative nature of GenAI systems necessitate a more specialized approach to design and evaluation. Some of them have been mentioned below:
 
@@ -5453,7 +5455,7 @@ The evaluation of generative AI (GenAI) solutions can be guided by foundational 
 
 • **Continuous monitoring and iteration**: Track key performance indicators predeployment, during implementation, and postlaunch to enable continuous learning and system refinement.
 
-## Some of the tailored design principles for evaluating GenAI:
+### Some of the tailored design principles for evaluating GenAI:
 
 • Responsible and ethical design:
 
@@ -5515,7 +5517,7 @@ Integrate evaluation metrics that flag potential anomalies or weaknesses in outp
 
 • **Focused roles**: program managers, governance boards, and
 
-## legal counsel
+### legal counsel
 
 • Mitigation of harm and misuse:
 
@@ -5525,13 +5527,13 @@ Integrate evaluation metrics that flag potential anomalies or weaknesses in outp
 
 • **Focused roles**: security officers, leadership, and policy-makers By integrating these principles, we can create a robust, ethical, and user-aligned framework for evaluating generative AI solutions—ensuring that innovation is pursued with responsibility, transparency, and long-term value in mind.
 
-## A Detailed Framework for Generative AI Evaluation
+### A Detailed Framework for Generative AI Evaluation
 
 A robust framework for evaluating generative AI (GenAI) solutions encompasses a comprehensive and systematic set of components and processes, as shown in Figure 6-1. This framework is essential for ensuring both the technical effectiveness and responsible deployment of GenAI systems across diverse applications.
 
-## Core components of the GenAI evaluation framework:
+### Core components of the GenAI evaluation framework:
 
-## Definition of evaluation goals and scope:
+### Definition of evaluation goals and scope:
 
 • Align the evaluation process with specific business objectives, use cases, and strategic outcomes.
 
@@ -5575,21 +5577,21 @@ Figure 6-1. Core components of GenAI evaluation framework
 
 • Iterate and improve:
 
-# Use the evaluation results to identify areas of enhancement in the GenAI solution. This involves refining the model, prompts, training data, or system components and then repeating the evaluation process to assess the impact of the changes, ensuring continuous improvement. Multiple rounds of evaluation are conducted to identify and implement adjustments that enhance model accuracy while minimizing variability in outputs.
+## Use the evaluation results to identify areas of enhancement in the GenAI solution. This involves refining the model, prompts, training data, or system components and then repeating the evaluation process to assess the impact of the changes, ensuring continuous improvement. Multiple rounds of evaluation are conducted to identify and implement adjustments that enhance model accuracy while minimizing variability in outputs.
 
-## Human in the Loop Component
+### Human in the Loop Component
 
 A key component of this framework is the incorporation of human-in-the-loop (HITL) evaluation, which integrates human judgment for subjective assessments and content validation. This often includes manual review and correction of autogenerated responses to ensure relevance and quality.
 
-## Automated Component
+### Automated Component
 
 In parallel, automated evaluation plays a critical role by leveraging predefined metrics and tools to perform efficient, scalable assessments across large volumes of data. Benchmarking is also emphasized, allowing organizations to measure the performance of their GenAI solutions against established standards and state-of-the-art models to ensure competitiveness and alignment with best practices.
 
-## Hybrid Component
+### Hybrid Component
 
 The structured approach to GenAI evaluation marks a significant departure from traditional AI and machine learning evaluation methodologies. While conventional approaches primarily focus on predictive accuracy using metrics such as precision, recall, and F1 score, GenAI evaluation shifts the emphasis toward assessing the quality, coherence, and originality of generated content. This necessitates the use of more sophisticated evaluation techniques and introduces a greater degree of subjectivity, often requiring human interpretation. Moreover, GenAI evaluation must account for the inherent variability and nondeterministic behavior of generative models—unlike the more deterministic outputs of traditional ML systems. Ethical considerations also play a critical role, extending beyond typical fairness metrics to include concerns such as the potential for biased or harmful content generation.
 
-## Introduction to Four Critical Pillars of Generative AI Evaluation
+### Introduction to Four Critical Pillars of Generative AI Evaluation
 
 The evaluation of generative AI (GenAI) solutions rests upon four foundational pillars (Figure 6-2) that collectively enable a thorough and balanced assessment of their performance and limitations.
 
@@ -5609,11 +5611,11 @@ The final pillar, **Alignment with Human Values and Ethics**, examines the exten
 
 Evaluating generative AI solutions is inherently complex and demands a multidimensional approach, incorporating a range of metrics and methodologies tailored to the specific use case and output modality. This section offers an in-depth overview of both emerging and established evaluation techniques that are employed to assess the performance, quality, and reliability of generative outputs across diverse application domains.
 
-## Text Generation
+### Text Generation
 
 The evaluation of text generation systems has significantly evolved, shifting from a narrow focus on comparison with human-written references to embracing a broader comprehensive understanding of the nuances and complexities inherent in open-ended language generation. While traditional reference-based metrics continue to provide value, their limitations—particularly in subjective and creative tasks—have become increasingly apparent.
 
-## Traditional reference-based metrics:
+### Traditional reference-based metrics:
 
 • BLEU (Bilingual Evaluation Understudy): Measures n-gram overlap between generated and reference texts, primarily focusing on precision. It is widely used to evaluate fluency in tasks such as machine translation.
 
@@ -5645,7 +5647,7 @@ Uses word embeddings and the Earth Mover’s Distance to evaluate the minimal co
 
 **CTC-Score**<strong><sup>5</sup></strong>: This metric measures the factual consistency of generated text with a source document. It is crucial for tasks like summarization or question answering where the generated text should accurately reflect the information in the source.
 
-## Code Generation
+### Code Generation
 
 The evaluation of code generation models centers on measuring both the functional correctness and practical utility of the generated outputs. Traditional match-based metrics serve as foundational tools, while modern approaches emphasize executionbased validation and real-world applicability.
 
@@ -5665,15 +5667,15 @@ To overcome the limitations of purely lexical comparisons, functionality-based m
 
 • RepoExec evaluates code generation at the repository level, considering functional correctness and the effective use of provided dependencies. A key component, the Dependency Invocation Rate (DIR), measures how well the generated code leverages available libraries—critical in real-world software development.
 
-## Critical Diff Check (CDC@1)<sup>8</sup>, used in conjunction with the
+### Critical Diff Check (CDC@1)<sup>8</sup>, used in conjunction with the
 
-# VersiCode dataset, evaluates a model’s capability to perform version- specific code completions and migrations. It assesses syntactic validity, API compatibility, and parameter alignment, which are
+## VersiCode dataset, evaluates a model’s capability to perform version- specific code completions and migrations. It assesses syntactic validity, API compatibility, and parameter alignment, which are
 
 essential for maintaining software over time.
 
 • Uncertainty measures, introduced through frameworks like UnCert-CoT<sup>9</sup>, quantify model confidence using entropy and probability differentials, offering a pathway to more reliable and verifiable code generation.
 
-## Image Generation
+### Image Generation
 
 Evaluating the quality of synthesized images requires a dual focus on compositional accuracy—how well the image reflects the input prompt—and visual fidelity, encompassing the overall realism and aesthetic quality of the output. A combination of content alignment, statistical feature analysis, and perceptual similarity measures is typically employed to achieve a comprehensive assessment.
 
@@ -5734,7 +5736,7 @@ CodeBLEU           Code      Incorporates syntactic and         Assessing the qu
                             semantic information from the AST.  generated code snippets.
 ```
 
-## (continued)
+### (continued)
 
 Table 6-1. (continued)
 
@@ -5771,63 +5773,63 @@ SSIM11             Image    Assesses structural similarity      Evaluating the p
 
 Let us look at few sample implementations in Python:
 
-## #1 BLEU (Bilingual Evaluation Understudy)
+### #1 BLEU (Bilingual Evaluation Understudy)
 
-## import evaluate import nltk
+### import evaluate import nltk
 
-## # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
+### # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
 
-## # BLEU calculation bleu = evaluate.load("bleu") result = bleu.compute(predictions=[candidate\_text], references=[[reference\_text]])
+### # BLEU calculation bleu = evaluate.load("bleu") result = bleu.compute(predictions=[candidate\_text], references=[[reference\_text]])
 
-## print(f"BLEU score: {result['bleu']}")
+### print(f"BLEU score: {result['bleu']}")
 
-# #2 ROUGE (Recall-Oriented Understanding for Gisting Evaluation)
+## #2 ROUGE (Recall-Oriented Understanding for Gisting Evaluation)
 
-## import rouge\_score
+### import rouge\_score
 
-## # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
+### # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
 
-## # ROUGE-L calculation rouge\_l = rouge\_score.RougeL() result = rouge\_l.compute(candidate\_text, reference\_text)
+### # ROUGE-L calculation rouge\_l = rouge\_score.RougeL() result = rouge\_l.compute(candidate\_text, reference\_text)
 
 print(f"ROUGE-L: {result.precision}, {result.recall}, {result.f\_score}") #3 METEOR (Metric for Evaluation of Translation with Explicit ORdering) import pymeteor
 
-## # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
+### # Sample candidate and reference texts candidate\_text = "The cat is on the mat." reference\_text = "The cat is sitting on the mat."
 
-## # METEOR calculation score = pymeteor.meteor(candidate\_text, reference\_text)
+### # METEOR calculation score = pymeteor.meteor(candidate\_text, reference\_text)
 
 print(f"METEOR score: {score}")
 
-## #4 DiscoScore (Discourse Coherence)
+### #4 DiscoScore (Discourse Coherence)
 
-## pip install "git+https://github.com/AIPHES/DiscoScore.git"
+### pip install "git+https://github.com/AIPHES/DiscoScore.git"
 
-## from disco\_score import DiscoScorer
+### from disco\_score import DiscoScorer
 
 disco\_scorer = DiscoScorer(device='cuda:0', model\_name='bert-base-uncased') system = ["Paul Merson has restarted his row with andros townsend after the Tottenham midfielder was brought on with only seven minutes remaining in his team 's 0-0 draw with burnley. Townsend was brought on in the 83rd minute for Tottenham as they drew 0-0 against Burnley ."] references = [["Paul Merson has restarted his row with burnley on sunday. Townsend was brought on in the 83rd minute for tottenham. Andros Townsend scores england 's equaliser in their 1-1 friendly draw. Townsend hit a stunning equaliser for england against italy."]]
 
-## for s, refs in zip(system, references): s = s.lower() refs = [r.lower() for r in refs] print(disco\_scorer.EntityGraph(s, refs)) print(disco\_scorer.LexicalChain(s, refs)) print(disco\_scorer.RC(s, refs)) print(disco\_scorer.LC(s, refs)) print(disco\_scorer.DS\_Focus\_NN(s, refs)) # FocusDiff print(disco\_scorer.DS\_SENT\_NN(s, refs)) # SentGraph
+### for s, refs in zip(system, references): s = s.lower() refs = [r.lower() for r in refs] print(disco\_scorer.EntityGraph(s, refs)) print(disco\_scorer.LexicalChain(s, refs)) print(disco\_scorer.RC(s, refs)) print(disco\_scorer.LC(s, refs)) print(disco\_scorer.DS\_Focus\_NN(s, refs)) # FocusDiff print(disco\_scorer.DS\_SENT\_NN(s, refs)) # SentGraph
 
 #5 TIGERScore (Trained metric that follows Instruction Guidance to perform Explainable, and Reference-free evaluation)
 
-## pip install git+https://github.com/TIGER-AI-Lab/TIGERScore.git
+### pip install git+https://github.com/TIGER-AI-Lab/TIGERScore.git
 
-## # gpu device setup import os os.environ["CUDA\_VISIBLE\_DEVICES"] = "0" # example instruction = "Write an apology letter."
+### # gpu device setup import os os.environ["CUDA\_VISIBLE\_DEVICES"] = "0" # example instruction = "Write an apology letter."
 
 input\_context = "Reason: You canceled a plan at the last minute due to illness." hypo\_output = "Hey [Recipient],\n\nI'm really sorry for ditching our plan. I suddenly got an opportunity for a vacation so I took it. I know this might have messed up your plans and I regret that.\n\nDespite being under the weather, I would rather go for an adventure. I hope you can understand my perspective and I hope this incident doesn't change anything between us.\n\nWe can reschedule our plan for another time. Sorry again for the trouble.\n\nPeace out,\n[Your Name]\n\n---"
 
-## # Load and evaluate examples in all options in 3 lines of code from tigerscore import TIGERScorer
+### # Load and evaluate examples in all options in 3 lines of code from tigerscore import TIGERScorer
 
-# scorer = TIGERScorer(model\_name="TIGER-Lab/TIGERScore-7B") # on GPU # scorer = TIGERScorer(model\_name="TIGER-Lab/TIGERScore-7B",
+## scorer = TIGERScorer(model\_name="TIGER-Lab/TIGERScore-7B") # on GPU # scorer = TIGERScorer(model\_name="TIGER-Lab/TIGERScore-7B",
 
-## quantized=True) # 4 bit quantization on GPU
+### quantized=True) # 4 bit quantization on GPU
 
 ![](images/page_272_equation_6.jpg)
 
-## llamacpp=True) # 4 bit quantization on CPU results = scorer.score([instruction], [hypo\_output], [input\_context])
+### llamacpp=True) # 4 bit quantization on CPU results = scorer.score([instruction], [hypo\_output], [input\_context])
 
 \# print the results, which is a list of json output containging the automatically parsed results!
 
-## # Result of TIGERScore
+### # Result of TIGERScore
 
 print(results)
 
@@ -5871,19 +5873,19 @@ score = fid.calculate\_fid\_score()
 
 print(f"FID score: {score}")
 
-## #7 CodeBLEU
+### #7 CodeBLEU
 
-## pip install codebleu
+### pip install codebleu
 
-## from codebleu import calc\_codebleu
+### from codebleu import calc\_codebleu
 
-## prediction = "def add ( a , b ) :\n return a + b"
+### prediction = "def add ( a , b ) :\n return a + b"
 
-# reference = "def sum ( first , second ) :\n return second + first"
+## reference = "def sum ( first , second ) :\n return second + first"
 
 result = calc\_codebleu([reference], [prediction], lang="python", weights=(0.25, 0.25, 0.25, 0.25), tokenizer=None) print(result) # {# 'codebleu': 0.5537, # 'ngram\_match\_score': 0.1041, # 'weighted\_ngram\_match\_score': 0.1109, # 'syntax\_match\_score': 1.0, # 'dataflow\_match\_score': 1.0 # }
 
-## Table 6-2 lists a few more LLM metrics as outlined by WhyLabs.<sup>12</sup>
+### Table 6-2 lists a few more LLM metrics as outlined by WhyLabs.<sup>12</sup>
 
 Table 6-2. WhyLabs LLM metrics Metric name Target Description
 
@@ -5910,7 +5912,7 @@ sentiment_nltk               Prompt and response       Sentiment analysis
 
 While multiple metrics exist across different modalities by individual, research companies or commercial providers, we have included only a representative set in this chapter. You may explore them in detail based on your use case and requirements. It’s important to note that not one metric is universally optimal; suitability depends heavily on the context and goals. Examples included here are to showcase the depth and diversity of the ongoing research in this space. Selecting the right metrics is a process that requires multiple roles. In the next section, we will explore the key levers in designing an effective GenAI evaluation framework and highlight all the critical roles involved in deciding the best metrics for your GenAI solution.
 
-## Key Levers in Designing Evaluation
+### Key Levers in Designing Evaluation
 
 Designing an effective evaluation process for generative AI (GenAI) solutions requires careful consideration of multiple interdependent factors. These considerations help ensure that the chosen evaluation framework aligns with the task objectives, application requirements, and broader societal expectations. Additionally, user feedback captured via UI and metrics values captured while monitoring also impacts the evaluation strategy. These may lead to the inclusion of more evaluation metrics in an ongoing manner to make the entire system more robust and reliable over time.
 
@@ -5938,7 +5940,7 @@ The applicability of the solution significantly shapes the rigor of evaluation. 
 
 • Industries such as finance, healthcare, and defense are governed by strict compliance and regulatory frameworks. Evaluating GenAI solutions in these domains must account for transparency, explainability, and traceability, in alignment with relevant laws and standards.
 
-## Critical Roles in Deciding the Evaluation Metrics for a GenAI Solution
+### Critical Roles in Deciding the Evaluation Metrics for a GenAI Solution
 
 Selection of the right evaluation metrics for generative AI (GenAI) solutions is not merely a technical decision—it is a multidisciplinary effort that requires input from diverse stakeholders (as shown in Figure 6-3) to ensure comprehensive, context-sensitive evaluation. • Technical expert:
 
@@ -5968,7 +5970,7 @@ Figure 6-3. Critical roles in determination of evaluation metrics for LLM
 
 Involving this diverse range of stakeholders ensures that the selected evaluation metrics capture the technical, functional, ethical, and user-centric dimensions of GenAI systems. This multidisciplinary collaboration strengthens confidence in the model’s performance, fosters trust, and supports responsible AI deployment.
 
-## Evaluation Parameters in Generative AI
+### Evaluation Parameters in Generative AI
 
 In the context of generative AI, evaluation parameters are typically categorized into functional and nonfunctional aspects (refer Figure 6-4), each serving a distinct purpose in ensuring solution effectiveness and operational viability.
 
@@ -5986,7 +5988,7 @@ Figure 6-4. Functional and nonfunctional evaluation parameters
 
 • **Nonfunctional parameters**: Nonfunctional parameters define the operational characteristics of the Generative AI solution. Key dimensions include Performance:
 
-## Latency
+### Latency
 
 • **Definition**: Time to generate a response
 
@@ -5996,7 +5998,7 @@ Figure 6-4. Functional and nonfunctional evaluation parameters
 
 • **Threshold**: >1.5s triggers latency warning or fallback to cached output
 
-## Throughput
+### Throughput
 
 • **Definition**: Requests handled per second
 
@@ -6008,7 +6010,7 @@ streaming outputs
 
 • **Threshold**: <80% of expected throughput raises autoscaling alert
 
-## Scalability
+### Scalability
 
 • **Definition**: Performance consistency under load
 
@@ -6018,7 +6020,7 @@ streaming outputs
 
 • **Threshold**: Degradation >20% triggers scaling review Reliability:
 
-## Availability
+### Availability
 
 • **Definition**: Uptime and operational readiness
 
@@ -6028,7 +6030,7 @@ streaming outputs
 
 • **Threshold**: <99.5% uptime flags incident review
 
-## Error Rate
+### Error Rate
 
 • **Definition**: Invalid, failed, or hallucinated outputs
 
@@ -6038,7 +6040,7 @@ streaming outputs
 
 • **Threshold**: >3% failure rate triggers retraining or fine-tuning evaluation
 
-## Fault Tolerance
+### Fault Tolerance
 
 • **Definition**: Ability to recover from failures
 
@@ -6048,9 +6050,9 @@ streaming outputs
 
 • **Threshold**: Recovery >10 minutes escalates to SRE on-call
 
-## Security:
+### Security:
 
-## Data Privacy
+### Data Privacy
 
 • **Definition**: Protection of user input and model-generated data
 
@@ -6060,7 +6062,7 @@ streaming outputs
 
 • **Threshold**: Any encryption lapses auto-triggers security incident log
 
-## Adversarial Robustness
+### Adversarial Robustness
 
 • **Definition**: Resistance to crafted prompt attacks
 
@@ -6070,7 +6072,7 @@ streaming outputs
 
 • **Threshold**: Detection drop below 80% triggers defense layer tuning
 
-## Prompt Injection Protection
+### Prompt Injection Protection
 
 • **Definition**: Safeguards against prompt manipulation
 
@@ -6080,9 +6082,9 @@ streaming outputs
 
 • **Threshold**: Detected attempts auto-disable session and log user ID
 
-## Usability:
+### Usability:
 
-## Ease of Use
+### Ease of Use
 
 • **Definition**: Simplicity and intuitiveness of interaction
 
@@ -6092,7 +6094,7 @@ streaming outputs
 
 **Threshold**: >30% abandonment in onboarding flags UI redesign
 
-## User Satisfaction
+### User Satisfaction
 
 • **Definition**: Perceived usefulness and comfort
 
@@ -6102,7 +6104,7 @@ streaming outputs
 
 • **Threshold**: Drop >10 NPS points in two weeks alerts product team
 
-## Accessibility
+### Accessibility
 
 • **Definition**: Inclusive for all user types
 
@@ -6112,7 +6114,7 @@ streaming outputs
 
 • **Threshold**: Failed checks logged for release blocking Cost:
 
-## Infrastructure Expenses
+### Infrastructure Expenses
 
 • **Definition**: Runtime resource consumption
 
@@ -6124,7 +6126,7 @@ streaming outputs
 
 optimization sprint
 
-## API Usage Fees
+### API Usage Fees
 
 • **Definition**: Vendor/model cost per use
 
@@ -6134,21 +6136,21 @@ optimization sprint
 
 • **Threshold**: Cost spikes >15% week-over-week trigger vendor review
 
-## Maintenance Overhead
+### Maintenance Overhead
 
-## Definition: Monitoring, fine-tuning, retraining, and infra upkeep
+### Definition: Monitoring, fine-tuning, retraining, and infra upkeep
 
 • **Benchmark**: <\$2k/month for routine upkeep on mid-scale
 
-## deployment
+### deployment
 
 • **Metric capture**: DevOps dashboards and ticketing tools (Jira,
 
-## PagerDuty)
+### PagerDuty)
 
 • **Threshold**: >5× baseline cost flags technical debt investigation
 
-# Evaluation Trade-Offs and Continuous Improvement
+## Evaluation Trade-Offs and Continuous Improvement
 
 The importance of evaluation metrics in generative AI is highly contextual and varies significantly based on the specific application and its intended outcomes. Since no single metric can fully capture the quality and utility of a generative system, a multidimensional evaluation strategy is necessary. Often, there are trade-offs to consider—for example, optimizing accuracy might reduce diversity, while enhancing efficiency might come at the cost of output quality. As a result, practitioners must strike a balance across multiple metrics to align with their priorities, whether those are technical, user-facing, or regulatory in nature.
 
@@ -6156,9 +6158,9 @@ The type of generative AI task heavily influences which metrics should take prec
 
 In addition to the nature of the task, the application’s risk profile and ethical considerations play a pivotal role in determining the evaluation approach. In high-stakes domains such as healthcare, finance, and law enforcement, the emphasis must shift toward robustness, fairness, and safety. Here, the cost of errors can be significant, so metrics related to bias detection, factual consistency, and adversarial resistance become critical. For example,
 
-## Healthcare applications require rigorous evaluation for factual
+### Healthcare applications require rigorous evaluation for factual
 
-# accuracy and explainability, while AI systems in finance must undergo compliance checks and fairness assessments. Applications involving sensitive data must prioritize metrics tied to data privacy, security, and prompt injection of mitigation.
+## accuracy and explainability, while AI systems in finance must undergo compliance checks and fairness assessments. Applications involving sensitive data must prioritize metrics tied to data privacy, security, and prompt injection of mitigation.
 
 In addition, the regulatory requirements and the intended deployment environment also shape the evaluation process. Real-time systems may require performance metrics such as latency and throughput to ensure responsiveness. Similarly, generative AI used in consumer applications must consider usability and user satisfaction, often relying on human feedback as a key metric.
 
@@ -6170,9 +6172,9 @@ Evaluation results also play an important role in deciding strategically the ret
 
 In parallel, these insights can also guide experimentation with new model architectures or tuning of hyperparameters, further enhancing performance. Beyond model-level adjustments, evaluation feedback is also instrumental in optimizing overall system-level performance. For example, performance analysis often reveals bottlenecks in data pipelines, prompt structures, or inference flows. These insights support initiatives such as model pruning, quantization, or other efficiency-focused techniques to reduce latency and cost. Additionally, evaluating the system under varied workloads helps validate its scalability and reliability, ensuring it can handle production-level demands across diverse environments.
 
-# Introduction to Holistic Evaluation of Language Model
+## Introduction to Holistic Evaluation of Language Model
 
-## (HELM)<sup>13</sup>
+### (HELM)<sup>13</sup>
 
 In this context, we would next look at a comprehensive benchmarking framework proposed by the Center for Research on Foundation Models (CRFM) at Stanford University, which offers a structured approach to evaluating foundational and generative models. The name of the framework is Holistic Evaluation of Language Model (HELM), and its primary objective is to enhance the transparency of language models ([https://crfm.stanford.edu/helm/classic/latest/#/models](https://crfm.stanford.edu/helm/classic/latest/#/models)) by thoroughly evaluating their capabilities, limitations, and potential risks across a wide spectrum of scenarios ([https://crfm.stanford.edu/helm/classic/latest/#/scenarios](https://crfm.stanford.edu/helm/classic/latest/#/scenarios)) and metrics (an example: [https://crfm.stanford.edu/helm/classic/latest/#/runs/babi\_qa:task=15,model=AlephAlpha\_luminous-base](https://crfm.stanford.edu/helm/classic/latest/#/runs/babi_qa:task=15,model=AlephAlpha_luminous-base)).**Key principles of HELM:**
 
@@ -6202,11 +6204,11 @@ aligns with its actual accuracy.
 
 • **Living benchmark**: HELM is designed to be a continuously evolving benchmark. The Stanford CRFM intends to regularly update it with new scenarios, metrics, and by including more language models in the evaluations. This ensures that the benchmark remains relevant as the field of language models progresses.
 
-## Key aspects of the HELM evaluation:
+### Key aspects of the HELM evaluation:
 
-# Core scenarios: HELM evaluates models on a set of core scenarios that represent common language model use cases. These scenarios
+## Core scenarios: HELM evaluates models on a set of core scenarios that represent common language model use cases. These scenarios
 
-## cover a range of tasks and domains.
+### cover a range of tasks and domains.
 
 • **Targeted evaluations**: In addition to the core scenarios, HELM includes targeted evaluations that delve deeper into specific capabilities or risks of language models, such as reasoning, knowledge retrieval, memorization of copyrighted content, and the generation of disinformation.
 
@@ -6216,7 +6218,7 @@ You may find more information on HELM at [https://crfm.stanford.edu/helm/](https
 
 Having explored the methodologies, techniques, and principles for evaluating Generative AI systems, we next look at another crucial phase which is deployment. While evaluation ensures reliability and readiness, deployment operationalizes these capabilities to help move prototypes into secure, scalable, and maintainable enterprisegrade solutions.
 
-## Part 2: Deployment
+### Part 2: Deployment
 
 Effective deployment of generative AI solutions demands a comprehensive strategy that integrates robust technical execution with end-to-end life cycle management, guided by mature MLOps and LLMOps frameworks.
 
@@ -6364,7 +6366,7 @@ Use specialized techniques to craft effective prompts that guide model responses
 
 Qualitative evaluation methods:
 
-## Expert reviews by domain specialists.
+### Expert reviews by domain specialists.
 
 • Gathering user feedback from pilot programs or test environments.
 
@@ -6442,7 +6444,7 @@ Performance requirements
 
 sustainable operation at scale.
 
-## Model maintenance:
+### Model maintenance:
 
 Establish processes for regular model updates and retraining using new data or improved techniques.
 
@@ -6458,7 +6460,7 @@ Establish processes for regular model updates and retraining using new data or i
 
 Figure 6-7. LLM adoption workflow for downstream tasks
 
-## Infrastructure Requirements for Deploying LLMs in Production
+### Infrastructure Requirements for Deploying LLMs in Production
 
 Deploying large language models (LLMs) into production environments requires the establishment of a robust and scalable infrastructure designed to handle the significant computational and data processing demands these models impose. The infrastructure must be meticulously optimized for performance to ensure smooth, uninterrupted operation, even at scale. Given the complexity of LLMs, it’s crucial that the infrastructure can support their resource-intensive needs while maintaining reliability and efficiency throughout the deployment and operational phases.
 
@@ -6482,7 +6484,7 @@ Continuous monitoring and proactive maintenance play a critical role in sustaini
 
 To maintain high performance, organizations must establish continuous monitoring systems paired with real-time analytics to swiftly detect anomalies or degradation. Feedback loops that gather and incorporate user input enable iterative model refinement and ensure responsiveness to evolving requirements. Repetitive retraining and fine-tuning using renewed datasets and optimized techniques help maintain model accuracy and contextual relevance. Controlled deployment strategies—such as A/B testing and canary rollouts—ensure that updates to model versions are validated for performance and stability before wide-scale production release, thereby reducing the risk of disruptions.
 
-## Common Issues and Their Solutions
+### Common Issues and Their Solutions
 
 Operationalizing large language models (LLMs) introduces a range of complex challenges (briefly tabulated in Table 6-3 below) that organizations must navigate to achieve successful deployment and sustained value.
 
@@ -6523,7 +6525,7 @@ and evaluation    performance not   eval pipelines     weights and biases to    
                                                        (e.g., BLEU, factuality)
 ```
 
-## (continued)
+### (continued)
 
 Category Issue Root cause Fixes Example Table 6-3. (continued)
 
@@ -6556,7 +6558,7 @@ security          usage of          misconfigured      access (RBAC); update    
                                     data               using masking libraries   in preview
 ```
 
-## (continued)
+### (continued)
 
 Table 6-3. (continued)
 
@@ -6580,7 +6582,7 @@ compliance        trail for LLM    metadata on        and user IDs securely;    
                                                       needed
 ```
 
-## Tools and Technologies for LLMOps
+### Tools and Technologies for LLMOps
 
 The LLMOps ecosystem is experiencing rapid growth, encompassing a broad spectrum of tools and technologies designed to support every stage of the large language model life cycle, as shown in Table 6-4. From development and training to deployment, monitoring, and governance, this evolving landscape provides organizations with the necessary infrastructure to operationalize LLMs efficiently and responsibly. As the demand for scalable and reliable AI solutions increases, the LLMOps ecosystem continues to mature, offering greater specialization and integration across the model pipeline.
 
@@ -6616,7 +6618,7 @@ automation and      data pipelines and LLM  DevOps, AWS CodePipeline        orch
 orchestration       Workflows
 ```
 
-## Deployment Strategies for Generative AI Solutions
+### Deployment Strategies for Generative AI Solutions
 
 The deployment of generative AI solutions involves a range of strategies (shown in Figure 6-8), each tailored to different business needs, infrastructure capabilities, and security requirements. These strategies include cloud-based deployment, which offers scalability and managed services but may raise data privacy concerns; on-premises deployment, which provides greater control and compliance but requires significant infrastructure investment; hybrid deployment, which balances flexibility and security by leveraging both cloud and local environments; and edge deployment, which is ideal for low-latency applications but is constrained by limited computing resources. Choosing the right deployment strategy requires a careful evaluation of factors such as data sensitivity, latency requirements, cost, regulatory constraints, and long-term scalability.
 
@@ -6624,7 +6626,7 @@ The deployment of generative AI solutions involves a range of strategies (shown 
 
 Figure 6-8. Deployment strategies
 
-## Cloud Deployment for GenAI
+### Cloud Deployment for GenAI
 
 Cloud deployment involves hosting GenAI models and applications on cloud platforms like AWS, Azure, or Google Cloud. This model leverages the scalability, flexibility, and accessibility of cloud infrastructure, making it an ideal choice for organizations that need to manage large-scale AI workloads without investing in onpremises hardware.
 
@@ -6654,7 +6656,7 @@ Notably, following are the **key challenges** with cloud deployment:
 
 Cloud deployment is ideal for applications requiring massive compute resources, such as training large neural networks or running resource-heavy AI models like large language models (LLMs). For instance, a company using Google Cloud AI to process huge datasets for image classification tasks would benefit from the computational power of cloud-based GPUs. Platforms like AWS SageMaker or Azure machine learning allow organizations to deploy AI models without having to manage the underlying infrastructure. This is perfect for businesses that want to integrate machine learning capabilities into their applications without investing in their own hardware.
 
-## On-Premises Deployment for GenAI
+### On-Premises Deployment for GenAI
 
 On-premises deployment involves hosting GenAI models directly on an organization’s own infrastructure, using internal servers and data centers. This strategy offers complete control over the AI environment, making it suitable for businesses that prioritize data security, compliance, and the need for low-latency, high-performance systems.
 
@@ -6676,7 +6678,7 @@ Notably, following are the **key challenges** with this deployment strategy:
 
 Organizations that handle highly classified or sensitive data often prefer onpremises solutions due to strict security and regulatory requirements. For example, government agencies may deploy GenAI models on internal servers to ensure data privacy and compliance with national security standards. Also, large enterprises with existing infrastructure may choose on-premises deployment to retain control over data, applications, and security while avoiding the ongoing costs of cloud infrastructure. These companies may invest in private clouds that provide similar benefits to public cloud services but within their internal data centers.
 
-## Hybrid Deployment for GenAI
+### Hybrid Deployment for GenAI
 
 Hybrid deployment combines both cloud and on-premises environments, enabling organizations to leverage the strengths of both deployment strategies. With a hybrid approach, certain tasks are handled on-premises for privacy or performance reasons, while others are outsourced to the cloud for scalability and flexibility.
 
@@ -6694,7 +6696,7 @@ Notably, this also has some **key challenges** such as below:
 
 • **Data synchronization**: Ensuring seamless data flow between onpremises and cloud environments can be challenging. Organizations need to implement strategies for real-time synchronization and ensure that data is updated consistently across both systems, especially when sensitive data needs to be handled securely. Large enterprises that handle a variety of workloads with different security, compliance, and performance requirements may benefit from a hybrid approach. For instance, an enterprise could run AI inference tasks in the cloud, while training models on-premises to ensure data privacy. A hybrid deployment can be ideal for disaster recovery and business continuity. Organizations can maintain critical systems on-premises while using the cloud as a backup for noncritical workloads. In case of an emergency or failure of on-premises systems, the cloud infrastructure can take over, ensuring minimal disruption.
 
-## Edge Deployment for GenAI
+### Edge Deployment for GenAI
 
 Edge deployment involves running GenAI models on local devices or edge servers instead of relying on centralized cloud-based infrastructure. These models process data directly on-site, reducing the need to send large volumes of data to the cloud. This approach brings AI capabilities closer to where the data is generated, providing greater efficiency in terms of speed and privacy.
 
@@ -6736,17 +6738,17 @@ Self-driving cars rely heavily on edge AI for processing real-time data from sen
 
 • **Edge AI frameworks like Edge Impulse**: Edge Impulse is a platform that allows developers to create machine learning models for embedded devices. It specializes in enabling AI on low-power devices and optimizing models for edge deployment. The platform provides tools for data collection, model training, and deployment, making it easier to create and deploy AI-powered solutions at the edge.
 
-## Deployment Topologies
+### Deployment Topologies
 
 Deployment topologies refer to the structural design or architecture of how applications, services, and components are distributed across physical or virtual environments. These topologies define the relationship between different system components, including the server infrastructure, data storage, communication methods, and the load distribution. In the context of generative AI and machine learning models, deployment topologies are key to ensuring the scalability, performance, and reliability of the system.
 
 Here are different deployment topologies commonly used for deploying applications and AI solutions:
 
-## 1. Single-node (standalone) topology
+### 1. Single-node (standalone) topology
 
 In a single-node topology (Figure 6-9), the application or AI model is deployed on a single server or virtual machine. This is often suitable for small-scale or development use cases.
 
-## Use cases:
+### Use cases:
 
 • Testing and experimentation
 
@@ -6754,7 +6756,7 @@ In a single-node topology (Figure 6-9), the application or AI model is deployed 
 
 • Local development environments for training or inference
 
-## Advantages:
+### Advantages:
 
 • Simple to set up and manage
 
@@ -6762,7 +6764,7 @@ In a single-node topology (Figure 6-9), the application or AI model is deployed 
 
 • Ideal for development or proof-of-concept (PoC) environments
 
-## Disadvantages:
+### Disadvantages:
 
 • Limited scalability (processing power and storage are constrained by the single node)
 
@@ -6774,21 +6776,21 @@ In a single-node topology (Figure 6-9), the application or AI model is deployed 
 
 Figure 6-9. Deployment topology (standalone)
 
-## 2. Multinode (clustered) topology
+### 2. Multinode (clustered) topology
 
 In a multinode or clustered topology (Figure 6-10), multiple nodes (servers or virtual machines) work together to provide greater compute power, load balancing, and fault tolerance. This is commonly used in cloud or distributed environments.
 
-## Use cases:
+### Use cases:
 
 • Large-scale AI model training
 
 • High-traffic AI inference services (e.g., chatbots,
 
-## recommendation systems)
+### recommendation systems)
 
 • Data-intensive applications requiring distributed computing
 
-## Advantages:
+### Advantages:
 
 • Scalable to handle larger workloads and users
 
@@ -6806,11 +6808,11 @@ More complex to manage (requires orchestration and monitoring tools)
 
 Figure 6-10. Deployment topology (clustered)
 
-## 3. Microservices topology
+### 3. Microservices topology
 
 In the microservices deployment topology, the application is divided into small, loosely coupled services, each responsible for a single function or feature. This is a popular approach for building scalable and modular systems.
 
-## Use cases:
+### Use cases:
 
 • Complex, large-scale AI applications with multiple independent components (e.g., separate modules for data processing, model training, and inference)
 
@@ -6820,7 +6822,7 @@ In the microservices deployment topology, the application is divided into small,
 
 experimentation
 
-## Advantages:
+### Advantages:
 
 **Scalability**: Each service can be scaled independently based on load (e.g., scaling the model inference service without scaling the data preprocessing service)
 
@@ -6828,7 +6830,7 @@ experimentation
 
 • Easy to update and deploy parts of the system independently
 
-## Disadvantages:
+### Disadvantages:
 
 • Complex to manage and deploy due to the need for service orchestration
 
@@ -6836,13 +6838,13 @@ experimentation
 
 • Requires robust monitoring, logging, and security mechanisms
 
-## 4. Serverless topology
+### 4. Serverless topology
 
-# In a serverless architecture, the cloud provider dynamically manages the infrastructure, and resources are allocated on- demand based on the application’s needs. Developers only focus on writing functions or models, and the provider handles scaling
+## In a serverless architecture, the cloud provider dynamically manages the infrastructure, and resources are allocated on- demand based on the application’s needs. Developers only focus on writing functions or models, and the provider handles scaling
 
 and server management.
 
-## Use cases:
+### Use cases:
 
 • Event-driven AI applications (e.g., image or text processing triggered by user input)
 
@@ -6850,17 +6852,17 @@ and server management.
 
 • Low-latency inference tasks with unpredictable demand
 
-## Advantages:
+### Advantages:
 
 • No need to manage infrastructure (reduces operational
 
-## overhead)
+### overhead)
 
 • **Scalable based on demand**: Automatically scales up during high traffic and scales down during idle periods
 
 • Cost-effective for applications with variable workloads
 
-## (pay-per-use model)
+### (pay-per-use model)
 
 Cold start latency can be a concern for certain real-time applications
 
@@ -6868,11 +6870,11 @@ Cold start latency can be a concern for certain real-time applications
 
 • Potentially higher cost for high-demand or long-running tasks
 
-## 5. Distributed topology
+### 5. Distributed topology
 
 Distributed deployment involves breaking down the workload across multiple geographically distributed servers or data centers. The workload is shared across these systems, often through load balancing and distributed computing frameworks.
 
-## Use cases:
+### Use cases:
 
 • Large-scale AI training or inference tasks requiring significant compute resources spread across different locations (e.g., multiregion cloud deployments)
 
@@ -6880,7 +6882,7 @@ Distributed deployment involves breaking down the workload across multiple geogr
 
 • Distributed data processing applications that aggregate data from various sources for centralized AI models
 
-## Advantages:
+### Advantages:
 
 • Reduces latency by serving data and models from the closest geographical location
 
@@ -6888,21 +6890,21 @@ Distributed deployment involves breaking down the workload across multiple geogr
 
 • Better resource utilization by distributing workloads and data
 
-## Disadvantages:
+### Disadvantages:
 
 • Complex to manage and synchronize data across
 
-## distributed systems
+### distributed systems
 
 • Potentially higher networking costs due to communication between distributed nodes
 
 • Ensuring consistency and reliability of distributed data processing can be challenging
 
-## 6. Cloud-edge hybrid topology
+### 6. Cloud-edge hybrid topology
 
 This topology integrates both edge and cloud-based components. AI models can be deployed on edge devices for low-latency and privacy-sensitive tasks, while the cloud is used for heavy-duty processing and training, storing large datasets, and providing additional computational power.
 
-## Use cases:
+### Use cases:
 
 • IoT and autonomous systems with real-time AI decision-making capabilities at the edge (e.g., smart factories, self-driving cars)
 
@@ -6910,7 +6912,7 @@ This topology integrates both edge and cloud-based components. AI models can be 
 
 • Large-scale AI systems that need to optimize latency, scalability, and security
 
-## Advantages:
+### Advantages:
 
 • Minimizes latency for real-time tasks by leveraging edge devices
 
@@ -6918,7 +6920,7 @@ This topology integrates both edge and cloud-based components. AI models can be 
 
 • Optimized cost by offloading only necessary tasks to the cloud and processing most data at the edge
 
-## Disadvantages:
+### Disadvantages:
 
 • Complex orchestration between cloud and edge components
 
@@ -6944,25 +6946,25 @@ The deployment of this solution could be done manually to Azure Kubernetes or co
 
 • **Kubernetes Deployment**: Deploy the containerized image from Azure Container Registry onto the Azure Kubernetes cluster The following code snippets showcase the pipeline creation of these tasks in YAML file:
 
-## Stage I: Creating Docker Image
+### Stage I: Creating Docker Image
 
-## # Dockerfile
+### # Dockerfile
 
-## FROM ubuntu:22.04
+### FROM ubuntu:22.04
 
-## USER root
+### USER root
 
 RUN apt-get update && apt-get install -y python3.11 python3-pip curl RUN mkdir /app COPY . /app/. WORKDIR /app
 
 RUN curl https://packages.microsoft.com/keys/microsoft.asc | apt-key add - RUN curl https://packages.microsoft.com/config/ubuntu/18.04/prod.list > / etc/apt/sources.list.d/mssql-release.list RUN apt-get update RUN ACCEPT\_EULA=Y apt-get install -y --allow-unauthenticated msodbcsql17 RUN ACCEPT\_EULA=Y apt-get install -y --allow-unauthenticated mssql-tools RUN echo 'export PATH="\$PATH:/opt/mssql-tools/bin"' >> \~/.bash\_profile RUN echo 'export PATH="\$PATH:/opt/mssql-tools/bin"' >> \~/.bashrc RUN python3 -m pip install -r requirements.txt RUN apt-get install -y unixodbc unixodbc-dev
 
-## EXPOSE 8002 CMD ["python3", "fastapi\_main.py"]
+### EXPOSE 8002 CMD ["python3", "fastapi\_main.py"]
 
 **Stage II: Build and Push the Image into Azure Container Registry**
 
-## # build-deploy-aks.yaml
+### # build-deploy-aks.yaml
 
-## parameters:
+### parameters:
 
 \- name: environment # Define the parameters for the environment to deploy.
 
@@ -7044,17 +7046,17 @@ root: '\$(System.DefaultWorkingDirectory)/\$(repoPath)' # Replace the tokens in 
 
 **Stage III: Deploying the image into Azure Kubernetes Service**
 
-## [continuation of same file, adding this stage as the next task]
+### [continuation of same file, adding this stage as the next task]
 
-## - task: AzureCLI@2
+### - task: AzureCLI@2
 
 displayName: 'Deploy Chart to AKS' # Deploy the image to AKS with the specified environment variables, memory, and CPU settings.
 
-## inputs: azureSubscription: '\$(azureServiceConnection)' scriptType: bash scriptLocation: inlineScript inlineScript: |
+### inputs: azureSubscription: '\$(azureServiceConnection)' scriptType: bash scriptLocation: inlineScript inlineScript: |
 
-# curl https://raw.githubusercontent.com/helm/helm/ main/scripts/get-helm-3 | bash az aks install-cli az aks get-credentials --resource-group \$(resourceGroupName) --name \$(aksName) kubelogin convert-kubeconfig -l azurecli releaseName=\$(echo "\$(repoPath)" | tr '[:upper:]'
+## curl https://raw.githubusercontent.com/helm/helm/ main/scripts/get-helm-3 | bash az aks install-cli az aks get-credentials --resource-group \$(resourceGroupName) --name \$(aksName) kubelogin convert-kubeconfig -l azurecli releaseName=\$(echo "\$(repoPath)" | tr '[:upper:]'
 
-## '[:lower:]') if [[ x"\$BUILD\_SOURCEBRANCHNAME" == x"main" ]] then helm upgrade --install \${releaseName} \$(Pipeline.
+### '[:lower:]') if [[ x"\$BUILD\_SOURCEBRANCHNAME" == x"main" ]] then helm upgrade --install \${releaseName} \$(Pipeline.
 
 Workspace)/helmChart/\${releaseName}-\$(imageVersion).tgz -f \$(System.Default WorkingDirectory)/\$(repoPath)/**values.yaml** -n \$(namespace) **# Defined below** else
 
@@ -7062,7 +7064,7 @@ helm upgrade --install \${releaseName} \$(Pipeline. Workspace)/helmChart/\${rele
 
 timeoutInMinutes: 60
 
-## # values.yaml or #dev-values.yaml (just the parameter values changes between the two files as per the environment)
+### # values.yaml or #dev-values.yaml (just the parameter values changes between the two files as per the environment)
 
 \# Default values for genai. # This is a YAML-formatted file. # Declare variables to be passed into your templates.
 
@@ -7094,7 +7096,7 @@ hosts: - paths: # No host specified, will match any host - path: /
 
 pathType: ImplementationSpecific
 
-## - host: genaiendpoint.domain.com paths: - path: / pathType: ImplementationSpecific
+### - host: genaiendpoint.domain.com paths: - path: / pathType: ImplementationSpecific
 
 tls:
 
@@ -7112,25 +7114,25 @@ cpu: 500m
 
 memory: 500Mi
 
-## autoscaling: enabled: false minReplicas: 1 maxReplicas: 100
+### autoscaling: enabled: false minReplicas: 1 maxReplicas: 100
 
 targetCPUUtilizationPercentage: 80
 
 nodeSelector: {}
 
-## tolerations: []
+### tolerations: []
 
-## affinity: {}
+### affinity: {}
 
 **Now all these tasks could be automated by putting them up in the CI/CD pipeline as shown below:**
 
-## # Release pipeline
+### # Release pipeline
 
-## # dataPflow.yaml file content
+### # dataPflow.yaml file content
 
-## # Starter pipeline trigger: paths: include: - dataPflow branches: include: - main - develop variables: - name: repoPath value: dataPflow - group: dataPflow-aks-dev - name: imageName value: 'data-pflow' - name: version
+### # Starter pipeline trigger: paths: include: - dataPflow branches: include: - main - develop variables: - name: repoPath value: dataPflow - group: dataPflow-aks-dev - name: imageName value: 'data-pflow' - name: version
 
-## value: 1.0.0 - name: skipBuild value: false
+### value: 1.0.0 - name: skipBuild value: false
 
 \- \${{if eq(variables['Build.SourceBranch'], 'refs/heads/main')}}:
 
@@ -7174,7 +7176,7 @@ parameters:
 
 environment: \${{variables.environment}} variableGroupName: dataPflow-aks skipBuild: \${{variables.skipBuild}}
 
-## The release pipeline after building looks like below:
+### The release pipeline after building looks like below:
 
 ![](images/page_332_image_8.jpg)
 
@@ -7230,7 +7232,7 @@ the namespace.
 
 Once these steps are completed, your application would be deployed successfully to the Kubernetes cluster. Please refer to the official resources for the latest syntaxes on the “kubectl” commands to deploy your resource.
 
-## Conclusion
+### Conclusion
 
 In this chapter, we explored the critical phases of evaluation and deployment within the GenAI solution life cycle. We explored the evolution of evaluation methodologies from traditional based approaches to modern techniques. We looked at the new evaluation metrics for tasks like text generation, image synthesis, and code generation go beyond traditional reference-based methods, incorporating human judgment and semantic understanding. The chapter focused on developing robust evaluation frameworks based on objectives, fairness, and real-world applicability emphasizing the need for responsible assessment.
 
@@ -7262,11 +7264,11 @@ We also examined various deployment strategies—cloud-based, edge computing, on
 
 13. [https://crfm.stanford.edu/helm/](https://crfm.stanford.edu/helm/)
 
-## CHAPTER 7
+### CHAPTER 7
 
-# Responsible AI and Risk
+## Responsible AI and Risk
 
-## Framework
+### Framework
 
 While the previous chapters focused on build and operationalization of the generative AI solutions, this chapter focuses on the set of risks that must be carefully addressed, concerns such as misuse, the spread of misinformation, and the reinforcement of societal biases, and will help in building and implementing responsible AI solutions which are safe, equitable, and aligned with human values. We will learn about establishing a strong framework that blends the core principles of responsible AI (RAI) with targeted approaches for identifying, evaluating, and mitigating the distinct risks of generative AI.
 
@@ -7286,7 +7288,7 @@ By the end of this chapter, you will
 
 • Examine the importance of ethical and risk-aware evaluation,
 
-## including the prioritization of metrics that support responsible AI development.
+### including the prioritization of metrics that support responsible AI development.
 
 © Shakuntala Gupta Edward, Rahul Bhattacharya, and Vikas Sinha 2025
 
@@ -7294,9 +7296,9 @@ By the end of this chapter, you will
 
 • Understand the difference and commonality between RAI
 
-## frameworks and risk frameworks
+### frameworks and risk frameworks
 
-## Part 1: Responsible AI
+### Part 1: Responsible AI
 
 Responsible artificial intelligence (RAI) personifies a comprehensive approach to designing, developing, deploying, and managing AI systems that emphasizes ethical integrity and alignment with societal values. It ensures that AI technologies are not only technically sound and effective but also promote the well-being of individuals and communities. This perspective requires integrating ethical principles throughout the entire AI life cycle—from initial ideation and design through development, deployment, and eventual decommissioning—embedding responsibility at every stage of the process.
 
@@ -7316,9 +7318,9 @@ The convergence of these perspectives—industry, academia, and regulatory bodie
 
 • **Misinformation and social instability** Generative AI tools can be exploited to spread fake news, deepfakes, or propaganda, amplifying misinformation and undermining democratic processes and societal cohesion.
 
-## • Undermining human autonomy
+### • Undermining human autonomy
 
-## Overreliance on or poorly designed AI systems can reduce human oversight, diminish critical thinking, and allow automation to override human judgment in sensitive areas.
+### Overreliance on or poorly designed AI systems can reduce human oversight, diminish critical thinking, and allow automation to override human judgment in sensitive areas.
 
 And thus, the conclusion is very clear—responsible AI is not optional—it is a necessity. This part of the chapter explores fairness, explainability, and ethical risk mitigation in a GenAI system.
 
@@ -7326,11 +7328,11 @@ To realize the full benefits of AI while safeguarding individuals, institutions,
 
 The terms “trustworthy AI,” “ethical AI,” and “responsible AI” are frequently used in discussions about the ethical landscape of artificial intelligence, yet each carries distinct nuances.
 
-# • Ethical AI focuses on aligning AI systems with established moral values and societal norms, addressing concerns like fairness, justice,
+## • Ethical AI focuses on aligning AI systems with established moral values and societal norms, addressing concerns like fairness, justice,
 
-## and human rights.
+### and human rights.
 
-## • Trustworthy AI emphasizes building confidence in AI systems through attributes like transparency, reliability, safety, and user trust.
+### • Trustworthy AI emphasizes building confidence in AI systems through attributes like transparency, reliability, safety, and user trust.
 
 **Responsible AI** integrates both ethical alignment and trust building but extends further—encompassing governance and the practical implementation of policies and controls to ensure AI systems operate with integrity throughout their life cycle. Responsible AI provides a comprehensive and all-encompassing framework that combines the technical rigor of trustworthy AI with the moral principles of ethical AI, as shown in Figure 7-1. It adopts a holistic approach, ensuring that AI systems are not only technically robust and ethically aligned but also respect human rights and uphold broader societal values. This framework addresses the full spectrum of AI concerns— ranging from fairness and accountability to transparency and safety—ensuring that AI technologies contribute positively to society while minimizing harm. Recently added, the sustainability principle is one of the important concerns for being responsible. It is about sustainably developing, deploying, and consuming AI.
 
@@ -7340,7 +7342,7 @@ Figure 7-1. The responsible AI pillars and principles
 
 Responsible AI is not a static definition but a dynamic frontier, continuously redefined by AI breakthroughs, increasing societal understanding of its ramifications, and the proactive leadership of regulatory bodies and the academic community. The European Union’s prioritization of trust in AI underscores its critical importance. By acknowledging AI’s dual nature as a potent force for good and potential harm, the EU is actively pioneering international regulations and frameworks, mandating responsible AI development and deployment for companies and establishing emerging standards. This reflects a powerful global trend toward embedding the principles of RAI into impactful policies and legal requirements. A key theme emerging in the evolving definitions of responsible AI (RAI) is the unwavering emphasis on a human-centered approach. This perspective highlights the necessity of designing and deploying AI systems that prioritize ethical imperatives, ensure transparency and explainability for human users, and uphold essential values like privacy, security, and trust.
 
-## Growing Importance of Responsible AI
+### Growing Importance of Responsible AI
 
 Responsible AI is a comprehensive approach to the development, deployment, and use of artificial intelligence systems in a way that is ethical, transparent, and accountable. It ensures that AI technologies are designed to be safe, reliable, and fair, aligning with human values and societal norms to foster trust and mitigate potential harm. At its core, responsible AI is about embedding principles of good governance and ethics throughout the entire life cycle of an AI system.
 
@@ -7380,7 +7382,7 @@ Moreover, AI systems typically require the collection and analysis of large volu
 
 • **Increasing regulatory focus on AI ethics and responsibility** The rapid advancement and widespread adoption of artificial intelligence have prompted governments and regulatory bodies around the world to prioritize the creation of frameworks that ensure its ethical development and responsible use. A leading example of this regulatory momentum is the European Union’s AI Act—the world’s first comprehensive legal framework dedicated to artificial intelligence. The AI Act adopts a risk-based classification system, categorizing AI applications into four tiers: unacceptable, high, limited, and minimal risk, with corresponding legal requirements. High-risk AI systems—those with the potential to significantly impact health, safety, or fundamental rights—must comply with stringent obligations, including rigorous risk assessments, high-quality data standards, transparency measures, human oversight, and technical robustness. To effectively navigate this evolving regulatory landscape, organizations involved in AI development and deployment must embed responsible AI principles into their operations from the outset. This involves building strong internal governance structures with clearly defined policies and procedures, conducting comprehensive risk assessments, ensuring data privacy and security, and promoting transparency and accountability in algorithmic decision-making. By taking these proactive steps, organizations not only ensure compliance with existing and forthcoming regulations but also build trust among stakeholders and reduce the likelihood of harm or reputational damage associated with irresponsible AI practices.
 
-## Responsible AI Principles<sup>1</sup>
+### Responsible AI Principles<sup>1</sup>
 
 Let us look at standard responsible AI principles definitions as applied in multiple use cases.
 
@@ -7400,7 +7402,7 @@ Let us look at standard responsible AI principles definitions as applied in mult
 
 • **Example**: In our IDFE project, ensuring lineage traces back to all contributing data sources helps avoid unintentional bias toward more dominant data pipelines. This promotes fairness in data representation and model outcomes.
 
-## Transparency
+### Transparency
 
 This emphasizes openness about how AI systems operate—including the data they rely on, the logic behind their decision-making processes, and the limitations they possess.
 
@@ -7414,7 +7416,7 @@ This emphasizes openness about how AI systems operate—including the data they 
 
 • **Example**: The IDFE output graph we generate provides clear visibility into the flow of data across systems. This transparency helps data engineers and auditors understand how a BI report or ML feature was derived, reducing black box effects in decision-making.
 
-## Reliability
+### Reliability
 
 • Is one of the core pillars of responsible AI, emphasizing that AI systems must function dependably, securely, and without causing harm.
 
@@ -7422,7 +7424,7 @@ This emphasizes openness about how AI systems operate—including the data they 
 
 • **Example**: During the migration phase, if data provenance mapping flags missing or mismatched tables, it helps ensure that models or BI reports built on top of the migrated data remain reliable and consistent with the original system.
 
-## Robustness
+### Robustness
 
 This refers to the capacity of AI systems to maintain reliable and consistent performance across a variety of conditions, including unexpected inputs, environmental changes, and adversarial threats.
 
@@ -7434,7 +7436,7 @@ This refers to the capacity of AI systems to maintain reliable and consistent pe
 
 • **Example**: A robust AI-powered IDFE system can be extended to detect schema drifts or broken transformations during ETL pipeline failures. This early alerting will protect downstream systems from propagating corrupted or incomplete data.
 
-## Safety
+### Safety
 
 • It concerns the prevention of unintended negative consequences— be they physical, psychological, or financial.
 
@@ -7442,7 +7444,7 @@ This refers to the capacity of AI systems to maintain reliable and consistent pe
 
 • **Example**: In a generative AI content moderation tool, safety guardrails are critical to prevent hallucinated or inappropriate content from being displayed to users. For example, a travel chatbot suggesting “unsafe” destinations could be flagged and corrected.
 
-## Privacy and Security
+### Privacy and Security
 
 • It focuses on the ethical management of data and the protection of AI systems from unauthorized access, misuse, and cyber threats.
 
@@ -7454,7 +7456,7 @@ These principles emphasize data minimization, ensuring only essential informatio
 
 • **Example**: In our IDFE tool, we trace scripts containing PII (e.g., email, phone numbers) through data pipelines. Masking or flagging these helps enforce privacy regulations (like GDPR) and ensures that sensitive data is not inadvertently exposed or used for training AI models.
 
-## Accountability
+### Accountability
 
 • It centers on holding individuals and organizations responsible for the outcomes of AI systems throughout their life cycle—from design and development to deployment and use.
 
@@ -7464,7 +7466,7 @@ These principles emphasize data minimization, ensuring only essential informatio
 
 • **Example**: The IDFE system could be extended to log who is making schema changes, when, and how they are impacting downstream datasets. This audit trail enables accountability for data quality and model performance degradation over time.
 
-## Inclusiveness
+### Inclusiveness
 
 It highlights the imperative to design and develop AI systems that are accessible, equitable, and empowering for people of all backgrounds, abilities, and circumstances.
 
@@ -7476,7 +7478,7 @@ It highlights the imperative to design and develop AI systems that are accessibl
 
 • **Example**: When designing prompts or models for customer support across brands, ensuring the model is tested with diverse user personas (languages, accessibility needs, cultures) helps make the system more inclusive and usable by a global audience.
 
-## Sustainability
+### Sustainability
 
 • It emphasizes the need to assess and reduce the environmental impact of AI technologies throughout their entire life cycle.
 
@@ -7486,11 +7488,11 @@ It highlights the imperative to design and develop AI systems that are accessibl
 
 • It also encourages practices such as data minimization to lower processing requirements and the development of AI solutions that actively support climate action and environmental conservation.
 
-## Example: Implementing lightweight, incremental data provenance
+### Example: Implementing lightweight, incremental data provenance
 
-# tracking instead of full-system scans in our IDFE platform reduces computational load and energy usage, contributing to sustainable AI
+## tracking instead of full-system scans in our IDFE platform reduces computational load and energy usage, contributing to sustainable AI
 
-## infrastructure and greener data operations.
+### infrastructure and greener data operations.
 
 Do note that many responsible AI principles can conflict with one another in practice.
 
@@ -7522,9 +7524,9 @@ Having looked at each of the principle’s definition, it will be important to s
 
 domain like the United Nations Interregional Crime and Justice Research Institute (UNICRI), which has outlined five core principles for responsible AI innovation in law enforcement such as “lawfulness,” “human autonomy,” and “good governance.” Let us look at some of the standard frameworks developed by distinct organizations.
 
-# Different Standard Responsible AI Frameworks by
+## Different Standard Responsible AI Frameworks by
 
-## Distinct Organizations
+### Distinct Organizations
 
 Many organizations have established frameworks to guide the practical application of responsible AI principles, offering structured methodologies to address the ethical and societal impacts of AI technologies.
 
@@ -7616,7 +7618,7 @@ Evaluation      Fairness,          Models must be tested across   LLMOps include
                                    performance.                   analysis.
 ```
 
-## (continued)
+### (continued)
 
 Life cycle stage RAI principles applicable How RAI applies How LLMOps supports this stage and RAI integration Table 7-3. (continued)
 
@@ -7659,41 +7661,41 @@ Figure 7-6. Infrastructure life cycle stage mapping with RAI principles
 
 The Pythonic implementation of these RAI metrics is readily available and supported by many libraries. Few of the code implementations are given below with foundational libraries.
 
-## Explainability—Using SHAP
+### Explainability—Using SHAP
 
-## import shap import xgboost import pandas as pd
+### import shap import xgboost import pandas as pd
 
-## # Dummy dataset X = pd.DataFrame({'age': [25, 45, 65], 'education\_num': [10, 12, 14]
+### # Dummy dataset X = pd.DataFrame({'age': [25, 45, 65], 'education\_num': [10, 12, 14]
 
 ![](images/page_359_equation_5.jpg)
 
-## # SHAP values explainer = shap.Explainer(model) shap\_values = explainer(X)
+### # SHAP values explainer = shap.Explainer(model) shap\_values = explainer(X)
 
-## # Visualize shap.plots.bar(shap\_values)
+### # Visualize shap.plots.bar(shap\_values)
 
-## Robustness—Testing Against Noisy Input
+### Robustness—Testing Against Noisy Input
 
-## import numpy as np from sklearn.linear\_model import LogisticRegression from sklearn.metrics import accuracy\_score from sklearn.datasets import make\_classification
+### import numpy as np from sklearn.linear\_model import LogisticRegression from sklearn.metrics import accuracy\_score from sklearn.datasets import make\_classification
 
-## # Generate data
+### # Generate data
 
 X, y = make\_classification(n\_samples=500, n\_features=5, random\_state=42) model = LogisticRegression().fit(X, y)
 
-## # Add noise X\_noisy = X + np.random.normal(0, 0.5, X.shape) y\_pred\_clean = model.predict(X) y\_pred\_noisy = model.predict(X\_noisy)
+### # Add noise X\_noisy = X + np.random.normal(0, 0.5, X.shape) y\_pred\_clean = model.predict(X) y\_pred\_noisy = model.predict(X\_noisy)
 
-## print("Clean Accuracy:", accuracy\_score(y, y\_pred\_clean)) print("Noisy Accuracy:", accuracy\_score(y, y\_pred\_noisy))
+### print("Clean Accuracy:", accuracy\_score(y, y\_pred\_clean)) print("Noisy Accuracy:", accuracy\_score(y, y\_pred\_noisy))
 
-## Monitoring—Logging Predictions
+### Monitoring—Logging Predictions
 
-## import logging
+### import logging
 
-## # Setup logging
+### # Setup logging
 
 logging.basicConfig(filename='rai\_predictions.log', level=logging.INFO) def log\_prediction(input\_data, prediction):
 
 logging.info(f"Input: {input\_data}, Prediction: {prediction}") # Simulate prediction input\_data = {'age': 30, 'education\_num': 12} prediction = "Income > 50K" log\_prediction(input\_data, prediction)
 
-## Part 2: Risk Framework
+### Part 2: Risk Framework
 
 We are now very certain that generative AI as a technology holds immense potential for enhancing productivity, streamlining workflows, and fostering innovation across diverse industries. Yet, amid these groundbreaking opportunities, generative AI unleashes a dynamic and multifaceted spectrum of risks that demand vigilant, strategic, and ongoing attention. These risks are no longer hypothetical—they are actively unfolding, disrupting privacy, compromising cybersecurity, challenging regulatory compliance, infringing on intellectual property, and threatening numerous other vital domains. It is crucial to deeply examine the definition, classification, impact, and life cycle of these risks to drive responsible innovation and proactively mitigate harms before they escalate into systemic failures.
 
@@ -7732,9 +7734,9 @@ Third-party risks    ➤ Reliance on external APIs or           Using OpenAI API
 
 **Table 7-5.** Risk classification by nature
 
-## Risk type
+### Risk type
 
-## Description
+### Description
 
 Model failures, hallucinations, scaling failures, drift, privacy and security
 
@@ -7765,7 +7767,7 @@ Table 7-6. Risk classification by intent
 | Accidental | Incorrect medical advice generated, incorrect summarization |
 | Systemic | Dependency on GenAI in critical sectors without human fallback |
 
-## Let us delve deep into a few of these risks (Figure 7-7).
+### Let us delve deep into a few of these risks (Figure 7-7).
 
 • **Data risks**: The quality, source, and handling of data used to train and operate generative AI models are pivotal. Risks include poor data quality leading to inaccurate outputs, biased data resulting in discriminatory outcomes, and privacy violations due to the inclusion or leakage of sensitive information.
 
@@ -7889,7 +7891,7 @@ In scoring approach, the risks are categorized as follows: **Inherent risk**: Th
 
 Having understood the way to measure the risk score, we must mitigate them. To mitigate the multifaceted risks associated with generative AI, especially those identified in the areas of inherent, transient, and performance risks, organizations should adopt a layered, end-to-end risk management approach.
 
-## • Data governance and quality assurance
+### • Data governance and quality assurance
 
 • **Robust data curation**: Ensure training data is diverse, unbiased, and ethically sourced.
 
@@ -7897,7 +7899,7 @@ Having understood the way to measure the risk score, we must mitigate them. To m
 
 • **PII scrubbing and anonymization**: Remove personally identifiable information from datasets before training or fine-tuning.
 
-## • Model development best practices
+### • Model development best practices
 
 • **Bias audits and fairness testing**: Systematically test for demographic bias and fairness violations.
 
@@ -7905,7 +7907,7 @@ Having understood the way to measure the risk score, we must mitigate them. To m
 
 • **Explainability techniques**: Use interpretable models or post hoc explainers (e.g., LIME, SHAP) to understand and justify AI decisions.
 
-## • Continuous model evaluation and monitoring
+### • Continuous model evaluation and monitoring
 
 • **Red teaming**: Simulate attacks (e.g., prompt injection, adversarial prompts) to test system resilience.
 
@@ -8002,7 +8004,7 @@ risk           stability          failure recovery. Validate outputs under edge 
                                   sensitive relationships, or model misuse.
 ```
 
-## (continued)
+### (continued)
 
 Table 7-8. (continued)
 
@@ -8060,7 +8062,7 @@ representation risk  minority systems in lineage
 
 There are few standard risk management frameworks as well such as NIST AI RMF. Let us study in brief what is this framework and how can we correlate it to standard RAI frameworks.
 
-## NIST AI Risk Management Framework (NIST AI RMF)<sup>10</sup>
+### NIST AI Risk Management Framework (NIST AI RMF)<sup>10</sup>
 
 The **National Institute of Standards and Technology** (NIST) introduced the AI Risk Management Framework (AI RMF) as a voluntary resource to help organizations more effectively manage the risks associated with artificial intelligence systems. Designed to support the integration of trustworthiness throughout the AI life cycle—from design and development to deployment and evaluation—the framework emphasizes minimizing risks to individuals, organizations, and society. Developed through a collaborative, transparent, and consensus-driven process, the AI RMF is built to be flexible and adaptable across industries and use cases. Its central goal is to promote the responsible and ethical development and use of AI by embedding trust and reducing potential harm. The framework is increasingly recognized on a global scale as a key tool for aligning with international AI standards and best practices.
 
@@ -8140,17 +8142,17 @@ Use case        Policy creation, product safety, auditing, Culture shaping, deci
 
 Together, they create a comprehensive AI governance framework which is actionable (NIST’s strength), ethical (responsible AI’s vision), and scalable and auditable for enterprise and regulatory use.
 
-## Conclusion
+### Conclusion
 
 As artificial intelligence continues to evolve and integrate into every facet of our society and business ecosystems, the call for responsible AI is no longer optional—it is existential. In this chapter, we have explored the meaning and mission of responsible AI, underscoring its role in ensuring that AI systems are developed, deployed, and governed in a manner that is ethical, transparent, secure, and aligned with human values. We have also examined the multidimensional harms that irresponsible AI practices can cause—from data privacy violations and systemic bias to reputational damage and societal erosion of trust. The growing demand for responsible AI stems from the need to not only avoid these harms but to build public trust, enhance innovation, and secure long-term value for both organizations and the communities they serve. The principles of responsible AI, while common across domains—such as fairness, accountability, and transparency—are being interpreted and operationalized through unique, contextspecific frameworks by different organizations. Equally critical is the comprehensive understanding and management of AI risks. From technical vulnerabilities and cybersecurity threats to ethical, legal, and human-AI interaction risks, a robust AI risk management strategy is foundational. Through structured risk classification, tiering models, and mitigation strategies, organizations can move from reactive to proactive— and from compliance-driven to value-driven—approaches. Some of the key takeaways for practitioners:
 
-# • Apply NIST RMF principles to map, measure, manage, and govern
+## • Apply NIST RMF principles to map, measure, manage, and govern
 
-## risks across the GenAI life cycle.
+### risks across the GenAI life cycle.
 
 • Integrate fairness and explainability checks directly into model
 
-## development and data pipelines.
+### development and data pipelines.
 
 • Conduct regular audits using tools like model cards, data sheets, or automated testing frameworks to surface emerging risks.
 
@@ -8180,19 +8182,19 @@ The journey to responsible AI is complex, but it is essential—and risk managem
 
 10. [https://www.wiz.io/academy/nist-ai-risk-management-framework](https://www.wiz.io/academy/nist-ai-risk-management-framework); [https://www.auditboard.com/blog/a-checklist-for-the-nist-ai-risk-management-framework/](https://www.auditboard.com/blog/a-checklist-for-the-nist-ai-risk-management-framework/)
 
-## CHAPTER 8
+### CHAPTER 8
 
-## Best Practices
+### Best Practices
 
 In previous chapters, we covered the end-to-end life cycle for an enterprise implementation of a GenAI solution covering design patterns, data preparation, prompt engineering, modeling, evaluation, deployment, risk considerations, and responsible governance. As we conclude, let’s focus on key learnings and takeaways.
 
 Generative AI, large language models (LLMs), and agentic AI have demonstrated remarkable potential and have opened opportunities across domains. However, translating this potential into real-world value requires more than a fine-tuned model or its generative or agentic capabilities; it demands thoughtful orchestration across system design, cost and performance optimization, and responsible governance. This chapter distils our learnings from the implementation of life cycle activities covered in the previous chapters into a set of best practices and acts as a practical guide. We have grouped the key takeaways into three broad areas—design, implementation, and evaluation.
 
-## Design Considerations
+### Design Considerations
 
 In this section, we will focus on key considerations for laying the right foundation.
 
-## Identify Appropriate Use of LLMs
+### Identify Appropriate Use of LLMs
 
 Avoid the trap of force-fitting LLMs where traditional ML or rule-based systems may suffice. The first and foremost step in any solution development journey is problem scoping. It ensures alignment between the problem statement, desired outcome, and required features with the capabilities of generative AI. It’s important to determine at this stage whether LLMs are the right fit. Not every problem needs a generative solution. While GenAI and LLMs come with a powerful set of capabilities, there are some critical trade-offs to consider—inference cost, risk of hallucinations, memory constraints, overall
 
@@ -8226,7 +8228,7 @@ modality support, accuracy, and latency trade-offs to choose best foundational m
 
 Aligning problem scope with business goals and technology constraints enables us to avoid overengineering and ensure a value-driven and manageable solution implementation.
 
-## Modular by Design
+### Modular by Design
 
 Design for long term, the solution must be able to evolve and adapt to changing business needs and advancement in models.
 
@@ -8250,25 +8252,25 @@ Use adapter pattern for language model interaction enabling support for multimod
 
 These design principles will ensure that the solution remains valid, extendable, maintainable, and scalable.
 
-# Security by Design—Prioritize Security, Governance,
+## Security by Design—Prioritize Security, Governance,
 
-## and Compliance
+### and Compliance
 
 As GenAI systems often access and generate sensitive or business-critical data, security considerations must be incorporated into the design. Here are a few key pointers:
 
-## • Enforce role-based access control at each layer:
+### • Enforce role-based access control at each layer:
 
 • Ensure secure access to all layers—data lakes, BLOB storage, vector DB, APIs, and LLM endpoints.
 
 • Use role-based access control (RBAC), managed entities, and cloud-native identity services e.g., Azure Entra ID (formerly known as Azure AD) to govern identity and access.
 
-## • Secure data at rest and in transit:
+### • Secure data at rest and in transit:
 
 • At rest, use server-side encryption for all stored data.
 
-## In transit, ensure TLS encryption is enforced for all
+### In transit, ensure TLS encryption is enforced for all
 
-# communications between the components—APIs, LLM calls, front
+## communications between the components—APIs, LLM calls, front
 
 end, and databases.
 
@@ -8300,27 +8302,27 @@ provided if used for enabling the answer, user ID, timestamp, output and metadat
 
 Always operate with the principle of least privilege. Grant only the minimum necessary access at each layer—data stores, UI, model, services, and APIs. Never assume trust between services.
 
-## Design for What Matters—Latency, Accuracy, or Resilience
+### Design for What Matters—Latency, Accuracy, or Resilience
 
 Prioritize and optimize based on what matters the most for your use case, whether it’s delivering faster and quicker responses or generating accurate output. **Latency—critical use cases:**
 
 • Use smaller and quantized models for your tasks, such as text-
 
-## embedding-3-small for fast vectorization.
+### embedding-3-small for fast vectorization.
 
 • Prefer lightweight optimized model, e.g., GPT-4o-mini, for low-
 
-## latency environments when full model precision isn’t required.
+### latency environments when full model precision isn’t required.
 
 • Minimize token input—use techniques like relevant context filtering, summary chaining, and memory pruning.
 
 • Parallelize retrievals—use async calls for multiindex or multisource retrieval.
 
-## Accuracy—critical use cases:
+### Accuracy—critical use cases:
 
-# • Fine-tune or instruct-tune models on domain-specific data. • Use multipass reasoning and self-verification, e.g., ask LLM to validate its own answer or apply “chain-of-thought” prompting. • Prioritize high-quality RAG indexes by incorporating metadata filtering and semantic scoring techniques to improve retrieval
+## • Fine-tune or instruct-tune models on domain-specific data. • Use multipass reasoning and self-verification, e.g., ask LLM to validate its own answer or apply “chain-of-thought” prompting. • Prioritize high-quality RAG indexes by incorporating metadata filtering and semantic scoring techniques to improve retrieval
 
-## accuracy and relevance.
+### accuracy and relevance.
 
 Let’s take an example to understand how we measure ROI of multipass reasoning:
 
@@ -8347,13 +8349,13 @@ Few high-value applications—such as contract analysis, compliance checks, fina
 
 **Resilience and evolution use cases:**
 
-# • Build pipelines to retrain or reprompt based on failure patterns. • Automate benchmark regression on every new release. • Use rule-based backups or routing to alternative sources/models when confidence is lower than the defined threshold.
+## • Build pipelines to retrain or reprompt based on failure patterns. • Automate benchmark regression on every new release. • Use rule-based backups or routing to alternative sources/models when confidence is lower than the defined threshold.
 
-## Implementation Considerations
+### Implementation Considerations
 
 In this section, we will cover key implementation choices to ensure that the system remains performant and maintainable.
 
-## LLM Inference Strategies
+### LLM Inference Strategies
 
 Large language models (LLMs), while powerful, are computationally intensive and introduce inherent latency and infrastructure overheads. Implement a layered approach that streamlines LLM calls and prioritizes operations like database searches and cache
 
@@ -8367,19 +8369,19 @@ This approach ensures optimal utilization of computational resources and enhance
 
 • Bypass LLMs when
 
-# • A valid vector store result exists in the cache such as Redis. • Answer can be fetched directly from a structured database (e.g.,
+## • A valid vector store result exists in the cache such as Redis. • Answer can be fetched directly from a structured database (e.g.,
 
-## Snowflake).
+### Snowflake).
 
-## • Responses can be generated by prewritten functions.
+### • Responses can be generated by prewritten functions.
 
 To further optimize LLM usage, set RPM (requests per minute) and TPM (token per minute) thresholds to avoid overloading the inference endpoint.
 
-## Retrieval and Multiindexing—Store Better to Retrieve Better
+### Retrieval and Multiindexing—Store Better to Retrieve Better
 
 In retrieval-augmented generation (RAG)–based GenAI solutions, what you retrieve is only as good as what (and how) you’ve stored. Retrieval quality directly impacts the model’s accuracy, hallucination rate, latency, and relevance. Few ways to ensure highquality retrieval:
 
-## • Use separate indexes for different topics, data type, or function (e.g., product docs, troubleshooting guides) rather than storing all documents in a single monolithic index. Separate indexes enable faster and more targeted querying. This approach improves retrieval
+### • Use separate indexes for different topics, data type, or function (e.g., product docs, troubleshooting guides) rather than storing all documents in a single monolithic index. Separate indexes enable faster and more targeted querying. This approach improves retrieval
 
 performance, reduces unnecessary hits, and scales well as data grows.
 
@@ -8403,7 +8405,7 @@ diagrams midway.
 
 **Figure 8-1.** Conceptual Index Routing Flow
 
-## Ensure Up-to-Date and Relevant Data
+### Ensure Up-to-Date and Relevant Data
 
 This is a foundational requirement for production grade systems as it directly influences the reliability and trustworthiness of the system. Here are some key things to keep in mind:
 
@@ -8419,7 +8421,7 @@ This is a foundational requirement for production grade systems as it directly i
 
 • If data is cached, ensure that it is cleared or refreshed when the underlying content is changed.
 
-## Build Self-Regulating and Auditable Systems
+### Build Self-Regulating and Auditable Systems
 
 In industries such as healthcare, finance, and legal services, the need for transparency, auditability, accountability, and explainability becomes important. While implementing use cases for such highly regulated industries, it is critical for GenAI systems to explain themselves and track the origin of any generated text. Explainability and observability must be designed in the system from the start. Here are a few key practices to keep in mind:
 
@@ -8431,7 +8433,7 @@ Use system prompts or chain-of-thought prompts to generate rationale for traces.
 
 • Maintain metadata fields such as “modified by,” “modified on,” “created by,” and “created on.” This will help in root cause analysis during content disputes.
 
-# Build for Operational Adaptability and Self-Evolution
+## Build for Operational Adaptability and Self-Evolution
 
 Finally, as the underlying data, business context, or user expectations evolve, the system should be able to adapt and evolve without complete redesign. While modular design lays the foundation, adaptability ensures the system evolves to the changes as operationalized. Here are a few key pointers to enable adaptability:
 
@@ -8445,17 +8447,17 @@ Finally, as the underlying data, business context, or user expectations evolve, 
 
 • Enable reconfigurability—store parameters, feature flags, etc., in config files or dynamic stores such as Azure App Configuration to help the operational team evolve the system post deployment without relying on engineering cycles.
 
-## Enable pluggable deployment of new logic, integration, or enhancements without disrupting the core pipeline—architect components to support runtime plugins. Allow runtime configuration that can be enabled or disabled through an administrative interface without the need of code deployment, e.g., swap chunking logic for
+### Enable pluggable deployment of new logic, integration, or enhancements without disrupting the core pipeline—architect components to support runtime plugins. Allow runtime configuration that can be enabled or disabled through an administrative interface without the need of code deployment, e.g., swap chunking logic for
 
 different document types via a plugin defined in a configuration file.
 
 • Support rapid experimentation by building a test mode to plug in new modules or models and compare output against current production logic for A/B or shadow evaluation.
 
-## Evaluation Considerations
+### Evaluation Considerations
 
 In this section, we will cover key pointers to ensure that the system remains effective and evolves with real-world interaction.
 
-# Enable Continuous Evaluation to Monitor Performance
+## Enable Continuous Evaluation to Monitor Performance
 
 Continuous evaluation ensures that the system maintains its expected quality, mitigates drifts, and adapts to evolving user needs. It will help catch issues proactively and provide relevant insights to improve the system. Here are some recommended practices that you should follow:
 
@@ -8471,7 +8473,7 @@ Continuous evaluation ensures that the system maintains its expected quality, mi
 
 • Integrate bias detection, content safety checks, and fairness audits.
 
-## Active Learning—Let the Model Learn As It Works
+### Active Learning—Let the Model Learn As It Works
 
 Active learning helps improve the models iteratively by learning from its errors or uncertain responses with human help. This will ensure that the system is learning continuously and is not stuck with the learning present at launch. As we deploy in a production environment, it becomes important that the solution functions properly by learning from real-world interaction and feedback, improving over time and becoming more resilient and effective. Key practices include
 
@@ -8481,13 +8483,13 @@ Active learning helps improve the models iteratively by learning from its errors
 
 • **Remediation**: Fine-tune or re-RAG:
 
-# • If errors are pattern-based, use the flagged examples to fine-tune the model using services like Azure OpenAI’s fine-tuning APIs. • If errors are retrieval-based, e.g., missing or irrelevant documents, enrich the index or improve chunking and metadata.
+## • If errors are pattern-based, use the flagged examples to fine-tune the model using services like Azure OpenAI’s fine-tuning APIs. • If errors are retrieval-based, e.g., missing or irrelevant documents, enrich the index or improve chunking and metadata.
 
 • **Align remediation to product sprint cycle**: Align retraining with
 
-## Agile workflows, e.g., run shadow evaluations daily, collect and aggregate error labels weekly and then retrain/reindex in sync with the product sprint reviews biweekly.
+### Agile workflows, e.g., run shadow evaluations daily, collect and aggregate error labels weekly and then retrain/reindex in sync with the product sprint reviews biweekly.
 
-## Conclusion
+### Conclusion
 
 As we conclude, it’s important to note that building solutions with new and emerging technologies like generative AI requires striking the right balance between the capabilities it offers and best practices to ensure that the developed solution is enterprise ready. Operationalizing a solution in the enterprise goes beyond building isolated demos and creating quick prototypes; it’s about developing solutions that are reliable, secure, and adaptable at scale. While foundational models provide significant opportunities, lasting enterprise value is achieved through thoughtful design, comprehensive evaluation, and responsible deployment.
 

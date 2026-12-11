@@ -1,12 +1,14 @@
-![](assets/cover.png)
+# Agentic AI Data Architectures: How Distributed SQL Unifies Enterprise Scale and AI-Native Application Design
 
 ![](assets/cover.png)
 
-# PingCAP
+![](assets/cover.png)
+
+## PingCAP
 
 [![](assets/tidb.png)](https://www.pingcap.com/tidb/cloud/?utm_source=media_content_syndication&utm_medium=paid_media&utm_campaign=FY26Q3_OReilly_Report_OnePageAd&utm_content=AgenticAI&utm_term=one_page_ad)
 
-# Agentic AI Data Architectures
+## Agentic AI Data Architectures
 
 by Blaize Stewart and Ed Huang
 
@@ -32,7 +34,7 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 
 <!--Add additional revdate spans below as needed.-->
 
-# Revision History for the First Edition
+## Revision History for the First Edition
 
 - 2026-01-15: First Release
 
@@ -49,7 +51,7 @@ This work is part of a collaboration between O’Reilly and PingCAP. See our [st
 
 \[LSI\]
 
-# Chapter 1. What Is Agentic AI and Why Memory Matters
+## Chapter 1. What Is Agentic AI and Why Memory Matters
 
 If generative AI chat is a recipe book, then agentic AI is a personal chef. A recipe book offers countless instructions, but it cannot decide what meal makes sense for you today, nor can it adapt when your pantry is missing key ingredients. A chef, by contrast, knows your preferences, remembers what you liked last week, and keeps track of what is in the fridge and what has gone bad. The chef’s value is greater than just preparing a single meal, because the chef draws on memory and experience to provide consistency and care over time.
 
@@ -57,7 +59,7 @@ This is the same distinction emerging in artificial intelligence. Generative AI 
 
 For this to be possible, memory is the key. Without it, a chef will forget your allergies, serve the same dish every day, or waste ingredients by overlooking what is already on hand. Likewise, AI agents without memory lose context, repeat mistakes, and fail to act beyond the immediate request. Building memory into AI is not optional. It is what enables persistence, adaptation, and continuity. In technical terms, agentic AI refers to systems that combine a large language model (LLM) with structured components such as memory stores, retrieval mechanisms, and planning modules. These systems integrate past interactions, data retrieval, and decision making to act coherently over time rather than simply respond to prompts. In other words, memory transforms AI from a reactive generator into an adaptive agent. For agents to act coherently at scale, their memories must be consistent, accessible, and resilient across distributed systems. This is where distributed SQL becomes crucial. Agentic AI depends on a data infrastructure that can synchronize knowledge, preserve state, and ensure reliability even as demands grow. Chapter 2 explores how distributed SQL provides this foundation; but for now, we will focus on understanding agentic AI and what problems it creates for memory.
 
-# What Makes AI “Agentic”?
+## What Makes AI “Agentic”?
 
 As its name implies, the heart of agentic AI is *agency*. Agency is the capacity to act with a degree of autonomy on behalf of a user or a system. It implies intelligent response, but to accomplish these responses, agentic systems need to perceive, reason, act, and learn.<sup>1</sup> A regular machine learning model is static and task-specific. It takes input, produces output, and stops. It does not decide what to do next or remember why it did something before. For example, a model might classify an image, generate text, or predict a value, but it does not act beyond that single function. Agentic AI builds on these more static models by incorporating memory. Agentic systems are composed of four basic ideas:
 
@@ -75,11 +77,11 @@ Agentic AI continuously improves by ingesting feedback, which forms a feedback l
 
 This perceive/reason/act/learn loop is where agentic AI deviates from a chat system like ChatGPT. ChatGPT is primarily reactive: it produces fluent, useful responses within the boundaries of a conversation, but it does not carry objectives forward once the exchange ends. An agent, by contrast, retains goals and acts on them, even across multiple steps and systems. ChatGPT can describe how to book a flight; an agentic AI can actually search flight options, compare them against constraints, and make a booking. The difference is between a conversational assistant and an autonomous actor in both information and execution.
 
-# The Limits of Models
+## The Limits of Models
 
 Enterprise AI is no longer limited by model size, but rather by how effectively memory is used. The real challenge lies not in computational power or parameter counts, but in integrating, organizing, and applying knowledge with continuity. The question is whether systems can recall the right information at the right time and maintain coherence across tasks, contexts, and interactions. The future of productive AI will be defined less by ever-larger models and more by unified, adaptive, and reliable memory architectures.
 
-## Diminishing Returns on Model Size
+### Diminishing Returns on Model Size
 
 For enterprise applications of agentic AI, the real bottleneck is not the raw size of the underlying model but its ability to remember, retrieve, and reuse the right information at the right time.
 
@@ -87,7 +89,7 @@ For enterprise applications of agentic AI, the real bottleneck is not the raw si
 
 But there is a catch: returns diminish as models get bigger. Going from a small model to a medium one gives a huge jump in accuracy. Going from a very large model to an even larger one gives only a small improvement, despite the costs skyrocketing. A 70-billion parameter model trained on outdated or shallow data will perform worse than a smaller model that has access to a broad, high-quality, and timely dataset. The famous Chinchilla model and subsequent study confirmed this by showing that a mid-sized model trained on much more data outperformed much larger models trained on less.<sup>2</sup> The insight was clear: better knowledge, not bigger models, makes all the difference.
 
-## The Importance of Context
+### The Importance of Context
 
 Research further shows that in-context information, supplied through prompts, is treated differently by LLMs than knowledge embedded in their weights. For example, transformers often use context to generalize by analogy or example, while their internal parameters encode more abstract, rule-like patterns. This distinction uncovers the power of external context provided at inference time. It can shape reasoning and guide behavior in ways static weights cannot.<sup>3</sup>
 
@@ -95,21 +97,21 @@ Of course, reliance on external knowledge introduces its own challenges. LLMs ma
 
 This broader challenge is what some are beginning to call *context engineering*, which is the deliberate design of how context is created, maintained, and applied to shape reasoning.<sup>4</sup> Within this view, “memory” becomes the durable substrate of context, providing more than just raw recall of what has been said. Memory is also the structured record of what was known, when it was known, and why it mattered for action. In essence, the weight of evidence shows relying on external content supplied at inference time from up-to-date, relevant sources tends to yield more reliable and contextually accurate outputs than depending solely on what’s embedded in a model’s internal weights.<sup>5</sup>
 
-# Memory: Persistence Across Time
+## Memory: Persistence Across Time
 
 Context alone is insufficient if it disappears at the end of a session, which is why memory becomes critical. Stateless models treat every prompt as if it exists in isolation, even when they simulate continuity, such as a conversational window in an application (historically, like ChatGPT): once the conversation ends, that state is lost. The result is a brittle form of interaction that cannot build cumulative knowledge, highlighting the need for memory beyond the chat itself.
 
 An agentic AI system, by contrast, can recall prior decisions, user preferences, constraints, and intermediate outputs. It can carry these outputs forward into future interactions and adapt its reasoning as new information arises.
 
-## Short-Term Memory
+### Short-Term Memory
 
 Short-term, or working, memory refers to the system’s ability to hold and use information within the scope of a single task or conversation. It allows the AI to keep track of what has just been said or done so that the interaction feels coherent. For example, when a user asks a travel-planning agent about flights to Paris and then follows up with “make that London instead,” working memory ensures that “that” refers to the flight search rather than requiring the user to restate the entire request. Without this form of memory, interactions would reset at every turn, forcing users to repeat themselves.
 
-## Long-Term Memory
+### Long-Term Memory
 
 Long-term memory extends persistence beyond the boundaries of a single session. This enables the system to retain knowledge and preferences over days, weeks, or months. For instance, an enterprise support agent might remember that a customer has previously struggled with software licensing issues and proactively check for those problems in future interactions. Or a personal health agent might track ongoing dietary habits over time, providing tailored recommendations based on accumulated history. This kind of memory moves the system closer to acting like a trusted collaborator rather than a disposable interface.
 
-## Episodic Memory
+### Episodic Memory
 
 Episodic memory captures sequences of events and their outcomes, allowing the agent to reflect on what worked and what failed. This is particularly valuable for agents that must plan and adapt. For example, a supply-chain management agent might record that rerouting shipments through a particular hub consistently led to delays. By remembering not just the fact but the sequence of actions and results, the system can learn from experience, avoid repeating errors, and refine strategies for future tasks.
 
@@ -117,17 +119,17 @@ Episodic memory thus gives the agent the ability to treat prior attempts as less
 
 But lessons learned and experiences accumulated from memory are only as useful as the systems that can store, retrieve, and apply them consistently. Without the right underlying storage systems, memory becomes fragmented, inaccessible, or too slow to influence real-time decisions. This is where the limits of traditional enterprise data systems become evident.
 
-# Why Traditional Data Architecture Falls Short
+## Why Traditional Data Architecture Falls Short
 
 As agentic AI matures, one of the biggest hurdles is data infrastructure. The very systems that have underpinned enterprise computing for decades were built for static queries, predictable loads, and narrow definitions of state. Agentic AI, by contrast, thrives on fluid reasoning across persisted memory and real-time access to knowledge. This fundamental mismatch makes it necessary to examine why traditional data infrastructure cannot keep pace, and why new architectures are required to support continuity, adaptability, and scale in the agentic era.
 
-## How AI Development Outpaced Data Architecture
+### How AI Development Outpaced Data Architecture
 
 Large language model adoption began with prompt engineering, where users shaped inputs to guide stateless systems; but relying on context as the only form of memory quickly revealed its limits. This limitation drove the rise of agentic AI, which moves beyond single prompts by decomposing tasks, orchestrating steps, and maintaining continuity, thus enabling workflows like research assistance without constant user input. Multiagent ecosystems extend this further, allowing specialized agents to collaborate like teams. Yet this collaboration introduces new challenges from fragmented data across relational databases, knowledge bases, and vector stores, which can lead to latency, inconsistency, and stale information.
 
 While models and frameworks have advanced, enterprise infrastructure remains oriented around batch jobs and predictable queries, leaving a gap between agentic AI’s potential and the continuity, integration, and adaptability its memory systems require.
 
-## The Misalignment of Stateless Infrastructure and Memory
+### The Misalignment of Stateless Infrastructure and Memory
 
 Multiagent systems introduced the need for memory, but there is significant friction between how traditional databases and agentic AI manage state. Conventional systems excel at transactional state by recording discrete, consistent snapshots of events such as financial transactions or account updates. This kind of state is reliable but static, treating each entry as an isolated photograph in a camera roll.
 
@@ -135,7 +137,7 @@ Agentic AI, by contrast, depends on evolving state that is a continuous sequence
 
 While stateless, transactional systems can approximate continuity with mechanisms like session tables, caches, or orchestration layers, these are brittle work-arounds not designed for inference-driven workloads. The result shows up in practical failures: conversational resets, planning agents that lose track of subtasks, or bots that give inconsistent responses because context was not preserved. In short, traditional databases provide excellent static records, but they cannot natively sustain the adaptive, fluid memory that agentic AI requires.
 
-# Toward Memory as Infrastructure
+## Toward Memory as Infrastructure
 
 If memory is what grants agents the capacity to act with persistence and purpose, then infrastructure is what determines whether that capacity can endure. Memory cannot be left to chance or patched together from tools that were never intended to sustain it. It must rest on foundations specifically designed to preserve continuity, integrate context, and adapt as objectives change. Just as no chef can serve reliably in a kitchen without order, equipment, and flow, no agent can serve effectively without an environment built for memory.
 
@@ -151,7 +153,7 @@ The question is not whether memory matters, but how infrastructure must evolve t
 
 <sup>5</sup> Aakash Gupta, [“Context Engineering: The Evolution Beyond Prompt Engineering That’s Revolutionizing AI Agent Development”](https://oreil.ly/jZwGq), *Medium*, July 16, 2025.
 
-# Chapter 2. Memory as Infrastructure
+## Chapter 2. Memory as Infrastructure
 
 Chapter 1 established that perhaps the biggest obstacle to enterprise AI is not access to models but access to data. And for agentic AI, part of that data is memory. Memory spans contracts, logs, events, and metrics, forming the substrate of every decision. When unified, it enables coordination; when fragmented, intelligence stalls. Treating memory as infrastructure shifts AI from experimental to operational capability.
 
@@ -159,21 +161,21 @@ Memory gives agents a stable way to find facts, interpret meaning, carry context
 
 The next step is to confront the problems caused by fragmented data ecosystems and see why distributed SQL offers the path toward the consistency and scale that memory-driven AI requires.
 
-# The Fragmented Data Ecosystem
+## The Fragmented Data Ecosystem
 
 Enterprises rely on data in many forms, from rigidly structured transactions to loosely organized documents and time-sensitive signals unfolding across events. Each type of data carries distinct strengths and limitations, yet all must be integrated into a coherent substrate for agents to operate with continuity. Understanding this requires a closer examination of the types of data—structured, unstructured, and temporal—that compose the enterprise ecosystem.
 
-## Structured Data
+### Structured Data
 
 *Structured data* (comprising facts, transactions, and metadata) anchors agentic AI in reliable, auditable, and precise truths. Currently, only about 20% of enterprise data is structured,<sup>1</sup> yet it plays an outsized role in training machine learning models and enabling classification, regression, and predictive accuracy. Its well-defined format allows agents to ground reasoning with clarity. A transactional record confirms that an event occurred at a given time, while a sensor threshold breach signals a precise condition. In essence, structured data functions like immutable digital laws, necessary for triggering actions, ensuring compliance, and maintaining consistency in AI decision making.<sup>2</sup>
 
-## Unstructured Data
+### Unstructured Data
 
 *Unstructured data* (spanning documents, conversations, logs, images, and more) represents the vast majority of organizational knowledge. While structured data offers clarity, unstructured data holds nuance, such as tone, intent, and context. Embedding and interpreting these inputs unlocks deeper meaning, enabling agents to comprehend not only what occurred, but why it matters.
 
 Despite its volume and importance, many organizations struggle to leverage unstructured data effectively. Effectively processing this data through semantic embeddings and retrieval systems is essential for agents to be able to resolve ambiguity, bridge context gaps, and adapt decisions to subtle human and institutional nuances.
 
-## Temporal Continuity
+### Temporal Continuity
 
 *Temporal continuity* enables agentic AI to recall, adapt, and act over time. Three key mechanisms make this possible:
 
@@ -190,19 +192,19 @@ Still, episodic memory also introduces new risks, such as unpredictability, rete
 
 Structured, unstructured, and temporal data form the raw material of agentic AI. Each type plays a critical role, but their differences are mirrored in the systems built to store them, namely relational databases for structured facts, content repositories for documents, vector stores for embeddings, and specialized pipelines for time-sensitive events. These fragmented memory stacks evolved independently, optimized for narrow workloads rather than cross-cutting memory. When agents must reason fluidly across all three, the result is not seamless intelligence but friction that exposes points of failure.
 
-# Common Failure Modes with Fragmented Memory Stacks
+## Common Failure Modes with Fragmented Memory Stacks
 
 The very features that make these agentic AI systems powerful with multimodal knowledge flows, iterative reasoning, and adaptive orchestration also create new vulnerabilities. Memory fragments across silos, reasoning slows under its own weight, and operations strain against immature tooling. These are not bugs in a single component but systemic tensions that arise when intelligence depends on many moving parts working together in real time. Without coherence, accessibility, and control, agentic AI risks sounding intelligent while acting unpredictably.
 
 In agentic AI systems, knowledge flows in from many directions. There is structured data, such as SQL tables, alongside unstructured embeddings in vector silos derived from images, videos, audio, and text. Left unmanaged, these streams create an environment where agents reason without clear or consistent signposts.
 
-## The Latency Trap in Agentic AI
+### The Latency Trap in Agentic AI
 
 Multihop reasoning, where agents plan, retrieve, act, and reflect in cycles, is central to agentic AI, but it comes with trade-offs. Each loop adds latency that can outweigh the speed of traditional pipelines, making persistence feel like delay. The problem worsens when memory spans multiple systems, such as vector stores, SQL databases, and caches, which introduce costly handoffs and inconsistent results. Queries that traverse several backends accumulate latency while raising the risk of mismatches.
 
 Developers often attempt to mitigate these problems with techniques such as adaptive looping, cascading models, partial parallelization, or aggressive caching.<sup>4</sup> Each of these can shave off some latency or improve precision in specific contexts, but they do so by layering more orchestration atop an already complex stack. The result is a system that may perform better in the short term but is increasingly fragile in the long run. Every handoff (deciding which model to call, which store to query, or when to stop iterating) becomes a new point of failure.
 
-## Scaling Limits of Legacy Systems
+### Scaling Limits of Legacy Systems
 
 Legacy systems, like monolithic databases, on-premises servers, or early-generation cloud architectures, often falter under the unique demands of inference-driven workloads. Traditional infrastructures are designed for predictable query volumes and batch processing, where scaling can be planned in advance. Agentic AI, however, introduces spiky workloads because of the way inferencing works. An agent may suddenly need to query thousands of records, apply semantic filters, and join results in real time, only to sit idle moments later.
 
@@ -210,7 +212,7 @@ Conventional, inelastic architectures struggle with this volatility. They cannot
 
 The tension between throughput and freshness is particularly acute. High throughput systems can serve many queries quickly but often rely on stale caches or relaxed consistency. Systems tuned for freshness, by contrast, may slow under load, introducing bottlenecks. For agents, this trade-off is unacceptable. Reasoning quality depends on both speed and accuracy. A fraud detection agent, for example, must analyze transactions as they occur, not hours later, and it must do so without collapsing under the weight of millions of queries. Meeting this dual requirement pushes beyond what legacy systems were designed to deliver.
 
-## Operational Complexity: Orchestration Fragility, Monitoring Blind Spots
+### Operational Complexity: Orchestration Fragility, Monitoring Blind Spots
 
 Running agentic AI is hard because the ecosystem for managing these systems is still immature. Unlike microservices, which have the benefit of Kubernetes and other well-established orchestration frameworks, agentic systems lack a comparable “Kubernetes for agents” (although there have been some attempts to bridge this gap with things like LLM meshes), but that only answers the computational side, not the storage.<sup>5</sup> Tooling for deployment, scaling, and monitoring exists, but it is fragmented, experimental, and often stitched together by hand. This makes it harder to ensure predictable performance as systems grow.
 
@@ -224,7 +226,7 @@ Agentic AI reframes the challenge of artificial intelligence from being primaril
 
 The mandate is clear. The success of agentic AI will hinge less on what the models themselves can generate and more on whether organizations can provide the foundations that allow those models to act with continuity, coherence, and trustworthiness.
 
-# The Case for Distributed SQL
+## The Case for Distributed SQL
 
 The shortcomings of traditional infrastructure show the need for a different foundation that is not constrained by rigid transactional models, fragmented retrieval pipelines, or brittle scaling assumptions. Distributed SQL has emerged as one of the most promising solutions to avoid these problems. It extends the proven strengths of relational databases into a distributed, multimodal context, thus offering a path toward unifying retrieval, preserving continuity, and sustaining the workloads that define agentic AI.
 
@@ -236,23 +238,23 @@ When a SQL database is distributed across multiple nodes, it must contend with t
 
 Distributed SQL systems typically favor consistency over availability, using consensus protocols to safeguard data integrity even if responsiveness drops during failures. For many agentic AI workloads, this consistency-first approach is vital, as agents often depend on synchronized memory and coherent state to coordinate reasoning and make reliable decisions. However, not all agents require strict consistency. Some thrive on perfect coherence, while others benefit from immediacy. Distributed SQL provides the flexibility to navigate this trade-off, thus making it a strong foundation for a wide range of agentic applications.
 
-## A Unified Retrieval Foundation
+### A Unified Retrieval Foundation
 
 As agents advance to handle more complex tasks, the long-standing separation between transactional and semantic data systems is becoming a weakness. Traditionally, relational databases managed structured information such as financial transactions and customer records, while vector stores were added to support semantic retrieval of unstructured data like documents and embeddings. This split creates fragmentation, forcing agents to coordinate across multiple backends and introducing both latency and inconsistency.
 
 Distributed SQL does not inherently provide vector search, but many platforms are beginning to integrate it either natively or through extensions. This development is significant. With vector capabilities, distributed SQL becomes a unified foundation where transactional accuracy and semantic similarity searches operate side by side.
 
-## Declarative Power of SQL for Agentic Retrieval
+### Declarative Power of SQL for Agentic Retrieval
 
 SQL might seem antiquated, but SQL’s declarative nature remains one of the most powerful assets in enterprise computing. Distributed SQL extends this familiar paradigm into the agentic era by enabling agents to make both transactional queries and, when vector search is incorporated, semantic similarity searches in a unified syntax. This fusion enables enterprises to leverage their existing governance, tooling, and workforce expertise while also unlocking new forms of AI-native retrieval.
 
 For agents, the combination of declarative precision and semantic flexibility is essential because they can filter, join, and aggregate with accuracy, while simultaneously reasoning about meaning and context. Distributed SQL preserves the strengths of relational querying while adapting it to the needs of agentic AI by creating an infrastructure that remains both forward-compatible and grounded in decades of proven practice.
 
-## Elasticity
+### Elasticity
 
 Agentic AI workloads are inherently volatile. Distributed SQL systems are designed to meet spiky demand by scaling horizontally across clusters of nodes to provide capacity when demand spikes and retracting when workloads diminish. This elasticity makes retrieval remain performant even under surging inference-driven demand. Organizations may support many agents acting concurrently without sacrificing speed or reliability.
 
-# With Agentic Apps, Distributed SQL Wins
+## With Agentic Apps, Distributed SQL Wins
 
 AI agents now autonomously plan workflows, write code, generate content, test ideas, mutate data, and coordinate with other agents without human intervention. These applications behave less like static programs and more like living systems that are adaptive, iterative, and constantly evolving. They create new components, spawn subagents, alter schemas, and maintain long-running state as they pursue objectives.
 
@@ -268,7 +270,7 @@ The workload patterns of agentic systems are chaotic by nature. An agent may sit
 
 There is also an economic dimension to this story. Agentic systems are autonomous in that they generate their own tasks and queries. Distributed SQL platforms, however, typically include granular usage accounting, transparent metering, and resource budgeting tools that make each unit of consumption traceable. When the platform exposes these cost signals back to the agents themselves, they can adjust their strategies, optimize their queries, or alter the timing of their work in response. Over time, agents begin to self-regulate based on economic feedback, a capability that is only possible when the data layer provides clear, actionable telemetry. With all of these shifts in application behavior, distributed SQL is the only database paradigm designed to operate at the same level of flexibility and dynamism.
 
-# Infrastructure as a Platform for Doing More
+## Infrastructure as a Platform for Doing More
 
 Infrastructure provides the foundation, but a foundation by itself does not complete the structure. Memory systems, distributed databases, and retrieval layers establish the conditions for coherence, scale, and resilience, yet they remain only potential until harnessed by effective patterns. Distributed SQL plays a central role here, unifying data consistency across stores so that agents can rely on a stable substrate for retrieval and reasoning. Agentic AI is not advanced by storage mechanisms alone, but by the ways those mechanisms are orchestrated into adaptive retrieval strategies that make continuity actionable. Just as roads enable travel only when routes are planned and vehicles know how to navigate them, infrastructure for memory enables intelligence only when patterns guide its use. The next chapter explores these patterns and how agents use them to perceive, reason, act, and learn through infrastructures deliberately designed to support them.
 
@@ -282,23 +284,23 @@ Infrastructure provides the foundation, but a foundation by itself does not comp
 
 <sup>5</sup> Clément Stenac, [“The LLM Mesh: A Common Backbone for Generative AI Applications”](https://oreil.ly/BIxxR), Dataiku (blog), September 23, 2023.
 
-# Chapter 3. Beyond Storage: Patterns for Agentic Applications
+## Chapter 3. Beyond Storage: Patterns for Agentic Applications
 
 Chapter 2 framed distributed SQL as more than a storage technology positioned as the backbone of memory systems that unify meaning and truth. Having established this foundation, the next step is to explore how such capabilities are used in practice. Atop the different data stores apps apply patterns, repeatable strategies that apply distributed SQL to the challenges of agentic AI. Each pattern demonstrates how infrastructure becomes intelligence, transforming distributed SQL from a theoretical substrate into a practical framework for adaptive reasoning.
 
-# Beyond Storage: Semantic and Transactional Patterns
+## Beyond Storage: Semantic and Transactional Patterns
 
 With an infrastructure foundation in place, the next step is to examine the most basic query patterns that illustrate how distributed SQL binds meaning and truth together. These patterns show how vectors and transactions, once handled in isolation, can now be joined within a single query fabric. Semantics and facts in distributed SQL are not separate, so they can interact natively, producing results that are both contextually rich and operationally valid. This convergence of SQL and semantic retrieval marks the entry point for practical design for many of the patterns that follow, where retrieval begins to look less like isolated lookups and more like coherent memory. Here are three patterns for how SQL and semantic retrieval work together.
 
-## Semantic-Transactional Join
+### Semantic-Transactional Join
 
 This pattern combines vector similarity search with relational filters, narrowing results by enforcing factual conditions alongside semantic matches. For example, a support agent might retrieve cases similar to a new ticket but only from active accounts (`WHERE status='active'`). Research on hybrid search shows that such filtering improves precision by excluding semantically relevant but operationally invalid results. In enterprise settings, it strengthens explainability and auditability by grounding semantic reasoning in authoritative facts.<sup>1</sup>
 
-## Contextual Fact Augmentation
+### Contextual Fact Augmentation
 
 In this pattern, embeddings are enriched with structured data rather than filtered by it. For instance, a sales assistant might pair similar past conversations with details like renewal dates, account size, or region. Joining embeddings with these attributes in a distributed SQL query makes an assistant gain both narrative similarity and factual context. Research on retrieval-augmented generation shows that combining unstructured and structured signals improves accuracy and reduces hallucinations.<sup>2,</sup> <sup>3</sup>
 
-## Probabilistic Joins for Ambiguous Context
+### Probabilistic Joins for Ambiguous Context
 
 This pattern expands traditional SQL joins with fuzzy or probabilistic matching, which is especially useful when identities or relationships are uncertain. When combined with semantic search, agents can reason over graded confidence levels instead of binary matches. It works this way:
 
@@ -312,7 +314,7 @@ This pattern is powerful in domains like fraud detection, entity resolution, and
 
 Semantic-transactional joins, contextual fact augmentation, and probabilistic joins establish how distributed SQL unifies semantics and transactions, but retrieval alone does not satisfy the demands of agentic AI. Agents must also act on information that is both immediate and contextual, drawing from the present state of the world while recognizing broader patterns over time. This is where processing transactions and analytics in the same system becomes essential. The next section turns to patterns that demonstrate how immediacy and history can be fused into a single decision-making substrate.
 
-# Mixed Workloads: Blending Real-Time Inference with Up-To-Date Context
+## Mixed Workloads: Blending Real-Time Inference with Up-To-Date Context
 
 Agentic AI requires decisions that are both immediate and informed. This dual demand highlights the value of *mixed workload processing,*<sup>5</sup> where online transactional and analytical queries run together in a single distributed SQL system. *Online transaction processing* (OLTP) handles fast, fine-grained transactions. These transactions provide the ground truth of the system; that is, the state of the world at the present moment. *Online analytical processing* (OLAP), by contrast, looks across historical data to identify patterns, trends, and anomalies.
 
@@ -320,7 +322,7 @@ Traditionally, OLTP and OLAP were separated into different systems, with the for
 
 Distributed SQL databases like TiDB make this possible using Raft-based consensus that ensures transactional consistency, while a columnar engine supports analytical queries.<sup>6</sup> The value of mixed workload processing for agentic AI lies in patterns that actively merge immediacy with perspective. Two such patterns include *sliding window context* and *microbatch refresh*.
 
-## Sliding Window Context
+### Sliding Window Context
 
 In many agentic scenarios, agents must weigh both the latest event stream and long-term historical behavior. As shown in Figure 3-1, a sliding window provides this dual view by maintaining a moving slice of the most recent data alongside aggregated measures across longer horizons. This enables real-time inference that is tempered by context.
 
@@ -332,7 +334,7 @@ This view lets agentic AI respond to current signals without losing contextual g
 
 In cybersecurity, a failed login on its own may not appear suspicious. Yet when placed in context, such as dozens of failed attempts from the same IP within minutes or an unusual location compared to historical behavior, the risk becomes clearer. Mixed workload processing supports this by analyzing real-time login events alongside historical aggregates within a single distributed SQL system. Studies on mixed workloads show that this fusion of immediate and long-term data is highly effective for anomaly detection and fraud prevention, where speed and historical grounding must work together.<sup>7</sup>
 
-## Microbatch Refresh
+### Microbatch Refresh
 
 Microbatch refresh addresses the tension between real-time streaming and batch analytics in agentic AI. Instead of continuously updating analytical views (which can overwhelm the system) or relying on large, delayed ETL (extract, transform, load) jobs (which introduce staleness) microbatch refresh processes small increments of new data at frequent intervals, such as every few seconds or minutes, as shown in Figure 3-2.
 
@@ -360,11 +362,11 @@ When batches fail or are delayed, the system should fall back to the last succes
 
 The patterns explored so far have focused on building structures that keep data fresh, consistent, and analytically accessible. They ensure that what agents draw upon is timely and trustworthy, reducing the fragility of pipelines and eliminating the lag between transactions and insights. Yet structures alone do not create intelligence. To become useful in agentic applications, these foundations must be paired with retrieval strategies that determine what information is surfaced, how it is contextualized, and when it is recalled. The next set of patterns shifts from maintaining data integrity to activating it, showing how memory is shaped into actionable context for reasoning agents. These basic query patterns underscore the patterns that come next.
 
-# Patterns for Retrieval in Agentic Memory
+## Patterns for Retrieval in Agentic Memory
 
 *Retrieval patterns* define how information is located, recalled, and injected back into reasoning. Just as memory in humans is not only about storage but also about recall, AI systems depend on retrieval strategies to transform stored knowledge into actionable context.
 
-## Retrieval‑Augmented Generation
+### Retrieval‑Augmented Generation
 
 Retrieval‑augmented generation (RAG) is an AI architecture that enriches an LLM by enabling it to consult external, authoritative knowledge sources, such as documents, databases, or vector stores, before generating responses. RAG is widely adopted in business settings where domain-specific, policy-driven, or internal information must be accessible through AI systems. A survey by Unisphere Research (in partnership with Semantic Web Company) found that 85% of organizations are either testing or actively deploying large language models, and nearly one-third (29%) have implemented RAG solutions to bridge corporate databases and LLMs.
 
@@ -392,7 +394,7 @@ One of RAG’s standout advantages is its ability to stay up to date without ret
 
 Some implementations of RAG can surface citations or references to the retrieved documents, thus giving users visibility into the model’s knowledge sources. This added layer of traceability boosts user confidence, as it allows independent verification of the information and helps users understand the basis of the AI’s responses.
 
-## Long-Term Memory: Persistent Stores for Agent Continuity
+### Long-Term Memory: Persistent Stores for Agent Continuity
 
 In AI agents, *long-term memory* (LTM) refers to mechanisms that persist meaningful information across user sessions, thus maintaining continuity and personalization over time. LTM is a sort of general memory. Unlike short-term memory, which is limited to the current interaction, LTM allows an agent to remember user-specific facts, like preferences or past instructions, across conversations. Here are the four steps for capturing and storing LTM:
 
@@ -426,7 +428,7 @@ Beyond user data, LTM stores past interactions, such as prompts, which can trigg
 
 Past the immediately realized benefits, memory-equipped agents help eliminate redundancy and focus on what truly matters. They don’t force users to repeat details or context, which allows the agent to concentrate on relevant content and makes interactions leaner, faster, and more effective.
 
-## Episodic Stores: Session-Based, Time-Bound Context Retention
+### Episodic Stores: Session-Based, Time-Bound Context Retention
 
 *Episodic memory* refers to mechanisms that preserve the details of specific sessions or interactions, enabling the agent to maintain continuity within a bounded time frame. Episodic memory is a sort of event memory. Unlike long-term memory, episodic memory is tied to a particular conversation or task, so it captures the flow of what just happened so the agent can stay coherent and responsive.<sup>9</sup>
 
@@ -458,7 +460,7 @@ When the agent is reasoning during a session, it recalls episodic memory to main
 
 Beyond immediate dialogue flow, episodic memory also helps create an agent that feels attentive and situationally aware. Recalling recent exchanges like “Earlier you asked me to compare options A and B” make the agent appear responsive and grounded in the present interaction. This makes the experience more natural and human-like, even if the memory does not persist beyond the session.
 
-## Temporal Consistency Retrieval
+### Temporal Consistency Retrieval
 
 *Temporal consistency retrieval* is a pattern that enables agentic AI to reason on both the current state of facts and the state of facts as they existed at a given time. Distributed SQL systems with temporal tables enable this by maintaining historical versions of records, which can be queried directly. This supports reasoning that is time-sensitive, auditable, and historically faithful. The dataflow generally follows these steps:
 
@@ -472,7 +474,7 @@ Beyond immediate dialogue flow, episodic memory also helps create an agent that 
 
 This pattern allows agents to provide historically consistent answers, avoid “time travel hallucinations,” and comply with regulatory requirements (e.g., financial audits, medical histories). It grounds reasoning in what was true when, not just what is true now.<sup>10</sup>
 
-## Multiagent Shared Memory
+### Multiagent Shared Memory
 
 The *multiagent shared memory* pattern uses distributed SQL as a coordinated memory layer for multiple agents. SQL tables hold structured facts, semantic embeddings, and inter-agent commitments. This enables agents to share state safely without race conditions or conflicting updates.
 
@@ -488,7 +490,7 @@ The pattern follows this general flow:
 
 This pattern creates a robust substrate for multiagent cooperation, ensuring semantic richness and transactional safety. It prevents agents from “talking past” each other or duplicating effort.<sup>11</sup>
 
-## Incremental Fact Synchronization
+### Incremental Fact Synchronization
 
 *Incremental fact synchronization*, as shown in Figure 3-4, ensures that vector indexes used for semantic search remain aligned with the latest transactional state in SQL.
 
@@ -508,7 +510,7 @@ Instead of fragile ETL pipelines, this pattern uses change data capture (CDC) or
 
 This pattern keeps semantic memory fresh without batch lag, preventing agents from reasoning on stale or contradictory data. It supports real-time alignment between “meaning” (embeddings) and “truth” (transactions).
 
-# Bridging into Oversight
+## Bridging into Oversight
 
 The patterns outlined thus far show how distributed SQL evolves from an infrastructure foundation into a living framework for agentic reasoning. Structures for joining semantics with transactions, handling uncertainty, blending operational immediacy with historical depth, and shaping retrieval into memory all demonstrate how intelligence emerges from data when access is both timely and trustworthy.
 
@@ -538,11 +540,11 @@ Yet building these capabilities is only part of the story. For distributed SQL t
 
 <sup>12</sup> Brian Foster, [“Change Data Capture (CDC): A Complete Guide for Modern Data Teams”](https://oreil.ly/qlPag), PingCAP (blog), October 16, 2025.
 
-# Chapter 4. Operationalizing the AI Memory Layer
+## Chapter 4. Operationalizing the AI Memory Layer
 
 In modern AI stacks, applications exercise a variety of retrieval patterns to retrieve context dynamically. Those patterns give the illusion of flexibility, but they also abstract away the robustness of retrieval that cannot be left to application logic. To support agentic AI workloads at scale, the underlying layer must guarantee latency bounds, enforce governance, and ensure relevancy. This chapter shifts focus from “which pattern to choose” to how to operationalize distributed SQL as that reliable substrate. It shows how a distributed SQL database can fulfill the promise behind those retrieval patterns by letting applications simply ask, while the system reliably delivers.
 
-# Latency: Enforcing Speed Under Load
+## Latency: Enforcing Speed Under Load
 
 To the application user, retrieval should feel instantaneous, even under heavy concurrency. But applications cannot reliably enforce this. Instead, the infrastructure should guarantee millisecond-level response even as demand scales. Techniques such as index optimization, edge caching, and adaptive prefetching become essential infrastructure strategies. Latency comes in many forms, and each imposes distinct challenges that must be addressed at the system level:
 
@@ -573,7 +575,7 @@ These latency modes define the real performance envelope. To accomplish this, sy
 
 When that infrastructure works well, applications can assume that everything returns quickly, reliably, and within policy constraints. Instead of each microservice reinventing caching or bulkheads, retrieval becomes a dependable substrate.
 
-# Elasticity and Isolation in Distributed SQL: Why It Matters
+## Elasticity and Isolation in Distributed SQL: Why It Matters
 
 Distributed SQL systems are designed to provide a single logical relational interface while distributing storage and compute across many nodes. To serve AI and memory workloads (especially retrieval, embedding lookups, or hybrid queries), these platforms must scale responsively, safely, and without cross-tenant interference. In practice, distributed SQL systems that internalize elasticity and workload isolation avoid fragility in these ways:
 
@@ -598,7 +600,7 @@ In shared distributed systems, sudden heavy index updates or large embedding ins
 Multiparadigm storage  
 A new generation of distributed SQL databases is emerging to meet the growing convergence of transactional, analytical, and AI-driven workloads. These systems separate compute and storage using cloud native object stores that allow them to scale elastically and maintain strong consistency under fluctuating demand. Beyond traditional SQL, they increasingly support vectors, JSON, and knowledge-graph data to enable richer and more intelligent querying alongside LTM and versioned data storage.<sup>2</sup>
 
-## Putting It Together
+### Putting It Together
 
 An optimized distributed SQL platform with these principles delivers these results:
 
@@ -612,39 +614,39 @@ An optimized distributed SQL platform with these principles delivers these resul
 
 In short, leveraging distributed SQL with native elasticity and workload isolation turns what might otherwise be fragile, manually tuned retrieval architecture into a resilient, production-grade substrate.
 
-# Governance: Baked-In, Not Layered on Top
+## Governance: Baked-In, Not Layered on Top
 
 Access control, compliance, and auditability are often thought of as secondary concerns tacked onto applications through wrappers, middleware, or API gateways. That can work in small-scale settings, but at enterprise scale it becomes fragile, inconsistent, and risky. Instead, governance must be embedded inside the retrieval layer itself, which is (in the case of memory as infrastructure) the infrastructure that handles queries, fetches context, and responds to agents. This is accomplished through several means.
 
-## Standardized Metadata per Request
+### Standardized Metadata per Request
 
 Every retrieval transaction should carry a consistent set of metadata, such as the request context, data source or shard, timestamp of request, version or revision IDs, user or principal identity, and provenance (how the context was composed). This ensures that downstream the system knows why a retrieval happened, what is being fetched, and where it came from. Without that standardization, audits, debugging, and compliance reviews become brittle and inconsistent.<sup>3</sup>
 
-## Enforced Access Control at the Boundary
+### Enforced Access Control at the Boundary
 
 Access logic may appear in the application or service layer, but the retrieval layer itself should also enforce access controls. Even if an application has bugs or is compromised, unauthorized data cannot be fetched through the retrieval system. role-based access control (RBAC)) is one such well-understood paradigm for large systems, where users define roles, assign permissions to roles, and then map users or agents to roles, rather than directly managing permissions per user. Moving access enforcement into retrieval centralizes policy, reduces duplication, and avoids policy divergence across many services.
 
-## Immutable Audit Logs for Every Fetch
+### Immutable Audit Logs for Every Fetch
 
 Every retrieval event—whether successful or denied—should generate an immutable audit log that includes who made the request, what was requested, the metadata, whether access was granted or denied, and timing. Such logs are essential for traceability, compliance, forensic review, and accountability. Unlike regular logs, which are primarily for debugging, audit logs are designed to document “who did what, when, and where” in a nonmodifiable trail.
 
 Embedding these governance mechanisms inside retrieval reduces the risk that applications will diverge in policy or leave security gaps.
 
-# Accuracy: A Continuous, Systemic Responsibility
+## Accuracy: A Continuous, Systemic Responsibility
 
 Applications may attempt to improve relevance by writing custom ranking heuristics, applying filters, or combining signal sources, but true retrieval accuracy (that is, the ability to return the right context while minimizing noise and maximizing relevance) is not something that can reliably live in application code. It is a property of system design and must be treated as such. Achieving it requires continuous measurements and feedback loops.
 
-## Instrumentation and Metrics at the System Level
+### Instrumentation and Metrics at the System Level
 
 To make accuracy real and monitored, the system must measure it continuously across real traffic. That means instrumenting metrics like precision, recall, mean reciprocal rank (MRR), normalized discounted cumulative gain (NDCG), and hit rates against ground truth or proxy signals. Without system-level feedback, application logic will drift because models, heuristics, and filters accumulate erosion over time as data shifts, context changes, and domain drift occurs. Embedding instrumentation in the retrieval engine ensures that you can detect when relevance degrades, when certain query patterns underperform, and when new data regimes break heuristics. This detection is the foundation for proactive adaptation, not reactive patching.
 
-## Infrastructure-Supported Feedback Loops
+### Infrastructure-Supported Feedback Loops
 
 While measurement is essential, it is just the first step. The real power comes when the system supports feedback loops that convert signals from users, errors, or downstream components into ongoing corrective adjustments. Imagine a system that captures explicit user corrections or relevant judgments (e.g., “relevant/not relevant,” clicks, and star ratings), and routes them into reranker modules or ranking-tuning logic. Simultaneously, the system should detect model disagreements—for example when a generative model declines to use a piece of context, revises its answer, or returns a low confidence—and feed those signals back as supervision, prompting the system to reprioritize or reorder candidate context.<sup>4</sup>
 
 This kind of feedback enables what one might call living indexing. Rather than a static, one-time index, the retrieval engine becomes adaptive, allowing learned improvements over time in ranking weights, scoring fusion strategies, or even periodic embedding updates. Because all of this feedback handling lives inside the infrastructure (not scattered across individual applications), the system can maintain consistent update logic, enforce versioning, allow safe rollback, and avoid duplicated feedback pipelines across services. The result is a retrieval substrate that learns from its mistakes and refines its relevance behavior at scale.
 
-# Applications Consume; Systems Guarantee
+## Applications Consume; Systems Guarantee
 
 In the end, the principle is this: applications consume, but the system guarantees. In a mature architecture, the burden of reliability does not fall on individual services writing ad hoc code to patch latency, security, or relevance gaps. Instead, the retrieval infrastructure itself must deliver on those guarantees. The application’s role is to issue a query while the system’s role is to fulfill it with speed, trust, and meaning. When that boundary holds firm, then the memory substrate becomes a dependable foundation. Systems become composable, agents can evolve without re-engineering retrieval logic, and trust is baked into the architecture. That shift from fragile application-level heuristics to infrastructure-level guarantees is what transforms memory from a footnote into a first-class backbone of intelligent systems.
 
@@ -656,7 +658,7 @@ In the end, the principle is this: applications consume, but the system guarante
 
 <sup>4</sup> Chen Shi et al., [“User Feedback and Ranking In-a-Loop: Towards Self-Adaptive Dialogue Systems”](https://oreil.ly/z3Kt1), in *SIGIR ’21: Proceedings of the 44th International ACM SIGI Conference on Research and Development in Information Retrieval*: 2046–2050.
 
-# About the Authors
+## About the Authors
 
 **Blaize Stewart** is an experienced systems architect with a passion for building scalable, real-time solutions. From writing his first web apps in high school to developing complex applications across embedded systems, handheld devices, desktop apps, and the cloud, Blaize has continuously embraced emerging technologies. His expertise spans cloud-based architectures, IoT solutions, and real-time data streaming. With extensive hands-on experience in building globally scalable systems on Azure and integrating cutting-edge technologies like RAG architectures and vector databases, Blaize is adept at addressing the technical and business challenges of modern AI-driven data pipelines.
 

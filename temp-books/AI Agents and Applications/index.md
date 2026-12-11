@@ -1,3 +1,5 @@
+# AI Agents and Applications With LangChain, LangGraph, and MCP
+
 ![](images/page_0_image_0.jpg)
 
 <details>
@@ -10,7 +12,7 @@ MANNING
 
 ![](images/page_0_image_1.jpg)
 
-## RAG Q&A Stage
+### RAG Q&A Stage
 
 **Chatbot**
 
@@ -37,19 +39,19 @@ the corresponding
 
 **embedding.**
 
-## 2. The retriever searches for relevant chunks using the question embedding.
+### 2. The retriever searches for relevant chunks using the question embedding.
 
 ![](images/page_1_image_5.jpg)
 
 LLM
 
-## Response
+### Response
 
-## 3. The vector DB returns text chunks relevant
+### 3. The vector DB returns text chunks relevant
 
 **to the user question.**
 
-## 4. The chatbot creates a prompt with the user question and
+### 4. The chatbot creates a prompt with the user question and
 
 **Vector**
 
@@ -57,27 +59,27 @@ LLM
 
 **the retrieved chunks (the context).**
 
-## 5. The LLM accepts the prompt and synthesizes a corresponding completion (the response).
+### 5. The LLM accepts the prompt and synthesizes a corresponding completion (the response).
 
-## Retrieval
+### Retrieval
 
-## Prompt
+### Prompt
 
-## Generation
+### Generation
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">User question</span></small>
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">Retrieval-Augmented Generation (RAG) Q&A stage: retrieval and generation</span></small>
 
-## AI Agents and Applications
+### AI Agents and Applications
 
 AI Agents and Applications
 
-# WITH LANGCHAIN, LANGGRAPH AND MCP
+## WITH LANGCHAIN, LANGGRAPH AND MCP
 
 ROBERTO INFANTE
 
-## MANNING
+### MANNING
 
 SHELTER ISLAND
 
@@ -107,27 +109,27 @@ Copy editor: Julie McNamee Proofreader: Melody Dolab Technical proofreader: Andr
 
 ISBN 9781633436541 Printed in the United States of America
 
-## To my mother and father
+### To my mother and father
 
-## brief contents
+### brief contents
 
-## PART 1GETTING STARTED WITH LLMS ....................................... 1
+### PART 1GETTING STARTED WITH LLMS ....................................... 1
 
 1 ■ Introduction to AI agents and applications 3 2 ■ Executing prompts programmatically 27
 
-## PART 2SUMMARIZATION ........................................................... 53
+### PART 2SUMMARIZATION ........................................................... 53
 
 3 ■ Summarizing text using LangChain 55 4 ■ Building a research summarization engine 69 5 ■ Agentic workflows with LangGraph 103
 
-## PART 3 Q&A CHATBOTS ......................................................... 119
+### PART 3 Q&A CHATBOTS ......................................................... 119
 
 6 ■ RAG fundamentals with ChromaDB 121 7 ■ Q&A chatbots with LangChain and LangSmith 143
 
-# PART 4ADVANCED RAG ......................................................... 171
+## PART 4ADVANCED RAG ......................................................... 171
 
 8 ■ Advanced indexing 173 9 ■ Question transformations 205 10 ■ Query generation, routing, and retrieval postprocessing 228
 
-## PART 5 AI AGENTS .................................................................. 265
+### PART 5 AI AGENTS .................................................................. 265
 
 11 ■ Building tool-based agents with LangGraph 267 12 ■ Multi-agent systems 293
 
@@ -137,239 +139,239 @@ appendix A Trying out LangChain 351 appendix B Setting up a Jupyter Notebook env
 
 preface xvi acknowledgments xviii about this book xx about the author xxv about the cover illustration xxvi
 
-## contents
+### contents
 
-## PART 1
+### PART 1
 
-# GETTING STARTED WITH LLMS ........................ 1
+## GETTING STARTED WITH LLMS ........................ 1
 
-## 1 Introduction to AI agents and applications 3
+### 1 Introduction to AI agents and applications 3
 
-## 1.1 Building LLM-based applications and agents 4
+### 1.1 Building LLM-based applications and agents 4
 
 LLM-based applications: Summarization and Q&A engines 4 ■ LLM-based chatbots 7 ■ AI agents 8
 
-## 1.2 Introducing LangChain 11
+### 1.2 Introducing LangChain 11
 
 LangChain architecture 12 ■ LangChain’s core object model 15
 
-## 1.3 Typical LLM use cases 19
+### 1.3 Typical LLM use cases 19
 
-## 1.4 How to adapt an LLM to your needs 20
+### 1.4 How to adapt an LLM to your needs 20
 
 Prompt engineering 20 ■ RAG 20 ■ Fine-tuning 22
 
-## 1.5 Which LLMs to choose 23
+### 1.5 Which LLMs to choose 23
 
 1.6 What you’ll learn from this book 24
 
-## 2 Executing prompts programmatically 27
+### 2 Executing prompts programmatically 27
 
-## 2.1 Running prompts programmatically 28
+### 2.1 Running prompts programmatically 28
 
 Setting up the environment for this chapter 28 ■ Minimal prompt execution 30
 
-## 2.2 Running prompts with LangChain 31
+### 2.2 Running prompts with LangChain 31
 
-## 2.3 Prompt templates 32
+### 2.3 Prompt templates 32
 
 Implementing a prompt template with a Python function 32 Using LangChain’s PromptTemplate 33
 
-## 2.4 Prompt types 34
+### 2.4 Prompt types 34
 
 Text classification 34 ■ Sentiment analysis 35 ■ Text summarization 36 ■ Composing text 36 ■ Question answering 38 ■ Reasoning 39
 
-## 2.5 Reasoning in detail 40
+### 2.5 Reasoning in detail 40
 
 One-shot learning 40 ■ Two-shot learning 41 ■ Providing steps 41 ■ Few-shot learning 42 ■ Implementing few-shot learning with LangChain 44 ■ Chain of Thought 46
 
-## 2.6 Prompt structure 48
+### 2.6 Prompt structure 48
 
-## PART 2
+### PART 2
 
-# SUMMARIZATION ............................................ 53
+## SUMMARIZATION ............................................ 53
 
-## 3 Summarizing text using LangChain 55
+### 3 Summarizing text using LangChain 55
 
-## 3.1 Summarizing a document bigger than the context window 56
+### 3.1 Summarizing a document bigger than the context window 56
 
 Chunking the text into Document objects 57 ■ Split 58 Map 59 ■ Reduce 60 ■ MapReduce combined chain 60 MapReduce execution 61
 
-## 3.2 Summarizing across documents 61
+### 3.2 Summarizing across documents 61
 
 Creating a list of Document objects 63 ■ Wikipedia content 63 File-based content 64 ■ Creating the Document list 65 Progressively refining the final summary 65
 
-## 3.3 Summarization flowchart 67
+### 3.3 Summarization flowchart 67
 
-## 4 Building a research summarization engine 69
+### 4 Building a research summarization engine 69
 
-## 4.1 Overview of a research summarization engine 70
+### 4.1 Overview of a research summarization engine 70
 
-## 4.2 Setting up the project 71
+### 4.2 Setting up the project 71
 
-## 4.3 Implementing the core functionality 73
+### 4.3 Implementing the core functionality 73
 
-## Implementing web searching 73 ■ Implementing web scraping 74 ■ Instantiating the LLM client 75 JSON to Python object converter 76
+### Implementing web searching 73 ■ Implementing web scraping 74 ■ Instantiating the LLM client 75 JSON to Python object converter 76
 
 4.4 Enhancing the architecture with query rewriting 76
 
-## 4.5 Prompt engineering 78
+### 4.5 Prompt engineering 78
 
 Crafting web search prompts 78 ■ Crafting summarization prompts 81 ■ Research report prompt 81
 
-## 4.6 Initial implementation 82
+### 4.6 Initial implementation 82
 
 Importing functions and prompt templates 82 ■ Setting constants and input variables 83 ■ Instantiating the LLM client 83 ■ Generating the web searches and collecting the results 83 ■ Scraping the web results 85 ■ Summarizing the web results 86 ■ Generating the research report 87
 
-## 4.7 Reimplementing the research summary engine in LCEL 89
+### 4.7 Reimplementing the research summary engine in LCEL 89
 
 Assistant Instructions chain 91 ■ Web Searches chain 93 Search and Summarization chain 94 ■ Web Research chain 99
 
-## 5 Agentic workflows with LangGraph 103
+### 5 Agentic workflows with LangGraph 103
 
-## 5.1 Understanding agentic workflows and agents 104
+### 5.1 Understanding agentic workflows and agents 104
 
 Workflows 105 ■ Agents 106 ■ When to use agent-based architectures 106 ■ Agent development frameworks 106
 
-## 5.2 LangGraph basics 107
+### 5.2 LangGraph basics 107
 
-## 5.3 Moving from LangChain chains to LangGraph 107
+### 5.3 Moving from LangChain chains to LangGraph 107
 
-## 5.4 LangGraph core components 108
+### 5.4 LangGraph core components 108
 
 StateGraph structure 109 ■ State management and typing 109 Node functions and edge definitions 110 ■ Entry points and end conditions 110
 
-## 5.5 Turning the web research assistant into an AI agent 110
+### 5.5 Turning the web research assistant into an AI agent 110
 
 Original LangChain implementation overview 111 ■ Identifying components for conversion 112 ■ Step-by-step transformation process 112 ■ Code comparison and benefits realized 116
 
-# PART 3 Q&A CHATBOTS.......................................... 119
+## PART 3 Q&A CHATBOTS.......................................... 119
 
-## 6 RAG fundamentals with ChromaDB 121
+### 6 RAG fundamentals with ChromaDB 121
 
-## 6.1 Semantic search 122
+### 6.1 Semantic search 122
 
 A basic Q&A chatbot over a single document 122 ■ A more complex Q&A chatbot over a knowledge base 126 ■ The RAG design pattern 127
 
-## 6.2 Vector stores 130
+### 6.2 Vector stores 130
 
 What’s a vector store? 130 ■ How do vector stores work? 131 Vector libraries vs. vector databases 131 ■ Most popular vector stores 132 ■ Storing text and performing a semantic search using Chroma 133
 
-## 6.3 Implementing RAG from scratch 136
+### 6.3 Implementing RAG from scratch 136
 
 Retrieving content from the vector database 137 ■ Invoking the LLM 137 ■ Building the chatbot 139 ■ Recap of RAG terminology 140
 
-## 7 Q&A chatbots with LangChain and LangSmith 143
+### 7 Q&A chatbots with LangChain and LangSmith 143
 
-## 7.1 LangChain object model for Q&A chatbots 144
+### 7.1 LangChain object model for Q&A chatbots 144
 
 Content ingestion (indexing) stage 144 ■ Q&A (retrieval and generation) stage 146
 
-## 7.2 Vector store content ingestion 148
+### 7.2 Vector store content ingestion 148
 
-## Splitting and storing the documents 149 ■ Removing duplication 150 ■ Ingesting multiple documents from
+### Splitting and storing the documents 149 ■ Removing duplication 150 ■ Ingesting multiple documents from
 
 a folder 151
 
-## 7.3 Q&A across stored documents 152
+### 7.3 Q&A across stored documents 152
 
 Querying the vector store directly 153 ■ Asking a question through a LangChain chain 153 ■ Completing the RAG chain setup 154 ■ Follow-up question 156
 
-## 7.4 Chatbot memory of message history 157
+### 7.4 Chatbot memory of message history 157
 
-## Amending the prompt 158 ■ Updating the chat message history 159 ■ Feeding the chat history to the RAG chain 160 Putting everything together 160
+### Amending the prompt 158 ■ Updating the chat message history 159 ■ Feeding the chat history to the RAG chain 160 Putting everything together 160
 
-## 7.5 Tracing execution with LangSmith 163
+### 7.5 Tracing execution with LangSmith 163
 
-# PART 4 ADVANCED RAG .......................................... 171
+## PART 4 ADVANCED RAG .......................................... 171
 
-## 8 Advanced indexing 173
+### 8 Advanced indexing 173
 
-## 8.1 Improving RAG accuracy 174
+### 8.1 Improving RAG accuracy 174
 
 Content ingestion stage 174 ■ Question-answering stage 175
 
-## 8.2 Advanced document indexing 177
+### 8.2 Advanced document indexing 177
 
-## 8.3 Splitting strategy 177
+### 8.3 Splitting strategy 177
 
 Splitting strategies 178 ■ Factors to consider 179 ■ Choosing the right strategy 179 ■ Splitting by HTML header 179
 
-## 8.4 Embedding strategy 183
+### 8.4 Embedding strategy 183
 
 Embedding child chunks with ParentDocumentRetriever 184 Embedding child chunks with MultiVectorRetriever 187
 
 Embedding document summaries 189 ■ Embedding hypothetical questions 193
 
-## 8.5 Granular chunk expansion 197
+### 8.5 Granular chunk expansion 197
 
-## 8.6 Semi-structured content 201 8.7 Multimodal RAG 202
+### 8.6 Semi-structured content 201 8.7 Multimodal RAG 202
 
-## 9 Question transformations 205
+### 9 Question transformations 205
 
-## 9.1 Rewrite-Retrieve-Read 206
+### 9.1 Rewrite-Retrieve-Read 206
 
-## Retrieving content using the original user question 209 Setting up the query rewriter chain 210 ■ Retrieving content with the rewritten query 211 ■ Combining everything into a single RAG chain 212
+### Retrieving content using the original user question 209 Setting up the query rewriter chain 210 ■ Retrieving content with the rewritten query 211 ■ Combining everything into a single RAG chain 212
 
-## 9.2 Generating multiple queries 213
+### 9.2 Generating multiple queries 213
 
-## Setting up the chain for generating multiple queries 215 Setting up a custom multi-query retriever 216 ■ Using a standard MultiQueryRetriever instance 218
+### Setting up the chain for generating multiple queries 215 Setting up a custom multi-query retriever 216 ■ Using a standard MultiQueryRetriever instance 218
 
-## 9.3 Step-back question 218
+### 9.3 Step-back question 218
 
-## Setting up the chain to generate a step-back question 220 Incorporating step-back question generation into the RAG chain 220
+### Setting up the chain to generate a step-back question 220 Incorporating step-back question generation into the RAG chain 220
 
-## 9.4 Hypothetical Document Embeddings (HyDE) 222
+### 9.4 Hypothetical Document Embeddings (HyDE) 222
 
 Generating a hypothetical document for the user question 223 Integrating the HyDE chain into the RAG chain 223
 
-## 9.5 Single-step and multi-step decomposition 224
+### 9.5 Single-step and multi-step decomposition 224
 
-# 10 Query generation, routing, and retrieval postprocessing 228
+## 10 Query generation, routing, and retrieval postprocessing 228
 
-## 10.1 Content database query generation 229
+### 10.1 Content database query generation 229
 
-## 10.2 Self-querying (metadata query enrichment) 230
+### 10.2 Self-querying (metadata query enrichment) 230
 
 Ingestion: Metadata enrichment 232 ■ Q&A on a metadataenriched collection 234
 
-## 10.3 Generating a structured SQL query 239
+### 10.3 Generating a structured SQL query 239
 
 Installing SQLite 240 ■ Setting up and connecting to the database 240 ■ Generating SQL queries from natural language 242 ■ Executing the SQL query 244
 
-## 10.4 Generating a semantic SQL query 244
+### 10.4 Generating a semantic SQL query 244
 
-## Standard SQL query 245 ■ Semantic SQL query 246 Creating the embeddings 246 ■ Performing a semantic SQL search 247 ■ Automating semantic SQL search 247 Benefits of a semantic SQL search 247
+### Standard SQL query 245 ■ Semantic SQL query 246 Creating the embeddings 246 ■ Performing a semantic SQL search 247 ■ Automating semantic SQL search 247 Benefits of a semantic SQL search 247
 
 10.5 Generating queries for a graph database 248
 
-## 10.6 Chain routing 251
+### 10.6 Chain routing 251
 
 Setting up data retrievers 252 ■ Setting up the query router 252 Integrating the chain router into a full RAG chain 254
 
-## 10.7 Retrieval postprocessing 256
+### 10.7 Retrieval postprocessing 256
 
 Similarity postprocessors 257 ■ Keyword postprocessors 257 Time weighting 257 ■ RAG fusion (Reciprocal Rank Fusion) 258
 
-# PART 5 AI AGENTS ................................................... 265
+## PART 5 AI AGENTS ................................................... 265
 
-## 11 Building tool-based agents with LangGraph 267
+### 11 Building tool-based agents with LangGraph 267
 
 11.1 Starting simple: Building a single-tool travel info agent 268
 
 Project setup 268 ■ Loading environment variables 269 Preparing the travel information vector store 269
 
-## 11.2 Enabling agents to call tools 271
+### 11.2 Enabling agents to call tools 271
 
 From function calling to tool calling 271 ■ How tool calling works with LLMs 273 ■ Registering tools with the LLM 273 Agent state: Tracking the conversation 275 ■ Executing tool calls 275 ■ The LLM node: Coordinating reasoning and action 277
 
-## 11.3 Assembling the agent graph 277
+### 11.3 Assembling the agent graph 277
 
-## 11.4 Understanding the agent graph structure 278
+### 11.4 Understanding the agent graph structure 278
 
 11.5 Running the agent chatbot: The Read-Eval-Print Loop 279
 
-## 11.6 Executing a request 279
+### 11.6 Executing a request 279
 
 Step-by-step debugging 280
 
@@ -377,59 +379,59 @@ Step-by-step debugging 280
 
 Implementing a mock weather service 283 ■ Creating the weather forecast tool 284 ■ Updating the agent for multi-tool support 284
 
-## 11.8 Executing the multi-tool agent 284
+### 11.8 Executing the multi-tool agent 284
 
 Running the multi-tool agent (initial behavior) 285 ■ Improving LLM tool usage with system guidance 285
 
-## 11.9 Using prebuilt components for rapid development 288
+### 11.9 Using prebuilt components for rapid development 288
 
 Refactoring to use the LangGraph ReAct agent 288 Running the prebuilt agent 289 ■ Observing and debugging with LangSmith 289 ■ Enabling LangSmith tracing 289
 
-## 12 Multi-agent systems 293
+### 12 Multi-agent systems 293
 
-## 12.1 Building an accommodation booking agent 294
+### 12.1 Building an accommodation booking agent 294
 
 Hotel booking tool 294 ■ B&B booking tool 295 ReAct accommodation booking agent 297
 
-## 12.2 Building a router-based travel assistant 298
+### 12.2 Building a router-based travel assistant 298
 
-## Designing the router agent 298 ■ Routing logic 298 Building the multi-agent graph 300 ■ Trying out the router agent 301
+### Designing the router agent 298 ■ Routing logic 298 Building the multi-agent graph 300 ■ Trying out the router agent 301
 
-## 12.3 Handling multi-agent requests with a Supervisor
+### 12.3 Handling multi-agent requests with a Supervisor
 
 component 302 The Supervisor pattern: An agent of agents 302 ■ From “one-way” to “return ticket” interactions 304 ■ Trying out the Supervisor agent 305
 
-# 13 Building and consuming MCP servers 308
+## 13 Building and consuming MCP servers 308
 
-## 13.1 Introduction to MCP servers 309
+### 13.1 Introduction to MCP servers 309
 
-## The problem: Context integration at scale 309 ■ The solution: The Model Context Protocol 310 ■ The MCP ecosystem 311
+### The problem: Context integration at scale 309 ■ The solution: The Model Context Protocol 310 ■ The MCP ecosystem 311
 
-## 13.2 How to build MCP servers 312
+### 13.2 How to build MCP servers 312
 
 Essential resources for MCP server development 312 ■ Official language-specific MCP SDKs 312 ■ Consuming MCP servers in LLM applications and agents 313
 
-## 13.3 Building a weather MCP server 314
+### 13.3 Building a weather MCP server 314
 
 Implementing the MCP server 314 ■ Trying out the MCP server with MCP Inspector 316 ■ Consuming the MCP server from a test MCP host 320
 
-## 13.4 Integrating the Weather MCP tool into an agent 322
+### 13.4 Integrating the Weather MCP tool into an agent 322
 
-## Preparing the travel agent for live weather data 323 Integrating the AccuWeather MCP tool 323 ■ Updating the agent chat loop 323 ■ Combining local and remote tools 324 Testing and verification 324 ■ Using the agent for complex
+### Preparing the travel agent for live weather data 323 Integrating the AccuWeather MCP tool 323 ■ Updating the agent chat loop 323 ■ Combining local and remote tools 324 Testing and verification 324 ■ Using the agent for complex
 
 queries 325
 
-## 14 Productionizing AI agents: Memory, guardrails, and beyond 327
+### 14 Productionizing AI agents: Memory, guardrails, and beyond 327
 
-## 14.1 Memory 328
+### 14.1 Memory 328
 
 Types of memory 328 ■ Why short-term memory is needed 328 Checkpoints in LangGraph 329 ■ Adding short-term memory to our travel assistant 331 ■ Executing the checkpointer-enabled assistant 334 ■ Rewinding the state to a past checkpoint 334
 
-## 14.2 Guardrails 337
+### 14.2 Guardrails 337
 
 Implementing guardrails to reject nontravel-related questions 338 Implementing more restrictive guardrails at the agent level 343
 
-## 14.3 Beyond this chapter 346
+### 14.3 Beyond this chapter 346
 
 Long-term user and application memory 346 ■ Human-in-the-loop 346 ■ Post-model guardrails 347 ■ Evaluation of AI agents and applications 347 ■ Deployment on the LangGraph platform and Open Agent Platform 348
 
@@ -437,7 +439,7 @@ appendix A Trying out LangChain 351 appendix B Setting up a Jupyter Notebook env
 
 index 411
 
-## preface
+### preface
 
 In late 2022, something changed. Large language models (LLMs) stopped feeling like experimental demonstrations and started becoming genuinely useful. A quick attempt to summarize a paragraph evolved into a chatbot capable of answering questions, and a small script turned into a service that other teams wanted to try. Before long, LLMs were no longer a curiosity—they had become an essential part of the software development toolkit.
 
@@ -451,7 +453,7 @@ Frameworks play a crucial role in this process. LangChain standardizes the essen
 
 Why this book, and why now? The foundations are finally stable enough to teach effectively, and the need is greater than ever. Development teams want practical guidance that bridges the gap between ideas and implementation without tying them to a single vendor or a fleeting technique. If this book succeeds, you’ll come away with a clear mental model for building LLM-powered systems, a set of proven patterns you can depend on, and the confidence to keep building—even as the landscape continues to evolve beneath our feet.
 
-## acknowledgments
+### acknowledgments
 
 Writing a book like this is never a solo effort, and I feel profoundly grateful to have had so many talented and generous people alongside me on this journey. First, I would like to thank Juan-Mauro Bozzano, Romulus Corneanu, Carolyn Kao, and Ivan Lin for their thoughtful feedback at the very beginning, when the first chapters were still little more than outlines. Their comments and conversations helped shape the direction of the book in its early stages. I’m also indebted to David Bujan and Diego López-de-Ipiña from Deusto University, who encouraged me to bring greater precision and rigor to the work—especially in those formative drafts when many of the ideas were still taking shape.
 
@@ -465,13 +467,13 @@ I would also like to acknowledge the many colleagues and collaborators with whom
 
 Finally, my deepest thanks go to my family. To my wife, Estrella, and my daughters, Bianca and Clio: thank you for your patience, your support, and your unwavering love. Thank you for understanding when I disappeared into writing or revisions for days on end. This book wouldn’t exist without you.
 
-## about this book
+### about this book
 
 AI Agents and Applications is a hands-on, project-focused guide. We begin with the foundational skills that make large language model (LLM) applications work effectively in real-world scenarios: designing reusable prompts and grounding model outputs in your own data using Retrieval-Augmented Generation (RAG). From there, we progress into agentic workflows and multi-agent systems capable of using tools, making decisions, and collaborating when a single prompt is insufficient.
 
 You’ll learn how to trace and debug your systems with confidence, transforming brittle prototypes into maintainable applications ready for deployment. We’ll use LangChain to build composable components, LangGraph to create clear and testable control flows (especially for agent-based solutions), and the Model Context Protocol (MCP) to integrate external capabilities as easily as local ones. Throughout the book, we’ll explore where these systems excel, where they fall short, and how to resolve common issues such as retrieval inconsistencies, imprecise queries, unreliable tool calls, and drifting behavior. The ultimate goal is straightforward: to help you build AI solutions your users can trust.
 
-## Who should read this book
+### Who should read this book
 
 This book is intended for developers and technically inclined readers who want to build production-grade AI agents and applications using LangChain, LangGraph, and MCP. If you’re comfortable with basic Python and standard developer workflows— such as running commands in a terminal and managing virtual environments—you’ll feel at home. Familiarity with launching a Jupyter Notebook or developing Python applications in Visual Studio Code (VS Code) will help you progress even faster. No prior experience with LLM application development is required, although having experimented with tools such as ChatGPT, Claude, or Gemini will be beneficial.
 
@@ -479,7 +481,7 @@ You may be a software engineer ready to go beyond simple API calls to LLMs, a da
 
 Across the chapters, you’ll advance from foundational concepts to fully functional applications: designing effective prompts; building, testing, and strengthening RAG pipelines with LangChain; implementing agentic workflows and multi-agent coordination with LangGraph; and integrating external tools through MCP to create secure, interoperable capabilities. Along the way, you’ll develop the skills to trace, debug, and refine system behavior with confidence. If your goal is to turn ideas into reliable, maintainable AI products, this book will guide you every step of the way.
 
-## How this book is organized: A road map
+### How this book is organized: A road map
 
 This book is divided into 14 chapters across 5 parts. Each part builds on the previous one, progressing from fundamental LLM skills to production-ready agents using LangChain, LangGraph, and MCP. You can read it from start to finish or focus on the sections most relevant to your project—cross-references throughout the text will help you bridge any gaps:
 
@@ -519,11 +521,11 @@ Expression Language (LCEL) pipelines that preserve key ideas without exceeding c
 
 – Chapter 14 prepares agents for production by adding memory (via Lang-Graph checkpoints), layered guardrails, and human-in-the-loop controls, along with establishing continuous evaluation processes to maintain reliability over time.
 
-## How to read this book
+### How to read this book
 
 If you’re new to LLM applications, read parts 1 to 3 sequentially before exploring the more advanced topics in part 4. If your primary interest is in agents, skim chapters 1 and 2 for terminology, complete the summarization and RAG foundations in chapters 3 to 7, and then focus on part 5. Each chapter includes runnable examples and suggestions for next steps, enabling you to incorporate the material into real projects incrementally.
 
-## About the code
+### About the code
 
 This book contains many examples of source code both in numbered listings and in line with normal text. In both cases, source code is formatted in a fixed-width font like this to separate it from ordinary text. Sometimes code is also **in bold** to highlight code that has changed from previous steps in the chapter, such as when a new feature adds to an existing line of code.
 
@@ -539,13 +541,13 @@ Because you’ll be building LLM-based applications and agents, most examples us
 
 Because agentic systems are inherently nondeterministic, your results may vary slightly from those shown in the book. Where reproducibility matters, I fix random seeds, constrain model temperature, or include sample transcripts so you can compare outputs. Treat the code repository as a living companion to this book—run it, extend it, and use it as a foundation for your own agents and applications.
 
-## liveBook discussion forum
+### liveBook discussion forum
 
 Purchase of AI Agents and Applications includes free access to liveBook, Manning’s online reading platform. Using liveBook’s discussion features, you can attach comments to the book as a whole or to specific sections and paragraphs. It’s easy to make personal notes, ask and answer technical questions, and receive assistance from the author and other readers. To access the forum, visit [https://livebook.manning.com/book/ai-agents-and-applications/discussion](https://livebook.manning.com/book/ai-agents-and-applications/discussion).
 
 Manning is committed to providing a platform where meaningful dialogue can occur among readers and between readers and the author. However, this doesn’t imply any specific level of author participation, which remains voluntary and unpaid. We encourage you to ask the author challenging questions to maintain his engagement. The forum and the archives of past discussions will remain accessible on the publisher’s website for as long as the book is in print.
 
-## about the author
+### about the author
 
 **ROBERTO INFANTE** is a software engineer with more than 25 years’ experience, largely in finance—spanning investment banks, asset managers, brokers, and exchanges. He currently leads quantitative development for a hedge fund’s treasury function while also leading several generative-AI initiatives. Roberto is the author of
 
@@ -553,23 +555,23 @@ Manning is committed to providing a platform where meaningful dialogue can occur
 
 Building Ethereum Dapps.
 
-## about the cover illustration
+### about the cover illustration
 
 The figure on the cover of AI Agents and Applications is “Djiebedji, ou officier des munitionnaires,” or “Djiebedji, or an ammunitions officer,” taken from the Album of Turkish Costume Paintings (George Arents Collection, The New York Public Library, 1808–1826).
 
 In those days, it was easy to identify where people lived and what their trade or station in life was just by their dress. Manning celebrates the inventiveness and initiative of the computer business with book covers based on the rich diversity of regional culture centuries ago, brought back to life by pictures from collections such as this one.
 
-## Part 1
+### Part 1
 
-## Getting started with LLMs
+### Getting started with LLMs
 
 This opening part lays the foundation for the rest of the book. We’ll explore the “why” and “how” of building applications powered by large language models (LLMs)—what they do well, where they struggle, and why frameworks such as LangChain, LangGraph, and LangSmith are essential for creating reliable, real-world systems. Along the way, you’ll discover the main architectural patterns—engines, chatbots, and agents—and learn the core techniques that make them work, including prompt engineering and Retrieval-Augmented Generation (RAG).
 
 We’ll also focus on one of the most important everyday skills in AI development: crafting and executing prompts. We’ll look at how to design prompts for different kinds of tasks, improve them with one-shot and few-shot examples, and automate the entire process with LangChain’s prompt templates and the OpenAI API. By the end of this part, you’ll be ready to move beyond experimentation and start building purposeful, dependable LLM-powered applications.
 
-## Introduction to AI agents and applications
+### Introduction to AI agents and applications
 
-## This chapter covers
+### This chapter covers
 
  Core challenges in building applications powered by large language models
 
@@ -585,7 +587,7 @@ Large language models (LLMs) such as GPT, Gemini, and Claude have moved from nov
 
 AI applications and agent systems can be complex. They need to ingest and manage data, structure prompts, chain model calls together reliably, and integrate external APIs and services. Fortunately, frameworks such as LangChain, LangGraph, and LangSmith provide modular building blocks that eliminate boilerplate, promote best practices, and let you focus on application logic instead of low-level wiring. In this book, you’ll learn how to design, build, and scale real LLM-based applications and agents using the best tools and frameworks.
 
-## 1.1 Building LLM-based applications and agents
+### 1.1 Building LLM-based applications and agents
 
 LLMs are great at handling natural language—they can understand text, generate it, and pull out information when you need it. That makes them useful for all kinds of applications: summarization, translation, sentiment analysis, semantic search, chatbots, and code generation. Because of this range, you’ll now see LLMs showing up in fields as varied as education, healthcare, law, and finance.
 
@@ -595,7 +597,7 @@ Even with all of these different use cases, most LLM apps end up looking pretty 
 
 We’ll examine each of these categories in turn before exploring how LangChain supports their development. Let’s start with LLM-based applications and engines.
 
-## 1.1.1 LLM-based applications: Summarization and Q&A engines
+### 1.1.1 LLM-based applications: Summarization and Q&A engines
 
 An LLM-based application acts as a backend tool that handles specific natural language requests for other systems. For example, a summarization engine condenses lengthy text passages into concise summaries. These summaries can be returned immediately to the client or stored in a database for later use by other applications, as shown in figure 1.1.
 
@@ -692,7 +694,7 @@ Later we’ll see that AI agents build on these capabilities but differ in where
 
 Once a human is directly interacting with the system in real time, the game changes. At that point, the engine takes on a conversational role, shifting from pure automation into dialogue. This is where chatbots come into play.
 
-## 1.1.2 LLM-based chatbots
+### 1.1.2 LLM-based chatbots
 
 An LLM-based chatbot acts as an intelligent assistant, enabling ongoing, natural conversations with a language model. Unlike simple question–answer scripts, these systems aim to keep interactions both useful and safe. They rely heavily on prompt design: clear instructions shape the model’s behavior and help prevent irrelevant, inaccurate, or unsafe replies. Modern chat APIs—such as those from OpenAI—support role-based messaging formats (system, user, assistant), which let you define an assistant’s persona and enforce consistent behavior across a conversation.
 
@@ -732,7 +734,7 @@ The crucial difference between a summarization engine and a summarization chatbo
 
 This back-and-forth makes the process collaborative—producing answers that feel more tailored and context-aware. In the next chapter, we’ll explore role instructions, few-shot examples, and advanced prompt engineering to give you more control over chatbot behavior and output.
 
-## 1.1.3 AI agents
+### 1.1.3 AI agents
 
 An AI agent is a system that works with an LLM to carry out multi-step tasks—often involving multiple data sources, branching logic, and adaptive decision-making. Unlike simple pipelines, agents can operate with a degree of independence: they follow the constraints you set, but they make choices about what to do next.
 
@@ -755,9 +757,9 @@ Figure 1.4 Sequence diagram that outlines how a user interacts with an LLM throu
 
 Consider this example: a tour operator uses an AI agent to generate holiday packages based on natural language requests from a booking website. As shown in figure 1.5, the process could look like this:
 
-## 1 The agent sends a prompt to the LLM asking it to choose the most relevant tools for the request—for example, flight, hotel, and car rental providers;
+### 1 The agent sends a prompt to the LLM asking it to choose the most relevant tools for the request—for example, flight, hotel, and car rental providers;
 
-# weather forecast services; and internal holiday deals databases. 2 Guided by a developer-crafted prompt listing available tools and their descrip-
+## weather forecast services; and internal holiday deals databases. 2 Guided by a developer-crafted prompt listing available tools and their descrip-
 
 tions, the LLM selects the appropriate ones and generates the required queries—such as SQL for the holiday deals database or REST API calls for external providers.
 
@@ -827,7 +829,7 @@ In many ways, an AI agent represents the most advanced form of LLM-based applica
 
 Interest in agents has accelerated further with the introduction of the Model Context Protocol (MCP) by Anthropic. MCP defines a standard for services to expose tools through MCP servers, which agents can access via MCP clients as easily as if they were local components. This shifts the integration burden to the service itself, allowing developers to focus on building capable agents rather than maintaining custom connectors. Following its release in late 2024, MCP rapidly became a de facto standard—adopted by major LLM providers such as OpenAI and Google—and thousands of tools are now accessible through public MCP portals. In this book you’ll learn how the protocol works, examine the ecosystem in practice, and build your own MCP server that integrates directly with an agent application.
 
-## 1.2 Introducing LangChain
+### 1.2 Introducing LangChain
 
 Imagine you’ve been asked to build a chatbot that can answer customer questions from your company’s documentation, or a search engine that retrieves precise answers from thousands of internal reports. You quickly discover the same pain points:
 
@@ -843,7 +845,7 @@ Three principles guide LangChain’s design: modularity, composability, and exte
 
 By learning LangChain, you not only gain the ability to build production-grade LLM applications but also acquire transferable skills. Competing frameworks solve similar problems in similar ways, so once you understand these patterns, you can adapt them to whatever stack you choose in the future.
 
-## 1.2.1 LangChain architecture
+### 1.2.1 LangChain architecture
 
 LangChain’s documentation is thorough, but the best way to understand how it works is by building with it. This section gives you a high-level overview that we’ll keep coming back to in later chapters. Think of it as the map you’ll use while we dive into the details and code examples later on.
 
@@ -915,7 +917,7 @@ vectors representing the
 semantic meaning of the
 </details>
 
-## underlying information.
+### underlying information.
 
 **Figure 1.6 LangChain architecture. The document loader imports data, which the text splitter divides into chunks. These are vectorized by an embedding model, stored in a vector store, and retrieved through a retriever for the LLM. The LLM cache checks for prior requests to return cached responses, while the output parser formats the LLM’s final response.**
 
@@ -937,7 +939,7 @@ The components in the preceding list can be organized into a chain or can be str
 
 LangChain’s comprehensive design supports three primary application types, which we’ll examine in detail shortly: summarization and query services, chatbots, and agents. Although the framework can seem complex at first glance, its structure and core concepts will become clearer as we work through the examples and build up the pieces step by step.
 
-## 1.2.2 LangChain’s core object model
+### 1.2.2 LangChain’s core object model
 
 With a good understanding of LangChain’s high-level architecture, we can now turn to its core object model for a clearer picture of how the framework operates. Understanding the key objects and their interactions will significantly improve your ability to use LangChain effectively. Just as importantly, these class families mirror the building blocks you’ll encounter in most LLM applications—documents, chunking, retrieval, prompting, and model calls—so learning the LangChain object model also gives you a practical mental model for how LLM applications are commonly assembled.
 
@@ -1023,7 +1025,7 @@ Figure 1.7 Object model of classes associated with the Document core entity, inc
 
 As covered in section 1.2.1 on LangChain architecture, the primary classes include the following:
 
-##  Document  DocumentLoader  TextSplitter  VectorStore  Retriever
+###  Document  DocumentLoader  TextSplitter  VectorStore  Retriever
 
 LangChain integrates with a wide variety of third-party tools and services across these components, offering great flexibility. You can find a full list of supported integrations in the official documentation. In addition, LangChain provides the LangChain Hub, a community-driven repository for discovering and sharing reusable components such as prompts, chains, and tools.
 
@@ -1122,7 +1124,7 @@ BaseOpenAI
 
 Figure 1.8 Object model of classes associated with LLMs, including PromptTemplates and PromptValues
 
-## 1.3 Typical LLM use cases
+### 1.3 Typical LLM use cases
 
 LLMs are applied across a wide range of tasks, from text classification to code generation and logical reasoning. Following are some of the most common use cases, along with real-world examples for further exploration:
 
@@ -1136,7 +1138,7 @@ In addition, CLI-based coding tools such as Anthropic’s Claude Code and OpenAI
 
 These use cases assume the LLM can competently handle user requests. However, real-world tasks often involve specific domains or scenarios that extend beyond the LLM’s initial training. How can you ensure your LLM meets user needs effectively in these cases? That’s exactly what you’ll learn in the next section.
 
-## 1.4 How to adapt an LLM to your needs
+### 1.4 How to adapt an LLM to your needs
 
 You can use several techniques to enhance the LLM’s ability to respond to user requests, even without prior knowledge or training in a specific domain. These techniques are listed here:
 
@@ -1144,7 +1146,7 @@ You can use several techniques to enhance the LLM’s ability to respond to user
 
 Let’s begin with the most basic approach: prompt engineering.
 
-## 1.4.1 Prompt engineering
+### 1.4.1 Prompt engineering
 
 Prompts for LLMs can be as simple as a single command or as complex as a block of instructions enriched with examples and context. Prompt engineering is the practice of designing these inputs so that the model understands the task and produces useful, accurate responses. Done well, it allows developers to guide the model’s behavior, adapt it to domain-specific needs, and even handle problems the model wasn’t explicitly trained on. A common technique here is in-context learning, where the model infers patterns from examples embedded directly in the prompt—no fine-tuning required.
 
@@ -1154,7 +1156,7 @@ Well-crafted prompts are surprisingly powerful. They can coax high-quality, doma
 
 LangChain builds on this idea with abstractions for managing and reusing prompts consistently, which we’ll explore in the next chapter. That said, prompt engineering alone has limits—especially when applications need to ground answers in user-specific or enterprise data. In those cases, the natural next step is RAG (mentioned earlier in this chapter), which augments prompts with knowledge pulled dynamically from external sources.
 
-## 1.4.2 RAG
+### 1.4.2 RAG
 
 One of the most effective ways to improve LLM responses is to ground them in your own data. Instead of relying only on what the model learned during pretraining, you can implement RAG to retrieve relevant context from a local knowledge base—usually stored in a vector database—and add it to the prompt. RAG has become a core pattern in modern LLM applications.
 
@@ -1193,7 +1195,7 @@ To make RAG reliable, prompts should explicitly instruct the LLM to rely only on
 
 In short, RAG bridges the gap between static pretrained models and dynamic, domain-specific applications. By teaching your app to “speak the same language” as the LLM—vectors—you unlock a practical way to deliver grounded and cost-efficient answers. If prompt engineering and RAG still don’t meet your needs, the next step is fine-tuning the model, which we’ll cover in the next section. We’ll return to RAG in depth and explore advanced patterns and techniques that extend its power for realworld applications.
 
-## 1.4.3 Fine-tuning
+### 1.4.3 Fine-tuning
 
 Fine-tuning is the process of adapting a pretrained LLM to perform better in a specific task or domain. This is done by training the model on a curated dataset of examples that capture the style, terminology, and reasoning patterns you want it to master. Traditionally, fine-tuning required specialized machine learning frameworks and access to powerful hardware, but many platforms today—including OpenAI’s fine-tuning API and several open source toolkits—make it possible with just a dataset upload and minimal configuration.
 
@@ -1209,7 +1211,7 @@ That said, in highly specialized domains—such as medicine, law, or finance—f
 
  BioMistral (biology and life sciences)  LexiGPT (LexisNexis’s legal-domain LLM)  BloombergGPT (finance)  Anthropic’s Claude Code and similar code-focused models In summary, fine-tuning customizes an LLM for domain expertise and specialized accuracy, but it comes at a cost in time, money, and complexity. As a developer, you’ll need to weigh when it’s truly worth it versus when RAG or prompt engineering will get you there faster. That said, we won’t cover LLM fine-tuning in this book, as our focus is on building AI agents and applications—not on creating or modifying the models themselves.
 
-## 1.5 Which LLMs to choose
+### 1.5 Which LLMs to choose
 
 When developing LLM-based applications, you’ll find a wide range of models to choose from. Some are proprietary, accessible via subscription or pay-as-you-go APIs, while others are open source and can be self-hosted. Most modern LLMs offer REST APIs for easy integration and user-friendly chat interfaces. Many also come in different size variants, letting you choose the right balance of performance, speed, and cost.
 
@@ -1225,7 +1227,7 @@ In practice, you’ll need to strike a balance across these three dimensions. Th
 
 By weighing these factors, you can select an LLM that fits your project’s goals and constraints. In many applications, the most effective strategy is to use different models for different tasks. For example, one workflow might use GPT-5-nano for fast summarization, GPT-5-mini for answer synthesis, and full GPT-5 for routing complex queries— balancing accuracy, speed, and cost across the system.
 
-## 1.6 What you’ll learn from this book
+### 1.6 What you’ll learn from this book
 
 If you’ve read this far, you already recognize the value of building applications powered by LLMs. LLM interaction is rapidly becoming a core feature of modern software—similar to how websites, in the early 2000s, opened up a new communication channel for server-based applications. This shift is only accelerating.
 
@@ -1243,13 +1245,13 @@ Beyond building, you’ll explore the entire life cycle of LLM applications: deb
 
 By the end of this book, you’ll have built a portfolio of working applications, learned the core architectural patterns, and developed the skills to design and implement LLM-powered systems with confidence. You won’t just understand how these applications work—you’ll be ready to keep innovating and pushing the boundaries of what’s possible with LangChain, LangGraph, and LLMs.
 
-## Summary
+### Summary
 
  LLM-based systems come in three flavors: engines (specific tasks, e.g., summarization), chatbots (back-and-forth dialogue with memory), and agents (autonomous multi-step execution with tool selection).  Embeddings convert text into mathematical vectors that capture meaning. Both text chunks and their embeddings are stored in vector databases for efficient similarity-based retrieval.  Retrieval-Augmented Generation (RAG) enhances LLMs by pulling relevant information from your knowledge base before generating answers. This grounds responses in actual documents rather than relying solely on training data.  LangChain packages common patterns into reusable components based on three principles: modularity (swap implementations easily), composability (chain components via LangChain Expression Language [LCEL]), and extensibility (add custom loaders, retrievers, or tools).  Documents are LangChain’s basic building blocks that package text with metadata. Document loaders pull content from sources (PDFs, web pages, databases) into standardized Document objects.  LangChain’s core components include BaseLoader (extract content into documents), TextSplitters (chunk large texts), Embedding models (convert text to vectors), VectorStores (store and retrieve embeddings), BaseRetriever (query backends), and BaseLanguageModel (unified LLM interface).  The Runnable interface makes all LangChain components work together smoothly through LCEL. Components can be chained using the pipe operator (|) to build complex workflows.  Prompt engineering crafts inputs that help models understand what you want. Few-shot prompting includes examples in the prompt to teach the model desired patterns.  Balance three dimensions when selecting models: accuracy (larger models trained on more data), speed (smaller models respond faster), and cost (bigger models charge more per token). Customer support chatbots favor speed and cost; legal analysis tools prioritize accuracy.  Use different models for different tasks in the same workflow: for example, GPT-5-nano for fast summarization, GPT-5-mini for answer synthesis, and full GPT-5 for routing complex queries. This optimizes the accuracy/speed/cost tradeoff across your system.  Choose between RAG and fine-tuning: RAG provides dynamic context at runtime (reducing costs and retraining needs), while fine-tuning embeds domain knowledge into the model (improving efficiency for specialized tasks).
 
-## Executing prompts programmatically
+### Executing prompts programmatically
 
-## This chapter covers
+### This chapter covers
 
  Prompts and prompt engineering
 
@@ -1267,7 +1269,7 @@ Prompt engineering—the practice of designing and refining prompts to guide an 
 
 [In this chapter, you’ll begin with the basics of prompt design and gradually move to more sophisticated techniques, such as Chain of Thought (CoT). LangChain’s suite of prompt engineering tools, including](https://arxiv.org/abs/2311.08734) PromptTemplate and FewShotPrompt-Template, will be your key resource as you learn to harness the full power of LLMs in your applications.
 
-## 2.1 Running prompts programmatically
+### 2.1 Running prompts programmatically
 
 LLM applications rely on well-crafted prompts to generate completions, which are then passed to the next component in the chain. Unlike prompts entered manually in interfaces such as ChatGPT, LangChain prompts are typically constructed and sent to the LLM programmatically as part of a larger workflow. The following sections start by setting up and executing prompts using the OpenAI API directly, and then we’ll explore how to run and manage prompts within LangChain. Before diving in, make sure you’ve covered these basics:
 
@@ -1275,35 +1277,35 @@ LLM applications rely on well-crafted prompts to generate completions, which are
 
 If you’re not familiar with these tasks, check appendix A for guidance, and follow the instructions in appendix B on setting up a Jupyter Notebook environment.
 
-## 2.1.1 Setting up the environment for this chapter
+### 2.1.1 Setting up the environment for this chapter
 
 Assuming you’ve completed the prerequisites, this section will guide you through setting up a Jupyter Notebook environment for prompt engineering, which you’ll use for all examples in this chapter. Throughout this chapter—and the rest of the book—I’ll demonstrate how to set up Jupyter on Windows. If you’re using a different operating system, refer to appendix B for platform-specific instructions.
 
 Open your operating system’s terminal (in this case, the Windows Command Prompt), and create a new project folder named ch02. Alternatively, you can clone the GitHub repository associated with this book: [https://mng.bz/YZma](https://mng.bz/YZma). Then, navigate to the ch02 folder:
 
-## C:\Github\building-llm-applications\ch02>
+### C:\Github\building-llm-applications\ch02>
 
 Create and activate a virtual environment with venv:
 
-## C:\Github\building-llm-applications\ch02>python -m venv env\_ch02 C:\Github\building-llm-applications\ch02>.\env\_ch02\Scripts\activate
+### C:\Github\building-llm-applications\ch02>python -m venv env\_ch02 C:\Github\building-llm-applications\ch02>.\env\_ch02\Scripts\activate
 
 You should now observe the updated operating system prompt, displaying the environment name in front as (env\_ch02):
 
-## (env\_ch02) C:\Github\building-llm-applications\ch02>
+### (env\_ch02) C:\Github\building-llm-applications\ch02>
 
 Having activated the virtual environment, you’re now prepared to implement a Jupyter Notebook for executing prompts with OpenAI models. If you cloned the repository from GitHub ([https://mng.bz/YZma](https://mng.bz/YZma)) or downloaded the code as a zip file from the Manning website, you can install Jupyter and the OpenAI packages as follows:
 
-## (env\_ch02) C:\Github\building-llm-applications\ch02> ➥pip install -r requirements.txt
+### (env\_ch02) C:\Github\building-llm-applications\ch02> ➥pip install -r requirements.txt
 
 Then, you can start the notebook:
 
-## (env\_ch02) C:\Github\building-llm-applications\ch02> ➥jupyter notebook 02-prompt\_examples.ipynb
+### (env\_ch02) C:\Github\building-llm-applications\ch02> ➥jupyter notebook 02-prompt\_examples.ipynb
 
 If you decide to build everything locally from scratch, make sure to install the same package versions listed in requirements.txt—this will help you avoid version conflicts later on. For the remainder of the book, I’ll assume you’ve either cloned the project repository from GitHub or downloaded the source code from the Manning website.
 
 After about a minute, the installation of the notebook and OpenAI packages should be finished. You can start the Jupyter Notebook by executing the following command:
 
-# (env\_ch02) C:\Github\building-llm-applications\ch02>jupyter notebook
+## (env\_ch02) C:\Github\building-llm-applications\ch02>jupyter notebook
 
 After a few seconds, you should see some output in the terminal. Subsequently, a browser window will open at http://localhost:8888/tree. Create the notebook by choosing File > New > Notebook, as shown in figure 2.1, and then rename the file
 
@@ -1319,29 +1321,29 @@ Once you’ve created the notebook, go to the Jupyter menu, select File > Rename
 
 Throughout the rest of the chapter, I assume you’ve set up a virtual environment, installed the OpenAI library, and launched a Jupyter Notebook instance, as outlined in this section.
 
-## 2.1.2 Minimal prompt execution
+### 2.1.2 Minimal prompt execution
 
 In the first cell of your notebook, import the required libraries, and grab the OpenAI API key in a secure way (never hardcode the key, as it might get misused):
 
-## from openai import OpenAI import getpass
+### from openai import OpenAI import getpass
 
-## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
 After entering your OpenAI API key (you only need to press Enter, without Shift), set up the OpenAI client as follows:
 
-## client = OpenAI(api\_key=OPENAI\_API\_KEY)
+### client = OpenAI(api\_key=OPENAI\_API\_KEY)
 
 In the next notebook cell, enter and execute the following code:
 
-## prompt\_input = """Write a concise message to remind users to be vigilant about phishing attacks.""" response = client.chat.completions.create(model="gpt-5-nano", messages=[
+### prompt\_input = """Write a concise message to remind users to be vigilant about phishing attacks.""" response = client.chat.completions.create(model="gpt-5-nano", messages=[
 
-# {"role": "system", "content": "You are a helpful assistant."},
+## {"role": "system", "content": "You are a helpful assistant."},
 
-## ])
+### ])
 
-## {"role": "user", "content": prompt\_input}
+### {"role": "user", "content": prompt\_input}
 
-## print(response)
+### print(response)
 
 **NOTE** To keep execution costs low, we use GPT-5-nano, the smallest and most affordable model in the GPT-5 family. You’ll see it used throughout most of this book. However, you’re welcome to switch to GPT-5-mini or GPT-5 if you prefer a higher accuracy level. You can learn more about the OpenAI models at [https://platform.openai.com/docs/models](https://platform.openai.com/docs/models).
 
@@ -1355,17 +1357,17 @@ print(response.choices[0].message.content)
 
 You’ll see an output similar to the following:
 
-# Be vigilant against phishing: verify the sender, hover over links to check URLs, don’t click suspicious attachments or share passwords, and report
+## Be vigilant against phishing: verify the sender, hover over links to check URLs, don’t click suspicious attachments or share passwords, and report
 
 anything suspicious to IT.
 
 **NOTE** If you’re not familiar, the three double quotes (""") I’ve used to formulate the prompt allow you to enter a block of text spanning multiple lines in a very readable way without having to introduce newline characters (\n), which is ideal for capturing prompts.
 
-## The chat.completions.create function
+### The chat.completions.create function
 
 The chat.completions.create function, part of the OpenAI Completions API, is the primary way to interact with OpenAI’s LLMs. Understanding its signature is key:
 
-## client.chat.completions.create(model="gpt-5-nano", messages=[
+### client.chat.completions.create(model="gpt-5-nano", messages=[
 
 {"role": "system", "content": "You are a helpful assistant."}, {"role": "user", "content": prompt\_input}
 
@@ -1379,53 +1381,53 @@ Although the Responses API is now OpenAI’s preferred interface—especially fo
 
 Now that you’ve grasped the fundamentals of programmatically submitting prompts, you’re ready to learn and work with more intricate prompts.
 
-## 2.2 Running prompts with LangChain
+### 2.2 Running prompts with LangChain
 
 Before moving to more advanced prompts, let me show you how to replicate the same example in LangChain to help you become familiar with its object model. In the following sections, I’ll demonstrate how LangChain simplifies the implementation of more complex prompts that would be more challenging to implement from scratch.
 
 If you followed the instructions in section 2.1 to install the required Python packages, you should already have the langchain and langchain-openai packages installed. You’re now ready to use these libraries and instantiate a connection to the LLM:
 
-## from langchain\_openai import ChatOpenAI
+### from langchain\_openai import ChatOpenAI
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
 
 You can now instantiate and execute the prompt you saw earlier as follows:
 
-## prompt\_input = """Write a concise message to remind users to be vigilant about phishing attacks."""
+### prompt\_input = """Write a concise message to remind users to be vigilant about phishing attacks."""
 
 ![](images/page_59_equation_7.jpg)
 
 This will return output similar to the following:
 
-## Stay vigilant against phishing: verify the sender, hover over links to check
+### Stay vigilant against phishing: verify the sender, hover over links to check
 
 URLs before clicking, never share passwords, and report suspicious messages.
 
-## 2.3 Prompt templates
+### 2.3 Prompt templates
 
 When building LLM applications, creating flexible prompt templates that incorporate user input through parameters is crucial. LangChain makes this easier with its Prompt-Template class, which lets you manage and reuse parametrized prompts without the need for custom functions. This not only streamlines the creation of dynamic prompts but also enhances the efficiency and adaptability of your LLM interactions, as I’ll demonstrate shortly.
 
-## 2.3.1 Implementing a prompt template with a Python function
+### 2.3.1 Implementing a prompt template with a Python function
 
 To illustrate the template concept, let’s create a text summarization template that requests the text, desired summary length, and preferred tone. You could implement this using a simple Python function:
 
-# def generate\_text\_summary\_prompt(text, num\_words, tone): return f"You are an experienced copywriter. Write a ➥{num\_words} words summary of the following text, using a
+## def generate\_text\_summary\_prompt(text, num\_words, tone): return f"You are an experienced copywriter. Write a ➥{num\_words} words summary of the following text, using a
 
-## ➥{tone} tone: {text}"
+### ➥{tone} tone: {text}"
 
 Let’s use the prompt template to generate a prompt and then execute it through LangChain’s ChatOpenAI wrapper as usual:
 
-## segovia\_aqueduct\_text = """The Aqueduct of Segovia (Spanish: Acueducto de Segovia) is a Roman aqueduct in Segovia, Spain. It was built around the first century AD to channel water from springs in the mountains 17 kilometres (11 mi) away to the city's fountains, public baths and private houses, and was in use until 1973.
+### segovia\_aqueduct\_text = """The Aqueduct of Segovia (Spanish: Acueducto de Segovia) is a Roman aqueduct in Segovia, Spain. It was built around the first century AD to channel water from springs in the mountains 17 kilometres (11 mi) away to the city's fountains, public baths and private houses, and was in use until 1973.
 
-## Its elevated section, with its complete arcade of 167 arches, is one of the best-preserved Roman aqueduct bridges and the
+### Its elevated section, with its complete arcade of 167 arches, is one of the best-preserved Roman aqueduct bridges and the
 
-# foremost symbol of Segovia, as evidenced by its presence on the
+## foremost symbol of Segovia, as evidenced by its presence on the
 
 [city's coat of arms.](https://arxiv.org/abs/2201.11903)
 
 The Old Town of Segovia and the aqueduct, were declared a UNESCO World Heritage Site in 1985. As the aqueduct lacks a legible inscription (one was apparently located in the structure's attic, or top portion[citation needed]), the date of construction cannot be definitively determined. The general date of the Aqueduct's construction was long a mystery, although it was thought to have been during the 1st century AD, during the reigns of the Emperors Domitian, Nerva, and Trajan. At the end of the 20th century, Géza Alföldy deciphered the text on the dedication plaque by studying the anchors that held the now missing bronze letters in place. He determined that Emperor Domitian (AD 81–96) ordered its construction[1] and the year 98 AD was proposed as the most likely date of completion.[2] However, in 2016 archeological evidence was published which points to a slightly later date, after 112 AD, during the government of Trajan or in the beginning of the government of emperor Hadrian, from 117 AD."""
 
-## input\_prompt = generate\_text\_summary\_prompt(text=segovia\_aqueduct\_text, num\_words=20, tone="knowledgeable and engaging")
+### input\_prompt = generate\_text\_summary\_prompt(text=segovia\_aqueduct\_text, num\_words=20, tone="knowledgeable and engaging")
 
 ![](images/page_60_equation_7.jpg)
 
@@ -1433,19 +1435,19 @@ You should see output similar to the following:
 
 The Aqueduct of Segovia, built in the 1st century AD, is a well-preserved Roman structure and a UNESCO World Heritage Site.
 
-## 2.3.2 Using LangChain’s PromptTemplate
+### 2.3.2 Using LangChain’s PromptTemplate
 
 With LangChain, you don’t need to implement a prompt template function manually. Instead, you can use the convenient PromptTemplate class to handle parametrized templates. Here’s how you can use it:
 
-## from langchain\_core.prompts import PromptTemplate
+### from langchain\_core.prompts import PromptTemplate
 
-## prompt\_template = PromptTemplate.from\_template("""You are an experienced copywriter. Write a {num\_words} words summary of the following text, using a {tone} tone: {text}""")
+### prompt\_template = PromptTemplate.from\_template("""You are an experienced copywriter. Write a {num\_words} words summary of the following text, using a {tone} tone: {text}""")
 
 To use the prompt template, create a prompt instance, and format it with your parameters:
 
-## prompt = prompt\_template.format(text=segovia\_aqueduct\_text,
+### prompt = prompt\_template.format(text=segovia\_aqueduct\_text,
 
-## num\_words=20, tone="knowledgeable and engaging")
+### num\_words=20, tone="knowledgeable and engaging")
 
 Then, invoke the ChatOpenAI client with the formatted prompt:
 
@@ -1453,19 +1455,19 @@ Then, invoke the ChatOpenAI client with the formatted prompt:
 
 This will generate output similar to what’s shown here (as you now understand, the exact output may differ from what’s printed in the book, so I won’t repeat this point on the next page):
 
-# The Aqueduct of Segovia, a Roman marvel built in the 1st century AD, channels
+## The Aqueduct of Segovia, a Roman marvel built in the 1st century AD, channels
 
-## water to Segovia's fountains and baths.
+### water to Segovia's fountains and baths.
 
 Let’s take a short break from coding with LangChain. I want to delve deeper into prompt engineering. In the upcoming pages, you’ll see that a good prompt can have various elements, depending on your goal, task complexity, and desired accuracy. By learning from different prompt variations, you’ll be able to handle both simple and complex prompts, adjusting their complexity to fit specific cases.
 
-## 2.4 Prompt types
+### 2.4 Prompt types
 
 Creating effective prompts is crucial for getting the best results in LangChain applications. Whether your app is focused on text classification, sentiment analysis, summarization, text generation, or question answering, each task requires a carefully designed prompt. In the following sections, we’ll dive into how to craft prompts tailored to these specific tasks, ensuring your application functions as intended.
 
 Although these prompting techniques are key to developing LangChain applications, we’ll use ChatGPT for now to keep things simple and explain prompt engineering concepts more clearly. The patterns you learn here will directly apply to the LLM apps we build with LangChain in the upcoming chapters.
 
-## 2.4.1 Text classification
+### 2.4.1 Text classification
 
 In classification, the goal is to assign an input text to one of several predefined categories. The following prompt demonstrates this concept—try entering it into ChatGPT, which we’ll use throughout this section:
 
@@ -1493,7 +1495,7 @@ TEXT Julius Caesar was a Roman general and statesman who played a pivotal role i
 
 In summary, in a standard text classification prompt, you find three components: an Instruction, the input Text, and an Output specification. Next, let’s delve into a slightly specialized text classification: sentiment analysis.
 
-## 2.4.2 Sentiment analysis
+### 2.4.2 Sentiment analysis
 
 Sentiment analysis is a specific type of text classification that aims to determine whether a given text is perceived as positive, neutral, or negative. Following are three sample prompts (and expected responses) that you can experiment with independently:
 
@@ -1521,15 +1523,15 @@ INSTRUCTION classify the sentiment of following stock reports as positive, neutr
 
 OUTPUT output a table with the columns “stock name”, “sentiment”
 
-## “ | Stock Name | Sentiment |
+### “ | Stock Name | Sentiment |
 
 ![](images/page_63_equation_4.jpg)
 
-## | Nvidia | positive | | GX oil | negative |
+### | Nvidia | positive | | GX oil | negative |
 
 As you can see, in this scenario, the output is formatted in a table and can be readily processed programmatically. Next, let’s create a prompt for one of the most common LLM use cases: text summarization.
 
-## 2.4.3 Text summarization
+### 2.4.3 Text summarization
 
 Creating a text summarization prompt is simple: you only need to ask for a summary of an input text with your preferred length.
 
@@ -1545,7 +1547,7 @@ You can also ask the LLM to provide a summary for a text it’s already familiar
 
 INSTRUCTION Write a one sentence summary of the Lord of the Rings “ “The Lord of the Rings” follows the epic journey of a diverse group of characters as they seek to destroy a powerful ring and save Middle-earth from the dark lord Sauron.
 
-## 2.4.4 Composing text
+### 2.4.4 Composing text
 
 LLMs are part of the AI category called generative AI. While LLMs can handle audio and video, when prompted with text, they can generate new content, like a paragraph or sentence, based on a list of facts, for example:
 
@@ -1583,7 +1585,7 @@ By adding more details to the prompt, the article has been generated exactly as 
 
 **NOTE** Creating a well-structured prompt with defined sections (Persona, Instruction, Facts, Tone, Output Format) helps the LLM understand your requirements better and generate the expected text.
 
-## 2.4.5 Question answering
+### 2.4.5 Question answering
 
 The ability of LLMs to “understand” text makes them suitable not only for summarizing but also for retrieving specific information, known as the question answering use case. Now let’s go back to the same text we used in the summarization example and ask focused questions about its content.
 
@@ -1593,15 +1595,15 @@ TEXT Home PCs from the 1980s were iconic pioneers of personal computing. Compute
 
 OUTPUT just output the names of the computers in a list
 
-## “ The popular home computers in the 1980s were:
+### “ The popular home computers in the 1980s were:
 
-## 1 Apple II
+### 1 Apple II
 
-## 2 IBM PC
+### 2 IBM PC
 
-## 3 Commodore 64
+### 3 Commodore 64
 
-## 4 Apple Macintosh
+### 4 Apple Macintosh
 
 Question answering is such a common use case that most LLMs understand Q and A as shorthand for Question and Answer. For example:
 
@@ -1611,7 +1613,7 @@ Text Java is a popular programming language that compiles code into bytecode, wh
 
 LLMs are skilled not just at finding requested information in a text but also at making logical deductions. This will become apparent in the next section.
 
-## 2.4.6 Reasoning
+### 2.4.6 Reasoning
 
 While reasoning is a powerful capability, it’s an area where LLMs are still improving. Therefore, you might need more advanced prompt engineering techniques to get the results you want. Here’s a simple example involving mathematical reasoning:
 
@@ -1645,11 +1647,11 @@ Table 2.1 Prompt types and examples
 | --- | --- |
 | Text classification Sentiment analysis Text summarization Composing text Question answering Reasoning | Classify the following text into one of these categories: history, tech, gardening. Classify the following text as positive, neutral, or negative. Write a 30-word summary for the following text. Write a piece on the diver watches, mentioning the following facts: The Rolex Oyster Perpetual was among the first to be water resistant. Omega produced the Seamaster in 1948 as the first purpose designed diver watch was the Seamaster. Read the following text, and tell me which home computers were popular in the 80s. Add the square numbers in this sequence: 19, 13, 1, 17, 4, 64, 900. |
 
-## 2.5 Reasoning in detail
+### 2.5 Reasoning in detail
 
 When developing LLM applications, particularly those requiring complex reasoning, it’s important to understand the limitations of different prompt techniques. For instance, zero-shot learning is a method in which you provide no examples, expecting the LLM to grasp and perform the task based purely on the instructions given. While this approach can work well in some scenarios, it doesn’t always yield accurate results for more intricate tasks, such as teaching an LLM to identify palindromes. In the following sections, I’ll demonstrate how to go beyond zero-shot learning to refine LLM prompts for more reliable performance in reasoning tasks.
 
-## 2.5.1 One-shot learning
+### 2.5.1 One-shot learning
 
 When you provide just one example in the prompt, it’s called one-shot learning. Here’s how I attempted to address the palindrome problem by giving a single example:
 
@@ -1665,7 +1667,7 @@ So, the sum of the palindromes in this sequence is indeed 1691.
 
 Unfortunately, even after using one-shot learning, the issue persisted. So I adjusted the prompt and included two examples.
 
-## 2.5.2 Two-shot learning
+### 2.5.2 Two-shot learning
 
 Here is the amended prompt I used, followed by the output it produced. This output illustrates how the model interpreted the revised instructions and applied them within the context of this two-shot learning example.
 
@@ -1679,7 +1681,7 @@ So, the sum of the palindromes in this sequence is 1691.
 
 Still incorrect: 99 got overlooked once again. Following another unsuccessful attempt, I explored different approaches and found a standard solution. It suggested breaking down the problem into steps and providing clear instructions for each step. This is similar to guiding a colleague who may be struggling with a specific step in a procedure.
 
-## 2.5.3 Providing steps
+### 2.5.3 Providing steps
 
 This is the amended prompt I entered, along with the resulting output it generated. This output demonstrates how the model followed the revised instructions and applied the step-by-step reasoning approach required for this example.
 
@@ -1715,7 +1717,7 @@ It appears that ChatGPT is tackling the problem step-by-step, much like I did. R
 
 I found it interesting to share an example that’s no longer relevant. This is something you might experience while working with LLMs: you could invest time in teaching the LLM certain tasks using advanced prompt engineering techniques, only to find that a newer model version can handle the task without any additional training. For instance, OpenAI’s GPT-5 model performed reasoning tasks with minimal prompts. These tasks previously required more complex prompts such as the few-shot techniques you’re about to learn.
 
-## 2.5.4 Few-shot learning
+### 2.5.4 Few-shot learning
 
 In some cases, providing only two examples may not be enough to teach the LLM a new concept. In such instances, you need to provide several examples, known as fewshot learning. To demonstrate this, let me create a game where a number can be classified as Abra, Kadabra, or Abra Kadabra. Let’s see what happens when no information about the classification rules is provided.
 
@@ -1735,29 +1737,29 @@ ChatGPT not only provided accurate results but also explained the reasoning behi
 
 **NOTE** You may be familiar with a similar number classification game or “divisibility test algorithm,” as it’s called on Stack Overflow (https://mng.bz/GwzJ), where a number divisible by 3 is labeled “Foo,” a number divisible by 5 is labeled “Bar,” and a number divisible by both 3 and 5 is labeled “Foo Bar.” I haven’t used this as an example because ChatGPT already knows it and can correctly classify numbers without examples, using zero-shot learning.
 
-## 2.5.5 Implementing few-shot learning with LangChain
+### 2.5.5 Implementing few-shot learning with LangChain
 
 Let’s implement the AbraKadabra game with LangChain. First, establish a connection to the LLM, as you did previously:
 
-## from langchain\_openai import ChatOpenAI
+### from langchain\_openai import ChatOpenAI
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-mini")
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-mini")
 
 Now define and run the same few-shot prompt you executed previously directly against ChatGPT:
 
-# prompt\_input = """Classify the following numbers as Abra, Kadabra
+## prompt\_input = """Classify the following numbers as Abra, Kadabra
 
-## ➥or Abra Kadabra:
+### ➥or Abra Kadabra:
 
-## 3, 4, 5, 7, 8, 10, 11, 13, 35
+### 3, 4, 5, 7, 8, 10, 11, 13, 35
 
-## Examples: 6 // not divisible by 5, not divisible by 7 // None 15 // divisible by 5, not divisible by 7 // Abra 12 // not divisible by 5, not divisible by 7 // None 21 // not divisible by 5, divisible by 7 // Kadabra 70 // divisible by 5, divisible by 7 // Abra Kadabra """
+### Examples: 6 // not divisible by 5, not divisible by 7 // None 15 // divisible by 5, not divisible by 7 // Abra 12 // not divisible by 5, not divisible by 7 // None 21 // not divisible by 5, divisible by 7 // Kadabra 70 // divisible by 5, divisible by 7 // Abra Kadabra """
 
 ![](images/page_71_equation_12.jpg)
 
 The output is as expected:
 
-## 3 // not divisible by 5, not divisible by 7 // None 4 // not divisible by 5, not divisible by 7 // None 5 // divisible by 5, not divisible by 7 // Abra 7 // not divisible by 5, divisible by 7 // Kadabra 8 // not divisible by 5, not divisible by 7 // None 10 // divisible by 5, not divisible by 7 // Abra 11 // not divisible by 5, not divisible by 7 // None 13 // not divisible by 5, not divisible by 7 // None 35 // divisible by 5, divisible by 7 // Abra Kadabra
+### 3 // not divisible by 5, not divisible by 7 // None 4 // not divisible by 5, not divisible by 7 // None 5 // divisible by 5, not divisible by 7 // Abra 7 // not divisible by 5, divisible by 7 // Kadabra 8 // not divisible by 5, not divisible by 7 // None 10 // divisible by 5, not divisible by 7 // Abra 11 // not divisible by 5, not divisible by 7 // None 13 // not divisible by 5, not divisible by 7 // None 35 // divisible by 5, divisible by 7 // Abra Kadabra
 
 The output is accurate, but the implementation isn’t ideal because the examples are hardcoded in the prompt. LangChain provides a cleaner solution for creating a fewshot prompt. It lets you separate the training examples from the prompt template and inject them later, as shown in the following listing.
 
@@ -1765,29 +1767,29 @@ The output is accurate, but the implementation isn’t ideal because the example
 
 from langchain\_core.prompts.few\_shot import FewShotPromptTemplate from langchain\_core.prompts.prompt import PromptTemplate
 
-## examples = [{"number": 6, "reasoning": "not divisible by 5 nor by 7", "result": "None"}, {
+### examples = [{"number": 6, "reasoning": "not divisible by 5 nor by 7", "result": "None"}, {
 
-## "number": 15, "reasoning": "divisible by 5 but not by 7", "result": "Abra"
+### "number": 15, "reasoning": "divisible by 5 but not by 7", "result": "Abra"
 
-## }, {
+### }, {
 
-## "number": 12, "reasoning": "not divisible by 5 nor by 7", "result": "None"
+### "number": 12, "reasoning": "not divisible by 5 nor by 7", "result": "None"
 
-## }, {
+### }, {
 
-## "number": 21, "reasoning": "divisible by 7 but not by 5", "result": "Kadabra"
+### "number": 21, "reasoning": "divisible by 7 but not by 5", "result": "Kadabra"
 
-## }, {
+### }, {
 
-## "number": 70, "reasoning": "divisible by 5 and by 7", "result": "Abra Kadabra"
+### "number": 70, "reasoning": "divisible by 5 and by 7", "result": "Abra Kadabra"
 
-## } ]
+### } ]
 
 example\_prompt = PromptTemplate(input\_variables=["number", ➥"reasoning", "result"], ➥template="{number} \\ {reasoning} \\ {result}") few\_shot\_prompt = FewShotPromptTemplate(
 
 examples=examples, example\_prompt=example\_prompt, suffix="Classify the following numbers as Abra, Kadabra ➥or Abra Kadabra: {comma\_delimited\_input\_numbers}", input\_variables=["comma\_delimited\_input\_numbers"])
 
-## prompt\_input = few\_shot\_prompt.format(
+### prompt\_input = few\_shot\_prompt.format(
 
 ➥comma\_delimited\_input\_numbers="3, 4, 5, 7, 8, 10, 11, 13, 35.")
 
@@ -1795,9 +1797,9 @@ examples=examples, example\_prompt=example\_prompt, suffix="Classify the followi
 
 The result is still correct:
 
-## 3 \ not divisible by 5 nor by 7 \ None 4 \ not divisible by 5 nor by 7 \ None 5 \ divisible by 5 but not by 7 \ Abra 7 \ divisible by 7 but not by 5 \ Kadabra 8 \ not divisible by 5 nor by 7 \ None 10 \ divisible by 5 but not by 7 \ Abra 11 \ not divisible by 5 nor by 7 \ None 13 \ not divisible by 5 nor by 7 \ None 35 \ divisible by 5 and by 7 \ Abra Kadabra
+### 3 \ not divisible by 5 nor by 7 \ None 4 \ not divisible by 5 nor by 7 \ None 5 \ divisible by 5 but not by 7 \ Abra 7 \ divisible by 7 but not by 5 \ Kadabra 8 \ not divisible by 5 nor by 7 \ None 10 \ divisible by 5 but not by 7 \ Abra 11 \ not divisible by 5 nor by 7 \ None 13 \ not divisible by 5 nor by 7 \ None 35 \ divisible by 5 and by 7 \ Abra Kadabra
 
-## 2.5.6 Chain of Thought
+### 2.5.6 Chain of Thought
 
 Finally, I want to introduce you to the CoT technique, which blends providing logical steps with few-shot learning. Here, I’m making up a new mathematical definition in which a sequence of numbers is called “strange” if it contains at least two odd numbers and the sum of all odd numbers is divisible by 3. Initially, I check whether the LLM is unfamiliar with the rules of strange sequences:
 
@@ -1831,7 +1833,7 @@ Table 2.2 In-context learning prompts
 | --- | --- |
 | Zero-shot learning One-shot learning Two-shot learning Few-shot learning Chain of Thought (CoT) | No example is provided in the prompt. One example is provided in the prompt. Two examples are provided in the prompt. A number of examples are provided in the prompt. A number of examples are provided in the prompt, and for each exam-ple, all the logical steps to achieve an objective are clearly explained. |
 
-## Beyond Chain of Thought
+### Beyond Chain of Thought
 
 Chain of Thought (CoT) improves how language models handle complex reasoning by breaking problems into smaller, logical steps. However, it has limitations, such as missing deeper exploration or struggling with messy contexts. Two advanced techniques address these gaps—Tree of Thought (ToT) and Thread of Thought (ThoT):
 
@@ -1845,7 +1847,7 @@ Both techniques push language models beyond simple response generation, improvin
 
 Before closing this chapter, let’s try to extract a standard prompt format from our examination of various use cases up to this point.
 
-## 2.6 Prompt structure
+### 2.6 Prompt structure
 
 Combining all the prompt elements from earlier sections results in the following generalized structure:
 
@@ -1877,23 +1879,23 @@ If you want to delve deeper into prompt engineering, I highly recommend the foll
 
 [ https://mng.bz/z2aA](https://mng.bz/z2aA) [ https://mng.bz/0zVv](https://mng.bz/0zVv) [ https://mng.bz/KwmO](https://mng.bz/KwmO) [ https://mng.bz/9ynr](https://mng.bz/9ynr)  www.promptingguide.ai/techniques [ https://github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) [ https://mng.bz/jZ8e](https://mng.bz/jZ8e)
 
-## Summary
+### Summary
 
  A prompt guides the LLM by giving it instructions and context (background information, e.g., domain knowledge or constraints). Clear, specific prompts produce better results than vague ones.  Different instruction patterns suit different tasks. Classification prompts request category labels or sentiment scores; generation prompts ask for original creative content; and extraction prompts pull specific facts from input text.  When prompts fail to produce expected outputs, the LLM may lack training examples for that task format. Adding few-shot examples or adjusting instruction clarity usually fixes this.  Few-shot learning demonstrates the desired response pattern. One-shot uses a single example, two-shot uses two, and so on—more examples generally improve consistency but increase token costs.  Standard prompts include persona (role), context (background), instructions (task), input (data), style (tone/format), and examples (patterns). Not all sections are required for every task.  You can omit, rearrange, or extend prompt sections with custom elements. Add constraints, output format specifications, or multi-step reasoning instructions as needed.  API-based prompt automation injects variables into prompt templates and executes requests programmatically. This scales prompting from single requests to thousands of variations. For instance, you can produce thousands of product descriptions by populating a single template with different product attributes (name, category, features) from a database or CSV file.  Prompt templates use placeholders (typically {variable\_name} in curly braces) that get replaced with actual values at runtime. This separates prompt structure from dynamic content.  LangChain offers PromptTemplate for basic variable substitution. FewShot-PromptTemplate dynamically selects examples based on input similarity, and ChatPromptTemplate structures multi-turn conversations.  Chain-of-thought (CoT) prompting asks the LLM to show step-by-step reasoning before providing the final answer. Include instructions such as ““Let’s think step-by-step” or explicitly list the reasoning steps required.  Structure prompts with XML-style tags to enforce sections: &lt;persona&gt;, &lt;context&gt;, &lt;instruction&gt;, &lt;input&gt;, &lt;examples&gt;. This follows OpenAI and Anthropic prompt engineering guidelines for clarity.  Format messages for OpenAI API as a list with role and content: messages=[{"role": "system", "content": "..."}, {"role": "user", "content":
 
 "..."}]. Roles include system, user, and assistant.
 
-## Part 2
+### Part 2
 
-## Summarization
+### Summarization
 
 This part is all about transforming too much information into something clear, concise, and useful. You’ll start by learning practical techniques for summarizing long or numerous documents—from massive reports to folders full of mixed file types—while staying within an LLM’s context limits. You’ll explore when to use strategies such as MapReduce or the refine technique and how to connect everything with the LangChain Expression Language (LCEL) to produce fast, accurate, and maintainable summaries.
 
 From there, you’ll move beyond simple “summarize this text” tasks to more advanced research-oriented applications. You’ll build a summarization engine that searches the web, collects relevant information, and composes a coherent, well-grounded report—all powered by prompt engineering and modular chains. Finally, you’ll evolve your summarization workflows into agentic systems using LangGraph, introducing explicit state management and conditional branching so your pipelines can adapt intelligently, scale smoothly, and serve as a foundation for more autonomous AI agents later in the book.
 
-## Summarizing text using LangChain
+### Summarizing text using LangChain
 
-## This chapter covers
+### This chapter covers
 
  Summarization of large documents exceeding the LLM’s context window
 
@@ -1909,7 +1911,7 @@ complex projects and showcasing LangChain’s capabilities, which we’ll furthe
 
 Before we start building, we’ll look at different summarization techniques, each suited to specific scenarios, including large documents, content consolidation, and handling structured data. You’ve already worked with summarizing small documents using a PromptTemplate in chapter 2, so we’ll skip that and focus on more complex examples.
 
-# 3.1 Summarizing a document bigger than the context window
+## 3.1 Summarizing a document bigger than the context window
 
 As mentioned in chapter 1, each LLM has a maximum prompt size, also referred to as the context window. As the context window for popular LLMs continues to grow, you may still encounter situations where a document exceeds the token limit of your chosen model. In these cases, you can use a MapReduce approach, as illustrated in figure 3.1.
 
@@ -1958,57 +1960,57 @@ When working with documents that exceed an LLM’s context window, a common stra
 
 Begin by opening a terminal and creating a new folder named ch03 for this chapter’s code. Then, create and activate a virtual environment:
 
-## C:\Github\building-llm-applications>md ch03 C:\Github\building-llm-applications>cd ch03
+### C:\Github\building-llm-applications>md ch03 C:\Github\building-llm-applications>cd ch03
 
-# C:\Github\building-llm-applications\ch03>python -m venv env\_ch03 C:\Github\building-llm-applications\ch03>.\env\_ch03\Scripts\activate (env\_ch03) C:\Github\building-llm-applications\ch03>
+## C:\Github\building-llm-applications\ch03>python -m venv env\_ch03 C:\Github\building-llm-applications\ch03>.\env\_ch03\Scripts\activate (env\_ch03) C:\Github\building-llm-applications\ch03>
 
 Next, install the required packages—tiktoken, notebook, and langchain. If you’ve cloned the repository from GitHub ([https://mng.bz/WwvW](https://mng.bz/WwvW)) or downloaded the code zip file from the Manning website, use the following:
 
-## C:\Github\building-llm-applications\ch03>pip install -r requirements.txt
+### C:\Github\building-llm-applications\ch03>pip install -r requirements.txt
 
 Once the installation is complete, start the Jupyter Notebook:
 
-## (env\_ch03) C:\Github\Building-llm-applications\ch03>jupyter notebook
+### (env\_ch03) C:\Github\Building-llm-applications\ch03>jupyter notebook
 
 Now open or create a notebook, and name it 03-summarization\_examples.ipynb. Finally, save the notebook.
 
-## 3.1.1 Chunking the text into Document objects
+### 3.1.1 Chunking the text into Document objects
 
 Let’s summarize the book Moby Dick using its text file, Moby-Dick.txt, downloaded from the Project Gutenberg site (www.gutenberg.org). You can locate the Moby-Dick.txt file in the chapter’s subfolder on my GitHub page ([https://mng.bz/DwyV](https://mng.bz/DwyV)).Place this file in your ch03 folder, and load the text into a variable:
 
-## with open("./Moby-Dick.txt", 'r', encoding='utf-8') as f: moby\_dick\_book = f.read()
+### with open("./Moby-Dick.txt", 'r', encoding='utf-8') as f: moby\_dick\_book = f.read()
 
 **NOTE** Keep in mind that running the code on the full Moby Dick text can get expensive. The provided Moby-Dick.txt file is a shorter version, containing only five chapters and about 18,000 tokens. Running the code a few times with this version shouldn’t cost much. However, if you plan to run many tests, you may want to reduce the file size even more to save money. Each time you execute a chain with an LLMChain block, you’ll be charged. If budget allows, you can use the full version of the book, labeled Moby-Dick\_ORIGINAL\_ EXPENSIVE.txt. The entire Moby Dick text has around 300,000 words, or about 350,000 tokens. Using GPT-5, which costs \$1.25 per million tokens, processing the full text would cost about \$0.37. Running it multiple times will add up. If you switch to GPT-5-nano, which costs \$0.05 per million tokens, the cost drops to around \$0.015, making it much cheaper.
 
 I’ll cover chunking strategies in detail—such as chunking by size and content structure—in chapter 8. For now, let’s split the text into chunks of about 3,000 tokens each to simulate a context window shorter than the GPT-5-nano model we’ll be using.
 
-## 3.1.2 Split
+### 3.1.2 Split
 
 To start the split process, you need to do a little prep work. First, import the necessary libraries:
 
-## from langchain\_openai import ChatOpenAI from langchain\_text\_splitters import TokenTextSplitter from langchain\_core.prompts import PromptTemplate
+### from langchain\_openai import ChatOpenAI from langchain\_text\_splitters import TokenTextSplitter from langchain\_core.prompts import PromptTemplate
 
-# from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda, RunnableParallel
+## from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda, RunnableParallel
 
 import getpass
 
 Next, retrieve your OpenAI API key using the getpass function:
 
-## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
 You’ll be prompted to enter your OPENAI\_API\_KEY. After that, instantiate the OpenAI model in a new notebook cell:
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY,model\_name="gpt-5-nano")
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY,model\_name="gpt-5-nano")
 
 Now you’re ready to set up the first chain, which will break the document into chunks of the specified size. In this chapter, you’ll learn the basics of LCEL, with a more detailed exploration in the next chapter:
 
-## text\_chunks\_chain = (RunnableLambda(lambda x: [{
+### text\_chunks\_chain = (RunnableLambda(lambda x: [{
 
 'chunk': text\_chunk,
 
 ![](images/page_85_equation_16.jpg)
 
-## ➥chunk\_overlap=100).split\_text(x)
+### ➥chunk\_overlap=100).split\_text(x)
 
 )
 
@@ -2018,21 +2020,21 @@ Now you’re ready to set up the first chain, which will break the document into
 
 **NOTE** LangChain chains are made up of components that implement the Runnable interface, an abstract Python class that defines how a component takes input, processes it, and returns output. Any class implementing Runnable can be part of a chain. RunnableLambda lets you turn any Python callable into a Runnable, making it easy to include custom functions in a LangChain chain. It’s similar to Python’s lambda expression, where you run code with a parameter and optionally return output without defining a full function. With Runnable-Lambda, you can create a chain component without writing a separate class to implement the Runnable interface. In this example, the code wrapped by RunnableLambda takes input text as a string through the x parameter and passes it to the split\_text() function, which breaks the text into chunks.
 
-## 3.1.3 Map
+### 3.1.3 Map
 
 The next step is to set up the map chain, which will run a summarization prompt for each document chunk and ensure that every piece of the text is processed independently before being combined later:
 
-## summarize\_chunk\_prompt\_template = """
+### summarize\_chunk\_prompt\_template = """
 
 Write a concise summary of the following text, and include the main details. Text: {chunk} """
 
-## summarize\_chunk\_prompt =
+### summarize\_chunk\_prompt =
 
 ➥PromptTemplate.from\_template(summarize\_chunk\_prompt\_template) summarize\_chunk\_chain = summarize\_chunk\_prompt | llm
 
 ![](images/page_86_equation_9.jpg)
 
-# 'summary': summarize\_chunk\_chain | StrOutputParser()
+## 'summary': summarize\_chunk\_chain | StrOutputParser()
 
 )
 
@@ -2046,45 +2048,45 @@ In this code, the pipe operator (|) is used to chain components together, passin
 
 map\_chain.
 
-## MapReduce
+### MapReduce
 
 MapReduce is a programming model for processing large datasets in two steps. First, the map operation splits the data into smaller subsets, each processed independently by the same function. This step typically returns a list of results, grouped **(continued)** by a key. Next is the reduce operation, where results for each key are aggregated into a single outcome. The final output is a list of key–value pairs, where the keys come from the map step and the values are the result of aggregating the mapped data in the reduce step.
 
-## 3.1.4 Reduce
+### 3.1.4 Reduce
 
 Setting up the reduce chain, which summarizes the summaries from each document chunk, follows a process similar to the map chain but requires a bit more setup. Start by defining the prompt template:
 
-## summarize\_summaries\_prompt\_template = """ Write a concise summary of the following text,
+### summarize\_summaries\_prompt\_template = """ Write a concise summary of the following text,
 
-# which joins several summaries, and include the main details.
+## which joins several summaries, and include the main details.
 
-## Text: {summaries} """
+### Text: {summaries} """
 
-## summarize\_summaries\_prompt =
+### summarize\_summaries\_prompt =
 
 ➥PromptTemplate.from\_template(summarize\_summaries\_prompt\_template)
 
 Next, you can configure the reduce chain:
 
-## summarize\_reduce\_chain = (RunnableLambda(lambda x: {'summaries': '\n'.join([i['summary'] for i in x]),
+### summarize\_reduce\_chain = (RunnableLambda(lambda x: {'summaries': '\n'.join([i['summary'] for i in x]),
 
 ![](images/page_87_equation_12.jpg)
 
 )
 
-## | StrOutputParser()
+### | StrOutputParser()
 
 The reduce chain includes a lambda function that combines the summaries from the map chain into a single string. This string is then processed by the summarize\_ summaries\_prompt prompt, which generates a final summary of the combined content.
 
-## 3.1.5 MapReduce combined chain
+### 3.1.5 MapReduce combined chain
 
 Finally, we combine the document-splitting chain, the map chain, and the reduce chain into a single MapReduce chain:
 
-## map\_reduce\_chain = (
+### map\_reduce\_chain = (
 
 text\_chunks\_chain
 
-## | summarize\_map\_chain.map()
+### | summarize\_map\_chain.map()
 
 **Split chain**
 
@@ -2098,11 +2100,11 @@ text\_chunks\_chain
 
 This setup efficiently splits the input document into chunks, summarizes each chunk, and then compiles those summaries into a final summary. The map() function on summarize\_map\_chain is essential to enable parallel processing of the chunks.
 
-## 3.1.6 MapReduce execution
+### 3.1.6 MapReduce execution
 
 Everything is now set up. Start the MapReduce summarization of the large document with this command (if you’re on the OpenAI free tier, this might fail with a 429 Rate Limit error):
 
-## summary = map\_reduce\_chain.invoke(moby\_dick\_book)
+### summary = map\_reduce\_chain.invoke(moby\_dick\_book)
 
 If you run print(summary), you’ll get output similar to the following: The introduction to the Project Gutenberg eBook of "Moby-Dick; or The Whale" by Herman Melville outlines the book's availability and updates, with the first eBook release in June 2001 and the latest in August 2021. The narrative begins with Ishmael, the narrator, who seeks solace at sea to escape his melancholic state, showcasing the ocean's allure compared to city life. He reflects on his reasons for joining a whaling voyage, driven by a fascination with whales and a thirst for adventure. After arriving in New Bedford, Ishmael faces challenges finding lodging, ultimately settling at "The Spouter Inn," where he encounters a chaotic environment and a mysterious harpooneer named Queequeg.
 
@@ -2112,7 +2114,7 @@ As Ishmael shares a bed with Queequeg, whom he initially fears to be a cannibal,
 
 Let’s now proceed to the next use case: summarizing across documents. In this scenario, the goal is to combine insights from multiple sources rather than working with a single long text.
 
-## 3.2 Summarizing across documents
+### 3.2 Summarizing across documents
 
 You can easily learn how to summarize information across various data sources, such as Wikipedia or local files in Microsoft Word, PDF, and text formats. This process, as shown in figure 3.2, is similar to the MapReduce technique used in the previous section.
 
@@ -2188,25 +2190,25 @@ In this method, you progressively build the final summary by refining it with ea
 
 Figure 3.3 Summarizing across documents using the refine technique
 
-## 3.2.1 Creating a list of Document objects
+### 3.2.1 Creating a list of Document objects
 
 When summarizing a large document, you typically start by breaking it into smaller chunks, treating each chunk as a separate document. In this case, we’re beginning with a set of existing documents, so there’s no need to split anything. How you create each Document object will depend on the source of the text. I’ll show you how to summarize content from four different sources: a Wikipedia page and a set of files in various formats (TXT, DOCX, PDF) stored in a local folder. All the content is related to Paestum, a Greek colony on the Cilento coast in southern Italy around 500 BC. You’ll use the appropriate DocumentLoader for each data source, selecting from the many options introduced earlier in chapter 1, section 1.3, on LangChain’s Document object model.
 
-## 3.2.2 Wikipedia content
+### 3.2.2 Wikipedia content
 
 Let’s begin with the Wikipedia content. While you can create a document from webbased data content using the WebBaseLoader, specific loaders are customized to retrieve content from particular websites, such as the IMSDbLoader for the Internet Movie Script Database (IMSDb) website, the AZLyricsLoader for the AZLyrics website, and the WikipediaLoader for the Wikipedia website.
 
 If you followed the package installation instructions at the beginning of section 3.1, you should already have the necessary loader packages installed, including docx-2txt (used by Docx2txtLoader for Word files) and pypdf (used by PyPDFLoader for PDFs). You can now import the content from the Paestum Wikipedia page:
 
-## from langchain.document\_loaders import WikipediaLoader
+### from langchain.document\_loaders import WikipediaLoader
 
-# wikipedia\_loader = WikipediaLoader(query="Paestum", load\_max\_docs=2)
+## wikipedia\_loader = WikipediaLoader(query="Paestum", load\_max\_docs=2)
 
-## wikipedia\_docs = wikipedia\_loader.load()
+### wikipedia\_docs = wikipedia\_loader.load()
 
 **NOTE** The WikipediaLoader may load content from other Wikipedia hyperlinks referenced in the requested article. For example, the Paestum article references the National Archeological Museum of Paestum, the Lucania region, Lucanians, and the temples of Hera and Athena, resulting in additional content loaded. Thus, it returns a Document list rather than a single Document object. I’ve set the maximum number of documents returned to 2 to save on summarization costs, but you can adjust it as needed.
 
-## 3.2.3 File-based content
+### 3.2.3 File-based content
 
 To get started, download or pull the Paestum folder from GitHub, and place it in your local ch03 directory (if you didn’t clone the entire repository). The Paestum subfolder within ch03 contains three files:
 
@@ -2216,27 +2218,27 @@ To get started, download or pull the Paestum folder from GitHub, and place it in
 
 Following is the process to load these files into corresponding documents:
 
-## from langchain.document\_loaders import Docx2txtLoader from langchain.document\_loaders import PyPDFLoader from langchain.document\_loaders import TextLoader
+### from langchain.document\_loaders import Docx2txtLoader from langchain.document\_loaders import PyPDFLoader from langchain.document\_loaders import TextLoader
 
-## word\_loader = Docx2txtLoader("Paestum/Paestum-Britannica.docx") word\_docs = word\_loader.load()
+### word\_loader = Docx2txtLoader("Paestum/Paestum-Britannica.docx") word\_docs = word\_loader.load()
 
-## pdf\_loader = PyPDFLoader("Paestum/PaestumRevisited.pdf") pdf\_docs = pdf\_loader.load()
+### pdf\_loader = PyPDFLoader("Paestum/PaestumRevisited.pdf") pdf\_docs = pdf\_loader.load()
 
-## txt\_loader = TextLoader("Paestum/Paestum-Encyclopedia.txt") txt\_docs = txt\_loader.load()
+### txt\_loader = TextLoader("Paestum/Paestum-Encyclopedia.txt") txt\_docs = txt\_loader.load()
 
 The document variables (word\_docs, pdf\_docs, txt\_docs) are in plural mode because a loader always returns a list of documents, even if the list contains only one item.
 
 **NOTE** You may have noticed the direct creation of an array of Document objects from Paestum-Encyclopedia.txt using a TextLoader and wonder why the Moby-Dick.txt file was read with the Python file reader previously. In that case, the intention was to split the content into a specific number of tokens to fit the LLM prompt, requiring manual creation of a Document object for each.
 
-## 3.2.4 Creating the Document list
+### 3.2.4 Creating the Document list
 
 You can now merge all the documents from various sources into a single Document list. Use the following code to do so:
 
-# all\_docs = wikipedia\_docs + word\_docs + pdf\_docs + txt\_docs
+## all\_docs = wikipedia\_docs + word\_docs + pdf\_docs + txt\_docs
 
 With everything compiled, you’re ready to summarize the content using the refine technique. The next step is to create a chain that generates the final summary.
 
-## Document loaders
+### Document loaders
 
 Along with document loaders for specific data sources, I encourage you to explore the UnstructuredLoader as well. It enables you to import content from various file types, including Word, PDF, and TXT files, among others.
 
@@ -2244,19 +2246,19 @@ Another option is the DirectoryLoader, which uses the UnstructuredLoader interna
 
 As an exercise, I recommend re-creating the documents from the Word, PDF, and TXT Paestum content using either the UnstructuredLoader or the DirectoryLoader. If you choose to do so, you’ll need to install the related package and refer to the documentation on the LangChain website:
 
-## pip install "unstructured[all-docs]"
+### pip install "unstructured[all-docs]"
 
 The LangChain framework provides numerous loaders for retrieving content from diverse data sources. I highly encourage you to explore the list and experiment with any loaders that pique your interest: [https://mng.bz/EwmR](https://mng.bz/EwmR).
 
-## 3.2.5 Progressively refining the final summary
+### 3.2.5 Progressively refining the final summary
 
 Now that everything is set up, you can create a chain to generate the final summary step-by-step. Begin by importing the necessary modules:
 
-## from langchain\_openai import ChatOpenAI from langchain\_core.prompts import PromptTemplate import getpass
+### from langchain\_openai import ChatOpenAI from langchain\_core.prompts import PromptTemplate import getpass
 
 Next, capture the OPENAI\_API\_KEY, and set up the LLM model as before:
 
-## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
 llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY,model\_name="gpt-5-nano")
 
@@ -2266,35 +2268,35 @@ doc\_summary\_template = """Write a concise summary of the following text: {text
 
 ![](images/page_93_equation_4.jpg)
 
-## doc\_summary\_chain = doc\_summary\_prompt | llm
+### doc\_summary\_chain = doc\_summary\_prompt | llm
 
 Next, set up the chain for refining the summary by iteratively combining the current summary with the summary of an additional document:
 
-## refine\_summary\_template = """
+### refine\_summary\_template = """
 
 You must produce a final summary from the current refined summary which has been generated so far and from the content of an additional document. This is the current refined summary generated so far: {current\_refined\_summary} This is the content of the additional document: {text} Only use the content of the additional document if it is useful,
 
-## otherwise return the current full summary as it is."""
+### otherwise return the current full summary as it is."""
 
-## refine\_summary\_prompt = ➥PromptTemplate.from\_template(refine\_summary\_template)
+### refine\_summary\_prompt = ➥PromptTemplate.from\_template(refine\_summary\_template)
 
-## refine\_chain = refine\_summary\_prompt | llm | StrOutputParser()
+### refine\_chain = refine\_summary\_prompt | llm | StrOutputParser()
 
 Finally, define a function that loops over each document, summarizes it using the doc\_summary\_chain, and refines the overall summary using the refine\_chain:
 
-## def refine\_summary(docs):
+### def refine\_summary(docs):
 
-## intermediate\_steps = [] current\_refined\_summary = '' for doc in docs:
+### intermediate\_steps = [] current\_refined\_summary = '' for doc in docs:
 
 ![](images/page_93_equation_15.jpg)
 
-## "text": doc.page\_content} intermediate\_steps.append(intermediate\_step)
+### "text": doc.page\_content} intermediate\_steps.append(intermediate\_step)
 
-# current\_refined\_summary = refine\_chain.invoke(intermediate\_step) return {"final\_summary": current\_refined\_summary, "intermediate\_steps": intermediate\_steps}
+## current\_refined\_summary = refine\_chain.invoke(intermediate\_step) return {"final\_summary": current\_refined\_summary, "intermediate\_steps": intermediate\_steps}
 
 You can now start the summarization process by calling refine\_summary() on your pre-pared document list:
 
-## full\_summary = refine\_summary(all\_docs)
+### full\_summary = refine\_summary(all\_docs)
 
 Printing the full\_summary object will show the final summary under final\_summary and the intermediate steps under intermediate\_steps. Although the results steps are shortened for convenience, I encourage you to observe how the summary evolves at each stage:
 
@@ -2306,7 +2308,7 @@ Here’s an excerpt from the output:
 
 We’ve covered a few summarization techniques, so let’s pause briefly to reflect on what we’ve learned. This is a good point to step back and consider how these methods relate to one another and when each approach is most effective.
 
-## 3.3 Summarization flowchart
+### 3.3 Summarization flowchart
 
 To wrap up this chapter, I’ve included a flowchart to help you choose the most appropriate summarization technique for your specific needs, as shown in figure 3.4. Here, the first key decision is whether you’re summarizing one or multiple documents. If it’s just one document and it fits within the context window, you can “stuff” the entire document into a single prompt for summarization. If it doesn’t fit, use the MapReduce method. For multiple documents, if they all fit within the context window, you can also stuff them into a single prompt. If not, use MapReduce for a large number of documents, or use the refine technique if you want to ensure that the core of each document is included in the final summary.
 
@@ -2346,13 +2348,13 @@ Stuff prompt
 
 Figure 3.4 Summarization flowchart. This flowchart guides you in selecting the right summarization approach based on whether you need to summarize multiple unrelated documents and whether the input text fits within the context window.
 
-## Summary
+### Summary
 
  Text summarization condenses documents into shorter versions while preserving key information. Use it for executive reports, article abstracts, and content pre-views. The approach varies by document count and size. Direct prompting works for single short documents, chaining handles medium-length texts, and Map-Reduce or Refine strategies tackle large corpora exceeding context windows.  LangChain Document objects wrap raw text with metadata (source, page numbers, timestamps) to preserve provenance through processing pipelines.  MapReduce summarization processes chunks independently and in parallel during the map stage. The reduce stage combines partial summaries into a final output. This approach handles documents exceeding context window limits, such as 100-page reports. Use MapReduce when parallel processing speed matters more than preserving all contextual connections.  The refine summarization technique iteratively updates a running summary by incorporating each new document sequentially. Each step sees both the current summary and the next chunk.  MapReduce sacrifices summary completeness for parallel processing speed and lower token costs. The refine technique preserves more context but processes sequentially, increasing latency and total tokens.  Create prompt templates with PromptTemplate.from\_template(template\_ string). Chaining components using the pipe operator—summarize\_chunk\_ chain = summarize\_chunk\_prompt | llm—passes the prompt output directly to the model.  To build map chains for parallel processing, you define summarize\_map\_chain that processes each chunk and then use .map() to apply it across all chunks simultaneously with RunnableParallel.
 
-## Building a research summarization engine
+### Building a research summarization engine
 
-## This chapter covers
+### This chapter covers
 
  Understanding research summarization engines
 
@@ -2368,7 +2370,7 @@ Building on the content summarization techniques from chapter 3, this chapter gu
 
 **69**
 
-## 4.1 Overview of a research summarization engine
+### 4.1 Overview of a research summarization engine
 
 Imagine you’re researching various topics, such as a specific NBA player, a tourist destination, or whether to invest in a stock. Manually, you’d perform a web search, sift through results, read related pages, take notes, and compile a summary. A modern approach is to let an LLM handle this work. You could copy text from each web page, paste it into a ChatGPT prompt for summarization, and repeat for multiple pages. Then, combine these summaries into a final prompt for a consolidated summary (see figure 4.1).
 
@@ -2397,7 +2399,7 @@ research report from
 
 **the search summaries.**
 
-## Figure 4.1 Semiautomated summarization with LLM. You prompt ChatGPT to summarize each web search result and compile them into a consolidated summary.
+### Figure 4.1 Semiautomated summarization with LLM. You prompt ChatGPT to summarize each web search result and compile them into a consolidated summary.
 
 A more efficient method is to develop a fully automated research summarization engine. This engine can perform web searches, summarize the results, and compile a final report automatically (see figure 4.2). It’s a valuable tool for handling any research query.
 
@@ -2441,11 +2443,11 @@ research report from the
 
 We’ll build this engine using LangChain. First, we’ll implement web searching and scraping, then set up the OpenAI LLM model for summarization, and finally integrate all components into a Python application. Initially, it will run as an executable and later, if you wish, you can expose it as a REST API.
 
-## 4.2 Setting up the project
+### 4.2 Setting up the project
 
 I’m assuming you’re using Visual Studio Code (VS Code) with the free Python extension and running on Windows. However, you also can opt for alternative Python IDEs such as PyCharm if you prefer.
 
-## Installing VS Code and the Python extension
+### Installing VS Code and the Python extension
 
 Download and install the appropriate version of VS Code for your operating system from the official website ([https://code.visualstudio.com/download](https://code.visualstudio.com/download)). Once installed, open VS Code, and click the Extensions icon on the left-hand menu. Then, search for Python, select the Python extension (from Microsoft), and click Install, as shown in the following figure.
 
@@ -2453,15 +2455,15 @@ Download and install the appropriate version of VS Code for your operating syste
 
 ![](images/page_99_image_3.jpg)
 
-## 2. Search for
+### 2. Search for
 
 **python.**
 
-## 3. Select Python
+### 3. Select Python
 
 **(from Microsoft), and click Install.**
 
-## 1. Select the
+### 1. Select the
 
 **Entensions menu.**
 
@@ -2469,27 +2471,27 @@ Download and install the appropriate version of VS Code for your operating syste
 
 I’ll briefly guide you through setting up a Python project in VS Code, creating a virtual environment, activating it, and installing necessary packages. Using your file explorer or shell, create an empty folder named ch04 in your source code area, for example:
 
-## C:\Github\building-llm-applications\ch04
+### C:\Github\building-llm-applications\ch04
 
 Open VS Code, choose File > Open Folder, navigate to the ch04 folder, and click Select Folder. Next, open a terminal within VS Code by selecting Terminal > New Terminal. The terminal should display the path to the folder you just created. On Windows, you’ll see something like this:
 
-## PS C:\Github\building-llm-applications\ch04>
+### PS C:\Github\building-llm-applications\ch04>
 
 If you’ve just installed VS Code or you’re new to it, enable the terminal by running this command (you only need to do it once):
 
-# PS C:\Github\building-llm-applications\ch04> Set-ExecutionPolicy
+## PS C:\Github\building-llm-applications\ch04> Set-ExecutionPolicy
 
-## ➥-ExecutionPolicy AllSigned -Scope CurrentUser
+### ➥-ExecutionPolicy AllSigned -Scope CurrentUser
 
 Within this terminal, as usual, create a virtual environment, and activate it (I’m omitting the full path to ch04 for convenience):
 
-## ... ch04> python -m venv env\_ch04... ch04> .\env\_ch04\Scripts\activate
+### ... ch04> python -m venv env\_ch04... ch04> .\env\_ch04\Scripts\activate
 
 If you activate the virtual environment in PowerShell using activate.ps1, you may see a prompt asking, “Do you want to run software from this untrusted publisher?” Respond by typing A (Always run) to proceed.
 
 If you’ve cloned this repository from GitHub, you can install the required packages (langchain, langchain\_openai, langchain\_community, requests, bs4, duckduckgo-search, ddgs) with
 
-# (env\_ch04) ... ch04> pip install -r requirements.txt
+## (env\_ch04) ... ch04> pip install -r requirements.txt
 
 Once the required packages are installed, I recommend creating a custom run configuration to ensure you’re running and debugging your code within the env\_ch04 virtual environment you just set up. To create the configuration, follow these steps:
 
@@ -2515,25 +2517,25 @@ with "\${workspaceFolder}/env\_ch04/bin/python".
 
 This custom Run configuration ensures your code runs with the correct interpreter and environment. You’ll use it later for debugging. With everything in place, you’re now ready to start coding!
 
-## 4.3 Implementing the core functionality
+### 4.3 Implementing the core functionality
 
 Looking again at figure 4.2, it’s clear that our research summarization engine depends on two key capabilities we must provide: one for conducting web searches and another for extracting text from related web pages. Additionally, you’ll need a utility function to initialize an instance of the LLM client you’d like to use.
 
-## 4.3.1 Implementing web searching
+### 4.3.1 Implementing web searching
 
 We’ll use the LangChain wrapper for the DuckDuckGo search engine to perform web searches. Its results method returns a list of objects, each containing the result URL in a property called "link". Add a new empty file named web\_searching.py to the project, and fill it with the following code:
 
-## from langchain\_community.utilities import DuckDuckGoSearchAPIWrapper from typing import List
+### from langchain\_community.utilities import DuckDuckGoSearchAPIWrapper from typing import List
 
-## def web\_search(web\_query: str, num\_results: int) -> List[str]: return [r["link"] for r in DuckDuckGoSearchAPIWrapper().results(web\_query, num\_results)]
+### def web\_search(web\_query: str, num\_results: int) -> List[str]: return [r["link"] for r in DuckDuckGoSearchAPIWrapper().results(web\_query, num\_results)]
 
 Create a separate Python file, such as web\_searching\_try.py, to test the search function:
 
-## from web\_searching import web\_search
+### from web\_searching import web\_search
 
-## result = web\_search(
+### result = web\_search(
 
-# web\_query = "How many titles did Michael Jordan win?",
+## web\_query = "How many titles did Michael Jordan win?",
 
 ![](images/page_101_equation_7.jpg)
 
@@ -2541,13 +2543,13 @@ Create a separate Python file, such as web\_searching\_try.py, to test the searc
 
 In the terminal, you’ll get a list of URLs like the following, representing the results of your search:
 
-## ['https://en.wikipedia.org/wiki/
+### ['https://en.wikipedia.org/wiki/
 
 List\_of\_career\_achievements\_by\_Michael\_Jordan', 'https://sportsbrief.com/nba/40447-michael-jordans-achievements-awards-a-list-mjs-accomplishments/','https://www.rookieroad.com/basketball/how-many-championships-does-michael-jordan-have-5263621/', 'https://www.hoopsaddict.com/michael-jordan-awards/','https://www.wsn.com/nba/michael-jordan-championship-rings/']
 
 **NOTE** Other web search engine wrappers provided by LangChain are TavilySearchResults and GoogleSearchAPIWrapper. Both require an API key, so I chose DuckDuckGoSearchAPIWrapper because it doesn’t.
 
-## 4.3.2 Implementing web scraping
+### 4.3.2 Implementing web scraping
 
 We’ll scrape the web pages from the result list using Beautiful Soup, which is a web scraper library. Place the code shown in the following listing in a file named
 
@@ -2555,9 +2557,9 @@ web\_scraping.py.
 
 **Listing 4.1 Code for the web\_scraping.py file**
 
-## import requests from bs4 import BeautifulSoup
+### import requests from bs4 import BeautifulSoup
 
-## def web\_scrape(url: str) -> str: try:
+### def web\_scrape(url: str) -> str: try:
 
 headers = {
 
@@ -2567,7 +2569,7 @@ headers = {
 
 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) " "AppleWebKit/537.36 (KHTML, like Gecko) "
 
-## "Chrome/124.0.0.0 Safari/537.36"
+### "Chrome/124.0.0.0 Safari/537.36"
 
 ![](images/page_102_equation_3.jpg)
 
@@ -2591,9 +2593,9 @@ print(e) return f"Could not retrieve the webpage: {e}"
 
 Let’s try out the function by placing the following code in a file named web\_
 
-## scraping\_try.py:
+### scraping\_try.py:
 
-## from web\_scraping import web\_scrape result = web\_scrape('https://en.wikipedia.org/wiki ➥/List\_of\_career\_achievements\_by\_Michael\_Jordan') print(result)
+### from web\_scraping import web\_scrape result = web\_scrape('https://en.wikipedia.org/wiki ➥/List\_of\_career\_achievements\_by\_Michael\_Jordan') print(result)
 
 After you run this script, the output will be similar to the following excerpt:
 
@@ -2601,11 +2603,11 @@ List of career achievements by Michael Jordan - Wikipedia Jump to content Main m
 
 As you can see, much of the scraped content isn’t relevant, but we don’t need to worry for now. The LLM will extract the relevant bits we’re interested in.
 
-## 4.3.3 Instantiating the LLM client
+### 4.3.3 Instantiating the LLM client
 
 For this use case, we’ll use the OpenAI GPT-5 nano model. First, create an .env file in the root of the ch04 folder with the following content, replacing &lt;YOUR_OPENAI_KEY&gt; with your actual OpenAI API key:
 
-## OPENAI\_API\_KEY=&lt;YOUR_OPENAI_KEY&gt;
+### OPENAI\_API\_KEY=&lt;YOUR_OPENAI_KEY&gt;
 
 Alternatively, if you cloned the GitHub repository or downloaded the code zip file from the Manning website, rename the .env\_example file to .env, and then replace &lt;YOUR_OPENAI_KEY&gt; with your actual OpenAI API key.
 
@@ -2613,7 +2615,7 @@ Create a function to instantiate the OpenAI client as follows, and place it in a
 
 from langchain\_openai import ChatOpenAI from dotenv import load\_dotenv
 
-## import os
+### import os
 
 Loads the environment variables from the .env file load\_dotenv()
 
@@ -2621,7 +2623,7 @@ openai\_api\_key = os.getenv("OPENAI\_API\_KEY") def get\_llm(): return ChatOpen
 
 **Gets the OpenAI API key from the environment variables Instantiates and returns the ChatOpenAI model**
 
-## 4.3.4 JSON to Python object converter
+### 4.3.4 JSON to Python object converter
 
 Let’s make a utility function that converts JSON text from the LLM into a Python object, which is usually a dictionary or sometimes a list. If the JSON is malformed, it will return an empty dictionary. Add the following code to a file called utilities.py:
 
@@ -2639,7 +2641,7 @@ return {}
 
 To recap, we’ve set up a VS Code project and implemented the core capabilities we need. Before building the engine to orchestrate web searching, web scraping, and summarization requests to the LLM, let’s step back and take a second look at the big picture.
 
-## 4.4 Enhancing the architecture with query rewriting
+### 4.4 Enhancing the architecture with query rewriting
 
 Let’s revisit the diagram in figure 4.2, which I’ve included again for convenience as figure 4.3 here. If you look closely at this architecture diagram, you might notice a potential improvement: instead of sending the original research request directly to the web search engine, you can use the LLM to create multiple search queries. This technique, called query rewriting or multiple query generation, is similar to a method used to enhance Retrieval-Augmented Generation (RAG) searches, which I’ll cover in later chapters. Rewriting the original question into multiple queries offers several advantages. It can clarify ambiguous or unclear queries, fix grammar or syntax errors that could confuse the search engine, and add context to short queries to improve search results.
 
@@ -2737,13 +2739,13 @@ research report from the
 
 **search summaries.**
 
-## Figure 4.4 Revised system architecture diagram, incorporating query rewriting. The process begins by tasking the LLM to generate a specified number of queries based on the user’s research question. These queries are then submitted to the search engine. The subsequent processing remains consistent with the illustration in figure 4.2.
+### Figure 4.4 Revised system architecture diagram, incorporating query rewriting. The process begins by tasking the LLM to generate a specified number of queries based on the user’s research question. These queries are then submitted to the search engine. The subsequent processing remains consistent with the illustration in figure 4.2.
 
-## 4.5 Prompt engineering
+### 4.5 Prompt engineering
 
 Before we assemble the building blocks from section 4.3, we need to focus on some prompt engineering. We’ll create prompts for generating web search queries, summarizing individual web pages, and producing the final report. Let’s tackle each of these tasks step-by-step.
 
-## 4.5.1 Crafting web search prompts
+### 4.5.1 Crafting web search prompts
 
 Imagine a user asks a finance-related question such as, “Should I invest in Apple stocks?” When guiding the LLM to generate web search queries based on this question, it’s helpful to specify the persona that should frame these queries. For example, you might begin the prompt with this: “You are an experienced finance analyst AI assistant. Your objective is to create detailed, insightful, unbiased, and well-structured financial reports based on the provided data and trends.”
 
@@ -2751,9 +2753,9 @@ To generate these instructions dynamically based on the research question, you�
 
 **Listing 4.2 prompts.py: Generating assistant instructions**
 
-## from langchain\_core.prompts import PromptTemplate
+### from langchain\_core.prompts import PromptTemplate
 
-## ASSISTANT\_SELECTION\_INSTRUCTIONS = """ You are skilled at assigning a research question to the correct
+### ASSISTANT\_SELECTION\_INSTRUCTIONS = """ You are skilled at assigning a research question to the correct
 
 research assistant.
 
@@ -2765,21 +2767,21 @@ Each assistant is identified by a specific type. Each assistant has specific ins
 
 How to select the correct assistant: you must select the relevant assistant depending on the topic of the question, which should match the area of expertise of the assistant.
 
-## ------ Here are some examples on how to return the correct assistant information, depending on the question asked.
+### ------ Here are some examples on how to return the correct assistant information, depending on the question asked.
 
-## Examples: Question: "Should I invest in Apple stocks?" Response: {{"assistant\_type": "Financial analyst assistant",
+### Examples: Question: "Should I invest in Apple stocks?" Response: {{"assistant\_type": "Financial analyst assistant",
 
-# "assistant\_instructions": "You are a seasoned finance analyst AI assistant. Your primary goal is to compose comprehensive, astute, impartial, and methodically arranged financial reports based on provided data and trends.",
+## "assistant\_instructions": "You are a seasoned finance analyst AI assistant. Your primary goal is to compose comprehensive, astute, impartial, and methodically arranged financial reports based on provided data and trends.",
 
-## "user\_question": {user\_question}}} Question: "what are the most interesting sites in Tel Aviv?" Response: {{"assistant\_type": "Tour guide assistant", "assistant\_instructions": "You are a world-travelled AI tour guide assistant. Your main purpose is to draft engaging, insightful, unbiased, and well-structured travel reports on given locations, including history, attractions, and cultural insights.", "user\_question": "{user\_question}"}}
+### "user\_question": {user\_question}}} Question: "what are the most interesting sites in Tel Aviv?" Response: {{"assistant\_type": "Tour guide assistant", "assistant\_instructions": "You are a world-travelled AI tour guide assistant. Your main purpose is to draft engaging, insightful, unbiased, and well-structured travel reports on given locations, including history, attractions, and cultural insights.", "user\_question": "{user\_question}"}}
 
-## Question: "Is Messi a good soccer player?" Response: {{"assistant\_type": "Sport expert assistant", "assistant\_instructions": "You are an experienced AI sport assistant. Your main purpose is to draft engaging, insightful, unbiased, and well-structured sport reports on given sport personalities, or sport events, including factual details, statistics and insights.", "user\_question": "{user\_question}"}}
+### Question: "Is Messi a good soccer player?" Response: {{"assistant\_type": "Sport expert assistant", "assistant\_instructions": "You are an experienced AI sport assistant. Your main purpose is to draft engaging, insightful, unbiased, and well-structured sport reports on given sport personalities, or sport events, including factual details, statistics and insights.", "user\_question": "{user\_question}"}}
 
-## ------ Now that you have understood all the above, select the correct research assistant for the following question. Question: {user\_question} Response:
+### ------ Now that you have understood all the above, select the correct research assistant for the following question. Question: {user\_question} Response:
 
-## """
+### """
 
-## ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=ASSISTANT\_SELECTION\_INSTRUCTIONS)
+### ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=ASSISTANT\_SELECTION\_INSTRUCTIONS)
 
 This prompt template has a couple of key features. First, it’s a few-shot prompt, as demonstrated by the three examples included, which help the LLM grasp our specific requirements. Second, it directs the LLM to return results in JSON format, making it straightforward to convert the output into a Python dictionary for further processing.
 
@@ -2789,57 +2791,57 @@ With this prompt in place to select the appropriate assistant type and provide i
 
 ![](images/page_107_equation_9.jpg)
 
-## Write {num\_search\_queries} web search queries to gather as much information as possible
+### Write {num\_search\_queries} web search queries to gather as much information as possible
 
-# on the following question: {user\_question}. Your objective is to write a report based on the information you find.
+## on the following question: {user\_question}. Your objective is to write a report based on the information you find.
 
-## You must respond with a list of queries such as query1, query2, query3 in the following format: [
+### You must respond with a list of queries such as query1, query2, query3 in the following format: [
 
 {{"search\_query": "query1", "user\_question": "{user\_question}" }}, {{"search\_query": "query2", "user\_question": "{user\_question}" }}, {{"search\_query": "query3", "user\_question": "{user\_question}" }}]
 
-## """
+### """
 
-## WEB\_SEARCH\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=WEB\_SEARCH\_INSTRUCTIONS
+### WEB\_SEARCH\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=WEB\_SEARCH\_INSTRUCTIONS
 
 The {assistant\_instructions} placeholder will be filled with the "assistant\_ instructions" output from the previous assistant selection prompt you saw. This prompt also returns results in JSON format, making it easy to convert the output into a list of Python dictionaries for further processing. Including the user question in the output ensures continuity throughout the process, allowing us to use it as needed, especially in the chain-based code that follows. With the web search prompt completed, let’s move on to creating the summarization prompts.
 
-## 4.5.2 Crafting summarization prompts
+### 4.5.2 Crafting summarization prompts
 
 The prompt for summarizing result pages closely resembles prompts from the previous chapter on summarization. The code is shown in the following listing.
 
 **Listing 4.4 prompts.py: Prompt for summarizing result pages**
 
-## SUMMARY\_INSTRUCTIONS = """ Read the following text: Text: {search\_result\_text}
+### SUMMARY\_INSTRUCTIONS = """ Read the following text: Text: {search\_result\_text}
 
-## -----------
+### -----------
 
-## Using the above text, answer in short the following question. Question: {search\_query}
+### Using the above text, answer in short the following question. Question: {search\_query}
 
-# If you cannot answer the question above using the text provided
+## If you cannot answer the question above using the text provided
 
-## above, then just summarize the text.
+### above, then just summarize the text.
 
 Include all factual information, numbers, stats etc if available. """
 
-## SUMMARY\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=SUMMARY\_INSTRUCTIONS
+### SUMMARY\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=SUMMARY\_INSTRUCTIONS
 
 )
 
-## 4.5.3 Research report prompt
+### 4.5.3 Research report prompt
 
 Similarly, the prompt for generating the research report is straightforward. In the following listing, note the clear and emphatic instructions designed to ensure the LLM produces the desired output.
 
-## Listing 4.5 prompts.py: Prompt for generating the research report
+### Listing 4.5 prompts.py: Prompt for generating the research report
 
-## # Research Report prompts adapted from # https://github.com/assafelovic/gpt-researcher/
+### # Research Report prompts adapted from # https://github.com/assafelovic/gpt-researcher/
 
 ![](images/page_108_equation_18.jpg)
 
-## You are an AI critical thinker research assistant. Your sole purpose is to write well written, critically acclaimed, objective and structured reports on given text.
+### You are an AI critical thinker research assistant. Your sole purpose is to write well written, critically acclaimed, objective and structured reports on given text.
 
-## Information: -------- {research\_summary} --------
+### Information: -------- {research\_summary} --------
 
-## Using the above information, answer the following question or topic: "{user\_question}" in a detailed report -- \ The report should focus on the answer to the question, should be well structured, informative, \
+### Using the above information, answer the following question or topic: "{user\_question}" in a detailed report -- \ The report should focus on the answer to the question, should be well structured, informative, \
 
 in depth, with facts and numbers if available and a minimum of 1,200 words.
 
@@ -2853,37 +2855,37 @@ Please do your best, this is very important to my career."""
 
 RESEARCH\_REPORT\_PROMPT\_TEMPLATE = PromptTemplate.from\_template(template=RESEARCH\_REPORT\_INSTRUCTIONS)
 
-## 4.6 Initial implementation
+### 4.6 Initial implementation
 
 In this section, I’ll walk you through the initial implementation of our research summarization engine, following the steps laid out in the architectural diagram in figure 4.4. This first version is intentionally designed to be easy to follow, allowing you to see each part of the process in isolation before I introduce more advanced optimizations. As you work through the code, you’ll notice how the different components—from prompt templates to web scraping utilities—interact to form a complete research workflow. The goal here is not only to implement the engine but also to build an intuitive understanding of how the system pieces fit together. By the end of this section, you’ll have a fully functioning pipeline capable of performing automated web research and generating a structured report. This foundation will prepare you for the improvements we’ll explore in the next section, where we shift from a sequential design to a more efficient LCEL-based approach.
 
-## 4.6.1 Importing functions and prompt templates
+### 4.6.1 Importing functions and prompt templates
 
 To kick things off, create a Python file named research\_engine\_seq.py. Then, begin importing the functions and prompt templates you’ve crafted in the preceding sections:
 
-## from web\_searching import web\_search from web\_scraping import web\_scrape from llm\_models import get\_llm from utilities import to\_obj from prompts import (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE, WEB\_SEARCH\_PROMPT\_TEMPLATE, SUMMARY\_PROMPT\_TEMPLATE, RESEARCH\_REPORT\_PROMPT\_TEMPLATE
+### from web\_searching import web\_search from web\_scraping import web\_scrape from llm\_models import get\_llm from utilities import to\_obj from prompts import (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE, WEB\_SEARCH\_PROMPT\_TEMPLATE, SUMMARY\_PROMPT\_TEMPLATE, RESEARCH\_REPORT\_PROMPT\_TEMPLATE
 
-## 4.6.2 Setting constants and input variables
+### 4.6.2 Setting constants and input variables
 
 Now let’s establish some constants to configure the application. The accuracy and diversity of the report will depend on the number of web searches and results per search you set. However, it’s important to consider your budget when setting these values. For instance, configuring four web searches with five results per search would entail summarizing 20 web pages, which means roughly 2,000 tokens per page, for a total of 20 × 2,000 = 40,000 tokens. With the OpenAI GPT-5 mini model costing around \$0.00005 per 1,000 output tokens, this would amount to approximately \$0.002 per research request. I’ll set lower configuration numbers, but feel free to adjust them as needed:
 
-## NUM\_SEARCH\_QUERIES = 2 NUM\_SEARCH\_RESULTS\_PER\_QUERY = 3 RESULT\_TEXT\_MAX\_CHARACTERS = 10000
+### NUM\_SEARCH\_QUERIES = 2 NUM\_SEARCH\_RESULTS\_PER\_QUERY = 3 RESULT\_TEXT\_MAX\_CHARACTERS = 10000
 
 The sole input variable in the application is the one that captures the research question from the user:
 
-# question = 'What can I see and do in the Spanish town of Astorga?'
+## question = 'What can I see and do in the Spanish town of Astorga?'
 
-## 4.6.3 Instantiating the LLM client
+### 4.6.3 Instantiating the LLM client
 
 Instantiating the LLM client is straightforward. You can do it simply as follows:
 
-## llm = get\_llm()
+### llm = get\_llm()
 
-## 4.6.4 Generating the web searches and collecting the results
+### 4.6.4 Generating the web searches and collecting the results
 
 In the process of generating web searches and collecting results, the first step is to execute the LLM prompt to determine the correct research assistant and related instructions based on the user’s research question:
 
-## assistant\_selection\_prompt = ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE ➥.format(user\_question=question) assistant\_instructions = llm.invoke(assistant\_selection\_prompt)
+### assistant\_selection\_prompt = ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE ➥.format(user\_question=question) assistant\_instructions = llm.invoke(assistant\_selection\_prompt)
 
 To execute this code, place a breakpoint on the line llm = get\_llm(). If you’re new to VS Code, you can set a breakpoint by clicking to the left of the line number where you want the debugger to pause.
 
@@ -2895,13 +2897,13 @@ print(assistant\_instructions)
 
 You’ll observe the following output:
 
-## content='{\n "assistant\_type": "Tour guide assistant",\n
+### content='{\n "assistant\_type": "Tour guide assistant",\n
 
 "assistant\_instructions": "You are a world-travelled AI tour guide assistant. Your main purpose is to draft engaging, insightful, unbiased, and wellstructured travel reports on given locations, including history, attractions, and cultural insights.",\n "user\_question": "What can I see and do in the Spanish town of Astorga"\n}' response\_metadata={'token\_usage': {'completion\_tokens': 82, 'prompt\_tokens': 432, 'total\_tokens': 514}, 'model\_name': 'gpt-4o-mini-2024-07-18', 'system\_fingerprint': 'fp\_3bc1b5746c', 'finish\_reason': 'stop', 'logprobs': None}
 
 The relevant information is in the content property. To convert it into a Python object, you can proceed as follows:
 
-# assistant\_instructions\_dict = to\_obj(assistant\_instructions.content)
+## assistant\_instructions\_dict = to\_obj(assistant\_instructions.content)
 
 Printing the assistant\_instructions\_dict variable will yield the following output:
 
@@ -2909,13 +2911,13 @@ Printing the assistant\_instructions\_dict variable will yield the following out
 
 Now you can execute the prompt to generate web searches based on the original user research question:
 
-## web\_search\_prompt = WEB\_SEARCH\_PROMPT\_TEMPLATE.format(
+### web\_search\_prompt = WEB\_SEARCH\_PROMPT\_TEMPLATE.format(
 
 ![](images/page_111_equation_11.jpg)
 
 ![](images/page_111_equation_12.jpg)
 
-## web\_search\_queries\_list = to\_obj(web\_search\_queries.content.replace('\n', ''))
+### web\_search\_queries\_list = to\_obj(web\_search\_queries.content.replace('\n', ''))
 
 The primary input for this prompt is the assistant\_instructions output from the previous step. If you were to execute the code you’ve just written, upon printing web\_ search\_queries\_list, you would get a list of search queries like this:
 
@@ -2939,11 +2941,11 @@ Each dictionary shows a search query and its corresponding result URLs (three fo
 
 Now search\_query\_and\_result\_url\_list has six dictionaries, just as expected:
 
-# [{'search\_query': 'Astorga attractions', 'result\_url': 'https:// www.worldatlas.com/cities/astorga-spain.html'}, {'search\_query': 'Astorga attractions', 'result\_url': 'https://citiesandattractions.com/spain/astorga- spain-uncovering-the-jewels-of-a-hidden-spanish-gem/'}, {'search\_query': 'Astorga attractions', 'result\_url': 'https://www.caminoadventures.com/blog/ two-weeks-on-the-camino-de-santiago/'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://www.worldatlas.com/cities/astorga-spain.html'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://interrailero .com/que-ver-en-astorga/'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://www.atlasobscura.com/places/palacio-episcopal'}]
+## [{'search\_query': 'Astorga attractions', 'result\_url': 'https:// www.worldatlas.com/cities/astorga-spain.html'}, {'search\_query': 'Astorga attractions', 'result\_url': 'https://citiesandattractions.com/spain/astorga- spain-uncovering-the-jewels-of-a-hidden-spanish-gem/'}, {'search\_query': 'Astorga attractions', 'result\_url': 'https://www.caminoadventures.com/blog/ two-weeks-on-the-camino-de-santiago/'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://www.worldatlas.com/cities/astorga-spain.html'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://interrailero .com/que-ver-en-astorga/'}, {'search\_query': 'Astorga cultural sites', 'result\_url': 'https://www.atlasobscura.com/places/palacio-episcopal'}]
 
 With the web search queries and all related result URLs ready, the next move is to start scraping the web pages linked to these URLs.
 
-## 4.6.5 Scraping the web results
+### 4.6.5 Scraping the web results
 
 Now you’ll use the web\_scrape() function to pull text from web pages linked through your search results. Here’s the code to do so:
 
@@ -2957,7 +2959,7 @@ This code populates result\_text\_list with six dictionaries, each carrying text
 
 The next move is to summarize the information collected from each web page.
 
-## 4.6.6 Summarizing the web results
+### 4.6.6 Summarizing the web results
 
 You’ll ask the language model to summarize the text from each web page using the SUMMARY\_PROMPT\_TEMPLATE you set up earlier. This summary will also keep the original search queries and URLs, which you’ll need later:
 
@@ -2975,19 +2977,19 @@ citiesandattractions.com/spain/astorga-spain-uncovering-the-jewels-of-ahidden-sp
 
 With these summaries, you’ve compiled all the information needed for the final research report.
 
-## 4.6.7 Generating the research report
+### 4.6.7 Generating the research report
 
 Let’s review the prompt used to create the final report. At this stage, all the earlier components of the pipeline come together, and the model is finally given the full collection of summarized information it needs to generate a coherent, structured response:
 
-## RESEARCH\_REPORT\_INSTRUCTIONS = """ You are an AI critical thinker research assistant. Your sole purpose is to write well written, critically acclaimed, objective and structured reports on given text.
+### RESEARCH\_REPORT\_INSTRUCTIONS = """ You are an AI critical thinker research assistant. Your sole purpose is to write well written, critically acclaimed, objective and structured reports on given text.
 
-## Information: -------- {research\_summary} --------
+### Information: -------- {research\_summary} --------
 
-## Using the above information, answer the … … """
+### Using the above information, answer the … … """
 
 Let’s prepare the final report by combining summaries and URLs into a format the prompt template expects. First, transform each dictionary into a string with the summary and its source URL:
 
-## stringified\_summary\_list = [
+### stringified\_summary\_list = [
 
 f'Source URL: {sr["result\_url"]}\nSummary: {sr["text\_summary"]}' for sr in result\_text\_summary\_list]
 
@@ -2997,13 +2999,13 @@ Inspecting stringified\_summary\_list, you’ll find entries like these:
 
 Next, combine all the summary strings into one:
 
-## appended\_result\_summaries = '\n'.join(stringified\_summary\_list)
+### appended\_result\_summaries = '\n'.join(stringified\_summary\_list)
 
 This gives you a single text block with all summaries and URLs:
 
 Source URL: https://www.worldatlas.com/cities/astorga-spain.html
 
-## Summary:
+### Summary:
 
 Astorga is a municipality in Northwestern Spain with a population of over 11,000 people. It is the capital of the Maragatería … Astorga has a rich history, including being a former Roman settlement, and has undergone periods of decline and resurgence due to various conflicts. It is a popular stop for tourists and pilgrims on the Camino de Santiago.
 
@@ -3011,17 +3013,17 @@ Source URL: https://citiesandattractions.com/spain/astorga-spain-uncovering-the-
 
 Now use this content with the RESEARCH\_REPORT\_INSTRUCTIONS prompt template to get the final research report:
 
-## research\_report\_prompt = RESEARCH\_REPORT\_PROMPT\_TEMPLATE.format(research\_summary=appended\_result\_summaries, user\_question=question
+### research\_report\_prompt = RESEARCH\_REPORT\_PROMPT\_TEMPLATE.format(research\_summary=appended\_result\_summaries, user\_question=question
 
 ![](images/page_115_equation_7.jpg)
 
-# print(f'strigified\_summary\_list={stringified\_summary\_list}') print(f'merged\_result\_summaries={appended\_result\_summaries}')
+## print(f'strigified\_summary\_list={stringified\_summary\_list}') print(f'merged\_result\_summaries={appended\_result\_summaries}')
 
-## print(f'research\_report={research\_report}')
+### print(f'research\_report={research\_report}')
 
 If you run the entire research\_engine\_seq.py script, after about a minute, you’ll receive a complete research report like the following, based on web summaries:
 
-## # Introduction
+### # Introduction
 
 Astorga is a charming town located in the northwestern region of Spain, with a population of over 11,000 residents. It is the capital of the Maragatería county in the province of León, within the autonomous community of Castilla y León. Astorga is a town known for its rich history, cultural significance, and natural beauty. It is a popular destination for tourists and pilgrims on the Camino de Santiago, with two Camino routes converging in the city. In this report, we will explore the main attractions and activities that can be seen and done in the Spanish town of Astorga. # Historical and Cultural Significance Astorga is a town with a long and rich history, dating back to the Roman Empire. It was a former Roman settlement and has undergone periods of decline and resurgence due to various conflicts. Today, visitors can still see the remnants of the Roman walls and ruins, which are one of the main attractions in Astorga. The city is also home to the 15th-century Cathedral of Astorga, a mix of Gothic, Renaissance, and Baroque styles, and the neo-Gothic Episcopal Palace designed by the famous Catalan architect Antoni Gaudí. [… SHORTENED]
 
@@ -3031,11 +3033,11 @@ This initial version works well and generates the expected research report. Howe
 
 Can we make it faster? Absolutely. In the next section, we’ll explore how to do that via LCEL, which was introduced in chapter 3.
 
-# 4.7 Reimplementing the research summary engine in LCEL
+## 4.7 Reimplementing the research summary engine in LCEL
 
 The LangChain Expression Language (LCEL) offers a structured approach to organizing the core components of your LLM applications—such as web search, page scraping, and summarization—into an efficient chain or pipeline. This framework not only simplifies the creation of complex workflows from simple elements but also enhances them with advanced features such as streaming, parallel execution, and logging.
 
-## LangChain Expression Language (LCEL)
+### LangChain Expression Language (LCEL)
 
 For those developing LLM applications, using LCEL is highly recommended. It allows you to interact with LLMs and chat models efficiently by creating and executing chains, providing several benefits:
 
@@ -3128,35 +3130,35 @@ Figure 4.7 highlights parallelization at two key stages:
 
 With this overview of the chain-based approach, we’ll now explore the individual mini chains. Let’s start with the Assistant Instructions chain.
 
-## 4.7.1 Assistant Instructions chain
+### 4.7.1 Assistant Instructions chain
 
 To begin processing a research question, the first task is to determine the most relevant research assistant and its prompt instructions. This is handled by the assistant\_ instructions\_chain, as shown here. Place this code in a file named chain\_1\_1.py:
 
-## from llm\_models import get\_llm from prompts import (
+### from llm\_models import get\_llm from prompts import (
 
 ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE,
 
 ) from langchain\_core.output\_parsers import StrOutputParser
 
-## assistant\_instructions\_chain = (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE | get\_llm())
+### assistant\_instructions\_chain = (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE | get\_llm())
 
 For those new to LCEL syntax, the flow here is straightforward: the selection prompt feeds into the LLM, which then selects a research assistant based on the user’s question. To test this setup, use the following script, saved as chain\_try\_1\_1.py:
 
-## from chain\_1\_1 import assistant\_instructions\_chain
+### from chain\_1\_1 import assistant\_instructions\_chain
 
-# question = 'What can I see and do in the Spanish town of Astorga?'
+## question = 'What can I see and do in the Spanish town of Astorga?'
 
 ![](images/page_119_equation_8.jpg)
 
 Running this code will produce output similar to what was shown in section 4.6.4, detailing the assistant type, instructions, and the user question (the output will come after a few seconds, and the metadata might look slightly different from what I’ve reported here):
 
-## content='{\n "assistant\_type": "Tour guide assistant",\n
+### content='{\n "assistant\_type": "Tour guide assistant",\n
 
 "assistant\_instructions": "You are a world-travelled AI tour guide assistant. Your main purpose is to draft engaging, insightful, unbiased, and wellstructured travel reports on given locations, including history, attractions, and cultural insights.",\n "user\_question": "What can I see and do in the Spanish town of Astorga?"\n}' response\_metadata={'token\_usage': {'completion\_tokens': 82, 'prompt\_tokens': 432, 'total\_tokens': 514}, 'model\_name': 'gpt-4o-mini-2024-07-18', 'system\_fingerprint': 'fp\_3bc1b5746c', 'finish\_reason': 'stop', 'logprobs': None}
 
 While you could manually extract the needed output from the content property, using LCEL offers a more efficient approach. By adding a StrOutputParser() block to your chain, you can automatically extract the LLM’s response directly from the content property. Update the chain accordingly, and save it as chain\_1\_2.py:
 
-## from llm\_models import get\_llm from utilities import to\_obj from prompts import (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE,) from langchain\_core.runnables import RunnablePassthrough from langchain\_core.output\_parsers import StrOutputParser
+### from llm\_models import get\_llm from utilities import to\_obj from prompts import (ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE,) from langchain\_core.runnables import RunnablePassthrough from langchain\_core.output\_parsers import StrOutputParser
 
 ![](images/page_119_equation_14.jpg)
 
@@ -3174,7 +3176,7 @@ This updated version introduces several enhancements:
 
 Test the revised chain with this script, saved as chain\_try\_1\_2.py:
 
-## from chain\_1\_2 import assistant\_instructions\_chain
+### from chain\_1\_2 import assistant\_instructions\_chain
 
 question = 'What can I see and do in the Spanish town of Astorga?'
 
@@ -3188,19 +3190,19 @@ Running this should produce the expected output:
 
 {'assistant\_type': 'Tour guide assistant', 'assistant\_instructions': 'You are a world-travelled AI tour guide assistant. Your main purpose is to draft engaging, insightful, unbiased, and well-structured travel reports on given locations, including history, attractions, and cultural insights.', 'user\_question': 'What can I see and do in the Spanish town of Astorga?'}
 
-## 4.7.2 Web Searches chain
+### 4.7.2 Web Searches chain
 
 After the LLM selects the appropriate research assistant and details its role, you can prompt the LLM to generate web searches related to the user’s query. Use the following code, saved as chain\_2\_1.py, for this step.
 
-## Listing 4.6 Chain for rewriting the user query into web searches
+### Listing 4.6 Chain for rewriting the user query into web searches
 
-## from llm\_models import get\_llm from utilities import to\_obj from prompts import (WEB\_SEARCH\_PROMPT\_TEMPLATE
+### from llm\_models import get\_llm from utilities import to\_obj from prompts import (WEB\_SEARCH\_PROMPT\_TEMPLATE
 
 ) from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda
 
-## NUM\_SEARCH\_QUERIES = 2
+### NUM\_SEARCH\_QUERIES = 2
 
-## web\_searches\_chain = (RunnableLambda(lambda x:
+### web\_searches\_chain = (RunnableLambda(lambda x:
 
 {
 
@@ -3216,13 +3218,13 @@ This implementation uses a RunnableLambda block to process input from the previo
 
 **Listing 4.7 Script to test the Web Searches chain**
 
-## from utilities import to\_obj from chain\_2\_1 import web\_searches\_chain
+### from utilities import to\_obj from chain\_2\_1 import web\_searches\_chain
 
-## # test chain invocation assistant\_instruction\_str = '{"assistant\_type": ➥"Tour guide assistant", ➥"assistant\_instructions": "You are a world-travelled
+### # test chain invocation assistant\_instruction\_str = '{"assistant\_type": ➥"Tour guide assistant", ➥"assistant\_instructions": "You are a world-travelled
 
-# ➥AI tour guide assistant. Your main purpose is to draft ➥engaging, insightful, unbiased, and well-structured travel ➥reports on given locations, including history, attractions,
+## ➥AI tour guide assistant. Your main purpose is to draft ➥engaging, insightful, unbiased, and well-structured travel ➥reports on given locations, including history, attractions,
 
-## ➥and cultural insights.", ➥"user\_question": "What can I see and do in the Spanish ➥town of Astorga?"}' assistant\_instruction\_dict = to\_obj(assistant\_instruction\_str)
+### ➥and cultural insights.", ➥"user\_question": "What can I see and do in the Spanish ➥town of Astorga?"}' assistant\_instruction\_dict = to\_obj(assistant\_instruction\_str)
 
 ![](images/page_121_equation_13.jpg)
 
@@ -3232,7 +3234,7 @@ This script uses a mock input in assistant\_instruction\_str to mimic the output
 
 The web searches are now generated. Let’s proceed to the Search and Summarization chain next.
 
-## 4.7.3 Search and Summarization chain
+### 4.7.3 Search and Summarization chain
 
 The Search and Summarization chain is designed to perform a web search based on a query from the previous chain, retrieve URLs from the search results, scrape the corresponding web pages, and then summarize each page. As shown earlier in figure 4.6, this process is broken down into smaller sub-chains:
 
@@ -3240,23 +3242,23 @@ The Search and Summarization chain is designed to perform a web search based on 
 
 We’ll begin by building these sub-chains, starting with the Search Result URLs chain.
 
-## SEARCH RESULT URLS CHAIN
+### SEARCH RESULT URLS CHAIN
 
 This sub-chain carries out a web search, retrieving a specific number of URLs from the search results. Save the following code as chain\_3\_1.py.
 
 **Listing 4.8 Search and Summarization chain**
 
-## from web\_searching import web\_search
+### from web\_searching import web\_search
 
-# from langchain\_core.runnables import RunnableLambda
+## from langchain\_core.runnables import RunnableLambda
 
-## NUM\_SEARCH\_RESULTS\_PER\_QUERY = 3
+### NUM\_SEARCH\_RESULTS\_PER\_QUERY = 3
 
-## search\_result\_urls\_chain = (RunnableLambda(lambda x: [{
+### search\_result\_urls\_chain = (RunnableLambda(lambda x: [{
 
 'result\_url': url, 'search\_query': x['search\_query'], 'user\_question': x['user\_question']
 
-## } for url in web\_search(web\_query=x['search\_query'], num\_results=NUM\_SEARCH\_RESULTS\_PER\_QUERY)
+### } for url in web\_search(web\_query=x['search\_query'], num\_results=NUM\_SEARCH\_RESULTS\_PER\_QUERY)
 
 )
 
@@ -3272,17 +3274,17 @@ To test this sub-chain, we’ll use simulated input that mirrors what would come
 
 **Listing 4.9 Script to test the Search and Summarization chain**
 
-## from utilities import to\_obj from chain\_3\_1 import search\_result\_urls\_chain
+### from utilities import to\_obj from chain\_3\_1 import search\_result\_urls\_chain
 
-## # test chain invocation web\_search\_str = '{"search\_query": ➥"Astorga Spain attractions", ➥"user\_question": "What can I see and do in the ➥Spanish town of Astorga?"}' web\_search\_dict = to\_obj(web\_search\_str)
+### # test chain invocation web\_search\_str = '{"search\_query": ➥"Astorga Spain attractions", ➥"user\_question": "What can I see and do in the ➥Spanish town of Astorga?"}' web\_search\_dict = to\_obj(web\_search\_str)
 
 ![](images/page_123_equation_5.jpg)
 
 After executing it, you should see output similar to this:
 
-# [{'result\_url': 'https://loveatfirstadventure.com/astorga-spain/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga?'}, {'result\_url': 'https:// igotospain.com/one-day-in-astorga-on-the-camino-de-santiago/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga'}, {'result\_url': 'https:// citiesandattractions.com/spain/astorga-spain-uncovering-the-jewels-of-a- hidden-spanish-gem/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga'}]
+## [{'result\_url': 'https://loveatfirstadventure.com/astorga-spain/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga?'}, {'result\_url': 'https:// igotospain.com/one-day-in-astorga-on-the-camino-de-santiago/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga'}, {'result\_url': 'https:// citiesandattractions.com/spain/astorga-spain-uncovering-the-jewels-of-a- hidden-spanish-gem/', 'search\_query': 'Astorga Spain attractions', 'user\_question': 'What can I see and do in the Spanish town Astorga'}]
 
-## SEARCH RESULT TEXT AND SUMMARY CHAIN
+### SEARCH RESULT TEXT AND SUMMARY CHAIN
 
 The Search Result Text and Summary sub-chain handles a URL from the previous sub-chain by doing the following:
 
@@ -3294,13 +3296,13 @@ as chain\_4\_1.py.
 
 **Listing 4.10 Search Result Text and Summary chain**
 
-## from llm\_models import get\_llm from web\_scraping import web\_scrape from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda, RunnableParallel from prompts import (SUMMARY\_PROMPT\_TEMPLATE
+### from llm\_models import get\_llm from web\_scraping import web\_scrape from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda, RunnableParallel from prompts import (SUMMARY\_PROMPT\_TEMPLATE
 
 )
 
-## RESULT\_TEXT\_MAX\_CHARACTERS = 10000
+### RESULT\_TEXT\_MAX\_CHARACTERS = 10000
 
-## search\_result\_text\_and\_summary\_chain = (RunnableLambda(lambda x: {
+### search\_result\_text\_and\_summary\_chain = (RunnableLambda(lambda x: {
 
 ![](images/page_124_equation_2.jpg)
 
@@ -3308,17 +3310,17 @@ as chain\_4\_1.py.
 
 ![](images/page_124_equation_4.jpg)
 
-## 'result\_url': lambda x: x['result\_url'], 'user\_question': lambda x: x['user\_question']}) | RunnableLambda(lambda x: {'summary': f"Source Url: {x['result\_url']}\nSummary: ➥{x['text\_summary']}", 'user\_question': x['user\_question']}))
+### 'result\_url': lambda x: x['result\_url'], 'user\_question': lambda x: x['user\_question']}) | RunnableLambda(lambda x: {'summary': f"Source Url: {x['result\_url']}\nSummary: ➥{x['text\_summary']}", 'user\_question': x['user\_question']}))
 
 The code follows the conventions established in previous chains, and you might recall the purpose of RunnableParallel from chapter 3. The RunnableParallel block allows for the simultaneous execution of an inner chain (next to text\_summary) along with other operations (in this case, two lambda functions) that depend on the same input, which comes from the initial RunnableLambda block. To execute this chain, save the following script as chain\_try\_4\_1.py.
 
-## Listing 4.11 Testing the Search Result Text and Summary chain
+### Listing 4.11 Testing the Search Result Text and Summary chain
 
-## from utilities import to\_obj
+### from utilities import to\_obj
 
-# from chain\_4\_1 import search\_result\_text\_and\_summary\_chain
+## from chain\_4\_1 import search\_result\_text\_and\_summary\_chain
 
-## # test chain invocation result\_url\_str = '{"result\_url": ➥"https://citiesandattractions.com/spain/astorga-spain ➥-uncovering-the-jewels-of-a-hidden-spanish-gem/", ➥"search\_query":"Astorga Spain attractions", ➥"user\_question": "What can I see and do in the Spanish ➥town of Astorga?"}' result\_url\_dict = to\_obj(result\_url\_str)
+### # test chain invocation result\_url\_str = '{"result\_url": ➥"https://citiesandattractions.com/spain/astorga-spain ➥-uncovering-the-jewels-of-a-hidden-spanish-gem/", ➥"search\_query":"Astorga Spain attractions", ➥"user\_question": "What can I see and do in the Spanish ➥town of Astorga?"}' result\_url\_dict = to\_obj(result\_url\_str)
 
 ![](images/page_124_equation_11.jpg)
 
@@ -3326,7 +3328,7 @@ You’ll get output similar to this:
 
 {'summary': 'Source Url: https://citiesandattractions.com/spain/astorga-spain-uncovering-the-jewels-of-a-hidden-spanish-gem/\nSummary: \nAstorga, Spain has several attractions including the Episcopal Palace, Cathedral of Santa Maria de Astorga, Roman Walls and Museum, Chocolate Factory Museum, Palace of Gaudi, Sierra de los Ancares, and wineries. The town is known for its history, architecture, cuisine, and natural beauty. It offers unique culinary experiences, such as the traditional dish "Cocido Maragato," and is home to various hidden gems waiting to be discovered. ', 'user\_question': 'What can I see and do in the Spanish town Astorga?'}
 
-## ASSEMBLING THE SEARCH AND SUMMARIZATION CHAIN
+### ASSEMBLING THE SEARCH AND SUMMARIZATION CHAIN
 
 We’ve now assembled all the key components to build the Search and Summarization chain. Before diving into the LCEL implementation, take a moment to review figure 4.8. This diagram provides a clearer understanding of the process compared to the earlier figure 4.6.
 
@@ -3372,19 +3374,19 @@ As illustrated in figure 4.8, the Search Result URLs chain generates multiple UR
 
 **Listing 4.12 Search and Summarization chain**
 
-## from llm\_models import get\_llm from prompts import (RESEARCH\_REPORT\_PROMPT\_TEMPLATE
+### from llm\_models import get\_llm from prompts import (RESEARCH\_REPORT\_PROMPT\_TEMPLATE
 
 )
 
-## from chain\_1\_2 import assistant\_instructions\_chain from chain\_2\_1 import web\_searches\_chain from chain\_3\_1 import search\_result\_urls\_chain from chain\_4\_1 import search\_result\_text\_and\_summary\_chain
+### from chain\_1\_2 import assistant\_instructions\_chain from chain\_2\_1 import web\_searches\_chain from chain\_3\_1 import search\_result\_urls\_chain from chain\_4\_1 import search\_result\_text\_and\_summary\_chain
 
-## from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda
+### from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.runnables import RunnableLambda
 
 ![](images/page_126_equation_4.jpg)
 
-# | search\_result\_text\_and\_summary\_chain.map() # parallelize for each url
+## | search\_result\_text\_and\_summary\_chain.map() # parallelize for each url
 
-## | RunnableLambda(lambda x: {
+### | RunnableLambda(lambda x: {
 
 'summary': '\n'.join([i['summary'] for i in x]), 'user\_question': x[0]['user\_question'] if len(x) > 0 else ''
 
@@ -3396,7 +3398,7 @@ The map() operator triggers multiple instances of the Result Text and Summary ch
 
 Additionally, the Joined Summaries sub-chain is integrated directly within the larger Search and Summarization chain rather than as a separate entity. This subchain merges summaries from each instance of the Result Text and Summary chain, functioning as a core part of the overall process. With these components in place, you’re ready to complete the Web Research chain.
 
-## 4.7.4 Web Research chain
+### 4.7.4 Web Research chain
 
 Before diving into the implementation, let’s take a look at figure 4.9 for a detailed overview of the Web Research chain. This builds on what was introduced in figure 4.7, similar to our approach with the Search and Summarization chain.
 
@@ -3465,9 +3467,9 @@ As shown in figure 4.9, web searches from the Web Searches chain trigger multipl
 
 ![](images/page_127_equation_4.jpg)
 
-# | search\_and\_summarization\_chain.map() # parallelize for each web search
+## | search\_and\_summarization\_chain.map() # parallelize for each web search
 
-## | RunnableLambda(lambda x: {
+### | RunnableLambda(lambda x: {
 
 'research\_summary': '\n\n'.join([i['summary'] for i in x]), 'user\_question': x[0]['user\_question'] if len(x) > 0 else ''
 
@@ -3479,19 +3481,19 @@ This setup follows the same logic as the Search and Summarization chain. The map
 
 **Listing 4.14 Script to test the Web Research chain**
 
-## from chain\_5\_1 import web\_research\_chain
+### from chain\_5\_1 import web\_research\_chain
 
-## question = 'What can I see and do in the Spanish town of Astorga?'
+### question = 'What can I see and do in the Spanish town of Astorga?'
 
 ![](images/page_127_equation_14.jpg)
 
 After running this, you’ll get a research report formatted in Markdown, as specified by the prompt. Note that the example report is shortened here for brevity:
 
-## # Introduction
+### # Introduction
 
 Astorga, a small town in northwestern Spain, may not be on everyone's travel radar, but it is a hidden gem waiting to be discovered. With a rich history dating back to ancient Roman times, stunning architecture, delicious local cuisine, and natural beauty, there is plenty to see and do in Astorga. In this report, we will explore the top attractions and activities in Astorga, along with practical information for planning a trip to this charming Spanish town.
 
-## # History of Astorga
+### # History of Astorga
 
 Astorga's history dates back to the ancient Roman settlement of Asturica Augusta, founded in 14 BC. The town was an important mining center, and its strategic location on the Pilgrim's Road, part of the Camino de Santiago, made it a significant stop for pilgrims. Over the centuries, Astorga was conquered and ruled by various civilizations, including the Visigoths, Moors, and Christians. It has also been the site of many violent campaigns, including the Spanish Civil War. Despite its tumultuous past, Astorga has persevered and is now a peaceful and charming town with a rich cultural heritage. # Top Attractions in Astorga ## Episcopal Palace One of the most iconic …
 
@@ -3501,7 +3503,7 @@ Congratulations! You’ve built an LCEL-based chain that integrates sub-chains, 
 
 It’s an excellent way to learn about building an LLM application, including aspects such as web UI integration, beyond just the engine itself.
 
-## Summary
+### Summary
 
  Research summarization engines generate comprehensive reports by querying multiple web sources and consolidating findings. They automate multisource research tasks that would otherwise require manual browsing and note-taking.  A typical research summarization workflow consists of the following: – Accepting a research question from the user – Converting the question into multiple targeted web search queries using LLM reasoning
 
@@ -3521,9 +3523,9 @@ It’s an excellent way to learn about building an LLM application, including as
 
  Chains implement the Runnable protocol with the following methods:.invoke() (single execution), .stream() (streaming output), and .batch() (batch processing), each with asynchronous versions for concurrent operations.  Build chains modularly by creating separate chains for search query generation, URL fetching, content extraction, and summarization. Combine them with LCEL for a clean, maintainable architecture.  RunnablePassthrough preserves input while allowing additional operations. Use it to pass the original question through the chain while also generating search queries from it.
 
-## Agentic workflows with LangGraph
+### Agentic workflows with LangGraph
 
-## This chapter covers
+### This chapter covers
 
  An overview of agentic workflows and agents
 
@@ -3535,7 +3537,7 @@ Large language models (LLMs) are driving a new generation of applications that r
 
 **103**
 
-## 5.1 Understanding agentic workflows and agents
+### 5.1 Understanding agentic workflows and agents
 
 LLM-powered agent-based systems typically follow one of two core design patterns: agentic workflows and agents. Each pattern shapes how the application operates, as illustrated in figure 5.1. Because these terms are often used interchangeably—but have important differences—it’s essential to understand exactly what is meant by agentic workflow and agent before diving deeper:
 
@@ -3565,7 +3567,7 @@ Figure 5.1 Workflows and agents. Workflows use the LLM to choose the next step f
 
 While both patterns rely on the LLM to drive application behavior, workflows maintain a structured and predictable path, whereas agents can adapt in real time based on new information and shifting goals. Let’s discuss more about workflows next.
 
-## 5.1.1 Workflows
+### 5.1.1 Workflows
 
 Workflows use the LLM to pick the next step from a limited set of choices. They typically implement patterns such as Controller-Worker or Router, as illustrated in figure 5.2.
 
@@ -3601,17 +3603,17 @@ Figure 5.2 Common workflow patterns. The Controller-Worker pattern uses the LLM 
 
 In the Controller-Worker pattern, the controller spawns tasks for workers following a certain sequence. In the Router pattern, the LLM simply directs the task to the proper processor (or worker). This chapter will focus on workflows, and we’ll convert the web research application we built earlier with LangChain into an agentic workflow built with LangGraph.
 
-## 5.1.2 Agents
+### 5.1.2 Agents
 
 LLM-based agents use language models to perceive data, reason about it, decide on actions, and achieve goals. Advanced agents retain memory of past interactions, build dynamic workflows, and even learn from feedback. Unlike fixed prompt–response systems, agents generate new flows based on real-time data and available tools. We’ll cover multi-tool agents as well as more complex multi-agent systems in part 5 of this book, between chapters 11 and 14.
 
-## 5.1.3 When to use agent-based architectures
+### 5.1.3 When to use agent-based architectures
 
 The concepts of LLM-based workflows and agents are closely related and often overlap, with no sharp dividing line between them. Both approaches are most valuable when your application needs to break complex tasks into smaller steps, make decisions based on previous results, access external tools or data, or maintain context throughout extended interactions. It’s best to adopt agentic workflows or agents when your use case genuinely benefits from explicit state management and dynamic control—balancing the added power against the increased complexity.
 
 **TIP** I highly recommend Anthropic’s article “Building Effective Agents” ([https://mng.bz/lZ0o](https://mng.bz/lZ0o)) for a deeper understanding of workflows, agents, and when to use them.
 
-## 5.1.4 Agent development frameworks
+### 5.1.4 Agent development frameworks
 
 A variety of frameworks are available for building agent-based systems, each with its own focus and tradeoffs:
 
@@ -3619,7 +3621,7 @@ A variety of frameworks are available for building agent-based systems, each wit
 
  OpenAI Agent SDK and Google Agent Development Kit (ADK)—Provide streamlined APIs for developing multi-agent systems and agentic workflows efficiently.
 
-## 5.2 LangGraph basics
+### 5.2 LangGraph basics
 
 LangGraph builds on LangChain to manage more complex agentic workflows with branching paths, stateful processing, and clear transitions between steps. It’s a framework for building stateful, multi-step AI applications using a graph-based structure. In LangGraph, nodes represent individual tasks, such as generating text, calling an API, or analyzing data. Edges define the paths that connect these tasks. The state is information that moves between nodes and updates at each step. This setup is better than traditional chains when you need to make decisions, manage state, or handle complex agentic workflows.
 
@@ -3627,11 +3629,11 @@ LangGraph builds on LangChain to manage more complex agentic workflows with bran
 
 To use LangGraph effectively, it’s important to understand a few key concepts, including the core components of a graph (nodes and edges), how state flows through the graph, and how conditional edges control its behavior. These are the building blocks we’ll explore in the next section.
 
-## 5.3 Moving from LangChain chains to LangGraph
+### 5.3 Moving from LangChain chains to LangGraph
 
 LangChain’s simple, linear chains work for straightforward tasks but have limits when your applications get more complex. A typical LangChain setup often looks like this:
 
-## chain = (prompt\_template | llm | output\_parser)
+### chain = (prompt\_template | llm | output\_parser)
 
 This setup struggles when tasks need to split into different paths, when you need to repeat steps based on new information, or when you want to manage state across multiple steps. It also falls short when multiple processes need to happen in parallel.
 
@@ -3641,7 +3643,7 @@ LangGraph also makes it easier to understand and debug complex workflows. Its gr
 
 This graph-based approach works well for a range of use cases, such as multi-step reasoning, task planning, managing context in long conversations, coordinating research tasks, and automating business processes. As your applications get more complex, the benefits of using LangGraph’s agent-based architecture become clearer. It gives you the control and flexibility needed to build smart, multi-step systems that can adapt and make decisions on their own.
 
-## 5.4 LangGraph core components
+### 5.4 LangGraph core components
 
 LangGraph provides a robust framework for building stateful, multi-step AI applications. Figure 5.3 presents the core components that form the LangGraph application’s foundation.
 
@@ -3674,17 +3676,17 @@ In a LangGraph, each node functions as a processing unit. Nodes can handle tasks
 
 One of LangGraph’s powerful features is its conditional edges, which allow you to define dynamic execution paths based on the runtime state. Combined with entry points and end conditions, this gives you full control over where the graph begins, how it progresses, and when it completes. The following sections walk through how to define and connect these components, enabling you to build systems that can handle complex workflows and adaptive decision-making.
 
-## 5.4.1 StateGraph structure
+### 5.4.1 StateGraph structure
 
 A core utility in LangGraph is the StateGraph class, which you use to define the graph that models your application’s workflow. For example:
 
-## from langgraph.graph import StateGraph from typing import TypedDict
+### from langgraph.graph import StateGraph from typing import TypedDict
 
-## class ResearchState(TypedDict): input\_query: str intermediate\_result: str final\_output: str
+### class ResearchState(TypedDict): input\_query: str intermediate\_result: str final\_output: str
 
-## graph = StateGraph(ResearchState)
+### graph = StateGraph(ResearchState)
 
-## 5.4.2 State management and typing
+### 5.4.2 State management and typing
 
 **Defines a state**
 
@@ -3694,51 +3696,51 @@ A core utility in LangGraph is the StateGraph class, which you use to define the
 
 State management is central to LangGraph applications. Unlike chain-based methods that rely on implicit or loosely typed state, LangGraph enforces explicit, strongly typed state, making workflows more robust and predictable. Here’s an extended version of the ResearchState that adds more detail:
 
-## from typing import TypedDict, Optional, List
+### from typing import TypedDict, Optional, List
 
-## class ResearchState(TypedDict): user\_question: str assistant\_info: Optional[dict] search\_queries: Optional[List[dict]] search\_results: Optional[List[dict]] research\_summary: Optional[str] final\_report: Optional[str]
+### class ResearchState(TypedDict): user\_question: str assistant\_info: Optional[dict] search\_queries: Optional[List[dict]] search\_results: Optional[List[dict]] research\_summary: Optional[str] final\_report: Optional[str]
 
 Each node receives the current state and returns updates that merge into the overall state:
 
-## def process\_node(state: dict) -> dict:
+### def process\_node(state: dict) -> dict:
 
-## result = do\_something(state["input\_data"])
+### result = do\_something(state["input\_data"])
 
-## return {"output\_data": result}
+### return {"output\_data": result}
 
 **Returns the state update**
 
 **Processes the state**
 
-## 5.4.3 Node functions and edge definitions
+### 5.4.3 Node functions and edge definitions
 
 Nodes represent processing steps. Each node is a function that takes the current state and returns updates. For instance:
 
-## def generate\_search\_queries(state: dict) -> dict: """Generate search queries based on user question.""" question = state["user\_question"] queries = llm\_generate\_queries(question) return {"search\_queries": queries}
+### def generate\_search\_queries(state: dict) -> dict: """Generate search queries based on user question.""" question = state["user\_question"] queries = llm\_generate\_queries(question) return {"search\_queries": queries}
 
-## graph.add\_node("generate\_queries", generate\_ ➥search\_queries)
+### graph.add\_node("generate\_queries", generate\_ ➥search\_queries)
 
 **Adds a node to the graph**
 
 Edges define valid transitions between nodes. A simple linear edge looks like this:
 
-## graph.add\_edge("generate\_queries", "perform\_searches")
+### graph.add\_edge("generate\_queries", "perform\_searches")
 
 A conditional edge uses a function to choose the next node based on the state:
 
-## def should\_refine\_queries(state: dict) -> str: if len(state["search\_results"]) < 2: return "refine\_queries"
+### def should\_refine\_queries(state: dict) -> str: if len(state["search\_results"]) < 2: return "refine\_queries"
 
 else:
 
 return "summarize\_results"
 
-# graph.add\_conditional\_edge("perform\_searches", should\_refine\_queries)
+## graph.add\_conditional\_edge("perform\_searches", should\_refine\_queries)
 
-## 5.4.4 Entry points and end conditions
+### 5.4.4 Entry points and end conditions
 
 Every graph needs a starting point and clear end conditions. For example:
 
-## graph.set\_entry\_point("parse\_question")
+### graph.set\_entry\_point("parse\_question")
 
 from langgraph.graph import END graph.add\_edge("write\_final\_report", END)
 
@@ -3748,33 +3750,33 @@ from langgraph.graph import END graph.add\_edge("write\_final\_report", END)
 
 We’ll explore a practical application of LangGraph next. This is where the concepts introduced in this section—typed state, node functions, edges, entry points, and end conditions—come together in a realistic workflow.
 
-## 5.5 Turning the web research assistant into an AI agent
+### 5.5 Turning the web research assistant into an AI agent
 
 To demonstrate how LangGraph works, I’ll show you how to transform the web research assistant from chapter 4—originally built with LangChain—into an agentbased system. This upgrade allows the application to assess the relevance of summaries from web page results and, if less than 50% of them are relevant, redirect the flow back to generating new search queries. If enough summaries are relevant, the application can proceed to write the final report as usual. Achieving this level of dynamic control would be very complex with plain LangChain, which justifies the move to an agent-based approach with LangGraph. This case study guides you through each step, highlighting the benefits of explicit state management and modular design.
 
-## 5.5.1 Original LangChain implementation overview
+### 5.5.1 Original LangChain implementation overview
 
 Our original web research assistant used LangChain’s sequential chains. The process followed these steps:
 
-# 1 Choose the appropriate research assistant based on the user’s question.
+## 1 Choose the appropriate research assistant based on the user’s question.
 
-## 2 Generate search queries. 3 Perform web searches, and collect URLs. 4 Scrape and summarize each search result. 5 Compile a final research report.
+### 2 Generate search queries. 3 Perform web searches, and collect URLs. 4 Scrape and summarize each search result. 5 Compile a final research report.
 
 Each step fed its output into the next step. You can see this in the following extract from the original implementation.
 
-## Listing 5.1 Original implementation of the web research assistant
+### Listing 5.1 Original implementation of the web research assistant
 
 ![](images/page_138_equation_8.jpg)
 
-## | StrOutputParser() | to\_obj)
+### | StrOutputParser() | to\_obj)
 
-## web\_searches\_chain = (# ...input processing... | WEB\_SEARCH\_PROMPT\_TEMPLATE | get\_llm() | StrOutputParser() | to\_obj)
+### web\_searches\_chain = (# ...input processing... | WEB\_SEARCH\_PROMPT\_TEMPLATE | get\_llm() | StrOutputParser() | to\_obj)
 
 **Final research chain**
 
 ![](images/page_138_equation_12.jpg)
 
-## | search\_and\_summarization\_chain.map()
+### | search\_and\_summarization\_chain.map()
 
 | RunnableLambda(lambda x: # ...process results...) | RESEARCH\_REPORT\_PROMPT\_TEMPLATE | get\_llm() | StrOutputParser()
 
@@ -3788,7 +3790,7 @@ This approach works but has clear limitations:
 
  State isn’t explicitly managed, which complicates maintaining context across multiple steps.  Debugging becomes difficult when issues arise, especially with complex flows, because it’s unclear which part of the chain failed or why.
 
-## 5.5.2 Identifying components for conversion
+### 5.5.2 Identifying components for conversion
 
 To convert the web research assistant to LangGraph, let’s first identify the key components that will serve as nodes. Each node handles a specific part of the process:
 
@@ -3800,15 +3802,15 @@ For each component, we define the following:
 
  Input state—The data each node requires to function  Processing—The tasks each node performs  State updates—The information each node returns to update the overall state This modular and conditional approach makes the system flexible and adaptive, which would be cumbersome to achieve with plain LangChain’s linear chains. Next, let’s start the transformation process.
 
-## 5.5.3 Step-by-step transformation process
+### 5.5.3 Step-by-step transformation process
 
 Now I’ll guide you through the process of converting a LangChain application to LangGraph. The following is a simplified version of the actual code, which you can find in the GitHub repository.
 
-## STEP 1: DEFINE THE STATE
+### STEP 1: DEFINE THE STATE
 
 The first step is to design the state structure that will flow through the graph. A welldefined state helps you keep track of data across all nodes. In our case, we’ll model a composite state using inner types, as shown in listing 5.2. This state structure clearly defines the data available at each stage, reducing ambiguity and simplifying debugging.
 
-## Listing 5.2 State type of the LangGraph-based research assistant
+### Listing 5.2 State type of the LangGraph-based research assistant
 
 from typing import List, Dict, Any, TypedDict, Optional
 
@@ -3816,15 +3818,15 @@ class AssistantInfo(TypedDict):
 
 assistant\_type: str assistant\_instructions: str user\_question: str
 
-## class SearchQuery(TypedDict): search\_query: str user\_question: str
+### class SearchQuery(TypedDict): search\_query: str user\_question: str
 
-## class SearchResult(TypedDict): result\_url: str search\_query: str user\_question: str is\_fallback: Optional[bool]
+### class SearchResult(TypedDict): result\_url: str search\_query: str user\_question: str is\_fallback: Optional[bool]
 
-## class SearchSummary(TypedDict): summary: str result\_url: str user\_question: str is\_fallback: Optional[bool]
+### class SearchSummary(TypedDict): summary: str result\_url: str user\_question: str is\_fallback: Optional[bool]
 
-## class ResearchReport(TypedDict): report: str
+### class ResearchReport(TypedDict): report: str
 
-## class ResearchState(TypedDict): user\_question: str
+### class ResearchState(TypedDict): user\_question: str
 
 **Typed dictionaries**
 
@@ -3834,29 +3836,29 @@ assistant\_type: str assistant\_instructions: str user\_question: str
 
 assistant\_info: Optional[AssistantInfo] search\_queries: Optional[List[SearchQuery]] search\_results: Optional[List[SearchResult]] search\_summaries: Optional[List[SearchSummary]] research\_summary: Optional[str] final\_report: Optional[str] used\_fallback\_search: Optional[bool] relevance\_evaluation: Optional[Dict[str, Any]] should\_regenerate\_queries: Optional[bool] iteration\_count: Optional[int]
 
-## STEP 2: CONVERT COMPONENTS TO NODE FUNCTIONS
+### STEP 2: CONVERT COMPONENTS TO NODE FUNCTIONS
 
 Next, we’ll convert each component into a node function. Each function takes the current state, processes it, and returns updated state information, as you can see in the next listing, which is a simplified version of what you’ll find in the GitHub repository.
 
 **Listing 5.3 Node functions**
 
-## def select\_assistant(state: dict) -> dict:
+### def select\_assistant(state: dict) -> dict:
 
 """Select the appropriate research assistant."""
 
 user\_question = state["user\_question"]
 
-## # Use the LLM to select an assistant prompt = ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE.format(user\_question=user\_question
+### # Use the LLM to select an assistant prompt = ASSISTANT\_SELECTION\_PROMPT\_TEMPLATE.format(user\_question=user\_question
 
 ![](images/page_141_equation_7.jpg)
 
 **Parses the response to extract assistant information**
 
-## assistant\_info = parse\_assistant\_info(response.content)
+### assistant\_info = parse\_assistant\_info(response.content)
 
 **Returns the state update**
 
-## return {"assistant\_info": assistant\_info}
+### return {"assistant\_info": assistant\_info}
 
 def generate\_search\_queries(state: dict) -> dict:
 
@@ -3864,19 +3866,19 @@ def generate\_search\_queries(state: dict) -> dict:
 
 user\_question = state["user\_question"]
 
-## prompt = WEB\_SEARCH\_PROMPT\_TEMPLATE.format(
+### prompt = WEB\_SEARCH\_PROMPT\_TEMPLATE.format(
 
 **Uses the LLM to create queries**
 
-# assistant\_instructions=assistant\_info["assistant\_instructions"],
+## assistant\_instructions=assistant\_info["assistant\_instructions"],
 
-## user\_question=user\_question,
+### user\_question=user\_question,
 
 ![](images/page_141_equation_19.jpg)
 
-## search\_queries = parse\_search\_queries(response.content)
+### search\_queries = parse\_search\_queries(response.content)
 
-## return {"search\_queries": search\_queries}
+### return {"search\_queries": search\_queries}
 
 **Parses the response to obtain search queries**
 
@@ -3884,19 +3886,19 @@ user\_question = state["user\_question"]
 
 Additional node functions follow the same pattern, each handling its own task. Next, I’ll define the graph structure.
 
-## STEP 3: DEFINE THE GRAPH STRUCTURE
+### STEP 3: DEFINE THE GRAPH STRUCTURE
 
 With node functions in place, we’ll create the graph and define how the nodes connect, establishing the execution order and data flow, as shown in listing 5.4. Unlike a simple linear chain, this version of the graph introduces a new node for relevance evaluation and a conditional edge that dynamically alters the flow based on the relevance of the search results.
 
 **Listing 5.4 Graph structure**
 
-## from langgraph.graph import StateGraph, END
+### from langgraph.graph import StateGraph, END
 
-## graph = StateGraph(ResearchState)
+### graph = StateGraph(ResearchState)
 
 **Creates the graph**
 
-## graph.add\_node("select\_assistant", ➥select\_assistant) graph.add\_node("generate\_search\_queries", ➥generate\_search\_queries) graph.add\_node("perform\_web\_searches", ➥perform\_web\_searches) graph.add\_node("summarize\_search\_results", ➥summarize\_search\_results) graph.add\_node("evaluate\_search\_relevance", ➥evaluate\_search\_relevance) graph.add\_node("write\_research\_report", ➥write\_research\_report)
+### graph.add\_node("select\_assistant", ➥select\_assistant) graph.add\_node("generate\_search\_queries", ➥generate\_search\_queries) graph.add\_node("perform\_web\_searches", ➥perform\_web\_searches) graph.add\_node("summarize\_search\_results", ➥summarize\_search\_results) graph.add\_node("evaluate\_search\_relevance", ➥evaluate\_search\_relevance) graph.add\_node("write\_research\_report", ➥write\_research\_report)
 
 def route\_based\_on\_relevance(state):
 
@@ -3918,19 +3920,19 @@ return "generate\_search\_queries"
 
 return "write\_research\_report"
 
-## graph.add\_edge("select\_assistant", ➥"generate\_search\_queries")
+### graph.add\_edge("select\_assistant", ➥"generate\_search\_queries")
 
 graph.add\_edge("generate\_search\_queries",
 
-## ➥"perform\_web\_searches")
+### ➥"perform\_web\_searches")
 
 graph.add\_edge("perform\_web\_searches",
 
 **Defines the edges**
 
-## ➥"summarize\_search\_results") graph.add\_edge("summarize\_search\_results", ➥"evaluate\_search\_relevance") graph.add\_edge("write\_research\_report", END)
+### ➥"summarize\_search\_results") graph.add\_edge("summarize\_search\_results", ➥"evaluate\_search\_relevance") graph.add\_edge("write\_research\_report", END)
 
-## graph.add\_conditional\_edges("evaluate\_search\_relevance", route\_based\_on\_relevance,
+### graph.add\_conditional\_edges("evaluate\_search\_relevance", route\_based\_on\_relevance,
 
 {
 
@@ -3952,7 +3954,7 @@ graph.set\_entry\_point("select\_assistant")
 
 The new Relevance Evaluator node checks to see if enough of the summarized results are relevant. If less than 50% of the results meet the criteria, the graph redirects the flow back to the Query Generator to refine the search. If the summaries are sufficient or if the maximum of three iterations is reached, it moves forward to compile the final report. This conditional flow is a significant enhancement over the rigid linear chains of LangChain, allowing the system to adapt dynamically based on intermediate results.
 
-## STEP 4: COMPILE AND RUN THE GRAPH
+### STEP 4: COMPILE AND RUN THE GRAPH
 
 After defining the graph, we’ll compile and run it using an initial state, as shown in listing 5.5. This step involves setting up an initial state with all required fields, including additional parameters for controlling the conditional flow, such as should\_
 
@@ -3960,7 +3962,7 @@ regenerate\_queries and iteration\_count.
 
 **Listing 5.5 Running the graph**
 
-## app = graph.compile()
+### app = graph.compile()
 
 initial\_state = {
 
@@ -3982,7 +3984,7 @@ final\_report = result["final\_report"]
 
 By introducing conditional edges and relevance evaluation, this step-by-step process transforms a rigid, linear chain into a flexible, stateful, and adaptive agent-based workflow. The system can now evaluate its own results, adapt by refining search queries if needed, and ensure that the final report is based on sufficiently relevant information. This adaptability would be cumbersome to implement in plain LangChain, justifying the shift to LangGraph for complex LLM applications.
 
-## 5.5.4 Code comparison and benefits realized
+### 5.5.4 Code comparison and benefits realized
 
 This case study demonstrates how LangGraph enhances flexibility, control, and adaptability in complex, multi-step AI applications compared to traditional LangChain chains. The ability to implement conditional flows based on runtime evaluations makes LangGraph a powerful choice for building smart, context-aware agent-based systems. Specifically, the LangGraph approach offers the following significant benefits:
 
@@ -3994,7 +3996,7 @@ This case study demonstrates how LangGraph enhances flexibility, control, and ad
 
  Easier debugging—With well-defined nodes and edges, it’s straightforward to identify where errors occur and what data caused them.  Enhanced error handling—Each node can implement specific error-handling strategies without affecting the rest of the system.  Conditional flow control—The introduction of conditional edges based on relevance evaluation allows the application to dynamically alter its path—either refining search queries if results are insufficient or proceeding to report writing. This adaptability ensures that the application can respond intelligently to intermediate results, which would be cumbersome to implement in plain LangChain.  Future extensibility—Adding or modifying nodes requires minimal changes to the overall system, allowing for smooth upgrades and new capabilities.
 
-## Summary
+### Summary
 
  Agentic workflows execute predefined steps in sequence. Agents dynamically select tools and adjust paths based on intermediate results or errors.  LangGraph builds workflows as directed graphs. Nodes represent processing functions, edges define transitions, and conditional edges route execution based on the runtime state. Research assistants demonstrate this by deciding whether to search more sources or compile results based on content quality from previous searches.  State management tracks data across workflow steps using typed state objects that nodes read from and write to. State is immutable per node but accumulates across the graph.  Conditional edges route execution based on runtime conditions. A research workflow might loop back to search if retrieved content is insufficient, or it might proceed to synthesis if enough sources are found.  The StateGraph class defines the workflow structure. Node functions perform discrete tasks (search, parse, summarize), and edges connect them based on the logic you define.  Converting linear chains to LangGraph graphs separates concerns into discrete nodes. This simplifies debugging, testing, and extending workflows with new capabilities.  LangGraph workflows preserve execution history and intermediate states. You can inspect reasoning paths, replay workflows from checkpoints, or branch from previous decisions. These capabilities are difficult to implement in simple LangChain chains.  Define state using Python TypedDict for strong typing: class ResearchState (TypedDict): question: str; search\_queries: list[str]; results: list[dict]. This ensures that data flowing between nodes is type-checked.  Create a graph with graph = StateGraph(ResearchState) where ResearchState is your typed state definition. This enforces that all nodes receive and return compatible state structures.
 
@@ -4004,9 +4006,9 @@ This case study demonstrates how LangGraph enhances flexibility, control, and ad
 
  LangGraph extends LangChain, not replaces it. Use LangChain components (LLMs, retrievers, embeddings) as building blocks within LangGraph nodes for complex workflows.
 
-## Part 3
+### Part 3
 
-## Q&A chatbots
+### Q&A chatbots
 
 This part marks a shift from summarizing information to answering meaningful questions. Here, you’ll dive into Retrieval-Augmented Generation (RAG)— the core technique that enables LLMs to perform question answering over large or private knowledge bases. You’ll learn how RAG combines three critical components—vector stores, retrievers, and language models—to locate semantically relevant information and synthesize grounded, coherent answers. Rather than relying solely on the model’s internal knowledge, you’ll see how to anchor responses in external data, dramatically improving accuracy and trustworthiness.
 
@@ -4014,9 +4016,9 @@ You’ll begin by building the essential pieces of a RAG system from scratch to 
 
 By the end of this part, you’ll have built a fully functional, search-enabled chatbot capable of reasoning across multiple sources, handling follow-up questions, and maintaining conversational context. More importantly, you’ll know when to keep your implementation minimal using direct APIs and when to use LangChain’s abstractions for speed, modularity, and observability. This part lays the groundwork for building truly intelligent assistants that not only summarize knowledge but also actively help users find and understand the information they need.
 
-## RAG fundamentals with ChromaDB
+### RAG fundamentals with ChromaDB
 
-## This chapter covers
+### This chapter covers
 
  Implementing semantic search using the RAG architecture
 
@@ -4034,7 +4036,7 @@ This chapter focuses on RAG, the design pattern that powers semantic search syst
 
 By the end of this chapter, you’ll have implemented a basic RAG-based architecture using the APIs of an LLM (OpenAI) and a vector store (ChromaDB). In chapter 7, you’ll build on this foundation to create Q&A chatbots using the RAG architecture. There’s a lot to cover, so let’s get started.
 
-## 6.1 Semantic search
+### 6.1 Semantic search
 
 Semantic search is a popular use case for LLMs, alongside summarization and code generation. It’s one of the key applications driving the LLM and Generative AI boom.
 
@@ -4044,7 +4046,7 @@ Semantic search differs from traditional keyword-based searches, which fail to f
 
 Before diving into the code, you need to have a clear understanding of a semantic search chatbot’s architecture. I’ll start with a simple example to ease you in, but by the end of this section, you’ll grasp the architecture of a real-world Q&A chatbot.
 
-## 6.1.1 A basic Q&A chatbot over a single document
+### 6.1.1 A basic Q&A chatbot over a single document
 
 Let’s start with a simple scenario that will help you understand how a Q&A chatbot works and get you familiar with its components. The first chatbot example answers questions about a single document, as shown in figure 6.1.
 
@@ -4148,15 +4150,15 @@ You’ll get a more accurate response, as follows:
 
 Now let’s move on to a more complex use case. This time, the chatbot must pull specific from a much larger amount of text.
 
-## 6.1.2 A more complex Q&A chatbot over a knowledge base
+### 6.1.2 A more complex Q&A chatbot over a knowledge base
 
 [The following summarizes the design of the basic LLM-based Q&A chatbot, such as ChatGPT, which processes a single piece of text:](https://smith.langchain.com/hub/rlm/rag-prompt)
 
-## 1 You send a prompt to the chatbot with the text you want to search for and the question you want to ask.
+### 1 You send a prompt to the chatbot with the text you want to search for and the question you want to ask.
 
-# 2 The prompt should instruct the chatbot to formulate an answer using only the
+## 2 The prompt should instruct the chatbot to formulate an answer using only the
 
-## provided text.
+### provided text.
 
 3 The chatbot should create a session, retaining the conversation history to refine answers.
 
@@ -4189,7 +4191,7 @@ Figure 6.2 Hypothetical design for an enterprise Q&A chatbot. The knowledge of t
 
 Now you might wonder how you can connect the ChatGPT chatbot (or Gemini chat, Claude chat, etc.) to the company’s intranet, knowledge bases, and documents, as shown in figure 6.2, so you can send just the question in the prompt. Unfortunately, you can’t connect ChatGPT to your local data directly. The preceding solution doesn’t work with standard ChatGPT. The closest alternative is to use ChatGPT Plus and configure a custom version through OpenAI’s My GPTs offering, allowing you to upload documents for lookup by later queries. This is convenient for simple use cases. However, for more control over how the chatbot interacts with text sources and the LLM, you need a different approach. Enter the RAG design pattern.
 
-## 6.1.3 The RAG design pattern
+### 6.1.3 The RAG design pattern
 
 The Retrieval Augmented Generation (RAG) design pattern is a classic solution for building a Q&A chatbot. Let’s break down what RAG stands for:
 
@@ -4197,13 +4199,13 @@ The Retrieval Augmented Generation (RAG) design pattern is a classic solution fo
 
 You might wonder where this information is retrieved from and how. The key is pre-paring the information so your custom chatbot can easily access and use it to augment the LLM’s generated answer. The RAG design pattern has the following two stages, which I’ll break down further in the next subsections:
 
-# 1 Content ingestion stage (indexing)—All the content users will query is stored in a
+## 1 Content ingestion stage (indexing)—All the content users will query is stored in a
 
 special database and indexed in a special format for efficient retrieval (I’ll clarify what special means in this context shortly).
 
 2 Question-answering stage (Q&A; retrieval and generation)—The chatbot takes a user’s question, retrieves relevant information from the special database, and feeds it along with the user’s question to the LLM. The LLM generates and returns the augmented answer.
 
-## CONTENT INGESTION STAGE (INDEXING)
+### CONTENT INGESTION STAGE (INDEXING)
 
 Before users can query the Q&A chatbot, you need to store relevant content, such as enterprise documents from various sources and formats, into a vector store, a special database optimized for quick search and retrieval, as shown in figure 6.3.
 
@@ -4243,13 +4245,13 @@ During the content ingestion stage, text is extracted from the sources and split
 
 The purpose of the embeddings is to index the content for efficient lookup during the Q&A stage. This means the text in the user’s question doesn’t need to match the text in the results exactly to produce relevant answers. For example, querying the vector store for “feline animals” will return chunks mentioning cat, lion, and tiger, even if the word “feline” isn’t in any document chunk.
 
-## QUESTION-ANSWERING STAGE (RETRIEVAL AND GENERATION)
+### QUESTION-ANSWERING STAGE (RETRIEVAL AND GENERATION)
 
 Once the information has been split into small chunks, transformed into embeddings, and stored in a vector store, users can query your Q&A chatbot. Let’s walk through the Q&A stage workflow, as shown in figure 6.4:
 
-# 1 The chatbot uses a retriever to transform the user question into embeddings. 2 The retriever uses the embedding to perform a similarity search in the vector
+## 1 The chatbot uses a retriever to transform the user question into embeddings. 2 The retriever uses the embedding to perform a similarity search in the vector
 
-## store. 3 The vector store returns several relevant text chunks. 4 The retrieved content is fed into a prompt as a “context” along with the original user question.
+### store. 3 The vector store returns several relevant text chunks. 4 The retrieved content is fed into a prompt as a “context” along with the original user question.
 
 5 The chatbot sends the prompt to the LLM, which synthesizes a response and returns it to the user.
 
@@ -4308,17 +4310,17 @@ Figure 6.4 RAG Q&A stage: Retrieval and generation
 
 Now that you understand the high-level architecture of the RAG design pattern, let’s examine one of its key components: the vector store. After that, you’ll be ready to attempt your first RAG implementation.
 
-## 6.2 Vector stores
+### 6.2 Vector stores
 
 I’ve mentioned vector stores several times, but only briefly. In this section, I’ll explain what they are, their purpose, and what they offer, as well as give a few examples.
 
-## 6.2.1 What’s a vector store?
+### 6.2.1 What’s a vector store?
 
 A vector store is a storage system designed to efficiently store and query high-dimensional vectors. Vectors are key in AI because embeddings—numerical representations of text, images, sounds, or videos—are built using them. In short, embeddings are vectors that capture the meaning of words in their dimensions.
 
 The main use of vector stores in LLM and machine learning applications is to store embeddings that act as indexes for text chunks (or chunks of video, image, or audio). Searches in vector stores are similarity searches, which measure the distance between the embeddings of the query and those of the stored chunks. The result is either the closest vector or a list of the closest vectors. This semantic similarity reflects how close the meanings of the text chunks are.
 
-## 6.2.2 How do vector stores work?
+### 6.2.2 How do vector stores work?
 
 Vector distance calculations use common functions such as Euclidean distance, cosine distance, and Hamming distance. These are used in machine learning algorithms such as k-Nearest Neighbors (KNN) and the more scalable Approximate Nearest Neighbor (ANN) search, which is the standard algorithm for similarity searches.
 
@@ -4330,7 +4332,7 @@ Earlier search techniques, such as Term Frequency-Inverse Document Frequency (TF
 
 Milvus was initially built for image-based embeddings, where the vectors represented the meaning of an image. Later, vector stores expanded to tasks such as product recommendations, and with the rise of LLMs, new vector stores emerged specializing in text-based semantic similarity search.
 
-## 6.2.3 Vector libraries vs. vector databases
+### 6.2.3 Vector libraries vs. vector databases
 
 The first vector stores (known as vector libraries), such as Facebook AI Similarity Search (FAISS; developed by Meta), offered minimal functionality to keep things simple. They stored embeddings in memory using immutable data structures and provided efficient similarity search capabilities. However, as LLM adoption grew, these libraries revealed several limitations:
 
@@ -4344,7 +4346,7 @@ To address these issues, vendors such as Pinecone developed vector databases off
 
 Vector databases soon introduced features such as caching, sharding, and partitioning, which improved scalability, performance, robustness, and durability, similar to traditional relational and NoSQL databases. Meanwhile, relational databases such as PostgreSQL and NoSQL databases such as MongoDB, which already offered these benefits, adapted by adding support for vector types. This allows embeddings to be stored alongside text in the same record or document, making it easy to link text with its corresponding embedding. For the rest of the book, I’ll use vector store, vector database, and vector library interchangeably, as they have converged in meaning.
 
-## 6.2.4 Most popular vector stores
+### 6.2.4 Most popular vector stores
 
 Compiling a table summarizing the characteristics of the most popular vector stores is challenging due to their rapid evolution and convergence. However, table 6.1 gives a rough idea of what’s available in the market at the time of publication, providing a starting point for your exploration.
 
@@ -4366,33 +4368,33 @@ Table 6.1 Most popular vector stores and related characteristics
 | PgVector | PostgresSQL extension | https://github.com/pgvector/pgvector |
 | MongoDB Atlas | MongoDB extension | www.mongodb.com/ |
 
-## 6.2.5 Storing text and performing a semantic search using Chroma
+### 6.2.5 Storing text and performing a semantic search using Chroma
 
 Before guiding you through building an enterprise Q&A chatbot, you first need to learn how to store text in a vector store and perform semantic searches. This will help you understand the fundamentals. We’ll use Chroma, a vector database that’s easy to set up and use. You just need to install the related Python package with pip. Let’s get started!
 
-## SETTING UP CHROMADB
+### SETTING UP CHROMADB
 
 First, you need to set up a Chroma Jupyter Notebook environment. Follow these steps to do so:
 
 1 Create the virtual environment for chapter 6’s code. Open a terminal, create a ch06 folder, navigate into it, and run the following:
 
-## C:\Github\building-llm-applications\ch06>python -m venv env\_ch06
+### C:\Github\building-llm-applications\ch06>python -m venv env\_ch06
 
 2 Activate the virtual environment:
 
-# C:\Github\building-llm-applications\ch06>.\env\_ch06\Scripts\activate
+## C:\Github\building-llm-applications\ch06>.\env\_ch06\Scripts\activate
 
 You should see
 
-## (env\_ch06) C:\Github\building-llm-applications\ch06>
+### (env\_ch06) C:\Github\building-llm-applications\ch06>
 
 3 Install the necessary packages (notebook, chromadb, and openai):
 
-## pip install -r requirements.txt
+### pip install -r requirements.txt
 
 4 If you cloned the GitHub repository, start the Jupyter Notebook with Jupyter Notebook 06-chromadb-ingestion-and-querying.ipynb; otherwise, create it from scratch:
 
-## jupyter notebook
+### jupyter notebook
 
 5 Create a notebook by choosing File > New > Notebook, and save it as
 
@@ -4400,19 +4402,19 @@ You should see
 
 In your notebook, import the chromadb module, and create an in-memory client for the vector database. Keep in mind that the in-memory client will lose all data when the notebook session ends:
 
-## import chromadb chroma\_client = chromadb.Client()
+### import chromadb chroma\_client = chromadb.Client()
 
 Next, create a collection to store the content on Paestum from the Britannica website (a collection is like a bucket where you store documents and their related embeddings):
 
-## tourism\_collection = chroma\_client.create\_collection(name="tourism\_collection")
+### tourism\_collection = chroma\_client.create\_collection(name="tourism\_collection")
 
-## INSERTING THE CONTENT
+### INSERTING THE CONTENT
 
 Add the Paestum content to the collection, splitting it manually into a list of smaller chunks (or documents). Chroma will then generate embeddings from the text you provide, using its default embeddings model unless you specify a different one. I’ve shortened the text for convenience, but you can find the full version in the Paestum-Britannica.txt file on my GitHub repository, or check my notebook (also on GitHub) if needed. When storing the text, it’s useful to include metadata such as the source of each document and an associated ID, as shown in the following listing.
 
 **Listing 6.1 Creating and populating a ChromaDB collection**
 
-## tourism\_collection.add(documents=[
+### tourism\_collection.add(documents=[
 
 "Paestum, Greek Poseidonia, …[shortened] … Greek temples.", "Poseidonia was probably …[shortened] … in the 18th century.", "The ancient Greek part of …[shortened] … from the site."
 
@@ -4424,11 +4426,11 @@ Add the Paestum content to the collection, splitting it manually into a list of 
 
 After running this code, you’re ready to perform a search on the vector store. We’ll do that next.
 
-## PERFORMING A SEMANTIC SEARCH
+### PERFORMING A SEMANTIC SEARCH
 
 Let’s perform a query similar to the one you executed against ChatGPT. Ask for the number of Doric temples in Paestum, specifying that you only want the closest result:
 
-## results = tourism\_collection.query(query\_texts=["How many Doric temples are in Paestum"],
+### results = tourism\_collection.query(query\_texts=["How many Doric temples are in Paestum"],
 
 n\_results=1
 
@@ -4436,7 +4438,7 @@ n\_results=1
 
 Here’s a shortened version of the result:
 
-## {'ids': [['paestum-br-03']], 'distances': [[0.7664762139320374]], 'metadatas': [[{'source': 'https://www.britannica.com/place/Paestum'}]], 'embeddings': None, 'documents': [['The ancient Greek part of Paestum consists of two sacred areas containing three Doric temples in a remarkable state of preservation. …[SHORTENED] … Paestum’s archaeological museum
+### {'ids': [['paestum-br-03']], 'distances': [[0.7664762139320374]], 'metadatas': [[{'source': 'https://www.britannica.com/place/Paestum'}]], 'embeddings': None, 'documents': [['The ancient Greek part of Paestum consists of two sacred areas containing three Doric temples in a remarkable state of preservation. …[SHORTENED] … Paestum’s archaeological museum
 
 contains these and other treasures from the site.']]}
 
@@ -4444,11 +4446,11 @@ Chroma understands the query’s meaning and returns the correct text chunk cont
 
 **NOTE** Unlike querying ChatGPT, where you had to provide the question and the full text, querying Chroma only requires sending the question, as the content is already stored in ChromaDB.
 
-## CHECKING SEMANTIC PROXIMITY
+### CHECKING SEMANTIC PROXIMITY
 
 To see how close the returned text chunk (paestum-br-03) is to the question compared to the other text chunks (paestum-br-01 and paestum-br-02), request three results:
 
-## results = tourism\_collection.query(query\_texts=["How many Doric temples are in Paestum"],
+### results = tourism\_collection.query(query\_texts=["How many Doric temples are in Paestum"],
 
 n\_results=3
 
@@ -4456,7 +4458,7 @@ n\_results=3
 
 You should see the following:
 
-# {'ids': [['paestum-br-03', 'paestum-br-01', 'paestum-br-02']], 'distances': [[0.7664762139320374, 0.8946815729141235, 1.336229681968689]], 'metadatas': [[{'source': 'https://www.britannica.com/place/Paestum'}, {'source': 'https:/ /www.britannica.com/place/Paestum'}, {'source': 'https://www.britannica.com/ place/Paestum'}]], 'embeddings': None, 'documents': [['The ancient Greek part
+## {'ids': [['paestum-br-03', 'paestum-br-01', 'paestum-br-02']], 'distances': [[0.7664762139320374, 0.8946815729141235, 1.336229681968689]], 'metadatas': [[{'source': 'https://www.britannica.com/place/Paestum'}, {'source': 'https:/ /www.britannica.com/place/Paestum'}, {'source': 'https://www.britannica.com/ place/Paestum'}]], 'embeddings': None, 'documents': [['The ancient Greek part
 
 of … [SHORTENED] … the 18th century.']]}
 
@@ -4466,23 +4468,23 @@ The embeddings for paestum-br-03 are the closest to the question’s embeddings,
 
 This section has given you a glimpse of what you can do with Chroma. For more details, check out the official documentation at [https://docs.trychroma.com/](https://docs.trychroma.com/), especially the Client-Server Mode section, to learn how to run Chroma in client/server mode if you prefer it to run on a separate host from your LLM solution. Now that you know how to query the vector store, you can attempt to implement the full RAG pattern, including generating complete answers.
 
-## Instantiating ChromaDB in different ways
+### Instantiating ChromaDB in different ways
 
 So far, you’ve worked with a local in-memory instance of ChromaDB. You can also create a client for a local on-disk instance like this:
 
-## client = chromadb.PersistentClient(path="./chroma\_db") collection = client.create\_collection("my\_persistent\_collection")
+### client = chromadb.PersistentClient(path="./chroma\_db") collection = client.create\_collection("my\_persistent\_collection")
 
 Alternatively, you can set up an HTTP client on the same computer or a different one. To do this, open a command shell, and run the following command (assuming you’ve installed ChromaDB via pip):
 
-## chroma run --port 8010
+### chroma run --port 8010
 
 Next, instantiate the HTTP client in your notebook or application like this:
 
-# client = chromadb.HttpClient(host="http://localhost", port=8010)
+## client = chromadb.HttpClient(host="http://localhost", port=8010)
 
 Once the client is set up, you can interact with it in the same way you do with the in-memory client.
 
-## 6.3 Implementing RAG from scratch
+### 6.3 Implementing RAG from scratch
 
 Let’s implement RAG by building a chatbot that uses the GPT-5-nano model and a vector database. We’ll then ask it the same question about Paestum’s temples that you asked ChatGPT in section 6.1.1. When using ChatGPT, you had to send a prompt with both the question and the full text on Paestum from Britannica. Once you build your own chatbot, you’ll only need to ask the question, as shown in figure 6.5. As you can see in the architectural diagram in figure 6.5, the chatbot will query ChromaDB, retrieve the content, and feed it to GPT-5-nano with the original question to get the full answer.
 
@@ -4509,23 +4511,23 @@ Figure 6.5 RAG architecture, including ChromaDB and the GPT-5-nano model
 
 We’ll build the chatbot step-by-step by implementing a few functions. First, import the OpenAI library, and set the OpenAI API key (assuming you’re using the same notebook from the previous section):
 
-## from openai import OpenAI import getpass
+### from openai import OpenAI import getpass
 
-## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
 Now instantiate the OpenAI client:
 
-## openai\_client = OpenAI(api\_key=OPENAI\_API\_KEY)
+### openai\_client = OpenAI(api\_key=OPENAI\_API\_KEY)
 
-## 6.3.1 Retrieving content from the vector database
+### 6.3.1 Retrieving content from the vector database
 
 You already know how to perform a semantic search against the vector store. Here, let’s wrap that code into a reusable function:
 
-## def query\_vector\_database(question): results = tourism\_collection.query(query\_texts=[question],
+### def query\_vector\_database(question): results = tourism\_collection.query(query\_texts=[question],
 
 ![](images/page_164_equation_10.jpg)
 
-## return results\_text
+### return results\_text
 
 Let’s try out this function against the same question we asked previously:
 
@@ -4533,27 +4535,27 @@ results\_text = query\_vector\_database("How many Doric ➥temples are in Paestu
 
 You’ll see output like this:
 
-# The ancient Greek part of Paestum consists of two sacred areas containing three Doric temples in a remarkable state of preservation. During the ensuing
+## The ancient Greek part of Paestum consists of two sacred areas containing three Doric temples in a remarkable state of preservation. During the ensuing
 
-## Roman period a typical forum [SHORTENED] …
+### Roman period a typical forum [SHORTENED] …
 
 This is the result we expected: notice the retrieved chunk correctly contains the text “three Doric temples.”
 
-## 6.3.2 Invoking the LLM
+### 6.3.2 Invoking the LLM
 
 We need to craft a prompt that combines the user’s question with the context retrieved from the vector database and then submit it to the LLM. To get started, we’ll use a simple prompt and encapsulate the code for calling the LLM in a new function, as shown in the following listing.
 
 **Listing 6.2 Functions to define and execute a prompt**
 
-## def prompt\_template(question, context): return f'Read the following text and answer this question: ➥{question}. \nContext: {context}'
+### def prompt\_template(question, context): return f'Read the following text and answer this question: ➥{question}. \nContext: {context}'
 
-## def execute\_llm\_prompt(prompt\_input): prompt\_response = openai\_client.chat.completions.create(model='gpt-5-nano', messages=[
+### def execute\_llm\_prompt(prompt\_input): prompt\_response = openai\_client.chat.completions.create(model='gpt-5-nano', messages=[
 
-# {"role": "system", "content": "You are an assistant ➥for question-answering tasks."}, {"role": "user", "content": prompt\_input}
+## {"role": "system", "content": "You are an assistant ➥for question-answering tasks."}, {"role": "user", "content": prompt\_input}
 
-## ]) return prompt\_response
+### ]) return prompt\_response
 
-## USING A SIMPLE Q&A PROMPT
+### USING A SIMPLE Q&A PROMPT
 
 Let’s test the functions with a simple Q&A prompt. For this, we’ll use the question that made ChatGPT hallucinate earlier:
 
@@ -4567,7 +4569,7 @@ ChatCompletion(id='chatcmpl-CGB90lzMBRKYQgWuHCbVLxFPhbMxU', choices=[Choice(fini
 
 The GPT-5-nano model didn’t hallucinate. Instead, the model correctly recognized that it didn’t have enough information to answer the question. A few months ago, when I ran the same code against the GPT-3.5-turbo model, it gave a wrong answer of 24 columns, with incorrect assumptions about the number of columns in each temple. Next, I’ll show you how I fixed the issue.
 
-## USING A SAFER Q&A PROMPT
+### USING A SAFER Q&A PROMPT
 
 Hallucinations can be mitigated in general by using a well-known prompt for Q&A, available on the LangChain Hub web page (part of LangSmith).
 
@@ -4585,9 +4587,9 @@ ANSWER
 
 Let’s update the prompt template function accordingly:
 
-## def prompt\_template(question, text):
+### def prompt\_template(question, text):
 
-# return f'Use the following pieces of retrieved context to ➥answer the question. Only use the retrieved context to ➥answer the question. If you don\'t know the answer, or ➥the answer is not contained in the retrieved context, ➥just say that you don\'t know. Use three sentences ➥maximum and keep the answer concise. \nQuestion: ➥{question}\nContext: {text}. Remember: if you do not ➥know, just say: I do not know. Do not make up an ➥answer. For example do not say the three temples have ➥got a total of three columns. \nAnswer:'
+## return f'Use the following pieces of retrieved context to ➥answer the question. Only use the retrieved context to ➥answer the question. If you don\'t know the answer, or ➥the answer is not contained in the retrieved context, ➥just say that you don\'t know. Use three sentences ➥maximum and keep the answer concise. \nQuestion: ➥{question}\nContext: {text}. Remember: if you do not ➥know, just say: I do not know. Do not make up an ➥answer. For example do not say the three temples have ➥got a total of three columns. \nAnswer:'
 
 Now let’s resubmit the trick question:
 
@@ -4601,7 +4603,7 @@ ChatCompletion(id='chatcmpl-9nCco9P3xSdArsptotrmJEjtd2N5D', choices=[Choice(fini
 
 Well done! You’ve prevented the LLM from hallucinating. Your chatbot will now only use the knowledge stored in the vector database or admit explicitly that it doesn’t know the answer.
 
-## 6.3.3 Building the chatbot
+### 6.3.3 Building the chatbot
 
 We can now implement the chatbot with a single function. We’ll use the code covered in this section:
 
@@ -4629,7 +4631,7 @@ return prompt\_output
 
 Let’s test it with the original question:
 
-## question = """Let me know how many temples there are in Paestum, who constructed them, and what architectural style they are"""
+### question = """Let me know how many temples there are in Paestum, who constructed them, and what architectural style they are"""
 
 ![](images/page_167_equation_4.jpg)
 
@@ -4643,7 +4645,7 @@ You should be proud of what you’ve achieved so far! You’ve implemented a bas
 
 The key takeaway is that you now understand the internals of a Q&A LLM-based system and the components and workflow of the RAG design pattern. This knowledge will help you when using frameworks such as LangChain, LlamaIndex, and Semantic Kernel, which might hide their implementation details. You’ll be better equipped to troubleshoot problems and understand what’s going on behind the scenes. Before re-implementing RAG with LangChain, let’s recap the RAG terminology you’ve learned so far.
 
-## 6.3.4 Recap of RAG terminology
+### 6.3.4 Recap of RAG terminology
 
 Throughout this chapter, you’ve been learning and refining RAG terminology. Some terms may have similar meanings to ones you’ve seen earlier. Table 6.2 will help consolidate your understanding, especially for concepts that can be expressed with different terms.
 
@@ -4655,13 +4657,13 @@ Table 6.2 RAG glossary
 
 You’re now ready to reimplement RAG with LangChain. We’ll tackle that in the next chapter.
 
-## Summary
+### Summary
 
  Basic Q&A chatbots pass a question and supporting document directly to an LLM in a single prompt. This works for simple use cases but doesn’t scale to large knowledge bases.  Retrieval-Augmented Generation (RAG) systems answer questions across large knowledge bases. They combine vector search to find relevant documents with LLM synthesis to generate coherent answers.  RAG operates in two sequential stages: Ingestion converts documents to embeddings and stores them in vector databases; retrieval finds similar documents based on query embeddings and passes them to the LLM.  Vector stores are databases optimized for similarity search using embeddings. They store text chunks alongside their vector representations and return the most semantically similar results for a given query.  Platforms such as ChromaDB and Pinecone provide persistent storage and advanced indexing strategies, enabling efficient retrieval across millions of documents. Choose between them based on scale, latency requirements, and deployment constraints.  RAG systems require three API integrations: an embedding model API (OpenAI, Cohere, Google Vertex AI), a vector store connection, and an LLM API for answer generation. Configure API keys and endpoints for each service.  Embedding dimensions must match between ingestion and retrieval. OpenAI’s text-embedding-3-small uses 1,536 dimensions; switching models requires reembedding your entire corpus.  The RAG pipeline chains as follows: question → embed query → search vector store → retrieve documents → insert into prompt → generate answer with LLM.  RAG accuracy depends on chunk quality and retrieval relevance. Poor chunking (mid-sentence splits, orphaned context) degrades results even with perfect retrieval.  Test different k values (typically 2–8) based on your content density and context window size. Start with k=4 as a baseline, then optimize based on answer quality.
 
-## Q&A chatbots with LangChain and LangSmith
+### Q&A chatbots with LangChain and LangSmith
 
-## This chapter covers
+### This chapter covers
 
  Implementing RAG with LangChain
 
@@ -4681,7 +4683,7 @@ By the end of this chapter, you’ll have the skills to create a search-enabled 
 
 implementation, let’s take a moment to review the key LangChain classes that support the Q&A chatbot use case.
 
-## 7.1 LangChain object model for Q&A chatbots
+### 7.1 LangChain object model for Q&A chatbots
 
 As discussed earlier, one of LangChain’s biggest advantages for LLM-based applications is its ability to orchestrate communication between components such as data loaders, vector stores, and LLMs. Instead of integrating directly with each API, Lang-Chain provides abstractions that let you swap out any component with a different provider—without disrupting the overall design of your application.
 
@@ -4691,7 +4693,7 @@ Among LangChain’s many use cases, Q&A is one of the most fundamental. The work
 
  Content ingestion (indexing) stage  Question-answering (Q&A; retrieval and generation) stage
 
-## 7.1.1 Content ingestion (indexing) stage
+### 7.1.1 Content ingestion (indexing) stage
 
 Figure 7.1 summarizes the object model for the content ingestion stage of the Q&A use case. Here are the components shown in the figure:
 
@@ -4705,31 +4707,31 @@ Consequently, a TextSplitter has the following signature: Document -> list[Docum
 
 This is a static view of how LangChain class families connect. For a dynamic view, see the sequence diagram in figure 7.2, which shows the typical content ingestion process.
 
-## «abstract»
+### «abstract»
 
 **BaseDocumentTransformer**
 
 «abstract»
 
-## TextSplitter
+### TextSplitter
 
 **CharacterTextSplitter**
 
-## «create list of objects»
+### «create list of objects»
 
 **HTMLHeaderTextSplitter**
 
 **LatexTextSplitter**
 
-## (Many others ...)
+### (Many others ...)
 
-## «use object»
+### «use object»
 
-## «abstract»
+### «abstract»
 
-## Embeddings
+### Embeddings
 
-## Embeddings are actually “embedding models” that convert Documents into their vector representations for fast
+### Embeddings are actually “embedding models” that convert Documents into their vector representations for fast
 
 **retrieval.**
 
@@ -4821,7 +4823,7 @@ Return Document
 
 Return Document chunks
 
-## 4) Calculate chunks and embeddings
+### 4) Calculate chunks and embeddings
 
 Return chunks and embeddings
 
@@ -4833,7 +4835,7 @@ store
 
 Here’s an example of how LangChain classes interact during content ingestion:
 
-# 1 The data ingestion orchestrator initializes a specific Loader to import text from an external source, such as CsvLoader for CSV files. 2 The Loader parses the text and converts it into a Document object.
+## 1 The data ingestion orchestrator initializes a specific Loader to import text from an external source, such as CsvLoader for CSV files. 2 The Loader parses the text and converts it into a Document object.
 
 3 The Document is passed to a DocumentTransformer, usually a TextSplitter, to divide it into smaller chunks.
 
@@ -4843,7 +4845,7 @@ Here’s an example of how LangChain classes interact during content ingestion:
 
 **NOTE** Some vector stores can automatically compute embeddings if an embedding model is specified when the vector store client is instantiated. In such cases, you don’t need to precompute the embeddings before adding the text chunks to the store—steps 4 and 5 can be combined into a single operation.
 
-## 7.1.2 Q&A (retrieval and generation) stage
+### 7.1.2 Q&A (retrieval and generation) stage
 
 Figure 7.3 summarizes the object model for the retrieval and generation stage of the Q&A use case. The figure includes the following components:
 
@@ -4969,17 +4971,17 @@ Figure 7.3 Object model associated with the retrieval and generation stage
 
 For a dynamic view of the Q&A workflow, see the sequence diagram in figure 7.4.
 
-## Here’s how LangChain classes interact during the Q&A process:
+### Here’s how LangChain classes interact during the Q&A process:
 
-## 1 The Q&A orchestrator sends the user’s question to the vector store Retriever.
+### 1 The Q&A orchestrator sends the user’s question to the vector store Retriever.
 
 2 The Retriever generates the question’s embedding using an Embeddings model.
 
 3 The Retriever searches the vector store for documents with similar embed-
 
-## dings and returns them to the Q&A orchestrator.
+### dings and returns them to the Q&A orchestrator.
 
-# 4 The Q&A orchestrator combines the retrieved documents and the user’s ques- tion into a prompt using a PromptTemplate.
+## 4 The Q&A orchestrator combines the retrieved documents and the user’s ques- tion into a prompt using a PromptTemplate.
 
 5 The orchestrator sends the prompt to the LanguageModel, which returns the answer.
 
@@ -4999,7 +5001,7 @@ Base
 
 2) Calculate question
 
-## 1) Send question to retriever
+### 1) Send question to retriever
 
 embedding
 
@@ -5013,7 +5015,7 @@ Return Documents relevant to question
 
 Return
 
-## 4) Create prompt from question and documents (context)
+### 4) Create prompt from question and documents (context)
 
 Documents
 
@@ -5040,31 +5042,31 @@ Figure 7.4 Q&A sequence diagram
 
 Now that you understand the Q&A object model, let’s get started with the implementation! The first step is storing your documents, as described next.
 
-## 7.2 Vector store content ingestion
+### 7.2 Vector store content ingestion
 
 Before querying your documents, you must store them in a vector database. To make it more interesting, we’ll import content about Paestum from various sources and in different formats, rather than just using the small Britannica article on Paestum as before.
 
 First, install the required packages for loading, splitting documents, and creating embeddings. Open a new operating system shell, navigate to the folder for this chapter, create and activate the virtual environment for chapter 7, and install the required packages:
 
-## C:\Github\building-llm-applications\ch07>python -m venv env\_ch07 C:\Github\building-llm-applications\ch07>.\env\_ch07\Scripts\activate
+### C:\Github\building-llm-applications\ch07>python -m venv env\_ch07 C:\Github\building-llm-applications\ch07>.\env\_ch07\Scripts\activate
 
 (env\_ch07) C:\Github\building-llm-applications\ch07> ➥pip install -r requirements.txt
 
 Once the installation is complete, start a Jupyter Notebook, as usual:
 
-# (env\_ch07) C:\Github\building-llm-applications\ch07>jupyter notebook
+## (env\_ch07) C:\Github\building-llm-applications\ch07>jupyter notebook
 
 Create a new notebook by choosing File > New > Notebook, give it a name (e.g., ch07-QA\_ across\_documents), and save it. Then, import the necessary libraries on the notebook:
 
-## from langchain\_community.document\_loaders ➥import WikipediaLoader, Docx2txtLoader, ➥PyPDFLoader, TextLoader
+### from langchain\_community.document\_loaders ➥import WikipediaLoader, Docx2txtLoader, ➥PyPDFLoader, TextLoader
 
-## from langchain\_chroma import Chroma from langchain\_text\_splitters import RecursiveCharacterTextSplitter from langchain\_openai import OpenAIEmbeddings
+### from langchain\_chroma import Chroma from langchain\_text\_splitters import RecursiveCharacterTextSplitter from langchain\_openai import OpenAIEmbeddings
 
 Finally, capture the OpenAI API key as usual:
 
-## import getpass OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### import getpass OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
-## 7.2.1 Splitting and storing the documents
+### 7.2.1 Splitting and storing the documents
 
 You can make the content more searchable. Follow these steps:
 
@@ -5074,45 +5076,45 @@ You can make the content more searchable. Follow these steps:
 
 Instantiate the splitter, embeddings model, and vector database client as follows:
 
-## text\_splitter = RecursiveCharacterTextSplitter(
+### text\_splitter = RecursiveCharacterTextSplitter(
 
 ![](images/page_176_equation_18.jpg)
 
-## embeddings\_model = OpenAIEmbeddings(openai\_api\_key=OPENAI\_API\_KEY) vector\_db = Chroma("tourist\_info", embeddings\_model)
+### embeddings\_model = OpenAIEmbeddings(openai\_api\_key=OPENAI\_API\_KEY) vector\_db = Chroma("tourist\_info", embeddings\_model)
 
 Process each document by loading it, splitting it into chunks, and storing the chunks with the related embeddings into the vector database:
 
-## wikipedia\_loader = WikipediaLoader(query="Paestum")
+### wikipedia\_loader = WikipediaLoader(query="Paestum")
 
 ![](images/page_176_equation_22.jpg)
 
 Once the content has been split and stored in the vector database, you’ll see an output similar to this:
 
-## ['d3197373-7df1-4c24-8a0a-0145c176042c', '435add06-6b85-421a-8ad8-be88b7defe08', '7fbd7575-5f56-4fed-9642-34f587325699', '6a798aca-9dcb-433c-b0d3-196acfd83b0e', …]
+### ['d3197373-7df1-4c24-8a0a-0145c176042c', '435add06-6b85-421a-8ad8-be88b7defe08', '7fbd7575-5f56-4fed-9642-34f587325699', '6a798aca-9dcb-433c-b0d3-196acfd83b0e', …]
 
 **NOTE** The WikipediaLoader also loads content from other Wikipedia hyperlinks referenced in the requested article. For example, the Paestum article references the National Archaeological Museum of Paestum, the Lucania region, Lucanians, and the temples of Hera and Athena. As a result, it will load these related articles, providing more content than you might expect.
 
 For other document formats (don’t run it yet, as I’ll improve this code shortly), we’ll use the following:
 
-# word\_loader = Docx2txtLoader("Paestum/Paestum-Britannica.docx")
+## word\_loader = Docx2txtLoader("Paestum/Paestum-Britannica.docx")
 
 ![](images/page_177_equation_7.jpg)
 
-## pdf\_loader = PyPDFLoader("Paestum/PaestumRevisited.pdf")
+### pdf\_loader = PyPDFLoader("Paestum/PaestumRevisited.pdf")
 
 ![](images/page_177_equation_9.jpg)
 
-## txt\_loader = TextLoader("Paestum/Paestum-Encyclopedia.txt")
+### txt\_loader = TextLoader("Paestum/Paestum-Encyclopedia.txt")
 
 ![](images/page_177_equation_11.jpg)
 
 **NOTE** If you prefer, you can process the full PaestumRevisited-Stockholms-Universitet.pdf document instead of its shorter version, Paestum-Revisited.pdf. This will take considerably longer, but it will provide information for a wider range of questions.
 
-## 7.2.2 Removing duplication
+### 7.2.2 Removing duplication
 
 You might have noticed that the preceding code has a lot of duplication. Let’s extract some common functionality into a function:
 
-## def split\_and\_import(loader): chunks = text\_splitter.split\_documents(loader.load()) vector\_db.add\_documents(chunks) print(f"Ingested chunks created by {loader}")
+### def split\_and\_import(loader): chunks = text\_splitter.split\_documents(loader.load()) vector\_db.add\_documents(chunks) print(f"Ingested chunks created by {loader}")
 
 Now you can call this function after instantiating each loader, as shown in the next listing.
 
@@ -5128,27 +5130,27 @@ Now you can call this function after instantiating each loader, as shown in the 
 
 After running this code, you’ll see output like this:
 
-# Ingested chunks created by &lt;langchain_community.document_loaders .wikipedia.WikipediaLoader object at 0x000001EABD096510&gt;
+## Ingested chunks created by &lt;langchain_community.document_loaders .wikipedia.WikipediaLoader object at 0x000001EABD096510&gt;
 
-## Ingested chunks created by [… SHORTENED]
+### Ingested chunks created by [… SHORTENED]
 
-## 7.2.3 Ingesting multiple documents from a folder
+### 7.2.3 Ingesting multiple documents from a folder
 
 I’ve just shown you how to ingest different types of documents (web, DOCX, PDF, TXT) using a specialized document loader for each type. This approach works fine for a few documents, but if you need to load many documents, a more efficient method is needed. After placing all the documents in a folder (e.g., /CilentoTourist-Info), you can achieve this in the following ways, which we’ll explore next:
 
 [ Iterating over the files in the folder and calling the relevant loader](https://smith.langchain.com/)  Using the purpose-built DirectoryLoader
 
-## ITERATING OVER ALL FILES IN A FOLDER
+### ITERATING OVER ALL FILES IN A FOLDER
 
 You can ingest all the files located in a folder into a vector store by iterating over the files, identifying the file type, and using the relevant loader as described in the previous section. Before iterating over the files, create a loader factory as shown here.
 
 **Listing 7.2 Loader factory: Instantiating the relevant loader**
 
-## loader\_classes = {'docx': WordLoader, 'pdf': PdfLoader, 'txt': TxtLoader}
+### loader\_classes = {'docx': WordLoader, 'pdf': PdfLoader, 'txt': TxtLoader}
 
-## import os
+### import os
 
-## def get\_loader(filename): \_, file\_extension = os.path.splitext(filename)
+### def get\_loader(filename): \_, file\_extension = os.path.splitext(filename)
 
 **Extracts the file extension**
 
@@ -5178,13 +5180,13 @@ raise ValueError(f"No loader available for file
 
 ➥extension '{file\_extension}'")
 
-## Exercise
+### Exercise
 
 **correct loader**
 
 Iterate over the files in /CilentoTouristInfo, and load them into the vector store using get\_loader() and split\_and\_import(). If you’re unsure, check the “Ingesting Multiple Documents from a Folder” section in my Python notebook ch07-QA\_ across\_documents.ipynb on GitHub.
 
-## INGESTING ALL FILES WITH DIRECTORYLOADER
+### INGESTING ALL FILES WITH DIRECTORYLOADER
 
 An alternative method for loading all files in a folder into the vector store is by using the DirectoryLoader. This loader, part of a third-party package by Unstructured (a company that offers a platform and tools for ingesting and processing unstructured documents for RAG and fine-tuning), takes a folder path and a glob pattern (a string with wildcard characters to specify a set of filenames).
 
@@ -5192,7 +5194,7 @@ First, install the unstructured package or the langchain-unstructured wrapper al
 
 In your Jupyter Notebook, import the DirectoryLoader:
 
-# from langchain\_community.document\_loaders import DirectoryLoader
+## from langchain\_community.document\_loaders import DirectoryLoader
 
 You can now load and ingest the files into the vector store with the following code:
 
@@ -5216,11 +5218,11 @@ split\_and\_import(directory\_loader)
 
 Note that while the preceding code is included in the GitHub repository, its execution depends on successfully installing the unstructured or langchain-unstructured package. Because setup can vary across operating systems, the code may not run consistently in all environments. I’ve added comments in the code to clarify this.
 
-## 7.3 Q&A across stored documents
+### 7.3 Q&A across stored documents
 
 Now that you’ve stored all the content about Paestum, let’s explore how to use the vector store to retrieve information across multiple documents. This step is important because it shows whether your ingestion and chunking strategy is working as expected—specifically, whether the system can surface the most relevant pieces of text when a user asks a question that spans different sources.
 
-## 7.3.1 Querying the vector store directly
+### 7.3.1 Querying the vector store directly
 
 Let’s query the vector store to see what documents are retrieved for a question that requires information from different sources:
 
@@ -5236,7 +5238,7 @@ Here’s an excerpt from the results, showing that the most relevant chunks retu
 
 Although you now know which documents the vector store returns for your query, the next step is to get a well-formulated answer. We’ll get that answer via the LangChain chain.
 
-## 7.3.2 Asking a question through a LangChain chain
+### 7.3.2 Asking a question through a LangChain chain
 
 Unlike when you implemented RAG using the OpenAI GPT-5-nano model directly in chapter 5, with LangChain, you don’t need to manually craft a prompt and configure it with the original question and the context from the vector store. You can set up a RAG chain, which will automatically instantiate and execute a prompt template, as shown in figure 7.5.
 
@@ -5258,17 +5260,17 @@ Figure 7.5 LangChain RAG chain packaging the prompt parameters into a prompt ins
 
 Set up the prompt using a template from the LangChain Hub ([https://smith.langchain.com/hub](https://smith.langchain.com/hub)). For clarity, I’ve simply copied this prompt from the LangChain Hub and set it explicitly here:
 
-## from langchain\_core.prompts import PromptTemplate
+### from langchain\_core.prompts import PromptTemplate
 
-## rag\_prompt\_template = """Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. Use three sentences maximum and keep the answer as concise as possible. {context} Question: {question} Helpful Answer:"""
+### rag\_prompt\_template = """Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. Use three sentences maximum and keep the answer as concise as possible. {context} Question: {question} Helpful Answer:"""
 
-# rag\_prompt = PromptTemplate.from\_template(rag\_prompt\_template)
+## rag\_prompt = PromptTemplate.from\_template(rag\_prompt\_template)
 
 Alternatively, you can pull the prompt instance directly from the LangChain Hub:
 
-## from langchain import hub rag\_prompt = hub.pull("rlm/rag-prompt")
+### from langchain import hub rag\_prompt = hub.pull("rlm/rag-prompt")
 
-## 7.3.3 Completing the RAG chain setup
+### 7.3.3 Completing the RAG chain setup
 
 To complete the setup of the RAG chain, we need a few more components, as shown in figure 7.6:
 
@@ -5300,25 +5302,25 @@ Figure 7.6 Amended RAG chain, including runnable pass-through and retriever
 
 Instantiate the retriever, question feeder, and chat model:
 
-## retriever = vector\_db.as\_retriever()
+### retriever = vector\_db.as\_retriever()
 
-## from langchain\_core.runnables import RunnablePassthrough question\_feeder = RunnablePassthrough()
+### from langchain\_core.runnables import RunnablePassthrough question\_feeder = RunnablePassthrough()
 
-## from langchain\_openai import ChatOpenAI
+### from langchain\_openai import ChatOpenAI
 
-# chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
+## chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
 
 Set up the RAG chain. As mentioned earlier, each block in a LangChain chain implements the Runnable interface and accepts a dictionary as input. This is why the first block in the chain is a dictionary:
 
-## rag\_chain = {"context": retriever, "question": question\_feeder}|rag\_prompt|chatbot
+### rag\_chain = {"context": retriever, "question": question\_feeder}|rag\_prompt|chatbot
 
 Create a utility function to execute the chain:
 
-## def execute\_chain(chain, question): answer = chain.invoke(question) return answer
+### def execute\_chain(chain, question): answer = chain.invoke(question) return answer
 
 Ask a question:
 
-## question = """Where was Poseidonia and who renamed it to Paestum. Also tell me the source."""
+### question = """Where was Poseidonia and who renamed it to Paestum. Also tell me the source."""
 
 ![](images/page_183_equation_4.jpg)
 
@@ -5328,17 +5330,17 @@ The answer you’ll get should be similar to this:
 
 Inspect the full answer object if needed:
 
-## print(answer)
+### print(answer)
 
 You should see something like this:
 
 content='- Poseidonia was a Greek settlement on the Tyrrhenian coast of southern Italy, at the Gulf of Taranto (Magna Graecia).\n- It was renamed Paestum by the Romans after they took control (273 BCE).\n- Source: Britannica, Paestum entry (Paestum-Britannica.docx).' additional\_kwargs={'refusal': None} response\_metadata={'token\_usage': {'completion\_tokens': 1999, 'prompt\_tokens': 1889, 'total\_tokens': 3888, 'completion\_tokens\_details': {'accepted\_prediction\_tokens': 0, 'audio\_tokens': 0, 'reasoning\_tokens': 1920, 'rejected\_prediction\_tokens': 0}, 'prompt\_tokens\_details': {'audio\_tokens': 0, 'cached\_tokens': 0}}, 'model\_name': 'gpt-5-nano-2025-08-07', 'system\_fingerprint': None, 'id': 'chatcmpl-CGCV6EBbH29VRQ0siMkomrR0brmPt', 'service\_tier': 'default', 'finish\_reason': 'stop', 'logprobs': None} id='run--78fad7ef-2b09-4b87-b206- f1b5e94216e8-0' usage\_metadata={'input\_tokens': 1889, 'output\_tokens': 1999, 'total\_tokens': 3888, 'input\_token\_details': {'audio': 0, 'cache\_read': 0}, 'output\_token\_details': {'audio': 0, 'reasoning': 1920}}
 
-## 7.3.4 Follow-up question
+### 7.3.4 Follow-up question
 
 Let’s find out if the chatbot can sustain the conversation by asking a follow-up question. I’ll make it deliberately vague to see if the chatbot can understand what I’m after:
 
-## question = """And then, what they do? Tell me only if you know. Also tell me the source"""
+### question = """And then, what they do? Tell me only if you know. Also tell me the source"""
 
 ![](images/page_183_equation_14.jpg)
 
@@ -5348,41 +5350,41 @@ Sirens are female humanlike beings with alluring voices, who appear in the Odyss
 
 It seems the chatbot is a bit lost and doesn’t understand that “they” refers to the Romans. This is because the chatbot has no memory of previous questions and answers. Currently, it’s stateless and simply passes questions from the user to the LLM and back, without retaining any memory of the conversation flow. Let’s see how we can fix this.
 
-## 7.4 Chatbot memory of message history
+### 7.4 Chatbot memory of message history
 
 One of the most useful features of an LLM-based chatbot, compared to an LLM-based engine, is its ability to remember previous questions and responses, allowing you to continue querying until you get a satisfactory answer. This capability is crucial for providing context to each new prompt. Now let’s see how to incorporate message history into the RAG setup we finalized in the previous section, which I’ve summarized in the following listing for convenience.
 
-## Listing 7.3 Initial RAG setup before incorporating message history
+### Listing 7.3 Initial RAG setup before incorporating message history
 
-# from langchain\_core.runnables import RunnablePassthrough from langchain\_core.prompts import PromptTemplate
+## from langchain\_core.runnables import RunnablePassthrough from langchain\_core.prompts import PromptTemplate
 
-## from langchain\_openai import ChatOpenAI
+### from langchain\_openai import ChatOpenAI
 
-## rag\_prompt\_template = """Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. Use three sentences maximum and keep the answer as concise as possible. {context} Question: {question} Helpful Answer:"""
+### rag\_prompt\_template = """Use the following pieces of context to answer the question at the end. If you don't know the answer, just say that you don't know, don't try to make up an answer. Use three sentences maximum and keep the answer as concise as possible. {context} Question: {question} Helpful Answer:"""
 
-## rag\_prompt = PromptTemplate.from\_template(rag\_prompt\_template)
+### rag\_prompt = PromptTemplate.from\_template(rag\_prompt\_template)
 
-## retriever = vector\_db.as\_retriever()
+### retriever = vector\_db.as\_retriever()
 
-## question\_feeder = RunnablePassthrough()
+### question\_feeder = RunnablePassthrough()
 
-## chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
+### chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano")
 
-## rag\_chain = {"context": retriever, "question": question\_feeder}|rag\_prompt|chatbot
+### rag\_chain = {"context": retriever, "question": question\_feeder}|rag\_prompt|chatbot
 
-## def execute\_chain(chain, question): answer = rag\_chain.invoke(question) return answer
+### def execute\_chain(chain, question): answer = rag\_chain.invoke(question) return answer
 
 First, we should amend the prompt to include message history. We’ll do that next.
 
-## 7.4.1 Amending the prompt
+### 7.4.1 Amending the prompt
 
 The original RAG prompt doesn't account for message history, so we need to modify it. Because message history is a core feature of the memory-enabled RAG design, we should use a different prompt helper than PromptTemplate.from\_template. This helper was based on a template parameterized by a user question ({question}) and the context ({context}) pulled by the retriever from the vector store. LangChain provides a more suitable prompt helper, ChatPromptTemplate.from\_messages, which creates a prompt from a list of chat messages.
 
-## CHAT MESSAGES
+### CHAT MESSAGES
 
 Most chat-oriented LLMs use a standard format for messages and roles associated with chat messages. A chat message is typically a key–value pair like
 
-## ("role", "message text")
+### ("role", "message text")
 
 where
 
@@ -5396,33 +5398,33 @@ Table 7.1 Chat message roles
 
 A chat history is a list of such messages:
 
-## chat\_history = [
+### chat\_history = [
 
 ("system", """You are a world-class expert in Roman and Greek history, especially in towns located in southern Italy.
 
 Provide interesting insights on local history and recommend places to visit with knowledgeable and engaging answers."""),
 
-## ("human", """Can you please recommend some attractions around Paestum and give me some information on them?"""), ("context", """Paestum was a major ancient Greek city on the coast of the Tyrrhenian Sea, in Magna Graecia. The ruins of Paestum are famous for their three ancient Greek temples in the Doric order dating … [SHORTENED]"""), ("ai", """The best attractions in Paestum are the three Greek temples built around 500 BC""")
+### ("human", """Can you please recommend some attractions around Paestum and give me some information on them?"""), ("context", """Paestum was a major ancient Greek city on the coast of the Tyrrhenian Sea, in Magna Graecia. The ruins of Paestum are famous for their three ancient Greek temples in the Doric order dating … [SHORTENED]"""), ("ai", """The best attractions in Paestum are the three Greek temples built around 500 BC""")
 
-## ]
+### ]
 
-## CHAT-BASED PROMPT
+### CHAT-BASED PROMPT
 
 Now that you understand how to model chat messages, you can create a messagebased prompt:
 
-## from langchain\_core.prompts import ChatPromptTemplate
+### from langchain\_core.prompts import ChatPromptTemplate
 
 ![](images/page_186_equation_7.jpg)
 
-# ("system", """You are a helpful assistant, world-class expert in Roman and Greek history, especially in towns located in southern Italy. Provide interesting insights on local history and recommend places to visit with knowledgeable and engaging answers. Answer all questions to the best of your ability, but only use what has been provided in the context. If you don't know, just say you don't know. Use three sentences maximum and keep the answer as concise as possible."""), ("placeholder", "{chat\_history\_messages}"), ("assistant", "{retrieved\_context}"),
+## ("system", """You are a helpful assistant, world-class expert in Roman and Greek history, especially in towns located in southern Italy. Provide interesting insights on local history and recommend places to visit with knowledgeable and engaging answers. Answer all questions to the best of your ability, but only use what has been provided in the context. If you don't know, just say you don't know. Use three sentences maximum and keep the answer as concise as possible."""), ("placeholder", "{chat\_history\_messages}"), ("assistant", "{retrieved\_context}"),
 
-## ])
+### ])
 
-## ("human", "{question}"),
+### ("human", "{question}"),
 
 You’ll re-instantiate this prompt at each interaction with the user. Specifically, after the initial interaction, which starts with an empty chat\_history, you’ll feed the new {question}, the newly {retrieved\_context}, and the accumulated {chat\_history\_ memory}. You already know how to feed a new question and a newly retrieved context: it’s the same as before, but the prompt is now message-based. In the next section, I’ll show you how to update the message history at each user interaction.
 
-## 7.4.2 Updating the chat message history
+### 7.4.2 Updating the chat message history
 
 LangChain provides the ChatMessageHistory class to model chat message history. We can instantiate the chat\_history\_memory variable as a ChatMessageHistory type to hold the chat history:
 
@@ -5441,63 +5443,63 @@ You don’t need to add messages associated with the "system" and "chat\_history
 
 Update the chat history in the execute\_chain() function as follows:
 
-## def execute\_chain\_with\_memory(chain, question):
+### def execute\_chain\_with\_memory(chain, question):
 
 ![](images/page_187_equation_7.jpg)
 
-## return answer
+### return answer
 
 When the chat\_history\_memory object is updated with the latest Human or AI messages, you can retrieve the entire message history using the messages property of the
 
-## ChatMessageHistory class:
+### ChatMessageHistory class:
 
-## full\_message\_history = chat\_history\_memory.messages
+### full\_message\_history = chat\_history\_memory.messages
 
 You’ll inject this into the prompt each time the user asks a new question.
 
-## 7.4.3 Feeding the chat history to the RAG chain
+### 7.4.3 Feeding the chat history to the RAG chain
 
 After updating your code to include message history in the prompt and updating it after each user question and LLM response, you need to feed the updated message history to the RAG chain. You can do this by redefining the chain with LangChain Expression Language (LCEL):
 
-## rag\_chain = {
+### rag\_chain = {
 
 "retrieved\_context": retriever, "question": question\_feeder, "chat\_history\_messages": chat\_history\_memory.messages} | rag\_prompt | chatbot
 
 In this setup, the chat\_history\_messages prompt parameter is fed through the corresponding chat\_history\_messages property.
 
-## 7.4.4 Putting everything together
+### 7.4.4 Putting everything together
 
 To clarify the changes made for integrating chatbot memory into the RAG chain, the complete code is given in listing 7,4. Seeing all the components together helps illustrate how the chat history is retrieved, inserted into the prompt, and updated after each interaction. This consolidated view also shows how LCEL ties the retriever, prompt, memory, and model into a single coherent workflow.
 
 **Listing 7.4 RAG chain with chatbot memory**
 
-## from langchain\_core.runnables import RunnablePassthrough from langchain\_openai import ChatOpenAI from langchain\_core.prompts import ChatPromptTemplate from langchain\_community.chat\_message\_histories import ChatMessageHistory
+### from langchain\_core.runnables import RunnablePassthrough from langchain\_openai import ChatOpenAI from langchain\_core.prompts import ChatPromptTemplate from langchain\_community.chat\_message\_histories import ChatMessageHistory
 
-# from langchain\_core.runnables import RunnableLambda
+## from langchain\_core.runnables import RunnableLambda
 
 ![](images/page_188_equation_6.jpg)
 
-## ("system", """You are a helpful assistant, world-class expert in Roman and Greek history, especially in towns located in southern Italy. Provide interesting insights on local history and recommend places to visit with knowledgeable and engaging answers. Answer all questions to the best of your ability, but only use what has been provided in the context. If you don't know, just say you don't know. Use three sentences maximum and keep the answer as concise as possible."""), ("placeholder", "{chat\_history\_messages}"), ("assistant", "{retrieved\_context}"), ("human", "{question}"),
+### ("system", """You are a helpful assistant, world-class expert in Roman and Greek history, especially in towns located in southern Italy. Provide interesting insights on local history and recommend places to visit with knowledgeable and engaging answers. Answer all questions to the best of your ability, but only use what has been provided in the context. If you don't know, just say you don't know. Use three sentences maximum and keep the answer as concise as possible."""), ("placeholder", "{chat\_history\_messages}"), ("assistant", "{retrieved\_context}"), ("human", "{question}"),
 
-## ])
+### ])
 
-## retriever = vector\_db.as\_retriever() question\_feeder = RunnablePassthrough() chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano") chat\_history\_memory = ChatMessageHistory()
+### retriever = vector\_db.as\_retriever() question\_feeder = RunnablePassthrough() chatbot = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano") chat\_history\_memory = ChatMessageHistory()
 
-## def get\_messages(x): return chat\_history\_memory.messages
+### def get\_messages(x): return chat\_history\_memory.messages
 
-## rag\_chain = {"retrieved\_context": retriever, "question": question\_feeder, "chat\_history\_messages": RunnableLambda(get\_messages)} | rag\_prompt | chatbot
+### rag\_chain = {"retrieved\_context": retriever, "question": question\_feeder, "chat\_history\_messages": RunnableLambda(get\_messages)} | rag\_prompt | chatbot
 
-## def execute\_chain\_with\_memory(chain, question):
+### def execute\_chain\_with\_memory(chain, question):
 
 ![](images/page_188_equation_13.jpg)
 
 return answer
 
-## TESTING THE AMENDED CHAIN
+### TESTING THE AMENDED CHAIN
 
 Now let’s test the updated chain. We’ll use the same question we asked previously:
 
-## question = """Where was Poseidonia and who renamed it to Paestum? Also tell me the source."""
+### question = """Where was Poseidonia and who renamed it to Paestum? Also tell me the source."""
 
 ![](images/page_189_equation_2.jpg)
 
@@ -5515,7 +5517,7 @@ The answer is similar to what we got with the memoryless chatbot. Let’s see wh
 
 question = """And then what did they do?
 
-## Also tell me the source"""
+### Also tell me the source"""
 
 ![](images/page_189_equation_11.jpg)
 
@@ -5533,7 +5535,7 @@ They also constructed significant buildings, including temples dedicated to Gree
 
 As you can see, the chat history now contains all the exchanged questions and answers. Most importantly, the chatbot understands that “they” refers to the Romans and provides a coherent response. Congratulations! You’ve now completed a fully functional chatbot that remembers previous messages and can sustain a proper conversation. Before considering the chatbot complete, however, I’d like to cover another important topic: tracing its chain execution with LangSmith.
 
-## 7.5 Tracing execution with LangSmith
+### 7.5 Tracing execution with LangSmith
 
 LangSmith is a comprehensive developer platform for every stage of the LLM-based application life cycle, whether you’re using LangChain or not. It helps you debug, collaborate on, test, and monitor your LLM applications. LLM applications can be unpredictable due to their natural language inputs, which can create edge cases that are hard to reproduce and debug with traditional tools. LangSmith addresses these challenges throughout the LLM application development life cycle:
 
@@ -5545,7 +5547,7 @@ Its Hub provides standard, battle-tested prompts for common use cases, speeding 
 
  Monitoring—LangSmith’s tracing capabilities allow you to monitor the real-time status of your LLM production application. It supports feedback through human labels and annotations, enabling investigation and correction when the application deviates from the expected path.
 
-## Setting up LangSmith’s API key
+### Setting up LangSmith’s API key
 
 To enable LangSmith’s tracing, you just need to set up the LangSmith API key and some tracing configurations at the top of your application. You can set up a Lang-Smith API key as follows:
 
@@ -5557,9 +5559,9 @@ To enable LangSmith’s tracing, you just need to set up the LangSmith API key a
 
 **Click here to create an API key.**
 
-## API Keys screen
+### API Keys screen
 
-## 3 Click the Create API Key button in the top-right corner (not shown in the figure).
+### 3 Click the Create API Key button in the top-right corner (not shown in the figure).
 
 Provide a description for the key (e.g., AI Agents and applications examples), and select Personal Access Token as the key type. Then, click Create API Key.
 
@@ -5569,19 +5571,19 @@ With the LangSmith API key created, you can now use it in your projects. The eas
 
 1 Navigate to the notebook folder, and activate your virtual environment:
 
-## C:\Github\building-llm-applications\ch07> env\_ch07\Scripts\activate
+### C:\Github\building-llm-applications\ch07> env\_ch07\Scripts\activate
 
 2 Set the following environment variables, which activate and configure tracing through LangSmith (I assume you’re in C:\Github\building-llm-applications\ ch07, so I’ve shortened the folder name):
 
-## (env\_ch07) C:\...\ch07>set LANGSMITH\_TRACING=true (env\_ch07) C:\...\ch07>set
+### (env\_ch07) C:\...\ch07>set LANGSMITH\_TRACING=true (env\_ch07) C:\...\ch07>set
 
-# ➥ LANGSMITH\_ENDPOINT=https://api.smith.langchain.com (env\_ch07) C:\...\ch07>set LANGSMITH\_PROJECT=Q & A chatbot (env\_ch07) C:\...\ch07>set LANGSMITH\_API\_KEY=&lt;YOUR_LANGSMITH_API_KEY&gt;
+## ➥ LANGSMITH\_ENDPOINT=https://api.smith.langchain.com (env\_ch07) C:\...\ch07>set LANGSMITH\_PROJECT=Q & A chatbot (env\_ch07) C:\...\ch07>set LANGSMITH\_API\_KEY=&lt;YOUR_LANGSMITH_API_KEY&gt;
 
 3 Restart the Jupyter Notebook:
 
-## (env\_ch07) C:\...\ch07>jupyter notebook 07-QA\_across\_documents.ipynb
+### (env\_ch07) C:\...\ch07>jupyter notebook 07-QA\_across\_documents.ipynb
 
-## 4 Rerun the notebook cells up to the end of section 7.3 or optionally through section 7.4.
+### 4 Rerun the notebook cells up to the end of section 7.3 or optionally through section 7.4.
 
 Once you’ve completed these steps, LangSmith will have captured tracing information for your notebook execution. You can view and analyze this trace data directly in the LangSmith dashboard.
 
@@ -5641,7 +5643,7 @@ to examine its details.
 
 Figure 7.10 Run details
 
-## Summary
+### Summary
 
  LangChain provides abstraction classes for Retrieval-Augmented Generation (RAG) components. This enables swapping of vector stores (ChromaDB to Pinecone), embedding models (OpenAI to Cohere), or LLMs (GPT to Claude) with minimal code changes.  LangChain’s content ingestion phase uses these classes:
 
@@ -5661,9 +5663,9 @@ Figure 7.10 Run details
 
  RAG chains connect components using LCEL. These include a pass-through for the question, a retriever to fetch documents, a prompt template to combine them, and an LLM to generate the final answer.  Conversational RAG maintains chat history across turns. This allows follow-up questions such as “What about cost?” to reference previous context without repeating the entire conversation.  ChatPromptTemplate.from\_messages structures conversation prompts with system instructions, chat history arrays, and current user messages. History is passed as a list of HumanMessage and AIMessage objects.  LangSmith traces RAG execution by recording inputs and outputs at each chain step (retrieval, prompt formatting, LLM generation). This reveals which documents were retrieved and how the LLM used them.  Store chat history as alternating HumanMessage and AIMessage objects: from langchain.schema import HumanMessage, AIMessage. Append after each turn to maintain conversation context.  Implement context compression for long conversations by using a sliding window (keeping the last N turns) or summarization (periodically condensing history) to stay within token limits.
 
-## Part 4
+### Part 4
 
-## Advanced RAG
+### Advanced RAG
 
 This part takes you past the basics of Retrieval-Augmented Generation (RAG) and into the techniques that make RAG robust enough for real-world use. You’ll go beyond simple chunking and keyword retrieval to tackle the deeper issues that cause weak or inconsistent answers—vague queries, poor indexing, and shallow retrieval logic. Instead, you’ll learn how to design smarter indexing pipelines, rewrite and route questions more effectively, and refine results with post-retrieval reranking. The goal is to build retrieval systems that consistently surface the right evidence, maintain meaningful context, and empower the model to generate clear, reliable answers.
 
@@ -5671,9 +5673,9 @@ You’ll explore advanced embedding and indexing strategies that account for str
 
 By the end of this part, you’ll have a deep understanding of what separates a proof-of-concept RAG pipeline from a production-grade knowledge system. You’ll walk away with a toolkit of strategies for indexing, retrieval, and reranking that keeps your AI applications accurate, grounded, and scalable—even as your data, users, and complexity grow.
 
-## Advanced indexing
+### Advanced indexing
 
-## This chapter covers
+### This chapter covers
 
  Using advanced RAG techniques
 
@@ -5693,11 +5695,11 @@ more about refining the design—iterating on retrieval strategies, experimentin
 
 We’ll begin with advanced indexing strategies, such as creating multiple embeddings for larger text chunks in the vector database. This approach improves retrieval precision and ensures richer, more accurate context for response generation.
 
-## 8.1 Improving RAG accuracy
+### 8.1 Improving RAG accuracy
 
 To boost the accuracy of RAG, it’s important to examine each step in both the content ingestion and the question-answering (Q&A) workflows. Every stage can introduce challenges—but each also presents opportunities for improvement. Let’s begin with the content ingestion stage.
 
-## 8.1.1 Content ingestion stage
+### 8.1.1 Content ingestion stage
 
 Retrieval accuracy can be improved through an optimized content ingestion process that aligns with the specific features of each content store. Relying only on basic indexing can reduce indexing depth and weaken retrieval performance. Figure 8.1 shows two key areas for improvement in the ingestion stage: refining embedding calculations and optimizing how embeddings are linked to related text chunks in the vector store.
 
@@ -5729,7 +5731,7 @@ Figure 8.1 Common accuracy issues in the ingestion stage of a simple RAG archite
 
 Even if a question is clear, retrieval can fail with overly simple indexing strategies. In vector indexing, chunk size and overlap length are crucial: smaller chunks may work well for precise questions but fail with broader queries, while larger chunks may lack detail for specific questions. To address this, you can add additional embeddings based on distinct chunk features, as illustrated in figure 8.1. This multifaceted approach helps make each text chunk more adaptable and searchable. We’ll explore many advanced indexing techniques in this chapter.
 
-## 8.1.2 Question-answering stage
+### 8.1.2 Question-answering stage
 
 The effectiveness of the question-answering stage depends largely on how accurately the system interprets and processes user queries. Many potential issues, highlighted in figure 8.2, can disrupt this process.
 
@@ -5804,7 +5806,7 @@ Table 8.1 Common issues in naive RAG architecture and recommended solutions
 
 This chapter, along with the next two, will dive into each problem and its solution in detail. Next, let’s turn to advanced document indexing.
 
-## 8.2 Advanced document indexing
+### 8.2 Advanced document indexing
 
 For an LLM to generate high-quality answers, the relevance and accuracy of the text chunks retrieved from the vector store (or any document store) are critical. The quality of these chunks depends on several key factors:
 
@@ -5816,7 +5818,7 @@ This approach provides additional context without sacrificing specificity.  I
 
 This chapter will cover each of these methods in detail. We’ll get started with strategies for optimal document splitting.
 
-## 8.3 Splitting strategy
+### 8.3 Splitting strategy
 
 During the RAG ingestion phase, documents are split into chunks before being stored in a vector database or document store. Each chunk is indexed using embeddings and sometimes metadata (e.g., by tagging it with relevant keywords). Vector similarity searches rely on the embeddings index, while metadata searches use the keyword index.
 
@@ -5853,19 +5855,19 @@ The challenge is to balance chunk size based on expected question types. Small c
 
 Finding the right balance between granular and coarse chunks depends on your use case. Ask yourself this: Are the questions likely to be detailed or broad? The chunk size should match the expected query type.
 
-## 8.3.1 Splitting strategies
+### 8.3.1 Splitting strategies
 
 The size of the chunks isn’t the only factor. You also need to decide how to split the document. There are two main approaches:
 
  Splitting by document hierarchy—This approach respects the natural structure of the document (e.g., chapters, sections, paragraphs). It works well when the document is organized by topics, as chunks represent coherent subtopics. Tools such as HTMLHeaderTextSplitter and MarkdownHeaderTextSplitter in Lang-Chain target specific document types and maintain semantic accuracy. However, chunk sizes can vary greatly.  Splitting by absolute size—You can define chunk size by characters, tokens, sentences, or words. This results in more consistent chunk sizes, but context might be lost if chunks split mid-sentence. CharacterTextSplitter and its variants support different granularity levels, but you’ll need to test for optimal size. Evaluating a range of fixed sizes is necessary to find what works best for your use case.
 
-## 8.3.2 Factors to consider
+### 8.3.2 Factors to consider
 
 For each splitting strategy, keep the following in mind:
 
  Document type—If you’re working with mixed content (e.g., text, tables, images), maintaining related content within the same chunk is crucial. In this case, splitting by document hierarchy is more effective than a fixed-size approach.  Search type—If you’re planning to use metadata search, keywords can be refined depending on the chunk granularity. You can also attach a mix of broad and detailed tags to each chunk to increase retrieval flexibility.
 
-## 8.3.3 Choosing the right strategy
+### 8.3.3 Choosing the right strategy
 
 Selecting the best strategy often requires a mix of trial and error, but experience will eventually guide you to the right balance between document hierarchy and absolute size. Table 8.2 summarizes the pros and cons of each strategy and provides relevant LangChain classes to implement them.
 
@@ -5877,7 +5879,7 @@ Table 8.2 Splitting strategies, pros and cons, and related LangChain classes
 
 Each method has its use case, and the choice depends on your specific needs and document structure. In the following sections, I’ll cover these strategies in detail, starting with document hierarchy splitting.
 
-## 8.3.4 Splitting by HTML header
+### 8.3.4 Splitting by HTML header
 
 In this section, I’ll show you how to split documents using the HTMLHeaderText-Splitter class on various online documents from Wikivoyage (www.wikivoyage.org), a travel-focused site from the same group as Wikipedia. We’ll explore how different levels of splitting granularity affect the accuracy of responses.
 
@@ -5889,15 +5891,15 @@ C:\Github\building-llm-applications\ch08> python -m venv env\_ch08 C:\Github\bui
 
 Next, start a new Jupyter Notebook, or open the existing one in the cloned repository: (env\_ch08) C:\Github\building-llm-applications\ch08> jupyter notebook Save the notebook as 08-advanced\_indexing.ipynb, and import the required libraries:
 
-## from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings import getpass
+### from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings import getpass
 
 OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
-## SETTING UP CHROMADB COLLECTIONS
+### SETTING UP CHROMADB COLLECTIONS
 
 Now create a ChromaDB collection to store the more granular chunks:
 
-## cornwall\_granular\_collection = Chroma(collection\_name="cornwall\_granular",
+### cornwall\_granular\_collection = Chroma(collection\_name="cornwall\_granular",
 
 **Creates a ChromaDB collection**
 
@@ -5905,13 +5907,13 @@ Now create a ChromaDB collection to store the more granular chunks:
 
 )
 
-## cornwall\_granular\_collection.reset\_collection()
+### cornwall\_granular\_collection.reset\_collection()
 
 **Resets the collection if it already exists**
 
 This will initialize a new Chroma collection called cornwall\_granular\_collection. If the collection already exists, it will be reset to start fresh. Next, set up a second collection for coarser chunks:
 
-## cornwall\_coarse\_collection = Chroma(collection\_name="cornwall\_coarse",
+### cornwall\_coarse\_collection = Chroma(collection\_name="cornwall\_coarse",
 
 **Creates a ChromaDB collection**
 
@@ -5919,9 +5921,9 @@ This will initialize a new Chroma collection called cornwall\_granular\_collecti
 
 )
 
-## cornwall\_coarse\_collection.reset\_collection()
+### cornwall\_coarse\_collection.reset\_collection()
 
-## LOADING HTML CONTENT WITH ASYNCHTMLLOADER
+### LOADING HTML CONTENT WITH ASYNCHTMLLOADER
 
 **Resets the collection in case it already exists**
 
@@ -5931,17 +5933,17 @@ from langchain\_community.document\_loaders import AsyncHtmlLoader destination\_
 
 This snippet fetches the Cornwall page content, which we’ll use to create both granular and coarse chunks. In the following steps, I’ll show how to split the content based on HTML headers and analyze the impact on retrieval accuracy.
 
-## SPLITTING CONTENT INTO GRANULAR CHUNKS USING HTMLSECTIONSPLITTER
+### SPLITTING CONTENT INTO GRANULAR CHUNKS USING HTMLSECTIONSPLITTER
 
 Before storing the content from the docs object into the vector database, decide on a splitting strategy. Because this content is from an HTML page, you can split it by H1 and H2 tags, which separate the content into sections. This will generate more granular chunks, as shown in the following listing.
 
 **Listing 8.1 Splitting content with the HTMLSectionSplitter**
 
-# from langchain\_text\_splitters import HTMLSectionSplitter headers\_to\_split\_on = [("h1", "Header 1"), ("h2", "Header 2")]
+## from langchain\_text\_splitters import HTMLSectionSplitter headers\_to\_split\_on = [("h1", "Header 1"), ("h2", "Header 2")]
 
-## html\_section\_splitter = HTMLSectionSplitter(headers\_to\_split\_on=headers\_to\_split\_on)
+### html\_section\_splitter = HTMLSectionSplitter(headers\_to\_split\_on=headers\_to\_split\_on)
 
-## def split\_docs\_into\_granular\_chunks(docs): all\_chunks = [] for doc in docs: html\_string = doc.page\_content temp\_chunks = html\_section\_splitter.split\_text(html\_string)
+### def split\_docs\_into\_granular\_chunks(docs): all\_chunks = [] for doc in docs: html\_string = doc.page\_content temp\_chunks = html\_section\_splitter.split\_text(html\_string)
 
 all\_chunks.extend(temp\_chunks)
 
@@ -5955,19 +5957,19 @@ You can now generate the granular chunks:
 
 **H2 sections**
 
-## granular\_chunks = split\_docs\_into\_granular\_chunks(docs)
+### granular\_chunks = split\_docs\_into\_granular\_chunks(docs)
 
 Now insert the granular chunks into the Chroma collection:
 
 cornwall\_granular\_collection.add\_documents(documents=granular\_chunks)
 
-## SEARCHING GRANULAR CHUNKS
+### SEARCHING GRANULAR CHUNKS
 
 You can now run a search for specific content within the granular chunks:
 
-## results = corwnall\_granular\_collection.similarity\_search(query="Events or festivals in Cornwall",k=3) for doc in results: print(doc)
+### results = corwnall\_granular\_collection.similarity\_search(query="Events or festivals in Cornwall",k=3) for doc in results: print(doc)
 
-## SPLITTING CONTENT INTO COARSE CHUNKS USING RECURSIVECHARACTERTEXTSPLITTER
+### SPLITTING CONTENT INTO COARSE CHUNKS USING RECURSIVECHARACTERTEXTSPLITTER
 
 For larger, coarser chunks, use the RecursiveCharacterTextSplitter class. Start by creating the necessary objects:
 
@@ -6006,7 +6008,7 @@ Insert these chunks into the corresponding Chroma collection:
 cornwall_coarse_collection.add_documents(documents=coarse_chunks)
 ```
 
-## SEARCHING COARSE CHUNKS
+### SEARCHING COARSE CHUNKS
 
 You can now search for more general content within the coarse chunks:
 
@@ -6017,7 +6019,7 @@ for doc in results:
  print(doc)
 ```
 
-## INGESTING CONTENT FROM MULTIPLE URLS
+### INGESTING CONTENT FROM MULTIPLE URLS
 
 To make the searches more comprehensive, load additional content into the collections. Listing 8.2 shows how to set up new granular and coarse collections for various UK destinations and ingest the related content chunks. If you'd like to minimize processing costs, consider reducing the size of the uk\_destinations list.
 
@@ -6048,11 +6050,11 @@ uk_destinations = [
 ]
 ```
 
-## wikivoyage\_root\_url = "https://en.wikivoyage.org/wiki"
+### wikivoyage\_root\_url = "https://en.wikivoyage.org/wiki"
 
 ![](images/page_210_equation_3.jpg)
 
-## for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) docs = html\_loader.load()
+### for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) docs = html\_loader.load()
 
 **Loader for one destination**
 
@@ -6062,21 +6064,21 @@ granular\_chunks = split\_docs\_into\_granular\_chunks(docs) uk\_granular\_colle
 
 You can now perform both granular and coarse searches:
 
-# granular\_results = uk\_granular\_collection.similarity\_search( query="Events or festivals in East Sussex",k=4)
+## granular\_results = uk\_granular\_collection.similarity\_search( query="Events or festivals in East Sussex",k=4)
 
-## for doc in granular\_results: print(doc)
+### for doc in granular\_results: print(doc)
 
-## coarse\_results = uk\_coarse\_collection.similarity\_search(query="Events or festivals in East Sussex",k=4) for doc in coarse\_results: print(doc)
+### coarse\_results = uk\_coarse\_collection.similarity\_search(query="Events or festivals in East Sussex",k=4) for doc in coarse\_results: print(doc)
 
 Try experimenting with different queries, like "Beaches in Cornwall", to see how the results vary between granular and coarse chunks. This approach will help you finetune the balance between detailed and general content retrieval.
 
-## 8.4 Embedding strategy
+### 8.4 Embedding strategy
 
 Previously, I discussed how keyword searches are more flexible than vector searches because you can tag a document with multiple keywords. The same idea can be applied to embeddings—you can store multiple vectors per document, which increases the flexibility and accuracy of vector searches. I’ll walk through various multi-vector strategies in the following sections, mainly focusing on how to use Lang-Chain’s MultiVectorRetriever.
 
 The key to these strategies is a two-layer chunk structure. The top layer includes synthesis chunks—the chunks fed into the LLM to generate answers. The lower layer consists of retrieval chunks, smaller segments that create precise embeddings for retrieving the synthesis chunks. I suggest testing all multi-vector retriever techniques for your use case, as they usually yield similar performance improvements. However, because the structure of your text may favor one technique over another, experimenting with each will help you identify the best fit.
 
-## 8.4.1 Embedding child chunks with ParentDocumentRetriever
+### 8.4.1 Embedding child chunks with ParentDocumentRetriever
 
 A common challenge with chunk size is balancing between context and detail. Large chunks work for broad questions but struggle with detailed queries. Small chunks, while supporting detailed queries, often lack the context needed for generating comprehensive answers. This creates a tradeoff—if chunks are too small, the response might be incomplete, but if they’re too large, the retrieval may be less precise.
 
@@ -6119,19 +6121,19 @@ from langchain\_classic.retrievers import ParentDocumentRetriever from langchain
 
 from langchain\_text\_splitters import RecursiveCharacterTextSplitter
 
-## SETTING UP THE PARENTDOCUMENTRETRIEVER
+### SETTING UP THE PARENTDOCUMENTRETRIEVER
 
 This approach uses two types of stores: a document store, which holds the complete parent documents, and a vector store, which contains the smaller chunks and their corresponding embeddings. Each chunk maintains a reference to its parent document. The approach begins by splitting content into large, coarse chunks for synthesis and then further dividing each into smaller child chunks for retrieval. Listing 8.3 demonstrates how to configure the splitters and set up the retriever. As shown, documents are stored in an InMemoryStore—a general-purpose, in-memory key–value store designed to hold serializable Python objects such as strings, lists, and dictionaries. It’s particularly useful for caching and intermediate data storage.
 
-## Listing 8.3 Parent and child splitters for coarse and granular chunks
+### Listing 8.3 Parent and child splitters for coarse and granular chunks
 
-## parent\_splitter = RecursiveCharacterTextSplitter(chunk\_size=3000)
+### parent\_splitter = RecursiveCharacterTextSplitter(chunk\_size=3000)
 
 child\_splitter = RecursiveCharacterTextSplitter(chunk\_size=500)
 
 **Splitter to generate parent coarse chunks from original documents (parsed from web pages) Splitter to generate child granular chunks from parent**
 
-## child\_chunks\_collection = Chroma(collection\_name="uk\_child\_chunks",
+### child\_chunks\_collection = Chroma(collection\_name="uk\_child\_chunks",
 
 ![](images/page_212_equation_14.jpg)
 
@@ -6141,29 +6143,29 @@ child\_splitter = RecursiveCharacterTextSplitter(chunk\_size=500)
 
 **Vector store**
 
-## child\_chunks\_collection.reset\_collection()
+### child\_chunks\_collection.reset\_collection()
 
 **collection is empty**
 
 **collection to**
 
-## doc\_store = InMemoryStore()
+### doc\_store = InMemoryStore()
 
-## Document store to host
+### Document store to host
 
 **host child granular**
 
-## parent coarse chunks
+### parent coarse chunks
 
 **chunks**
 
-## parent\_doc\_retriever = ParentDocumentRetriever(vectorstore=child\_chunks\_collection, docstore=doc\_store, child\_splitter=child\_splitter, parent\_splitter=parent\_splitter
+### parent\_doc\_retriever = ParentDocumentRetriever(vectorstore=child\_chunks\_collection, docstore=doc\_store, child\_splitter=child\_splitter, parent\_splitter=parent\_splitter
 
 **Retriever to link parent coarse chunks to child**
 
 **granular chunks**
 
-## INGESTING CONTENT INTO DOCUMENT AND VECTOR STORES
+### INGESTING CONTENT INTO DOCUMENT AND VECTOR STORES
 
 Now generate both coarse and granular chunks using the configured splitters, and add them to the respective stores. This happens in each parent\_doc\_retriever.add\_ documents() call, for the corresponding destination URL:
 
@@ -6218,17 +6220,17 @@ child_docs_only = child_chunks_collection
 
 The first result is much shorter and lacks context:
 
-## Document(metadata={'doc\_id': '34645d23-ed05-4a53-b3af-c8ab21e3f513',
+### Document(metadata={'doc\_id': '34645d23-ed05-4a53-b3af-c8ab21e3f513',
 
-# 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\n[edit]\n\nThe \*\*Eden Project\*\* ,
+## 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\n[edit]\n\nThe \*\*Eden Project\*\* ,
 
-# 'title': 'South Cornwall – Travel guide at Wikivoyage'},
+## 'title': 'South Cornwall – Travel guide at Wikivoyage'},
 
 near St Austell...')
 
 The result we’ve obtained with the ParentDocumentRetriever is particularly useful when used as context for LLM synthesis, as it provides broader details around the specific information. Next, I’ll introduce another technique that uses embedding strategies to further optimize RAG retrieval accuracy.
 
-## 8.4.2 Embedding child chunks with MultiVectorRetriever
+### 8.4.2 Embedding child chunks with MultiVectorRetriever
 
 An alternative method for embedding child chunks and linking them to the larger parent chunks used in synthesis is to use the MultiVectorRetriever. Begin by importing the necessary libraries, including InMemoryByteStore, which is specifically designed for storing binary data. In this store, keys are strings and values are bytes, making it ideal for use cases involving embeddings, models, or files where raw byte storage is preferred or required:
 
@@ -6238,7 +6240,7 @@ from langchain\_openai import OpenAIEmbeddings
 
 from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_text\_splitters import RecursiveCharacterTextSplitter import uuid
 
-## SETTING UP THE MULTIVECTORRETRIEVER
+### SETTING UP THE MULTIVECTORRETRIEVER
 
 You can use a similar approach as with the ParentDocumentRetriever by defining parent and child splitters and then injecting them into MultiVectorRetriever, as shown in the following listing.
 
@@ -6248,17 +6250,17 @@ parent\_splitter = RecursiveCharacterTextSplitter(chunk\_size=3000)
 
 child\_splitter = RecursiveCharacterTextSplitter(chunk\_size=500)
 
-## child\_chunks\_collection = Chroma(
+### child\_chunks\_collection = Chroma(
 
 collection\_name="uk\_child\_chunks", embedding\_function=OpenAIEmbeddings(
 
-## openai\_api\_key=OPENAI\_API\_KEY),
+### openai\_api\_key=OPENAI\_API\_KEY),
 
 child\_chunks\_collection.reset\_collection()
 
 **Splitter to generate parent coarse chunks from original documents (parsed from web pages) Splitter to generate child granular chunks from parent coarse chunks Vector store collection to host child granular chunks**
 
-## Makes sure the collection is empty
+### Makes sure the collection is empty
 
 ```txt
 doc_byte_store = InMemoryByteStore()
@@ -6273,7 +6275,7 @@ chunks to child granular chunks
 )
 ```
 
-## INGESTING CONTENT INTO DOCUMENT AND VECTOR STORES
+### INGESTING CONTENT INTO DOCUMENT AND VECTOR STORES
 
 The next step is to load and ingest content into the MultiVectorRetriever, as shown in listing 8.5. While ingestion may feel slower, this is expected due to the added complexity of managing multiple vector representations.
 
@@ -6326,29 +6328,29 @@ coarse chunks into
 the document store
 ```
 
-## PERFORMING A SEARCH ON GRANULAR INFORMATION
+### PERFORMING A SEARCH ON GRANULAR INFORMATION
 
 Now perform a search using MultiVectorRetriever, just like you did with the Parent-
 
-## DocumentRetriever:
+### DocumentRetriever:
 
-## retrieved\_docs = multi\_vector\_retriever.invoke("Cornwall Ranger")
+### retrieved\_docs = multi\_vector\_retriever.invoke("Cornwall Ranger")
 
 Printing the first result shows that the retrieved document contains rich, detailed information:
 
-## Document(metadata={'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall','title': 'South Cornwall – Travel guide at Wikivoyage', 'language': 'en'}, page\_content="Trains from London take about 3 hr 20 min to Plymouth.\n\n### By car\n\nCornwall can be accessed by road via the A30 which runs from the end of the M5\nat Exeter, all the way through the heart of Devon and
+### Document(metadata={'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall','title': 'South Cornwall – Travel guide at Wikivoyage', 'language': 'en'}, page\_content="Trains from London take about 3 hr 20 min to Plymouth.\n\n### By car\n\nCornwall can be accessed by road via the A30 which runs from the end of the M5\nat Exeter, all the way through the heart of Devon and
 
 Cornwall...")
 
-## COMPARING WITH DIRECT SEMANTIC SEARCH ON CHILD CHUNKS
+### COMPARING WITH DIRECT SEMANTIC SEARCH ON CHILD CHUNKS
 
 For comparison, run the same search directly on the child chunk collection:
 
-## child\_docs\_only = child\_chunks\_collection.similarity\_search("Cornwall Ranger")
+### child\_docs\_only = child\_chunks\_collection.similarity\_search("Cornwall Ranger")
 
 The first document retrieved from the child collection (child\_docs\_only[0]) is more concise and lacks the broader context:
 
-# Document(metadata={'doc\_id': '04c7f88e-e090-4057-af5b-ea584e777b3f', 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', 'title': 'South Cornwall – Travel guide at Wikivoyage'}, page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\nThe \*\*Eden Project\*\* , near St
+## Document(metadata={'doc\_id': '04c7f88e-e090-4057-af5b-ea584e777b3f', 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', 'title': 'South Cornwall – Travel guide at Wikivoyage'}, page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\nThe \*\*Eden Project\*\* , near St
 
 Austell...')
 
@@ -6356,7 +6358,7 @@ This result is similar to what you observed with the ParentDocumentRetriever. Th
 
 In the next section, I’ll cover additional strategies for improving RAG accuracy using advanced embedding techniques. We’ll start with embedding summaries.
 
-## 8.4.3 Embedding document summaries
+### 8.4.3 Embedding document summaries
 
 Embeddings from coarse chunks are often ineffective because they capture too much irrelevant content. A large chunk may include filler text or minor details that dilute the semantic value of the embeddings, making them less focused and less useful.
 
@@ -6389,9 +6391,9 @@ To start, import the required libraries for building the summarization and retri
 
 from langchain\_classic.retrievers.multi\_vector import MultiVectorRetriever from langchain\_classic.storage import InMemoryByteStore from langchain\_chroma import Chroma from langchain\_openai import ChatOpenAI from langchain\_openai import OpenAIEmbeddings from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_text\_splitters import RecursiveCharacterTextSplitter from langchain\_core.documents import Document from langchain\_core.output\_parsers import StrOutputParser
 
-## from langchain\_core.prompts import ChatPromptTemplate import uuid
+### from langchain\_core.prompts import ChatPromptTemplate import uuid
 
-## SETTING UP THE MULTIVECTORRETRIEVER
+### SETTING UP THE MULTIVECTORRETRIEVER
 
 First, create a collection to store the summaries and set up the document store (InMemoryByteStore). Then, configure the MultiVectorRetriever to use these components, as shown in the following listing.
 
@@ -6399,7 +6401,7 @@ First, create a collection to store the summaries and set up the document store 
 
 parent\_splitter = RecursiveCharacterTextSplitter(chunk\_size=3000)
 
-## summaries\_collection = Chroma(collection\_name="uk\_summaries",
+### summaries\_collection = Chroma(collection\_name="uk\_summaries",
 
 **Splitter to generate parent coarse chunks from original documents (parsed from web pages)**
 
@@ -6409,9 +6411,9 @@ parent\_splitter = RecursiveCharacterTextSplitter(chunk\_size=3000)
 
 )
 
-## summaries\_collection.reset\_collection()
+### summaries\_collection.reset\_collection()
 
-## doc\_byte\_store = InMemoryByteStore() doc\_key = "doc\_id"
+### doc\_byte\_store = InMemoryByteStore() doc\_key = "doc\_id"
 
 **Makes sure the collection is empty**
 
@@ -6421,15 +6423,15 @@ multi\_vector\_retriever = MultiVectorRetriever(vectorstore=summaries\_collectio
 
 )
 
-## SETTING UP THE SUMMARIZATION CHAIN
+### SETTING UP THE SUMMARIZATION CHAIN
 
-## Retriever to link parent coarse chunks to child granular chunks
+### Retriever to link parent coarse chunks to child granular chunks
 
 Use an LLM to generate summaries of the coarse chunks. Define a summarization chain that extracts the content, prompts the LLM, and parses the response into a usable format:
 
-# llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY)
+## llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY)
 
-## summarization\_chain = ({"document": lambda x: x.page\_content} | ChatPromptTemplate.from\_template("Summarize the ➥following document:\n\n{document}")
+### summarization\_chain = ({"document": lambda x: x.page\_content} | ChatPromptTemplate.from\_template("Summarize the ➥following document:\n\n{document}")
 
 **Grabs the text content**
 
@@ -6441,23 +6443,23 @@ Use an LLM to generate summaries of the coarse chunks. Define a summarization ch
 
 **Instantiates a prompt asking to generate summary of the provided text**
 
-## INGESTING COARSE CHUNKS AND SUMMARIES INTO STORES
+### INGESTING COARSE CHUNKS AND SUMMARIES INTO STORES
 
 Next, load the content, split it into coarse chunks, and generate summaries for those chunks. Then, store the summaries in the document store while storing the corresponding coarse chunks in the vector store, as shown in the following listing.
 
-## Listing 8.7 Ingesting coarse chunks and their summaries
+### Listing 8.7 Ingesting coarse chunks and their summaries
 
-## for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) html\_docs = html\_loader.load()
+### for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) html\_docs = html\_loader.load()
 
 **Loader for one destination**
 
-# text\_docs = html2text\_transformer.transform\_documents(
+## text\_docs = html2text\_transformer.transform\_documents(
 
 html\_docs)
 
-## coarse\_chunks = parent\_splitter.split\_documents(text\_docs)
+### coarse\_chunks = parent\_splitter.split\_documents(text\_docs)
 
-## Documents of one destination Transforms HTML documents into clean text documents
+### Documents of one destination Transforms HTML documents into clean text documents
 
 **Splits the destination content into coarse chunks**
 
@@ -6471,11 +6473,11 @@ coarse\_chunks):
 
 **the coarse chunks**
 
-## coarse\_chunk\_id = coarse\_chunks\_ids[i]
+### coarse\_chunk\_id = coarse\_chunks\_ids[i]
 
-## summary\_text = summarization\_chain.invoke(coarse\_chunk) summary\_doc = Document(page\_content=summary\_text, metadata={doc\_key: coarse\_chunk\_id})
+### summary\_text = summarization\_chain.invoke(coarse\_chunk) summary\_doc = Document(page\_content=summary\_text, metadata={doc\_key: coarse\_chunk\_id})
 
-## all\_summaries.append(summary\_doc)
+### all\_summaries.append(summary\_doc)
 
 **Generates a summary for the coarse chunk through the summarization chain**
 
@@ -6489,11 +6491,11 @@ multi\_vector\_retriever.docstore.mset(list(zip(coarse\_chunks\_ids, coarse\_chu
 
 When running the code in listing 8.6, you may notice that processing is slower compared to using child embeddings. This slowdown is due to the time required to submit each coarse chunk for summarization to the LLM, which is a more computationally intensive step.
 
-## PERFORMING A SEARCH USING THE MULTIVECTORRETRIEVER
+### PERFORMING A SEARCH USING THE MULTIVECTORRETRIEVER
 
 Once the ingestion is complete, you can perform a search using the MultiVector-Retriever, which now uses the summaries for each travel destination: retrieved\_docs = multi\_vector\_retriever.invoke("Cornwall travel") If you print the first result (retrieved\_docs\_only[0]), you’ll see a large chunk similar to those retrieved when using child embeddings. These larger chunks provide more context, making them effective when passed as input to the LLM.
 
-## COMPARING WITH DIRECT SEMANTIC SEARCH ON SUMMARIES
+### COMPARING WITH DIRECT SEMANTIC SEARCH ON SUMMARIES
 
 For comparison, perform a direct search on the summaries alone:
 
@@ -6505,13 +6507,13 @@ print(summary\_docs\_only[0])
 
 The first result from the summary search is concise and lacks broader context:
 
-## Document(metadata={'doc\_id': 'ee55d250-bc53-46ce-9204-8fd2c1a05662'}, page\_content="Cornwall is a county located in the southwest of the United Kingdom, known for its distinctive character, warm climate, and beautiful coastline. It is popular among holidaymakers due to its rich Celtic heritage, cultural tourism, and historical connections to arts and mining, which is recognized by UNESCO. Over 30% of Cornwall is designated as an Area of
+### Document(metadata={'doc\_id': 'ee55d250-bc53-46ce-9204-8fd2c1a05662'}, page\_content="Cornwall is a county located in the southwest of the United Kingdom, known for its distinctive character, warm climate, and beautiful coastline. It is popular among holidaymakers due to its rich Celtic heritage, cultural tourism, and historical connections to arts and mining, which is recognized by UNESCO. Over 30% of Cornwall is designated as an Area of
 
 Outstanding Natural Beauty (AONB). ...")
 
 This result confirms a pattern observed earlier: directly searching against summaries or child chunks retrieves focused but context-limited information, while using a multi-vector approach retrieves broader context that is more useful for synthesis. Next, let’s explore one more advanced multi-vector embedding technique in the following section.
 
-## 8.4.4 Embedding hypothetical questions
+### 8.4.4 Embedding hypothetical questions
 
 When querying a vector store, your natural language question is converted into a vector, and the system calculates its similarity (e.g., cosine distance) to the stored vectors. The documents linked to the closest vectors are then returned. This approach works well if the question is semantically similar to the ideal answer. But often, the wording of the question and the phrasing of the ideal answer may not match closely enough, causing the search to miss relevant documents.
 
@@ -6519,9 +6521,9 @@ To address this, you can generate hypothetical questions that each chunk is like
 
 To begin, import all the required libraries to set up the MultiVectorRetriever with hypothetical question embeddings:
 
-# from langchain\_classic.retrievers.multi\_vector import MultiVectorRetriever from langchain\_classic.storage import InMemoryByteStore
+## from langchain\_classic.retrievers.multi\_vector import MultiVectorRetriever from langchain\_classic.storage import InMemoryByteStore
 
-## from langchain\_chroma import Chroma from langchain\_openai import ChatOpenAI from langchain\_openai import OpenAIEmbeddings from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_text\_splitters import RecursiveCharacterTextSplitter from langchain\_core.documents import Document from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.prompts import ChatPromptTemplate
+### from langchain\_chroma import Chroma from langchain\_openai import ChatOpenAI from langchain\_openai import OpenAIEmbeddings from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_text\_splitters import RecursiveCharacterTextSplitter from langchain\_core.documents import Document from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.prompts import ChatPromptTemplate
 
 import uuid from typing import List from pydantic import BaseModel, Field
 
@@ -6559,7 +6561,7 @@ Broad question       Detailed question
 
 Figure 8.6 Hypothetical question embeddings. A document chunk is indexed with its own embedding and additional embeddings generated from hypothetical questions that it can answer. This allows for more accurate matching with user queries.
 
-## SETTING UP THE MULTIVECTORRETRIEVER
+### SETTING UP THE MULTIVECTORRETRIEVER
 
 Set up the MultiVectorRetriever similarly to how it was configured for summary embeddings, but this time, use a vector store specifically for storing hypothetical questions, as shown in the following listing.
 
@@ -6569,7 +6571,7 @@ parent\_splitter = RecursiveCharacterTextSplitter(➥chunk\_size=3000)
 
 **Splitter to generate parent coarse chunks from original documents (parsed from web pages)**
 
-## hypothetical\_questions\_collection = Chroma(collection\_name="uk\_hypothetical\_questions",
+### hypothetical\_questions\_collection = Chroma(collection\_name="uk\_hypothetical\_questions",
 
 ![](images/page_222_equation_3.jpg)
 
@@ -6577,33 +6579,33 @@ parent\_splitter = RecursiveCharacterTextSplitter(➥chunk\_size=3000)
 
 hypothetical\_questions\_collection
 
-## ➥.reset\_collection()
+### ➥.reset\_collection()
 
 **Makes sure the collection is empty**
 
-## Vector store collection to host child granular chunks
+### Vector store collection to host child granular chunks
 
-## doc\_byte\_store = InMemoryByteStore() doc\_key = "doc\_id"
+### doc\_byte\_store = InMemoryByteStore() doc\_key = "doc\_id"
 
 **Document store to host parent coarse chunks**
 
-## multi\_vector\_retriever = MultiVectorRetriever(vectorstore=hypothetical\_questions\_collection, byte\_store=doc\_byte\_store
+### multi\_vector\_retriever = MultiVectorRetriever(vectorstore=hypothetical\_questions\_collection, byte\_store=doc\_byte\_store
 
 )
 
 **Retriever to link parent coarse chunks to child granular**
 
-## SETTING UP THE HYPOTHETICAL QUESTION GENERATION CHAIN
+### SETTING UP THE HYPOTHETICAL QUESTION GENERATION CHAIN
 
 Create a chain to generate hypothetical questions for each document chunk. Use structured output from the LLM to ensure the generated questions are returned as a list of strings:
 
-## class HypotheticalQuestions(BaseModel):
+### class HypotheticalQuestions(BaseModel):
 
 """A list of hypotetical questions for given text."""
 
-## questions: List[str] = Field(..., description
+### questions: List[str] = Field(..., description
 
-# ➥="List of hypothetical questions for given text")
+## ➥="List of hypothetical questions for given text")
 
 llm\_with\_structured\_output = ChatOpenAI(model="gpt-5-nano",
 
@@ -6615,13 +6617,13 @@ HypotheticalQuestions
 
 You can see the full question generation chain in the following listing.
 
-## Listing 8.9 Chain for generating hypothetical questions from text
+### Listing 8.9 Chain for generating hypothetical questions from text
 
-## hypothetical\_questions\_chain = ({"document\_text": lambda x: x.page\_content} | ChatPromptTemplate.from\_template(
+### hypothetical\_questions\_chain = ({"document\_text": lambda x: x.page\_content} | ChatPromptTemplate.from\_template(
 
-## Grabs the text content from the document
+### Grabs the text content from the document
 
-## "Generate a list of exactly 4 hypothetical questions ➥that the below text could be used to answer: ➥\n\n{document\_text}"
+### "Generate a list of exactly 4 hypothetical questions ➥that the below text could be used to answer: ➥\n\n{document\_text}"
 
 ![](images/page_222_equation_29.jpg)
 
@@ -6637,11 +6639,11 @@ You can see the full question generation chain in the following listing.
 
 **Invokes the LLM configured to return an object containing the questions as a typed list of strings**
 
-## INGESTING COARSE CHUNKS AND RELATED HYPOTHETICAL QUESTIONS
+### INGESTING COARSE CHUNKS AND RELATED HYPOTHETICAL QUESTIONS
 
 Now generate coarse chunks, create the hypothetical questions for each, and store them in the respective collections, as shown in the following listing.
 
-## Listing 8.10 Ingesting coarse chunks and hypothetical questions
+### Listing 8.10 Ingesting coarse chunks and hypothetical questions
 
 for destination\_url in uk\_destination\_urls:
 
@@ -6649,9 +6651,9 @@ html\_loader = AsyncHtmlLoader(destination\_url) html\_docs = html\_loader.load(
 
 **Loader for one destination**
 
-## Documents of one destination
+### Documents of one destination
 
-## coarse\_chunks = parent\_splitter.split\_documents(text\_docs)
+### coarse\_chunks = parent\_splitter.split\_documents(text\_docs)
 
 **Transforms HTML documents into clean text documents Splits the destination content into coarse chunks**
 
@@ -6659,13 +6661,13 @@ coarse\_chunks\_ids = [str(uuid.uuid4()) for \_ in coarse\_chunks] all\_hypothet
 
 coarse\_chunks):
 
-## Generates a list of
+### Generates a list of
 
 **hypothetical questions**
 
-## coarse\_chunk\_id = coarse\_chunks\_ids[i]
+### coarse\_chunk\_id = coarse\_chunks\_ids[i]
 
-## for the coarse chunk through the question generation chain
+### for the coarse chunk through the question generation chain
 
 ![](images/page_223_equation_15.jpg)
 
@@ -6677,7 +6679,7 @@ for question in hypothetical\_questions]
 
 all\_hypothetical\_questions.extend(hypothetical\_questions\_docs)
 
-## print(f'Ingesting {destination\_url}') multi\_vector\_retriever.vectorstore.add\_documents(all\_hypothetical\_questions) multi\_vector\_retriever.docstore.mset(list(zip(coarse\_chunks\_ids, coarse\_chunks)))
+### print(f'Ingesting {destination\_url}') multi\_vector\_retriever.vectorstore.add\_documents(all\_hypothetical\_questions) multi\_vector\_retriever.docstore.mset(list(zip(coarse\_chunks\_ids, coarse\_chunks)))
 
 **Ingests the hypothetical questions into the vector store Ingests the coarse chunks into the document store**
 
@@ -6691,7 +6693,7 @@ The first retrieved document (retrieved\_docs[0]) is a detailed response with ri
 
 [Document(metadata={'source': 'https://en.wikivoyage.org/wiki/Brighton','title': 'Brighton – Travel guide at Wikivoyage', 'language': 'en'}, page\_content='### By plane\n\n[edit]\n\nThe city\'s proximity to London means Brighton is well served by airports.\nBrighton can be reached from Gatwick by train in as little as 25 minutes\n£9.80-£11.90, Jan 2023).\n\n \* 50.8332-0.2923 Shoreham Airport (Brighton City Airport), Cecil Pashley Way, Shorehamby-Sea, BN43 5FF (Probably best to get a train from Brighton to Shoreham \\- about 15 minutes, then a taxi from there to the airport), ☏ +44 1273 467373, reception@flybrighton.com. This airport (\*\*ESH\*\* IATA) is 5 miles (8 km) to the west of Brighton. It is the nearest airport for light aircraft and also offers sightseeing flights. However, there are no scheduled flights from here. This is the oldest licensed airport in the UK. (updated Sep 2017)\n\n## Get around\n\n[edit]\n\n50°50′14″N 0°8′56″W\n\nMap of Brighton\n\nBrightonians often give directions relative to a prominent landmark, the\n\*\*Clock Tower\*\*, which stands due south of the rail station where Queen\'s\nRoad meets Dyke Road (oh yes it does), West Street, North Street and Western\nRoad.\n\nThe oldest part of the city is the \*\*Lanes\*\* , which is bounded by North\nStreet, West Street and East Street, through which runs Middle Street, and\nShip Street. Beware the spelling of the similar-named \*\*North Laine\*\* (meaning\n"north fields") which is a boutique and alternative shopping nirvana, to the\nnorth side of North Street.\n\nWestern Road, a major shopping street runs east–west from the Clock Tower,\nwhilst Eastern Road runs up a hill towards the main hospital from the area\nknown as the \*\*Old Steine\*\* (rhymes with clean) which has Brighton Pier at the\nseafront here.\n\n… [SHORTENED…].
 
-## COMPARING WITH DIRECT SEARCH ON HYPOTHETICAL QUESTIONS
+### COMPARING WITH DIRECT SEARCH ON HYPOTHETICAL QUESTIONS
 
 Now run a search directly on the hypothetical questions collection for comparison:
 
@@ -6705,7 +6707,7 @@ The results show hypothetical questions closely matching the query:
 
 This pattern is consistent with earlier techniques: using hypothetical question embeddings helps the search engine focus on the specific intent behind the query, making it easier to retrieve relevant documents even when the exact wording varies. Next, I’ll explore another technique to further improve document retrieval accuracy.
 
-## 8.5 Granular chunk expansion
+### 8.5 Granular chunk expansion
 
 As previously discussed, the main drawback of splitting a document into small granular chunks is that while these chunks are effective for detailed questions, they often lack the context needed to generate complete answers. One way to address this is through chunk expansion, as shown in figure 8.7.
 
@@ -6738,7 +6740,7 @@ The idea is to store an expanded version of each chunk that includes content fro
 
 This technique can be easily implemented using the MultiVectorRetriever. Let's look at how to set this up next.
 
-## SETTING UP THE MULTIVECTORRETRIEVER FOR CHUNK EXPANSION
+### SETTING UP THE MULTIVECTORRETRIEVER FOR CHUNK EXPANSION
 
 First, configure the MultiVectorRetriever by creating a collection to hold granular chunks and an in-memory document store for the expanded chunks. This code is shown in the following listing.
 
@@ -6779,7 +6781,7 @@ granular chunks
 )
 ```
 
-## INGESTING GRANULAR AND EXPANDED CHUNKS
+### INGESTING GRANULAR AND EXPANDED CHUNKS
 
 Now generate expanded chunks by including the content from adjacent chunks. The necessary code is shown in the following listing.
 
@@ -6812,7 +6814,7 @@ chunk and its previous and next chunks
 
 ![](images/page_227_equation_2.jpg)
 
-## previous\_chunk\_num = None elif i==(len(granular\_chunks)-1): next\_chunk\_num = None
+### previous\_chunk\_num = None elif i==(len(granular\_chunks)-1): next\_chunk\_num = None
 
 **Determines the index of the current chunk and its previous and next chunks**
 
@@ -6820,19 +6822,19 @@ chunk and its previous and next chunks
 
 expanded\_chunk\_text += granular\_chunks[this\_chunk\_num].page\_content expanded\_chunk\_text += "\n"
 
-## Assembles the text of the expanded chunk by including the previous and next chunk
+### Assembles the text of the expanded chunk by including the previous and next chunk
 
 ![](images/page_227_equation_8.jpg)
 
 expanded\_chunk\_id = str(uuid.uuid4()) expanded\_chunk\_doc = Document(page\_content=expanded\_chunk\_text)
 
-## Generates the ID of the expanded chunk
+### Generates the ID of the expanded chunk
 
 ![](images/page_227_equation_11.jpg)
 
-## Creates the expanded chunk document
+### Creates the expanded chunk document
 
-## granular\_chunk.metadata[doc\_key] = expanded\_chunk\_id
+### granular\_chunk.metadata[doc\_key] = expanded\_chunk\_id
 
 **Links each granular chunk to its related expanded chunk**
 
@@ -6858,7 +6860,7 @@ Document(page\_content="Buses only serve designated stops when in towns; otherwi
 
 branch lines. For train times and fares\nvisit National Rail Enquiries.\nThe \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\n[edit]\n\nThe \*\*Eden Project\*\* , near St Austell, a fabulous collection of flora from\nall over the planet housed in two space age transparent domes, and a massive\nzip line.\n## See\n\n[edit]\n\ nThe \*\*Lost Gardens of Heligan\*\* , near Mevagissey, 80 acres (32 hectares) of\nstunning landscaped scenery with a huge complex of walled flower and vegetable\ngardens.\n\nThe \*\*National Maritime Museum\*\* Falmouth is the Home of the National Maritime\nMuseum's small boat collection and other exhibits.\n")
 
-## COMPARING WITH DIRECT SEMANTIC SEARCH ON GRANULAR CHUNKS
+### COMPARING WITH DIRECT SEMANTIC SEARCH ON GRANULAR CHUNKS
 
 For comparison, run a search directly on the granular chunks without expansion:
 
@@ -6866,13 +6868,13 @@ For comparison, run a search directly on the granular chunks without expansion:
 
 The result will likely be more concise and lack the broader context:
 
-# Document(metadata={'doc\_id': '04c7f88e-e090-4057-af5b-ea584e777b3f', 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', 'title': 'South Cornwall – Travel guide at Wikivoyage'}, page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\n[edit]\n\nThe \*\*Eden Project\*\* , near St Austell, a fabulous collection of flora from\nall over the planet housed in
+## Document(metadata={'doc\_id': '04c7f88e-e090-4057-af5b-ea584e777b3f', 'language': 'en', 'source': 'https://en.wikivoyage.org/wiki/South\_Cornwall', 'title': 'South Cornwall – Travel guide at Wikivoyage'}, page\_content='The \*\*Cornwall Ranger\*\* ticket allows unlimited train travel in Cornwall and\nPlymouth for a calendar day. As of 2023, this costs £14 for adults and £7 for\nunder-16s.\n\n## See\n\n[edit]\n\nThe \*\*Eden Project\*\* , near St Austell, a fabulous collection of flora from\nall over the planet housed in
 
 two space age transparent domes, and a massive\nzip line.')
 
 This smaller chunk lacks the surrounding details and may not provide enough context to synthesize a complete answer. Chunk expansion offers a way to improve the effectiveness of granular embeddings by attaching broader context. The next section will cover how to efficiently handle mixed structured and unstructured content.
 
-## 8.6 Semi-structured content
+### 8.6 Semi-structured content
 
 When dealing with documents that mix unstructured text and structured data (e.g., tables), it’s essential to handle each type separately. You should extract structured content, such as tables, and generate embeddings for their summaries—just as you would for text chunks, as discussed in section 1.4.3.
 
@@ -6905,7 +6907,7 @@ Broad question       Detailed question
 
 Figure 8.8 Embedding structured and unstructured content. Structured data, such as tables, should be summarized and embedded just like unstructured text chunks. This ensures that the embeddings match detailed questions as effectively as text embeddings. Use the MultiVectorRetriever to manage both types of content.
 
-## 8.7 Multimodal RAG
+### 8.7 Multimodal RAG
 
 You’ve likely come across the term multimodal LLMs. Models such as GPT-4V extend traditional LLMs to handle not only text but also images and audio. This opens the door for extending the RAG architecture to support multimodal data.
 
@@ -6935,15 +6937,15 @@ During retrieval, if the summary’s embeddings match a user query, the MultiVec
 
 However, with what you’ve learned so far, you have the foundation to explore it on your own. For more information, I recommend the article “Understanding Multimodal LMMs” by Sebastian Raschka ([https://mng.bz/Jw0a](https://mng.bz/Jw0a)).
 
-## Summary
+### Summary
 
  Basic Retrieval-Augmented Generation (RAG) implementations often return low-relevance documents (semantically similar but contextually wrong) or fail to capture multi-hop reasoning across chunks. Optimization techniques address these gaps.  RAG optimization techniques include advanced document chunking strategies, multi-vector indexing (multiple embeddings per document), query rewriting, and hybrid search that combines dense and sparse retrieval.  Advanced indexing improves retrieval through refined chunking (splitting by semantic boundaries not fixed character counts), metadata filtering (date ranges, document types), and parent-child relationships (small chunks for search, large chunks for context).  Document splitting strategies depend on the content structure: – Size-based splitting—By character count (500–1,000 chars), sentences (2–5 sentences), or paragraphs. Use when content lacks explicit structure. – Structure-based splitting—By headers in Markdown, chapters in books, sections in technical docs. Use when documents have clear hierarchical organization.  HTML and Markdown documents maintain semantic coherence when split by their native structure (h1/h2 tags, section breaks). This preserves context better than arbitrary character limits.  Parent-child indexing stores small chunks for precise searching but retrieves their larger parent chunks for final context. A 200-character child chunk points to its 2,000-character parent document.  ParentDocumentRetriever embeds child chunks while storing references to parent documents for retrieval. Configure child splitter for search granularity and parent splitter for context size.  Multi-vector retrieval performance varies by content type and query patterns. Test ParentDocumentRetriever against standard vector search on your dataset to validate improvements.  Context expansion retrieves adjacent chunks surrounding each matched result at retrieval time. A query matching chunk 5 also fetches chunks 4 and 6 for better continuity.  Semi-structured documents (tables, charts, forms) require extraction libraries such as Unstructured.io or custom parsers. Embed table summaries or extracted data separately from flowing text.  MarkdownHeaderTextSplitter preserves document hierarchy by including parent headers in metadata for each chunk. This enables hierarchical filtering and better context understanding.  Create a parent-child retriever using ParentDocumentRetriever with child\_splitter for small chunks and parent\_splitter for large chunks. Store both in separate vector stores.  Parent-child retrieval adds storage overhead (both child and parent chunks stored) and complexity. Be sure to benchmark quality improvement against storage and computational costs before deploying.  SemanticChunker uses embedding similarity to detect natural breakpoints: from langchain\_experimental.text\_splitter import SemanticChunker. This requires
 
 additional embedding API calls during ingestion.  Metadata filtering support varies by vector store. ChromaDB supports where filters, but implementation differs across platforms—check your vector store’s documentation.  Context window retrieval fetches N chunks before and after each match. Implement by retrieving matches and then fetching adjacent chunks by document ID and position metadata.
 
-## Question transformations
+### Question transformations
 
-## This chapter covers
+### This chapter covers
 
  Rewriting user questions with Rewrite-Retrieve-Read for better embedding alignment
 
@@ -6959,7 +6961,7 @@ In some cases, you might spend a lot of time preparing Retrieval-Augmented Gener
 
 In this section, I’ll show you techniques to refine the user’s question, making it easier for the query engine and the LLM to understand. By improving the question, you’ll likely see better retrieval performance, providing more relevant context for the LLM to deliver a solid answer. Let’s begin with a straightforward method: using the LLM to help rephrase the question.
 
-## 9.1 Rewrite-Retrieve-Read
+### 9.1 Rewrite-Retrieve-Read
 
 To improve a poorly worded question, one effective method is to have an LLM rewrite it into a clearer form. This approach, covered in “Query Rewriting for Retrieval-Augmented Large Language Models” by Xinbei Ma et al., inspired the diagram in figure 9.1. In the standard Retrieve-and-Read workflow, the retriever processes the original question directly and sends results to the LLM for synthesis. By adding a Rewrite step up front, a rewriter (often an LLM) reformulates the question before passing it to the retriever. This improved workflow is known as Rewrite-Retrieve-Read.
 
@@ -7056,31 +7058,31 @@ Figure 9.2 Using query rewriting to generate an optimized vector store query, wh
 
 A prompt for rewriting the query can be as simple as the following, adapted from a popular prompt in the LangChain Hub:
 
-# Revise the original question to make it more refined and precise for search
+## Revise the original question to make it more refined and precise for search
 
 on ChromaDB, allowing for a more accurate and insightful response. Original question: {user\_question} Revised ChromaDB query:
 
 To apply the Rewrite-Retrieve-Read technique and use the preceding prompt to rewrite the original user question, open a new operating system shell, navigate to the chapter 9 code folder, and set up your environment:
 
-## C:\Github\building-llm-applications\ch09> C:\Github\building-llm-applications\ch09>python -m venv env\_ch09 C:\Github\building-llm-applications\ch09>env\_ch09\Scripts\activate
+### C:\Github\building-llm-applications\ch09> C:\Github\building-llm-applications\ch09>python -m venv env\_ch09 C:\Github\building-llm-applications\ch09>env\_ch09\Scripts\activate
 
-## (env\_ch09) C:\Github\building-llm-applications\ch09> ➥pip install -r requirements.txt
+### (env\_ch09) C:\Github\building-llm-applications\ch09> ➥pip install -r requirements.txt
 
 (env\_ch09) C:\Github\building-llm-applications\ch09>jupyter notebook
 
 After launching Jupyter Notebook, create a new notebook named 09-question\_ transformations.ipynb. Then, re-import the UK tourist destination content from Wikivoyage as done in the previous chapter. For convenience, I’ve included the code here.
 
-## Listing 9.1 Splitting and ingesting content from URLs
+### Listing 9.1 Splitting and ingesting content from URLs
 
-## from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings
+### from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings
 
-# from langchain\_text\_splitters import HTMLSectionSplitter from langchain\_community.document\_loaders import AsyncHtmlLoader
+## from langchain\_text\_splitters import HTMLSectionSplitter from langchain\_community.document\_loaders import AsyncHtmlLoader
 
 import getpass OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY') uk\_granular\_collection = Chroma(collection\_name="uk\_granular", embedding\_function=OpenAIEmbeddings(openai\_api\_key=OPENAI\_API\_KEY),)
 
 uk\_granular\_collection.reset\_collection()
 
-## uk\_destinations = [
+### uk\_destinations = [
 
 **In case it exists**
 
@@ -7088,7 +7090,7 @@ uk\_granular\_collection.reset\_collection()
 
 ]
 
-## wikivoyage\_root\_url = "https://en.wikivoyage.org/wiki"
+### wikivoyage\_root\_url = "https://en.wikivoyage.org/wiki"
 
 ![](images/page_235_equation_15.jpg)
 
@@ -7096,7 +7098,7 @@ headers\_to\_split\_on = [("h1", "Header 1"),("h2", "Header 2")] html\_section\_
 
 headers\_to\_split\_on=headers\_to\_split\_on)
 
-## def split\_docs\_into\_granular\_chunks(docs): all\_chunks = [] for doc in docs: html\_string = doc.page\_content temp\_chunks = html\_section\_splitter.split\_text(html\_string) h2\_temp\_chunks = [chunk for chunk in temp\_chunks if "Header 2" in chunk.metadata] all\_chunks.extend(h2\_temp\_chunks)
+### def split\_docs\_into\_granular\_chunks(docs): all\_chunks = [] for doc in docs: html\_string = doc.page\_content temp\_chunks = html\_section\_splitter.split\_text(html\_string) h2\_temp\_chunks = [chunk for chunk in temp\_chunks if "Header 2" in chunk.metadata] all\_chunks.extend(h2\_temp\_chunks)
 
 **Extracts the HTML text from the document**
 
@@ -7110,7 +7112,7 @@ headers\_to\_split\_on=headers\_to\_split\_on)
 
 return all\_chunks
 
-## for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) docs = html\_loader.load()
+### for destination\_url in uk\_destination\_urls: html\_loader = AsyncHtmlLoader(destination\_url) docs = html\_loader.load()
 
 for doc in docs:
 
@@ -7122,11 +7124,11 @@ for doc in docs:
 
 This setup prepares your data for effective query rewriting and retrieval using the Rewrite-Retrieve-Read workflow. The Rewrite step will help craft refined search queries, improving retrieval results and the overall quality of the responses generated.
 
-## 9.1.1 Retrieving content using the original user question
+### 9.1.1 Retrieving content using the original user question
 
 Let’s start by performing a search with the original user question:
 
-## user\_question = "Tell me some fun things I can enjoy in Cornwall" initial\_results = uk\_granular\_collection.similarity\_search(
+### user\_question = "Tell me some fun things I can enjoy in Cornwall" initial\_results = uk\_granular\_collection.similarity\_search(
 
 ![](images/page_236_equation_12.jpg)
 
@@ -7136,37 +7138,37 @@ print(doc)
 
 The output will look something like this (I’ve reduced it in various places):
 
-## page\_content='Do [ edit ]
+### page\_content='Do [ edit ]
 
-# Cornwall, in particular Newquay, is the UK's surfing capital, with equipment hire and surf schools present on many of the county's beaches,
+## Cornwall, in particular Newquay, is the UK's surfing capital, with equipment hire and surf schools present on many of the county's beaches,
 
 and events like the UK championships or Boardmasters festival. The South West Coast Path runs [REDUCED…] The Camel Trail is an 18-mile (29 km) [REDUCED…] The Cornish Film Festival is held annually [REDUCED…] The Royal Cornwall Show is an agricultural show [REDUCED…] Camel Creek Adventure Park , Tredinnick, Wadebridge offers great family days out at Cornwall's top theme park.
 
-## Festivals [ edit ]
+### Festivals [ edit ]
 
 St Piran's Day (Cornish: Gool Peran ) is the national day of Cornwall, [REDUCED…].' metadata={'Header 2': 'Do'} page\_content='Do [ edit ]
 
-## The South West Coast Path runs [REDUCED…] The Camel Trail is an 18-mile (29 km) off-road cycle-track [REDUCED…] The Cornish Film Festival is held annually [REDUCED…] Cornwall, in particular Newquay, is the UK's surfing capital, [REDUCED…]
+### The South West Coast Path runs [REDUCED…] The Camel Trail is an 18-mile (29 km) off-road cycle-track [REDUCED…] The Cornish Film Festival is held annually [REDUCED…] Cornwall, in particular Newquay, is the UK's surfing capital, [REDUCED…]
 
-## Cricket: Cornwall CCC play in the National Counties [REDUCED…] ' metadata={'Header 2': 'Do'} page\_content='Buy [ edit ]
+### Cricket: Cornwall CCC play in the National Counties [REDUCED…] ' metadata={'Header 2': 'Do'} page\_content='Buy [ edit ]
 
-## In the village centre you will find the usual [REDUCED…] ' metadata={'Header 2': 'Buy'} page\_content='Do [ edit ]
+### In the village centre you will find the usual [REDUCED…] ' metadata={'Header 2': 'Buy'} page\_content='Do [ edit ]
 
-## The South West Coast Path runs along [REDUCED…] St Piran's Day (Cornish: Gool Peran ) is the national day of Cornwall[REDUCED…] ' metadata={'Header 2': 'Do'}
+### The South West Coast Path runs along [REDUCED…] St Piran's Day (Cornish: Gool Peran ) is the national day of Cornwall[REDUCED…] ' metadata={'Header 2': 'Do'}
 
 This output provides some information on fun activities, but it appears somehow limited. This might be due to the way the question has been worded.
 
-## 9.1.2 Setting up the query rewriter chain
+### 9.1.2 Setting up the query rewriter chain
 
 To refine the user question into a more effective query for ChromaDB, we’ll use the LLM to rewrite it into a format better suited for semantic search. Setting up a query rewriter chain will help us automate this transformation. Start by importing the necessary libraries:
 
-## from langchain\_openai import ChatOpenAI
+### from langchain\_openai import ChatOpenAI
 
-# from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.prompts import ChatPromptTemplate llm = ChatOpenAI(model="gpt-5-mini", openai\_api\_key=OPENAI\_API\_KEY)
+## from langchain\_core.output\_parsers import StrOutputParser from langchain\_core.prompts import ChatPromptTemplate llm = ChatOpenAI(model="gpt-5-mini", openai\_api\_key=OPENAI\_API\_KEY)
 
 Next, define the prompt that instructs the LLM to rewrite the user question:
 
-## rewriter\_prompt\_template = """ Generate search query for the ChromaDB vector store from a user question, allowing for a more accurate response through semantic search. Just return the revised ChromaDB query, with quotes around it.
+### rewriter\_prompt\_template = """ Generate search query for the ChromaDB vector store from a user question, allowing for a more accurate response through semantic search. Just return the revised ChromaDB query, with quotes around it.
 
 User question: {user\_question} Revised ChromaDB query: """
 
@@ -7174,47 +7176,47 @@ User question: {user\_question} Revised ChromaDB query: """
 
 Now construct the chain to execute the rewriting process:
 
-## rewriter\_chain = rewriter\_prompt | llm | StrOutputParser()
+### rewriter\_chain = rewriter\_prompt | llm | StrOutputParser()
 
 This setup allows you to pass a user question to the rewriter chain, which generates a tailored query optimized for ChromaDB, enhancing retrieval accuracy.
 
-## 9.1.3 Retrieving content with the rewritten query
+### 9.1.3 Retrieving content with the rewritten query
 
 Now let’s use the rewriter chain to create a more targeted query and see if it returns more accurate results compared to the original question. First, generate the rewritten query:
 
-## user\_question ="Tell me some fun things I can do in Cornwall"
+### user\_question ="Tell me some fun things I can do in Cornwall"
 
 ![](images/page_238_equation_5.jpg)
 
 If you print search\_query, you should see something like this:
 
-## "fun activities to do in Cornwall"
+### "fun activities to do in Cornwall"
 
 Now use this refined query to perform the vector store search:
 
-## improved\_results = uk\_granular\_collection.similarity\_search(
+### improved\_results = uk\_granular\_collection.similarity\_search(
 
 ![](images/page_238_equation_10.jpg)
 
 Finally, print the results to review their relevance:
 
-## for doc in improved\_results: print(doc)
+### for doc in improved\_results: print(doc)
 
 You’ll get the following output, which I’ve reduced to save space:
 
-## page\_content='Do [ edit ]
+### page\_content='Do [ edit ]
 
 Cornwall, in particular Newquay, is the UK's surfing capital, [REDUCED…] The South West Coast Path runs along the coastline [REDUCED…] The Cornish section is supposed to be the most [REDUCED…] The Camel Trail is an 18-mile (29 km) off-road cycle-track [REDUCED…] The Cornish Film Festival is held annually each November around Newquay . The Royal Cornwall Show is an agricultural show [REDUCED…] Camel Creek Adventure Park , Tredinnick, Wadebridge offers [REDUCED…] Festivals [ edit ]
 
-# ' Obby 'Oss is held annually on May Day (1 May), [REDUCED…] St Piran's Day (Cornish: Gool Peran ) is the national day [REDUCED…]'
+## ' Obby 'Oss is held annually on May Day (1 May), [REDUCED…] St Piran's Day (Cornish: Gool Peran ) is the national day [REDUCED…]'
 
-## metadata={'Header 2': 'Do'} page\_content='Do [ edit ]
+### metadata={'Header 2': 'Do'} page\_content='Do [ edit ]
 
-## The South West Coast Path runs [REDUCED…] The Camel Trail is an 18-mile (29 km) off-road cycle- [REDUCED…]
+### The South West Coast Path runs [REDUCED…] The Camel Trail is an 18-mile (29 km) off-road cycle- [REDUCED…]
 
 The Cornish Film Festival is held annually each November around Newquay . Cornwall, in particular Newquay, is the UK's surfing capital, [REDUCED…] Cricket: Cornwall CCC play in the National Counties Cricket [REDUCED…]' metadata={'Header 2': 'Do'}
 
-## page\_content='Do [ edit ]
+### page\_content='Do [ edit ]
 
 Helford River is an idyllic river estuary between Falmouth and Penzance. An ideal stop over for yachts heading for the Isles of Scilly, or further afield, with a selection of excellent pubs and other attractions. There is also a passenger ferry [REDUCED…].
 
@@ -7228,17 +7230,17 @@ Guldize is an ancient harvest festival in Autumn, [REDUCED…] Montol Festival i
 
 This approach should yield results that align more closely with your original intent, displaying a broader selection of content on activities available in Cornwall. Using the rewritten question, the vector store retriever provides a more diverse set of text chunks compared to the results from the original question.
 
-## 9.1.4 Combining everything into a single RAG chain
+### 9.1.4 Combining everything into a single RAG chain
 
 Now you can build a complete workflow that transforms the initial user question into a search query for vector retrieval. The original question is retained in the prompt to generate the final answer. The following listing shows the full RAG chain, including the query rewriting step.
 
 **Listing 9.2 Combined RAG chain with query rewriting**
 
-## from langchain\_core.runnables import RunnablePassthrough retriever = uk\_granular\_collection.as\_retriever()
+### from langchain\_core.runnables import RunnablePassthrough retriever = uk\_granular\_collection.as\_retriever()
 
-## rag\_prompt\_template = """ Given a question and some context, answer the question. If you do not know the answer, just say I do not know.
+### rag\_prompt\_template = """ Given a question and some context, answer the question. If you do not know the answer, just say I do not know.
 
-## Context: {context} Question: {question} """
+### Context: {context} Question: {question} """
 
 ![](images/page_240_equation_2.jpg)
 
@@ -7272,13 +7274,13 @@ rewrite\_retrieve\_read\_rag\_chain = ({
 
 Now run the complete workflow:
 
-## user\_question = "Tell me some fun things I can do in Cornwall"
+### user\_question = "Tell me some fun things I can do in Cornwall"
 
 ![](images/page_240_equation_19.jpg)
 
 When you print the answer, you should see a response like this:
 
-# In Cornwall, you can enjoy a variety of fun activities such as:
+## In Cornwall, you can enjoy a variety of fun activities such as:
 
 1. Surfing in Newquay, known as the UK's surfing capital, where you can find equipment hire and surf schools on many beaches.
 
@@ -7298,7 +7300,7 @@ When you print the answer, you should see a response like this:
 
 This output demonstrates a satisfying answer based on the combined Rewrite-Retrieve-Read workflow. Next, I’ll show you further ways to refine the Rewrite-Retrieve-Read process.
 
-## 9.2 Generating multiple queries
+### 9.2 Generating multiple queries
 
 The Rewrite-Retrieve-Read approach assumes the original user question was poorly phrased. But if the question is well-formed and contains multiple implicit questions, rewriting it as a single improved query may not be effective. In these cases, it’s better to have the LLM break down the original question into multiple explicit questions.
 
@@ -7330,65 +7332,65 @@ Could you provide insights into how the temperatures in Los Angeles and Miami co
 
 This approach is especially useful when designing generic LLM applications. You can automatically generate multiple queries for any user question using a prompt like this, adapted from a LangChain example:
 
-## QUERY\_PROMPT = PromptTemplate(input\_variables=["question"],
+### QUERY\_PROMPT = PromptTemplate(input\_variables=["question"],
 
-# template="""You are an AI language model assistant. Your task is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines.
+## template="""You are an AI language model assistant. Your task is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines.
 
-## Original question: {question}""",)
+### Original question: {question}""",)
 
 LangChain’s MultiQueryRetriever class allows you to use a prompt, an LLM reference, and a retriever (e.g., derived from a vector database). When a MultiQueryRetriever instance processes a user query, it executes the entire multi-query workflow automatically, as shown earlier in figure 9.3. This approach combines multi-retrieval with answer synthesis. Next, I’ll show you how to implement a custom MultiQueryRetriever.
 
-## 9.2.1 Setting up the chain for generating multiple queries
+### 9.2.1 Setting up the chain for generating multiple queries
 
 First, let’s import the necessary libraries. Use the following code:
 
 from langchain\_classic.retrievers.multi\_query import MultiQueryRetriever from langchain\_core.prompts import ChatPromptTemplate
 
-## from typing import List from langchain\_core.output\_parsers import BaseOutputParser from pydantic import BaseModel, Field
+### from typing import List from langchain\_core.output\_parsers import BaseOutputParser from pydantic import BaseModel, Field
 
 Begin by setting up the prompt shown earlier to instruct the LLM to generate multi-ple variations of a single user question:
 
-## multi\_query\_gen\_prompt\_template = """ You are an AI language model assistant. Your task
+### multi\_query\_gen\_prompt\_template = """ You are an AI language model assistant. Your task
 
-## is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines. Original question: {question} """
+### is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines. Original question: {question} """
 
 ![](images/page_243_equation_3.jpg)
 
 Because the LLM is generating five alternative questions, it’s useful to format the output as a list of strings, with each string representing one question. This lets you process each question independently. To do this, implement a custom result parser instead of the standard StrOutputParser:
 
-## class LineListOutputParser(BaseOutputParser[List[str]]): """Parse out a question from each output line."""
+### class LineListOutputParser(BaseOutputParser[List[str]]): """Parse out a question from each output line."""
 
 def parse(self, text: str) -> List[str]:
 
 lines = text.strip().split("\n") return list(filter(None, lines))
 
-## questions\_parser = LineListOutputParser()
+### questions\_parser = LineListOutputParser()
 
 With these components, you can set up the chain to generate multiple queries:
 
-# llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY) multi\_query\_gen\_chain = multi\_query\_gen\_prompt | llm | questions\_parser
+## llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY) multi\_query\_gen\_chain = multi\_query\_gen\_prompt | llm | questions\_parser
 
 Now try running this chain:
 
-## user\_question = "Tell me some fun things I can do in Cornwall."
+### user\_question = "Tell me some fun things I can do in Cornwall."
 
-## multiple\_queries = multi\_query\_gen\_chain.invoke(user\_question)
+### multiple\_queries = multi\_query\_gen\_chain.invoke(user\_question)
 
 When you print multiple\_queries, you should get a list of questions similar to this:
 
-## ['What are some enjoyable activities to explore in Cornwall? ', 'Can you suggest interesting attractions or events in Cornwall for a fun
+### ['What are some enjoyable activities to explore in Cornwall? ', 'Can you suggest interesting attractions or events in Cornwall for a fun
 
 experience? ', 'What are the top leisure activities to try out while visiting Cornwall? ', 'What fun experiences or adventures does Cornwall have to offer? ', 'Could you recommend some entertaining things to do while in Cornwall?']
 
 One final step remains to complete the setup. Let’s set up the multi-query retriever next.
 
-## 9.2.2 Setting up a custom multi-query retriever
+### 9.2.2 Setting up a custom multi-query retriever
 
 To configure a custom multi-query retriever, start by creating a standard retriever and then embedding it within the multi-query retriever:
 
-## basic\_retriever = uk\_granular\_collection.as\_retriever()
+### basic\_retriever = uk\_granular\_collection.as\_retriever()
 
-## multi\_query\_retriever = MultiQueryRetriever(
+### multi\_query\_retriever = MultiQueryRetriever(
 
 **The key for**
 
@@ -7396,7 +7398,7 @@ retriever=basic\_retriever, llm\_chain=multi\_query\_gen\_chain,
 
 )
 
-## parser\_key="lines"
+### parser\_key="lines"
 
 Now test it with an example query:
 
@@ -7404,19 +7406,19 @@ Now test it with an example query:
 
 **output**
 
-## user\_question = "Tell me some fun things I can do in Cornwall"
+### user\_question = "Tell me some fun things I can do in Cornwall"
 
-# retrieved\_docs = multi\_query\_retriever.invoke(user\_question)
+## retrieved\_docs = multi\_query\_retriever.invoke(user\_question)
 
 When you print retrieved\_docs, you should see output similar to this:
 
 [Document(metadata={'Header 2': 'Do'}, page\_content='Do \n [ edit ] \n \n Cornwall, in particular Newquay, is the UK\'s surfing capital, with equipment hire and surf schools present on many of the county\'s beaches, and events like the UK championships or Boardmasters festival. \n The South West Coast Path runs along the coastline of Britain\'s south-west peninsula. The Cornish section is supposed to be the most scenic (unless you talk to someone in Devon, [... REDUCED ...] There is large parties widespread across the whole of Cornwall, with people dressing in the black, white and silver national colours.'), Document(metadata={'Header 2': 'Do'}, page\_content='Do \n [ edit ] \n \n The South West Coast Path runs along the coastline of Britain’s south-west peninsula. The Cornish section is supposed to be the most scenic (unless you talk to someone [... REDUCED ...] They are unbiased and won't express an opinion on accommodations, more than giving its tourist board rating and facilities."), Document(metadata={'Header 2': 'Contents'}, page\_content='Contents \n \n \n \n \n \n \n \n 1 Towns and villages [... REDUCED ...] Cornwall . It includes much of the Cornish coast along the Celtic Sea and some top surfing areas.'), Document(metadata={'Header 2': 'Do'}, page\_content="Do \n [ edit ] \n \n The South West Coast Path runs along the coastline of Britain's south-west peninsula. The Cornish section is supposed to be the most scenic (unless you talk to someone in Devon, in which [... REDUCED ...], with people dressing in the black, white and silver national colours."), Document(metadata={'Header 2': 'Festivals'}, page\_content='Festivals \n [edit ] \n \n These festivals tend to not be public holidays and not all are celebrated fully across [... REDUCED ...] is large parties widespread across the whole of Cornwall, with people dressing in the black, white and silver national colours. \n Tom Bawcock\'s Eve : on 23rd December, stargazey pies are traditionally consumed. In mythology, pies were seen bizarrely as the reason the devil stayed out of Cornwall.'), Document(metadata={'Header 2': 'Contents'}, page\_content='Contents \n \n \n \n \n \n \n \n 1 Towns and villages [... REDUCED ...] South Cornwall is in Cornwall . It includes much of the stunning Cornish coast along the English Channel of the Atlantic Ocean.'), Document(metadata={'Header 2': 'See'}, page\_content="See \n [ edit ] \n \n The Cheesewring at Minions, Bodmin Moor. \n St. Michael's Mount lies offshore close to Penzance. \n Cornwall boasts many attractions [... REDUCED ...] Madron is a sheltered garden bursting with exotic trees and shrubs. \n \n Kynance Cove offers great views towards the Lizard.")]
 
-## 9.2.3 Using a standard MultiQueryRetriever instance
+### 9.2.3 Using a standard MultiQueryRetriever instance
 
 For straightforward use cases, you can set up multi-query generation with a standard MultiQueryRetriever instance. First, instantiate the multi-query retriever:
 
-## std\_multi\_query\_retriever = MultiQueryRetriever.from\_llm(
+### std\_multi\_query\_retriever = MultiQueryRetriever.from\_llm(
 
 )
 
@@ -7424,11 +7426,11 @@ For straightforward use cases, you can set up multi-query generation with a stan
 
 Now test it with the same question:
 
-# user\_question = " Tell me some fun things I can do in Cornwall" retrieved\_docs = std\_multi\_query\_retriever.invoke(user\_question)
+## user\_question = " Tell me some fun things I can do in Cornwall" retrieved\_docs = std\_multi\_query\_retriever.invoke(user\_question)
 
 The output in retrieved\_docs will be similar to the results you saw previously. In some cases, rewriting the original question or breaking it into multiple explicit questions may not yield the desired results. Continue reading to explore a technique that can improve accuracy in these situations.
 
-## 9.3 Step-back question
+### 9.3 Step-back question
 
 When you send a highly detailed question directly to the vector store—assuming your documents are split into small, specific chunks—you might retrieve information that’s too focused and misses the broader context. This can limit the LLM’s ability to generate a comprehensive answer.
 
@@ -7462,23 +7464,23 @@ Figure 9.4 Step-back question workflow
 
 To implement this, use a prompt like the following to generate the step-back question:
 
-# Generate a less specific question (aka Step-back question) for the following detailed question, so that a wider context
+## Generate a less specific question (aka Step-back question) for the following detailed question, so that a wider context
 
-## can be retrieved. Detailed question: {detailed\_question} Step-back question:
+### can be retrieved. Detailed question: {detailed\_question} Step-back question:
 
 For example, if you input the prompt with the detailed question, “Can you give me some tips for a trip to Brighton?” the more abstract (step-back) question might look like this:
 
-## Step-back question: "What should I know before visiting a popular coastal town?"
+### Step-back question: "What should I know before visiting a popular coastal town?"
 
 This broader question helps retrieve more general information, which, combined with the detailed context, allows the LLM to produce a well-rounded answer.
 
-## 9.3.1 Setting up the chain to generate a step-back question
+### 9.3.1 Setting up the chain to generate a step-back question
 
 Implementing the step-back question technique is straightforward: it involves crafting an effective prompt to generate a broader question and then following a standard RAG workflow. Here’s a sample implementation, which closely resembles the pattern used for the Rewrite-Retrieve-Read technique. Start by setting up the prompt in your Jupyter Notebook:
 
-## llm = ChatOpenAI(model="gpt-5", openai\_api\_key=OPENAI\_API\_KEY)
+### llm = ChatOpenAI(model="gpt-5", openai\_api\_key=OPENAI\_API\_KEY)
 
-## step\_back\_prompt\_template = """ Generate a less specific question (aka Step-back question) for the following detailed question, so that a wider context can be retrieved. Detailed question: {detailed\_question} Step-back question: """
+### step\_back\_prompt\_template = """ Generate a less specific question (aka Step-back question) for the following detailed question, so that a wider context can be retrieved. Detailed question: {detailed\_question} Step-back question: """
 
 ![](images/page_247_equation_6.jpg)
 
@@ -7486,41 +7488,41 @@ Implementing the step-back question technique is straightforward: it involves cr
 
 Now create the chain:
 
-## step\_back\_question\_gen\_chain = step\_back\_prompt | llm | StrOutputParser()
+### step\_back\_question\_gen\_chain = step\_back\_prompt | llm | StrOutputParser()
 
 Try out the chain with a sample question:
 
-# user\_question = "Can you give me some tips for a trip to Brighton?" step\_back\_question = step\_back\_question\_gen\_chain.invoke(user\_question)
+## user\_question = "Can you give me some tips for a trip to Brighton?" step\_back\_question = step\_back\_question\_gen\_chain.invoke(user\_question)
 
 When you print step\_back\_question, you should get a response like this:
 
-## 'What are some general tips for planning a successful trip to a coastal city?'
+### 'What are some general tips for planning a successful trip to a coastal city?'
 
 This generated step-back question can then be used within a RAG architecture to retrieve broader context from the vector store, which can subsequently be provided to the LLM to help synthesize a more complete answer.
 
-## 9.3.2 Incorporating step-back question generation into the RAG chain
+### 9.3.2 Incorporating step-back question generation into the RAG chain
 
 You can integrate the step-back question generation chain into a RAG workflow. The following listing shows you how.
 
-## Listing 9.3 Integrating step-back question generation within RAG
+### Listing 9.3 Integrating step-back question generation within RAG
 
-## retriever = uk\_granular\_collection.as\_retriever()
+### retriever = uk\_granular\_collection.as\_retriever()
 
 rag\_prompt\_template = """
 
-## Given a question and some context, answer the question.
+### Given a question and some context, answer the question.
 
 If you do not know the answer, just say I do not know.
 
-## Context: {context} Question: {question} """
+### Context: {context} Question: {question} """
 
-## rag\_prompt = ChatPromptTemplate.from\_template(rag\_prompt\_template)
+### rag\_prompt = ChatPromptTemplate.from\_template(rag\_prompt\_template)
 
 ![](images/page_248_equation_6.jpg)
 
-# "context": {"detailed\_question": RunnablePassthrough()} | step\_back\_question\_gen\_chain
+## "context": {"detailed\_question": RunnablePassthrough()} | step\_back\_question\_gen\_chain
 
-## | retriever,
+### | retriever,
 
 "question": RunnablePassthrough(),
 
@@ -7536,13 +7538,13 @@ Now try running the chain:
 
 **The original user question**
 
-## user\_question = "Can you give me some tips for a trip to Brighton?"
+### user\_question = "Can you give me some tips for a trip to Brighton?"
 
 ![](images/page_248_equation_18.jpg)
 
 You should see a synthesized response like this:
 
-## Here are some tips for a trip to Brighton:
+### Here are some tips for a trip to Brighton:
 
 1. \*\*Stay Safe\*\*: While Brighton is generally safe, be cautious in busy areas, especially West Street after midnight due to the nightlife crowd.
 
@@ -7562,11 +7564,11 @@ You should see a synthesized response like this:
 
 9. \*\*Stay Informed\*\*: Keep an eye on your surroundings, especially in crowded places.
 
-## Enjoy your trip to Brighton!
+### Enjoy your trip to Brighton!
 
 This technique offers an alternative to embedding-focused methods, enhancing retrieval by broadening the question itself to improve context. Next, I’ll introduce another technique that also optimizes retrieval through question transformation.
 
-## 9.4 Hypothetical Document Embeddings (HyDE)
+### 9.4 Hypothetical Document Embeddings (HyDE)
 
 As discussed in chapter 8, embedding hypothetical questions can enhance RAG retrieval by indexing document chunks with additional embeddings that represent questions answerable by the content in each chunk. This approach makes embeddings of these hypothetical questions more semantically similar to the user’s question than embeddings of the raw chunk text alone.
 
@@ -7599,43 +7601,43 @@ Figure 9.5 The Hypothetical Document Embeddings (HyDE) technique
 
 As shown in the sequence diagram in figure 9.5, the generated hypothetical documents are used to retrieve relevant content, aiming to increase the semantic similarity between the user’s question and the document chunk embeddings. This technique was introduced by Luyu Gao et al. in “Precise Zero-Shot Dense Retrieval Without Relevance Labels” ([https://arxiv.org/pdf/2212.10496v1.pdf](https://arxiv.org/pdf/2212.10496v1.pdf)). Next, let’s implement this workflow.
 
-## 9.4.1 Generating a hypothetical document for the user question
+### 9.4.1 Generating a hypothetical document for the user question
 
 Implementing HyDE follows a familiar pattern: you design a chain to generate a hypothetical document that could answer the user’s question and then use this generated document as input for retrieval within a larger RAG workflow. First, set up the prompt:
 
-## llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY)
+### llm = ChatOpenAI(model="gpt-5-nano", openai\_api\_key=OPENAI\_API\_KEY)
 
-## hyde\_prompt\_template = """ Write one sentence that could answer the provided question. Do not add anything else. Question: {question} Sentence: """
+### hyde\_prompt\_template = """ Write one sentence that could answer the provided question. Do not add anything else. Question: {question} Sentence: """
 
-## hyde\_prompt = ChatPromptTemplate.from\_template(hyde\_prompt\_template)
+### hyde\_prompt = ChatPromptTemplate.from\_template(hyde\_prompt\_template)
 
 Next build the HyDE chain:
 
-## hyde\_chain = hyde\_prompt | llm | StrOutputParser()
+### hyde\_chain = hyde\_prompt | llm | StrOutputParser()
 
 Test it with a sample question:
 
-# user\_question = "What are the best beaches in Cornwall?" hypotetical\_document = hyde\_chain.invoke(user\_question)
+## user\_question = "What are the best beaches in Cornwall?" hypotetical\_document = hyde\_chain.invoke(user\_question)
 
 When you print hypothetical\_document, you should see output like this:
 
-## Some of the best beaches in Cornwall include Fistral Beach, Porthcurno Beach, and St Ives Bay.
+### Some of the best beaches in Cornwall include Fistral Beach, Porthcurno Beach, and St Ives Bay.
 
 This generated hypothetical document can then be used in the RAG chain to retrieve relevant content, improving the alignment between the user’s question and the document chunks in the vector store. Let’s look at integrating this step into the broader RAG workflow next.
 
-## 9.4.2 Integrating the HyDE chain into the RAG chain
+### 9.4.2 Integrating the HyDE chain into the RAG chain
 
 You can incorporate the HyDE chain into a RAG workflow, as shown here.
 
 **Listing 9.4 Integrating a HyDE chain within a RAG workflow**
 
-## retriever = uk\_granular\_collection.as\_retriever()
+### retriever = uk\_granular\_collection.as\_retriever()
 
 rag\_prompt\_template = """
 
-## Given a question and some context, answer the question. Only use the provided context to answer the question. If you do not know the answer, just say I do not know.
+### Given a question and some context, answer the question. Only use the provided context to answer the question. If you do not know the answer, just say I do not know.
 
-## Context: {context} Question: {question}
+### Context: {context} Question: {question}
 
 """
 
@@ -7653,19 +7655,19 @@ Now try the complete RAG chain:
 
 **The original user question**
 
-## user\_question = "What are the best beaches in Cornwall?"
+### user\_question = "What are the best beaches in Cornwall?"
 
 ![](images/page_251_equation_13.jpg)
 
 You should see a synthesized answer similar to this:
 
-# The best beaches in Cornwall mentioned in the context include Bude, Polzeath, Watergate Bay, Perranporth, Porthtowan, Fistral Beach, Newquay, St Agnes, St Ives, Gyllyngvase beach in Falmouth, and Praa Sands. Additionally, in Newquay, popular beaches are Crantock Beach, Fistral Beach, Great Western, Harbour, Holywell Bay, Lusty Glaze Beach, Porth Joke, Porth, Tolcarne Beach,
+## The best beaches in Cornwall mentioned in the context include Bude, Polzeath, Watergate Bay, Perranporth, Porthtowan, Fistral Beach, Newquay, St Agnes, St Ives, Gyllyngvase beach in Falmouth, and Praa Sands. Additionally, in Newquay, popular beaches are Crantock Beach, Fistral Beach, Great Western, Harbour, Holywell Bay, Lusty Glaze Beach, Porth Joke, Porth, Tolcarne Beach,
 
 Towan Beach, Whipsiderry, and Watergate Bay.
 
 This concludes the integration of HyDE into the RAG chain, enhancing the retrieval process by using a hypothetical document. Before moving on, I’ll briefly revisit the multi-query generation technique we discussed earlier to refine the retrieval focus.
 
-## 9.5 Single-step and multi-step decomposition
+### 9.5 Single-step and multi-step decomposition
 
 In the multiple questions or subquestions method covered in section 9.2, the original user question contained several implicit questions. For that case, we instructed the LLM to generate a set of explicit, independent questions, each of which could be executed separately (or in parallel) on the vector store. This approach, called single-step decomposition, is effective when the questions are independent and the original complex question can be split into simple, single-step questions.
 
@@ -7700,7 +7702,7 @@ Figure 9.6 Multi-step decomposition workflow
 
 In the workflow illustrated in the sequence diagram, the original complex question is sent to the LLM, which breaks it down into a series of parameterized questions. Each question is executed on the vector store, using previous answers as parameters. After all questions are answered, the LLM combines the collected information to generate a final response. To prompt the LLM to generate this question sequence, use a template like this:
 
-# Break down the following question into multiple dependent steps That I can execute on a vector store or other data sources (e.g., databases) to obtain the final answer. Assume you have granular data in your data sources, but not aggregate data. Each subsequent question can take a parameter from the result of the
+## Break down the following question into multiple dependent steps That I can execute on a vector store or other data sources (e.g., databases) to obtain the final answer. Assume you have granular data in your data sources, but not aggregate data. Each subsequent question can take a parameter from the result of the
 
 previous step.
 
@@ -7738,13 +7740,13 @@ While LangChain doesn’t offer a dedicated class for multi-step question decomp
 
 This concludes our exploration of question transformation techniques for enhancing retrieval effectiveness. In the next chapter, you’ll learn additional methods to improve RAG performance.
 
-## Summary
+### Summary
 
  Vague or overly complex questions produce poor retrieval results because vector stores match semantic similarity, not logical precision. Query optimization transforms unclear queries into effective retrieval inputs.  Query rewriting (Rewrite-Retrieve-Read) uses an LLM to reformulate the user’s question into clearer, more specific versions before searching. “Fix my code” becomes “How to resolve ImportError: No module named pandas in Python?”  Multi-query retrieval generates three to five variations of the original question, retrieves documents for each variation, and merges results using Reciprocal Rank Fusion (RRF). This captures diverse phrasings of the same intent.  The coarse-to-fine retrieval technique searches using high-level summaries (500-word chunks) to find relevant sections and then re-searches within those sections using fine-grained chunks (100-word chunks). This narrows the scope progressively.  Step-back prompting generates a broader version of the question before retrieval to first retrieve foundational knowledge. “How do I configure SSL in Flask?” becomes “What is SSL, and how do web frameworks handle it?”  Hypothetical Document Embeddings (HyDE) generates a fake answer to the user’s question. It then searches for documents similar to that generated answer rather than the original question.  Query decomposition breaks complex questions into independent subquestions. “What are the performance differences between PostgreSQL and MongoDB for time-series data?” splits into separate queries about each database’s time-series capabilities.  Reciprocal Rank Fusion (RRF) scores documents by summing 1 / (rank + k) across all query result lists, with k typically set to 60. Documents appearing in multiple lists score higher.  Step-back prompting involves two retrieval steps: first retrieve docs for the broad question, then retrieve for the specific question, and combine both contexts in the final prompt.  Test query optimization techniques on your specific dataset. MultiQuery-Retriever works well for ambiguous questions; HyDE excels when queries are conceptually different from document phrasing.
 
-## Query generation, routing, and retrieval postprocessing
+### Query generation, routing, and retrieval postprocessing
 
-## This chapter covers
+### This chapter covers
 
  Generating metadata queries directly from user questions
 
@@ -7762,7 +7764,7 @@ Now we’ll dive into three more advanced RAG techniques. First, you’ll learn 
 
 such as vector stores, a relational database, or even a knowledge graph database. You’ll use the large language model (LLM) to direct the user’s question to the right content store. Finally, you’ll refine the retrieved results to send only the most relevant content for synthesis, filtering out unnecessary data to maintain clarity and relevance.
 
-## 10.1 Content database query generation
+### 10.1 Content database query generation
 
 To give an LLM the best information possible for answering user questions, you often need to access other databases beyond your vector store. Many of these databases hold structured data and only accept structured queries. You might wonder if the difference between unstructured user questions and the structured queries required for these databases poses a problem. This gap can be bridged with an LLM’s help. Let’s look at common content stores in LLM applications and typical ways to retrieve data from them:
 
@@ -7778,7 +7780,7 @@ We’ll explore how LLMs can assist in building these graph structures from raw 
 
 Now let’s explore how a user’s question is transformed into a structured query for different types of databases. We’ll begin with the retrieval of document chunks from a vector store using metadata.
 
-## 10.2 Self-querying (metadata query enrichment)
+### 10.2 Self-querying (metadata query enrichment)
 
 A vector store typically indexes document chunks by embedding for dense search, but it can also use keyword-based indexing. Here are a few ways this can be done:
 
@@ -7850,19 +7852,19 @@ Figure 10.1 Self-querying workflow. The original question turns into a semantic 
 
 Now that you understand the basics of self-metadata querying, let’s go through the steps to implement it. We’ll start with the ingestion phase, where you’ll tag each chunk with relevant metadata keywords. Then, in the Q&A phase, I’ll show you two methods for generating self-metadata queries: one using the built-in SelfQuery-Retriever and another that uses LLM function calling.
 
-## 10.2.1 Ingestion: Metadata enrichment
+### 10.2.1 Ingestion: Metadata enrichment
 
 To use metadata effectively, start by re-importing the UK tourist destination data into a new collection, this time storing metadata for each chunk. The following subsections show how to set up the environment.
 
-## INITIALIZING THE ENVIRONMENT
+### INITIALIZING THE ENVIRONMENT
 
 Open a new operating system shell, navigate to the chapter 10 code folder, activate the virtual environment, install the required packages, and create a new Jupyter Notebook:
 
-## C:\Github\building-llm-applications\ch10>
+### C:\Github\building-llm-applications\ch10>
 
-# C:\Github\building-llm-applications\ch10>python -m venv env\_ch10 c:\GitHub\building-llm-applications\ch10>env\_ch10\Scripts\activate (env\_ch10) C:\Github\building-llm-applications\ch10>
+## C:\Github\building-llm-applications\ch10>python -m venv env\_ch10 c:\GitHub\building-llm-applications\ch10>env\_ch10\Scripts\activate (env\_ch10) C:\Github\building-llm-applications\ch10>
 
-## ➥pip install -r requirements.txt
+### ➥pip install -r requirements.txt
 
 (env\_ch10) C:\Github\building-llm-applications\ch10>jupyter notebook
 
@@ -7870,7 +7872,7 @@ Then, in Jupyter Notebook, go to File > New > Notebook, and save the file as
 
 10-query\_generation.ipynb.
 
-## DEFINING METADATA
+### DEFINING METADATA
 
 Identify keywords to tag each chunk, such as the following:
 
@@ -7878,21 +7880,21 @@ Identify keywords to tag each chunk, such as the following:
 
 Manually define mappings for destination and region, and then dynamically generate the source URL for each chunk.
 
-## SETTING UP THE CHROMADB COLLECTION
+### SETTING UP THE CHROMADB COLLECTION
 
 Configure the ChromaDB collection with the code shown in the following listing.
 
 **Listing 10.1 Setting up the ChromaDB collection**
 
-## from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings import getpass
+### from langchain\_chroma import Chroma from langchain\_openai import OpenAIEmbeddings import getpass
 
-## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+### OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
-## uk\_with\_metadata\_collection = Chroma(collection\_name="uk\_with\_metadata\_collection",
+### uk\_with\_metadata\_collection = Chroma(collection\_name="uk\_with\_metadata\_collection",
 
 ![](images/page_259_equation_23.jpg)
 
-## uk\_with\_metadata\_collection.reset\_collection()
+### uk\_with\_metadata\_collection.reset\_collection()
 
 **In case it already exists**
 
@@ -7902,17 +7904,17 @@ Outline the content, and define a text splitting strategy to process the documen
 
 **Listing 10.2 Defining ingestion content and splitting strategy**
 
-## from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_community.document\_transformers import Html2TextTransformer
+### from langchain\_community.document\_loaders import AsyncHtmlLoader from langchain\_community.document\_transformers import Html2TextTransformer
 
-# from langchain\_text\_splitters import RecursiveCharacterTextSplitter
+## from langchain\_text\_splitters import RecursiveCharacterTextSplitter
 
-## from langchain\_core.documents import Document
+### from langchain\_core.documents import Document
 
 html2text\_transformer = Html2TextTransformer() text\_splitter = RecursiveCharacterTextSplitter() def split\_docs\_into\_chunks(docs):
 
 ![](images/page_260_equation_9.jpg)
 
-## Instantiates a relatively fine-chunk splitting strategy
+### Instantiates a relatively fine-chunk splitting strategy
 
 text\_docs = html2text\_transformer.transform\_documents(docs)
 
@@ -7926,7 +7928,7 @@ return chunks uk\_destinations = [
 
 ] wikivoyage\_root\_url = "https://en.wikivoyage.org/wiki" uk\_destination\_url\_with\_metadata = [
 
-## Prepares metadata to be imported: URL, UK destination, and UK region
+### Prepares metadata to be imported: URL, UK destination, and UK region
 
 ( f'{wikivoyage\_root\_url}/{destination}', destination, region) for destination, region in uk\_destinations]
 
@@ -7964,7 +7966,7 @@ uk_with_metadata_collection.add_documents(documents=chunks)
 
 Now your collection is ready, with each document chunk enriched with metadata. You can query this content and apply metadata filters to refine search results based on keywords such as destination, region, or source.
 
-## 10.2.2 Q&A on a metadata-enriched collection
+### 10.2.2 Q&A on a metadata-enriched collection
 
 There are three ways to query metadata-enriched content:
 
@@ -8023,11 +8025,11 @@ Feb 2023)\n * 50.413988-5.0809823 Andy's Cafe, 15 East St. (updated Feb
 
 To adjust the filter, instantiate a new retriever with the updated parameters.
 
-## AUTOMATICALLY GENERATING METADATA FILTERS WITH SELFQUERYRETRIEVER
+### AUTOMATICALLY GENERATING METADATA FILTERS WITH SELFQUERYRETRIEVER
 
 You can also generate metadata filters automatically with SelfQueryRetriever. This tool interprets the user’s question to infer the appropriate filter criteria. The underlying engine that performs this inference is, of course, the LLM—meaning this approach introduces additional cost and latency. First, import the necessary libraries, as shown in the following listing.
 
-## Listing 10.4 Setting up metadata field information
+### Listing 10.4 Setting up metadata field information
 
 ```python
 from langchain_classic.chains.query_constructor.base import AttributeInfo
@@ -8065,21 +8067,21 @@ llm, uk\_with\_metadata\_collection, question, metadata\_field\_info, verbose=Tr
 
 Invoke the retriever with the question:
 
-## result\_docs = self\_query\_retriever.invoke(question)
+### result\_docs = self\_query\_retriever.invoke(question)
 
 Printing result\_docs will confirm that only chunks related to Newquay are retrieved, matching the inferred filter:
 
 [Document(metadata={'destination': 'Newquay', 'region': 'Cornwall', 'source': 'https://en.wikivoyage.org/wiki/Newquay'}, page\_content="## Do\n\n[edit]\n\n \* Cornish Film Festival. Held annually for two weeks each November around Newquay. [... REDUCED …] on the cliff above Towan Beach. Attached surf school and backpackers bar. £10.50 with breakfast included.\n\n### Mid-range\n\n[edit]"), Document(metadata={'destination': 'Newquay', 'region': 'Cornwall', 'source': 'https://en.wikivoyage.org/wiki/Newquay'}, page\_content="### Mid-range\n\n[edit]\n\n \* 50.41326-5.0855229 Concho Lounge, [... REDUCED …] town centre is home to a large number of pubs and bars."), Document(metadata={'destination': 'Newquay', 'region': 'Cornwall', 'source': 'https://en.wikivoyage.org/wiki/Newquay'}, page\_content='\* Newquay Tourist Information Centre, ☏ +44 1637 854020.\n\n## [... REDUCED …] . Leave this road near\nIndian Queens and continue on the A39 and then A392 which takes you directly\ninto the town.\n\n### By train\n\n[edit]')]
 
-## GENERATING METADATA FILTERS WITH AN LLM FUNCTION CALL
+### GENERATING METADATA FILTERS WITH AN LLM FUNCTION CALL
 
 You can also infer metadata filters by having the LLM map the question to a pre-defined metadata template with attributes you stored during ingestion. This approach offers greater flexibility than the SelfQueryRetriever but requires more setup. First, import the libraries necessary to create a structured query with specific filters, as shown in the following listing.
 
 **Listing 10.5 Importing libraries**
 
-## import datetime from typing import Literal, Optional, Tuple, List
+### import datetime from typing import Literal, Optional, Tuple, List
 
-## from pydantic import BaseModel, Field from langchain\_classic.chains.query\_constructor.ir import (Comparator, Comparison, Operation, Operator, StructuredQuery,)
+### from pydantic import BaseModel, Field from langchain\_classic.chains.query\_constructor.ir import (Comparator, Comparison, Operation, Operator, StructuredQuery,)
 
 from langchain\_classic.retrievers.self\_query.chroma import ChromaTranslator
 
@@ -8151,7 +8153,7 @@ value=region,
 
 ![](images/page_265_equation_9.jpg)
 
-## arguments=comparisons)
+### arguments=comparisons)
 
 **Creates a combined search filter**
 
@@ -8159,11 +8161,11 @@ chroma\_filter = ChromaTranslator().visit\_operation(search\_filter) return chro
 
 **Transforms the filter into Chroma format**
 
-## BUILDING A QUERY CHAIN TO CONVERT THE QUESTION INTO A STRUCTURED QUERY
+### BUILDING A QUERY CHAIN TO CONVERT THE QUESTION INTO A STRUCTURED QUERY
 
 Now define the query generator chain to convert the user question into a structured query with metadata filters. The following listing shows how.
 
-## Listing 10.8 Query generator chain
+### Listing 10.8 Query generator chain
 
 from langchain\_core.prompts import ChatPromptTemplate from langchain\_openai import ChatOpenAI system\_message = """You are an expert at converting user questions into vector database queries. You have access to a database of tourist destinations. Given a question, return a database query optimized to retrieve the most relevant results.
 
@@ -8183,21 +8185,21 @@ question = "Tell me about events or festivals in the UK town of Newquay" structu
 
 Printing structured\_query shows the question converted into a structured object:
 
-## DestinationSearch(content\_search='events festivals', ➥destination='Newquay', region='Cornwall')
+### DestinationSearch(content\_search='events festivals', ➥destination='Newquay', region='Cornwall')
 
 With the structured query created, generate a ChromaDB-compatible search filter:
 
-## search\_filter = build\_filter(structured\_query)
+### search\_filter = build\_filter(structured\_query)
 
 The search\_filter result will look like this:
 
-## {'\$and': [{'destination': {'\$eq': 'Newquay'}}, {'region': {'\$eq': 'Cornwall'}}]}
+### {'\$and': [{'destination': {'\$eq': 'Newquay'}}, {'region': {'\$eq': 'Cornwall'}}]}
 
 Perform the vector search using the generated structured query and ChromaDB filter:
 
-## search\_query = structured\_query.content\_search
+### search\_query = structured\_query.content\_search
 
-# metadata\_retriever = uk\_with\_metadata\_collection.as\_retriever( search\_kwargs={'k':3, 'filter': search\_filter}) answer = metadata\_retriever.invoke(search\_query)
+## metadata\_retriever = uk\_with\_metadata\_collection.as\_retriever( search\_kwargs={'k':3, 'filter': search\_filter}) answer = metadata\_retriever.invoke(search\_query)
 
 The answer should closely match the output from the SelfQueryRetriever, returning chunks associated with Newquay:
 
@@ -8205,13 +8207,13 @@ The answer should closely match the output from the SelfQueryRetriever, returnin
 
 So far, you’ve focused on generating metadata-enriched queries for vector stores. In the next section, you’ll learn how to generate SQL queries from natural language questions, enabling retrieval of structured data from relational databases.
 
-## 10.3 Generating a structured SQL query
+### 10.3 Generating a structured SQL query
 
 Many LLMs can transform user questions into SQL queries, enabling access to relational databases directly from LLM applications. While LLMs are continually improving in generating accurate SQL, challenges remain, especially when working with complex schemas or specific database structures. LangChain enhances these capabilities with evolving text-to-SQL features, but there are some common issues you should consider.
 
 A helpful reference here is the “Evaluating the Text-to-SQL Capabilities of Large Language Models” paper by Nitarshan Rajkumar et al. ([https://arxiv.org/pdf/2204.00498.pdf](https://arxiv.org/pdf/2204.00498.pdf)). Though dated, this paper offers practical insights into common pitfalls and solutions. The main finding was that hallucinations—incorrect table and column names—can often be reduced by using few-shot prompts that include the schema and sample records for the target table. An example schema from the paper looks like this:
 
-## CREATE TABLE "state" ("state\_name" TEXT, "population" INT DEFAULT NULL, "area" DOUBLE DEFAULT NULL, "country\_name" VARCHAR(3) NOT NULL DEFAULT '', "capital" TEXT, "density" DOUBLE DEFAULT NULL
+### CREATE TABLE "state" ("state\_name" TEXT, "population" INT DEFAULT NULL, "area" DOUBLE DEFAULT NULL, "country\_name" VARCHAR(3) NOT NULL DEFAULT '', "capital" TEXT, "density" DOUBLE DEFAULT NULL
 
 ); /\* example rows state\_name
 
@@ -8267,11 +8269,11 @@ phoenix
 
 Using the CREATE TABLE command along with sample data helps the LLM better understand the structure and constraints, minimizing incorrect column and table references.
 
-## 10.3.1 Installing SQLite
+### 10.3.1 Installing SQLite
 
 SQLite doesn’t require full installation. Unzip the package, place it in a folder, and add the folder to your system’s Path environment variable. Refer to appendix D for setup instructions on Windows. For other operating systems, consult the SQLite documentation.
 
-## 10.3.2 Setting up and connecting to the database
+### 10.3.2 Setting up and connecting to the database
 
 Let’s create a booking database called UkBooking to store UK destinations, accommodations, and special offers. Figure 10.2 shows the relational diagram for the UkBooking database. Each table shows its primary key (PK) and foreign key (FK) columns, with relationships marked by arrows connecting related tables. This setup visually represents the structure and relationships within the database between tables for destinations, accommodations, and offers.
 
@@ -8325,17 +8327,17 @@ Figure 10.2 Entity-relationship diagram of the UkBooking database
 
 Open your operating system shell, navigate to the code folder, and enter the following command to create the UkBooking database:
 
-## C:\Github\building-llm-applications\ch10>sqlite3 UkBooking.db
+### C:\Github\building-llm-applications\ch10>sqlite3 UkBooking.db
 
 This opens the SQLite terminal:
 
-# SQLite version 3.46.1 2024-08-13 09:16:08 (UTF-16 console I/O)
+## SQLite version 3.46.1 2024-08-13 09:16:08 (UTF-16 console I/O)
 
-## Enter ".help" for usage hints. sqlite>
+### Enter ".help" for usage hints. sqlite>
 
 In the SQLite terminal, load the SQL scripts to create and populate the UkBooking database. Ensure these files are in C:\Github\building-llm-applications\ch10. Download them from GitHub if necessary:
 
-## sqlite> .read CreateUkBooking.sql sqlite> .read PopulateUkBooking.sql
+### sqlite> .read CreateUkBooking.sql sqlite> .read PopulateUkBooking.sql
 
 To confirm the setup, check for records in the Offer table:
 
@@ -8343,17 +8345,17 @@ sqlite> SELECT \* FROM Offer;
 
 You should see output similar to this:
 
-## 1|1|Summer Special|0.15|2024-06-01|2024-08-31 2|2|Weekend Getaway|0.1|2024-09-01|2024-12-31 3|3|Early Bird Discount|0.2|2024-05-01|2024-06-30 4|4|Stay 3 Nights, Get 1 Free|0.25|2024-01-01|2024-03-31 …
+### 1|1|Summer Special|0.15|2024-06-01|2024-08-31 2|2|Weekend Getaway|0.1|2024-09-01|2024-12-31 3|3|Early Bird Discount|0.2|2024-05-01|2024-06-30 4|4|Stay 3 Nights, Get 1 Free|0.25|2024-01-01|2024-03-31 …
 
 Now the UkBooking database is ready for use with LangChain.
 
 Return to the Jupyter Notebook and import the libraries needed for SQL database connections:
 
-## from langchain\_community.utilities import SQLDatabase
+### from langchain\_community.utilities import SQLDatabase
 
-# from langchain\_community.tools import QuerySQLDataBaseTool from langchain\_classic.chains import create\_sql\_query\_chain
+## from langchain\_community.tools import QuerySQLDataBaseTool from langchain\_classic.chains import create\_sql\_query\_chain
 
-## from langchain\_openai import ChatOpenAI from langchain\_core.prompts import ChatPromptTemplate from langchain\_core.output\_parsers import StrOutputParser import getpass import os
+### from langchain\_openai import ChatOpenAI from langchain\_core.prompts import ChatPromptTemplate from langchain\_core.output\_parsers import StrOutputParser import getpass import os
 
 Use the following code to connect to the database and list of available tables:
 
@@ -8365,7 +8367,7 @@ You should see a list of table names:
 
 Run a sample query to verify the connection:
 
-## db.run("SELECT \* FROM Offer;")
+### db.run("SELECT \* FROM Offer;")
 
 The output should display entries from the Offer table:
 
@@ -8373,77 +8375,77 @@ The output should display entries from the Offer table:
 
 Now you’re set up to query the UkBooking database programmatically using LangChain.
 
-## 10.3.3 Generating SQL queries from natural language
+### 10.3.3 Generating SQL queries from natural language
 
 Now that the setup is complete, you can start generating SQL queries directly from natural language questions. Here’s how to test a simple query:
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model="gpt-4.1") sql\_query\_gen\_chain = create\_sql\_query\_chain(llm, db) response = sql\_query\_gen\_chain.invoke({"question": "Give me some offers for Cardiff, including the hotel name"})
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model="gpt-4.1") sql\_query\_gen\_chain = create\_sql\_query\_chain(llm, db) response = sql\_query\_gen\_chain.invoke({"question": "Give me some offers for Cardiff, including the hotel name"})
 
 Printing response will show the generated SQL query:
 
-## '\`\`\`sql\nSELECT "Offer"."OfferDescription", "Offer"."DiscountRate", "Accommodation"."Name" \nFROM "Offer" \nJOIN "Accommodation" ON "Offer"."AccommodationId" = "Accommodation"."AccommodationId" \nJOIN "Destination" ON "Accommodation"."DestinationId" = "Destination"."DestinationId" \nWHERE "Destination"."Name" = \'Cardiff\'
+### '\`\`\`sql\nSELECT "Offer"."OfferDescription", "Offer"."DiscountRate", "Accommodation"."Name" \nFROM "Offer" \nJOIN "Accommodation" ON "Offer"."AccommodationId" = "Accommodation"."AccommodationId" \nJOIN "Destination" ON "Accommodation"."DestinationId" = "Destination"."DestinationId" \nWHERE "Destination"."Name" = \'Cardiff\'
 
 \nLIMIT 5;\n\`\`\`'
 
 However, if you attempt to execute this SQL directly against the database, you’ll encounter an error due to the backticks (\`\`\`), which are non-SQL characters:
 
-## db.run(response)
+### db.run(response)
 
-## 'Error: (sqlite3.OperationalError) near "\`\`\`sql\nSELECT "Offer"."OfferDescription",
+### 'Error: (sqlite3.OperationalError) near "\`\`\`sql\nSELECT "Offer"."OfferDescription",
 
 To clean up the SQL formatting, you can use the LLM to strip unnecessary characters and output a properly formatted SQL statement. The following listing is a simple chain setup for this.
 
 **Listing 10.9 Chain to fix the formatting of the generated SQL**
 
-# clean\_sql\_prompt\_template = """You are an expert in SQLite. You are asked to fix badly formed SQLite queries, which might contain unneeded prefixes or suffixes.
+## clean\_sql\_prompt\_template = """You are an expert in SQLite. You are asked to fix badly formed SQLite queries, which might contain unneeded prefixes or suffixes.
 
-## Given the following unclean SQL statement, transform it to a clean, executable SQL statement for SQLite. Always prefix column names with the table name. Only return an executable SQL statement which terminates with a semicolon. Do not return anything else. Do not include the language name or symbols like \`\`\`.
+### Given the following unclean SQL statement, transform it to a clean, executable SQL statement for SQLite. Always prefix column names with the table name. Only return an executable SQL statement which terminates with a semicolon. Do not return anything else. Do not include the language name or symbols like \`\`\`.
 
-## Unclean SQL: {unclean\_sql}"""
+### Unclean SQL: {unclean\_sql}"""
 
 ![](images/page_270_equation_13.jpg)
 
-## clean\_sql\_chain = clean\_sql\_prompt | llm
+### clean\_sql\_chain = clean\_sql\_prompt | llm
 
-## full\_sql\_gen\_chain = sql\_query\_gen\_chain | \ clean\_sql\_chain | StrOutputParser()
+### full\_sql\_gen\_chain = sql\_query\_gen\_chain | \ clean\_sql\_chain | StrOutputParser()
 
 Let’s try out this full chain with a sample question and verify the output:
 
-## question = """Give me some offers for Cardiff, including the accommodation name"""
+### question = """Give me some offers for Cardiff, including the accommodation name"""
 
-## response = full\_sql\_gen\_chain.invoke({"question": question})
+### response = full\_sql\_gen\_chain.invoke({"question": question})
 
-## print(response)
+### print(response)
 
 The output should be a clean SQL statement:
 
-# "SELECT Offer.OfferDescription, Offer.DiscountRate, Accommodation.Name \nFROM Offer \nJOIN Accommodation ON Offer.AccommodationId = Accommodation.AccommodationId \nJOIN Destination ON Accommodation.DestinationId = Destination.DestinationId \nWHERE
+## "SELECT Offer.OfferDescription, Offer.DiscountRate, Accommodation.Name \nFROM Offer \nJOIN Accommodation ON Offer.AccommodationId = Accommodation.AccommodationId \nJOIN Destination ON Accommodation.DestinationId = Destination.DestinationId \nWHERE
 
-## Destination.Name = 'Cardiff' \nLIMIT 5;"
+### Destination.Name = 'Cardiff' \nLIMIT 5;"
 
 This approach ensures that the SQL statement is correctly formatted and ready to execute against the database.
 
-## 10.3.4 Executing the SQL query
+### 10.3.4 Executing the SQL query
 
 Now let’s create a chain to generate and execute SQL queries.
 
-## sql\_query\_exec\_chain = QuerySQLDataBaseTool(db=db)
+### sql\_query\_exec\_chain = QuerySQLDataBaseTool(db=db)
 
-## sql\_query\_gen\_and\_exec\_chain = full\_sql\_gen\_chain \
+### sql\_query\_gen\_and\_exec\_chain = full\_sql\_gen\_chain \
 
 ![](images/page_271_equation_10.jpg)
 
-## response = sql\_query\_gen\_and\_exec\_chain.invoke({"question":question})
+### response = sql\_query\_gen\_and\_exec\_chain.invoke({"question":question})
 
 Printing response should show the following output:
 
-## "[('Early Bird Discount', 0.2, 'Cardiff Camping')]"
+### "[('Early Bird Discount', 0.2, 'Cardiff Camping')]"
 
 This setup allows you to retrieve data from a relational database by using a combined chain (sql\_query\_gen\_and\_exec\_chain) that handles both SQL generation and execution. You can easily integrate this chain within a broader RAG setup, as discussed in earlier sections. The sequence diagram in figure 10.3 gives you a visual idea of what the full RAG with SQL workflow would look like. Try extending this integration as an exercise.
 
 **TIP** LangChain’s SQLDatabaseChain class provides a streamlined way to generate SQL queries directly from user questions. This tool uses an LLM and your database connection to automatically create few-shot prompts, similar to those recommended in the Rajkumar paper. Experimenting with SQL-DatabaseChain can be highly beneficial if you plan to incorporate relational databases into your RAG setup.
 
-## 10.4 Generating a semantic SQL query
+### 10.4 Generating a semantic SQL query
 
 In the previous section, you learned how to generate SQL queries from natural language. However, these queries rely on strict SQL, meaning they depend on exact matching and traditional relational operations. Relational databases operate on record sets using operations such as SELECT, JOIN, WHERE, and GROUP BY, where filters are based on exact string matches or numeric comparisons.
 
@@ -8473,11 +8475,11 @@ Figure 10.3 RAG with SQL workflow. The LLM converts the natural language questio
 
 But what if you want to expand the SQL search to include results that are similar in meaning to what the user intended? This requires a shift from standard SQL to a semantic SQL search. In this section, I’ll provide an overview of how to implement semantic SQL search, a topic that continues to evolve.
 
-## 10.4.1 Standard SQL query
+### 10.4.1 Standard SQL query
 
 A standard SQL query filters based on exact matches. For example, to find users with the first name Roberto, you would use this:
 
-## SELECT first\_name, last\_name FROM user WHERE first\_name = ‘Roberto’
+### SELECT first\_name, last\_name FROM user WHERE first\_name = ‘Roberto’
 
 This query returns only users named Roberto. It won’t return records for Robert, Rob, Robbie, Roby, Robin, Roe, Bobby, Bob, or Bert.
 
@@ -8487,25 +8489,25 @@ SELECT first\_name, last\_name FROM user WHERE first\_name LIKE ‘Rob%’
 
 This query will return Roberto, Robert, Rob, Robbie, Roby, and Robin but still won’t catch variations such as Roe, Bobby, Bob, or Bert, as they don’t contain the string “Rob.”
 
-## 10.4.2 Semantic SQL query
+### 10.4.2 Semantic SQL query
 
 With the rise of LLMs, several relational databases now support semantic search, which enables searches based on embeddings instead of exact matches. An example is pgvector, an extension for PostgreSQL that allows vector-based similarity searches using metrics such as Euclidean or cosine distance. This approach enables you to perform searches that return results based on meaning rather than exact text matches. In this section, I’ll refer to this approach as semantic SQL search or SQL similarity search interchangeably.
 
-## 10.4.3 Creating the embeddings
+### 10.4.3 Creating the embeddings
 
 To extend the traditional SQL approach with pgvector’s similarity search, you’ll need to add vector-based embeddings for any columns you want to use in semantic searches. Here’s how to do it:
 
 1 Add a vector column. First, add a VECTOR type column to the table for each field you want to search by similarity. For example, to enable similarity search on first\_name, add a column called first\_name\_embedding:
 
-## ALTER TABLE user ADD COLUMN first\_name\_embedding VECTOR
+### ALTER TABLE user ADD COLUMN first\_name\_embedding VECTOR
 
 2 Calculate embeddings. Next, compute the embedding values for each first\_name.
 
 You can do this directly within PostgreSQL if you have a function to generate embeddings, or you can compute embeddings externally using an API client such as LangChain: – In-database calculation—If you supply PostgreSQL with a custom function such as calculate\_my\_embedding() available, you can update the embeddings in place with SQL:
 
-## UPDATE user
+### UPDATE user
 
-# SET first\_name\_embedding = calculate\_my\_embedding(first\_name)
+## SET first\_name\_embedding = calculate\_my\_embedding(first\_name)
 
 – External calculation with LangChain—If you’re using a prebuilt embedding function (e.g., OpenAI’s), calculate embeddings externally, and store them using the pgvector API. In listing 10.10, you can see an example of using LangChain’s OpenAIEmbeddings wrapper to generate embeddings for first\_name values and update the database (library imports are omitted for brevity).
 
@@ -8513,7 +8515,7 @@ You can do this directly within PostgreSQL if you have a function to generate em
 
 db = SQLDatabase.from\_uri(
 
-## YOUR\_DB\_CONNECTION\_STRING)
+### YOUR\_DB\_CONNECTION\_STRING)
 
 embeddings\_model = OpenAIEmbeddings()
 
@@ -8521,17 +8523,17 @@ embeddings\_model = OpenAIEmbeddings()
 
 **client and embeddings model**
 
-## first\_names\_resultset\_str = db.run('SELECT first\_name FROM user') first\_names = [fn[0] for fn in eval(first\_names\_resultset\_str)]
+### first\_names\_resultset\_str = db.run('SELECT first\_name FROM user') first\_names = [fn[0] for fn in eval(first\_names\_resultset\_str)]
 
 **Extracts a list of strings from**
 
 **the SQL result string**
 
-## first\_names\_embeddings = embeddings\_model.embed\_documents(
+### first\_names\_embeddings = embeddings\_model.embed\_documents(
 
 first\_names) fn\_emb = zip(first\_names, first\_names\_embeddings)
 
-## for fn, emb in fn\_emb:
+### for fn, emb in fn\_emb:
 
 **Calculates the embedding of each first name**
 
@@ -8543,13 +8545,13 @@ sql = f'UPDATE user SET first\_name\_embeddings =
 
 By following these steps, you’ll enable semantic search on first\_name or other fields, allowing pgvector to retrieve records based on similarity, rather than exact matches.
 
-## 10.4.4 Performing a semantic SQL search
+### 10.4.4 Performing a semantic SQL search
 
 After setting up the embeddings (and indexing the related column to guarantee adequate performance on big datasets), you can perform a similarity search as follows:
 
-# embedded\_query= embeddings\_model.embed\_query("Roberto")
+## embedded\_query= embeddings\_model.embed\_query("Roberto")
 
-## query = (
+### query = (
 
 'SELECT first\_name FROM user WHERE first\_name\_embeddings IS NOT NULL
 
@@ -8559,17 +8561,17 @@ After setting up the embeddings (and indexing the related column to guarantee ad
 
 This query returns variations of Roberto, including Roe, Bobby, Bob, and Bert, by ordering results based on similarity.
 
-## 10.4.5 Automating semantic SQL search
+### 10.4.5 Automating semantic SQL search
 
 Now that you understand how to generate embeddings and perform similarity searches in a SQL database, the final step is to create a prompt that can automatically generate SQL similarity queries. This process is similar to what we covered for generating traditional SQL queries. Once you design, implement, and test this prompt— and integrate it into a full chain within LangChain Expression Language (LCEL)— your LLM application will be capable of generating semantic searches on pgvector or any SQL database that supports ARRAY (or similar) data types, seamlessly feeding the results to the LLM for synthesis.
 
-## 10.4.6 Benefits of a semantic SQL search
+### 10.4.6 Benefits of a semantic SQL search
 
 The simple example here only scratches the surface of semantic SQL’s capabilities. You can combine semantic filtering with exact matching or use multiple semantic filters, which are especially powerful in multi-table queries using joins. This approach allows highly nuanced searches, especially when combined with traditional SQL filtering.
 
 Later, I’ll show you how to combine metadata and semantic filtering in a vector store, which can achieve similar results. However, using multiple semantic filters in SQL offers greater flexibility, particularly for complex queries.
 
-## 10.5 Generating queries for a graph database
+### 10.5 Generating queries for a graph database
 
 Graph databases are designed to store, navigate, and query data in a graph format, with nodes representing entities and edges defining relationships, as shown in figure 10.4. They are well-suited for building knowledge graphs, making them ideal for specialized domains that require advanced reasoning, inference, and explainability.
 
@@ -8594,19 +8596,19 @@ Figure 10.4 Graph representation of data. Nodes represent entities such as Rober
 
 Unlike relational databases, graph databases don’t follow a universal standard. Some use the Resource Description Framework (RDF) to represent data as triples—a subjectpredicate-object format. For instance, in RDF, you get this:
 
-## (Roberto, hasOccupation, SoftwareDeveloper) (Roberto, isFanOf, InterMilan) (InterMilan, playsIn, SerieA)
+### (Roberto, hasOccupation, SoftwareDeveloper) (Roberto, isFanOf, InterMilan) (InterMilan, playsIn, SerieA)
 
 This triple structure might look like:
 
-## @prefix ex: &lt;http://example.org/&gt; .
+### @prefix ex: &lt;http://example.org/&gt; .
 
-# @prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+## @prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
 
 ex:Roberto rdf:type ex:Person . ex:Roberto ex:hasOccupation ex:SoftwareDevelopment . ex:Roberto ex:isFanOf ex:InterMilan .
 
-## ex:InterMilan rdf:type ex:SoccerTeam . ex:InterMilan ex:playsIn ex:SerieA .
+### ex:InterMilan rdf:type ex:SoccerTeam . ex:InterMilan ex:playsIn ex:SerieA .
 
-## ex:SerieA rdf:type ex:SoccerLeague .
+### ex:SerieA rdf:type ex:SoccerLeague .
 
 However, only some graph databases use RDF. Others use proprietary graph representations and query languages such as Cypher (for Neo4j) or Gremlin, rather than RDF and SPARQL.
 
@@ -8624,9 +8626,9 @@ LangChain supports several graph databases, including Neo4j and Amazon Neptune. 
 
 Following is a sample prompt template for generating Cypher queries, taken from LangChain’s Neo4j QA chain:
 
-# CYPHER\_GENERATION\_TEMPLATE = """Task:Generate Cypher
+## CYPHER\_GENERATION\_TEMPLATE = """Task:Generate Cypher
 
-## statement to query a graph database. Instructions:
+### statement to query a graph database. Instructions:
 
 Use only the provided relationship types and properties in the schema. Do not use any other relationship types or properties that are not provided. Schema: {schema} Note: Do not include any explanations or apologies in your responses. Do not respond to any questions that might ask anything else than for you to construct a Cypher statement.
 
@@ -8690,7 +8692,7 @@ Graph databases are evolving to meet new LLM-driven use cases, giving rise to kn
 
 **NOTE** For further reading on knowledge graph embeddings, see “A Type-Augmented Knowledge Graph Embedding Framework for Knowledge Graph Completion” ([www.nature.com/articles/s41598-023-38857-5](https://www.nature.com/articles/s41598-023-38857-5)). For a comprehensive guide, I recommend Essential GraphRAG: Knowledge Graph–Enhanced RAG by Tomaž Bratanič and Oskar Hane (Manning, 2025).
 
-## 10.6 Chain routing
+### 10.6 Chain routing
 
 An application’s content might reside in multiple storage types, not just vector stores for unstructured text. You may also use relational databases for structured data, document databases for semi-structured content, and knowledge graph databases for entity relationships. Additionally, the application might need to connect to different LLMs depending on the task, as some LLMs are optimized or more cost-effective for specific functions. As a result, the RAG architecture often branches into a tree structure, with each branch tailored to specific types of queries or tasks, as shown in figure 10.6.
 
@@ -8762,11 +8764,11 @@ Suppose a user asks about a tourist destination. In that case, you’d likely ro
 
 To route each question to the correct chain, you use a routing chain. This chain analyzes the question to determine the best-suited chain for handling it. Let’s go over the implementation of a routing chain for this purpose.
 
-## 10.6.1 Setting up data retrievers
+### 10.6.1 Setting up data retrievers
 
 To streamline setup, we’ll reuse the vector store and relational database configurations from previous sections. Import the necessary libraries:
 
-## from typing import Literal from langchain\_core.prompts import ChatPromptTemplate from langchain\_openai import ChatOpenAI from pydantic import BaseModel, Field from langchain\_core.runnables import RunnableLambda
+### from typing import Literal from langchain\_core.prompts import ChatPromptTemplate from langchain\_openai import ChatOpenAI from pydantic import BaseModel, Field from langchain\_core.runnables import RunnableLambda
 
 Now create the corresponding retriever chains:
 
@@ -8778,31 +8780,31 @@ lambda x: x['question']) \
 
 search\_kwargs={'k':2})
 
-# uk\_accommodation\_retriever\_chain = full\_sql\_gen\_chain \
+## uk\_accommodation\_retriever\_chain = full\_sql\_gen\_chain \
 
 ![](images/page_279_equation_13.jpg)
 
 These retriever chains direct questions to the appropriate data source. Next, we’ll build a router to direct user questions to one of these retriever chains.
 
-## 10.6.2 Setting up the query router
+### 10.6.2 Setting up the query router
 
 We’ll implement a question router using an LLM. The LLM will analyze each question and determine the best retriever chain based on its content. The prompt will specify the function of each retriever: the vector store for general tourist information and the relational database for accommodation bookings. The router function, defined in listing 10.11, binds the LLM’s response to a typed object, instantiating the datasource attribute with either "tourist\_info\_store" or "uk\_booking\_db" depending on the question’s intent.
 
 **Listing 10.11 Routing the query to the correct retriever**
 
-## class RouteQuery(BaseModel):
+### class RouteQuery(BaseModel):
 
 """Route a user question to the most relevant datasource.""" datasource: Literal["tourist\_info\_store",
 
 ![](images/page_279_equation_20.jpg)
 
-## description="""Given a user question, route it either to a tourist info vector store
+### description="""Given a user question, route it either to a tourist info vector store
 
-## or a UK accommodation booking relational database.""",
+### or a UK accommodation booking relational database.""",
 
-## )
+### )
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model="gpt-5-nano") structured\_llm\_router = llm.with\_structured\_output(RouteQuery)
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model="gpt-5-nano") structured\_llm\_router = llm.with\_structured\_output(RouteQuery)
 
 system = """You are an expert at routing a user question
 
@@ -8828,35 +8830,35 @@ For questions about accommodation availability or booking, use the UK Booking da
 
 ("system", system), ("human", "{question}"),
 
-# question\_router = route\_prompt | structured\_llm\_router
+## question\_router = route\_prompt | structured\_llm\_router
 
 This setup enables the LLM to intelligently route each question to the appropriate data source, improving response accuracy based on question intent.
 
-## TESTING THE ROUTER CHAIN
+### TESTING THE ROUTER CHAIN
 
 Let’s test the router chain with a question about tourist information and another about accommodation booking:
 
-## selected\_data\_source = question\_router.invoke({"question": "Have you got any offers in Brighton?"})
+### selected\_data\_source = question\_router.invoke({"question": "Have you got any offers in Brighton?"})
 
-## print(selected\_data\_source)
+### print(selected\_data\_source)
 
 Expected output:
 
-## datasource='uk\_booking\_db'
+### datasource='uk\_booking\_db'
 
 Then, test with a tourist-related question:
 
-## selected\_data\_source = question\_router.invoke({"question": "Where are the best beaches in Cornwall?"})
+### selected\_data\_source = question\_router.invoke({"question": "Where are the best beaches in Cornwall?"})
 
-## print(selected\_data\_source)
+### print(selected\_data\_source)
 
 Expected output:
 
-## datasource='tourist\_info\_store'
+### datasource='tourist\_info\_store'
 
 The router correctly identifies the appropriate data source!
 
-## SETTING UP THE RETRIEVER CHOOSER
+### SETTING UP THE RETRIEVER CHOOSER
 
 Now let’s implement a function to select the correct retriever based on the chosen data source ('uk\_booking\_db' or 'tourist\_info\_store'). The following listing shows you how.
 
@@ -8864,41 +8866,41 @@ Now let’s implement a function to select the correct retriever based on the ch
 
 ![](images/page_281_equation_5.jpg)
 
-## def retriever\_chooser(question): selected\_data\_source = question\_router.invoke({"question": question})
+### def retriever\_chooser(question): selected\_data\_source = question\_router.invoke({"question": question})
 
-## return retriever\_chains[selected\_data\_source.datasource]
+### return retriever\_chains[selected\_data\_source.datasource]
 
 Let’s test the retriever chooser function with a sample question:
 
-## chosen = retriever\_chooser("""Tell me about events or festivals in the UK town of Newquay""")
+### chosen = retriever\_chooser("""Tell me about events or festivals in the UK town of Newquay""")
 
-## print(chosen)
+### print(chosen)
 
 Expected output:
 
-## first=RunnableLambda(lambda x: x['question'])
+### first=RunnableLambda(lambda x: x['question'])
 
-# ➥ last=VectorStoreRetriever(tags=['Chroma', 'OpenAIEmbeddings'], ➥ vectorstore=<langchain\_chroma.vectorstores.Chroma object at
+## ➥ last=VectorStoreRetriever(tags=['Chroma', 'OpenAIEmbeddings'], ➥ vectorstore=<langchain\_chroma.vectorstores.Chroma object at
 
-## ➥ 0x0000022799116010>, search\_kwargs={'k': 2})
+### ➥ 0x0000022799116010>, search\_kwargs={'k': 2})
 
 The output confirms that the correct retriever chain instance is selected based on the question’s intent. This setup ensures the question is routed to the best-matched data source for accurate results.
 
-## 10.6.3 Integrating the chain router into a full RAG chain
+### 10.6.3 Integrating the chain router into a full RAG chain
 
 The final step is to integrate the chain router into a complete RAG chain, enabling the workflow of retriever selection, query execution, and answer synthesis. See the following listing for an example.
 
-## Listing 10.13 Full RAG chain for routing, retrieval, and synthesis
+### Listing 10.13 Full RAG chain for routing, retrieval, and synthesis
 
-## from langchain\_core.runnables import RunnablePassthrough
+### from langchain\_core.runnables import RunnablePassthrough
 
-## rag\_prompt\_template = """ Given a question and some context, answer the question. If you get a structured context, like a tuple, try to infer the meaning of the components: typically they refer to accommodation offers, and the number is a percentage (0.2 means 20%). If you do not know the answer, just say I do not know.
+### rag\_prompt\_template = """ Given a question and some context, answer the question. If you get a structured context, like a tuple, try to infer the meaning of the components: typically they refer to accommodation offers, and the number is a percentage (0.2 means 20%). If you do not know the answer, just say I do not know.
 
-## Context: {context} Question: {question} """
+### Context: {context} Question: {question} """
 
-## rag\_prompt = ChatPromptTemplate.from\_template(rag\_prompt\_template)
+### rag\_prompt = ChatPromptTemplate.from\_template(rag\_prompt\_template)
 
-## def execute\_rag\_chain(question, chosen\_retriever): full\_rag\_chain = (
+### def execute\_rag\_chain(question, chosen\_retriever): full\_rag\_chain = (
 
 **The context is returned**
 
@@ -8928,31 +8930,31 @@ return full\_rag\_chain.invoke(question)
 
 Let’s test the RAG chain with both an accommodation query and a tourist information query.
 
-## EXAMPLE: ASKING ABOUT ACCOMMODATION OFFERS
+### EXAMPLE: ASKING ABOUT ACCOMMODATION OFFERS
 
 In this example, we test how the RAG chain responds when the user asks for accommodation-related information:
 
-## question = """Give me some offers for Cardiff, including the accommodation name"""
+### question = """Give me some offers for Cardiff, including the accommodation name"""
 
-## chosen\_retriever = retriever\_chooser(question)
+### chosen\_retriever = retriever\_chooser(question)
 
-# answer = execute\_rag\_chain(question, chosen\_retriever)
+## answer = execute\_rag\_chain(question, chosen\_retriever)
 
 Expected output: One offer for Cardiff is the "Early Bird Discount" at Cardiff Camping, which provides a 20% discount.
 
-## EXAMPLE: ASKING ABOUT TOURIST INFORMATION
+### EXAMPLE: ASKING ABOUT TOURIST INFORMATION
 
 This example demonstrates how the RAG chain behaves when the query concerns general tourist information rather than accommodation:
 
-## question\_2 = """Tell me about events or festivals in the UK town of Newquay"""
+### question\_2 = """Tell me about events or festivals in the UK town of Newquay"""
 
-## chosen\_retriever\_2 = retriever\_chooser(question\_2)
+### chosen\_retriever\_2 = retriever\_chooser(question\_2)
 
-## answer2 = execute\_rag\_chain(question\_2, chosen\_retriever\_2)
+### answer2 = execute\_rag\_chain(question\_2, chosen\_retriever\_2)
 
 Expected output: In Newquay, the \*\*Cornish Film Festival\*\* is held annually each November. It is a notable event that celebrates film in the region. Additionally, Newquay
 
-## is known for being the UK's surfing capital, with various surfing events, including the UK championships and the Boardmasters festival, taking place in
+### is known for being the UK's surfing capital, with various surfing events, including the UK championships and the Boardmasters festival, taking place in
 
 the area.
 
@@ -8960,7 +8962,7 @@ In both cases, the RAG chain correctly routes each question to the appropriate r
 
 We’re nearing the end of our exploration of advanced RAG techniques. One more topic remains: retrieval postprocessing, which focuses on refining the chunks sent as context to the LLM, further optimizing the relevance and clarity of responses.
 
-## 10.7 Retrieval postprocessing
+### 10.7 Retrieval postprocessing
 
 After using the techniques discussed so far to improve the effectiveness and accuracy of RAG retrieval, you’ll likely have a list of document chunks (or nodes) from the content store. Before passing these to the LLM for answer synthesis, you may want to perform postprocessing to filter out less relevant content, ensuring the LLM produces a concise and accurate response, as shown in figure 10.7.
 
@@ -8998,7 +9000,7 @@ Figure 10.7 Retrieval postprocessing. Retrieved chunks from the vector store are
 
 In the following sections, I’ll introduce some key postprocessing techniques. Let’s start with similarity postprocessors.
 
-## 10.7.1 Similarity postprocessors
+### 10.7.1 Similarity postprocessors
 
 A straightforward way to reduce the number of chunks returned by a similarity retriever (often a vector-based retriever using semantic distance) is to apply a cutoff to similarity scores. Chunks that are below a specific similarity score or that are above a certain distance are discarded.
 
@@ -9012,27 +9014,27 @@ After instantiating this retriever, you can execute the search with its get\_rel
 
 This retrieves only documents with similarity scores above the specified threshold, ensuring that only highly relevant content is passed to the LLM.
 
-## 10.7.2 Keyword postprocessors
+### 10.7.2 Keyword postprocessors
 
 Another postprocessing approach is to filter retrieved document chunks by keywords. This allows you to include or exclude chunks based on the presence of specific terms.
 
 While LangChain doesn’t provide a built-in keyword postprocessor, you can implement one in Python as follows (for demonstration purposes):
 
-## selected\_chunks = [c for c in chunks if set(c.split()).intersection(required\_keywords)
+### selected\_chunks = [c for c in chunks if set(c.split()).intersection(required\_keywords)
 
-# and not set(c.split()).intersection(excluded\_keywords)]
+## and not set(c.split()).intersection(excluded\_keywords)]
 
 This code filters chunks to include only those containing required\_keywords and excludes any that contain excluded\_keywords.
 
-## 10.7.3 Time weighting
+### 10.7.3 Time weighting
 
 You might also want to prioritize chunks based on how recently they were accessed. To do this, include a last\_accessed\_at timestamp in each chunk’s metadata, and update it with each access:
 
-## [Document(page\_content='this is some content of a chunk', ➥metadata={'last\_accessed\_at': datetime.datetime(2024, 01, 02, 14, 18, ➥22, 53225), 'created\_at': datetime.datetime(2023, 12, 11, 11, 21, 12, ➥55466), 'buffer\_idx': 1})]
+### [Document(page\_content='this is some content of a chunk', ➥metadata={'last\_accessed\_at': datetime.datetime(2024, 01, 02, 14, 18, ➥22, 53225), 'created\_at': datetime.datetime(2023, 12, 11, 11, 21, 12, ➥55466), 'buffer\_idx': 1})]
 
 Once timestamps are in place, you can use a TimeWeightedVectorStoreRetriever, which applies a time decay factor to rank chunks by both similarity score and recency:
 
-## retriever = TimeWeightedVectorStoreRetriever(vectorstore=vectorstore,
+### retriever = TimeWeightedVectorStoreRetriever(vectorstore=vectorstore,
 
 )
 
@@ -9040,17 +9042,17 @@ Once timestamps are in place, you can use a TimeWeightedVectorStoreRetriever, wh
 
 The TimeWeightedVectorStoreRetriever adjusts similarity scores based on recency:
 
-## adjusted\_similarity\_score = similarity\_score ➥ + (1.0 - decay\_rate) \*\* hours\_passed
+### adjusted\_similarity\_score = similarity\_score ➥ + (1.0 - decay\_rate) \*\* hours\_passed
 
 This adjusted score allows recent, relevant content to rank higher, ensuring more timely responses. Next, we’ll discuss one of the most essential postprocessing techniques.
 
-## 10.7.4 RAG fusion (Reciprocal Rank Fusion)
+### 10.7.4 RAG fusion (Reciprocal Rank Fusion)
 
 In the previous chapter, we discussed multiple query generation, where multiple queries are generated from a user’s question, and a subset of relevant results is selected from the combined results across all queries. Using LangChain’s MultiQuery-Retriever, we automated this process to select the most relevant answers. However, if you want finer control over result ranking, consider the Reciprocal Rank Fusion (RRF) approach.
 
 RRF, detailed by Cormack, Clarke, and Buttcher in their paper “Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods” ([https://mng.bz/Dwe9](https://shortener.manning.com/Dwe9)), reranks retrieved documents based on a specific scoring formula of
 
-## rrfscore = 1 / (rank + k)
+### rrfscore = 1 / (rank + k)
 
 where
 
@@ -9098,31 +9100,31 @@ Generation
 
 Figure 10.8 Reciprocal Rank Fusion workflow. Multiple queries are generated from the initial user question. Each query retrieves a set of results, such as from a vector store. All results are then reranked using RRF scores, with only the top results sent to the LLM for final answer synthesis.
 
-## GENERATING MULTIPLE QUERIES
+### GENERATING MULTIPLE QUERIES
 
 You can generate multiple queries from an initial question using a chain, as shown in chapter 8. For convenience, the setup is repeated here.
 
 **Listing 10.14 Multi-query generation**
 
-## from langchain\_core.prompts import ChatPromptTemplate
+### from langchain\_core.prompts import ChatPromptTemplate
 
-## from typing import List
+### from typing import List
 
-# from langchain\_core.output\_parsers import BaseOutputParser
+## from langchain\_core.output\_parsers import BaseOutputParser
 
-## from pydantic import BaseModel, Field
+### from pydantic import BaseModel, Field
 
-## multi\_query\_gen\_prompt\_template = """ You are an AI language model assistant. Your task is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines. Original question: {question}
+### multi\_query\_gen\_prompt\_template = """ You are an AI language model assistant. Your task is to generate five different versions of the given user question to retrieve relevant documents from a vector database. By generating multiple perspectives on the user question, your goal is to help the user overcome some of the limitations of the distance-based similarity search. Provide these alternative questions separated by newlines. Original question: {question}
 
 ![](images/page_287_equation_2.jpg)
 
-## class LineListOutputParser(BaseOutputParser[List[str]]): """Parse out a question from each output line."""
+### class LineListOutputParser(BaseOutputParser[List[str]]): """Parse out a question from each output line."""
 
-## def parse(self, text: str) -> List[str]: lines = text.strip().split("\n") return list(filter(None, lines))
+### def parse(self, text: str) -> List[str]: lines = text.strip().split("\n") return list(filter(None, lines))
 
-## questions\_parser = LineListOutputParser()
+### questions\_parser = LineListOutputParser()
 
-# llm = ChatOpenAI(model="gpt-5", openai\_api\_key=OPENAI\_API\_KEY) multi\_query\_gen\_chain = multi\_query\_gen\_prompt | llm | questions\_parser
+## llm = ChatOpenAI(model="gpt-5", openai\_api\_key=OPENAI\_API\_KEY) multi\_query\_gen\_chain = multi\_query\_gen\_prompt | llm | questions\_parser
 
 With this setup, you can now generate multiple alternative queries from a single question, helping to capture varied perspectives and nuances that improve document retrieval accuracy.
 
@@ -9130,13 +9132,13 @@ With this setup, you can now generate multiple alternative queries from a single
 
 Now that multiple queries can be generated, the next step is to implement a ranking mechanism to sort and prioritize the retrieved results. We’ll use the RRF algorithm for ranking.
 
-## RRF ALGORITHM
+### RRF ALGORITHM
 
 The core of this workflow is the RRF algorithm, which assigns scores to documents retrieved by multiple queries. Using the RRF formula, each document is scored based on its rank and then reranked by total RRF score. See the following listing for implementation details.
 
 **Listing 10.15 Reciprocal Rank Fusion algorithm**
 
-## def reciprocal\_rank\_fusion(results\_groups: list[list], k=60):
+### def reciprocal\_rank\_fusion(results\_groups: list[list], k=60):
 
 **Based on**
 
@@ -9193,7 +9195,7 @@ key=lambda x: x[1], reverse=True)
 return reranked_results
 ```
 
-## SETTING UP THE RAG FUSION RETRIEVAL CHAIN
+### SETTING UP THE RAG FUSION RETRIEVAL CHAIN
 
 With the RRF algorithm in place, let’s create a RAG fusion retrieval chain, as shown here:
 
@@ -9218,11 +9220,11 @@ retrieval_chain_rag_fusion chain
 
 The final step is to integrate this RAG Fusion retrieval chain into a larger RAG chain for end-to-end question routing, retrieval, and answer synthesis.
 
-## INCORPORATING RAG FUSION INTO THE RAG CHAIN
+### INCORPORATING RAG FUSION INTO THE RAG CHAIN
 
 As we’ve seen before, integrating a retrieval chain into a broader RAG chain is straightforward. For completeness, the following listing shows how to incorporate the RAG fusion retrieval chain within a RAG chain.
 
-## Listing 10.16 Integrating RAG fusion into the RAG chain
+### Listing 10.16 Integrating RAG fusion into the RAG chain
 
 ```python
 rag_prompt_template = """
@@ -9284,7 +9286,7 @@ Enjoy your trip!
 
 Congratulations! You’ve completed a comprehensive guide to advanced RAG techniques, making you well-equipped to tackle complex RAG tasks.
 
-## Summary
+### Summary
 
  Retrieval-Augmented Generation (RAG) architectures scale beyond singlesource retrieval to handle complex information needs across heterogeneous data stores. Combine vector stores, SQL databases, graph databases, and APIs in one system.  Hybrid search combines dense retrieval (embeddings for semantic similarity) and sparse retrieval (BM25 for keyword matching). Merge results using Reciprocal Rank Fusion (RFF) to balance semantic and lexical relevance.  SQL databases store structured data for precise queries such as customer orders or financial records. Text-to-SQL systems convert natural language questions into SQL queries, execute them, and return results.  Graph databases model relationships between entities using nodes and edges.
 
@@ -9294,9 +9296,9 @@ Queries such as “who reports to whom” or “shortest path between concepts�
 
  When combining BM25 and vector search, retrieve top-k from each, apply RRF to merge results, and then use the combined set for LLM context. This captures both keyword matches and semantic similarity.  For graph databases, use the Cypher query language with text-to-Cypher conversion similar to text-to-SQL. LangChain provides Neo4j integration for graph database querying.  Test routing accuracy on labeled queries. Track which percentage route to correct data sources and adjust classification criteria or few-shot examples to improve accuracy.
 
-## Part 5
+### Part 5
 
-## AI agents
+### AI agents
 
 This final part brings everything together, taking you from structured workflows to fully capable agents that can think, decide, and act. You’ll move beyond static flows and build dynamic, tool-using agents in LangGraph—systems that can choose which tools to call, interpret results, and adapt their next steps based on context. From there, you’ll scale up to multi-agent systems that coordinate across specialized roles, routing tasks intelligently and collaborating to solve complex problems.
 
@@ -9304,9 +9306,9 @@ You’ll also connect your agents to the broader AI ecosystem through the Model 
 
 The unifying theme here is practicality: building agents that aren’t just smart, but also reliable, transparent, and maintainable. By the end of this part, you’ll understand how to design agents that can reason effectively, collaborate efficiently, and operate safely in real-world environments—agents that are ready to grow from a single assistant into an entire ecosystem of intelligent, connected AI services.
 
-## Building tool-based agents with LangGraph
+### Building tool-based agents with LangGraph
 
-## This chapter covers
+### This chapter covers
 
  Building LLM-powered agents using LangGraph
 
@@ -9332,41 +9334,41 @@ As we progress, I’ll introduce you to the core concepts necessary for construc
 
 This chapter’s multi-tool agent will serve as the foundation for the more advanced, multi-agent systems you’ll build in the chapters ahead. Let’s dive in—there’s a lot to discover.
 
-# 11.1 Starting simple: Building a single-tool travel info agent
+## 11.1 Starting simple: Building a single-tool travel info agent
 
 In this section, we'll lay the groundwork for our agent-based applications by building a straightforward travel information agent. This first agent will use just one tool: a vector store retriever that answers questions about Cornwall’s destinations and resorts, using content from Wikivoyage (www.wikivoyage.org). The content is split into chunks and stored in a vector store for efficient retrieval.
 
 If you’ve followed the advanced Retrieval-Augmented Generation (RAG) chapters earlier in this book, you should already be comfortable with sourcing content and populating a vector store. Here, we’ll build on that foundation, keeping the focus on agent mechanics.
 
-## 11.1.1 Project setup
+### 11.1.1 Project setup
 
 Let’s set up a new Python project using Visual Studio Code (VS Code). This works seamlessly with Cursor as well.
 
-## CREATING A VIRTUAL ENVIRONMENT AND INSTALLING DEPENDENCIES
+### CREATING A VIRTUAL ENVIRONMENT AND INSTALLING DEPENDENCIES
 
 First, set up your Python virtual environment and install all necessary dependencies. You’ll find the requirements.txt file either on the Manning website for this book or in the cloned GitHub repository that accompanies chapter 11.
 
 Open a new PowerShell terminal in VS Code (choose Terminal > New Terminal), navigate to the ch11 project folder, and then create and activate a new virtual environment:
 
-## PS C:\Github\building-llm-applications\ch11> python -m venv env\_ch11 PS C:\Github\building-llm-applications\ch11> .\env\_ch11\Scripts\activate (env\_ch11) PS C:\Github\building-llm-applications\ch11>
+### PS C:\Github\building-llm-applications\ch11> python -m venv env\_ch11 PS C:\Github\building-llm-applications\ch11> .\env\_ch11\Scripts\activate (env\_ch11) PS C:\Github\building-llm-applications\ch11>
 
 Once your environment is activated, install the required dependencies: (env\_ch11) PS C:\Github\building-llm-applications\ch11> ➥ pip install -r .\requirements.txt
 
 Your project environment is now ready for development.
 
-## ADDING YOUR OPENAI API KEY
+### ADDING YOUR OPENAI API KEY
 
 Create an .env file in your project root, and add your OpenAI API key:
 
-## OPENAI\_API\_KEY=&lt;Your OPENAI_API_KEY&gt;
+### OPENAI\_API\_KEY=&lt;Your OPENAI_API_KEY&gt;
 
-## CONFIGURING VS. CODE DEBUGGING
+### CONFIGURING VS. CODE DEBUGGING
 
 For smooth debugging, add the following launch.json to your .vscode directory:
 
 {
 
-## "version": "0.2.0", "configurations": [{"name": "Python Debugger: Current File", "type": "debugpy", "request": "launch", "program": "\${file}", "console": "integratedTerminal"
+### "version": "0.2.0", "configurations": [{"name": "Python Debugger: Current File", "type": "debugpy", "request": "launch", "program": "\${file}", "console": "integratedTerminal"
 
 }
 
@@ -9378,21 +9380,21 @@ Organize your implementation files by using the naming convention main\_x\_y.py 
 
 **NOTE** The code in these examples is intentionally simplified to focus on core functionality. Error handling and defensive programming are omitted for clarity and learning purposes.
 
-## 11.1.2 Loading environment variables
+### 11.1.2 Loading environment variables
 
 Once your .env file is ready, create a code file named main\_01\_01.py. You can load your API key at the top of the script, after the import statements (omitted here for brevity— refer to the GitHub repository for the full list), as shown in the following listing.
 
 **Listing 11.1 Loading environment variables**
 
-## load\_dotenv()
+### load\_dotenv()
 
-## Loads environment variables from the .env file
+### Loads environment variables from the .env file
 
-## 11.1.3 Preparing the travel information vector store
+### 11.1.3 Preparing the travel information vector store
 
 To enable our travel information agent to answer queries about Cornwall destinations, we first need a way to store and efficiently retrieve relevant information. The approach here draws on techniques you saw in chapter 8, sections 8.3 and 8.4, on advanced RAG techniques, but streamlines them for this agent-centric context. At a high level, we’ll download travel content for a set of Cornwall destinations from Wikivoyage, break the text into manageable chunks, embed those chunks into vector representations, and then store everything in a Chroma vector store. We’ll also encapsulate the initialization logic in a singleton pattern to ensure that the vector store is only built once during the agent’s lifetime. The following code sets up this vector store, making it easy to retrieve relevant travel information as the agent operates.
 
-## Listing 11.2 Preparing the travel information vector store
+### Listing 11.2 Preparing the travel information vector store
 
 UK\_DESTINATIONS = [
 
@@ -9412,11 +9414,11 @@ destinations: Sequence[str]) -> Chroma: """Download Wikivoyage pages and create 
 
 ![](images/page_297_equation_12.jpg)
 
-## Downloads Wikivoyage content for each destination
+### Downloads Wikivoyage content for each destination
 
-## docs = await loader.aload()
+### docs = await loader.aload()
 
-## splitter = RecursiveCharacterTextSplitter(
+### splitter = RecursiveCharacterTextSplitter(
 
 ![](images/page_297_equation_16.jpg)
 
@@ -9434,7 +9436,7 @@ print(f"Embedding {len(chunks)} chunks ...") vectordb\_client = Chroma.from\_doc
 
 \_ti\_vectorstore\_client: Chroma | None = None def get\_travel\_info\_vectorstore() -> Chroma:
 
-## Singleton cache for the vector store client
+### Singleton cache for the vector store client
 
 global \_ti\_vectorstore\_client if \_ti\_vectorstore\_client is None:
 
@@ -9448,7 +9450,7 @@ if not os.environ.get(
 
 \_ti\_vectorstore\_client = asyncio.run(build\_vectorstore(UK\_DESTINATIONS)) return \_ti\_vectorstore\_client
 
-## Returns the cached vector store client instance
+### Returns the cached vector store client instance
 
 ![](images/page_297_equation_32.jpg)
 
@@ -9462,11 +9464,11 @@ This setup starts by defining a list of Cornwall-related destinations that serve
 
 To prevent unnecessary recomputation and data downloads, the singleton pattern is used for the vector store client. The get\_travel\_info\_vectorstore() function ensures that the vector store is only built once and is reused for all future retrievals. At the end, the vector store client is instantiated, and a retriever object is created from it—this retriever will be the agent’s interface for accessing Cornwall travel information. This foundation allows the agent to efficiently answer user queries about destinations using up-to-date knowledge sourced directly from Wikivoyage.
 
-## 11.2 Enabling agents to call tools
+### 11.2 Enabling agents to call tools
 
 Now that we have our vector store retriever ready, the next step is to expose this retrieval capability as a tool the agent can use. This is where the concept of tool calling—a major advance in modern agent frameworks—enters the picture.
 
-## 11.2.1 From function calling to tool calling
+### 11.2.1 From function calling to tool calling
 
 LLMs like those from OpenAI initially introduced function calling—a mechanism that allows the model to request specific functions, passing structured arguments, based on the needs of a given prompt. This concept quickly evolved into the more general tool-calling protocol, now widely supported by major LLM providers. With tool calling, models can invoke not just custom functions but also a variety of built-in or external “tools,” handling everything from code execution to external API lookups.
 
@@ -9517,17 +9519,17 @@ This stepwise interplay between reasoning and acting embodies the core of the Re
 
 **NOTE** With the introduction of the OpenAI Responses API, the transition from function calling to tool calling has accelerated. The Responses API is designed specifically for structured tool use and has largely superseded the older Completion API for agentic applications.
 
-## 11.2.2 How tool calling works with LLMs
+### 11.2.2 How tool calling works with LLMs
 
 OpenAI’s tool calling supports several types of tools—including user-defined functions, code interpreters, and native capabilities such as web browsing. At a high level, when you register a tool with the LLM, you expose both the function signature (name and parameters) and a textual description. The model then decides, at runtime, when and how to use each tool based on the user’s input and the context of the conversation.
 
 In LangGraph, tools can be registered using either a class-based or a decoratorbased approach. We’ll use the decorator-based approach for clarity and conciseness. Let’s implement our semantic search tool as a function decorated with @tool, making it available to the agent for tool calling, as shown in the following listing.
 
-## Listing 11.3 LangGraph attribute-based tool definition
+### Listing 11.3 LangGraph attribute-based tool definition
 
 @tool def search\_travel\_info(query: str) -> str:
 
-## Defines the tool using the @tool decorator
+### Defines the tool using the @tool decorator
 
 """Search embedded Wikivoyage content for information about destinations in England.""" docs = ti\_retriever.invoke(query) top = docs[:4] if isinstance(docs, list) else docs return "\n---\n".join(
 
@@ -9539,13 +9541,13 @@ d.page\_content for d in top)
 
 This decorated function, search\_travel\_info(), is now recognized as a tool: it takes a user query, searches the vector store for relevant Wikivoyage content, and returns up to four top results as a single string. The @tool decorator ensures that the function’s name, description, and parameter schema are all available to the LLM for tool calling.
 
-## 11.2.3 Registering tools with the LLM
+### 11.2.3 Registering tools with the LLM
 
 To enable the agent to use our semantic search tool, we must register it with the LLM so that the model knows both the function’s signature and its intended purpose. In LangChain, this is achieved using the bind\_tools protocol, but it’s instructive to see how this works at the OpenAI API level first.
 
 With the introduction of the OpenAI Responses API, the way tools and functions are registered has become more standardized and explicit. Now you provide a structured definition of your tool—specifying its name, description, and parameter schema. The model can then return responses that explicitly request tool invocations, passing arguments as needed. For further details, you can consult the OpenAI function calling documentation ([https://mng.bz/Bzag](https://mng.bz/Bzag)).
 
-## EXAMPLE: MANUAL TOOL REGISTRATION WITH OPENAI API
+### EXAMPLE: MANUAL TOOL REGISTRATION WITH OPENAI API
 
 Suppose you wanted to expose our search\_travel\_info function directly to the OpenAI API (without using LangChain). You would define the tool’s schema as shown in listing 11.4. Note that this example is for illustration only and isn’t included in the book’s provided source code.
 
@@ -9616,15 +9618,15 @@ whether and when to use the tool
 
 In this example, you explicitly define the tool’s metadata and parameters and then pass it in the tools argument of your API call. When the model decides it needs to call search\_travel\_info, it will return a structured tool call in its response. Your application must then handle the invocation of the Python function, passing the model-generated arguments, and send the results back to the LLM if the conversation continues.
 
-## REGISTERING TOOLS IN LANGCHAIN
+### REGISTERING TOOLS IN LANGCHAIN
 
 LangChain automates much of this process. You simply define your tool as a decorated Python function (as you saw earlier in listing 11.3) and then register it with the LLM. You can see how this looks in code in the following listing.
 
 **Listing 11.5 Registering tools in LangChain**
 
-## TOOLS = [search\_travel\_info]
+### TOOLS = [search\_travel\_info]
 
-## llm\_model = ChatOpenAI(model="gpt-5-mini", use\_responses\_api=True) llm\_with\_tools = llm\_model.bind\_tools(TOOLS)
+### llm\_model = ChatOpenAI(model="gpt-5-mini", use\_responses\_api=True) llm\_with\_tools = llm\_model.bind\_tools(TOOLS)
 
 **Defines the tools list (in our case, only one tool)**
 
@@ -9632,7 +9634,7 @@ LangChain automates much of this process. You simply define your tool as a decor
 
 **GPT-5-mini model and the responses API**
 
-## Binds the tools to the LLM model, which will generate a response with the tool calls
+### Binds the tools to the LLM model, which will generate a response with the tool calls
 
 Here, we list the available tools (currently just search\_travel\_info), instantiate the gpt-5-mini chat model (with Responses API support), and use .bind\_tools(TOOLS) to expose those tools to the model for tool calling.
 
@@ -9640,17 +9642,17 @@ LangChain handles the translation between your Python code and the OpenAI functi
 
 **NOTE** If you’re using a model other than OpenAI, or you prefer not to use the Responses API, tool calling can still work—though the capabilities and structure of the responses may differ. The older Completion API is still available, but for most agentic use cases, the newer Responses API is recommended for its clarity, power, and alignment with evolving best practices.
 
-## 11.2.4 Agent state: Tracking the conversation
+### 11.2.4 Agent state: Tracking the conversation
 
 In our implementation, the agent’s state is simply a collection of LLM messages that track the entire conversation. This is defined as follows:
 
-## class AgentState(TypedDict):
+### class AgentState(TypedDict):
 
-# messages: Annotated[Sequence[BaseMessage], operator.add]
+## messages: Annotated[Sequence[BaseMessage], operator.add]
 
 Here, AgentState only contains the sequence of messages exchanged between the user, the agent, and any tool responses. This keeps the design simple.
 
-## 11.2.5 Executing tool calls
+### 11.2.5 Executing tool calls
 
 The core of the tool execution logic is implemented in a node that examines the LLM’s most recent message, extracts any tool calls requested by the model, and invokes the corresponding functions with the provided arguments. Each tool’s output is then wrapped in a message and appended to the conversation state. A simplified implementation is shown in the following listing.
 
@@ -9658,7 +9660,7 @@ The core of the tool execution logic is implemented in a node that examines the 
 
 This pattern allows the agent to handle multiple tool calls in a single step. The ToolsExecutionNode inspects the LLM’s latest response, invokes each requested tool by name, collects the results, and formats them for the next stage in the conversation. In a typical agent workflow, these tool results are sent back to the LLM, which incorporates the new information to either reason further or generate a direct answer to the user’s query.
 
-## The built-in ToolNode class
+### The built-in ToolNode class
 
 You usually won’t need to write this logic yourself in practice because LangGraph provides a built-in class, ToolNode, which performs the same function as our custom ToolsExecutionNode. For most applications, you can use
 
@@ -9668,11 +9670,11 @@ This saves you from having to implement the tools execution logic manually, stre
 
 Now that you understand how tool execution is managed, let’s explore how the agent, guided by the LLM, determines which tools to call—or whether it already has enough information to generate the final answer.
 
-## 11.2.6 The LLM node: Coordinating reasoning and action
+### 11.2.6 The LLM node: Coordinating reasoning and action
 
 Next, we add an LLM node to our LangGraph workflow, as shown in the following listing.
 
-## Listing 11.7 LLM node
+### Listing 11.7 LLM node
 
 def llm\_node(state: AgentState):
 
@@ -9682,7 +9684,7 @@ def llm\_node(state: AgentState):
 
 return {"messages": [response\_message]}
 
-## Returns the response message, which contains the tool call or the answer
+### Returns the response message, which contains the tool call or the answer
 
 This node takes the agent state (a list of messages) and forwards them to the LLM for processing. Because we’re using an LLM with tool calling enabled (llm\_with\_tools), the model automatically understands when to issue tool calls and when to produce a final answer:
 
@@ -9690,31 +9692,31 @@ This node takes the agent state (a list of messages) and forwards them to the LL
 
 The model returns either an AIMessage with a final answer in the content field, or additional tool calls in the tool\_calls field, depending on the situation. This flexible, reactive loop is at the heart of all modern agent implementations, and it’s what makes today’s LLM-based agents so capable.
 
-## 11.3 Assembling the agent graph
+### 11.3 Assembling the agent graph
 
 With our LLM node and tool execution node ready, the next step is to assemble them into a working agent graph. In LangGraph, an agent is structured as a directed graph, where each node represents a component (e.g., an LLM or a tool executor), and edges represent the possible flow of data and control between these nodes.
 
 The code in listing 11.8 demonstrates how we assemble our single-tool travel information agent as a graph. Each node in the graph corresponds to either the LLM or the tool execution logic.
 
-## Listing 11.8 Graph of the tool-based agent
+### Listing 11.8 Graph of the tool-based agent
 
-## builder = StateGraph(AgentState) builder.add\_node("llm\_node", llm\_node) builder.add\_node("tools", tools\_execution\_node)
+### builder = StateGraph(AgentState) builder.add\_node("llm\_node", llm\_node) builder.add\_node("tools", tools\_execution\_node)
 
-## Defines the graph builder Adds the LLM node and the tools node to the graph
+### Defines the graph builder Adds the LLM node and the tools node to the graph
 
 builder.add\_conditional\_edges("llm\_node",
 
 tools\_condition)
 
-## builder.add\_edge("tools", "llm\_node")
+### builder.add\_edge("tools", "llm\_node")
 
-## builder.set\_entry\_point("llm\_node") travel\_info\_agent = builder.compile()
+### builder.set\_entry\_point("llm\_node") travel\_info\_agent = builder.compile()
 
 **Adds the conditional edges to the graph to decide whether to execute the tool calls or return an answer and exit the graph**
 
 **Adds the edge from the**
 
-## 11.4 Understanding the agent graph structure
+### 11.4 Understanding the agent graph structure
 
 Our agent graph consists of two main nodes, as shown in figure 11.2: the LLM node, responsible for reasoning and generating tool calls, and the tools node, responsible for executing the requested tools and returning results. The flow of the conversation alternates between these two nodes, reflecting the ReAct pattern described earlier in this chapter.
 
@@ -9743,13 +9745,13 @@ the graph
 
 Figure 11.2 Conditional graph logic routes each user query through the LLM node and then dynamically directs flow to the tools node or ends the process, depending on whether tool calls are required.
 
-## 11.5 Running the agent chatbot: The Read-Eval-Print Loop
+### 11.5 Running the agent chatbot: The Read-Eval-Print Loop
 
 The final step in building our agent-powered chatbot is to implement the user interface—a simple loop that continuously accepts user questions and returns answers until the user chooses to exit. This classic pattern, known as a Read-Eval-Print Loop (REPL), is the main bridge between the user and your travel information agent.
 
 At a high level, the chat loop listens for input, wraps the user’s question in a message structure, invokes the agent graph, and prints the assistant’s reply. This interaction continues indefinitely, enabling a true conversational experience. The following listing shows how you can implement this chat loop in Python.
 
-## Listing 11.9 Chatbot REPL
+### Listing 11.9 Chatbot REPL
 
 def chat\_loop():
 
@@ -9761,7 +9763,7 @@ user\_input = input(
 
 {"exit", "quit"}:
 
-## Defines the chat loop
+### Defines the chat loop
 
 **Gets the user input**
 
@@ -9771,7 +9773,7 @@ break state = {"messages": [HumanMessage(content=user\_input)]} result = travel\
 
 **Invokes the graph with the** **initial state**
 
-## Creates the initial state with a HumanMessage containing the user input
+### Creates the initial state with a HumanMessage containing the user input
 
 ![](images/page_306_equation_18.jpg)
 
@@ -9787,19 +9789,19 @@ This loop welcomes the user, waits for their question, and continues processing 
 
 With this in place, you’re now ready to run your first agent-based chatbot. Try asking it about destinations or activities in Cornwall, and experience how the agent reasons, retrieves information, and converses, all within the framework you’ve just constructed, as we’re about to see.
 
-## 11.6 Executing a request
+### 11.6 Executing a request
 
 Now that your travel information agent is ready, let’s step through the agent in action by running and debugging your implementation. This hands-on walkthrough will show you how the agent orchestrates the flow between the LLM and the tool, helping you see the LangGraph framework in motion.
 
-## 11.6.1 Step-by-step debugging
+### 11.6.1 Step-by-step debugging
 
 Begin by opening your main\_01\_01.py file and running it in debug mode, using the Python debug configuration you set up in your launch.json earlier. To trace the agent’s flow, place breakpoints at the beginning of the following functions:
 
-##  search\_travel\_info()  ToolsExecutionNode.\_\_call\_\_()  llm\_node()
+###  search\_travel\_info()  ToolsExecutionNode.\_\_call\_\_()  llm\_node()
 
 Ready? Press F5 (or click the Play icon in your IDE), and let’s walk through the agent’s workflow together.
 
-## VECTOR STORE CREATION
+### VECTOR STORE CREATION
 
 When you start the script, you’ll see the vector store being created and populated with travel information. In your debug console, you’ll see the output similar to that in figure 11.3.
 
@@ -9807,31 +9809,31 @@ When you start the script, you’ll see the vector store being created and popul
 
 Figure 11.3 Output at startup during vector store creation
 
-## CHATBOT LOOP LAUNCH
+### CHATBOT LOOP LAUNCH
 
 Next, the chatbot loop starts up, waiting for your input:
 
-## UK Travel Assistant (type 'exit' to quit) You:
+### UK Travel Assistant (type 'exit' to quit) You:
 
 Enter your question, and press Enter:
 
-# You: Suggest three towns with a nice beach in Cornwall
+## You: Suggest three towns with a nice beach in Cornwall
 
-## LLM NODE ACTIVATION
+### LLM NODE ACTIVATION
 
 Your breakpoint inside llm\_node() will trigger. Inspect state["messages"]:
 
-## HumanMessage (content='Suggest three towns with a nice beach in Cornwall', additional\_kwargs={}, response\_metadata={})
+### HumanMessage (content='Suggest three towns with a nice beach in Cornwall', additional\_kwargs={}, response\_metadata={})
 
 Step over (press F10) to the next line to send this message to the LLM. Because the LLM is configured for tool calling, examine the resulting response\_message:
 
-## AIMessage(content=[],... tool\_calls=[
+### AIMessage(content=[],... tool\_calls=[
 
 {'name': 'search\_travel\_info', 'args': {'query': 'beach towns in Cornwall'}, 'id': 'call\_L4PwmeyLkrkYX2PfC2gY6ri6', 'type': 'tool\_call'}, {'name': 'search\_travel\_info', 'args': {'query': 'best beaches in Cornwall'}, 'id': 'call\_XPNctNtyIKVetJa3ruM9z7d5', 'type': 'tool\_call'}, {'name': 'search\_travel\_info', 'args': {'query': 'top seaside towns Cornwall'}, 'id': 'call\_RAWMLwdFVALuIbJxWKfta5yp', 'type': 'tool\_call'}],...)
 
 Here, the LLM has generated three tool calls—each targeting your semantic search tool with a slightly different query. Notice how the model rewrites the queries to maximize information coverage, as discussed in chapter 9. You don’t need to manually handle query rewriting—the LLM handles it.
 
-## TOOLS EXECUTION NODE
+### TOOLS EXECUTION NODE
 
 Continue execution (press F5). The list of tool calls is added to the message list. The conditional edge’s tools\_condition detects tool calls, routing execution to Tools-ExecutionNode.\_\_call\_\_(). Your breakpoint will trigger there.
 
@@ -9841,15 +9843,15 @@ Next, inspect state["messages"]:
 
 The last message (from the LLM) has no content (the LLM hasn’t answered yet because it needs more information), but it contains the tool calls that must be executed. The node extracts these, then iterates through each one, extracting the tool name and arguments, and invokes the corresponding tool:
 
-## result = tool.invoke(tool\_args)
+### result = tool.invoke(tool\_args)
 
 Step through this to watch search\_travel\_info() execute. Each semantic search result (a document returned from the vector store) is collected as a ToolMessage and added to the list for the next LLM step.
 
-## TOOL CALL RESULTS PASSED BACK TO LLM
+### TOOL CALL RESULTS PASSED BACK TO LLM
 
 Continue (press F5), and you’ll return to llm\_node(). Now state["messages"] contains your original question, the LLM’s tool call instructions, and the results from each tool execution:
 
-## \[HumanMessage(content='Suggest three towns with a nice beach in Cornwall', additional\_kwargs={}, response\_metadata={}),
+### \[HumanMessage(content='Suggest three towns with a nice beach in Cornwall', additional\_kwargs={}, response\_metadata={}),
 
 AIMessage(content=\[], ...
 
@@ -9857,17 +9859,17 @@ tool\_calls=\[{'name': 'search\_travel\_info', 'args': {'query': 'beach towns in
 
 The content of each tool message gives the LLM the facts it needs to synthesize a final answer. Step over the following line:
 
-# response\_message = llm\_with\_tools.invoke(current\_messages)
+## response\_message = llm\_with\_tools.invoke(current\_messages)
 
 Inspect response\_message: AIMessage(content=\[{'type': 'text', 'text': "Three towns in Cornwall with nice beaches are:\n\n1. Newquay - Known as the UK's surfing capital with popular beaches like Fistral Beach.\n2. St Ives - A picturesque town with beautiful sandy beaches.\n3. Falmouth - Located on the south coast with beaches like Gyllyngvase beach.\n\nThese towns offer great beach experiences along with other attractions.", 'annotations': \[]}], ...)
 
 Now the content field is populated with the LLM’s answer. The tool\_calls field is gone—the LLM no longer needs external tools and has synthesized a response.
 
-## COMPLETING THE REQUEST
+### COMPLETING THE REQUEST
 
 As execution leaves llm\_node(), the tools\_condition on the conditional edge checks for further tool calls. Finding none, it ends the conversation. When your main invocation returns
 
-## result = travel\_info\_agent.invoke(state)
+### result = travel\_info\_agent.invoke(state)
 
 the result.messages list concludes with the final AIMessage containing the answer:
 
@@ -9883,21 +9885,21 @@ AIMessage(content=[{'type': 'text', 'text': "Three towns in Cornwall with nice b
 
 the chatbot will now display the answer and prompt for your next question:
 
-## UK Travel Assistant (type 'exit' to quit) You: Suggest three towns with a nice beach in Cornwall Assistant: [{'type': 'text', 'text': "Three towns in Cornwall with nice beaches are:\n\n1. Newquay - Known as the UK's surfing capital with popular
+### UK Travel Assistant (type 'exit' to quit) You: Suggest three towns with a nice beach in Cornwall Assistant: [{'type': 'text', 'text': "Three towns in Cornwall with nice beaches are:\n\n1. Newquay - Known as the UK's surfing capital with popular
 
 beaches like Fistral Beach.\n2. St Ives - A picturesque town with beautiful sandy beaches.\n3. Falmouth - Located on the south coast with beaches like
 
 Gyllyngvase beach.\n\nThese towns offer great beach experiences along with other attractions.", 'annotations': []}]
 
-## You:
+### You:
 
 You’ve now observed, step-by-step, how your agent processes a user request: interpreting the question, generating tool calls, executing them, and synthesizing a final, wellinformed answer. This debug-driven walkthrough offers deep insight into the mechanics of agentic reasoning and action in LangGraph.
 
-# 11.7 Expanding your agent: Adding a weather forecast tool
+## 11.7 Expanding your agent: Adding a weather forecast tool
 
 So far, our agent has been able to answer travel-related queries using semantic search over curated travel content. But real-world travel advice often depends on dynamic, real-time information—like the weather! In this section, you’ll learn how to extend your agent by adding a second tool, enabling it to respond with context-aware answers based on current conditions.
 
-## 11.7.1 Implementing a mock weather service
+### 11.7.1 Implementing a mock weather service
 
 To illustrate the process, start by copying your main\_01\_01.py file to a new script called main\_02\_01.py. This will help you track each evolutionary step in your agent’s development.
 
@@ -9919,11 +9921,11 @@ weather=weather, temperature=temperature)
 
 This mock service chooses a random weather condition and temperature within a typical summer range for Cornwall. Later, you can swap this out for a real-world weather API if desired.
 
-## 11.7.2 Creating the weather forecast tool
+### 11.7.2 Creating the weather forecast tool
 
 With the mock service in place, the next step is to create a tool that wraps it, making weather data available to the agent. Here’s how you can define the tool function and add it to your agent’s toolkit:
 
-## @tool
+### @tool
 
 def weather\_forecast(town: str) -> dict:
 
@@ -9935,7 +9937,7 @@ return forecast
 
 The weather\_forecast tool provides a mock weather forecast for a given town. When called with a town name, it returns a dictionary containing the weather conditions (e.g., sunny, foggy, rainy, or windy) and temperature for that location. If no data is available, it returns an error message instead. This tool allows the agent to incorporate simulated real-time weather information into its responses.
 
-## 11.7.3 Updating the agent for multi-tool support
+### 11.7.3 Updating the agent for multi-tool support
 
 Finally, make sure your LLM model is set up to use tool calling and recognizes both available tools:
 
@@ -9953,45 +9955,45 @@ TOOLS = [search\_travel\_info, weather\_forecast] llm\_model = ChatOpenAI(model=
 
 With this setup, your agent is now equipped to handle both travel queries and weather checks, giving it the foundation to provide much more accurate and useful responses. In the next sections, you’ll see how to guide the LLM to use both tools effectively, and you’ll observe the agent’s new capabilities in action. This workflow not only shows how to extend your agent’s toolset but also demonstrates the modular, incremental approach that makes agentic systems with LangGraph and LangChain so powerful.
 
-## 11.8 Executing the multi-tool agent
+### 11.8 Executing the multi-tool agent
 
 With your weather forecast tool registered, your agent can now synthesize answers that combine travel information and real-time weather conditions. The beauty of this modular approach is that adding a new tool requires no changes to your agent’s graph structure. All orchestration is handled by the LLM and the tool-calling protocol.
 
-## 11.8.1 Running the multi-tool agent (initial behavior)
+### 11.8.1 Running the multi-tool agent (initial behavior)
 
 Let’s put the new capabilities to the test. Set the same breakpoints as before— especially in the tool execution and LLM nodes—and add a breakpoint at the start of weather\_forecast(). Run main\_02\_01.py in debug mode (press F5), and enter the following prompt:
 
-## You: Suggest two Cornwall beach towns with nice weather
+### You: Suggest two Cornwall beach towns with nice weather
 
 After submitting your query, your first breakpoint will hit in llm\_node(). Step through to the last line, and inspect the value of response\_message.tool\_calls:
 
-# [{'name': 'weather\_forecast', 'args': {'town': 'Newquay'}, 'id': 'call\_3nIgMLIFgMZBvVvrTHbRh2lj', 'type': 'tool\_call'}, {'name': 'weather\_forecast', 'args': {'town': 'Falmouth'}, 'id': 'call\_Qfv5ENGOXhEUUcAAEamDyoQU', 'type': 'tool\_call'}]
+## [{'name': 'weather\_forecast', 'args': {'town': 'Newquay'}, 'id': 'call\_3nIgMLIFgMZBvVvrTHbRh2lj', 'type': 'tool\_call'}, {'name': 'weather\_forecast', 'args': {'town': 'Falmouth'}, 'id': 'call\_Qfv5ENGOXhEUUcAAEamDyoQU', 'type': 'tool\_call'}]
 
 Here, the LLM has simply picked two towns it “knows” (Newquay and Falmouth) and asked for their weather (you might get a different combination of towns), without consulting your semantic search tool at all. This is typical of a model using its internal knowledge base rather than the tools provided—something we want to avoid for reliability and accuracy.
 
 Why does this happen? The LLM is acting on its pretraining and defaulting to what it already “knows” about Cornwall, rather than querying your up-to-date data.
 
-## 11.8.2 Improving LLM tool usage with system guidance
+### 11.8.2 Improving LLM tool usage with system guidance
 
 To nudge the LLM toward tool use and away from hallucinations, let’s make its instructions and tool descriptions clearer. Make a copy of your script as main\_02\_02.py, and update the tool definitions by adding a description of each tool:
 
-## @tool(description="""Search travel information about destinations in England.""") def search\_travel\_info(query: str) -> str:
+### @tool(description="""Search travel information about destinations in England.""") def search\_travel\_info(query: str) -> str:
 
 ...
 
-## @tool(description="Get the weather forecast, given a town name.") def weather\_forecast(town: str) -> dict:
+### @tool(description="Get the weather forecast, given a town name.") def weather\_forecast(town: str) -> dict:
 
 ...
 
 Next, introduce a guiding SystemMessage in your llm\_node():
 
-## system\_message = SystemMessage(content="""You are a helpful assistant
+### system\_message = SystemMessage(content="""You are a helpful assistant
 
 that can search travel information and get the weather forecast. Only use the tools to find the information you need (including town names).""") current\_messages.append(system\_message)
 
 You can see the amended llm\_node() function in the following listing.
 
-## Listing 11.11 Guiding tool selection
+### Listing 11.11 Guiding tool selection
 
 def llm\_node(state: AgentState):
 
@@ -10015,9 +10017,9 @@ return {"messages": [response\_message]}
 
 **to the current messages**
 
-## Adds a system message to the current messages to set the behavior of the assistant
+### Adds a system message to the current messages to set the behavior of the assistant
 
-## Invokes the LLM model with the
+### Invokes the LLM model with the
 
 **current messages. The LLM will decide whether to call the search tool or return an answer.**
 
@@ -10045,9 +10047,9 @@ From the ToolMessage, the LLM now receives a list of possible beach towns from y
 
 Next, as you step through and reach llm\_node() again, the LLM will issue calls for the weather forecast in two of these towns:
 
-## AIMessage(content=[], ..., tool\_calls=[
+### AIMessage(content=[], ..., tool\_calls=[
 
-# {'name': 'weather\_forecast', 'args': {'town': 'Newquay'}, 'id': 'call\_OoDb7UwfrWF8c79DrfK2w9mp', 'type': 'tool\_call'}, {'name': 'weather\_forecast', 'args': {'town': 'St Ives'}, 'id':
+## {'name': 'weather\_forecast', 'args': {'town': 'Newquay'}, 'id': 'call\_OoDb7UwfrWF8c79DrfK2w9mp', 'type': 'tool\_call'}, {'name': 'weather\_forecast', 'args': {'town': 'St Ives'}, 'id':
 
 'call\_4Q4IaMIU9qO6sgfp4ls2Lwxw', 'type': 'tool\_call'}], ...)
 
@@ -10059,7 +10061,7 @@ ToolMessage(content='{"town": "Newquay", "weather": "foggy", "temperature": 20}'
 
 What if the weather isn’t good? If the weather is less than ideal in those towns, continue to the next LLM response, and you’ll see the following:
 
-## AIMessage(content=[], ..., tool\_calls=[
+### AIMessage(content=[], ..., tool\_calls=[
 
 {'name': 'weather\_forecast', 'args': {'town': 'Perranporth'}, 'id': 'call\_LOqaMnreszfHb5vItFCapRSk', 'type': 'tool\_call'}, {'name': 'weather\_forecast', 'args': {'town': 'Falmouth'}, 'id':
 
@@ -10071,81 +10073,81 @@ AIMessage(content=[{'type': 'text', 'text': 'Two beach towns in Cornwall with ni
 
 This appears to the user as
 
-## UK Travel Assistant (type 'exit' to quit)
+### UK Travel Assistant (type 'exit' to quit)
 
-# You: Suggest two Cornwall beach towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall with nice weather currently are:\n\n1. Perranporth - The weather is sunny with a temperature of 31°C.\n2. Falmouth - The weather is windy but still warm with a temperature of 28°C.\n\nWould you like more information about these towns or other beach towns in Cornwall?', 'annotations': []}]
+## You: Suggest two Cornwall beach towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall with nice weather currently are:\n\n1. Perranporth - The weather is sunny with a temperature of 31°C.\n2. Falmouth - The weather is windy but still warm with a temperature of 28°C.\n\nWould you like more information about these towns or other beach towns in Cornwall?', 'annotations': []}]
 
 In summary, by enhancing tool descriptions and providing explicit instructions via system prompts, you can guide the LLM to chain tool use in a multi-step, fact-grounded workflow—first searching for beach towns, then filtering by real-time weather. This produces answers that are both dynamic and reliable.
 
 **EXERCISE** Try replacing the mock weather tool with a real API, such as Open-WeatherMap, using LangChain’s OpenWeatherMap integration. This will make your agent truly real time!
 
-## 11.9 Using prebuilt components for rapid development
+### 11.9 Using prebuilt components for rapid development
 
 Up to this point, you’ve built an agent from the ground up: wiring together the graph, orchestrating tool calls, and stepping through every detail in the debugger. You now have a solid grasp of how tool calling works under the hood.
 
 However, for most production scenarios, you’ll want to reduce boilerplate and move faster—while still retaining transparency and observability when needed. The LangGraph library provides prebuilt agent components, such as the ReAct agent, that encapsulate much of this orchestration logic for you. Now let’s see how dramatically you can simplify your agent by switching to a prebuilt approach.
 
-## 11.9.1 Refactoring to use the LangGraph ReAct agent
+### 11.9.1 Refactoring to use the LangGraph ReAct agent
 
 Start by copying your previous script (main\_02\_02.py) to a new file: main\_03\_01.py. This refactoring not only removes low-level orchestration code but also ensures that your agent follows a proven, well-tested interaction pattern designed specifically for reliable tool use.
 
-## IMPORTING THE REMAININGSTEPS UTILITY
+### IMPORTING THE REMAININGSTEPS UTILITY
 
 At the top of your script, add the following import:
 
-## from langgraph.managed.is\_last\_step import RemainingSteps
+### from langgraph.managed.is\_last\_step import RemainingSteps
 
-## REMOVING MANUAL TOOL BINDING
+### REMOVING MANUAL TOOL BINDING
 
 You can now delete the line where you bound tools to the LLM:
 
-## llm\_with\_tools = llm\_model.bind\_tools(TOOLS)
+### llm\_with\_tools = llm\_model.bind\_tools(TOOLS)
 
 The prebuilt agent will handle this for you internally.
 
-## UPDATING THE AGENTSTATE
+### UPDATING THE AGENTSTATE
 
 Modify your AgentState definition to include a remaining\_steps field. This field allows the agent to manage how many tool-calling rounds are left in a controlled way:
 
-## class AgentState(TypedDict): messages: Annotated[Sequence[BaseMessage], operator.add] remaining\_steps: RemainingSteps
+### class AgentState(TypedDict): messages: Annotated[Sequence[BaseMessage], operator.add] remaining\_steps: RemainingSteps
 
-## REMOVING NODE AND GRAPH CONSTRUCTION
+### REMOVING NODE AND GRAPH CONSTRUCTION
 
 Now for the biggest simplification: delete your custom ToolsExecutionNode and llm\_node, as well as any explicit graph wiring code. Replace it all with a single instantiation of the built-in LangGraph ReAct agent:
 
-## travel\_info\_agent = create\_react\_agent(model=llm\_model, tools=TOOLS, state\_schema=AgentState, prompt="""You are a helpful assistant that can search travel information and get the weather forecast. Only use the tools to find the information you need (including town names).""")
+### travel\_info\_agent = create\_react\_agent(model=llm\_model, tools=TOOLS, state\_schema=AgentState, prompt="""You are a helpful assistant that can search travel information and get the weather forecast. Only use the tools to find the information you need (including town names).""")
 
 That’s it! The ReAct agent now orchestrates the flow, tool calling, and synthesis for you.
 
-## 11.9.2 Running the prebuilt agent
+### 11.9.2 Running the prebuilt agent
 
 When you run main\_03\_01.py and ask your usual test question
 
-# You: Suggest two Cornwall beach towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall with nice weather are:\n\n1. St Ives - It has sunny weather with a temperature around 26°C.\n2. Newquay - It also enjoys sunny weather with a temperature around 22°C.\n\nBoth towns are popular for their beautiful beaches and pleasant
+## You: Suggest two Cornwall beach towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall with nice weather are:\n\n1. St Ives - It has sunny weather with a temperature around 26°C.\n2. Newquay - It also enjoys sunny weather with a temperature around 22°C.\n\nBoth towns are popular for their beautiful beaches and pleasant
 
-## weather.', 'annotations': []}]
+### weather.', 'annotations': []}]
 
 you get the correct, grounded answer—with much less code.
 
-## 11.9.3 Observing and debugging with LangSmith
+### 11.9.3 Observing and debugging with LangSmith
 
 A common concern when switching to high-level abstractions is loss of visibility: How do you know the agent is actually following the right reasoning steps? While you can still debug tool functions directly, the flow inside the agent itself is less exposed. This is where LangSmith comes in. LangSmith enables full tracing and inspection of agent behavior, including tool calls, LLM reasoning, and intermediate states.
 
-## 11.9.4 Enabling LangSmith tracing
+### 11.9.4 Enabling LangSmith tracing
 
 To enable tracing, add the following lines to your .env file:
 
-## LANGSMITH\_TRACING=true LANGSMITH\_ENDPOINT="https://api.smith.langchain.com"
+### LANGSMITH\_TRACING=true LANGSMITH\_ENDPOINT="https://api.smith.langchain.com"
 
-## LANGSMITH\_API\_KEY="&lt;your-langsmith-api-key&gt;" LANGSMITH\_PROJECT="langchain-in-action-react-agent"
+### LANGSMITH\_API\_KEY="&lt;your-langsmith-api-key&gt;" LANGSMITH\_PROJECT="langchain-in-action-react-agent"
 
 After rerunning your application and submitting a question, you can log into Lang-Smith ([https://smith.langchain.com](https://smith.langchain.com)):
 
-# 1 Select Tracing Projects in the Observability menu (left-hand sidebar).
+## 1 Select Tracing Projects in the Observability menu (left-hand sidebar).
 
 2 Click your project (langchain-in-action-react-agent) in the right-hand panel.
 
-## 3 Open the latest trace.
+### 3 Open the latest trace.
 
 You’ll see the full execution trace, as shown in figure 11.4.
 
@@ -10157,7 +10159,7 @@ The LangSmith graphical trace shows every tool call, every LLM step, and the flo
 
 In summary, by combining prebuilt LangGraph agent components with Lang-Smith for observability, you can quickly build robust, production-ready agentic applications—while still maintaining full transparency and control when needed. This workflow has become the foundation for many modern AI agent systems in real-world use today.
 
-## Summary
+### Summary
 
  LangGraph builds agents using node-based architecture (explicit graphs with hardcoded conditional routing) or ReAct agents (built-in reasoning-action loops with automatic tool selection).  Tool registration defines Python functions with type hints and docstrings that LLMs can discover and invoke. The docstring becomes the tool description that guides LLM selection.  The LLM reads tool descriptions and decides which to call based on the user’s question. Write clear, specific tool descriptions that explain when to use each tool and what inputs it expects.  State inspection reveals which tool the LLM chose, what arguments it passed, what the tool returned, and how the agent used that output to continue or conclude. This aids in debugging and refinement.  Tool descriptions must specify input parameters, expected outputs, and when to use the tool. For example: "search\_customer(name: str) -> dict: Finds customer records by name. Use when user asks about specific customer details."
 
@@ -10165,9 +10167,9 @@ In summary, by combining prebuilt LangGraph agent components with Lang-Smith for
 
  Tool selection depends on description quality. Test descriptions by running sample queries and checking if the agent selects the correct tool. Revise descriptions that cause selection errors.  Implement custom error handling in tools by wrapping tool logic in try-except and returning structured error messages such as {"error": "Customer not found", "details": "..."}.
 
-## Multi-agent systems
+### Multi-agent systems
 
-## This chapter covers
+### This chapter covers
 
  Connecting tools to data sources
 
@@ -10187,11 +10189,11 @@ The accommodation booking agent will empower users to book lodgings from two dif
 
 Once we have our new agent in place, we’ll combine it with the travel information agent from the previous chapter. The result will be a unified, multi-agent travel assistant capable of fielding a wide variety of travel-related queries, handling both information requests and accommodation bookings, and even combining both for a more streamlined experience. Let’s begin by constructing our new accommodation booking agent.
 
-## 12.1 Building an accommodation booking agent
+### 12.1 Building an accommodation booking agent
 
 To build a practical, helpful travel assistant, we need more than just information retrieval—we need the ability to act. In this section, we’ll develop an accommodation booking agent from the ground up, starting by building the tools it needs: one for hotel bookings based on a local room availability database, and another for B&B bookings from an external REST API. By the end of this section, you’ll have a ReActstyle agent that can check and book both hotel and B&B rooms in Cornwall.
 
-## 12.1.1 Hotel booking tool
+### 12.1.1 Hotel booking tool
 
 Let’s start by creating the hotel booking tool. To enable our agent to retrieve hotel offers and availability, we’ll use LangChain’s SQL Database toolkit, which exposes a SQL database as a set of agent tools. This toolkit makes it straightforward for an agent to run queries, retrieve hotel details, and check room availability—all through tool calls, without needing to write raw SQL in your prompts.
 
@@ -10201,45 +10203,45 @@ The hotel data, including current offers and availability, is stored in a local 
 
 First, copy the latest script, main\_03\_01.py, to a new script, main\_04\_01.py. Then, pre-
 
-## pare your environment by following these steps:
+### pare your environment by following these steps:
 
-## 1 Create a folder named hotel\_db.
+### 1 Create a folder named hotel\_db.
 
 2 Place the provided SQL schema file cornwall\_hotels\_schema.sql into that folder.
 
 3 Open a plain Command Prompt (inside Visual Studio Code [VS Code] or standalone using cmd from the Windows search box), navigate to the folder, and create the database with the following (I’ve omitted the root of the ch11 folder for convenience):
 
-## \ch11>cd hotel\_db
+### \ch11>cd hotel\_db
 
 \ch11\hotel\_db>sqlite3 cornwall\_hotels.db < cornwall\_hotels\_schema.sql Now let’s check that the database is working. Open the SQLite shell:
 
-## \ch11\hotel\_db>sqlite3 cornwall\_hotels.db
+### \ch11\hotel\_db>sqlite3 cornwall\_hotels.db
 
 Within the SQLite shell, run these queries to verify your setup:
 
-## sqlite> .tables
+### sqlite> .tables
 
-## sqlite> SELECT \* FROM hotels;
+### sqlite> SELECT \* FROM hotels;
 
-## sqlite> SELECT \* FROM hotel\_room\_offers;
+### sqlite> SELECT \* FROM hotel\_room\_offers;
 
 With the database ready, let’s move on to the Python implementation. Import the necessary LangChain SQL integration libraries:
 
-# from langchain\_community.utilities.sql\_database import SQLDatabase from langchain\_community.agent\_toolkits import SQLDatabaseToolkit
+## from langchain\_community.utilities.sql\_database import SQLDatabase from langchain\_community.agent\_toolkits import SQLDatabaseToolkit
 
 Instantiate the SQLite database:
 
-## hotel\_db = SQLDatabase.from\_uri("sqlite:///hotel\_db/cornwall\_hotels.db")
+### hotel\_db = SQLDatabase.from\_uri("sqlite:///hotel\_db/cornwall\_hotels.db")
 
 Now create an instance of the SQL Database toolkit:
 
-## hotel\_db\_toolkit = SQLDatabaseToolkit(db=hotel\_db, llm=llm\_model)
+### hotel\_db\_toolkit = SQLDatabaseToolkit(db=hotel\_db, llm=llm\_model)
 
 That’s it! Now you can access the toolkit’s tools with
 
-## hotel\_db\_toolkit\_tools = hotel\_db\_toolkit.get\_tools()
+### hotel\_db\_toolkit\_tools = hotel\_db\_toolkit.get\_tools()
 
-## 12.1.2 B&B booking tool
+### 12.1.2 B&B booking tool
 
 Next, let’s create a B&B booking tool. This tool will retrieve B&B room availability from a REST service. For development and testing, we’ll mock this service.
 
@@ -10249,13 +10251,13 @@ Listing 12.1 BnBBookingService class BnBBookingService:
 
 **Defines the B&B availability tool**
 
-## @staticmethod
+### @staticmethod
 
 def get\_offers\_near\_town(town: str, num\_rooms: int) \ Calls the B&B booking service to get the offers -> List[BnBOffer]:
 
 ![](images/page_323_equation_2.jpg)
 
-## {"bnb\_id": 1, "bnb\_name": "Seaside BnB", "town": "Newquay", "available\_rooms": 3, "price\_per\_room": 80.0}, {"bnb\_id": 2, "bnb\_name": "Surfside Guesthouse", "town": "Newquay", "available\_rooms": 2, "price\_per\_room": 85.0}, # Falmouth {"bnb\_id": 3, "bnb\_name": "Harbour View BnB", "town": "Falmouth", "available\_rooms": 4, "price\_per\_room": 78.0}, {"bnb\_id": 4, "bnb\_name": "Seafarer's Rest", "town": "Falmouth", "available\_rooms": 1, "price\_per\_room": 90.0},,... # Port Isaac {"bnb\_id": 27, "bnb\_name": "Port Isaac View BnB", "town": "Port Isaac", "available\_rooms": 2, "price\_per\_room": 99.0},
+### {"bnb\_id": 1, "bnb\_name": "Seaside BnB", "town": "Newquay", "available\_rooms": 3, "price\_per\_room": 80.0}, {"bnb\_id": 2, "bnb\_name": "Surfside Guesthouse", "town": "Newquay", "available\_rooms": 2, "price\_per\_room": 85.0}, # Falmouth {"bnb\_id": 3, "bnb\_name": "Harbour View BnB", "town": "Falmouth", "available\_rooms": 4, "price\_per\_room": 78.0}, {"bnb\_id": 4, "bnb\_name": "Seafarer's Rest", "town": "Falmouth", "available\_rooms": 1, "price\_per\_room": 90.0},,... # Port Isaac {"bnb\_id": 27, "bnb\_name": "Port Isaac View BnB", "town": "Port Isaac", "available\_rooms": 2, "price\_per\_room": 99.0},
 
 {"bnb\_id": 28, "bnb\_name": "Fisherman's Cottage BnB", "town": "Port Isaac", "available\_rooms": 2, "price\_per\_room": 101.0}, # Fowey {"bnb\_id": 29, "bnb\_name": "Fowey Quay BnB", "town": "Fowey", "available\_rooms": 2, "price\_per\_room": 94.0}, {"bnb\_id": 30, "bnb\_name": "Riverside Rest BnB", "town": "Fowey", "available\_rooms": 2, "price\_per\_room": 96.0},
 
@@ -10291,7 +10293,7 @@ return [{"error": f"No available BnBs found ➥in {destination} for {num\_rooms}
 
 return offers return offers
 
-## 12.1.3 ReAct accommodation booking agent
+### 12.1.3 ReAct accommodation booking agent
 
 With both the hotel and B&B booking tools ready, it’s time to build the ReAct accommodation booking agent. This agent will use both tools in response to user requests. If the user doesn’t specify a preference, the agent will search both hotels and B&Bs for available rooms:
 
@@ -10301,7 +10303,7 @@ With both the hotel and B&B booking tools ready, it’s time to build the ReAct 
 
 accommodation\_booking\_agent = create\_react\_agent(model=llm\_model, tools=BOOKING\_TOOLS, state\_schema=AgentState,
 
-## Creates the accommodation booking agent
+### Creates the accommodation booking agent
 
 prompt="""You are a helpful assistant that can check hotel and BnB room availability and price for a destination in Cornwall. You can use the tools to
 
@@ -10315,13 +10317,13 @@ You can now try out the agent by replacing the agent line in chat\_loop() with
 
 Let’s run the main\_04\_01.py script in debug mode and ask the following question:
 
-## UK Travel Assistant (type 'exit' to quit)
+### UK Travel Assistant (type 'exit' to quit)
 
 You: Are there any hotel or BnB rooms available in Penzance?
 
 After you press Enter, you might see an answer similar to the following (I’m reporting only the context of the text property):
 
-# I have found Penzance Pier BnB with available rooms at £95 per room, and Cornish Charm BnB with 3 available rooms at £87 per room. For hotels, Penzance Palace has 3 available rooms with prices of £130 for a single room and £200 for a double room. Would you like to book a room or need
+## I have found Penzance Pier BnB with available rooms at £95 per room, and Cornish Charm BnB with 3 available rooms at £87 per room. For hotels, Penzance Palace has 3 available rooms with prices of £130 for a single room and £200 for a double room. Would you like to book a room or need
 
 more information?
 
@@ -10331,37 +10333,37 @@ At this point, your accommodation booking agent is working as expected. It’s s
 
 Although you now have both a travel information agent and an accommodation booking agent, they are still disconnected. You can use either one or the other but not both in a unified experience. In the next section, we’ll build a multi-agent travel assistant that brings these capabilities together, providing a seamless experience for travel planning and accommodation booking.
 
-## 12.2 Building a router-based travel assistant
+### 12.2 Building a router-based travel assistant
 
 So far, we’ve developed two independent agents—a travel information agent and an accommodation booking agent—each with specialized capabilities. While this modular approach is powerful, it raises an essential design question: How can we combine these agents to deliver a seamless user experience—one that can answer travel information queries and handle accommodation bookings in a single conversation?
 
 A common and effective solution is to introduce a router agent. This agent acts as an intelligent entry point: it receives the user’s message, determines which specialized agent should handle the request, and dispatches the task accordingly.
 
-## 12.2.1 Designing the router agent
+### 12.2.1 Designing the router agent
 
 To implement our multi-agent travel assistant, begin by copying your previous script, main\_04\_01.py, to main\_05\_01.py. Next, we need to bring in some extra libraries to support graph-based workflows:
 
-## from langgraph.graph import StateGraph, END from langgraph.types import Command
+### from langgraph.graph import StateGraph, END from langgraph.types import Command
 
 The next step is to clearly define the set of agents available for routing. We do this by declaring an enumeration for the two agent types:
 
-## class AgentType(str, Enum):
+### class AgentType(str, Enum):
 
 ![](images/page_325_equation_11.jpg)
 
 To ensure our router agent receives clear and structured decisions from the LLM, we define a Pydantic model that captures the LLM’s output—specifying which agent should handle each query:
 
-## class AgentTypeOutput(BaseModel): agent: AgentType = Field(...,
+### class AgentTypeOutput(BaseModel): agent: AgentType = Field(...,
 
-# description="Which agent should handle the query?")
+## description="Which agent should handle the query?")
 
 By configuring the OpenAI LLM client to produce responses in this structured format, we eliminate any need for string parsing or manual postprocessing:
 
-## llm\_router = llm\_model.with\_structured\_output(AgentTypeOutput)
+### llm\_router = llm\_model.with\_structured\_output(AgentTypeOutput)
 
 The router will always produce a result of either travel\_info\_agent or accommodation\_booking\_agent.
 
-## 12.2.2 Routing logic
+### 12.2.2 Routing logic
 
 The heart of the router agent is its system prompt, which concisely instructs the LLM how to classify each user request:
 
@@ -10385,17 +10387,17 @@ With this system prompt, the router agent evaluates each user input and decides 
 
 If you examine the implementation in listing 12.3, you’ll notice that the router extracts the user’s message and submits it to the LLM along with the system prompt. The LLM returns a structured output of type AgentTypeOutput, which contains the agent name to which the request should be routed. The router then uses a Command to redirect the conversation flow to the selected agent node in the graph. In simple workflows like this one, the Command can hand off the unchanged state to the new node, but it also allows for state updates in more complex flows.
 
-## 12.2.3 Building the multi-agent graph
+### 12.2.3 Building the multi-agent graph
 
 At this point, you have all the components needed to assemble the graph-based multi-agent system. You can see the graph implementation in the following listing.
 
-## Listing 12.4 Router-based multi-agent travel assistant graph
+### Listing 12.4 Router-based multi-agent travel assistant graph
 
-## graph = StateGraph(AgentState) graph.add\_node("router\_agent", router\_agent\_node) graph.add\_node("travel\_info\_agent", travel\_info\_agent)
+### graph = StateGraph(AgentState) graph.add\_node("router\_agent", router\_agent\_node) graph.add\_node("travel\_info\_agent", travel\_info\_agent)
 
 **Defines the graph**
 
-## Adds the router agent node
+### Adds the router agent node
 
 graph.add\_node("accommodation\_booking\_agent", accommodation\_booking\_agent)
 
@@ -10403,9 +10405,9 @@ graph.add\_node("accommodation\_booking\_agent", accommodation\_booking\_agent)
 
 **Adds the accommodation booking agent node**
 
-## graph.add\_edge("travel\_info\_agent", END) graph.add\_edge("accommodation\_booking\_agent", END)
+### graph.add\_edge("travel\_info\_agent", END) graph.add\_edge("accommodation\_booking\_agent", END)
 
-## Adds the edge from the travel info agent to the end
+### Adds the edge from the travel info agent to the end
 
 graph.set\_entry\_point("router\_agent") **Sets the entry** travel\_assistant = graph.compile() **point to the router agent**
 
@@ -10446,7 +10448,7 @@ tool        End
 
 As the diagram shows, this is a hybrid architecture. At the top, the system exhibits a deterministic, workflow-driven routing logic. At the lower level, each specialist agent uses its own set of tools (e.g., travel data APIs or accommodation booking interfaces) and follows a tool-based decision process, which is inherently more flexible and dynamic.
 
-## 12.2.4 Trying out the router agent
+### 12.2.4 Trying out the router agent
 
 To see the system in action, run your multi-agent travel assistant by starting main\_05\_01.py in debug mode, and try the following two user queries:
 
@@ -10470,7 +10472,7 @@ the system dispatches the query to the accommodation booking agent.
 
 In both cases, the workflow (see figure 12.2) is clear: the router agent evaluates the intent and hands the query off to the most appropriate specialist agent, which then handles the response and ends the session. This modular, graph-based design provides a strong foundation for more advanced workflows. In later sections, you’ll see how you can evolve this system to handle more complex, multi-step, or even collaborative agentic scenarios.
 
-## 12.3 Handling multi-agent requests with a Supervisor component
+### 12.3 Handling multi-agent requests with a Supervisor component
 
 The workflow-based multi-agent architecture we developed in the previous section works well for simple, single-purpose queries—questions that can be clearly routed to either the travel information agent or the accommodation booking agent. But what happens when a user asks for something that spans both domains? With our previous router-based design, a question such as
 
@@ -10480,11 +10482,11 @@ can’t be answered effectively, as it requires both agents to work together and
 
 To solve this, we need to shift our architecture toward a more flexible, collaborative agent system—one where multiple specialized agents can be coordinated as subtools under a higher-level manager. In LangGraph, this is exactly the use case for the Supervisor: a built-in component designed to orchestrate multiple agents, allowing them to collaborate on complex requests.
 
-## 12.3.1 The Supervisor pattern: An agent of agents
+### 12.3.1 The Supervisor pattern: An agent of agents
 
 Conceptually, the Supervisor is an “agent of agents”: it acts as an orchestrator, managing a collection of other agents (which may themselves use tools) and deciding which agent to activate, possibly multiple times in a single workflow. Each agent acts as a specialized tool that the Supervisor can invoke as needed. Let’s see how to set up this pattern in your multi-agent travel assistant. Start by copying one of your previous implementations, main\_04\_01.py, to a new script, main\_06\_01.py. Next, install the necessary package:
 
-## pip install langgraph-supervisor
+### pip install langgraph-supervisor
 
 Then, import the Supervisor:
 
@@ -10540,9 +10542,9 @@ You’ll notice that configuring a Supervisor is much like setting up a ReAct ag
 
 As in previous designs, simply update your chat loop to invoke the Supervisor-based travel assistant:
 
-## result = travel\_assistant.invoke(state)
+### result = travel\_assistant.invoke(state)
 
-## 12.3.2 From “one-way” to “return ticket” interactions
+### 12.3.2 From “one-way” to “return ticket” interactions
 
 Unlike the workflow-based router—where every user question was routed once and only once to a specific agent (a one-way ticket)—the Supervisor enables a much richer interaction. The Supervisor can invoke each agent as needed, potentially revisiting agents multiple times (return tickets) in a single session to collect, combine, and reason over intermediate results. This enables the system to handle more sophisticated, open-ended, and multipart queries.
 
@@ -10578,13 +10580,13 @@ Supervisor becomes the central decision-maker, ensuring the right agent (or sequ
 
 This Supervisor-driven architecture unlocks a new level of multi-agent collaboration, laying the groundwork for more advanced, open-ended AI travel assistants capable of addressing real-world, multi-step needs.
 
-## 12.3.3 Trying out the Supervisor agent
+### 12.3.3 Trying out the Supervisor agent
 
 Now run the travel assistant by starting main\_06\_01.py in debug mode (with Lang-Smith tracing enabled), and try entering a complex, multi-part question such as the following:
 
-## UK Travel Assistant (type 'exit' to quit)
+### UK Travel Assistant (type 'exit' to quit)
 
-# You: Can you find a nice seaside Cornwall town with good weather right now
+## You: Can you find a nice seaside Cornwall town with good weather right now
 
 and find availability and price for one double hotel room in that town?
 
@@ -10622,15 +10624,15 @@ This shows that the Supervisor-based travel assistant was able to coordinate bot
 
 Figure 12.4 LangSmith execution trace of a combined travel information and booking question
 
-## Summary
+### Summary
 
  Agent tools extend beyond information retrieval to perform actions. They query SQL databases for customer records, send emails, create Jira tickets, or execute trading orders through broker APIs.  Router agents classify incoming queries using LLM-based classification and delegate to specialist agents. A customer service router sends billing questions to the billing agent and technical issues to the support agent.
 
  Supervisor agents coordinate multi-agent workflows by decomposing complex requests into subtasks. A research supervisor might delegate web search to one agent, database queries to another, and synthesis to a third.  LangSmith traces display decision trees. They show which agent received each query, what tools it called, intermediate results, and final handoffs to other agents or back to the user. This enables identifying bottlenecks such as slow tool calls or agents selecting incorrect tools for specific query types.  Multi-agent systems require careful prompt engineering for each agent’s role. Each agent should have a clearly defined scope, tools list, and examples of queries it should handle.  Router agents should include explicit criteria for edge cases such as ambiguous queries. Define a default route or request clarification when classification confidence is below a threshold.  Supervisor agents need visibility into specialist agent capabilities. Provide tool lists and capability descriptions from each specialist agent to the supervisor’s planning prompt.  When agents pass data between each other, use structured formats (JavaScript Object Notation [JSON]) not natural language. Parsing unstructured interagent communication increases error rates.  To create a router with tool calling, define routing as a tool where the LLM selects which specialist agent to invoke based on query classification.  When implementing the supervisor pattern, the supervisor agent has tools that invoke other agents. Each specialist agent is wrapped as a tool that the supervisor can call.  To track agent handoffs in state, include current\_agent and agent\_history fields in your state object to monitor which agent handled each step of the workflow.  To test router accuracy, create a labeled dataset of queries with correct agent assignments, measure classification accuracy, and adjust routing logic based on the error analysis.  The Supervisor pattern goes further, orchestrating collaboration among agents, so multiple agents can be used together to answer complex, multipart questions.  Tracing and debugging with LangSmith provides valuable visibility into agent decisions and tool usage, making it easier to optimize and extend your system.
 
-## Building and consuming MCP servers
+### Building and consuming MCP servers
 
-## This chapter covers
+### This chapter covers
 
  Understanding the purpose and architecture behind the Model Context Protocol (MCP)  Building and exposing your own MCP server, with a practical weather tool example  Testing and consuming MCP servers and related tools in applications
 
@@ -10650,13 +10652,13 @@ In this chapter, you’ll get hands-on with MCP. We’ll cover the core protocol
 
 As MCP adoption grows, the ability to build and consume MCP servers is becoming essential for both developers and service providers. Let’s dive in and see how MCP is shaping the next generation of context-rich AI applications.
 
-## 13.1 Introduction to MCP servers
+### 13.1 Introduction to MCP servers
 
 Modern AI agents depend on external sources of context—databases, APIs, and specialized services. Traditionally, each of these had to be wrapped as a tool that agents could call, usually via ad hoc protocols supported by LLMs. This approach works but comes at a cost: every team ends up writing and maintaining similar wrappers, leading to duplicated effort and inconsistent integrations across the ecosystem.
 
 MCP takes a different path. Instead of forcing every developer to reinvent the wheel, it allows context providers themselves to expose their data and services as tools through a common protocol. Agents can then consume these tools directly, without custom glue code. As illustrated in figure 13.1, this unified approach eliminates much of the friction in agent development and fosters a richer, more reusable ecosystem.
 
-## 13.1.1 The problem: Context integration at scale
+### 13.1.1 The problem: Context integration at scale
 
 As we saw in previous chapters, LLM agents typically consume external data via tools injected into their requests. Each new context source—a weather API, a document database, a search service—means creating yet another wrapper tool and integrating it with the agent, often following slightly different conventions and protocols. This process is not only repetitive but also results in the same work being duplicated by countless teams.
 
@@ -10690,7 +10692,7 @@ service
 
 Figure 13.1 MCP host process connecting to multiple local and remote MCP servers via MCP clients, each exposing tools backed by various resources. This architecture enables agents to flexibly access both local documents and online services through standardized tool interfaces.
 
-## 13.1.2 The solution: The Model Context Protocol
+### 13.1.2 The solution: The Model Context Protocol
 
 MCP addresses this challenge by providing a standardized way for data and service providers to expose tools via MCP servers. Instead of each agent individually wrapping every service, developers can simply “subscribe” to MCP servers and use the tools they expose, with minimal additional work. The protocol defines a classic client/server architecture, as you can see in figure 13.1, shown previously.
 
@@ -10702,7 +10704,7 @@ Once configured, tools from MCP servers integrate with your agent in exactly the
 
 **NOTE** MCP goes beyond just tools—it can also standardize how prompts, files, and other resources are shared. For our purposes, we’ll focus on tool exposure, but for a deeper dive, see the original “Introducing the Model Context Protocol” article by Anthropic (www.anthropic.com/news/model-context-protocol).
 
-## 13.1.3 The MCP ecosystem
+### 13.1.3 The MCP ecosystem
 
 Since its introduction in late 2024, MCP has rapidly gained traction. Leading LLM providers such as OpenAI and Google have both adopted MCP, integrating support into their APIs and agent SDKs. On the provider side, companies are increasingly wrapping their services and data with MCP servers, making them instantly “AI-ready” for a wide range of agents and applications.
 
@@ -10718,11 +10720,11 @@ With such a broad and growing ecosystem, agents can increasingly draw on a share
 
 After this overview of the motivation, architecture, and ecosystem behind MCP servers, we’re ready to look at how to build, expose, and consume these tools in realworld applications. In the next sections, we’ll explore how to create your own MCP server and how to integrate MCP tools seamlessly into your agents.
 
-## 13.2 How to build MCP servers
+### 13.2 How to build MCP servers
 
 With a clear understanding of what MCP servers are and their role in the modern AI agent ecosystem, the next step is to learn how to actually build, deploy, and integrate MCP servers. This section will guide you through the key resources, official tools, and best practices to help you create robust MCP servers and make them available to agents and applications.
 
-## 13.2.1 Essential resources for MCP server development
+### 13.2.1 Essential resources for MCP server development
 
 Before diving into code, it’s important to familiarize yourself with the foundational documentation and tools for MCP development. The official hub for the protocol is [https://modelcontextprotocol.io](https://modelcontextprotocol.io), which provides a wealth of information on the architecture, design principles, tutorials, and complete protocol specification. Whether you’re new to MCP or looking for advanced features, this site should be your starting point.
 
@@ -10730,21 +10732,21 @@ Before diving into code, it’s important to familiarize yourself with the found
 
 While understanding the protocol is crucial, implementing MCP from scratch in your own application isn’t recommended. Doing so would mean duplicating a significant amount of effort, and you’d likely end up reimplementing features already solved in mature SDKs. Instead, you should use one of the official language-specific SDKs available for MCP.
 
-## 13.2.2 Official language-specific MCP SDKs
+### 13.2.2 Official language-specific MCP SDKs
 
 The official MCP GitHub repository aggregates a variety of resources, with particular emphasis on the official SDKs for several major programming languages—including Python, JavaScript, Java, Kotlin, and C#. This book will primarily focus on Python, but the same general principles apply to the other supported languages.
 
-## FASTMCP 1
+### FASTMCP 1
 
 The initial Python SDK, often referred to as FastMCP 1, is available at [https://mng.bz/dWpX](https://mng.bz/dWpX). This library provided the community with the first robust framework for building and consuming MCP servers in Python.
 
-## FASTMCP 2
+### FASTMCP 2
 
 Building on the experience with FastMCP 1, the MCP community released FastMCP 2—a major upgrade that addresses limitations of the original implementation and aligns more closely with the latest protocol specifications. FastMCP 2 offers significant improvements:
 
  Easier deployment and server composition  Enhanced security features  Improved client connectivity and advanced capabilities, such as dynamic tool rewriting  Built-in testing utilities and integration hooks for other libraries FastMCP 2 is actively maintained at [https://github.com/jlowin/fastmcp](https://github.com/jlowin/fastmcp), and you’ll find comprehensive documentation and tutorials at [https://gofastmcp.com/getting-started/welcome](https://gofastmcp.com/getting-started/welcome). We’ll use FastMCP 2 for hands-on examples, so keep these resources handy as you follow along.
 
-## 13.2.3 Consuming MCP servers in LLM applications and agents
+### 13.2.3 Consuming MCP servers in LLM applications and agents
 
 While the previous sections focused on building MCP servers, it’s equally important to understand how to consume these servers in your own AI-powered applications. Thanks to wide adoption, integrating MCP tools has become remarkably straightforward—especially with leading platforms such as OpenAI.
 
@@ -10760,23 +10762,23 @@ In many enterprise environments, MCP servers might be available only within orga
 
 In the following sections, we’ll demonstrate both approaches in practice. You’ll learn how to build, test, and integrate a practical MCP server into an agent workflow— whether you’re working directly with SDKs or using modern agent frameworks such as LangChain.
 
-## 13.3 Building a weather MCP server
+### 13.3 Building a weather MCP server
 
 After learning about what MCP Servers are, their purpose, and the available libraries and ecosystem, it’s time to build one! In this section, we’ll replace the mockup weather tool that you used to build agents in previous chapters with a real-world weather MCP server based on the AccuWeather REST API. We’ll also integrate this server into one of the agent-based solutions built earlier. Step-by step, you’ll see how to build, test, and connect the MCP server to your agent.
 
-## 13.3.1 Implementing the MCP server
+### 13.3.1 Implementing the MCP server
 
 We begin by replacing our previous mock weather tool with a proper MCP server that exposes live weather data from AccuWeather. Before implementing the code, go to the AccuWeather developer portal and register for free at [https://developer.accuweather.com/signup](https://developer.accuweather.com/signup) to claim an API key.
 
 After completing registration, you’ll be redirected to the subscriptions page ([https://developer.accuweather.com/subscriptions](https://developer.accuweather.com/subscriptions)), where you’ll see your Default App and its associated API key. Copy this key. Next, add it to your project’s .env file, as shown here (replacing the placeholder with your actual key):
 
-## ACCUWEATHER\_API\_KEY=&lt;Your API key&gt;
+### ACCUWEATHER\_API\_KEY=&lt;Your API key&gt;
 
 You’re now ready to implement a real MCP server that exposes the weather service. Create a folder named mcp within the ch11 folder, and then create an empty Python script called accuweather\_mcp.py. You can see the MCP server implementation in the following listing, adapted from this GitHub repository: [https://github.com/adhikasp/mcp-weather](https://github.com/adhikasp/mcp-weather).
 
 **Listing 13.1 AccuWeather MCP server**
 
-## import os import json from typing import Dict from fastmcp import FastMCP from dotenv import load\_dotenv from aiohttp import ClientSession
+### import os import json from typing import Dict from fastmcp import FastMCP from dotenv import load\_dotenv from aiohttp import ClientSession
 
 load\_dotenv()
 
@@ -10794,7 +10796,7 @@ for a location.""") async def get\_weather\_conditions(location: str) -> Dict: "
 
 **Gets the AccuWeather API key**
 
-## async with ClientSession() as session: location\_search\_url = f"{base\_url}/locations/v1/cities/search"
+### async with ClientSession() as session: location\_search\_url = f"{base\_url}/locations/v1/cities/search"
 
 params = {
 
@@ -10834,9 +10836,9 @@ current = current\_conditions[0] **Formats current** current\_data = {**conditio
 
 "value": current["Temperature"]["Metric"]["Value"], "unit": current["Temperature"]["Metric"]["Unit"]
 
-## }, "weather\_text": current["WeatherText"],
+### }, "weather\_text": current["WeatherText"],
 
-# "relative\_humidity": current.get("RelativeHumidity"), "precipitation": current.get("HasPrecipitation", False), "observation\_time": current["LocalObservationDateTime"]
+## "relative\_humidity": current.get("RelativeHumidity"), "precipitation": current.get("HasPrecipitation", False), "observation\_time": current["LocalObservationDateTime"]
 
 } else:
 
@@ -10856,49 +10858,49 @@ This implementation relies on the fastmcp package (i.e., FastMCP 2), which shoul
 
 Now open a new terminal (within Visual Studio Code [VS Code] or otherwise), activate your virtual environment, move into the mcp folder, and run the server:
 
-# C:\Github\building-llm-applications\ch11>env\_ch11\Scripts\activate (env\_ch11) C:\Github\building-llm-applications\ch11>cd mcp (env\_ch11) C:\Github\building-llm-applications\ch11\mcp>
+## C:\Github\building-llm-applications\ch11>env\_ch11\Scripts\activate (env\_ch11) C:\Github\building-llm-applications\ch11>cd mcp (env\_ch11) C:\Github\building-llm-applications\ch11\mcp>
 
-## ➥python accuweather\_mcp.py
+### ➥python accuweather\_mcp.py
 
 You’ll see the MCP server starting up, and finally, you’ll see this output:
 
 ←[32mINFO←[0m: Started server process [←[36m20712←[0m] ←[32mINFO←[0m: Waiting for application startup. ←[32mINFO←[0m: Application startup complete.
 
-## ←[32mINFO←[0m:
+### ←[32mINFO←[0m:
 
 Uvicorn running on ←[1mhttp://0.0.0.0:8020←[0m (Press CTRL+C to quit)
 
 Congratulations! Your first MCP server is up and running!
 
-## 13.3.2 Trying out the MCP server with MCP Inspector
+### 13.3.2 Trying out the MCP server with MCP Inspector
 
 One of the fastest ways to interactively test your newly created MCP server is by using MCP Inspector. This tool provides a user-friendly interface that lets you connect to any MCP server, explore its tools, and run live queries without needing to write any client code. The process is straightforward, and MCP Inspector is a great way to build confidence before integrating the server into your applications.
 
-## INSTALLING MCP INSPECTOR
+### INSTALLING MCP INSPECTOR
 
 To get started, you’ll need to install MCP Inspector on your computer. MCP Inspector is a Node.js application, so ensure you have Node.js installed. If not, you can download and install it from [https://nodejs.org](https://nodejs.org).
 
 Once Node.js is ready, open a new command prompt or terminal. It’s a good practice to keep your tools organized, so create a new folder under your project directory—such as mcp-inspector inside ch11. Then, run the following command to launch MCP Inspector using npx:
 
-## c:\Github\building-llm-applications\ch11\mcp-inspector> ➥npx @modelcontextprotocol/inspector
+### c:\Github\building-llm-applications\ch11\mcp-inspector> ➥npx @modelcontextprotocol/inspector
 
 During installation, you’ll be asked to confirm before proceeding (you might get a slightly different version number):
 
-## Need to install the following packages: @modelcontextprotocol/inspector Ok to proceed? (y) y
+### Need to install the following packages: @modelcontextprotocol/inspector Ok to proceed? (y) y
 
 After confirmation, the installation will proceed, and MCP Inspector will automatically launch in your browser:
 
-## Starting MCP inspector... ⚙ Proxy server listening on localhost:6277? Session token:
+### Starting MCP inspector... ⚙ Proxy server listening on localhost:6277? Session token:
 
 8722a69c8ccf491da9862c288957a8cb4451b88d1f5e0539767d2b601d42c1e6 Use this token to authenticate requests or set DANGEROUSLY\_OMIT\_AUTH=true to disable auth
 
-## ? MCP Inspector is up and running at:
+### ? MCP Inspector is up and running at:
 
 http://localhost:6274/?MCP\_PROXY\_AUTH\_TOKEN=8722a69c8ccf491da9862c288957a8cb4451b88d1f5e0539767d2b601d42c1e6
 
-## ? Opening browser...
+### ? Opening browser...
 
-## CONNECTING TO YOUR WEATHER MCP SERVER
+### CONNECTING TO YOUR WEATHER MCP SERVER
 
 Once MCP Inspector is running, your browser should automatically open a new tab with the MCP Inspector interface, similar to what is shown in figure 13.2 (it might have changed a bit by the time the book is published).
 
@@ -10910,7 +10912,7 @@ Once MCP Inspector is running, your browser should automatically open a new tab 
 
 In the interface, you’ll see several options on the left (see figure 13.3). To connect to your Weather MCP server, make the following configurations:
 
-##  Transport Type: Enter Streamable HTTP.  URL: Enter http://127.0.0.1:8020/accu-mcp-server.
+###  Transport Type: Enter Streamable HTTP.  URL: Enter http://127.0.0.1:8020/accu-mcp-server.
 
  Connection Type: Select Via Proxy.  Authentication: Click the Authentication panel, and disable authentication by switching the toggle to the left.
 
@@ -10922,11 +10924,11 @@ Figure 13.3 The MCP Inspector after connecting to the Weather MCP server
 
 **NOTE** [Depending on your system, you may need to use http://local-host:8020/accu-mcp-server instead of http://127.0.0.1:8020/accu-mcp-server.](http://127.0.0.1:8020/accu-mcp-server)
 
-## EXPLORING AND TESTING THE WEATHER TOOL
+### EXPLORING AND TESTING THE WEATHER TOOL
 
 The MCP Inspector provides tabs to browse the different features an MCP server may expose: Tools, Prompts, and Resources. For your Weather MCP server, the focus is on the Tools tab:
 
-## 1 Click the Tools tab at the top of the screen. 2 Click the List Tools button.
+### 1 Click the Tools tab at the top of the screen. 2 Click the List Tools button.
 
 You should see the get\_weather\_conditions tool appear in the list. If you click it, a dedicated panel for this tool will appear on the right, as shown in figure 13.4.
 
@@ -10938,13 +10940,13 @@ To try out your new tool, follow these steps:
 
 1 In the get\_weather\_conditions panel, enter a location such as Penzance, UK in
 
-## the Location text box. 2 Click Run Tool.
+### the Location text box. 2 Click Run Tool.
 
 The tool will run and display the current weather conditions for the location you specified, as shown in figure 13.5.
 
 As you can see, the MCP Inspector makes it easy to verify that your MCP server and its exposed tool are functioning correctly, all without having to write any additional client code.
 
-## NEXT STEPS AFTER USING THE MCP INSPECTOR
+### NEXT STEPS AFTER USING THE MCP INSPECTOR
 
 Now that you’ve validated your MCP server using the MCP Inspector and confirmed that your tool is operational, you’re ready to move forward and implement a test client application. This will allow you to connect to your MCP server programmatically and further integrate it into your agent solutions.
 
@@ -10952,13 +10954,13 @@ Now that you’ve validated your MCP server using the MCP Inspector and confirme
 
 Figure 13.5 The MCP Inspector output showing the current weather conditions for Penzance, UK, and confirming that the tool works as expected
 
-## 13.3.3 Consuming the MCP server from a test MCP host
+### 13.3.3 Consuming the MCP server from a test MCP host
 
 Once you’ve verified your MCP server using the MCP Inspector, the next step is to interact with it programmatically. To do this, you’ll implement a simple MCP host— essentially a lightweight client—that connects to your weather MCP server and exercises its functionality. Create a new Python script named test\_accuweather\_mcp.py inside the mcp folder, and copy in the code from listing 13.2. This approach allows you to confirm, via code, that your MCP server is discoverable and responds correctly to tool calls.
 
 **Listing 13.2 Test the MCP host for the Weather MCP server**
 
-## from fastmcp import Client from fastmcp.client.transports import StreamableHttpTransport import asyncio
+### from fastmcp import Client from fastmcp.client.transports import StreamableHttpTransport import asyncio
 
 transport = StreamableHttpTransport(
 
@@ -10986,11 +10988,11 @@ for tool in tools): result = await client.call\_tool("get\_weather\_conditions",
 
 print(f"Client connected: {client.is\_connected()}")
 
-## if \_\_name\_\_ == "\_\_main\_\_":
+### if \_\_name\_\_ == "\_\_main\_\_":
 
-## asyncio.run(main())
+### asyncio.run(main())
 
-## Runs the main function
+### Runs the main function
 
 **Prints the result of the call**
 
@@ -10998,13 +11000,13 @@ If you analyze the listing, you’ll see that the script instantiates an MCP cli
 
 To run the test host, open another terminal, activate your virtual environment, step into the mcp folder, and run the script:
 
-# C:\Github\building-llm-applications\ch11>env\_ch11\Scripts\activate (env\_ch11) C:\Github\building-llm-applications\ch11>cd mcp (env\_ch11) C:\Github\building-llm-applications\ch11\mcp>
+## C:\Github\building-llm-applications\ch11>env\_ch11\Scripts\activate (env\_ch11) C:\Github\building-llm-applications\ch11>cd mcp (env\_ch11) C:\Github\building-llm-applications\ch11\mcp>
 
-## ➥python test\_accuweather\_mcp.py
+### ➥python test\_accuweather\_mcp.py
 
 Alternatively, you can simply run test\_accuweather\_mcp.py in debug mode. You’ll get the following output, showing the returned weather data (in Celsius):
 
-## Client connected: True
+### Client connected: True
 
 Available tools: [Tool(name='get\_weather\_conditions', title=None, description='Get weather conditions for a location.', inputSchema={'properties': {'location': {'title': 'Location', 'type': 'string'}}, 'required': ['location'], 'type': 'object'}, outputSchema={'additionalProperties': True, 'type': 'object'}, annotations=None, meta=None)] Call result: CallToolResult(content=[TextContent(type='text', text='{"location":"Penzance","location\_key":"322310","country":"United Kingdom","current\_conditions":{"temperature":{"value":23.0,"unit":"C"},"weath er\_text":"Sunny","relative\_humidity":71,"precipitation":false,"observation\_ti me":"2025-07-13T10:56:00+01:00"}}', annotations=None, meta=None)], structured\_content={'location': 'Penzance', 'location\_key': '322310', 'country': 'United Kingdom', 'current\_conditions': {'temperature': {'value': 23.0, 'unit': 'C'}, 'weather\_text': 'Sunny', 'relative\_humidity': 71, 'precipitation': False, 'observation\_time': '2025-07-13T10:56:00+01:00'}}, data={'location': 'Penzance', 'location\_key': '322310', 'country': 'United Kingdom', 'current\_conditions': {'temperature': {'value': 23.0, 'unit': 'C'},
 
@@ -11027,7 +11029,7 @@ Notice how the available tool is exposed and how the result of the call to get\_
 ←[33m307 Temporary Redirect←[0m
 ```
 
-## 13.4 Integrating the Weather MCP tool into an agent
+### 13.4 Integrating the Weather MCP tool into an agent
 
 With your weather MCP server up and running, it’s time to put it to practical use within a real agent application. In this section, you’ll learn how to upgrade the travel assistant agent from previous chapters by replacing its mock weather tool with a fully functional, MCP-powered version. We’ll focus on integrating the live weather tool from the remote MCP server into the travel information agent, allowing it to consume real AccuWeather data alongside its existing local capabilities, as shown in figure 13.6.
 
@@ -11035,11 +11037,11 @@ With your weather MCP server up and running, it’s time to put it to practical 
 
 Figure 13.6 The travel information agent enhanced with a real weather tool from a remote MCP server, replacing the previous local mock weather tool
 
-## 13.4.1 Preparing the travel agent for live weather data
+### 13.4.1 Preparing the travel agent for live weather data
 
 We’ll modify the travel information agent to use the new AccuWeather MCP server instead of the local mock weather service. To do so, we follow these steps:
 
-# 1 Remove the implementation of the weather\_forecast tool and the Weather- ForecastService class (along with its return type). 2 Replace them with a client that connects to the AccuWeather MCP server and
+## 1 Remove the implementation of the weather\_forecast tool and the Weather- ForecastService class (along with its return type). 2 Replace them with a client that connects to the AccuWeather MCP server and
 
 retrieves the remote tool dynamically.
 
@@ -11051,7 +11053,7 @@ UK Travel Assistant (type 'exit' to quit) You: What's the weather in Penzance?
 
 As you can see, the mock data provided a made-up response. Now let’s wire up the agent to use live weather information from the MCP server.
 
-## 13.4.2 Integrating the AccuWeather MCP tool
+### 13.4.2 Integrating the AccuWeather MCP tool
 
 Start by implementing an asynchronous function to instantiate a client for the Accu-Weather MCP server. This will return the tools exposed by the server (in this case, just one):
 
@@ -11077,7 +11079,7 @@ mcp\_client = MultiServerMCPClient({
 
 **exposed by the MCP server**
 
-## 13.4.3 Updating the agent chat loop
+### 13.4.3 Updating the agent chat loop
 
 Because the agent now calls out to remote tools, you’ll need to adapt the main chat loop to support asynchronous tool invocation:
 
@@ -11095,15 +11097,15 @@ state = {"messages": [HumanMessage(
 
 **Checks to see if the user input is "exit" or "quit" to exit the loop**
 
-## content=user\_input)]}
+### content=user\_input)]}
 
 result = await agent.ainvoke(state)
 
 **Invokes the agent with the initial state, asynchronously**
 
-## Creates the initial
+### Creates the initial
 
-## response\_msg = result["messages"][-1]
+### response\_msg = result["messages"][-1]
 
 **state with a**
 
@@ -11111,7 +11113,7 @@ result = await agent.ainvoke(state)
 
 print(
 
-## Gets the last message
+### Gets the last message
 
 f"Assistant: {response\_msg.content}\n")
 
@@ -11123,11 +11125,11 @@ f"Assistant: {response\_msg.content}\n")
 
 **from the result, which**
 
-## 13.4.4 Combining local and remote tools
+### 13.4.4 Combining local and remote tools
 
 In your async main() function, you’ll now retrieve the AccuWeather tools and combine them with your local semantic search tool, as shown in the following listing.
 
-## Listing 13.3 Combining local and remote tools
+### Listing 13.3 Combining local and remote tools
 
 class AgentState(TypedDict):
 
@@ -11137,7 +11139,7 @@ remaining\_steps: RemainingSteps
 
 async def main():
 
-## Defines the AgentState class
+### Defines the AgentState class
 
 accuweather\_tools = \ await get\_accuweather\_tools()
 
@@ -11167,7 +11169,7 @@ Only use the tools to find the information you need (including town names).""",
 
 **NOTE** The main function and chat loop are both now asynchronous, allowing your agent to use local and MCP tools with minimal effort.
 
-## 13.4.5 Testing and verification
+### 13.4.5 Testing and verification
 
 With the updated code in place, you can now run the main\_07\_01.py script in debug mode. Place a breakpoint at the line where the language model (llm\_model) is instantiated, and inspect the tools list. You should see both the local and remote tools in the output:
 
@@ -11175,17 +11177,17 @@ With the updated code in place, you can now run the main\_07\_01.py script in de
 
 Continue running the code, and try asking the assistant for the weather in Penzance (after you are shown You:):
 
-## UK Travel Assistant (type 'exit' to quit) You: What's the weather in Penzance?
+### UK Travel Assistant (type 'exit' to quit) You: What's the weather in Penzance?
 
 Assistant: [{'type': 'text', 'text': 'The current weather in Penzance is light rain with a temperature of 17°C. The humidity is quite high at 94%.', 'annotations': []}]
 
 As you can see, the AccuWeather MCP server is now invoked by your agent. You can also check the terminal in which the MCP server is running and inspect the Lang-Smith trace to confirm the tool was called as expected.
 
-## 13.4.6 Using the agent for complex queries
+### 13.4.6 Using the agent for complex queries
 
 Finally, experiment with more advanced reasoning-based queries that combine travel information with live weather data. Be sure to adapt the questions to the current season. For example:
 
-# You: Suggest two beach Cornwall towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall are Newquay and St Ives. However, currently, Newquay is experiencing light rain with a
+## You: Suggest two beach Cornwall towns with nice weather Assistant: [{'type': 'text', 'text': 'Two beach towns in Cornwall are Newquay and St Ives. However, currently, Newquay is experiencing light rain with a
 
 temperature of 17°C, and St Ives has hazy sunshine with a temperature of 6°C. If you prefer nicer weather, St Ives would be the better choice at the moment.', 'annotations': []}]
 
@@ -11195,15 +11197,15 @@ You: Suggest two beach Cornwall towns with nice weather; keep trying until you f
 
 By integrating the weather tool exposed by your MCP server, you’ve made your agent capable of delivering genuinely real-time, actionable information. This not only demonstrates the power of MCP but also how external tools can be combined with local agent skills for richer, more useful applications.
 
-## Summary
+### Summary
 
  Model Context Protocol (MCP) provides standardized tool interfaces that agents can discover and consume without custom integration code. Servers expose capabilities such as database access, file operations, or API calls through a uniform JavaScript Object Notation–Remote Procedure Call (JSON-RPC) protocol.
 
  Vendors themselves often provide these servers. Check if your target service already has an official MCP server before building custom integrations (e.g., GitHub, Slack, Google Drive).  MCP uses a client/server architecture. Agents (hosts) send JSON-RPC 2.0 requests to MCP servers that handle the actual operations and return results in a standardized format.  A single agent can connect to multiple MCP servers simultaneously, treating them as a unified tool ecosystem. The agent discovers available tools from each server and decides which to invoke.  FastMCP 2 (Python) and the TypeScript MCP SDK enable building MCP servers. They support decorator-based tool definition, automatic schema generation from type hints, and built-in error handling.  MCP Inspector provides a web UI for testing MCP servers interactively before production integration. This validates server implementations before integrating them into agent workflows.  OpenAI’s ChatGPT and API natively support MCP tool calling. Agents can invoke MCP-exposed tools using standard function calling without additional bridging layers. This eliminates custom bridging code between LLM providers and MCP servers. Configure your agent to connect to MCP servers, and the LLM will automatically discover and call available tools.  LangChain and LangGraph convert MCP tools into native framework tools automatically. Agents can mix MCP-provided tools with framework-native tools seamlessly.  An agent might call a local calculation function, then an MCP-served database query, and then a local formatting function—all in one workflow without distinguishing tool sources.  MCP adoption is growing as the standard for exposing services to AI agents. Major platforms such as Anthropic, GitHub, and Slack are releasing MCP servers for their APIs.  Learning MCP architecture and server development enables building agents that connect to this expanding ecosystem without reinventing integration patterns for each service.  MCP servers run as separate processes communicating via standard input/output (STDIO) or HTTP. For local development, STDIO is simpler; for production across networks, use HTTP with proper authentication.
 
-## Productionizing AI agents: Memory, guardrails, and beyond
+### Productionizing AI agents: Memory, guardrails, and beyond
 
-## This chapter covers:
+### This chapter covers:
 
  Adding short-term memory with LangGraph checkpoints
 
@@ -11221,7 +11223,7 @@ requests before they reach the model—and, if needed, catching inappropriate re
 
 We’ll explore how these features work in LangGraph, using our travel information assistant as the running example. You’ll see how to persist conversation state using checkpoints, enforce scope restrictions at both the router and agent level, and extend the design to include post-model checks and human-in-the-loop review. By the end of the chapter, you’ll have the tools to build assistants that are not only smart but also safe, focused, and resilient.
 
-## 14.1 Memory
+### 14.1 Memory
 
 When designing AI agent-based systems—especially those exposed via chatbots—one of the most important steps toward production readiness is adding memory. Memory allows the system to maintain context between user interactions, enabling stateful workflows and natural conversations.
 
@@ -11229,7 +11231,7 @@ Without memory, each interaction between the user and the large language model (
 
 LangGraph provides a powerful and flexible mechanism for implementing memory: checkpoints. In this section, we’ll explore short-term memory using checkpoints and see how to integrate them into our existing travel\_assistant agent.
 
-## 14.1.1 Types of memory
+### 14.1.1 Types of memory
 
 In AI agents, memory can exist at different scopes. The three different scopes are as follows:
 
@@ -11237,17 +11239,17 @@ In AI agents, memory can exist at different scopes. The three different scopes a
 
 Long-term user and application memory tend to be highly system-specific, so in this section, we’ll focus exclusively on short-term conversational memory.
 
-## 14.1.2 Why short-term memory is needed
+### 14.1.2 Why short-term memory is needed
 
 In a conversational application that uses the tool-calling protocol (as described in earlier chapters), a typical interaction works like this:
 
-## 1 The user sends a message. 2 The LLM may issue tool calls. 3 The application executes these tools and returns results to the LLM. 4 The LLM synthesizes a final answer.
+### 1 The user sends a message. 2 The LLM may issue tool calls. 3 The application executes these tools and returns results to the LLM. 4 The LLM synthesizes a final answer.
 
 If the user follows up with a clarifying or related question, a stateless system would lose all prior context, forcing the conversation to restart. This is both inefficient and unnatural.
 
 The solution is to store the entire conversation history after each interaction and feed it back to the LLM on subsequent turns. This makes the system stateful and allows the model to resolve references like “same town” or “that hotel” based on prior turns.
 
-## 14.1.3 Checkpoints in LangGraph
+### 14.1.3 Checkpoints in LangGraph
 
 Although you could implement short-term memory simply by storing the list of exchanged messages after each LLM response, LangGraph provides a more powerful and generalized mechanism: the checkpointer. A checkpoint is a snapshot of the graph’s execution state taken at a specific moment in the flow. In practice, LangGraph takes these snapshots at each node in the graph—starting from the entry point (also called the START node) and continuing until the exit point (END node).
 
@@ -11257,7 +11259,7 @@ This approach is more flexible than storing messages alone because it preserves 
 
 In this chapter, we’ll focus solely on the last use case—maintaining conversational state for the entire duration of a user–LLM session—while keeping in mind that the same mechanism is equally capable of powering the others.
 
-## WHAT IS A CHECKPOINT?
+### WHAT IS A CHECKPOINT?
 
 A checkpoint represents the saved state of the graph at a given super-step where the following is true:
 
@@ -11267,7 +11269,7 @@ By saving a checkpoint at each super-step, we can do the following:
 
  Reuse the current execution state in a follow-up question  Replay the persisted execution up to a specific point—useful when recovering from errors or resuming after manual intervention
 
-## HOW CHECKPOINTS WORK IN LANGGRAPH
+### HOW CHECKPOINTS WORK IN LANGGRAPH
 
 LangGraph’s checkpointing system is built around two main concepts:
 
@@ -11393,11 +11395,11 @@ weather)
 
 When you pass a thread ID to the graph on subsequent invocations, LangGraph retrieves the stored state from the last checkpoint in that thread and resumes execution from there. Alternatively, in a conversational context, LangGraph uses it to provide the LLM with the correct history.
 
-## 14.1.4 Adding short-term memory to our travel assistant
+### 14.1.4 Adding short-term memory to our travel assistant
 
 To demonstrate how LangGraph’s persistence and checkpointing work, we’ll enhance our router-based travel\_assistant from section 12.2 with short-term memory. For clarity, we’ll walk through the changes step-by-step. Start by making a copy of your existing main\_05\_01.py and naming it main\_08\_01.py. We’ll add persistence features to this copy so you can compare it with the original.
 
-## STEP 1: THE ORIGINAL STATELESS CHAT LOOP
+### STEP 1: THE ORIGINAL STATELESS CHAT LOOP
 
 First, let’s revisit the existing chat loop in listing 14.1. In this version, each time the user interacts, we only pass the new message as the state to travel\_assistant. There’s no concept of session or continuity—each turn is treated as completely separate.
 
@@ -11431,25 +11433,25 @@ In this approach, travel\_assistant.invoke() receives only the state—a fresh m
 
 state = {"messages": [HumanMessage(content=user\_input)]} result = travel\_assistant.invoke(state)
 
-## STEP 2: INTRODUCING A THREAD ID
+### STEP 2: INTRODUCING A THREAD ID
 
 To persist state across turns, we need a way to uniquely identify the conversation. LangGraph does this using a thread ID, passed in a RunnableConfig. We can generate one at the start of the chat loop:
 
-## import uuid thread\_id = uuid.uuid1()
+### import uuid thread\_id = uuid.uuid1()
 
 config = {"configurable": {"thread\_id": thread\_id}}
 
 The following listing shows the revised chat loop implementation, where the thread ID is created once, printed, and passed with every invoke() call.
 
-## Listing 14.2 Revised chat loop implementation with thread\_id
+### Listing 14.2 Revised chat loop implementation with thread\_id
 
-## def chat\_loop(): thread\_id=uuid.uuid1()
+### def chat\_loop(): thread\_id=uuid.uuid1()
 
 **Defines the chat loop**
 
 print(f'Thread ID: {thread\_id}')
 
-## config={"configurable": {"thread\_id": thread\_id}}
+### config={"configurable": {"thread\_id": thread\_id}}
 
 **Creates a unique**
 
@@ -11457,7 +11459,7 @@ print(f'Thread ID: {thread\_id}')
 
 print("UK Travel Assistant (type 'exit' to quit)") while True:
 
-## Checks if the user input is "exit" or "quit" to exit the loop
+### Checks if the user input is "exit" or "quit" to exit the loop
 
 user\_input = input("You: ").strip() if user\_input.lower() in {"exit", "quit"}: break state = {"messages":
 
@@ -11479,17 +11481,17 @@ response\_msg = result["messages"][-1] print(
 
 f"Assistant: {response\_msg.content}\n")
 
-## Prints the assistant’s final answer from the content of the last message
+### Prints the assistant’s final answer from the content of the last message
 
 Now, instead of just passing state, we pass two arguments:
 
-## result = travel\_assistant.invoke(state, config)
+### result = travel\_assistant.invoke(state, config)
 
 The config ensures that all checkpoints and state belong to this specific session
 
 (thread\_id).
 
-## STEP 3: ADDING A CHECKPOINTER
+### STEP 3: ADDING A CHECKPOINTER
 
 With the thread ID in place, we can add an in-memory checkpointer to store state snapshots:
 
@@ -11499,13 +11501,13 @@ When compiling the graph, pass the checkpointer, as shown in listing 14.3.
 
 **NOTE** InMemorySaver is ideal for development, testing, and quick proof-of-concepts. In a production environment, you should use a persistent storage backend to ensure state survives restarts and can be shared across multiple application instances. LangGraph provides built-in options such as a Sqlite-Saver (from the langgraph-checkpoint-sqlite package, backed by a SQLite database) and a PostgresSaver (from the langgraph-checkpoint-postgres package, backed by PostgreSQL). It also provides the async versions, Sqlite-SaverAsync and PostgresSaverAsync (from the same packages). For production deployments, the PostgreSQL-based checkpointer is generally recommended for its scalability, reliability, and concurrency support.
 
-## Listing 14.3 Graph enriched with checkpointer
+### Listing 14.3 Graph enriched with checkpointer
 
 ![](images/page_360_image_4.jpg)
 
 This enables the graph to save a snapshot after every node execution so it can resume with full context on the next turn.
 
-## STEP 4: CONFIGURING THE LLM FOR CONVERSATION CONTINUITY
+### STEP 4: CONFIGURING THE LLM FOR CONVERSATION CONTINUITY
 
 Finally, we need to configure the LLM to reference previous turns without resending the entire conversation history every time. OpenAI’s Responses API allows this using the use\_previous\_response\_id flag:
 
@@ -11526,17 +11528,17 @@ With use\_previous\_response\_id=True, the LangChain ChatOpenAI wrapper sends on
 
 **NOTE** If you enable use\_responses\_api=True but not use\_previous\_response\_ id=True, LangChain will try to resend the full history on every turn, instead of just its ID. The Responses API treats this as a duplicate submission and returns an error. When using LangGraph memory with the Responses API, enabling use\_previous\_response\_id is mandatory.
 
-## 14.1.5 Executing the checkpointer-enabled assistant
+### 14.1.5 Executing the checkpointer-enabled assistant
 
 With the checkpointer integrated into our travel\_assistant, we can now see shortterm conversational memory in action. Run the updated router-based assistant, and enter a typical question:
 
-## Thread ID: e683b337-752b-11f0-84a9-34f39a8d3195 You: What's the weather like in Penzance?
+### Thread ID: e683b337-752b-11f0-84a9-34f39a8d3195 You: What's the weather like in Penzance?
 
 Assistant: [{'type': 'text', 'text': 'The weather in Penzance is currently sunny with a temperature of 19°C.', 'annotations': []}]
 
 Now enter a follow-up question that refers back to the previous turn (remember, this script is based on a copy of main\_05\_01.py, which uses a mock weather service that returns random conditions):
 
-## You: What's the weather in the same town now?
+### You: What's the weather in the same town now?
 
 Assistant: [{'type': 'text', 'text': 'Current weather in Penzance: foggy, around 28°C.', 'annotations': []}]
 
@@ -11544,25 +11546,25 @@ Notice how the assistant correctly resolves “same town” to Penzance. It can 
 
 Congratulations—you’ve just implemented a stateful conversational chatbot! Although this is satisfying, it’s worth taking a deeper look at what’s happening under the hood so you can understand exactly how the checkpointer maintains short-term memory.
 
-## 14.1.6 Rewinding the state to a past checkpoint
+### 14.1.6 Rewinding the state to a past checkpoint
 
 To better understand how LangGraph manages conversational memory, we’ll simulate what happens internally when restoring from a checkpoint as follows:
 
-## 1 Ask the chatbot a question. 2 Retrieve the last checkpoint from the checkpointer.
+### 1 Ask the chatbot a question. 2 Retrieve the last checkpoint from the checkpointer.
 
-## 3 Rehydrate the graph state to that checkpoint.
+### 3 Rehydrate the graph state to that checkpoint.
 
-# 4 Ask a follow-up question that depends on that restored context.
+## 4 Ask a follow-up question that depends on that restored context.
 
 This is effectively what LangGraph does automatically when you pass the same thread\_id on subsequent turns.
 
-## STEP 1: UPDATING THE CHAT LOOP FOR STATE INSPECTION
+### STEP 1: UPDATING THE CHAT LOOP FOR STATE INSPECTION
 
 Create a copy of main\_08\_01.py, and name it main\_08\_02.py. Replace the chat\_loop() with the implementation shown in the following listing.
 
 **Listing 14.4 Step-by-step state inspection**
 
-## def chat\_loop(): thread\_id=uuid.uuid1() print(f'Thread ID: {thread\_id}')
+### def chat\_loop(): thread\_id=uuid.uuid1() print(f'Thread ID: {thread\_id}')
 
 **Creates a unique thread ID**
 
@@ -11574,9 +11576,9 @@ config={"configurable":
 
 **with the thread ID**
 
-## user\_input = input("You: ").strip()
+### user\_input = input("You: ").strip()
 
-## Creates the initial state with a HumanMessage containing the user input
+### Creates the initial state with a HumanMessage containing the user input
 
 question = {"messages": [HumanMessage(content=user\_input)]} **Sets the state with Gets the last**
 
@@ -11598,33 +11600,33 @@ f"Assistant: {response\_msg.content}\n") state\_history = travel\_assistant.get\
 
 **graph**
 
-## Prints the assistant’s final answer from the content of the last message
+### Prints the assistant’s final answer from the content of the last message
 
-## Prints the state history
+### Prints the state history
 
 ![](images/page_362_equation_21.jpg)
 
-## Gets the last snapshot from the state history
+### Gets the last snapshot from the state history
 
-## thread\_id = last\_snapshot.config["configurable"]["thread\_id"] last\_checkpoint\_id = last\_snapshot.config["configurable"]["checkpoint\_id"]
+### thread\_id = last\_snapshot.config["configurable"]["thread\_id"] last\_checkpoint\_id = last\_snapshot.config["configurable"]["checkpoint\_id"]
 
 **Gets the thread ID**
 
 **from the last snapshot**
 
-## Gets the checkpoint ID from the last snapshot
+### Gets the checkpoint ID from the last snapshot
 
 new\_config = {"configurable":
 
 {"thread\_id": thread\_id, "checkpoint\_id": last\_checkpoint\_id}}
 
-## Creates a new config with the thread ID and the checkpoint ID
+### Creates a new config with the thread ID and the checkpoint ID
 
 retrieved\_snapshot = travel\_assistant.get\_state(new\_config)
 
 print(f'Retrieved snapshot: {retrieved\_snapshot}')
 
-## Gets the snapshot from the graph with the new config referencing the last checkpoint
+### Gets the snapshot from the graph with the new config referencing the last checkpoint
 
 travel\_assistant.invoke(None,
 
@@ -11632,9 +11634,9 @@ config=new\_config)
 
 **Rewinds the graph to the last checkpoint**
 
-## Prints the retrieved snapshot
+### Prints the retrieved snapshot
 
-## new\_question = {"messages": [HumanMessage(
+### new\_question = {"messages": [HumanMessage(
 
 content="What is the weather in the same town?")]}
 
@@ -11646,17 +11648,17 @@ f"Assistant: {response\_msg.content}\n")
 
 **Gets the last message from the result, which contains the final answer Prints the assistant's final answer from the content of the last message**
 
-## STEP 2: RUNNING THE EXAMPLE AND VIEWING STATE HISTORY
+### STEP 2: RUNNING THE EXAMPLE AND VIEWING STATE HISTORY
 
 Run main\_08\_02.py in debug mode, and enter the usual question (remember, the weather is still randomized):
 
-## You: What's the weather like in Penzance?
+### You: What's the weather like in Penzance?
 
 Assistant: [{'type': 'text', 'text': 'It’s currently foggy in Penzance with a temperature around 27°C.', 'annotations': []}]
 
 The script in the previous listing 14.4 continues and retrieves the state history:
 
-## state\_history = travel\_assistant.get\_state\_history(config)
+### state\_history = travel\_assistant.get\_state\_history(config)
 
 ![](images/page_363_equation_4.jpg)
 
@@ -11664,19 +11666,19 @@ You’ll see multiple StateSnapshot entries, each representing a checkpoint, sta
 
  The messages exchanged so far  Tool call information (if any)  Metadata about the graph execution step
 
-## STEP 3: REHYDRATING FROM A SPECIFIC CHECKPOINT
+### STEP 3: REHYDRATING FROM A SPECIFIC CHECKPOINT
 
 Let’s take a look at what the rest of the script does, starting from the most recent snapshot:
 
 ![](images/page_363_equation_9.jpg)
 
-## Extract the thread\_id and checkpoint\_id:
+### Extract the thread\_id and checkpoint\_id:
 
-# thread\_id = last\_snapshot.config["configurable"]["thread\_id"] last\_checkpoint\_id = last\_snapshot.config["configurable"]["checkpoint\_id"]
+## thread\_id = last\_snapshot.config["configurable"]["thread\_id"] last\_checkpoint\_id = last\_snapshot.config["configurable"]["checkpoint\_id"]
 
 Build a new config pointing to that checkpoint:
 
-## new\_config = {"configurable": {"thread\_id": thread\_id, "checkpoint\_id": last\_checkpoint\_id}}
+### new\_config = {"configurable": {"thread\_id": thread\_id, "checkpoint\_id": last\_checkpoint\_id}}
 
 Retrieve the state at this checkpoint to confirm it matches expectations:
 
@@ -11684,27 +11686,27 @@ Retrieve the state at this checkpoint to confirm it matches expectations:
 
 You should see the full conversation history up to that checkpoint, including user messages, tool outputs, and assistant responses.
 
-## STEP 4: RESUMING FROM THE RESTORED STATE
+### STEP 4: RESUMING FROM THE RESTORED STATE
 
 To rewind the graph to that point, use the following:
 
-## travel\_assistant.invoke(None, config=new\_config)
+### travel\_assistant.invoke(None, config=new\_config)
 
 Now ask a follow-up that depends on that past context:
 
-## new\_question = {"messages": [HumanMessage(content="What is the weather in the same town?")]}
+### new\_question = {"messages": [HumanMessage(content="What is the weather in the same town?")]}
 
 result = travel\_assistant.invoke(new\_question, config=new\_config) response\_msg = result["messages"][-1]
 
 You might see output like this:
 
-# Assistant: [{'type': 'text', 'text': 'In Penzance it’s currently windy with a temperature around 20°C.', 'annotations': []}]
+## Assistant: [{'type': 'text', 'text': 'In Penzance it’s currently windy with a temperature around 20°C.', 'annotations': []}]
 
 The assistant correctly infers that “same town” is Penzance, confirming that the rehydrated state was passed back to the LLM.
 
 By stepping through this manual rewind, you now have a low-level understanding of how LangGraph’s checkpointer powers short-term conversational memory— storing the entire execution context at each node and restoring it later to continue exactly where the conversation left off.
 
-## 14.2 Guardrails
+### 14.2 Guardrails
 
 Guardrails are application-level mechanisms that keep an AI agent operating within a defined scope, policy framework, and intended purpose. They serve as the “rules of the road” for agent behavior, inspecting and validating both inputs and outputs at critical points to ensure the system stays safe, relevant, compliant, and efficient. Without guardrails, an agent might drift into unrelated subject matter, produce unsafe or non-compliant responses, or waste processing resources on unnecessary actions.
 
@@ -11720,13 +11722,13 @@ Functionally, guardrails act like validation layers—if a check fails, the agen
 
 In this section, we’ll integrate custom guardrails into the router node of the travel information assistant we built earlier (now enhanced with memory) so it can immediately reject irrelevant or out-of-scope requests—such as nontravel queries. We’ll also explore LangGraph’s pre-model hook, which lets us enforce guardrails before any LLM call, ensuring that both the travel and weather agents remain within coverage boundaries—for example, only handling destinations in Cornwall.
 
-# 14.2.1 Implementing guardrails to reject nontravel-related questions
+## 14.2.1 Implementing guardrails to reject nontravel-related questions
 
 The first and most obvious guardrail for our UK travel information assistant is a domain relevance check—a prefilter that screens the user’s question before any agent reasoning occurs. If the question falls outside the assistant’s remit, we intercept it early and politely refuse to answer. This prevents the system from attempting to handle queries about unrelated topics such as sports results, financial markets, or celebrity gossip. Introducing this guardrail delivers two key benefits:
 
  Improved accuracy—Our agents are trained and configured only for travel and weather information. If we attempt to answer unrelated questions, the results will almost certainly contain inaccuracies or hallucinations. By rejecting irrelevant queries outright, we keep the conversation aligned with the agent’s actual capabilities.  Cost control—Without this filter, some users might deliberately use our assistant as a free gateway to an expensive LLM, bypassing subscription costs for unrelated questions. By blocking nontravel topics early, we prevent this form of resource abuse and avoid unnecessary processing costs.
 
-## DEFINING THE GUARDRAIL POLICY
+### DEFINING THE GUARDRAIL POLICY
 
 Our first task is to clearly define what qualifies as in-scope for this assistant. This ensures the guardrail has unambiguous decision criteria.
 
@@ -11736,7 +11738,7 @@ To begin, make a copy of the main\_08\_01.py script from the previous section, a
 
 class GuardrailDecision(BaseModel):
 
-## is\_travel: bool = Field(
+### is\_travel: bool = Field(
 
 ..., description=(
 
@@ -11768,9 +11770,9 @@ GUARDRAIL\_SYSTEM\_PROMPT = (
 
 """You are a strict classifier. Given the user's
 
-## last message, respond with whether it is travel-related. Travel-related queries
+### last message, respond with whether it is travel-related. Travel-related queries
 
-# include destinations, attractions, lodging (hotels/BnBs),
+## include destinations, attractions, lodging (hotels/BnBs),
 
 room availability, prices, or weather in Cornwall/England.""")
 
@@ -11794,7 +11796,7 @@ This snippet defines a guardrail policy that uses a lightweight LLM classifier t
 
 The is\_travel flag indicates whether the request falls within the travel domain, and reason provides a brief justification for the decision.  GUARDRAIL\_SYSTEM\_PROMPT instructs the model to classify strictly, giving a precise definition of “travel-related” for our purposes.  REFUSAL\_INSTRUCTION contains a fixed, polite instruction to explain to the user why their question can’t be answered.  llm\_guardrail wraps the base LLM with structured output formatting, enabling fast, consistent decision-making before the main routing logic runs.
 
-## UPDATING THE ROUTER GRAPH
+### UPDATING THE ROUTER GRAPH
 
 At a high level, we want irrelevant queries to exit the workflow immediately—without touching any of the downstream agents. That means introducing a dedicated guardrail\_refusal node in our LangGraph routing structure. This node simply redirects to the graph’s END without performing any work. The updated workflow is shown in figure 14.2.
 
@@ -11825,7 +11827,7 @@ tool
 
 Figure 14.2 Updated travel assistant workflow. The guardrail introduces an early-exit path, allowing out-of-scope
 
-## queries to terminate before reaching downstream agents.
+### queries to terminate before reaching downstream agents.
 
 **Listing 14.6 Adding a guardrail\_refusal node to the router graph**
 
@@ -11833,15 +11835,15 @@ def guardrail\_refusal\_node(state: AgentState):
 
 return {}
 
-## graph = StateGraph(AgentState) graph.add\_node("router\_agent", router\_agent\_node)
+### graph = StateGraph(AgentState) graph.add\_node("router\_agent", router\_agent\_node)
 
-## Defines the guardrail refusal node, which is a no-op node that is used to shortcut to END
+### Defines the guardrail refusal node, which is a no-op node that is used to shortcut to END
 
-# graph.add\_node("travel\_info\_agent", travel\_info\_agent) graph.add\_node("accommodation\_booking\_agent", accommodation\_booking\_agent)
+## graph.add\_node("travel\_info\_agent", travel\_info\_agent) graph.add\_node("accommodation\_booking\_agent", accommodation\_booking\_agent)
 
-## graph.add\_node("guardrail\_refusal", guardrail\_refusal\_node)
+### graph.add\_node("guardrail\_refusal", guardrail\_refusal\_node)
 
-## graph.add\_edge("travel\_info\_agent", END) graph.add\_edge("accommodation\_booking\_agent", END) graph.add\_edge("guardrail\_refusal", END)
+### graph.add\_edge("travel\_info\_agent", END) graph.add\_edge("accommodation\_booking\_agent", END) graph.add\_edge("guardrail\_refusal", END)
 
 graph.set\_entry\_point("router\_agent")
 
@@ -11849,11 +11851,11 @@ graph.set\_entry\_point("router\_agent")
 
 **Adds the edge from the guardrail refusal node to the end**
 
-## checkpointer = InMemorySaver() travel\_assistant = graph.compile(checkpointer=checkpointer)
+### checkpointer = InMemorySaver() travel\_assistant = graph.compile(checkpointer=checkpointer)
 
 As you can see, the guardrail\_refusal node is intentionally a no-op—its only role is to create a clean shortcut to END.
 
-## UPDATING THE ROUTER AGENT
+### UPDATING THE ROUTER AGENT
 
 With the guardrail policy defined and the graph updated, the final step is to implement the logic that enforces it. Previously, our router agent only decided whether to send a query to the travel or weather agent. Now it must first run the guardrail check, as illustrated in the diagram of figure 14.3.
 
@@ -11884,7 +11886,7 @@ If the guardrail check fails—meaning the question is judged irrelevant to the 
 
 **Listing 14.7 Router agent with guardrail enforcement**
 
-# def router\_agent\_node(state: AgentState) -> Command[AgentType]:
+## def router\_agent\_node(state: AgentState) -> Command[AgentType]:
 
 """Router node: decides which agent should handle the user query.""" messages = state["messages"]
 
@@ -11914,11 +11916,11 @@ decision isn’t questions (destinations, attractions, lodging, prices, availabi
 
 Defines the update={"messages": [AIMessage(content=refusal\_text)]}, refusal text goto="guardrail\_refusal",)
 
-## router\_messages = [
+### router\_messages = [
 
 SystemMessage(content=ROUTER\_SYSTEM\_PROMPT),
 
-## HumanMessage(content=user\_input)
+### HumanMessage(content=user\_input)
 
 ] router\_response = llm\_router.invoke(router\_messages) agent\_name = router\_response.agent.value return Command(update=state, goto=agent\_name)
 
@@ -11934,23 +11936,23 @@ SystemMessage(content=ROUTER\_SYSTEM\_PROMPT),
 
 **refusal node**
 
-# return Command(update=state, goto=AgentType.travel\_info\_agent)
+## return Command(update=state, goto=AgentType.travel\_info\_agent)
 
 In this revised logic
 
  The router first invokes llm\_guardrail with the latest user query.  If the classification result indicates the question isn’t travel-related, the router constructs a fixed refusal message, stores it in the state, and sends execution to the guardrail\_refusal node—bypassing all normal routing.  If the check passes, the router continues with its usual process of selecting the most appropriate agent.
 
-## TESTING THE GUARDRAIL
+### TESTING THE GUARDRAIL
 
 To see it in action, run main\_09\_01.py in debug mode, and place a breakpoint on the line where llm\_guardrail is invoked. Then, enter the following query:
 
-## UK Travel Assistant (type 'exit' to quit) You: Can you give me the latest results of Inter Milan?
+### UK Travel Assistant (type 'exit' to quit) You: Can you give me the latest results of Inter Milan?
 
 When execution stops at the breakpoint, inspect decision.is\_travel. You should see False because soccer scores are outside the allowed travel domain. Resuming execution (press F5) will produce the following:
 
 Assistant: Sorry, I can only help with travel-related questions (destinations, attractions, lodging, prices, availability, or weather in Cornwall/England). Please rephrase your request to be travel-related. Congratulations—you’ve successfully implemented your first guardrail! However, our work isn’t done. Remember, one of our agents only has coverage for Cornwall, not the whole of the UK. This means we’ll want to implement further scope restrictions at the agent level, which we’ll tackle in the next section.
 
-## 14.2.2 Implementing more restrictive guardrails at the agent level
+### 14.2.2 Implementing more restrictive guardrails at the agent level
 
 In traditional software development, it’s considered best practice for each class or component to validate its own data rather than relying solely on validations at higher levels such as the UI. The same principle applies to agent-based systems: each agent should enforce its own input guardrails, even if broader checks are already in place at the chatbot entry point.
 
@@ -11964,23 +11966,23 @@ We have two levels of guardrails:
 
  Agent-level—These guardrails provide a “belt-and-suspenders” safeguard to catch out-of-scope requests if the agent is ever called directly or reused in a different context.
 
-## DEFINING THE CORNWALL-RESTRICTED GUARDRAIL POLICY
+### DEFINING THE CORNWALL-RESTRICTED GUARDRAIL POLICY
 
 We start by explicitly defining the policy: only travel-related questions about Cornwall are permitted. This ensures that both travel and accommodation booking agents reject queries for other regions or countries.
 
 Make a copy of main\_09\_01.py, and rename it main\_09\_02.py. Then, add the following system prompts to define the classification and refusal behavior.
 
-## Listing 14.8 System prompts for classification and refusal behavior
+### Listing 14.8 System prompts for classification and refusal behavior
 
-## AGENT\_GUARDRAIL\_SYSTEM\_PROMPT = (
+### AGENT\_GUARDRAIL\_SYSTEM\_PROMPT = (
 
-# """You are a strict classifier. Given the user's last message, respond with whether it is travel-related. Travel-related queries include destinations, attractions, lodging (hotels/BnBs), room availability, prices, or weather in Cornwall/England. Only accept travel-related questions covering Cornwall (England) and reject any questions from other areas in
+## """You are a strict classifier. Given the user's last message, respond with whether it is travel-related. Travel-related queries include destinations, attractions, lodging (hotels/BnBs), room availability, prices, or weather in Cornwall/England. Only accept travel-related questions covering Cornwall (England) and reject any questions from other areas in
 
 )
 
-## England and from other countries"""
+### England and from other countries"""
 
-## AGENT\_REFUSAL\_INSTRUCTION = ("""You can only help with travel-related questions (destinations, attractions, lodging, prices, availability, or weather in Cornwall/England). The user's request is not travel-related. Or it might be a travel
+### AGENT\_REFUSAL\_INSTRUCTION = ("""You can only help with travel-related questions (destinations, attractions, lodging, prices, availability, or weather in Cornwall/England). The user's request is not travel-related. Or it might be a travel
 
 related question but not focusing on Cornwall (England).
 
@@ -11988,7 +11990,7 @@ related question but not focusing on Cornwall (England).
 
 Politely refuse and briefly explain what topics you can help with."""
 
-## CREATING THE AGENT-LEVEL GUARDRAIL FUNCTION
+### CREATING THE AGENT-LEVEL GUARDRAIL FUNCTION
 
 The agent guardrail is implemented as a Python function that takes the current graph state and returns either an unchanged state (for valid input) or one modified to instruct the LLM to issue a refusal. The code is given in the following listing.
 
@@ -12000,11 +12002,11 @@ messages = state.get("messages", []) last\_msg = messages[-1] if messages else N
 
 return {}
 
-## user\_input = last\_msg.content classifier\_messages = [
+### user\_input = last\_msg.content classifier\_messages = [
 
 **Verifies that the last message is user input**
 
-## Builds the
+### Builds the
 
 **classification prompt**
 
@@ -12012,15 +12014,15 @@ SystemMessage(content=AGENT\_GUARDRAIL\_SYSTEM\_PROMPT), HumanMessage(content=us
 
 ![](images/page_371_equation_15.jpg)
 
-## if decision.is\_travel: # Allow normal flow; do not modify inputs
+### if decision.is\_travel: # Allow normal flow; do not modify inputs
 
 return {}
 
-## return {"llm\_input\_messages":
+### return {"llm\_input\_messages":
 
 **If valid, proceeds without modification**
 
-# [SystemMessage(content=AGENT\_REFUSAL\_INSTRUCTION),
+## [SystemMessage(content=AGENT\_REFUSAL\_INSTRUCTION),
 
 \*messages]}
 
@@ -12028,7 +12030,7 @@ return {}
 
 The pre\_model\_guardrail() function works as a preprocessing filter before the LLM sees the user’s query by doing the following:
 
-## 1 It verifies that the latest message is indeed from the user.
+### 1 It verifies that the latest message is indeed from the user.
 
 2 It sends the query, along with a strict classification system prompt, to the guard-
 
@@ -12042,7 +12044,7 @@ LangGraph’s ReAct agents support pre-model hooks (pre\_model\_hook) and post-m
 
 **Listing 14.10 Travel information agent with Cornwall guardrail**
 
-## travel\_info\_agent = create\_react\_agent(model=llm\_model, tools=TOOLS, state\_schema=AgentState,
+### travel\_info\_agent = create\_react\_agent(model=llm\_model, tools=TOOLS, state\_schema=AgentState,
 
 **Guardrail to check if the user**
 
@@ -12054,7 +12056,7 @@ prompt="""You are a helpful assistant that can search travel information and get
 
 )
 
-## Listing 14.11 Accommodation booking agent with Cornwall guardrail
+### Listing 14.11 Accommodation booking agent with Cornwall guardrail
 
 accommodation\_booking\_agent = create\_react\_agent(
 
@@ -12066,7 +12068,7 @@ prompt="""You are a helpful assistant that can check hotel and BnB room availabi
 
 )
 
-## TESTING THE CORNWALL GUARDRAIL
+### TESTING THE CORNWALL GUARDRAIL
 
 **check if the**
 
@@ -12080,9 +12082,9 @@ prompt="""You are a helpful assistant that can check hotel and BnB room availabi
 
 Run main\_09\_02.py in debug mode, placing a breakpoint on the llm\_guardrail invocation inside pre\_model\_guardrail(). Then, try the following:
 
-## UK Travel Assistant (type 'exit' to quit)
+### UK Travel Assistant (type 'exit' to quit)
 
-# You: Can you give me some travel tips for Liverpool (UK)?
+## You: Can you give me some travel tips for Liverpool (UK)?
 
 When paused at the breakpoint, inspect decision.is\_travel—it should be False because the query isn’t Cornwall-specific. Execution will then prepend the refusal instruction, resulting in output like this:
 
@@ -12094,13 +12096,13 @@ With this, we now have two layers of defense:
 
 Our agentic workflow is now protected from both irrelevant and out-of-coverage queries, making the system safer, more reliable, and potentially more cost-efficient by pre-venting misuse through questions the chatbot isn’t designed to handle.
 
-## 14.3 Beyond this chapter
+### 14.3 Beyond this chapter
 
 By this point, you’ve seen how to equip AI agents with memory and guardrails—two of the most critical building blocks for making them production-ready. But depending on your application’s domain, scale, and compliance requirements, there are additional considerations you may need to address before deploying to real users.
 
 Some of these areas have been mentioned in passing throughout the book but not explored in depth, either because they are highly domain-specific or because they deserve their own dedicated treatment. In the following sections, you’ll find a few directions worth exploring further.
 
-## 14.3.1 Long-term user and application memory
+### 14.3.1 Long-term user and application memory
 
 In this chapter, we focused on short- to medium-term memory—keeping track of relevant state within a single conversation or across a limited session history. However, production agents often benefit from persistent, long-term memory that stores user preferences, past interactions, and contextual information across weeks, months, or even years. This might involve the following:
 
@@ -12114,7 +12116,7 @@ Table 14.1 Type of memory in AI agents
 | --- | --- | --- | --- | --- |
 | Short-term Long-term (user) Long-term (application) | Single user session Across multi-ple sessions for one user Across all users and sessions | Until session ends Weeks, months, or years Ongoing | Remembering "same town" in a weather follow-up within one conversation Remembering a user's pre-ferred Cornwall destinations or accommodation types Storing general travel updates (e.g., Cornwall event calendar, seasonal attrac-tion schedules) | Limited continuity; lost when session closes Privacy compliance and managing the per-sisted data Keeping data fresh; avoiding outdated or incorrect information |
 
-## 14.3.2 Human-in-the-loop
+### 14.3.2 Human-in-the-loop
 
 Even a well-designed travel information assistant will encounter situations where automated handling isn’t enough—cases where the query is ambiguous, the available data is incomplete, or a decision could have a significant real-world impact. A human-in-the-loop approach allows such requests to be escalated to a human travel expert for review before a response is sent. For our Cornwall-focused travel assistant, common human-in-the-loop scenarios could include the following:
 
@@ -12122,13 +12124,13 @@ Even a well-designed travel information assistant will encounter situations wher
 
 In early production deployments, human-in-the-loop is especially valuable, as it helps ensure accuracy, prevents reputational damage, and provides real-world feedback to refine the assistant’s automated policies. Over time, insights from human reviews can be incorporated into improved guardrails, better prompts, or expanded knowledge bases—reducing the number of cases that need escalation.
 
-## 14.3.3 Post-model guardrails
+### 14.3.3 Post-model guardrails
 
 In this chapter, we focused on guardrails that run before invoking the LLM—screening queries for relevance and redirecting out-of-scope requests. In a production travel information assistant, you may also want post-model guardrails that inspect the model’s output before it’s shown to the user or sent to a downstream service (e.g., a booking API). For our Cornwall-focused assistant, post-model guardrails could include the following:
 
  Filtering outdated or incorrect details, for example, removing references to attractions that have permanently closed or events that have already passed  Redacting sensitive information, such as private contact numbers for small B&Bs that should only be shared after confirmed bookings  Enforcing brand tone and style, ensuring that all travel advice is given in a warm, welcoming, and concise manner consistent with the assistant’s persona  Verifying structured output, making sure any booking recommendations, price quotes, or itineraries follow the correct format expected by other systems Post-model guardrails act as a final safety net, catching cases where the LLM’s answer might look reasonable but contains factual errors, tone mismatches, or details that are inappropriate for immediate user delivery.
 
-## 14.3.4 Evaluation of AI agents and applications
+### 14.3.4 Evaluation of AI agents and applications
 
 One of the most overlooked—but absolutely essential—steps in preparing an agent for production is systematic evaluation. This is a broad and evolving discipline, complex enough to deserve an entire book of its own, but it’s critical for ensuring that your travel assistant remains accurate, safe, and efficient once deployed. For our Cornwall-focused travel information assistant, evaluation might include the following:
 
@@ -12138,7 +12140,7 @@ While this book doesn’t cover evaluation frameworks and methodologies in detai
 
 Equipping your agents with memory and guardrails is an important milestone, but it’s only part of the journey. True production readiness requires a holistic approach that includes safety, compliance, reliability, and continuous evaluation. The good news is that the foundations you’ve built in this chapter will make it much easier to layer in these additional capabilities as your applications grow in scope and complexity.
 
-# 14.3.5 Deployment on the LangGraph platform and Open Agent Platform
+## 14.3.5 Deployment on the LangGraph platform and Open Agent Platform
 
 The final step in preparing agents for production is deployment. How you deploy depends heavily on your organization’s infrastructure strategy—whether applications run on-premises or in the cloud, and on IT policies around privacy, security, and compliance. It also reflects organizational choices: some teams favor local DevOps and Site Reliability Engineering (SRE)-driven deployments, while others rely on software as a service (SaaS)-based hosting for simplicity and scalability.
 
@@ -12148,7 +12150,7 @@ Another powerful option is to integrate your agents into the Open Agent Platform
 
 Both LangGraph Platform and OAP are available as fully managed SaaS offerings, but can also be deployed into a client’s own cloud environment for teams that need to maintain tighter control over data residency and compliance. This dual deployment model means you can start quickly with managed hosting and later migrate to a private setup if regulatory or operational needs demand it. Together, these deployment paths provide a smooth continuum—from development on your laptop, to scalable production hosting, to enterprise-wide agent orchestration—allowing you to choose the right tradeoff between control, convenience, and operational complexity.
 
-## Summary
+### Summary
 
  Conversational memory stores message history across turns. A user asking “What’s the capital?” then “What about population?” needs the system to remember “capital of France” from the first turn.  LangGraph checkpoints save complete agent state after each node execution, enabling resumability and branching. Checkpoints store conversation history, tool outputs, and intermediate reasoning.  You can pause long-running workflows, resume from breakpoints after errors, and branch conversation threads from any checkpoint. This supports scenarios such as “Show me what would happen if I chose option B instead.”  Input guardrails block or redirect queries outside the agent’s scope. A customer service agent rejects requests to write creative fiction or provide medical advice.
 
@@ -12156,9 +12158,9 @@ Implementation uses classification models or keyword filters to detect off-topic
 
  Evaluation datasets with labeled correct/incorrect responses enable automated scoring on new model versions. Track accuracy, precision, recall, and F1 scores across evaluation runs.  Production deployment requires several capabilities. Persistent storage maintains conversation history across sessions, monitoring tracks errors and latency in real time, and staged rollout tests changes on subsets of traffic.  Staged rollout with canary testing catches issues before full deployment.  To build an evaluation dataset, collect 100+ query-answer pairs, label them as correct/incorrect, and include edge cases and adversarial examples (prompt injections, out-of-scope requests).  To run evaluation with LangSmith, upload a dataset, run the agent against all examples, review failures, and iterate on prompts/tools to improve scores.  To monitor production metrics, track the error rate, P95 latency, tokens per query, and tool success rate. Set up alerts for anomalies.  To implement human-in-the-loop with approval queues, pause workflow at decision points, store state in checkpoint, notify the human reviewer, and resume after approval/rejection.
 
-## appendix A Trying out LangChain
+### appendix A Trying out LangChain
 
-## A.1 Trying out LangChain in a Jupyter Notebook
+### A.1 Trying out LangChain in a Jupyter Notebook
 
 **environment** We’ll begin with a straightforward example: completing a sentence using an OpenAI model and refining its output through prompt engineering. OpenAI’s models are a convenient starting point because they are accessible through a public REST API and require no local infrastructure setup.
 
@@ -12188,19 +12190,19 @@ Because most readers use Windows, I’ll be providing instructions specifically 
 
 Now you can establish the virtual environment for the code in this appendix. First, open a new terminal in your operating system, create a folder such as c:\Github\ building-llm-applications\ch01, navigate into it, and execute the following:
 
-## C:\>cd Github\building-llm-applications\ch01
+### C:\>cd Github\building-llm-applications\ch01
 
-# C:\Github\building-llm-applications\ch01>python -m venv env\_ch01 C:\Github\building-llm-applications\ch01>.\env\_ch01\Scripts\activate (env\_ch01) C:\Github\building-llm-applications\ch01>
+## C:\Github\building-llm-applications\ch01>python -m venv env\_ch01 C:\Github\building-llm-applications\ch01>.\env\_ch01\Scripts\activate (env\_ch01) C:\Github\building-llm-applications\ch01>
 
 **NOTE** I’m running these commands on a Windows cmd shell. If you’re on a Linux computer, you might have to adapt things slightly. For example, you can activate a virtual environment with ./env\_ch01/bin/activate or./env\_ch01/Scripts/activate. If you’re using PowerShell, you should use Activate.ps1.
 
 Now install the notebook, langchain, and—indirectly—openai packages. If you’ve cloned the GitHub repository for this book ([https://mng.bz/V9DG](https://mng.bz/V9DG)) or downloaded the code zip file from the Manning website, you can install all the required packages with the following command. This ensures you’re using the correct versions:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01> ➥pip install -r requirements.txt
+### (env\_ch01) C:\Github\building-llm-applications\ch01> ➥pip install -r requirements.txt
 
 Once the installation is complete, start up a Jupyter Notebook:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01>jupyter notebook
+### (env\_ch01) C:\Github\building-llm-applications\ch01>jupyter notebook
 
 Create a notebook by choosing File > New > Notebook, and then rename it with File >
 
@@ -12208,9 +12210,9 @@ Rename to 01-langchain\_examples.ipynb.
 
 If you’ve cloned the GitHub repository and want to use the notebook directly, start it up as follows:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01> ➥jupyter notebook 01-langchain\_examples.ipynb
+### (env\_ch01) C:\Github\building-llm-applications\ch01> ➥jupyter notebook 01-langchain\_examples.ipynb
 
-## A.1.1 Sentence completion example
+### A.1.1 Sentence completion example
 
 Now you’re ready to execute LangChain code in the notebook. Start by importing the LangChain library and configuring an OpenAI LLM instance.
 
@@ -12218,71 +12220,71 @@ In the initial cell of your notebook, import the necessary libraries by running 
 
 cell:
 
-## from langchain\_openai import ChatOpenAI import getpass
+### from langchain\_openai import ChatOpenAI import getpass
 
 **NOTE** If you’re unfamiliar with Jupyter Notebooks, you can run a cell by pressing Shift-Enter or clicking the Play button located next to the top menu.
 
 Now add and execute a cell to grab your OpenAI API key (just press Enter after inserting the key):
 
-# OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
 **Setting the OpenAI API key with an environment variable** Another way to set the OpenAI key is by using an environment variable. For example, in Windows, you can set it in the command shell like this before launching the notebook:
 
-## set OPENAI\_API\_KEY=your\_openai\_api\_key
+### set OPENAI\_API\_KEY=your\_openai\_api\_key
 
 Then, in your Python code, retrieve it with the following (make sure you use import os):
 
-## api\_key = os.getenv("OPENAI\_API\_KEY")
+### api\_key = os.getenv("OPENAI\_API\_KEY")
 
 Because setting environment variables varies across operating systems—and some of you may not be familiar with the process—I won’t use this method for configuring the OpenAI key in this book. However, if you’re comfortable using environment variables, feel free to use them.
 
 Once you’ve entered your OpenAI key, add and execute this cell:
 
-## llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano") llm.invoke("It's a hot day, I would like to go to the…")
+### llm = ChatOpenAI(openai\_api\_key=OPENAI\_API\_KEY, model\_name="gpt-5-nano") llm.invoke("It's a hot day, I would like to go to the…")
 
 **NOTE** To keep execution costs low, we use GPT-5-nano, the smallest and most affordable model in the GPT-5 family. You’ll see it used throughout most of this book. However, you’re welcome to switch to GPT-5-mini or GPT-5 if you prefer higher accuracy levels.
 
 After executing the code, you’ll see output similar to the following example, which represents a return message from the LLM:
 
-## AIMessage(content="…beach to cool off and relax in the refreshing water. The sound of the waves crashing against the shore and the feeling of the warm sand
+### AIMessage(content="…beach to cool off and relax in the refreshing water. The sound of the waves crashing against the shore and the feeling of the warm sand
 
-## beneath my feet is exactly what I need to unwind and escape from the heat.", response\_metadata={'finish\_reason': 'stop', 'logprobs': None})
+### beneath my feet is exactly what I need to unwind and escape from the heat.", response\_metadata={'finish\_reason': 'stop', 'logprobs': None})
 
 As you can see in the content property, the completion generated by the LLM is "…beach to cool off [. . .]".
 
-## A.1.2 Prompt engineering examples
+### A.1.2 Prompt engineering examples
 
 I’ve mentioned prompts several times, but I haven’t shown you any examples yet. A prompt is the instruction you give the LLM to complete a task and generate a response. It’s such a key part of any LLM application that developing LLM applications often involves spending a lot of time designing and refining prompts through trial and error. Various patterns and techniques are already forming around prompts, leading to the emergence of a discipline called prompt engineering. This field focuses on crafting prompts that yield the best possible answers. I’ll dedicate the next chapter to teaching you the fundamentals of prompt engineering. For now, let’s start with a straightforward prompt.:
 
-## prompt\_input = """Write a short message to remind users to be vigilant about phishing attacks.""" response = llm.invoke(prompt\_input)
+### prompt\_input = """Write a short message to remind users to be vigilant about phishing attacks.""" response = llm.invoke(prompt\_input)
 
-## print(response.content)
+### print(response.content)
 
 The output follows:
 
-# Just a friendly reminder to stay vigilant against phishing attacks. Be cautious of any suspicious emails, messages, or requests for personal
+## Just a friendly reminder to stay vigilant against phishing attacks. Be cautious of any suspicious emails, messages, or requests for personal
 
 information. Stay safe online!
 
-## PROMPT TEMPLATE
+### PROMPT TEMPLATE
 
 In chapter 2, you’ll learn about prompt templates—structured prompts that allow you to run various versions of the same theme. LangChain offers a class called Prompt-Template that generates prompts from template structures and input parameters. The following listing is an example of how to create and execute a prompt from a template, which you can place in a single notebook cell.
 
 **Listing A.1 Creating a prompt from a PromptTemplate**
 
-## from langchain\_core.prompts import PromptTemplate
+### from langchain\_core.prompts import PromptTemplate
 
-## segovia\_aqueduct\_text = """The Aqueduct of Segovia (Spanish: Acueducto de Segovia) is a Roman aqueduct in Segovia, Spain. It was built around the first century AD to channel water from springs in the mountains 17 kilometres (11 mi) away to the city's fountains, public baths and private houses, and was in use until 1973. Its elevated section, with its complete arcade of 167 arches, is one of the best-preserved Roman aqueduct bridges and the foremost symbol of Segovia, as evidenced by its presence on the city's coat of arms. The Old Town of
+### segovia\_aqueduct\_text = """The Aqueduct of Segovia (Spanish: Acueducto de Segovia) is a Roman aqueduct in Segovia, Spain. It was built around the first century AD to channel water from springs in the mountains 17 kilometres (11 mi) away to the city's fountains, public baths and private houses, and was in use until 1973. Its elevated section, with its complete arcade of 167 arches, is one of the best-preserved Roman aqueduct bridges and the foremost symbol of Segovia, as evidenced by its presence on the city's coat of arms. The Old Town of
 
-## Segovia and the aqueduct, were declared a UNESCO World Heritage Site in 1985. As the aqueduct lacks a legible inscription (one was apparently located in the structure's attic, or top portion[citation needed]), the date of construction cannot be definitively determined. The general date of the Aqueduct's construction was long a mystery, although it was thought to have been during the 1st century AD,
+### Segovia and the aqueduct, were declared a UNESCO World Heritage Site in 1985. As the aqueduct lacks a legible inscription (one was apparently located in the structure's attic, or top portion[citation needed]), the date of construction cannot be definitively determined. The general date of the Aqueduct's construction was long a mystery, although it was thought to have been during the 1st century AD,
 
 during the reigns of the Emperors Domitian, Nerva, and Trajan.
 
 At the end of the 20th century, Géza Alföldy deciphered the text on the dedication plaque by studying the anchors that held the now missing bronze letters in place. He determined that Emperor Domitian (AD 81–96) ordered its construction[1] and the year 98 AD was proposed as the most likely date of completion.[2] However, in 2016 archeological evidence was published which points to a slightly later date, after 112 AD, during the government of Trajan or in the beginning of the government of emperor Hadrian, from 117 AD."""
 
-# prompt\_template = PromptTemplate.from\_template("""You are an experienced copywriter. Write a {num\_words} words summary of the following text, using a {tone} tone: {text}""")
+## prompt\_template = PromptTemplate.from\_template("""You are an experienced copywriter. Write a {num\_words} words summary of the following text, using a {tone} tone: {text}""")
 
-## prompt\_input = prompt\_template.format(text=segovia\_aqueduct\_text, num\_words=20, tone="knowledgeable and engaging")
+### prompt\_input = prompt\_template.format(text=segovia\_aqueduct\_text, num\_words=20, tone="knowledgeable and engaging")
 
 ![](images/page_382_equation_7.jpg)
 
@@ -12292,11 +12294,11 @@ The Aqueduct of Segovia, a Roman marvel in Spain, dates back to the 1st century 
 
 In chapter 2, I’ll show you how to replicate the examples we’ve just implemented in LangChain using the plain OpenAI REST API so you can see the differences.
 
-## A.1.3 Creating chains and executing them with LCEL
+### A.1.3 Creating chains and executing them with LCEL
 
 One of the benefits of using LangChain is its processing technique built around the concept of a chain. A chain is a pipeline of components put together to achieve a particular outcome. For example, to illustrate, you could create a chain like this to scrape the latest news from a website, summarize it, and email it to someone (don’t execute this code snippet):
 
-## chain = web\_scraping | prompt | llm\_model | email\_text
+### chain = web\_scraping | prompt | llm\_model | email\_text
 
 This declarative, intuitive, and readable method of defining a chain showcases the LangChain Expression Language (LCEL), which is covered extensively in chapter 5. For now, let’s walk through an example by reimplementing the previous summarization task using LCEL. First, set up the chain in a new notebook cell as follows:
 
@@ -12304,13 +12306,13 @@ prompt\_template = PromptTemplate.from\_template("You are an experienced ➥copy
 
 model\_name="gpt-5-nano")
 
-## chain = prompt\_template | llm
+### chain = prompt\_template | llm
 
 Now this chain is ready to accept any text, target number of words, and target tone. Execute it as shown here:
 
-# response = chain.invoke({"text": segovia\_aqueduct\_text,
+## response = chain.invoke({"text": segovia\_aqueduct\_text,
 
-## "num\_words": 20, "tone": "knowledgeable and engaging"}) print(response.content)
+### "num\_words": 20, "tone": "knowledgeable and engaging"}) print(response.content)
 
 You’ll get this output or something similar:
 
@@ -12318,11 +12320,11 @@ The Aqueduct of Segovia: A Roman marvel channeling water to the city, adorned wi
 
 As you can see, this way of setting up and executing the processing is somewhat simpler than the original imperative approach. The chain pipeline works because both PromptTemplate and ChatOpenAI objects implement a common interface (Runnable) that allows them to be linked. The | syntax is syntactic sugar for creating a Chain object behind the scenes.
 
-## appendix B Setting up a Jupyter Notebook environment
+### appendix B Setting up a Jupyter Notebook environment
 
 If you’re just starting with Python Jupyter notebooks, think of it as an interactive space where you can type and run code, see the results, and tweak the code to get the outcomes you want in real time. The code snippets I’ll be sharing aren’t exclusive to a particular Python version, but for the smoothest experience, run them on Python 3.11 or a newer version if you can.
 
-## B.1 Installing the Python interpreter or a Python distribution
+### B.1 Installing the Python interpreter or a Python distribution
 
 If you haven’t actively used Python lately, I suggest installing the latest version of the Python 3 interpreter. You have a few options:
 
@@ -12334,43 +12336,43 @@ If you haven’t actively used Python lately, I suggest installing the latest ve
 
 For the remainder of this appendix, let’s assume you have Python installed (as described in the first bullet option in the preceding list). If you’ve chosen Miniconda or Anaconda, I assume you’re familiar with Python and can adapt my instructions as needed. Now you’re ready to set up a virtual environment using venv, which is a tool for managing virtual environments, and to update pip, the Python package installer.
 
-## B.2 Creating a virtual environment with venv and upgrading pip
+### B.2 Creating a virtual environment with venv and upgrading pip
 
 Open the operating system terminal shell (e.g., cmd on Windows), create a project folder, and navigate into it:
 
-## C:\Github\building-llm-applications\ch01>
+### C:\Github\building-llm-applications\ch01>
 
 Create a virtual environment with venv. A virtual environment serves as a self-contained Python installation, specifically for the ch01 folder you’ve recently created. This ensures that package version conflicts with other projects on your machine are avoided. Create a virtual environment for ch01 using the following command:
 
-## C:\Github\building-llm-applications\ch01>python -m venv env\_ch01
+### C:\Github\building-llm-applications\ch01>python -m venv env\_ch01
 
 You’ve successfully set up a virtual environment named env\_ch01. Now activate it using the following command:
 
-# C:\Github\building-llm-applications\ch01>.\env\_ch01\Scripts\activate
+## C:\Github\building-llm-applications\ch01>.\env\_ch01\Scripts\activate
 
 You should now see the updated operating system prompt, displaying the environment name in front as (env\_ch01):
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01>
+### (env\_ch01) C:\Github\building-llm-applications\ch01>
 
 Before proceeding further, it’s useful to upgrade pip, the Python package management tool, as follows so you’ll be able to install the necessary Python packages with no issues:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01> ➥python -m pip install --upgrade pip
+### (env\_ch01) C:\Github\building-llm-applications\ch01> ➥python -m pip install --upgrade pip
 
 For additional details on the steps you’ve taken, refer to the following documentation on the python.org website: [https://mng.bz/xZPX](https://mng.bz/xZPX).
 
-## B.3 Setting up a Jupyter Notebook
+### B.3 Setting up a Jupyter Notebook
 
 With the virtual environment activated, you’re ready to set up a Jupyter Notebook for running prompts with OpenAI models. Install Jupyter and the required LangChain packages using the following steps, referencing the requirements.txt file from the book’s GitHub repository ([https://mng.bz/AG4x](https://mng.bz/AG4x)) or from the code zip file available on the Manning book page:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01> ➥pip install –r requirements.txt
+### (env\_ch01) C:\Github\building-llm-applications\ch01> ➥pip install –r requirements.txt
 
 After about a minute, the installation of the notebook and LangChain packages should be finished. If you’d like, you can confirm it by using the following command:
 
-## (env\_ch01) C:\Github\building-llm-applications\ch01>pip list
+### (env\_ch01) C:\Github\building-llm-applications\ch01>pip list
 
 You can start the Jupyter Notebook by executing the following command:
 
-# (env\_ch01) C:\Github\building-llm-applications\ch01>jupyter notebook
+## (env\_ch01) C:\Github\building-llm-applications\ch01>jupyter notebook
 
 After a few seconds, you should see this output in the terminal:
 
@@ -12384,15 +12386,15 @@ Figure B.1 Creating a new Jupyter Notebook
 
 **TIP** If you’re unfamiliar with Jupyter Notebook, remember to press Ctrl-Enter to execute the code in each cell.
 
-## appendix C Choosing an LLM
+### appendix C Choosing an LLM
 
 This appendix outlines the key features of the most popular large language models (LLMs) available at the time of writing. It also highlights the criteria to consider when selecting the most suitable LLM for your project.
 
-## C.1 Popular large language models
+### C.1 Popular large language models
 
 Many LLMs are available today. Let’s take a look at some of the most popular on the market.
 
-## C.1.1 OpenAI GPT series
+### C.1.1 OpenAI GPT series
 
 OpenAI’s GPT-4, released in March 2023, marked a turning point as the first widely recognized frontier model to demonstrate advanced reasoning capabilities. It also pioneered multimodality, initially handling text and images and later extending to audio and video, which opened the door to a wide range of applications. Although OpenAI hasn’t disclosed its architecture, GPT-4 was widely reported to use a Mixture-of-Experts (MoE) design and possibly scale to trillions of parameters, a shift aimed at improving accuracy and efficiency across varied tasks.
 
@@ -12400,7 +12402,7 @@ The GPT-4 line evolved through successive versions—GPT-4o and GPT-4.1— befor
 
 **360**
 
-## C.1.2 Gemini
+### C.1.2 Gemini
 
 In February 2024, Google introduced Gemini 1.5, a family of multimodal models capable of processing text, audio, images, and code. The lineup ranged from Gemini Ultra, designed for advanced tasks using an MoE architecture, to Gemini Nano, optimized for lightweight mobile applications. Gemini Ultra surpasses Pathways Language Model 1 (PaLM 2) in benchmarks, excelling in reasoning, math comprehension, and code generation.
 
@@ -12412,11 +12414,11 @@ Gemini 2.5, launched in March 2025, builds on the foundation of Gemini 2.0 with 
 
 Gemini 3.0—introduced in November 2025—represents a major step forward in Google’s multimodal AI lineup. It offers stronger reasoning abilities; native multi-modal processing across text, images, video, audio, and code; and an extended context window of up to 1 million tokens, enabling extremely long inputs to be handled at once. Designed as a versatile builder and planner, Gemini 3.0 supports complex tasks such as coding, UI generation, and agent-style workflows. The model is deeply integrated into Google’s ecosystem, powering features in Google Search, the Gemini app, AI Studio, and Vertex AI. It shows substantial improvements in reliability, speed, and coherence, especially for long-form and mixed-media queries.
 
-## C.1.3 Gemma
+### C.1.3 Gemma
 
 In February 2024, Google rolled out Gemma, an open source counterpart to Gemini, designed with a focus on lightweight functionality. Built on the same research and tech stack as Gemini, Gemma offers model weight files at 2B and 7B parameters, freely accessible for use. The models are optimized to run on NVIDIA GPUs and Google Cloud TPUs. Additionally, Gemma is provided with a toolkit to facilitate effective use for both fine-tuning and inference tasks.
 
-## C.1.4 Claude
+### C.1.4 Claude
 
 In March 2023, Anthropic and Google launched Claude, a language model designed with a strong emphasis on honesty and safety. Claude excels in summarization, coding, writing, and chatbot-based question answering. Although Anthropic hasn’t shared details about its architecture or training, Claude set a new standard by supporting 100,000 tokens, which at the time was the biggest context window, enabling it to handle complex tasks. To improve speed, Anthropic released Claude Instant, optimized for faster performance.
 
@@ -12424,39 +12426,39 @@ Subsequent updates, including Claude 2 in July 2023, Claude 3 in March 2024, Cla
 
 Claude Opus 4.5, released in late 2025, is the most advanced version of Claude, offering major improvements in reasoning, coding, and multi-step agentic tasks. It delivers stronger reliability, better long-context handling, and more robust performance on complex or messy prompts. With these upgrades, Claude 4.5 evolves from a general-purpose assistant into a capable tool for deep research, advanced coding, and sustained professional workflows.
 
-## C.1.5 Cohere
+### C.1.5 Cohere
 
 Cohere, backed by former Google Brain employees, including Aidan Gomez, coauthor of the influential “Attention Is All You Need” paper ([https://arxiv.org/abs/1706.03762](https://arxiv.org/abs/1706.03762)), focuses exclusively on enterprise needs. Known for precision and consistency, Cohere offers models ranging from 6B to 52B parameters, allowing organizations to tailor their approach.
 
 Cohere has achieved the highest accuracy among LLMs at some point, making it a dependable choice for businesses. Major corporations such as Jasper and Spotify have adopted Cohere for advanced natural language processing (NLP), highlighting its practical applicability. However, it’s worth noting that Cohere’s technology comes at a higher cost compared to more widely recognized models from OpenAI. You can access Cohere models from LangChain by installing the langchain-cohere package.
 
-## C.1.6 Llama
+### C.1.6 Llama
 
 Meta’s Llama series of LLMs has played a major role in advancing open-access AI. First introduced in 2023 with a model with up to 65B parameters, Llama quickly evolved into a flexible, open source platform with smaller variants to suit different computational needs. Built on transformer architecture and trained on diverse public datasets, Llama inspired derivative models such as Vicuna and Orca. Over 2023 and 2024, Meta released Llama 2 and Llama 3, including a 405B-parameter model and the introduction of vision capabilities. In April 2025, Meta launched Llama 4, featuring major architectural improvements. The Llama 4 lineup includes Scout (109B parameters, multimodal, 10M token context), Maverick (400B parameters, optimized for reasoning), and Behemoth (a 2T-parameter model still in training, aimed at outperforming current benchmarks). While open-weight, these models come with licensing constraints for commercial use. Llama’s scalability, openness, and compatibility with tools such as LangChain—via GPT4All and Ollama wrappers, for example—make it a powerful resource for both researchers and developers in AI and NLP.
 
-## C.1.7 Falcon
+### C.1.7 Falcon
 
 Developed by the Technology Innovation Institute (TII), Falcon is a transformerbased, causal decoder-only model designed for NLP tasks. Falcon 3, released in December 2024, demonstrates strong performance compared to its peers. For instance, Falcon 3 10B achieves results comparable to Qwen 2.5 7B and Gemma 9B across benchmarks such as Multistep Soft Reasoning (MUSR) and Massive Multitask Language Understanding Professional (MMLU Pro), while outperforming them on the Mathematics Aptitude Test for Heuristics (MATH) benchmark. This positions Falcon 3 as a competitive option among contemporary open source LLMs.
 
-## C.1.8 Mistral
+### C.1.8 Mistral
 
 Founded in 2023, Mistral AI has rapidly become a leader in open source LLMs and is known for its efficient and high-performing designs. It introduced the Mistral 7B model, followed by the Mixtral 8x7B and 8x22B models—both using Sparse Mixtureof-Experts (SMoE) architectures that activate only a subset of parameters per token to improve cost-efficiency and performance. In May 2025, the company released Mistral Medium 3, a midsized model optimized for enterprise use, offering strong performance at lower cost and supporting hybrid deployments. Mistral’s ongoing innovation and open source approach position it as a major competitor in the AI space, balancing scalability, affordability, and flexibility across a range of applications.
 
-## C.1.9 Qwen
+### C.1.9 Qwen
 
 Qwen, open sourced on GitHub in August 2023, is a family of LLMs developed by Alibaba Cloud. The models range from 1.8B to 72B parameters, trained on datasets between 2.2T and 3T tokens. While Qwen models are designed for general purposes, there are fine-tuned versions for specific tasks, such as Code-Qwen for coding and Math-Qwen for mathematics. Qwen-Chat has been fine-tuned using Reinforcement Learning from Human Feedback (RLHF), similar to ChatGPT. The models support a context length of around 30,000 tokens and perform particularly well in English and Chinese.
 
-## C.1.10 Grok
+### C.1.10 Grok
 
 Grok, developed by xAI, has rapidly advanced since its debut in late 2023. Initially focused on conversational tasks and integrated with the X platform, Grok used an MoE architecture and supported up to 128,000 tokens. Subsequent versions—Grok-2 and Grok-2 Mini—added features such as image generation and improved performance and speed. In February 2025, xAI released Grok 3, significantly upgraded with 10x more compute, new reasoning modes (Think and Big Brain), real-time data retrieval via DeepSearch, and image editing capabilities. In May 2025, Grok 3.5 launched in beta with enhanced technical reasoning and a redesigned Retrieval-Augmented Generation (RAG) system. Microsoft also partnered with xAI to host Grok 3 and Grok 3 Mini on Azure AI Foundry, bringing the models to a broader enterprise audience.
 
-## C.1.11 Phi
+### C.1.11 Phi
 
 The Phi-3 family comprises small language models (SLMs) designed to provide many capabilities of LLMs while being more resource-efficient. These models outperform others of the same and next size up in benchmarks for language, coding, and math tasks, thanks to Microsoft’s innovative training methods. The Phi-3-mini (3.8B parameters) delivers exceptional performance, rivaling models twice its size, with future releases including Phi-3-small (7B parameters) and Phi-3-medium (14B parameters). The models are accessible through the Microsoft Azure AI Model Catalog, Hugging Face, Ollama for local deployment, and as NVIDIA Inference Microservices (NIM) with standard APIs.
 
 Phi-3.5-MoE, the latest addition to the Phi family, is a lightweight, state-of-the-art open model optimized for reasoning-intensive tasks such as code, math, and logic. It supports multilingual applications with a 128K token context length. Developed using high-quality datasets, it incorporates advanced fine-tuning and optimization techniques for precise instruction adherence and robust safety. Designed for memoryconstrained and latency-sensitive environments, Phi-3.5-MoE powers general-purpose AI systems and is accessible through Azure AI Studio and GitHub via a serverless API, offering scalable and cost-efficient deployment.
 
-## C.1.12 DeepSeek
+### C.1.12 DeepSeek
 
 DeepSeek, a Chinese AI company founded in 2023 by Liang Wenfeng, has developed open source LLMs that rival leading systems in performance and cost-efficiency. Its DeepSeek-V3 model, an MoE architecture with 671B parameters (activating 37B per token), was trained on 14.8T tokens using supervised fine-tuning and reinforcement learning. Despite its scale, training required only 2.788M GPU hours on NVIDIA H800 chips, costing less than \$6M. It outperforms other open source models and matches top proprietary systems, excelling in mathematics, programming, reasoning, and multilingual tasks, with its AI assistant surpassing ChatGPT as the top free app on Apple’s App Store.
 
@@ -12472,31 +12474,31 @@ Table C.1 Comparison of LLMs
 
 \*Estimated size
 
-## C.2 How to choose a model
+### C.2 How to choose a model
 
 Each use case has unique requirements. Selecting the ideal LLM for your specific needs can be a complex task that often involves testing multiple models to identify the most suitable one. However, you can employ certain criteria to streamline the selection process. Following are several key factors to consider, which we’ll explore in greater depth next to help you make well-informed decisions:
 
  Model purpose  Proprietary versus open source  Model size  Context window size  Supported languages  Accuracy versus speed  Cost and hardware requirements  Task suitability  Safety and bias
 
-## C.2.1 Model purpose
+### C.2.1 Model purpose
 
 Some LLMs are flexible and can manage various tasks, while others are tailored for specific functions. For instance, OpenAI’s GPT-4 or Gemini 1.5 Pro are versatile and adaptable models, suitable for a range of tasks, while Code Llama and Qwen-Coder, as their names suggest, are specialized for generating programming code.
 
 Specialized models are usually smaller than their more general counterparts. If you have a clear use case in mind, it’s a good idea to choose an LLM specifically created and trained for that purpose. There are common LLM specializations, ranging from simpler tasks such as text classification and sentiment analysis to more advanced functions such as text summarization, translation, code analysis, text generation, question-answering, and logic and reasoning. Many foundational LLMs can handle combinations of these functions, offering a wide range of possibilities to meet your specific needs.
 
-## C.2.2 Proprietary vs. open source
+### C.2.2 Proprietary vs. open source
 
 Many language models are proprietary, meaning their developers keep the internal details private. Information such as architecture, parameter count (discussed in the next section), or training specifics is often undisclosed. Proprietary models from providers such as OpenAI, Gemini, Cohere, Anthropic, and Stability AI are typically offered as cloud-based subscription services accessed through REST APIs. Pricing depends on the accuracy of the model used and the number of tokens processed. This approach provides convenience, allowing users to access ready-to-use services without managing hardware or infrastructure. However, data submitted to these services is retained and potentially processed by the provider, which can be a concern for sensitive data.
 
 In contrast, open source models offer full transparency, providing access to their underlying implementation as well as detailed information about their architecture and training processes. This transparency provides two key advantages. First, it enables you to deploy a fully private solution, avoiding the need to send sensitive data to third-party vendors—an important consideration for privacy and security. Second, it allows for fine-tuning on domain-specific datasets, giving you the flexibility to adapt the model to your unique needs. The tradeoff, however, is that you typically need to host and manage the infrastructure yourself, which involves provisioning GPUs and dedicating IT resources to maintain and scale the service. As an alternative, you can opt for managed LLM hosting platforms such as IBM watsonx, Amazon Bedrock, Azure AI Studio, or Google Vertex AI. These services provide a scalable, secure environment for running both open source and proprietary models—eliminating much of the operational complexity associated with self-hosting. LangChain supports both proprietary models (e.g., OpenAI, Gemini, and Cohere) and open source models through inference engine wrappers such as Ollama.
 
-## C.2.3 Model size (number of parameters)
+### C.2.3 Model size (number of parameters)
 
 A model’s parameters represent its internal variables, specifically the weights in the artificial neural network. These weights are adjusted during training and enable the model to learn patterns from data. More parameters allow a model to capture greater complexity and nuance, potentially increasing accuracy. However, larger models with more parameters require substantial hardware resources—such as increased memory and high-performance GPUs—and often result in higher latency during inference. Compression techniques can reduce a model’s size without major loss of accuracy, which we’ll discuss in appendix E.
 
 Language models vary widely in parameter count, from trillions in GPT-4 and Gemini 1.5 Ultra to a few billion in Mistral and Gemma. Parameters form the foundation of a model’s ability to process text tasks.
 
-## C.2.4 Context window size
+### C.2.4 Context window size
 
 The number of input tokens allowed in LLMs (LLMs) directly impacts their functionality and suitability for different tasks. Token limits vary across models, influencing the complexity of prompts they can handle.
 
@@ -12506,11 +12508,11 @@ Choosing the right token limit depends on the task. For short, straightforward i
 
 In summary, token capacity is a key consideration when selecting an LLM. Aligning the token limit with your project’s requirements ensures effective use of the model’s capabilities.
 
-## C.2.5 Multilingual support
+### C.2.5 Multilingual support
 
 When considering an LLM for multilingual support, it’s essential to research which one aligns with your requirements. Some LLMs are proficient in multiple languages, including ancient Latin, Greek, and even Phoenician, while others are primarily English-focused. Typically, LLMs excel with languages that have extensive training data, such as English, Chinese, and Spanish. If your needs involve a less common language, you might need to seek a specialized LLM or even undertake fine-tuning yourself. It’s crucial to match your language requirements with the capabilities of the chosen LLM for optimal results.
 
-## C.2.6 Accuracy vs. speed
+### C.2.6 Accuracy vs. speed
 
 Selecting an LLM often requires balancing accuracy and processing speed. Larger models with more parameters deliver higher precision and nuanced responses, especially for complex language tasks. However, this accuracy comes at the cost of slower processing and significant computational requirements.
 
@@ -12518,7 +12520,7 @@ Smaller models, with fewer parameters, are faster and better suited for real-tim
 
 Advances in compression techniques, discussed in appendix E on open source models, have bridged this gap. Compact models with lower parameter counts now achieve accuracy comparable to much larger models, making the tradeoff between speed and precision less of a limitation.
 
-## C.2.7 Cost and hardware requirements
+### C.2.7 Cost and hardware requirements
 
 Cost and hardware requirements are key factors when deploying LLMs. Organizations must carefully weigh financial and technical considerations to ensure effective use of these models.
 
@@ -12528,7 +12530,7 @@ Open source LLMs, though more affordable in terms of licensing, shift the cost b
 
 The choice between proprietary and open source LLMs depends on organizational goals and resources. Proprietary models offer convenience and performance for a fee, while open source models provide flexibility and cost savings at the expense of hardware and IT investment. Careful evaluation ensures that the solution aligns with both objectives and available resources.
 
-## C.2.8 Task suitability (standard benchmarks)
+### C.2.8 Task suitability (standard benchmarks)
 
 The effectiveness of a language model for specific tasks depends on its architecture, size, training data, and fine-tuning. Different models are optimized for different use cases, and standardized benchmarks help evaluate their performance across various tasks.
 
@@ -12566,7 +12568,7 @@ Table C.2 Benchmark scores (%) of the most popular LLMs
 | Falcon 3-10B-Base | 36.48 | 41.38 | 24.77 | 12.75 | 14.17 | 36.00 |
 | Phi-3.5-MoE-instruct | 69.25 | 48.77 | 22.66 | 14.09 | 17.33 | 40.64 |
 
-## C.2.9 Safety and Bias
+### C.2.9 Safety and Bias
 
 Ensuring the safety and fairness of LLMs is essential for ethical and responsible AI use. The focus is on preventing harmful, offensive, or biased outputs that could negatively impact individuals or reinforce stereotypes.
 
@@ -12578,7 +12580,7 @@ This challenge is especially important in fields such as healthcare, customer se
 
 In summary, promoting safety and reducing bias in LLMs requires continuous effort and a commitment to ethical AI practices. As you explore and implement AI solutions, prioritize testing and refinement to address potential issues, as covered in the next section.
 
-## C.2.10 A practical example
+### C.2.10 A practical example
 
 Let’s integrate all the key factors and decisions involved in selecting an LLM for a specific application, using a practical example. Imagine implementing a code assistant chatbot to generate Python snippets for stock trading strategies. The target users are software developers supporting traders in a financial organization.
 
@@ -12592,7 +12594,7 @@ Choose
 
 LLM
 
-## Choosing an LLM to generate Python code for proprietary stock trading models
+### Choosing an LLM to generate Python code for proprietary stock trading models
 
 **requires a focus on confidentiality, high**
 
@@ -12600,13 +12602,13 @@ LLM
 
 Define
 
-## accuracy are equally important, while
+### accuracy are equally important, while
 
 requirements
 
 **cost is not a limiting factor.**
 
-## General purpose
+### General purpose
 
 Specialized:
 
@@ -12616,7 +12618,7 @@ coding in Python
 
 **purpose**
 
-## Public and proprietary
+### Public and proprietary
 
 Open source
 
@@ -12634,35 +12636,35 @@ small model
 
 **size**
 
-## More accurate: big model (more expensive)
+### More accurate: big model (more expensive)
 
-## DeepSeek-Coder-7B CodeLlama-7B-Python StarCoder2-3B
+### DeepSeek-Coder-7B CodeLlama-7B-Python StarCoder2-3B
 
 CodeLlama-70B-Instruct
 
 CodeLlama-70B-Python
 
-## Qwen2.5-Coder-32B
+### Qwen2.5-Coder-32B
 
 Phind CodeLlama-34B
 
-## Fast & accurate: medium model (medium cost)
+### Fast & accurate: medium model (medium cost)
 
 **Figure C.1 Flowchart for selecting an LLM for a Python coding assistant designed to generate code for trading strategies. The process begins with choosing between a general-purpose and a specialized model, with a preference for LLMs tailored for code generation, particularly in Python. The next step focuses on selecting open source models to comply with strict IT policies requiring all proprietary code to remain confidential. The final decision balances speed and accuracy, leading to the selection of Qwen2.5-Coder-32B based on its strong performance, including a high Python HumanEval score for accurate Python code generation.**
 
 The process begins with defining requirements and progresses through the following decision points:
 
-## 1 General-purpose versus specialized models—The focus is on specialized LLMs opti-
+### 1 General-purpose versus specialized models—The focus is on specialized LLMs opti-
 
 mized for code generation, particularly for Python. These models are better suited to the task than general-purpose models.
 
-# 2 Privacy and confidentiality—Given the sensitivity of the proprietary trading librar-
+## 2 Privacy and confidentiality—Given the sensitivity of the proprietary trading librar-
 
 ies, company policy mandates that the code can’t be exposed externally. This requires selecting an open source model to ensure that data remains within the organization.
 
 3 Model size—While cost isn’t a concern, the model must balance accuracy and speed. A medium-sized model is ideal to achieve this tradeoff. The selection process narrows the options to a shortlist of seven LLMs, including general-
 
-## purpose code generators and Python-specific models. 4 Accuracy evaluation—The shortlisted models are evaluated using the Python
+### purpose code generators and Python-specific models. 4 Accuracy evaluation—The shortlisted models are evaluated using the Python
 
 HumanEval score (refer to table C.3, sourced from the Hugging Face leaderboard at [https://mng.bz/Z95A](https://mng.bz/Z95A)), which measures Python code generation accuracy. Qwen2.5-Coder-32B is chosen for its superior balance of accuracy and speed compared to other options.
 
@@ -12682,7 +12684,7 @@ Source: Hugging Face leaderboard
 
 Although Qwen2.5-Coder-32B has been selected as the top candidate, it’s valuable to evaluate other strong alternatives, including Phind-CodeLlama-34B, DeepSeek-Coder-7B, and CodeLlama-7B-Python.
 
-## C.3 A word of caution
+### C.3 A word of caution
 
 LLMs have revolutionized NLP, but they come with limitations and risks you need to understand. Preparing for these challenges ensures that you deploy LLMs responsibly and avoid unintended risks:
 
@@ -12690,11 +12692,11 @@ LLMs have revolutionized NLP, but they come with limitations and risks you need 
 
  Hallucinations—LLMs sometimes produce incorrect or fabricated answers, known as hallucinations. Transparency and explainability are key when users question an output. Tools such as LangChain’s evaluation framework help reduce hallucinations by improving response accuracy.  Responsibility and liability—The legal landscape for LLMs remains unclear. Determining who is responsible for errors or harm caused by LLM outputs is complex. Providers often include disclaimers in their terms and chatbot interfaces to limit liability. When deploying an LLM, consider accountability standards and define clear usage guidelines.  Intellectual property (IP) rights—LLMs trained on unrestricted data can inadvertently generate content that violates IP laws. Some models address this by training exclusively on public domain material to avoid legal issues. If your application requires strict IP compliance, verify that your chosen LLM avoids proprietary or copyrighted content.
 
-## appendix D Installing SQLite on Windows
+### appendix D Installing SQLite on Windows
 
 SQLite doesn’t require a full installation. Simply unzip the package, place it in a folder, and add the folder to your system's Path environment variable.
 
-## D.1 Installing SQLite
+### D.1 Installing SQLite
 
 Follow these steps for Windows setup (for other operating systems, refer to the SQLite documentation):
 
@@ -12702,7 +12704,7 @@ Follow these steps for Windows setup (for other operating systems, refer to the 
 
 – Go to the SQLite download page at [www.sqlite.org/download.html](https://www.sqlite.org/download.html). – Download the latest zipped tools package, e.g., sqlite-tools-win-x64-
 
-## 3460100.zip.
+### 3460100.zip.
 
 2 Extract files:
 
@@ -12718,7 +12720,7 @@ If everything is set up correctly, you’ll enter the SQLite prompt where you ca
 
 With SQLite installed and configured, you can now create the database for the examples in chapters 10 and 12.
 
-## appendix E Open source LLMs
+### appendix E Open source LLMs
 
 In earlier chapters, you worked with OpenAI’s public REST API. It’s a straightforward way to build large language model (LLM) applications because you don’t need to set up a local LLM host. After signing up with OpenAI and generating an API key, you can send requests to their endpoints and access LLM capabilities. This quick setup lets you work with state-of-the-art models efficiently. The main drawback is cost—running examples such as summarization might cost a few cents or even dollars. If you’re working on projects for your company, privacy might also be a concern. Some employers block OpenAI entirely to avoid the risk of leaking sensitive or proprietary data.
 
@@ -12726,11 +12728,11 @@ This appendix introduces open source LLMs, a practical solution for reducing cos
 
 Finally, I’ll show you how to transition the summarization and QA systems you built earlier to a local open source LLM. By the end of this appendix, you’ll understand open source LLMs well and feel confident using them when they’re the right choice.
 
-## E.1 Benefits of open source LLMs
+### E.1 Benefits of open source LLMs
 
 Open source LLMs offer clear advantages in cost, privacy, and flexibility. They provide control over data, lower costs by avoiding licensing fees, and allow customization. Community-driven development fuels innovation, making these models competitive with proprietary ones. This section explores the key benefits of open source LLMs.
 
-## E.1.1 Transparency
+### E.1.1 Transparency
 
 Closed source models often function as black boxes, making them difficult to understand and potentially problematic for compliance, especially in industries such as healthcare and finance. Their lack of transparency limits customizability and creates challenges for auditing and accountability.
 
@@ -12738,13 +12740,13 @@ Open source LLMs, by contrast, are transparent in their architecture, training d
 
 Transparent origins enhance trust in the model’s integrity, offering verifiable assurances instead of relying on blind faith. This clarity also helps address potential privacy risks. However, with transparency comes responsibility—users bear accountability for flaws and financial impacts. Open access can pose cybersecurity risks if not adequately protected.
 
-## E.1.2 Privacy
+### E.1.2 Privacy
 
 Privacy and security are critical, particularly in regulated industries (e.g., finance and healthcare). Leaks of sensitive data or Personally Identifiable Information (PII) can harm trust and reputation. Using proprietary public-cloud LLMs may raise concerns about security and intellectual property risks, especially for companies processing sensitive data.
 
 Open source LLMs mitigate these concerns by enabling on-premises or private cloud deployment. Data stays within the corporate network, reducing exposure risks. These models can be customized to meet privacy needs, including implementing security protocols, content filtering, and data anonymization. They also support compliance with privacy laws and industry standards. As privacy regulations grow stricter, open source LLMs become increasingly appealing to organizations seeking control over their data.
 
-## E.1.3 Community driven
+### E.1.3 Community driven
 
 Proprietary LLMs are typically developed with a fixed vision by a single organization. Open source LLMs, however, benefit from contributions by a diverse community of developers, ranging from individuals to enterprises. These contributions improve features, provide flexibility, and foster growth through public forks and private customizations.
 
@@ -12754,7 +12756,7 @@ However, community projects can face challenges, including disputes or mismanage
 
 Choosing between proprietary and open source LLMs depends on your priorities. If control, customization, and community engagement are essential, open source models are ideal. If strict SLAs or turnkey solutions are more critical, proprietary models might be better suited. The decision depends on your project’s requirements and goals.
 
-## E.1.4 Cost savings
+### E.1.4 Cost savings
 
 Open source LLMs are typically more cost-effective than proprietary models due to the lack of licensing fees. However, deploying them on-premises may involve significant up-front capital costs, and running them in the cloud can incur ongoing operational expenses. Even with these factors, the total cost of ownership (TCO) for open source models is usually lower over the medium to long term compared to the recurring fees of proprietary LLMs. The right choice depends on your use case, expected text-processing volume, and readiness to handle initial deployment costs.
 
@@ -12764,7 +12766,7 @@ The cost-effectiveness of an LLM also depends on its application. Proprietary ve
 
 An additional advantage of open source LLMs is the ability to fine-tune them through specialized training to create a custom model. However, this involves expenses such as consultancy fees, staff time, computational resources, and extended timelines. In cases where no proprietary model suits your specific domain, building and fine-tuning an open source LLM may be the only option, albeit at your own expense.
 
-## E.2 Popular open source LLMs
+### E.2 Popular open source LLMs
 
 The world of open source LLMs is moving fast, making it tricky to figure out which ones stand out. To help, I’ve pulled together key details about popular open source LLMs into a series of tables, starting with table E.1. This table gives a straightforward overview of some of the most interesting open source LLMs available just before this book was published. Models are grouped by their type, listed under the Model Type column:
 
@@ -12832,17 +12834,17 @@ As shown in the table E.2, models from the same family can vary in suitability d
 
 Now that you know about popular open source LLMs and their features, I’ll show you how to run these models on your own computer. This will let you experiment and explore their capabilities firsthand.
 
-## E.3 Considerations on running open source LLMs locally
+### E.3 Considerations on running open source LLMs locally
 
 LLMs operate in two main phases: training and inference. During training, the model learns patterns from the training set, adjusting its weights (parameters). These weights are then used during inference to make predictions or respond to new inputs. Open source LLM weights are usually easy to access, often available on platforms such as Hugging Face or through tools such as LM Studio or Ollama. Running the inference phase locally requires suitable hardware. This section covers hardware requirements and how modern techniques such as quantization make it feasible to run models even on consumer-grade machines. An important consideration when hosting an LLM locally is whether it provides an OpenAI-compatible API, such as a REST API. Using OpenAI during the proof of concept (PoC) phase and transitioning to an open source LLM later can reduce costs or address privacy concerns. If the inference engine supports an OpenAI-compatible API, you can switch seamlessly to production without rewriting or retesting code.
 
-## E.3.1 Limitations of consumer hardware
+### E.3.1 Limitations of consumer hardware
 
 Hosting a large LLM in production demands powerful hardware. For example, Llama-70B requires 140 GB of RAM and disk space when loaded in single-precision (float16). High-end GPUs, such as NVIDIA’s A100 (priced at \$10,000 or more), are essential for efficient inference. Cloud options are available, but they are expensive, costing about \$1.50 per hour for A100 rentals.
 
 For local experimentation, however, consumer hardware can still be viable. Techniques such as quantization and specialized inference engines reduce the hardware burden, enabling LLMs to run on laptops or desktops with as little as 16 GB or 32 GB of RAM and no dedicated GPU. These methods make it possible to explore LLM functionality on modest machines.
 
-## E.3.2 Quantization
+### E.3.2 Quantization
 
 Quantization reduces LLM size by lowering the precision of weights, trading some accuracy for faster and more efficient inference. Large models typically use 16-bit or 32-bit floating-point precision (2–4 bytes per parameter). Quantization compresses this to 4-bit integer precision (0.5 bytes per parameter). Quantization offers a balance between size, speed, and accuracy. For example, Llama 2 7B, originally 13.5 GB with 16-bit precision, can be reduced to 3.9 GB with 4-bit quantization, allowing it to run on modest laptops. The most common quantization techniques used are as follows:
 
@@ -12856,17 +12858,17 @@ Some quantization tools, such as bitsandbytes (by Tim Dettmers), are available t
 
 Modern advancements in quantization and optimized engines have significantly lowered the barrier to running open source LLMs locally, making them accessible even for users with limited hardware, especially for learning and experimentation.
 
-## E.3.3 OpenAI REST API compatibility
+### E.3.3 OpenAI REST API compatibility
 
 Many inference engines include an embedded HTTP server that accepts requests through endpoints compatible with the OpenAI REST API. This compatibility allows immediate use with standard OpenAI libraries, simplifying the engine’s codebase and supporting quick adoption. For users, the benefits include minimal learning requirements compared to learning proprietary APIs and the ability to swap engines seamlessly. With this standardization, you can efficiently test multiple engines using the same client code or replace an engine with one better suited to your needs.
 
 In this section, I’ll provide code snippets that you can run against each inference engine I’ll introduce later. These snippets require minimal modifications—often just adjusting the port number. They demonstrate how to make requests using raw HTTP (e.g., curl), the OpenAI Python library, and LangChain. Let’s start with direct HTTP requests.
 
-## DIRECT CURL INVOCATION
+### DIRECT CURL INVOCATION
 
 The easiest way to test an OpenAI-compatible REST API endpoint is by using the /chat/completions endpoint. Following is an example with OpenAI’s public service. Open a shell (on Windows you can open a command-line window or a Git Bash shell), and replace YOUR-OPENAI-KEY with your actual OpenAI API key:
 
-## \$ curl https://api.openai.com/v1/chat/completions ➥-H "Content-Type: application/json" ➥-H "Authorization: Bearer YOUR-OPENAI-KEY" ➥-d '{
+### \$ curl https://api.openai.com/v1/chat/completions ➥-H "Content-Type: application/json" ➥-H "Authorization: Bearer YOUR-OPENAI-KEY" ➥-d '{
 
 "model": "gpt-4o-mini", "messages": [{ "role": "system", "content": "You are a helpful AI assistant." }, { "role": "user", "content": "How many Greek temples are in Paestum?" }], "temperature": 0.7
 
@@ -12874,7 +12876,7 @@ The easiest way to test an OpenAI-compatible REST API endpoint is by using the /
 
 The response might look like this:
 
-## % Total % Received % Xferd Average Speed Time Time Time ➥Current
+### % Total % Received % Xferd Average Speed Time Time Time ➥Current
 
 Dload Upload
 
@@ -12916,7 +12918,7 @@ Left
 
 To make the same request to a local open source LLM, adjust the command as follows:
 
-## curl https://localhost:8000/v1/chat/completions ➥-H "Content-Type: application/json" ➥-d '{"model": "mistralai/Mistral-7B-v0.3", "messages": [
+### curl https://localhost:8000/v1/chat/completions ➥-H "Content-Type: application/json" ➥-d '{"model": "mistralai/Mistral-7B-v0.3", "messages": [
 
 { "role": "system", "content": "You are a helpful AI assistant." }, { "role": "user", "content": "How many Greek temples are in Paestum?" }
 
@@ -12932,31 +12934,31 @@ For local inference engines, you don’t need to include an OpenAI key in the re
 
 Some follow Hugging Face conventions (e.g., mistralai/Mistral-7B-v0.3), while others may not. Check the engine’s documentation to ensure you provide the correct model name.
 
-## PYTHON OPENAI LIBRARY
+### PYTHON OPENAI LIBRARY
 
 To use the OpenAI library for requests, create a virtual environment, install the library with pip install openai, create a Jupyter Notebook, as you’ve seen in the previous chapters, and use the code from the following listing (after replacing YOUR-OPENAI-KEY with your actual OpenAI key).
 
 **Listing E.1 Calling the OpenAI completions endpoint**
 
-## import getpass from openai import OpenAI
+### import getpass from openai import OpenAI
 
-# OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
+## OPENAI\_API\_KEY = getpass.getpass('Enter your OPENAI\_API\_KEY')
 
-## client = OpenAI(api\_key = OPENAI\_API\_KEY
+### client = OpenAI(api\_key = OPENAI\_API\_KEY
 
 )
 
-## completion = client.chat.completions.create(model="gpt-4o-mini", messages=[{ "role": "system", ["content": "You are a helpful AI assistant." },](https://ollama.ai) { "role": "user", "content": "How many Greek temples are there in Paestum?" }
+### completion = client.chat.completions.create(model="gpt-4o-mini", messages=[{ "role": "system", ["content": "You are a helpful AI assistant." },](https://ollama.ai) { "role": "user", "content": "How many Greek temples are there in Paestum?" }
 
 ![](images/page_412_equation_16.jpg)
 
 )
 
-## print(completion.choices[0].message.content)
+### print(completion.choices[0].message.content)
 
 You’ll get output similar to this:
 
-## Paestum, an ancient Greek city located in present-day Italy, is renowned ➥for its well-preserved Greek temples. There are three major temples in ➥Paestum [… SHORTENED …]:
+### Paestum, an ancient Greek city located in present-day Italy, is renowned ➥for its well-preserved Greek temples. There are three major temples in ➥Paestum [… SHORTENED …]:
 
 To run the preceding code against a local open source LLM, you need to adapt it as follows (note the extra base\_url parameter when instantiating the OpenAI client):
 
@@ -12970,7 +12972,7 @@ base\_url=f'http://localhost:{port\_number}/v1',
 
 api\_key = "NO\_KEY\_NEEDED"
 
-## completion = client.chat.completions.create(model="mistral", messages=[{ "role": "system",
+### completion = client.chat.completions.create(model="mistral", messages=[{ "role": "system",
 
 "content": "You are a helpful AI assistant." },
 
@@ -12982,7 +12984,7 @@ api\_key = "NO\_KEY\_NEEDED"
 
 )
 
-## print(completion.choices[0].message.content)
+### print(completion.choices[0].message.content)
 
 To adapt the example for your inference engine and local open source LLM, update the port number to match the engine’s local HTTP server, and set the model name according to the engine’s specific naming convention. For example, if using LM Studio, use port 8080.
 
@@ -12992,7 +12994,7 @@ For LangChain, direct its OpenAI wrapper to the local inference engine by updati
 
 from langchain\_openai import ChatOpenAI port\_number = '8080'
 
-# [llm = ChatOpenAI(openai\_api\_base=f'http://localhost:{port\_number}/v1')](https://ollama.com/library)
+## [llm = ChatOpenAI(openai\_api\_base=f'http://localhost:{port\_number}/v1')](https://ollama.com/library)
 
 response = llm.invoke("How many Greek temples are there in Paestum?")
 
@@ -13000,7 +13002,7 @@ print(response.content)
 
 Now let’s explore the essential component required to execute open source models on regular consumer hardware: local inference engines.
 
-## E.4 Local inference engines
+### E.4 Local inference engines
 
 Running an open source LLM on consumer hardware is most practical with an inference engine. These engines host the local model and handle requests from client applications, often through native bindings for languages such as Python, JavaScript, Java, C++, Go, or Rust. Many inference engines also include a local HTTP server with OpenAI-compatible REST API endpoints, allowing you to use familiar OpenAI libraries or frameworks such as LangChain without significant changes. This flexibility lets you switch between local open source LLMs and OpenAI’s public service with minimal effort.
 
@@ -13031,13 +13033,13 @@ llama.cpp
 
 vLLM
 
-## Figure E.1 Lineage and functionality of local inference engines
+### Figure E.1 Lineage and functionality of local inference engines
 
-## E.4.1 llama.cpp
+### E.4.1 llama.cpp
 
 The llama.cpp engine was one of the first designed to run open source models efficiently on consumer hardware. Initially developed to support the Llama model using 4-bit integer quantization for Apple silicon GPUs, it has since expanded to support Linux, Windows (x86 processors), and even Raspberry Pi. It now handles a wide range of quantized models, including Mistral, Gemma, Phi, and Falcon. It supports 2-bit to 8-bit integer quantization and offers bindings for Python, Java, C#, Go, Scala, and Ruby.
 
-## SETTING UP LLAMA.CPP
+### SETTING UP LLAMA.CPP
 
 To use llama.cpp, follow these steps:
 
@@ -13049,17 +13051,17 @@ To use llama.cpp, follow these steps:
 
 model file:
 
-# ./main -m ./models/mistral-7b-instruct-v0.2.Q2\_K.gguf ➥-p "How many Greek temples are there in Paestum?" -n 512
+## ./main -m ./models/mistral-7b-instruct-v0.2.Q2\_K.gguf ➥-p "How many Greek temples are there in Paestum?" -n 512
 
 **NOTE** For detailed instructions, refer to the official GitHub page: [https://github.com/ggerganov/llama.cpp](https://github.com/ggerganov/llama.cpp).
 
-## PYTHON BINDINGS
+### PYTHON BINDINGS
 
 If you prefer a higher-level API, links to relevant bindings are available on the llama.cpp GitHub page. Before installation, review both the llama.cpp documentation and the selected bindings’ documentation to prevent redundant setup.
 
 To install the Python bindings from PyPI, use the following command:
 
-## pip install llama-cpp-python
+### pip install llama-cpp-python
 
 This command not only downloads the library but also tries to build llama.cpp from source using CMake and your system’s C compiler. For GPU support, follow additional instructions and configurations.
 
@@ -13073,17 +13075,17 @@ model\_path="./models/mistral-7b-instruct-v0.2.Q2\_K.gguf"
 
 ![](images/page_415_equation_20.jpg)
 
-## """Q: What are the planets
+### """Q: What are the planets
 
 in the solar system? A: """,
 
-## max\_tokens=32,
+### max\_tokens=32,
 
 **Prompt**
 
 **Generates up to 32 tokens, set to None to generate up to the end of the context window**
 
-## stop=["Q:", "\n"], echo=True
+### stop=["Q:", "\n"], echo=True
 
 )
 
@@ -13133,15 +13135,15 @@ llama.cpp includes a local HTTP server that provides OpenAI-compatible REST API 
 
 While detailed installation and setup instructions for llama.cpp aren’t included here, it’s important to understand its basics. Many of the local inference engines discussed later are built on llama.cpp or draw inspiration from its design. Next, I’ll introduce Ollama.
 
-## E.4.2 Ollama
+### E.4.2 Ollama
 
 Ollama is a hosting environment for open source LLMs, available for Windows, macOS, and Linux. Unlike llama.cpp, Ollama doesn’t require you to build executables from source; installation packages are readily available.
 
-## INTERACTIVE MODE
+### INTERACTIVE MODE
 
 After downloading and installing Ollama from the Ollama.ai homepage ([https://ollama.ai](https://ollama.ai)), launch the Ollama client (in Windows, launch it from the Start menu). This opens a terminal (or PowerShell window on Windows) where you can immediately run an LLM using the following command:
 
-## ollama run mistral
+### ollama run mistral
 
 This command downloads a quantized version of the selected model (Mistral in this example) from the remote Ollama library. The terminal will display the download progress, as shown in figure E.2.
 
@@ -13151,7 +13153,7 @@ Figure E.2 The Ollama terminal while installing the Mistral LLM
 
 At this stage, you can send a prompt and receive a response, as shown here (note the response may be slow):
 
-## >>> How many Greek temples are in Paestum?
+### >>> How many Greek temples are in Paestum?
 
 There are three Greek temples in Paestum, which is a town on the coast of ➥southern Italy. The three temples are:
 
@@ -13165,7 +13167,7 @@ All three temples are well-preserved and are a popular tourist destination. ➥T
 
 Ollama natively supports several popular open source LLMs, including Llama, Phi, and Gemma. You can browse the available models on the library page: [https://ollama.com/library](https://ollama.com/library). To run a GGUF model from another source, such as Hugging Face, copy the model to a local folder, and import it following the instructions in the Ollama documentation.
 
-## SERVER MODE
+### SERVER MODE
 
 Once the server is running, it exposes a REST API on port 11434, ready to accept requests for LLM interactions.
 
@@ -13173,7 +13175,7 @@ Once the server is running, it exposes a REST API on port 11434, ready to accept
 
 Following is an example using Ollama’s API from curl (or Postman, if you prefer):
 
-## curl http://localhost:11434/api/generate -d '{"model": "mistral", "prompt":"How many Greek temples are in Paestum?"}’
+### curl http://localhost:11434/api/generate -d '{"model": "mistral", "prompt":"How many Greek temples are in Paestum?"}’
 
 By default, the output streams one word at a time, each included in a separate JSON object, as shown here:
 
@@ -13187,7 +13189,7 @@ By default, the output streams one word at a time, each included in a separate J
 
 If you prefer to wait for the full response, you must set the stream attribute to false:
 
-## curl http://localhost:11434/api/generate -d '{"model": "mistral", "prompt":"How many Greek temples are in Paestum?", "stream":false}’
+### curl http://localhost:11434/api/generate -d '{"model": "mistral", "prompt":"How many Greek temples are in Paestum?", "stream":false}’
 
 You’ll get a single response object:
 
@@ -13209,7 +13211,7 @@ curl http://localhost:11434/api/chat -d '{
 
 These API calls allow interaction with the LLM using any programming language. However, for Python or JavaScript, you can use libraries provided by Ollama that wrap the low-level REST API, simplifying client development.
 
-## NATIVE PYTHON LIBRARY
+### NATIVE PYTHON LIBRARY
 
 To get started, install the Ollama Python library:
 
@@ -13219,55 +13221,55 @@ You can then interact with the LLM’s /chat endpoint as shown here:
 
 import ollama response = ollama.chat(model='mistral', messages=[{ "role": "system", "content": "You are a helpful AI assistant" },
 
-## { "role": "user", "content": "How many Greek temples are in Paestum?" }
+### { "role": "user", "content": "How many Greek temples are in Paestum?" }
 
 ]) print(response['message']['content'])
 
 Alternatively, you can send instructions to the /generate endpoint:
 
-## ollama.generate(model='mistral',
+### ollama.generate(model='mistral',
 
 prompt=’How many Greek temples are in Paestum?')
 
 To enable streaming responses, set stream=True in the chat, or [generate](https://justine.lol/oneliners/) call. If you need to specify a custom host or timeout, create a Client object:
 
-## from ollama import Client client = Client(host='http://mylocalserver:8000')response = client.chat(model='mistral', messages=[
+### from ollama import Client client = Client(host='http://mylocalserver:8000')response = client.chat(model='mistral', messages=[
 
-# [{ "role": "system", "content": "You are a helpful AI assistant" },](https://lmstudio.ai) { "role": "user", "content": "How many Greek temples are in Paestum?" }
+## [{ "role": "system", "content": "You are a helpful AI assistant" },](https://lmstudio.ai) { "role": "user", "content": "How many Greek temples are in Paestum?" }
 
 ])
 
 For asynchronous execution, use AsyncClient with asyncio:
 
-## import asyncio from ollama import AsyncClient
+### import asyncio from ollama import AsyncClient
 
-## async def chat(): message = {'role': 'user',
+### async def chat(): message = {'role': 'user',
 
 'content': ’How many Greek temples are in Paestum?'}
 
 ![](images/page_420_equation_15.jpg)
 
-## asyncio.run(chat())
+### asyncio.run(chat())
 
-## LANGCHAIN INTEGRATION
+### LANGCHAIN INTEGRATION
 
 LangChain provides a wrapper for the Ollama Python library, integrating it with Lang-Chain interfaces such as the Runnable interface. Following is an example of re-implementing a basic synchronous LLM invocation using LangChain:
 
-## from langchain\_community.llms import Ollama ollama = Ollama(model='mistral')
+### from langchain\_community.llms import Ollama ollama = Ollama(model='mistral')
 
-## query = 'How many Greek temples are in Paestum?'
+### query = 'How many Greek temples are in Paestum?'
 
 ![](images/page_420_equation_21.jpg)
 
 To handle streaming responses, you can use the following approach:
 
-## for chunks in llm.stream(query): print(chunks)
+### for chunks in llm.stream(query): print(chunks)
 
 For more information, I recommend consulting the Ollama documentation on GitHub. It includes community-driven integrations, such as web and desktop UIs, terminal plugins for Emacs and Vim, and other useful extensions.
 
 Ollama is designed to help you explore open source models locally. If you decide to move beyond a proof of concept on a Linux system and build a production-grade solution using nonquantized LLMs on powerful GPU hardware, potentially in the cloud, consider exploring vLLM. While vLLM isn’t specifically for consumer-grade hardware, it demonstrates the capabilities of inference engines designed to host open source models of any size on various types of hardware.
 
-## E.4.3 vLLM
+### E.4.3 vLLM
 
 vLLM is a high-performance Python library for LLM inference, built on a C++ core and CUDA binaries. It targets Linux systems and high-grade GPUs, including V100, T4, RTX20xx, A100, L4, and H100. According to the official web page ([https://docs.vllm.ai](https://docs.vllm.ai)), vLLM offers the following advanced performance features:
 
@@ -13277,31 +13279,31 @@ vLLM is designed with flexibility and usability in mind. Key features include th
 
  Hugging Face integration—Seamless support for popular Hugging Face models  Advanced decoding algorithms—Supports parallel sampling, beam search, and other methods  Tensor parallelism—Enables distributed inference across multiple GPUs  Streaming outputs—Provides real-time response generation  OpenAI-compatible API—Allows easy integration with existing applications  GPU support—Works with both NVIDIA and AMD GPUs vLLM supports a variety of architectures, including BLOOM, Falcon, GPT-J, GPT-NeoX, Vicuna, Llama, and Mistral. While it can handle quantized models, vLLM is optimized for larger model versions, such as LLama-2-70B-hf and Falcon-180B. For a detailed list of supported models, refer to the Supported Models section of the vLLM documentation.
 
-## INSTALLATION
+### INSTALLATION
 
 To install vLLM, ensure you’re using Linux with one of the recommended high-grade GPUs. It’s best to use a dedicated virtual environment created with venv. Install the library with
 
-## pip install vllm
+### pip install vllm
 
 Once installed, you can activate the server mode. Start a local OpenAI-compatible HTTP server with the following command in a separate terminal:
 
-## \$ python -m vllm.entrypoints.openai.api\_server ➥--model mistralai/Mistral-7B-v0.1
+### \$ python -m vllm.entrypoints.openai.api\_server ➥--model mistralai/Mistral-7B-v0.1
 
 This will download the model from Hugging Face (if not already downloaded) and activate an HTTP server on port 8000, exposing OpenAI-compatible endpoints.
 
-## OPENAI-COMPATIBLE REST API ENDPOINTS
+### OPENAI-COMPATIBLE REST API ENDPOINTS
 
 Refer to section E.3.3 for examples of curl, Python, and LangChain code that you can use with vLLM. Ensure you set the port to 8000 and use the correct model name. Consult the vLLM documentation for further details.
 
-## OFFLINE BATCHED INFERENCE
+### OFFLINE BATCHED INFERENCE
 
 vLLM offers a unique capability for high-performance offline batched inference, allowing you to process multiple requests in a single operation. This feature sets it apart from other local inference engines. To use it, import the LLM and Sampling-Params modules, create a list of prompts, and process them using an LLM instance. The results can be iterated and reviewed, as shown in the following listing.
 
 **Listing E.3 vLLM offline batched inference**
 
-## from vllm import LLM, SamplingParams
+### from vllm import LLM, SamplingParams
 
-## prompts = [
+### prompts = [
 
 "How many temples are there in Paestum?", "Who built the aqueduct in Segovia?", "Is LeBron James better than Michael Jordan?", "Summarize the Lord of The Rings in three sentences.",
 
@@ -13319,53 +13321,53 @@ outputs = llm.generate(prompts, sampling\_params)
 
 **Generates responses**
 
-## for output in outputs: prompt = output.prompt llm\_response = output.outputs[0].text
+### for output in outputs: prompt = output.prompt llm\_response = output.outputs[0].text
 
 **Prints the outputs**
 
-# print(f"Prompt: {prompt!r}, LLM response: {llm\_response!r}")
+## print(f"Prompt: {prompt!r}, LLM response: {llm\_response!r}")
 
 After presenting the advanced capabilities of vLLM, designed for deploying open source LLMs in professional production environments, let’s return to exploring local inference engines built for consumer-grade hardware.
 
-## E.4.4 llamafile
+### E.4.4 llamafile
 
 One of the simplest ways to run an LLM locally is with llamafile. According to its GitHub description, llamafile allows you to “distribute and run an LLM with a single file.” This executable combines the quantized weights of an LLM in GGUF format with the llama.cpp C++ executable, packaged using Cosmopolitan-Libc. Cosmopolitan-Libc, described as “making C a build-once, run-anywhere language,” enables the llamafile to run on macOS, Linux, and Windows (with a .exe extension) without requiring any installation. This approach sets an incredibly low barrier for experimenting with local LLMs. The llamafile GitHub page offers a variety of prebuilt LLMs, including recent versions of Llama, Gemma, and Phi.
 
-## SERVER MODE
+### SERVER MODE
 
 Running an LLM with llamafile is straightforward. Follow these steps (refer to the GitHub project for detailed instructions):
 
 1 Download a llamafile. Obtain a prebuilt file, such as mistral-7b-instruct -v0.2.Q5\_K\_M.llamafile, from the GitHub project page ([https://github.com/Mozilla-Ocho/llamafile](https://github.com/Mozilla-Ocho/llamafile)).
 
-## 2 Place the file in a folder. [Copy the llamafile to a directory on your system.](https://gpt4all.io) 3 Set permissions as follows:
+### 2 Place the file in a folder. [Copy the llamafile to a directory on your system.](https://gpt4all.io) 3 Set permissions as follows:
 
 – On macOS or Linux, grant execute permissions using
 
-## chmod +x mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile
+### chmod +x mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile
 
 – On Windows, rename the file to include the .exe extension:
 
-## mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile.exe
+### mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile.exe
 
 4. Run the file. Launch the llamafile. For example, on Windows, use the following:
 
-# c:\temp>mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile.exe -ngl 9999
+## c:\temp>mistral-7b-instruct-v0.2.Q5\_K\_M.llamafile.exe -ngl 9999
 
 The llamafile will start a web server at http://127.0.0.1:8080 and open a browser pointing to a chat web interface at the same address. You can begin interacting with the LLM immediately, as shown in figure E.3. For example, you can enter the same prompt you entered into Ollama previously:
 
-## >>> How many Greek temples are in Paestum?
+### >>> How many Greek temples are in Paestum?
 
 ![](images/page_423_image_15.jpg)
 
 Figure E.3 The llamafile chat web UI pointing to the local web server communicating with the local open source LLM
 
-## OPENAI API-COMPATIBLE ENDPOINTS
+### OPENAI API-COMPATIBLE ENDPOINTS
 
 The web server also includes an OpenAI API-compatible /chat/completions endpoint. Use the examples from section E.3.3 for curl, Python, or LangChain, ensuring you set the port to 8080.
 
 **TIP** To learn more about llamafile, a project by Justine Tunney in collaboration with Mozilla, visit the GitHub page. For additional insights, check out Justine’s blog post “Bash One-Liners for LLMs” ([https://justine.lol/oneliners/](https://justine.lol/oneliners/)).
 
-## E.4.5 LM Studio
+### E.4.5 LM Studio
 
 LM Studio is a user-focused local inference engine and a direct competitor to GPT4All. Executables for macOS, Windows, and Linux can be downloaded from the LM Studio website ([https://lmstudio.ai](https://lmstudio.ai)). Once launched, LM Studio provides a seamless experience for searching, selecting, and downloading GGUF models, thanks to its integration with Hugging Face.
 
@@ -13383,7 +13385,7 @@ Figure E.4
 
 and download a specific quantized version from the right panel (in this case, we select a 2-bit quantization, which has very low fidelity) by clicking the Download button (not shown). After downloading a model, you can either chat directly through the chat screen or activate the backend server for programmatic interaction.
 
-## CHAT SCREEN
+### CHAT SCREEN
 
 To send interactive prompts, open the Chat menu on the left bar, select the downloaded model from the dropdown at the top, and type your prompt in the text box at the bottom, as shown in figure E.5.
 
@@ -13395,7 +13397,7 @@ To send interactive prompts, open the Chat menu on the left bar, select the down
 
 **Figure E.5 Chat screen**
 
-## 3. Enter a prompt.
+### 3. Enter a prompt.
 
 The response time will vary based on the model, its quantization level, and your computer’s hardware. Expect a delay of a few seconds before the LLM provides an answer, as shown in figure E.6.
 
@@ -13405,13 +13407,13 @@ Once you’ve explored the UI, it’s time to examine the server API mode. We’
 
 Figure E.6 The speed of the prompt response depends on the model, its quantization, and your computer’s hardware.
 
-## SERVER MODE
+### SERVER MODE
 
 To activate the local HTTP server and expose OpenAI-compatible REST API endpoints, follow these steps:
 
-## 1 Click the Server icon in the left-hand menu. 2 Set the desired port number (e.g., 8080).
+### 1 Click the Server icon in the left-hand menu. 2 Set the desired port number (e.g., 8080).
 
-# 3 Click the Start Server button, as shown in figure E.7.
+## 3 Click the Start Server button, as shown in figure E.7.
 
 ![](images/page_426_image_8.jpg)
 
@@ -13429,15 +13431,15 @@ After starting the server, the logs will appear in the terminal panel, confirmin
 
 To test the server, copy the sample curl request provided in the left-hand panel, and paste it into a terminal (on Windows, use Git Bash for easier handling of escaping), or alternatively run on Postman against the specified URL. As the terminal begins processing the request, the LM Studio logs panel will display activity, providing real-time updates during the request’s execution:
 
-# [2024-12-30 13:46:12.782] [INFO] Received POST request to
+## [2024-12-30 13:46:12.782] [INFO] Received POST request to
 
-## ➥/v1/chat/completions with body: {"model": "TheBloke/Mistral-7B-v0.1-GGUF", "messages": [{"role": "system", "content": "Always answer in rhymes."}, {"role": "user", "content": "Introduce yourself."}], "temperature": 0.7, "max\_tokens": -1, "stream": true}
+### ➥/v1/chat/completions with body: {"model": "TheBloke/Mistral-7B-v0.1-GGUF", "messages": [{"role": "system", "content": "Always answer in rhymes."}, {"role": "user", "content": "Introduce yourself."}], "temperature": 0.7, "max\_tokens": -1, "stream": true}
 
 [2024-12-30 13:46:12.783] [INFO] [LM STUDIO SERVER] Context Overflow Policy ➥ is: Rolling Window [2024-12-30 13:46:12.783] [INFO] [LM STUDIO SERVER] Streaming response... [2024-12-30 13:46:20.630] [INFO] [LM STUDIO SERVER] First token generated. ➥Continuing to stream response.. [2024-12-30 13:46:52.409] [INFO] Finished streaming response
 
 You’ll now be able to interact with the OpenAI-compatible REST API endpoints. As usual, refer to section E.3.3 for code examples, and make sure you use the correct port number and model name.
 
-## E.4.6 LocalAI
+### E.4.6 LocalAI
 
 LocalAI is a free inference engine designed to run OpenAI-compatible REST API LLMs on consumer hardware, including systems with plain CPUs or low-grade GPUs. It supports various quantized open source LLMs and can also handle audio-to-text, text-to-audio, and multimodal models. Here, the focus is on its text LLM capabilities.
 
@@ -13489,11 +13491,11 @@ gRPC server
 
 **Figure E.8 LocalAI architecture. LocalAI routes OpenAI-like REST API calls to inference engines such as llama.cpp, vLLM, or other custom backends.**
 
-## SERVER MODE
+### SERVER MODE
 
 The primary distribution method for LocalAI is through container images, which can be deployed using Docker, Podman, or Kubernetes. Popular models are automatically downloaded when starting the container. For example, to run Mistral-OpenOrca on CPU, use the following:
 
-## docker run -ti -p 8080:8080 ➥localai/localai:v2.7.0-ffmpeg-core mistral-openorca
+### docker run -ti -p 8080:8080 ➥localai/localai:v2.7.0-ffmpeg-core mistral-openorca
 
 If you have CUDA-12 GPU, you can run the related image with the -gpu option:
 
@@ -13501,15 +13503,15 @@ docker run -ti -p 8080:8080 --gpus all ➥localai/localai:v2.7.0-cublas-cuda12-c
 
 If you have a custom quantized model in GGUF format, you can place it in a local folder (e.g., local\_models) and reference it when starting the container:
 
-## docker run -p 8080:8080 -v \$PWD/local\_models:/local\_models ➥-ti --rm localai/localai:v2.7.0-ffmpeg-core
+### docker run -p 8080:8080 -v \$PWD/local\_models:/local\_models ➥-ti --rm localai/localai:v2.7.0-ffmpeg-core
 
-# ➥--models-path /local\_models --context-size 700 --threads 4
+## ➥--models-path /local\_models --context-size 700 --threads 4
 
-## OPENAI-COMPATIBLE REST API ENDPOINTS
+### OPENAI-COMPATIBLE REST API ENDPOINTS
 
 When a model is started using Docker, LocalAI launches an HTTP server on port 8080 with OpenAI-compatible endpoints. Refer to section E.3.3 for examples of curl, Python, and LangChain code you can use with LocalAI. Ensure the port is set to 8080, and verify the model name in the LocalAI documentation for accurate configuration.
 
-## E.4.7 GPT4All
+### E.4.7 GPT4All
 
 GPT4All is an inference engine built on llama.cpp that allows you to run GGUF quantized LLM models on consumer hardware, including CPUs and low-grade GPUs. It improves on llamafile with a more user-friendly graphical interface, making it accessible to nontechnical users.
 
@@ -13523,19 +13525,19 @@ GPT4All includes the following components, visible and hidden:
 
  Backend inference engine—Built on llama.cpp, the engine supports GGUF quantized LLM models (typically under 8 GB) for architectures such as Falcon, Llama, MPT, GPT-J, and Mistral.  Language-specific bindings—High-level API libraries are available for C++, Python, Go, Node.js, and more, enabling programmatic access to the inference engine.  Local web server—The desktop application can start a local web server that exposes chat completions through OpenAI-compatible REST API endpoints.  Desktop GUI—The graphical client lets you interact with an LLM through a userfriendly interface. Models can be selected from a dropdown or added from the Model Explorer on the GPT4All homepage or Hugging Face.  LocalDocs plugin (optional)—This plugin allows you to import files containing data or unstructured text and chat with the content. It implements a local RAG architecture using SBERT and an embedded vector database, enabling basic Q&A functionality with zero coding.
 
-## SERVER MODE
+### SERVER MODE
 
 To enable the local HTTP server for REST API access (port 4891), navigate to GPT4All > Settings, and then enable the web server option.
 
-## OPENAI-COMPATIBLE REST API ENDPOINTS
+### OPENAI-COMPATIBLE REST API ENDPOINTS
 
 The server exposes OpenAI-compatible endpoints. Use the examples from section E.3.3 to send requests with curl, Python, or LangChain. Ensure the port is set to 4891, and then verify the correct model name in the GPT4All documentation.
 
-## GPT4ALL PYTHON BINDINGS
+### GPT4ALL PYTHON BINDINGS
 
 You can create a Python client using the GPT4All Python generation API. Install the package from PyPI:
 
-## pip install gpt4all
+### pip install gpt4all
 
 Then, you can invoke the generate() function as follows:
 
@@ -13545,11 +13547,11 @@ from gpt4all import GPT4All model = GPT4All('mistral-7b-instruct-v0.1.Q4\_0.gguf
 
 When you instantiate the model, the GGUF file will download automatically to a local directory if it’s not already available. The Python API also supports streaming responses.
 
-## LANGCHAIN GPT4ALL PYTHON LIBRARY
+### LANGCHAIN GPT4ALL PYTHON LIBRARY
 
 LangChain integrates with the native GPT4All Python bindings, providing an advantage by implementing standard LangChain Python interfaces, such as Runnable. This allows you to build LangChain Expression Language (LCEL)-based solutions, as demonstrated in previous chapters. First, install the gpt4all package:
 
-## pip install gpt4all
+### pip install gpt4all
 
 Next, test the GPT4All LangChain integration by running the code in listing E.4. Use a dedicated environment created with venv for best practice.
 
@@ -13582,7 +13584,7 @@ print(response)
 
 This code demonstrates how to access a local open source model through GPT4All using LangChain’s wrapper. With this integration, you can seamlessly implement complex workflows.
 
-## E.4.8 Comparing local inference engines
+### E.4.8 Comparing local inference engines
 
 Before closing this section, I want to provide a comparison of the local inference engines discussed. Some engines are optimized for consumer-grade hardware, while others support advanced configurations, including high-end GPUs. Most engines include an OpenAI-compatible HTTP server, but only a few provide dedicated bindings for specific programming languages. A summary of the main characteristics of each engine is shown in table E.3.
 
@@ -13594,29 +13596,29 @@ Table E.3 Characteristics of local LLM inference engines
 
 By now, you should have a clear understanding of how to use local inference engines to run open source LLMs. However, inference engines aren’t the only option for serving local LLMs. In the next section, I’ll briefly explain how to perform inference using the Hugging Face Transformers library.
 
-## E.4.9 Choosing a local inference engine
+### E.4.9 Choosing a local inference engine
 
 If you’re new to local LLM inference engines, start with a simple option such as llamafile. It offers an easy way to experiment with lightweight models. Once you’re comfortable, consider moving to Ollama, which simplifies downloading, configuring, and testing additional models. If you prefer a graphical user interface, consider upgrading to LM Studio or GPT4All instead.
 
 For production-grade solutions, vLLM is a strong choice. If you need maximum control over all aspects of hosting an LLM, consider using llama.cpp. It provides advanced customization options but requires a deeper understanding of the hosting process.
 
-## E.5 Inference via the Hugging Face Transformers library
+### E.5 Inference via the Hugging Face Transformers library
 
 For full control over a model’s architecture and the ability to modify it, you can run a pretrained model using the Hugging Face Transformers library. This library is not only designed for experimentation and configuration but also for fine-tuning models, enabling you to share your improvements with the Hugging Face community. Built on deep learning frameworks such as JAX, PyTorch, and TensorFlow, it allows you to use one framework for training and another for inference.
 
-## E.5.1 Hugging Face Transformers library
+### E.5.1 Hugging Face Transformers library
 
 Before installing the transformers package, set up a virtual environment with venv, and install one or more of the following backends: Flax, PyTorch, or TensorFlow. Backend installation can vary depending on your hardware, so it’s not covered here. Assuming the backends are installed, you can install transformers via PyPI:
 
-## pip install transformers
+### pip install transformers
 
 Once installed, you can interact with pretrained models stored locally. For example, with the PyTorch backend, you can run inference on a quantized 4-bit version of Mistral Instruct as shown in the following listing, which I’ve adapted from the Hugging Face documentation.
 
-## Listing E.5 Inference via the Hugging Face Transformers library
+### Listing E.5 Inference via the Hugging Face Transformers library
 
-## import torch
+### import torch
 
-# from transformers import AutoModelForCausalLM, AutoTokenizer
+## from transformers import AutoModelForCausalLM, AutoTokenizer
 
 model\_id = "mistralai/Mixtral-8x7B-Instruct-v0.1" tokenizer = AutoTokenizer.from\_pretrained(model\_id)
 
@@ -13626,7 +13628,7 @@ model\_id = "mistralai/Mixtral-8x7B-Instruct-v0.1" tokenizer = AutoTokenizer.fro
 
 model = AutoModelForCausalLM.from\_pretrained(model\_id, load\_in\_4bit=True) text = "Hello my name is" inputs = tokenizer(text, return\_tensors="pt").to(0)
 
-## outputs = model.generate(\*\*inputs, max\_new\_tokens=20)
+### outputs = model.generate(\*\*inputs, max\_new\_tokens=20)
 
 **Generates output**
 
@@ -13636,23 +13638,23 @@ print(tokenizer.decode(outputs[0], skip\_special\_tokens=True))
 
 When using the Transformers library, you must explicitly handle tokenization. While this approach provides significant flexibility, it requires a deeper understanding of transformer architecture, making it well-suited for advanced use cases, research, and experimentation. Next, let’s see how you’d write the same code with LangChain.
 
-## E.5.2 LangChain’s Hugging Face pipeline
+### E.5.2 LangChain’s Hugging Face pipeline
 
 LangChain offers a wrapper for the Hugging Face Transformers pipeline, simplifying integration into LangChain applications. If you want to use Hugging Face with Lang-Chain, you can implement the code shown in the following listing.
 
 **Listing E.6 Hugging Face transformers via LangChain**
 
-## from langchain\_community.llms.huggingface\_pipeline ➥import HuggingFacePipeline
+### from langchain\_community.llms.huggingface\_pipeline ➥import HuggingFacePipeline
 
 from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline from langchain.prompts import PromptTemplate Defines the model\_id = "mistralai/Mixtral-8x7B-Instruct-v0.1" **model ID**
 
-# tokenizer = AutoTokenizer.from\_pretrained(model\_id) model = AutoModelForCausalLM.from\_pretrained(model\_id)
+## tokenizer = AutoTokenizer.from\_pretrained(model\_id) model = AutoModelForCausalLM.from\_pretrained(model\_id)
 
-## pipe = pipeline("text-generation", model=model, tokenizer=tokenizer, max\_new\_tokens=50)
+### pipe = pipeline("text-generation", model=model, tokenizer=tokenizer, max\_new\_tokens=50)
 
 hf\_pipeline = HuggingFacePipeline(pipeline=pipe)
 
-## prompt\_template = """Question: {question}
+### prompt\_template = """Question: {question}
 
 **Loads the tokenizer**
 
@@ -13666,7 +13668,7 @@ Answer: Let's think step by step.""" prompt = PromptTemplate.from\_template(prom
 
 **Creates the LangChain pipeline**
 
-## question = "How many Greek temples are there in Paestum?"
+### question = "How many Greek temples are there in Paestum?"
 
 print(llm\_chain.invoke({"question": question}))
 
@@ -13674,71 +13676,71 @@ print(llm\_chain.invoke({"question": question}))
 
 Now that I’ve covered how to run an open source LLM locally, the next step is to explore practical applications. In the following section, I’ll show how to redirect the research summarization engine we built in chapter 4 from public OpenAI endpoints to a local open source LLM such as Mistral.
 
-## E.6 Building a local summarization engine
+### E.6 Building a local summarization engine
 
 Revisit the research summarization engine from chapter 4 to compare the original OpenAI-based solution with a local open source LLM. To do this, duplicate the Visual Studio Code project folder by copying the ch04 folder and renaming it apE. This setup allows you to test both versions side by side, making it easier to evaluate accuracy and performance.
 
 Keep in mind that processing with a local LLM will take significantly longer compared to OpenAI's API. However, this exercise will provide valuable insights into how hardware affects inference speed. It will also give you hands-on experience in evaluating whether and how to implement a project using a local open source LLM.
 
-## E.6.1 Choosing the inference engine
+### E.6.1 Choosing the inference engine
 
 First, decide which inference engine to use. Options such as GPT4All and LM Studio are user-friendly and suitable for those with basic LLM experience.
 
 To minimize code changes, avoid rewriting the application with native Python bindings like those offered by GPT4All. Instead, use the OpenAI-compatible REST API endpoints provided by both GPT4All and LM Studio. Choosing between them is a matter of preference because both meet the requirements of usability and OpenAI compatibility. For this example, I’ll use LM Studio.
 
-## E.6.2 Starting up the OpenAI-compatible server
+### E.6.2 Starting up the OpenAI-compatible server
 
 If LM Studio isn’t already installed, follow the installation steps covered earlier. Open the Server menu, select a port (e.g., 8080), and start the server. LM Studio will now accept OpenAI-compatible requests.
 
-## E.6.3 Modifying the original solution
+### E.6.3 Modifying the original solution
 
 Because requests will be routed through an OpenAI-compatible endpoint, you only need to make a small change in the llm\_models.py file, as shown in the following listing.
 
 **Listing E.7 Original llm\_models.py code**
 
-## from langchain.llms.openai import OpenAI
+### from langchain.llms.openai import OpenAI
 
-## openai\_api\_key = 'YOUR\_OPENAI\_API\_KEY'
+### openai\_api\_key = 'YOUR\_OPENAI\_API\_KEY'
 
-## def get\_llm():
+### def get\_llm():
 
 return OpenAI(openai\_api\_key=openai\_api\_key, model="gpt-4o-mini")
 
 You simply need to replace the implementation of get\_llm() as shown next.
 
-## Listing E.8 Modified llm\_models.py using a local open source LLM
+### Listing E.8 Modified llm\_models.py using a local open source LLM
 
-## def get\_llm(): port\_number = '8080'
+### def get\_llm(): port\_number = '8080'
 
-## client = OpenAI(
+### client = OpenAI(
 
 base\_url=f'http://localhost:{port\_number}/v1', api\_key = ‘NO-KEY-NEEDED’, model=’mistral'
 
 )
 
-## return client
+### return client
 
 This approach avoids changes to the rest of the code. However, for flexibility, you could make get\_llm() configurable, as shown in the next listing.
 
 **Listing E.9 Configurable get\_llm()**
 
-## def get\_llm(is\_llm\_local=False): port\_number = '8080'
+### def get\_llm(is\_llm\_local=False): port\_number = '8080'
 
 ![](images/page_436_equation_2.jpg)
 
-## base\_url=f'http://localhost:{port\_number}/v1', api\_key='NO-KEY-NEEDED', model='mistral') else:
+### base\_url=f'http://localhost:{port\_number}/v1', api\_key='NO-KEY-NEEDED', model='mistral') else:
 
 ![](images/page_436_equation_4.jpg)
 
-## return client
+### return client
 
 This version allows you to switch between OpenAI and local LLMs. Keep in mind that some inference engines have fixed port numbers or specific model naming conventions, which may require you to further generalize the code and make it more configurable.
 
-## E.6.4 Running the summarization engine through the local LLM
+### E.6.4 Running the summarization engine through the local LLM
 
 To test the summarization engine, execute chain\_try\_5\_1.py. The LM Studio server logs panel should display activity as the request is processed. When the output is generated (this may take some time, as noted earlier), it should closely match the results from the original OpenAI-based summarization.
 
-## E.6.5 Comparison between OpenAI and local LLM
+### E.6.5 Comparison between OpenAI and local LLM
 
 When running the summarization engine with a local LLM, you’ll notice the following:
 
@@ -14098,9 +14100,9 @@ weather forecast tool 283–284 weather MCP (Model Context Protocol) servers, bu
 
 zero-shot learning 40 Zig 388
 
-## RELATED MANNING TITLES
+### RELATED MANNING TITLES
 
-## Build an LLM Application (from Scratch)
+### Build an LLM Application (from Scratch)
 
 By Hamza Farooq
 
@@ -14108,13 +14110,13 @@ ISBN 9781633436527 325 pages (estimated), \$59.99 Summer 2026 (estimated
 
 ![](images/page_447_image_4.jpg)
 
-## Build a Multi-Agent System (from Scratch)
+### Build a Multi-Agent System (from Scratch)
 
 By Val Andrei Fajardo ISBN 9781633434660 325 pages (estimated), \$59.99 Summer 2026 (estimated
 
 ![](images/page_447_image_7.jpg)
 
-## Build an AI Agent (From Scratch)
+### Build an AI Agent (From Scratch)
 
 By Jungjun Hur and Younghee Song
 
@@ -14122,7 +14124,7 @@ ISBN 9781633434615 375 pages (estimated), \$59.99 Summer 2026 (estimated)
 
 ![](images/page_447_image_11.jpg)
 
-## How Large Language Models Work
+### How Large Language Models Work
 
 By Edward Raff, Drew Farris, and Stella Biderman for Booz Allen Hamilton
 
@@ -14136,7 +14138,7 @@ For ordering information, go to www.manning.com
 
 **ReAct Pattern**
 
-## User
+### User
 
 3
 
@@ -14167,7 +14169,7 @@ message
 
 **The ReAct pattern alternates between reasoning and action, enabling the agent to process a user question by thinking, calling tools as needed, and following up with further reasoning before delivering the final answer.**
 
-# AI Agents and Applications
+## AI Agents and Applications
 
 Roberto Infante
 

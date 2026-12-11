@@ -1,3 +1,5 @@
+# Systems Thinking for Agentic AI: A Software Architect’s Guide to Building Reliable LLM and Agent Systems
+
 ![](assets/image_rsrc5P4.jpg)
 
 ![插图](assets/image_rsrc5P4.jpg)
@@ -598,7 +600,7 @@ Glossary
 
 Bibliography
 
-# Preface
+## Preface
 
 Artificial intelligence has existed for decades, but large language models have changed how engineers interact with software systems.
 
@@ -614,7 +616,7 @@ The chapters that follow explain how large language models work internally and h
 
 It is written for engineers who want to build controlled, practical, and reliable systems around these models.
 
-# Acknowledgments
+## Acknowledgments
 
 This book grew out of practical engineering work, production incidents, architecture reviews, experiments, and many attempts to make AI systems understandable to software engineers.
 
@@ -660,7 +662,7 @@ Prompts become trial-and-error experiments. Hallucinations feel unpredictable. R
 
 These are usually not model problems. They are system design problems. A language model can generate useful output, but production software still needs boundaries, trusted data flow, validation, orchestration, evaluation, monitoring, and operational control. Once you understand how tokens, embeddings, transformers, prompts, retrieval, tools, memory, and agent loops fit together, AI becomes less mysterious and more architectural. That shift is the reason this book exists.
 
-# How to Read This Book
+## How to Read This Book
 
 This book is structured as a progression from foundational concepts to real AI system design.
 
@@ -714,11 +716,11 @@ Examines where agent systems are going and what their evolution means for engine
 
 By the end of the book, you should have a practical understanding of how modern AI systems are designed, built, and operated in production-oriented environments.
 
-# Foundations
+## Foundations
 
 Chapter 1
 
-## From AI to Agent Systems
+### From AI to Agent Systems
 
 Artificial intelligence is no longer a distant research topic or a futuristic concept. It is already part of the software systems that engineers build, operate, and use every day. Recommendation engines influence what users see. Fraud systems score transactions in real time. Search platforms rank results with learned relevance. Support tools summarize tickets and suggest responses. Code assistants generate implementations and explain unfamiliar APIs. Knowledge systems answer questions over internal documents. More advanced systems can plan actions, call tools, retrieve external information, and participate in structured workflows.
 
@@ -730,7 +732,7 @@ This chapter establishes the conceptual map needed for the chapters that follow.
 
 Before learning how to build modern AI systems, it helps to understand where those systems fit.
 
-### 1.1 Artificial Intelligence as a Broad Field
+#### 1.1 Artificial Intelligence as a Broad Field
 
 Artificial intelligence is the broad discipline of building systems that perform tasks typically associated with human intelligence.
 
@@ -784,7 +786,7 @@ AI is not one product category. It is a broad class of computational behavior.
 
 Some AI systems classify. Some rank. Some detect. Some retrieve. Some generate. Some decide what to do next. Modern applications increasingly combine several of these capabilities in one system.
 
-### 1.2 From Rules to Learning Systems
+#### 1.2 From Rules to Learning Systems
 
 Before the current wave of generative AI, intelligent systems had already been operating in production for years. Search ranking, spam filtering, recommendation engines, credit scoring, anomaly detection, and forecasting systems were all practical forms of AI or machine learning. They did not usually generate paragraphs of text, so they attracted less public attention, but they were already deeply influential.
 
@@ -796,7 +798,7 @@ Machine learning became widely useful because it allowed systems to learn patter
 
 Once behavior is learned from data, the system is no longer purely deterministic. It becomes partly statistical. That has consequences for testing, evaluation, reliability, and debugging—topics that will become increasingly visible throughout this book.
 
-### 1.3 Machine, Deep Learning, and Generative AI
+#### 1.3 Machine, Deep Learning, and Generative AI
 
 Within the broader AI field, machine learning became one of the central practical approaches.
 
@@ -824,7 +826,7 @@ Generative AI differs from many earlier AI systems because it does not stop at c
 
 This changes the interface between people and software. Users can increasingly express intent through natural language, and the system can interpret that intent dynamically rather than only through rigid menus and fixed forms.
 
-### 1.4 The Role of LLMs
+#### 1.4 The Role of LLMs
 
 Large language models, or LLMs, are one of the major technologies inside generative AI.
 
@@ -864,7 +866,7 @@ This book focuses on LLM-powered systems, but always from the perspective of sys
 
 Figure 1.1: Layered view of AI systems
 
-### 1.5 Why the LLM Is Only One Component
+#### 1.5 Why the LLM Is Only One Component
 
 An LLM can do useful language work, but it is not a complete application.
 
@@ -888,7 +890,7 @@ I do not think of those as minor details. They are the system. Permissions, vali
 
 My opinion is simple: the model may make the system feel intelligent, but the architecture makes it usable.
 
-### 1.6 Retrieval-Augmented Generation
+#### 1.6 Retrieval-Augmented Generation
 
 A central idea in modern AI systems is Retrieval-Augmented Generation, usually called RAG.
 
@@ -922,7 +924,7 @@ Many practical AI products are not pure chat systems. They are retrieval systems
 
 Figure 1.3: Basic retrieval-augmented generation (RAG) flow
 
-### 1.7 From Language Generation to Action
+#### 1.7 From Language Generation to Action
 
 If RAG extends the model’s access to knowledge, tool use extends the model’s ability to participate in action-oriented workflows. At that point, systems begin moving from answering to doing.
 
@@ -956,7 +958,7 @@ Once tools enter the picture, a user request no longer needs to remain a pure la
 
 Figure 1.4: From language generation to external action through tool use
 
-### 1.8 What an AI Agent Is
+#### 1.8 What an AI Agent Is
 
 The term agent is used widely, but not always precisely. In many discussions, the label is applied to any application built around a language model. That is too broad to be useful. An agent is not simply a prompt with a response. It is a system in which a model participates in a controlled workflow.
 
@@ -974,7 +976,7 @@ In each of these cases, the model contributes reasoning, interpretation, and sel
 
 Figure 1.5: One-shot interaction compared with an agent loop
 
-### 1.9 LLM, RAG, Tool Use, and Agents
+#### 1.9 LLM, RAG, Tool Use, and Agents
 
 Many discussions blur the differences between LLMs, RAG, tool calling, and agents. Engineers need those boundaries to stay clear.
 
@@ -1004,7 +1006,7 @@ These layers can be combined. A RAG system may use an LLM without being an agent
 
 Good architecture depends on choosing the right pattern for the problem. Not every problem needs an agent. Not every question needs retrieval. Not every tool-enabled workflow should become a multi-agent system. A large part of AI engineering is deciding when additional complexity is truly necessary.
 
-### 1.10 Why Engineers Need a System View
+#### 1.10 Why Engineers Need a System View
 
 Traditional software engineering is built around explicit control. A method executes written logic. A service returns defined outputs. A query follows a clear rule path. Failure can usually be traced to code, infrastructure, or data.
 
@@ -1014,7 +1016,7 @@ Once a probabilistic component enters the architecture, engineers need stronger 
 
 AI systems are not less engineering. They are often more engineering, because the intelligence layer is less deterministic. This book approaches the subject from the perspective of system design, architecture, and operational thinking.
 
-### 1.11 Where We Go From Here
+#### 1.11 Where We Go From Here
 
 The following chapters build this mental model step by step. We begin with the foundations of large language models: how text becomes tokens, how meaning is represented through embeddings, and how transformer-based models generate output. From there, we move into the engineering layers that make LLMs useful in real applications: prompting, structured output, tool use, retrieval, memory, orchestration, evaluation, and observability.
 
@@ -1022,7 +1024,7 @@ The goal is not to treat each topic as a separate technique. The goal is to unde
 
 A useful AI application is not just a model call. It is a system with inputs, constraints, context, tools, feedback loops, failure modes, and operational responsibilities. That is the perspective used throughout the remaining chapters.
 
-### 1.12 The Architecture Mindset
+#### 1.12 The Architecture Mindset
 
 The main lesson of this chapter is not that every system should use an LLM, RAG, tools, memory, or agents. The lesson is that these capabilities must be placed inside an architecture.
 
@@ -1038,7 +1040,7 @@ Good AI architecture is not about adding intelligence everywhere. It is about de
 
 That is why the rest of this book treats LLMs, RAG, tools, memory, and agents as system components. The model may provide reasoning and language, but the architecture provides the boundaries that make the system reliable.
 
-### 1.13 From AI Skills to AI System Capabilities
+#### 1.13 From AI Skills to AI System Capabilities
 
 AI adoption is often described in terms of skills: writing with AI, automating tasks, analyzing data, creating content, building no-code applications, improving sales workflows, or accelerating research.
 
@@ -1064,7 +1066,7 @@ The table below reframes several common AI skills as engineering capabilities.
 
 This perspective carries through the rest of the book. The goal is not only to understand what AI can do. The goal is to understand what kind of system must exist to make that capability reliable, repeatable, and useful.
 
-### Summary
+#### Summary
 
 Modern AI systems are not defined by the model alone. They are built from several cooperating capabilities: language generation, retrieval, tool use, memory, orchestration, validation, evaluation, and observability.
 
@@ -1074,7 +1076,7 @@ That foundation carries into the chapters that follow. Before we design prompts,
 
 Chapter 2
 
-## LLM Internals and Output Generation
+### LLM Internals and Output Generation
 
 Large language models can feel almost magical from the outside. You type a question, and the system returns an answer, a summary, code, or a detailed explanation. For many engineers, that first experience creates a natural question:
 
@@ -1092,7 +1094,7 @@ You do not need to master the mathematics behind every layer to design useful LL
 
 Figure 2.1: High-level LLM processing pipeline from input to generated output
 
-### 2.1 Tokens and Tokenization
+#### 2.1 Tokens and Tokenization
 
 The first thing to understand is that an LLM does not read raw text the way humans do. It cannot directly process a sentence like:
 
@@ -1123,7 +1125,7 @@ Tokenization directly affects prompt size, context limits, latency, and cost.
 
 Figure 2.2: Example of tokenization from text to tokens
 
-### 2.2 Embeddings
+#### 2.2 Embeddings
 
 Once text has been broken into tokens, the model still cannot work with those tokens directly. Neural networks operate on numbers, not words. Each token must be converted into a numerical representation. That representation is called an embedding.
 
@@ -1141,7 +1143,7 @@ Language is represented through learned numerical relationships, not through dic
 
 A core idea behind modern AI is that similar concepts tend to occupy nearby regions in vector space, which allows the model to generalize beyond exact wording.
 
-### 2.3 Sentence Embeddings
+#### 2.3 Sentence Embeddings
 
 Token embeddings represent individual tokens, but many practical AI systems need a representation of something larger, such as a sentence, paragraph, or document. Sentence embeddings address that need.
 
@@ -1169,7 +1171,7 @@ Token embeddings are part of the model’s internal processing, while sentence e
 
 Figure 2.3: Token embeddings and sentence embeddings represent language at different levels
 
-### 2.4 Transformer Architecture
+#### 2.4 Transformer Architecture
 
 Modern LLMs are built on a neural network architecture called the Transformer. This design changed natural language processing in a major way.
 
@@ -1193,7 +1195,7 @@ The transformer is the engine of the LLM. Tokenization prepares the input, embed
 
 Figure 2.4: Simplified transformer layers for processing token embeddings
 
-### 2.5 The Attention Mechanism
+#### 2.5 The Attention Mechanism
 
 Attention is the mechanism at the center of the transformer.
 
@@ -1207,7 +1209,7 @@ When the model processes the word “it,” attention helps it determine that �
 
 Attention improves on simpler architectures by giving the model a way to focus on what matters most in the current context.
 
-### 2.6 Self-Attention
+#### 2.6 Self-Attention
 
 A special form of attention called self-attention is the core mechanism inside transformers.
 
@@ -1229,7 +1231,7 @@ This mechanism is one reason modern LLMs perform so well on summarization, quest
 
 Figure 2.5: Self-attention links tokens across the sequence
 
-### 2.7 Context Window
+#### 2.7 Context Window
 
 Even though an LLM can analyze complex relationships, it still has a limit: it can process only a bounded amount of text at one time. This limit is called the context window.
 
@@ -1245,7 +1247,7 @@ Context management is a core engineering concern in LLM systems. You cannot keep
 
 Figure 2.6: The context window contains all prompt components seen in a single request
 
-### 2.8 From Internal Processing to Output Generation
+#### 2.8 From Internal Processing to Output Generation
 
 With the internal mechanics in place, the next step is to understand how the model produces visible output. An LLM does not generate a sentence, paragraph, or answer all at once. It generates text one token at a time. At each step, it estimates which token is most likely to come next, applies a decoding strategy, selects one option, appends it to the sequence, and then repeats the cycle. This step-by-step process is the engine behind everything the model produces, from short factual answers to long explanations, summaries, and code.
 
@@ -1253,7 +1255,7 @@ Once generation is understood in this way, several behaviors that often seem mys
 
 The following sections explain that process. We begin with next-token prediction, then examine temperature, top-k, top-p, and decoding strategies, before turning to output variability and hallucination. These ideas matter because they directly shape how stable, creative, predictable, or risky a model’s output becomes in production.
 
-### 2.9 Next-Token Prediction
+#### 2.9 Next-Token Prediction
 
 The core generation mechanism of an LLM is called next-token prediction.
 
@@ -1281,7 +1283,7 @@ This simple loop is the foundation of all LLM output, whether the model is answe
 
 Figure 2.7: Next-token prediction generates output one token at a time
 
-### 2.10 Probability Distribution Over Tokens
+#### 2.10 Probability Distribution Over Tokens
 
 At each generation step, the model produces a probability distribution over many possible next tokens rather than a single internal answer.
 
@@ -1312,7 +1314,7 @@ Getting strong results from an LLM requires more than a good prompt. The applica
 
 Figure 2.8: Decoding parameters shape token selection during generation
 
-### 2.11 Temperature and Sampling
+#### 2.11 Temperature and Sampling
 
 Temperature controls how conservative or adventurous the model becomes when selecting the next token.
 
@@ -1341,7 +1343,7 @@ As a concrete example, a compliance assistant, support system or enterprise work
 
 Temperature does not make the model smarter or more knowledgeable. It only affects how it chooses from the options it already has.
 
-### 2.12 Top-k Sampling
+#### 2.12 Top-k Sampling
 
 Top-k sampling restricts generation to the k most likely tokens at each step. Instead of considering the full vocabulary, the model considers only the top few candidates.
 
@@ -1370,7 +1372,7 @@ Top-k acts as a hard cutoff:
 
 It limits the size of the candidate pool before selection happens.
 
-### 2.13 Top-p Sampling
+#### 2.13 Top-p Sampling
 
 Top-p sampling, also called nucleus sampling, takes a different approach.
 
@@ -1402,7 +1404,7 @@ E is excluded because it is not needed to reach the threshold.
 
 The advantage of top-p is flexibility. If the model is highly confident, the candidate set may stay small. If the model is uncertain, the set may grow.
 
-### 2.14 Deterministic vs Probabilistic Output
+#### 2.14 Deterministic vs Probabilistic Output
 
 Token selection strategies can be grouped into two broad styles: deterministic decoding and stochastic decoding.
 
@@ -1450,7 +1452,7 @@ The basic difference is simple:
 
 Temperature, top-k, and top-p are all ways of shaping stochastic decoding.
 
-### 2.15 Output Variability in LLMs
+#### 2.15 Output Variability in LLMs
 
 Many people expect an LLM to behave like a normal software function:
 
@@ -1472,7 +1474,7 @@ Output variation is not necessarily a bug. In many cases, it is a direct consequ
 
 LLM systems are often non-deterministic by design.
 
-### 2.16 Causes of Hallucination
+#### 2.16 Causes of Hallucination
 
 Hallucinations are not random accidents in the response. They arise from how the model and the surrounding system are designed and used.
 
@@ -1500,7 +1502,7 @@ LLMs are incredibly good at producing confident-sounding language. That fluency 
 
 Figure 2.9: Common causes of hallucination and practical mitigation techniques
 
-### 2.17 Hallucination Mitigation Techniques
+#### 2.17 Hallucination Mitigation Techniques
 
 Hallucination cannot be eliminated completely, but it can be reduced. The first mitigation is better context. If the model does not have the information needed to answer, it can produce a plausible continuation instead of a verified response.  Retrieval-Augmented Generation helps by supplying relevant external material at runtime. Instead of asking the model to rely only on training patterns, the system gives it source material to work from.
 
@@ -1512,7 +1514,7 @@ The fourth mitigation is validation. Structured output should be checked against
 The fifth mitigation is evaluation. The team should test the system against known examples, edge cases, retrieval failures, and cases where the correct behavior is to say that the answer is unknown. In high-risk workflows, human review may still be necessary.\
 The important point is that hallucination is not solved only by asking the model to be careful. Production systems reduce hallucination through architecture: retrieval, tools, validation, constraints, evaluation, and human approval where needed.
 
-### 2.18 Selecting Generation Strategies
+#### 2.18 Selecting Generation Strategies
 
 Different use cases need different generation behavior.
 
@@ -1522,7 +1524,7 @@ A brainstorming assistant, ideation tool, or creative writing system can allow m
 
 There is no universal decoding setting. I choose generation behavior based on the risk of the task. A compliance workflow, support assistant, or tool-selection step needs stable output. A creative assistant can tolerate more variation. The setting is part of the system design because it changes how predictable, expensive, and risky the output becomes.
 
-### Summary
+#### Summary
 
 Large language models operate through a sequence of engineering mechanisms. Text is first broken into tokens. Tokens are converted into embeddings. Transformer layers use attention to process relationships across the sequence. The context window defines how much information the model can consider in a single request. Output is then generated one token at a time through next-token prediction.
 
@@ -1537,7 +1539,7 @@ The next chapter moves from model behavior to model control: prompting.
 
 Chapter 3
 
-## Prompt Engineering in LLM Systems
+### Prompt Engineering in LLM Systems
 
 Once a model can process text and generate output, the next engineering question is control. How do you make the model behave in a useful, consistent, and predictable way?
 
@@ -1551,7 +1553,7 @@ This chapter examines the prompting techniques that matter most for working syst
 
 Before you connect models to tools, retrieval pipelines, and agent workflows, you need to understand how to direct the model itself.
 
-### 3.1 Prompt Definition and Role
+#### 3.1 Prompt Definition and Role
 
 A prompt is the text given to the model to guide its response.
 
@@ -1573,7 +1575,7 @@ In traditional software, behavior is controlled by code. In LLM systems, behavio
 
 Figure 3.1: Prompting acts as a control layer between the user and the model
 
-### 3.2 System Prompts
+#### 3.2 System Prompts
 
 A system prompt defines the role, behavior, and rules the model should follow throughout an interaction. It acts like the model’s operating instructions.
 
@@ -1600,7 +1602,7 @@ The system prompt creates the behavioral frame within later instructions.
 
 For a production application, the system prompt is a defining design element because it establishes the model’s baseline behavior.
 
-### 3.3 System Prompt Impact
+#### 3.3 System Prompt Impact
 
 Without a strong system prompt, model behavior can become inconsistent.
 
@@ -1630,7 +1632,7 @@ System prompts are not decorative. They are part of behavior control.
 
 Figure 3.2: System prompts strongly influence model behavior
 
-### 3.4 Few-Shot Prompting
+#### 3.4 Few-Shot Prompting
 
 Few-shot prompting means giving the model a small number of example input-output pairs before asking it to perform the actual task. Instead of only describing the desired behavior, the prompt demonstrates it.
 
@@ -1666,7 +1668,7 @@ A better prompt can include two sample invoices and the exact JSON output expect
 
 Few-shot prompting is one of the simplest ways to improve output quality without changing the model, adding tools, or building a more complex system.
 
-### 3.5 Zero-Shot, One-Shot, and Few-Shot
+#### 3.5 Zero-Shot, One-Shot, and Few-Shot
 
 Few-shot prompting fits into a broader family of example-based prompting techniques.
 
@@ -1684,7 +1686,7 @@ The difference is the amount of guidance placed inside the prompt. Zero-shot pro
 
 The trade-off is context usage. Every example consumes tokens. More examples can improve reliability, but they also increase prompt size, latency, and cost. In production systems, engineers should treat examples as part of the prompt budget, not as free decoration.
 
-### 3.6 Chain-of-Thought Prompting
+#### 3.6 Chain-of-Thought Prompting
 
 Chain-of-thought prompting is a technique that encourages the model to reason through intermediate steps before producing the final answer.
 
@@ -1711,7 +1713,7 @@ In this case, the prompt encourages the model to follow a reasoning process befo
 
 Chain-of-thought prompting does not guarantee correctness. A model can still make mistakes while explaining its reasoning. However, it often improves performance when the task requires intermediate reasoning rather than a direct answer.
 
-#### 3.6.1 When to Use Chain-of-Thought
+##### 3.6.1 When to Use Chain-of-Thought
 
 Chain-of-thought prompting is most useful when the task genuinely requires multiple reasoning steps.
 
@@ -1729,7 +1731,7 @@ In these cases, the model benefits from breaking the problem into smaller parts 
 
 Like all prompting techniques, chain-of-thought should be used intentionally. It is a tool, not a default setting for every task.
 
-#### 3.6.2 When Not to Use It
+##### 3.6.2 When Not to Use It
 
 Chain-of-thought prompting should not be used for every task.
 
@@ -1755,7 +1757,7 @@ This keeps the response focused, useful, compact, and easier to validate.
 
 Chain-of-thought is most valuable when the task requires genuine multi-step reasoning. When the task is simple, structured, or sensitive, use a direct prompt instead.
 
-### 3.7 Structured Output
+#### 3.7 Structured Output
 
 Many production systems do not want free-form text. They want output in a format that software can consume reliably.
 
@@ -1787,7 +1789,7 @@ Structured output is widely used in:
 
 In real engineering, structured output is one of the most valuable techniques because it turns LLM output into something operational.
 
-### 3.8 Structured Output in Systems
+#### 3.8 Structured Output in Systems
 
 Free text is flexible, but software systems need predictability.
 
@@ -1805,7 +1807,7 @@ Structured output reduces ambiguity between the LLM and the surrounding software
 
 For enterprise software, structured output marks the point where the model starts to behave less like a chat interface and more like a system component.
 
-### 3.9 Prompt Versioning
+#### 3.9 Prompt Versioning
 
 As soon as prompts begin to affect live system behavior, they need to be managed properly. This leads to prompt versioning.
 
@@ -1833,7 +1835,7 @@ Prompts should not be treated as random text pasted into an application. In seri
 
 Figure 3.3: Prompt versioning as an engineering lifecycle
 
-### 3.10 Prompt Versioning in Practice
+#### 3.10 Prompt Versioning in Practice
 
 In traditional software, if behavior changes unexpectedly, engineers want to know what changed and why.
 
@@ -1859,7 +1861,7 @@ That experience changed my opinion about prompts in production systems. A prompt
 
 This is why I do not treat prompt engineering as clever wording. In real systems, prompt engineering is about managing a behavioral contract between the model and the software around it. We are not only asking the model to answer. We are asking it to participate in a system.
 
-### 3.11 Prompting as a System Layer
+#### 3.11 Prompting as a System Layer
 
 Prompting is an engineering layer, not informal wording.
 
@@ -1939,7 +1941,7 @@ Although these elements are written separately, the model receives them as a sin
 
 The lesson: the prompt defines what the model can see, how it should behave, and how it should respond.
 
-### 3.12 Common Prompting Mistakes
+#### 3.12 Common Prompting Mistakes
 
 Prompting can shape behavior, but there are common mistakes.
 
@@ -1965,7 +1967,7 @@ Untracked prompt edits can create silent behavior changes in production.
 
 These mistakes are common because prompting feels informal. But the more operationally significant the system becomes, the more discipline prompting requires.
 
-### 3.13 Prompt Safety and Injection Risks
+#### 3.13 Prompt Safety and Injection Risks
 
 As prompts become part of system behavior, they also become part of the system’s attack surface.
 
@@ -2005,7 +2007,7 @@ Without these precautions, the prompt layer can become a point of failure rather
 
 Figure 3.5: Prompt safety depends on trusted context separation and guardrails
 
-### 3.14 Prompt Evaluation
+#### 3.14 Prompt Evaluation
 
 Once prompts influence system behavior, they must be evaluated.
 
@@ -2059,7 +2061,7 @@ Production teams treat prompt evaluation as part of the development lifecycle. P
 
 Figure 3.6: Prompt evaluation as a repeated development lifecycle
 
-### 3.15 Prompt and Decoding Interaction
+#### 3.15 Prompt and Decoding Interaction
 
 Prompting does not operate in isolation. The final output depends on both the prompt and the decoding strategy used during generation.
 
@@ -2095,7 +2097,7 @@ Prompt configuration and decoding configuration are part of the same control lay
 
 Figure 3.7: Prompt design and decoding settings jointly shape model behavior
 
-### 3.16 Prompt Size and Token Budgeting
+#### 3.16 Prompt Size and Token Budgeting
 
 Prompts are limited by the model’s context window.
 
@@ -2141,11 +2143,11 @@ Prompt design is therefore not only about clarity and control, but also about ef
 
 A well-designed prompt uses the available token space deliberately, balancing guidance, context, and cost to achieve reliable system behavior.
 
-# LLM Engineering
+## LLM Engineering
 
 Chapter 4
 
-## LLMs as System Components
+### LLMs as System Components
 
 A large language model can generate useful text, but useful text is not the same as useful software.
 
@@ -2159,7 +2161,7 @@ This chapter explains that boundary. We start with function calling and tool cal
 
 The core idea is simple: the model may identify what capability is needed, but the application must validate the request, run the operation, and control the result.
 
-### 4.1 The LLM Inside the Application Boundary
+#### 4.1 The LLM Inside the Application Boundary
 
 A basic chatbot can generate text from the prompt it receives. That is useful, but it is not enough for many real applications.
 
@@ -2181,7 +2183,7 @@ That is the boundary this chapter is about.
 
 Figure 4.1: An LLM becomes useful when embedded inside a larger application system
 
-### 4.2 Function Calling
+#### 4.2 Function Calling
 
 Function calling allows a model to request a predefined backend operation instead of answering only with plain text.
 
@@ -2199,7 +2201,7 @@ The model selected the capability; trusted backend code performed the operation.
 
 Figure 4.2: High-level function-calling flow in an LLM system
 
-### 4.3 Function Calling as a Controlled Contract
+#### 4.3 Function Calling as a Controlled Contract
 
 Function calling is a core idea in modern LLM engineering because it connects the model to real system behavior.
 
@@ -2217,7 +2219,7 @@ In this book, function calling refers to the narrower model-facing mechanism in 
 
 Figure 4.3: Tool calling connects the model to external capabilities beyond simple text generation
 
-### 4.4 Tool Calling Extends the System Boundary
+#### 4.4 Tool Calling Extends the System Boundary
 
 A tool is any external capability the model can use to help complete a task.
 
@@ -2225,7 +2227,7 @@ A tool request is not execution. The runtime receives the structured request and
 
 Tools may be APIs, databases, search engines, calculators, code execution environments, retrieval systems, file readers or external services.
 
-### 4.5 The Tool Calling Workflow
+#### 4.5 The Tool Calling Workflow
 
 A typical tool-calling workflow begins with a user request. The model interprets the request and, when needed, returns a structured call. The application validates that call, runs the tool, collects the result, and sends the result back for the next response. The useful boundary is simple: reasoning can be probabilistic, but execution must stay validated, authorized, and observable.
 
@@ -2233,11 +2235,11 @@ A typical tool-calling workflow begins with a user request. The model interprets
 
 Figure 4.4: Production constraints around tool execution in deployed systems
 
-#### 4.5.1 Tool Calling Frameworks in Use
+##### 4.5.1 Tool Calling Frameworks in Use
 
 Modern LLM systems rarely implement tool calling completely from scratch. Teams often use model-native tool calling features such as OpenAI’s function and tool interfaces, where the model returns a structured tool request and the application runs it. Higher-level frameworks such as LangChain also provide abstractions for defining tools, passing them to the model, and running the tool-calling loop in a more structured way.
 
-#### 4.5.2 Production Constraints for Tool Execution
+##### 4.5.2 Production Constraints for Tool Execution
 
 A tool call should not be treated as a direct instruction to execute blindly. In a production workflow, every requested operation must pass through application-level controls before execution begins.
 
@@ -2279,7 +2281,7 @@ I prefer to think of function calls the same way I think about external API requ
 
 That small mindset shift changes the design. The model is no longer a magical operator inside the system. It becomes a requester. The application remains the executor.
 
-### 4.6 When Tool Use Starts to Look Like an Agent
+#### 4.6 When Tool Use Starts to Look Like an Agent
 
 Once a model can call tools, it moves beyond the role of a chatbot.
 
@@ -2309,7 +2311,7 @@ The next two topics, evaluation and observability, appear again later in the boo
 
 A model-connected application is not production-minded only because it can call tools. It also needs evidence that the behavior is acceptable and visibility into how that behavior was produced.
 
-### 4.7 LLM Evaluation
+#### 4.7 LLM Evaluation
 
 Once you build a system like this, a new question appears:
 
@@ -2329,7 +2331,7 @@ It helps answer questions such as:
 
 The comparison to traditional software testing is useful, but LLM evaluation is harder because outputs are probabilistic and open-ended. Teams still need it. Without it, teams are guessing.
 
-### 4.8 Evaluation in Practice
+#### 4.8 Evaluation in Practice
 
 Suppose you build an AI summarization system. You provide test inputs such as articles, reports, or incident descriptions. The system generates summaries. Then you evaluate the results.
 
@@ -2350,7 +2352,7 @@ You may end up with a result view such as
 
 These numbers are not perfect truth, but they help teams compare versions, spot regressions, and measure progress.
 
-### 4.9 Types of Evaluation
+#### 4.9 Types of Evaluation
 
 There are several common ways to evaluate LLM systems.
 
@@ -2386,7 +2388,7 @@ Strong systems often combine all three approaches rather than depending on only 
 
 Figure 4.7: Evaluation can combine multiple methods across the LLM system lifecycle
 
-### 4.10 Evaluation Prevents Silent Regressions
+#### 4.10 Evaluation Prevents Silent Regressions
 
 In traditional software, teams do not deploy production changes without tests. The same principle applies to LLM systems.
 
@@ -2396,7 +2398,7 @@ One successful demo proves very little because LLM systems are not fully determi
 
 Evaluation is the testing discipline of LLM systems.
 
-### 4.11 LLM Observability
+#### 4.11 LLM Observability
 
 If evaluation tells you how the system performs during testing, observability tells you how the system behaves in production.
 
@@ -2410,7 +2412,7 @@ The API can return a successful response, the infrastructure may look healthy, a
 
 Observability gives engineers the evidence needed to connect the final response back to the steps that produced it.
 
-#### 4.11.1 Observability Signals
+##### 4.11.1 Observability Signals
 
 A production LLM system can fail in several places.
 
@@ -2428,7 +2430,7 @@ Observability turns that hidden workflow into something engineers can inspect.
 
 Figure 4.8: Observability makes multi-step LLM system behavior visible
 
-#### 4.11.2 Observable Model Behavior
+##### 4.11.2 Observable Model Behavior
 
 The final answer is not enough to explain an LLM system.
 
@@ -2438,7 +2440,7 @@ These questions cannot be answered from the response alone. They require visibil
 
 That is why observability is part of reliability. A system that cannot be inspected cannot be operated with confidence. Engineers need enough information to debug failures, compare behavior across versions, understand cost and latency, and improve the system over time. The goal is not to record everything forever. The goal is to capture the right evidence at the right points in the workflow.
 
-#### 4.11.3 Typical Observability Tools
+##### 4.11.3 Typical Observability Tools
 
 Many teams use specialized platforms to observe, monitor, and evaluate LLM-based systems in production. Examples include LangSmith, Arize AI, Helicone, Weights & Biases, and similar tools.
 
@@ -2450,7 +2452,7 @@ Without that visibility, teams are forced to debug by guessing. With it, they ca
 
 Chapter 5
 
-## RAG Systems (Retrieval-Augmented Generation)
+### RAG Systems (Retrieval-Augmented Generation)
 
 A language model can produce fluent answers, but fluency is not the same as knowledge. The model often needs access to information that was never part of its training data such as private company documents, recent updates, product catalogs, support articles, policy text, or domain-specific records. Without that access, even a strong model will eventually guess, generalize, or invent.
 
@@ -2462,7 +2464,7 @@ RAG needs to be understood as an engineering system, not as a thin retrieval add
 
 Before we move into agents, planning, and multi-step execution, we need to understand how modern AI systems retrieve and use external knowledge.
 
-### 5.1 RAG Concepts and Architecture
+#### 5.1 RAG Concepts and Architecture
 
 Retrieval-Augmented Generation is an architecture that combines two systems:
 
@@ -2497,7 +2499,7 @@ This makes the response more grounded than asking the model to answer only from 
 
 Figure 5.1: Retrieval-augmented generation architecture
 
-### 5.2 Embedding Models
+#### 5.2 Embedding Models
 
 To retrieve documents by meaning, the system needs a way to represent text numerically. That is the job of embedding models.
 
@@ -2525,7 +2527,7 @@ In a RAG system, embeddings act as the bridge between human language and retriev
 
 Figure 5.2: Embeddings and semantic similarity
 
-### 5.3 Vector Databases
+#### 5.3 Vector Databases
 
 Once documents have been converted into embeddings, they must be stored in a system that can retrieve the closest matches efficiently.
 
@@ -2535,7 +2537,7 @@ The process is simple. Each chunk of text is converted into an embedding and sto
 
 This is what makes semantic retrieval possible. The system is no longer limited to exact word matching. It can retrieve content that is close in meaning, even when the wording is different. That capability is one of the main reasons vector databases have become such an important part of modern RAG architectures.
 
-#### 5.3.1 Beyond Transactional Storage
+##### 5.3.1 Beyond Transactional Storage
 
 Traditional databases are excellent for structured records, exact filters, joins, and transactional consistency. They are designed to answer questions such as:
 
@@ -2559,7 +2561,7 @@ optional keyword or lexical search for exact identifiers and precise terms
 
 The question is therefore not “regular database or vector database.” The real question is how the system separates and combines structured storage, semantic retrieval, and ranking in a way that supports the application’s retrieval needs.
 
-#### 5.3.2 What a Vector Database Stores
+##### 5.3.2 What a Vector Database Stores
 
 A vector database usually stores more than vectors alone. In a practical RAG system, each stored record often includes the embedding, the original chunk text, a chunk identifier, a document identifier, and metadata such as source, topic, date, tenant, language, or product name.
 
@@ -2567,7 +2569,7 @@ This additional information matters because retrieval rarely depends on similari
 
 A vector database should be understood not just as a mathematical storage engine, but as part of a broader retrieval layer. It stores vector representations, but it also supports the contextual information needed to make retrieval more precise and more useful in real applications.
 
-#### 5.3.3 Retrieval Flow Inside a RAG System
+##### 5.3.3 Retrieval Flow Inside a RAG System
 
 In a production-style RAG pipeline, retrieval begins long before the user asks a question. Documents are first split into chunks. Each chunk is converted into an embedding and stored in the vector database along with its text and metadata.
 
@@ -2591,7 +2593,7 @@ This flow shows that the vector database is a core part of retrieval, but not th
 
 That is the architectural lesson. A vector database is an enabling component of a RAG system, not the whole system. It provides fast similarity-based retrieval over embeddings, but good retrieval still depends on the surrounding architecture being designed carefully.
 
-### 5.4 Similarity Search
+#### 5.4 Similarity Search
 
 The core retrieval operation in a RAG system is similarity search.
 
@@ -2619,7 +2621,7 @@ Return top-K similar documents
 
 Semantic retrieval works because the system is not limited to exact wording. It can retrieve conceptually related content.
 
-### 5.5 Cosine Similarity
+#### 5.5 Cosine Similarity
 
 A common way to compare vectors is cosine similarity.
 
@@ -2655,7 +2657,7 @@ Cosine similarity is widely used because it provides a simple measure of semanti
 
 Figure 5.3: Cosine similarity and vector alignment
 
-### 5.6 Chunking Strategies
+#### 5.6 Chunking Strategies
 
 Real documents are often too large to embed and retrieve as a single unit.
 
@@ -2689,7 +2691,7 @@ Chunking improves retrieval because the system can return a focused piece of con
 
 It also helps with context-window limits, because smaller chunks are easier to fit into the prompt sent to the LLM.
 
-#### 5.6.1 Fixed-Size Chunking
+##### 5.6.1 Fixed-Size Chunking
 
 The simplest chunking strategy is fixed-size chunking.
 
@@ -2709,7 +2711,7 @@ A chunk may end in the middle of a sentence, paragraph, or explanation. When tha
 
 So fixed-size chunking is simple and practical, but not always ideal.
 
-#### 5.6.2 Sliding Window Chunking
+##### 5.6.2 Sliding Window Chunking
 
 A practical improvement over fixed-size chunking is sliding window chunking.
 
@@ -2738,7 +2740,7 @@ With overlap:
 
 Sliding window chunking is a practical way to preserve local context while keeping chunk size manageable.
 
-#### 5.6.3 Semantic Chunking
+##### 5.6.3 Semantic Chunking
 
 A more advanced strategy is semantic chunking.
 
@@ -2754,7 +2756,7 @@ Fixed-size chunking is simpler. Semantic chunking is usually more meaningful. In
 
 Figure 5.4: Comparison of chunking strategies
 
-### 5.7 Hybrid Search
+#### 5.7 Hybrid Search
 
 Semantic search is useful, but it is not enough by itself.
 
@@ -2771,7 +2773,7 @@ If a user searches for a specific error code, keyword search can be more reliabl
 
 By combining both, the system can retrieve relevant content across a wider range of query types.
 
-### 5.8 Hybrid Search Benefits
+#### 5.8 Hybrid Search Benefits
 
 A pure vector search system can be excellent at retrieving semantically related content but weak at exact string matching.
 
@@ -2785,7 +2787,7 @@ A strong production retriever usually cannot assume that one retrieval style is 
 
 That makes hybrid search such a practical improvement over pure semantic retrieval.
 
-### 5.9 Metadata Filtering
+#### 5.9 Metadata Filtering
 
 Another practical improvement is metadata filtering.
 
@@ -2801,7 +2803,7 @@ In real production systems, metadata filtering is one of the most practical ways
 
 Figure 5.5: Hybrid search with metadata filtering
 
-### 5.10 Retrieval Quality Shapes Answers
+#### 5.10 Retrieval Quality Shapes Answers
 
 A common mistake in early RAG systems is to focus too much on the final prompt and too little on retrieval quality.
 
@@ -2813,7 +2815,7 @@ In many RAG systems, the biggest gains are coming not from rewriting the prompt 
 
 Better documents in the prompt usually matter more than prettier instructions around them is a useful engineering principle.
 
-### 5.11 Common RAG Failure Modes
+#### 5.11 Common RAG Failure Modes
 
 RAG systems often fail before the model is called.
 
@@ -2831,7 +2833,7 @@ A useful RAG review should ask practical questions: Did the system retrieve the 
 
 When RAG fails, improve retrieval first. Prompt changes may help, but a polished prompt cannot fully compensate for weak evidence.
 
-### 5.12 Context Assembly and Context Engineering
+#### 5.12 Context Assembly and Context Engineering
 
 Retrieval alone is not enough. After documents are retrieved, the system must decide how to construct the final context sent to the LLM. This step is called context assembly.
 
@@ -2861,7 +2863,7 @@ Placing the most relevant chunk at the top often improves answer quality, becaus
 
 Poor context assembly can reduce the effectiveness of an otherwise strong retrieval system.
 
-### 5.13 Token Budgeting
+#### 5.13 Token Budgeting
 
 LLMs operate within a limited context window, so a RAG system cannot send every retrieved chunk to the model. The system must decide which pieces of evidence deserve space in the final prompt.
 
@@ -2873,7 +2875,7 @@ Many production systems send only a small number of high-value chunks to the mod
 
 The important point is simple: better retrieval is not enough if the final prompt is poorly assembled. RAG quality depends not only on finding useful evidence, but also on deciding how much of that evidence reaches the model and how clearly it is presented.
 
-### 5.14 RAG Latency, Performance, and Caching
+#### 5.14 RAG Latency, Performance, and Caching
 
 RAG improves grounding, but it also adds work to the request path.
 
@@ -2891,7 +2893,7 @@ A cached answer may become outdated if the knowledge base changes. A cached retr
 
 The goal is not only to make RAG faster. The goal is to reduce unnecessary work while preserving answer quality, grounding, and safety.
 
-### 5.15 Advanced RAG: From Retrieval to Navigation
+#### 5.15 Advanced RAG: From Retrieval to Navigation
 
 Most RAG systems begin with a simple idea: take the user’s question, search for relevant content, place that content into the prompt, and let the model generate an answer. For many systems, that is enough.
 
@@ -3002,7 +3004,7 @@ Agent Systems
 
 Chapter 6
 
-## Agent Fundamentals and Behavior
+### Agent Fundamentals and Behavior
 
 A simple LLM application usually has a short execution path: a prompt goes in, a response comes out, and the request ends.
 
@@ -3020,7 +3022,7 @@ An agent should not be understood as a smarter prompt. It should be understood a
 
 This chapter explains that pattern.
 
-### 6.1 Agents Are Controlled Execution Loops
+#### 6.1 Agents Are Controlled Execution Loops
 
 An agent system is designed for tasks that require more than a single model response.
 
@@ -3042,7 +3044,7 @@ For this book, an agent is a system that uses a model inside a controlled loop t
 
 The dangerous version of an agent is a loop without ownership. The model keeps deciding, but the system does not clearly control the tools, the state, the stopping rule, or the validation boundary. That may still produce impressive demos, but it is not a reliable runtime.
 
-### 6.2 The Agent Loop
+#### 6.2 The Agent Loop
 
 The defining feature of an agent system is the loop through which it operates. A traditional LLM application usually produces a single response and stops. An agent system does not necessarily stop after one generation. It can continue by using the result of one step to determine the next.
 
@@ -3064,7 +3066,7 @@ The agent loop should be treated as the core control structure of the system. It
 
 This loop is powerful only when it is bounded. A useful agent loop needs maximum steps, allowed actions, validation rules, retry behavior, and stopping conditions. Otherwise, the loop can become expensive, repetitive, or unsafe. The loop gives the system flexibility, but the boundaries make that flexibility usable.
 
-### 6.3 What Changes When a System Becomes Agentic
+#### 6.3 What Changes When a System Becomes Agentic
 
 A system becomes agentic when the model is no longer used only to produce a final response.
 
@@ -3084,7 +3086,7 @@ The LLM remains important, but it is not the whole system. It becomes the decisi
 
 That is why an agent should not be described only by what the model can do. It should be described by the behavior of the whole loop.
 
-### 6.4 Control Flow Differences
+#### 6.4 Control Flow Differences
 
 The difference between an LLM, a RAG system, and an agent is mostly a difference in control flow.
 
@@ -3104,7 +3106,7 @@ Tool use adds execution and permission problems. Agents add loop-control, state,
 
 Use the simplest pattern that can solve the task.
 
-### 6.5 Actions Are Requests for Controlled Execution
+#### 6.5 Actions Are Requests for Controlled Execution
 
 An agent becomes useful when it can move beyond response generation and interact with the world outside the model. That interaction happens through tools. A tool can be an API call, a database query, a search operation, a code execution step, or a call to an internal business service.
 
@@ -3118,7 +3120,7 @@ Agent design depends on this split: reasoning and action selection on one side, 
 
 Figure 6.1: Separation between model decision and system execution in agent tool use
 
-### 6.6 The Big Picture of an Agent Runtime
+#### 6.6 The Big Picture of an Agent Runtime
 
 So far, this chapter has explained agent behavior through the loop of deciding, acting, observing, and continuing. That loop is essential, but it is only part of the picture. In a real system, an agent is not a single box. It is a coordinated structure of components that work together to turn model output into controlled execution.
 
@@ -3156,7 +3158,7 @@ An agent is therefore not just a model with a loop. It is a controlled system in
 
 Figure 6.2: Big-picture view of an agent system and its core components
 
-### 6.7 Observations Turn Execution into Feedback
+#### 6.7 Observations Turn Execution into Feedback
 
 An agent loop becomes useful only when the system can learn from what just happened.
 
@@ -3172,7 +3174,7 @@ For that reason, observations should not be treated as raw truth. Tool results, 
 
 The feedback loop gives the agent adaptability. Validation and observability make that adaptability safe enough to operate.
 
-### 6.8 State Changes Agent Behavior
+#### 6.8 State Changes Agent Behavior
 
 State changes what an agent can do.
 
@@ -3188,7 +3190,7 @@ I do not let agent state live as an invisible pile of conversation history. The 
 
 A useful rule is this: keep the agent stateless unless the workflow clearly needs continuity. When state is needed, treat it as system data, not as casual conversation history.
 
-### 6.9 When Agent Behavior Is Worth the Complexity
+#### 6.9 When Agent Behavior Is Worth the Complexity
 
 Agents are useful when the task cannot be solved reliably with one prompt, one retrieval step, or one predetermined workflow.
 
@@ -3206,7 +3208,7 @@ The system does not simply follow a fixed script. It uses intermediate results t
 
 My rule is simple: do not use an agent because the word sounds advanced. Use an agent when the workflow genuinely needs iterative decision-making.
 
-### 6.10 Agent Behavior Adds Risk as Well as Capability
+#### 6.10 Agent Behavior Adds Risk as Well as Capability
 
 An agent is not a stronger prompt. It is a multi-step runtime.
 
@@ -3224,7 +3226,7 @@ For that reason, agent systems need explicit constraints: step limits, tool perm
 
 Agent behavior adds capability, but it also adds operational responsibility.
 
-### Summary
+#### Summary
 
 Agent systems extend LLM applications from single-response generation into controlled multi-step behavior.
 
@@ -3240,7 +3242,7 @@ That is the foundation for the next chapter, where we examine tool orchestration
 
 Chapter 7
 
-## Tool Orchestration and MCP
+### Tool Orchestration and MCP
 
 Tool use becomes difficult the moment a model is connected to production systems. The question is no longer whether the model can suggest an action. The real question is how that action is exposed, validated, routed, executed, and observed when execution has consequences.
 
@@ -3252,7 +3254,7 @@ This chapter examines that boundary. It defines what a tool is, separates model 
 
 These ideas matter because tool use is where many AI applications become operational systems. Once a model can interact with external capabilities, validation, authorization, observability, and execution control are no longer optional. MCP helps standardize the interface, but reliability still depends on the architecture around it.
 
-### 7.1 Tool Orchestration
+#### 7.1 Tool Orchestration
 
 Before examining MCP itself, we first need the general mechanics of tool orchestration. The following sections define what a tool is, how tool-enabled execution works, and why the application must remain in control of execution. An agent becomes useful only when it can interact with something beyond the model itself. It may need to retrieve data, inspect files, call services, query internal systems, or trigger workflows. The moment an LLM is connected to real capabilities, however, a new engineering problem appears: how can the model participate in execution without being allowed to control the system unsafely?
 
@@ -3266,7 +3268,7 @@ The point becomes practical once tool-enabled AI systems stop producing text alo
 
 Figure 7.1: The mechanics of tool orchestration
 
-### 7.2 Tool Definition
+#### 7.2 Tool Definition
 
 A tool is any external capability that the system can execute on behalf of the model.
 
@@ -3288,7 +3290,7 @@ From the LLM’s perspective, a tool is simply a named operation with structured
 
 The LLM does not execute this operation. It returns a structured request indicating which capability should be used and with which inputs.
 
-### 7.3 The Core Principle
+#### 7.3 The Core Principle
 
 A central principle in LLM engineering is simple: the LLM decides, but the system executes.
 
@@ -3308,7 +3310,7 @@ That is why I keep returning to the same boundary: the model can propose the nex
 
 I believe this is one of the clearest architecture boundaries in agent systems. The model can interpret intent and propose the next step. The application owns execution, safety, policy, and control. Without that separation, tool calling becomes risky. With it, tool calling becomes an architectural capability.
 
-### 7.4 System Execution Flow
+#### 7.4 System Execution Flow
 
 A typical tool orchestration workflow follows a clear sequence:
 
@@ -3328,7 +3330,7 @@ LLM generates the final response
 
 This flow keeps three roles distinct: the model reasons, the application validates and controls, and the tool performs the actual work.
 
-### 7.4.1 Tool Execution Flow Example
+#### 7.4.1 Tool Execution Flow Example
 
 The same execution pattern becomes clearer in a code review workflow:
 
@@ -3369,7 +3371,7 @@ This is the core execution pattern of tool-enabled LLM systems: reasoning by the
 
 The previous sections explained the general foundations of tool orchestration. We can now examine where MCP fits into that picture as a standardized protocol for exposing tools, resources, and prompts between AI applications and external systems.
 
-### 7.5 MCP (Model Context Protocol)
+#### 7.5 MCP (Model Context Protocol)
 
 The Model Context Protocol, or MCP, is an open protocol for connecting AI applications to external systems in a standardized way. Instead of building a different integration pattern for every tool, data source, or service, MCP defines a common structure for exposing capabilities to an AI application.
 
@@ -3379,7 +3381,7 @@ Keep the boundary clear. A tool is still a tool. A backend service is still a ba
 
 MCP provides a standard interface for exposing external context and actions to AI systems. In the same way that an API standard reduces integration complexity between software components, MCP reduces integration complexity between AI applications and the external systems they depend on.
 
-### 7.6 Role of MCP in the Architecture
+#### 7.6 Role of MCP in the Architecture
 
 Within a tool-enabled architecture, MCP sits at the integration boundary between the AI application and external capabilities. It provides a structured way for the application to discover available tools, access external context, and invoke supported operations through a consistent protocol.
 
@@ -3401,7 +3403,7 @@ MCP should not be confused with the orchestration layer itself. It does not deci
 
 The MCP helps expose available capabilities, describe tool schemas, exchange structured messages, and return results in a predictable form. The specification provides a disciplined integration model, while the surrounding application continues to own validation, authorization, rate limits, and other operational controls.
 
-### 7.7 Tool Registry
+#### 7.7 Tool Registry
 
 In a tool-enabled system, capabilities should never remain implicit. The application needs an explicit registry that defines which tools exist, what each tool is for, what input schema it accepts, and which execution handler or backend operation it maps to. This creates a stable catalog of system capabilities that the orchestration layer can expose in a controlled way.
 
@@ -3443,7 +3445,7 @@ A code review agent, for example, might expose a registry like this:
 
 The registry is more than a list for the model to inspect. It is also a control point for the application. It gives the system a place to apply validation, permissions, versioning, and observability before any external action is executed.
 
-### 7.8 Designing Good Tools
+#### 7.8 Designing Good Tools
 
 Tool quality directly shapes system quality. In a tool-enabled architecture, weak tool design does not stay isolated at the boundary. It affects tool selection, argument generation, validation, execution reliability, and the quality of the next reasoning step.
 
@@ -3457,7 +3459,7 @@ Good tools should also be safe by default. They should expose only the inputs re
 
 In short, good tools are not just convenient wrappers around backend operations. They are part of the architecture. Their design directly affects whether the workflow remains understandable, controllable, and reliable in real use.
 
-### 7.9 Tool Selection Is Not Guaranteed
+#### 7.9 Tool Selection Is Not Guaranteed
 
 Even when tools are well designed, correct tool selection is never guaranteed. MCP standardizes how tools are exposed and invoked, but it does not guarantee that the model will choose the right tool, provide the right arguments, or follow the right sequence of steps.
 
@@ -3465,7 +3467,7 @@ The model may still skip a required action, select the wrong capability, or atte
 
 Orchestration must not rely on model judgment alone. The application needs its own rules about what must happen before a workflow can be considered complete.
 
-### 7.10 System-Level Enforcement
+#### 7.10 System-Level Enforcement
 
 System-level enforcement is what turns tool use into an engineering pattern instead of a hopeful prompt. The application must validate arguments, reject invalid calls, enforce preconditions, and block completion when mandatory steps have not been performed.
 
@@ -3477,7 +3479,7 @@ A practical warning: unsafe tool behavior is usually not a model failure alone. 
 
 I would rather make a tool narrow and explicit than give the model a powerful generic capability and hope the prompt keeps it safe. Tool design is security design.
 
-### 7.11 Tool Results and Feedback Loop
+#### 7.11 Tool Results and Feedback Loop
 
 After a tool executes, its result becomes new context for the next decision. That result can be plain text, structured JSON, linked resources, or embedded resources. Structured tool results make it easier for clients to validate outputs and for models to consume them consistently.
 
@@ -3485,7 +3487,7 @@ The next model step depends on the quality of the returned result. If a tool ret
 
 Seen this way, the feedback loop is a repeated cycle of reasoning, controlled execution, structured feedback, and updated reasoning.
 
-### 7.12 Error Handling in Tool Execution
+#### 7.12 Error Handling in Tool Execution
 
 Tool execution failure is normal. Some failures are protocol-level errors, such as malformed requests or unknown tool names. Others are execution-level failures, such as validation errors, unavailable services, timeouts, or business-logic failures.
 
@@ -3493,7 +3495,7 @@ That distinction is useful in production. A malformed request can require correc
 
 Error handling therefore belongs to orchestration design, not to the model alone. Reliable systems assume that tool calls will sometimes fail and design explicit recovery behavior around that fact.
 
-### 7.13 Security Considerations
+#### 7.13 Security Considerations
 
 Tool access must be tightly controlled because tool use turns model output into real system behavior. Security requires explicit boundaries, isolated sessions, authorization, consent requirements where appropriate, and disciplined control over what capabilities are exposed.
 
@@ -3501,7 +3503,7 @@ Secure tool execution depends on several concrete controls: input validation, ac
 
 The architectural rule is simple: the model should never have unrestricted system access. It should operate only through explicit tools, validated arguments, controlled permissions, and observable execution paths.
 
-### 7.14 MCP vs Direct Integration
+#### 7.14 MCP vs Direct Integration
 
 Direct integration usually means each AI-to-system connection is implemented as custom application code. That can work, but every new tool becomes another bespoke contract for discovery, invocation, validation, and result handling.
 
@@ -3513,7 +3515,7 @@ Figure 7.2: MCP at the integration boundary between the AI application and exter
 
 The advantage is not that MCP removes application responsibility. It does not. The advantage is that it gives the system a cleaner and more reusable protocol boundary for that responsibility.
 
-#### 7.14.1 MCP, OpenAPI, and Tool Servers
+##### 7.14.1 MCP, OpenAPI, and Tool Servers
 
 OpenAPI and MCP solve related but different problems. OpenAPI describes HTTP APIs in a machine-readable, language-agnostic form so that both humans and software can understand a service without reading its source code or reverse-engineering its network traffic. MCP, by contrast, standardizes how AI applications connect to tools, resources, and prompts through a structured client-server protocol.
 
@@ -3525,7 +3527,7 @@ This chapter focused on the boundary between model decision and controlled tool 
 
 Chapter 8
 
-## Planning and Execution Control
+### Planning and Execution Control
 
 Tool access alone does not produce coherent multi-step work. Many real tasks require the system to choose a step, inspect the outcome, decide whether more work is needed, and continue without losing direction. Planning is what makes that sequence controllable. Execution control is what keeps it bounded, efficient, and reliable.
 
@@ -3537,7 +3539,7 @@ Reliable multi-step behavior depends on how the system moves through the decisio
 
 Once an agent can use tools, the next engineering problem is deciding how it should proceed from one step to the next.
 
-### 8.1 Why Planning Is Needed
+#### 8.1 Why Planning Is Needed
 
 A single tool call can be enough for a simple request.
 
@@ -3561,7 +3563,7 @@ That cannot be handled reliably as one isolated decision. The system has to move
 
 Planning is the process of deciding how a task should be carried out across a sequence of actions.
 
-### 8.2 Planning in Agent Systems
+#### 8.2 Planning in Agent Systems
 
 In traditional software, execution paths are usually defined in code. The workflow is fixed in advance.
 
@@ -3580,7 +3582,7 @@ This point is worth keeping in view. Planning does not always mean producing a c
 
 That is often enough to support effective multi-step behavior.
 
-### 8.3 Planning Strategies
+#### 8.3 Planning Strategies
 
 There are several ways to organize planning in an agent system.
 
@@ -3625,7 +3627,7 @@ Hybrid planning often provides a practical balance between predictability and ad
 
 Figure 8.1: Static, dynamic, and hybrid planning
 
-### 8.4 Iterative Execution
+#### 8.4 Iterative Execution
 
 Once planning is introduced, execution becomes iterative.
 
@@ -3647,7 +3649,7 @@ This iterative structure allows the agent to handle tasks that take multiple ste
 
 During a document analysis workflow, the system may retrieve a relevant section, determine that more context is needed, perform another retrieval, and only then generate the final answer. The task is not solved all at once. It is handled step by step.
 
-#### 8.4.1 Agent Loop (Planner + Execution)
+##### 8.4.1 Agent Loop (Planner + Execution)
 
 while True:\
 decision = planner(state)\
@@ -3662,11 +3664,11 @@ state\["history"\].append(result)
 
 This loop captures the essential structure of multi-step execution. A planner examines the current state, selects the next action, and decides whether the task should continue or stop. Each result is added back into the state so that the next decision can be made considering what has already happened.
 
-#### 8.4.2 Agent Runtimes in Use
+##### 8.4.2 Agent Runtimes in Use
 
 The loop described in this chapter also appears in production agent runtimes. Different frameworks describe it differently: some define an agent as a model that can use tools until a stopping condition is reached; others emphasize orchestration, durable execution, streaming, and human-in-the-loop control. The underlying pattern is the same: choose a step, execute it, observe the result, and continue until the task is complete.
 
-### 8.5 ReAct Pattern
+#### 8.5 ReAct Pattern
 
 A common pattern for iterative agents is ReAct, which stands for:
 
@@ -3697,7 +3699,7 @@ Production ReAct implementations are best understood as conceptual execution pat
 
 Figure 8.2: ReAct pattern
 
-### 8.6 Loop Control
+#### 8.6 Loop Control
 
 Iterative execution is powerful, but it must remain bounded. An agent should not continue acting simply because it can. Without control, a multi-step system may repeat unnecessary actions, call the same tool again and again, keep searching after enough information has already been gathered, or consume too much time and cost for little additional value.
 
@@ -3713,7 +3715,7 @@ The control mechanisms may include the following:
 
 For example, a system may stop after five iterations, or terminate early if two consecutive steps produce no meaningful new information. Loop control is what keeps iterative reasoning from turning into uncontrolled execution.
 
-### 8.7 Stopping Conditions
+#### 8.7 Stopping Conditions
 
 A multi-step agent must know when to stop.
 
@@ -3755,7 +3757,7 @@ A real agent needs limits: maximum steps, maximum tool calls, maximum cost, time
 
 A useful agent needs enough freedom to make progress and enough boundaries to prevent waste, repeated work, and unsafe behavior.
 
-### 8.8 Handling Failures Inside the Loop
+#### 8.8 Handling Failures Inside the Loop
 
 Multi-step systems have more failure points than single-step interactions. Each loop iteration may involve a model call, a tool call, retrieval, validation, or state update. Any one of those steps can fail.
 
@@ -3773,7 +3775,7 @@ Good loop control has to recover without becoming stubborn. The runtime should c
 
 The system should try to continue when recovery is safe and useful, but it should stop clearly when the workflow can no longer proceed reliably.
 
-### 8.9 Cost and Latency as Loop-Control Concerns
+#### 8.9 Cost and Latency as Loop-Control Concerns
 
 Every additional step in an agent loop has a cost.
 
@@ -3793,7 +3795,7 @@ Loop control matters for two reasons. It protects the system from unsafe behavio
 
 Figure 8.3: Cost, latency, and observability
 
-### 8.10 Making Multi-Step Execution Traceable
+#### 8.10 Making Multi-Step Execution Traceable
 
 As soon as an agent performs multiple steps, the workflow must be traceable.
 
@@ -3809,7 +3811,7 @@ With observability, multi-step execution becomes an inspectable engineering proc
 
 Chapter 9
 
-## Memory in Agent Systems
+### Memory in Agent Systems
 
 A multi-step system breaks down quickly if every step starts from zero. Once an agent begins planning, calling tools, evaluating results, and continuing toward a goal, it needs continuity. It must retain what it has already seen, what it has already done, what remains unresolved, and which results still matter. That continuity is the role of memory.
 
@@ -3823,7 +3825,7 @@ I do not treat memory as a convenience feature. Once stored state can influence 
 
 Figure 9.1: How memory operates inside an agent system
 
-### 9.1 Why Memory Is Needed
+#### 9.1 Why Memory Is Needed
 
 A basic LLM interaction is stateless. Each request is processed independently, based only on the current prompt and whatever context is included in that request. If earlier information is not provided again, the model has no access to it.
 
@@ -3833,7 +3835,7 @@ Consider a code review agent. In one step, it retrieves merge request metadata. 
 
 This is the practical reason memory matters. It allows the system to behave as one coherent process rather than a series of isolated actions.
 
-### 9.2 Memory in Agent Systems
+#### 9.2 Memory in Agent Systems
 
 In an agent system, memory is any mechanism that allows information to persist beyond a single step and remain available for later use. That information can be stored, updated, retrieved, summarized, or injected back into the workflow when needed.
 
@@ -3845,7 +3847,7 @@ That division is not perfect in every implementation, but it is useful. It shows
 
 Memory belongs inside the architecture of an agent system, not outside it as an afterthought.
 
-### 9.3 Types of Memory
+#### 9.3 Types of Memory
 
 Not all memory serves the same purpose. It is useful to think about memory along two different dimensions.
 
@@ -3917,7 +3919,7 @@ Simple Comparison of Memory Types
 
 Figure 9.2: Types of Memory
 
-### 9.4 Memory vs Retrieval
+#### 9.4 Memory vs Retrieval
 
 Memory and retrieval are closely related, but they are not the same thing.
 
@@ -3932,7 +3934,7 @@ Memory → what the system accumulates
 
 Both are often used together. Retrieval brings new knowledge into the workflow. Memory allows the system to carry forward what it has already learned, decided, or stored.
 
-### 9.5 Context Window vs Memory
+#### 9.5 Context Window vs Memory
 
 Memory and the context window should not be treated as the same thing.
 
@@ -3950,7 +3952,7 @@ Memory therefore extends the effective capacity of the system beyond the raw con
 
 Figure 9.3: Retrieval, memory, and the context window
 
-### 9.6 Memory in the Agent Loop
+#### 9.6 Memory in the Agent Loop
 
 Memory becomes active during execution. It is not something the system stores after the task is done. It participates in the loop itself.
 
@@ -3971,7 +3973,7 @@ This improves more than efficiency. It also improves consistency and clarity. Th
 
 In that sense, memory is part of the control loop itself. It helps the system maintain progress from one step to the next.
 
-### 9.7 Writing to Memory
+#### 9.7 Writing to Memory
 
 Memory is useful only if the system knows what should be written into it. Not every interaction, tool result, or intermediate conclusion deserves to be stored. If the system writes too little, later steps may lose important context. If it writes too much, memory becomes noisy, expensive, and harder to use effectively.
 
@@ -3991,7 +3993,7 @@ The system must also decide how the memory should be written. In some cases, raw
 
 A practical rule is simple: memory should store what improves future behavior, not everything the system happens to observe.
 
-### 9.8 Retrieving from Memory
+#### 9.8 Retrieving from Memory
 
 Writing memory is only half of the problem. The system must also know when and how to retrieve it.
 
@@ -4011,7 +4013,7 @@ One memory mistake I have seen is storing useful-looking information without dec
 
 Memory should not become a hidden pile of old context. If memory is injected into a prompt, it becomes part of runtime behavior. That means it deserves the same discipline as other system inputs: relevance checks, freshness rules, privacy boundaries, and observability.
 
-### 9.9 Memory Storage Options
+#### 9.9 Memory Storage Options
 
 Memory can be implemented in different ways depending on what kind of state the system needs to preserve and how that state will be used later.
 
@@ -4029,7 +4031,7 @@ There is no single correct choice. The right storage design depends on whether t
 
 Figure 9.4: Memory storage options
 
-### 9.10 Memory Management
+#### 9.10 Memory Management
 
 Memory is not only about storing information. It is also about deciding what should be written, how long it should remain, how it should be updated, when it should be retrieved again, and when it should be removed.
 
@@ -4039,7 +4041,7 @@ Common strategies include summarizing past interactions, storing only high-value
 
 Good memory management improves both quality and efficiency. It keeps the memory layer useful instead of turning it into an uncontrolled archive.
 
-### 9.11 Common Memory Failure Modes
+#### 9.11 Common Memory Failure Modes
 
 Memory improves continuity, but it also introduces new failure modes. Once stored state begins to influence behavior, mistakes in that state can distort later decisions in subtle ways.
 
@@ -4055,7 +4057,7 @@ Finally, memory can fail through over-reliance. A system may trust stored state 
 
 These failure modes show that memory is not automatically beneficial. It improves the system only when it is written carefully, retrieved selectively, and maintained over time.
 
-### 9.12 Consistency and Freshness
+#### 9.12 Consistency and Freshness
 
 Once memory becomes part of the system, two challenges immediately appear: consistency and freshness.
 
@@ -4067,7 +4069,7 @@ The system must decide when memory should be updated, when old entries should be
 
 This becomes especially important when memory influences decisions with business impact. Incorrect or stale memory can quietly distort later outputs in ways that are difficult to detect unless the system is designed carefully.
 
-### 9.13 Privacy and Security
+#### 9.13 Privacy and Security
 
 Memory often contains sensitive information. That can include user data, business records, interaction history, preferences, internal analysis results, or workflow state that should not be exposed broadly.
 
@@ -4077,7 +4079,7 @@ In agent systems, memory can directly influence later outputs. A security failur
 
 Memory should therefore be designed with privacy, isolation, and security controls from the beginning rather than added afterward.
 
-### 9.14 Making Memory Behavior Inspectable
+#### 9.14 Making Memory Behavior Inspectable
 
 Memory should not become a hidden source of behavior.
 
@@ -4093,11 +4095,11 @@ I treat memory as an operational component because it can quietly change system 
 
 It needs logging, tracing, inspection, debugging, and review. If memory affects decisions, its behavior should be visible enough for engineers to understand, correct, and improve it.
 
-# Production Architecture
+## Production Architecture
 
 Chapter 10
 
-## Agent System Architecture
+### Agent System Architecture
 
 At this point, an agent system stops looking like a collection of techniques and starts looking like software architecture.
 
@@ -4113,7 +4115,7 @@ A production agent system needs clear layers, explicit boundaries, controlled ex
 
 In my view, this is where agent engineering becomes real software architecture: not when the model can answer, but when the surrounding system can control how the answer or action is produced.
 
-### 10.1 Architecture Starts with Boundaries
+#### 10.1 Architecture Starts with Boundaries
 
 An agent system brings together several capabilities, but those capabilities should not be treated as interchangeable.
 
@@ -4131,7 +4133,7 @@ For agent systems, that separation is not an academic design preference. It is w
 
 If a final answer is wrong, the team needs to know whether the failure came from the prompt, the model, retrieval, memory, tool execution, validation, or orchestration. If those responsibilities are mixed together, debugging becomes guesswork. If they are separated, the system can be inspected and improved.
 
-### 10.2 The Layers That Keep the Agent Understandable
+#### 10.2 The Layers That Keep the Agent Understandable
 
 A production agent system is not a single model surrounded by optional features. It is a structured runtime in which reasoning, orchestration,execution,retrieval,persistence and operational control remain distinct enough to manage.
 
@@ -4139,37 +4141,37 @@ When those concerns collapse into one path, the system becomes harder to underst
 
 A useful architecture makes ownership clear: who receives the request, who controls the workflow, who reasons over the current context, who executes actions, who retrieves knowledge, who stores state, who enforces limits, and who records what happened.
 
-#### 10.2.1 User Layer
+##### 10.2.1 User Layer
 
 The user layer is the entry and exit point of the system. It may take the form of a chat interface, an API endpoint, an internal dashboard, or another application boundary. Its role is to receive requests, pass them into the runtime in the expected format, and return results in a usable form. This layer defines how the system is accessed, but it does not perform reasoning or execution.
 
-#### 10.2.2 Agent and Orchestration Layer
+##### 10.2.2 Agent and Orchestration Layer
 
 The agent and orchestration layer coordinates the workflow. It interprets the request, manages the execution loop, decides what should happen next, and routes work across the model, tools, retrieval, and memory components. This is the layer that turns a collection of capabilities into agent behavior. It is responsible for step control, sequencing, routing, and the overall runtime flow.
 
 This layer is where agent behavior becomes software control. Without it, the system becomes a model conversation with tools attached. With it, the system becomes a managed runtime.
 
-#### 10.2.3 Model Layer
+##### 10.2.3 Model Layer
 
 The model layer provides reasoning and generation. It interprets the prompt it receives, produces intermediate decisions or structured outputs, and generates the final response. The model is central to the system, but it is not the system itself. It does not directly execute tools, enforce runtime policies, or manage the workflow. Those responsibilities belong to the surrounding architecture.
 
 The model is central, but it is not sovereign. It contributes reasoning; it does not own the runtime.
 
-#### 10.2.4 Tool Integration Layer
+##### 10.2.4 Tool Integration Layer
 
 The tool integration layer connects the agent system to executable capabilities outside the model. These tools can include APIs, databases, enterprise services, search systems, calculators, or other application functions. This layer exposes those capabilities in controlled forms that the orchestrator can invoke safely. Validation, permissions, input shaping, output normalization, and execution boundaries all matter here, because unreliable tool integration quickly becomes a major source of system failure.
 
 The dangerous part of tool integration is not exposing a function. The dangerous part is letting model-generated arguments cross into execution without enough validation.
 
-#### 10.2.5 Memory Layer
+##### 10.2.5 Memory Layer
 
 The memory layer stores and retrieves information that should persist beyond a single model call. Depending on the design, this can include short-term working state, longer-lived user or task context, structured records, and stored summaries or semantic memory. Its purpose is continuity. It allows the system to preserve useful state across steps or sessions without forcing every decision to depend only on the current interaction.
 
-#### 10.2.6 Retrieval Layer
+##### 10.2.6 Retrieval Layer
 
 The retrieval layer provides external knowledge at runtime. Rather than relying only on model parameters, the system can retrieve relevant information from document collections, knowledge bases, or search infrastructure and inject that information into the workflow when needed. This may involve embedding models, vector databases, keyword retrieval, hybrid search, metadata filtering, and re-ranking. Its purpose is grounding: giving the system access to the right information at the point where it is needed.
 
-#### 10.2.7 Operational Control Layer
+##### 10.2.7 Operational Control Layer
 
 The operational control layer keeps the runtime bounded, safe, observable, and reliable. It includes guardrails, retry policies, stopping conditions, fallback rules, approval flows, rate limits, security controls, logging, tracing, evaluation hooks, and other mechanisms that constrain and monitor system behavior. In some implementations, these controls are embedded inside the orchestrator. They are handled by surrounding infrastructure or policy components. In architectural terms, they are the controls that keep the runtime manageable in production.
 
@@ -4177,7 +4179,7 @@ These layers are conceptual, not necessarily physical. In many systems, several 
 
 This layer is what separates an impressive demo from a system that can survive production traffic, failures, misuse, and change.
 
-### 10.3 How a Request Moves Through the Agent Runtime
+#### 10.3 How a Request Moves Through the Agent Runtime
 
 A production agent system does not operate as a single prompt followed by a single answer. It runs through a controlled sequence in which input is interpreted, context is assembled, decisions are made, external actions can be executed, and the final response is produced only after the required steps have been completed.
 
@@ -4191,7 +4193,7 @@ The returned result becomes part of the runtime state. The system may update mem
 
 Figure 10.1: Simplified runtime flow in an agent system
 
-#### 10.3.1 Planner and Control Loop
+##### 10.3.1 Planner and Control Loop
 
 Not every agent task can be completed in a single step. Some requests require the system to break the work into smaller actions, decide what should happen next, evaluate intermediate results, and continue until the objective has been reached or a stopping condition applies. This is the role of the planner and the control loop.
 
@@ -4207,7 +4209,7 @@ Not every agent system needs a complex planner. For narrow workflows, a simple l
 
 Figure 10.2: Simplified runtime flow in an agent system
 
-### 10.4 Separation of Concerns Is the Architecture
+#### 10.4 Separation of Concerns Is the Architecture
 
 In agent systems, separation of concerns is not just a clean-code preference. It is the architecture.
 
@@ -4223,7 +4225,7 @@ When responsibilities are separated, the system can evolve.
 
 When they are mixed together, every failure becomes “the model did something strange.”
 
-### 10.5 Statefulness as an Architectural Choice
+#### 10.5 Statefulness as an Architectural Choice
 
 One of the most important design choices in an agent system is how much state the runtime should preserve.
 
@@ -4239,7 +4241,7 @@ Most practical agent systems are partially stateful. The runtime may remain most
 
 The architectural rule is simple: preserve only the state that improves the workflow. Statelessness improves simplicity and scaling. Statefulness improves continuity and capability. Good architecture chooses the minimum useful state required for the task.
 
-### 10.6 Choosing the Execution Model
+#### 10.6 Choosing the Execution Model
 
 Another architectural choice is how the work should run over time.
 
@@ -4257,7 +4259,7 @@ A direct question may need a synchronous response. A codebase analysis , large r
 
 Architecture should make that distinction explicit rather than forcing every agent workflow into the same request-response shape.
 
-### 10.7 Where the Agent Logic Should Live
+#### 10.7 Where the Agent Logic Should Live
 
 A major architectural choice in an agent system is where the agent logic actually lives. In some designs, the reasoning loop is built directly into the application that serves the user. The logic is concentrated in a separate orchestration layer that coordinates the workflow and connects to other systems through controlled interfaces. These two patterns can be described as the embedded agent pattern and the orchestrator pattern.
 
@@ -4277,7 +4279,7 @@ For a production-oriented agent architecture, the orchestrator pattern is often 
 
 Figure 10.3: Embedded agent and orchestrator patterns
 
-### 10.8 Resilience Must Be Designed Around the Loop
+#### 10.8 Resilience Must Be Designed Around the Loop
 
 Failure handling is not a secondary concern in agent architecture. It is part of the architecture itself. A production agent system depends on many components working together: model calls, orchestration logic, retrieval pipelines, memory access, tool execution, external services, and sometimes human approval steps. Once a workflow crosses these boundaries, failure is no longer exceptional. It is part of normal runtime behavior.
 
@@ -4297,7 +4299,7 @@ Resilience also depends on visibility. A system cannot recover in a controlled w
 
 Production systems do not eliminate failure. They contain it, recover when recovery is safe, degrade when degradation is acceptable, and stop when correctness would otherwise be compromised. Resilience is one quality that separates a demo workflow from a production-ready agent architecture.
 
-### 10.9 Evaluation Needs Architectural Support
+#### 10.9 Evaluation Needs Architectural Support
 
 Evaluation should not be treated as a separate activity that happens only after the system has been built. In a production agent system, evaluation is part of the architecture itself. Once the runtime includes model decisions, retrieval steps, memory usage, tool execution, and multi-step control flow, quality can no longer be judged only by reading a few final answers. The system must be designed so that its behavior can be measured, compared, and improved over time.
 
@@ -4317,7 +4319,7 @@ Offline evaluation supports iteration before release. Online evaluation supports
 
 The architectural point is simple: if evaluation is important, the runtime must expose enough structure to make evaluation possible. Intermediate steps, tool outcomes, retrieval inputs, model decisions, and final results should not disappear into one opaque flow. They should be visible enough to test and measure. Evaluation is therefore not only a quality practice. It is also a design consequence of good system structure.
 
-### 10.10 Observability as an Architectural Requirement
+#### 10.10 Observability as an Architectural Requirement
 
 Observability should not be added after the agent runtime is finished. It should be designed into the architecture from the beginning.
 
@@ -4329,7 +4331,7 @@ This is an architectural concern because the system must create traceable bounda
 
 Observability also supports architecture decisions over time. It shows where latency is introduced, which tools fail often, where token usage grows, which workflows repeat unnecessary steps, and which parts of the runtime need improvement.
 
-### 10.11 Governance Defines Agent Limits
+#### 10.11 Governance Defines Agent Limits
 
 As agent systems become more capable, architectural control is no longer only a matter of flow, latency, or reliability. It also becomes a matter of governance. A production system must define what the agent is allowed to do, which actions require stronger controls, how sensitive data is handled, and when a human must remain part of the decision path. These are not optional additions around the edge of the runtime. They are part of the architecture itself.
 
@@ -4355,7 +4357,7 @@ Figure 10.4: Governance, security, and human approval in an agent system
 
 I would rather have an agent pause too often than silently perform an action it was never truly authorized to perform. In production systems, hesitation can be tuned. Unauthorized execution is much harder to explain.
 
-### 10.12 Scaling Depends on Bounded Execution
+#### 10.12 Scaling Depends on Bounded Execution
 
 Scaling an agent system is not only a matter of adding more infrastructure. It is also a matter of controlling how much work the runtime performs, how long workflows are allowed to continue, and how efficiently model, retrieval, memory, and tool usage are coordinated under load.
 
@@ -4381,7 +4383,7 @@ A system with uncontrolled loop steps, excessive context, broad tools, repeated 
 
 Scaling is therefore not only an infrastructure concern. It is an architectural discipline.
 
-### Summary
+#### Summary
 
 Agent system architecture is about separating responsibilities.
 
@@ -4395,7 +4397,7 @@ The next chapter builds on this foundation by focusing on reliability and safety
 
 Chapter 11
 
-## Reliability and Safety in AI Systems
+### Reliability and Safety in AI Systems
 
 A capable agent system is not automatically a reliable one. The architecture can be clean, the tools can be correctly integrated, and the workflow may appear sound on paper, yet the system can still produce the wrong answer, choose the wrong action, misuse a tool, or behave unsafely under ambiguity. In traditional software, reliability problems usually appear when logic is incorrect, inputs are invalid, or dependencies fail. In LLM-based systems, failure can also emerge even when the surrounding code is functioning exactly as designed.
 
@@ -4411,7 +4413,7 @@ This chapter examines how that control is built. We begin with why reliability i
 
 Figure 11.1: Reliability and safety controls around the LLM agent runtime
 
-### 11.1 Why Reliability Is Different in LLM Systems
+#### 11.1 Why Reliability Is Different in LLM Systems
 
 The reliability in a traditional software is usually tied to deterministic behavior. Given the same input and the same system state, the software is expected to produce the same output. When something goes wrong, the cause is often traceable to code, configuration, infrastructure, or data.
 
@@ -4419,7 +4421,7 @@ LLM systems introduce a different kind of uncertainty. The model operates on pro
 
 This makes reliability broader than code correctness alone. In an LLM system, reliability also includes correct tool selection, valid arguments, grounded answers, stable workflow behavior, and safe handling of ambiguity. A system can be operationally healthy and still be behaviorally unreliable. Reliability in AI systems must therefore be treated as a runtime control problem as much as an implementation problem.
 
-### 11.2 Reliability vs Safety
+#### 11.2 Reliability vs Safety
 
 Reliability and safety are closely related, but they are not the same thing. Reliability is about whether the system behaves correctly, consistently, and predictably under expected conditions. Safety is about whether the system avoids harmful, unauthorized, or unacceptable behavior even when conditions are difficult, ambiguous, or adversarial.
 
@@ -4427,7 +4429,7 @@ A system can be reliable in a narrow sense and still be unsafe. It may consisten
 
 For production architecture, both matter. Reliability makes the system usable. Safety makes the system acceptable. A mature design must address both: it must reduce incorrect behavior, and it must also prevent risky behavior from becoming real-world impact.
 
-### 11.3 Failure Modes in Agent Systems
+#### 11.3 Failure Modes in Agent Systems
 
 Before designing controls, it helps to identify what can actually go wrong. Agent systems fail in more ways than ordinary request-response applications because they combine model behavior, retrieval, memory, tools, and workflow control.
 
@@ -4437,7 +4439,7 @@ There are also control failures. The system may skip a required approval step, a
 
 A good reliability strategy begins by treating these as distinct failure modes rather than one generic idea of bad output. Each failure class needs different controls, different observability, and often different recovery behavior.
 
-### 11.4 Guardrail Concepts
+#### 11.4 Guardrail Concepts
 
 Guardrails are the mechanisms that constrain system behavior so that the runtime stays within acceptable boundaries. They help ensure that only valid actions are taken, outputs follow expected structure, unsafe operations are blocked, and the workflow does not drift into uncontrolled behavior.
 
@@ -4445,7 +4447,7 @@ Guardrails are not one feature and not one product. They are a set of controls d
 
 A single guardrail is never enough. A prompt instruction may reduce unsafe behavior, but it cannot replace validation. Schema validation may catch malformed output, but it cannot decide whether a tool should have been called at all. A permission check may block an unauthorized action, but it cannot guarantee that the retrieved evidence was strong enough to justify the action. Safe systems depend on multiple controls working together.
 
-### 11.5 Layers of Guardrails
+#### 11.5 Layers of Guardrails
 
 Guardrails appear at several layers of the system. Each layer addresses a different class of risk.
 
@@ -4463,7 +4465,7 @@ Execution guardrails constrain the workflow as a whole. They include loop limits
 
 Together, these layers turn guardrails from a vague safety idea into a practical architectural pattern.
 
-### 11.6 Validation as a Core Mechanism
+#### 11.6 Validation as a Core Mechanism
 
 Validation is one of the strongest mechanisms for improving reliability. It turns assumptions into checks. Instead of trusting that a model output, tool argument, or memory update is probably correct, the system verifies whether it actually satisfies the required rules.
 
@@ -4481,7 +4483,7 @@ the mismatch should be caught before execution. Without validation, the workflow
 
 Validation is also valuable for semantic rules, not only syntax. The system may need to verify that an identifier exists, a requested date is in an allowed range, or a proposed workflow transition is permitted in the current state. Validation protects more than format. It protects system boundaries and makes runtime behavior more predictable.
 
-### 11.7 Prompt Injection and Adversarial Input
+#### 11.7 Prompt Injection and Adversarial Input
 
 Not all failures come from ambiguity. Some inputs are actively adversarial. In LLM systems, a user message, a retrieved document, a web page, or even a tool result may contain instructions that attempt to override system behavior, bypass policy, or manipulate the model into unsafe output.
 
@@ -4491,7 +4493,7 @@ A more reliable design treats external content as data, not as authority. Retrie
 
 Prompt injection is therefore not only a prompt-engineering concern. It is a trust-boundary concern. The architecture must distinguish between trusted instructions, user intent, retrieved content, and execution policy.
 
-### 11.8 Reliability of Retrieval and Memory
+#### 11.8 Reliability of Retrieval and Memory
 
 In many real AI systems, the model is not the only source of wrong behavior. Retrieval and memory can fail in ways that look like model failure but actually come from weak context.
 
@@ -4501,7 +4503,7 @@ Memory introduces a different class of risk. Stored state can be stale, contradi
 
 Retrieval and memory should be treated as reliability-sensitive components. Retrieval needs evaluation, freshness control, and observability. Memory needs selective writes, consistency rules, and clear distinction between reusable knowledge and transient state. In both cases, bad context can degrade the system even when the model itself behaves exactly as requested.
 
-### 11.9 Safe Tool Execution
+#### 11.9 Safe Tool Execution
 
 Tool execution is one of the highest-risk parts of an agent system because it moves the workflow from language into action. A weak summary can be inconvenient. A weak tool decision may have operational consequences.
 
@@ -4513,7 +4515,7 @@ This principle is worth stating plainly: the LLM can be wrong. That assumption s
 
 A practical reliability lesson is that safety should not depend on the model “being careful.” Models can follow instructions well and still make mistakes. The system should assume that a model-generated request is only a proposal until permissions, scope, arguments, and risk level have been checked by deterministic code.
 
-### 11.10 Trust, Permissions, and Approval
+#### 11.10 Trust, Permissions, and Approval
 
 Not every capability exposed to an agent should be treated equally. Some tools read information. Some modify state. Some trigger irreversible business actions. A reliable system should distinguish between these categories explicitly.
 
@@ -4527,7 +4529,7 @@ Approval gates are part of controlled architecture. In many enterprise environme
 
 Figure 11.2: Trust boundaries and approval gates for controlled agent execution
 
-### 11.11 Retries, Timeouts, and Safe Degradation
+#### 11.11 Retries, Timeouts, and Safe Degradation
 
 Production failures are normal, and agent systems add even more ways to fail. A tool may time out, a model can return invalid structure, a retrieval query can produce poor evidence, or a downstream service may become unavailable.
 
@@ -4539,7 +4541,7 @@ Safe degradation is what happens when full success is not available but a contro
 
 The architectural question is whether continuation remains valid. If an optional step fails, reduced capability can be acceptable. If a required compliance check, approval step, or critical business validation fails, the system should stop safely rather than pretend the step succeeded.
 
-### 11.12 Consistency and Determinism
+#### 11.12 Consistency and Determinism
 
 The complete determinism is not realistic in LLM systems, but practical consistency is still achievable.
 
@@ -4551,7 +4553,7 @@ Distinguish between text variation and behavioral variation. Two responses may u
 
 The practical goal, then, is not perfect textual sameness. It is controlled, repeatable system behavior under comparable conditions.
 
-### 11.13 Human-in-the-Loop
+#### 11.13 Human-in-the-Loop
 
 Some decisions should not be left entirely to automated execution. In high-risk workflows, human oversight remains necessary.
 
@@ -4565,7 +4567,7 @@ Human review should be designed as a formal control point, not as a vague backup
 
 Figure 11.3: Human review as a formal control layer for high-risk or uncertain actions
 
-### 11.14 Monitoring, Alerting, and Incident Response
+#### 11.14 Monitoring, Alerting, and Incident Response
 
 Reliability cannot be assumed once the system is deployed. It must be monitored continuously.
 
@@ -4577,7 +4579,7 @@ Alerting should therefore reflect both operational health and behavioral health.
 
 Incident response matters as well. When a prompt change, model update, retrieval regression, or tool-policy bug causes risky behavior, the team should be able to identify the failure path, disable the affected capability, and fall back to a safer mode quickly. Reliability depends not only on prevention, but also on the ability to contain failure when prevention is incomplete.
 
-### 11.15 Defense in Depth
+#### 11.15 Defense in Depth
 
 Reliable and safe AI systems do not depend on one perfect control. They depend on layered control.
 
@@ -4591,7 +4593,7 @@ This layered view is especially important in LLM systems because the model is pr
 
 Figure 11.4: Layered controls reduce the risk of unsafe outcomes
 
-### 11.16 Runtime Reliability Controls
+#### 11.16 Runtime Reliability Controls
 
 These controls become most useful when they are seen as part of one runtime path rather than as separate ideas.
 
@@ -4603,7 +4605,7 @@ If the retrieved evidence is weak, the output is invalid, or a required dependen
 
 Seen this way, reliability is not one module. It is a chain of controls applied across the full execution path.
 
-### 11.17 Practical Rules for Reliable Agent Systems
+#### 11.17 Practical Rules for Reliable Agent Systems
 
 Several practical rules help make these ideas usable in real systems.
 
@@ -4623,7 +4625,7 @@ Reliability in agent systems is not achieved by trusting the model more. It is a
 
 Chapter 12
 
-## Performance and Cost Optimization
+### Performance and Cost Optimization
 
 A capable agent system is not automatically an efficient one.
 
@@ -4639,7 +4641,7 @@ This chapter examines the main sources of cost and latency in agent systems. We 
 
 Once an agent system is reliable, the next challenge is making it efficient enough to operate at real scale.
 
-### 12.1 Performance in Agent Systems
+#### 12.1 Performance in Agent Systems
 
 Traditional backend systems often follow a predictable execution path. A request enters the system, passes through validation, reaches business logic, reads or writes data, and returns a response. The exact path may vary, but the shape of the work is usually visible to engineers. Performance analysis can often begin with database queries, service calls, network hops, thread pools, and CPU or memory usage.
 
@@ -4666,7 +4668,7 @@ These questions matter because agent systems introduce variable work. One reques
 
 Performance in agent systems is therefore about more than response time. It is also about predictability. Teams need to know how much work the system performs, how often it branches, when it loops, when it retries, and how expensive each path becomes. The first step toward optimization is making this work visible.
 
-### 12.2 Observability for Performance and Cost
+#### 12.2 Observability for Performance and Cost
 
 Making agent performance visible does not mean that every team must build a complete observability platform from scratch. In most production systems, the better approach is to instrument the agent runtime and send structured telemetry to existing observability tools.
 
@@ -4773,7 +4775,7 @@ In agent systems, observability is not an optional operations feature. It is par
 
 Figure 12.1: Agent observability architecture
 
-### 12.3 Performance Budgets and Service Objectives
+#### 12.3 Performance Budgets and Service Objectives
 
 A production agent system should not only measure performance after requests complete. It should also define acceptable limits before requests run.
 
@@ -4791,7 +4793,7 @@ Performance budgets also make trade-offs explicit. If a request exceeds the toke
 
 A system without budgets may still work, but it is difficult to control. A system with budgets can reason about performance and cost as part of the runtime design.
 
-### 12.4 Understanding Cost Drivers
+#### 12.4 Understanding Cost Drivers
 
 The most visible cost driver in LLM systems is token usage.
 
@@ -4817,7 +4819,7 @@ Cost optimization begins by understanding where tokens and calls are actually be
 
 Figure 12.2: Token usage as the main driver of LLM and agent cost
 
-### 12.5 Where Latency Comes From
+#### 12.5 Where Latency Comes From
 
 Latency in agent systems has several sources. Unlike a traditional application where one database call or one downstream service may dominate response time, an agent system often spreads latency across multiple components.
 
@@ -4849,7 +4851,7 @@ Once we decompose latency, optimization becomes practical. We can reduce unneces
 
 My view is that performance in agent systems is not only about speed. It is about knowing where the time goes.
 
-### 12.6 Reducing LLM Calls
+#### 12.6 Reducing LLM Calls
 
 The most expensive model call is often the one the system did not need to make. I look for places where ordinary software can replace another trip to the model: validation, routing, formatting, permission checks, schema repair, simple classification, caching, and deterministic rule handling. Not every decision deserves probabilistic reasoning.
 
@@ -4871,7 +4873,7 @@ I reserve the model for ambiguity, reasoning, language understanding, and judgme
 
 Figure 12.4: Reducing unnecessary model calls lowers latency and cost
 
-### 12.7 Task-Based Model Routing
+#### 12.7 Task-Based Model Routing
 
 Not every task in an agent system requires the same model.
 
@@ -4895,7 +4897,7 @@ Before routing a request, the system should consider task complexity, output vis
 
 Model routing is not only a cost optimization technique. It is an architectural technique. It helps the system match model capability to task importance.
 
-### 12.8 Prompt and Context Optimization
+#### 12.8 Prompt and Context Optimization
 
 Prompt size directly affects cost and latency.
 
@@ -4915,7 +4917,7 @@ Several techniques help: Limit retrieved chunks to the most relevant results.\
 
 For example, a RAG system does not usually need to inject the top ten retrieved chunks into every answer. The top three to five can be enough if retrieval and re-ranking are strong. Similarly, a tool result may contain twenty fields, but the model may only need customer name, status, date, and error reason. A smaller, focused prompt often performs better than a large, noisy one.
 
-### 12.9 Token Budgeting
+#### 12.9 Token Budgeting
 
 Token budgeting is the discipline of deciding how much context each request is allowed to use.
 
@@ -4939,7 +4941,7 @@ In RAG systems, token budgeting is especially important. Retrieved context shoul
 
 Token budgeting affects quality as well as cost. Too little context may cause the model to guess. Too much context may distract it. The goal is to provide the smallest amount of context that supports a grounded, useful answer.
 
-### 12.10 Caching
+#### 12.10 Caching
 
 Caching is one of the most effective optimization techniques in LLM systems, but it must be used carefully.
 
@@ -4959,7 +4961,7 @@ Caching introduces its own challenges. The most important is freshness. A cached
 
 Caching is not only a performance feature. It is also a correctness and security decision.
 
-### 12.11 Parallel Execution and Streaming
+#### 12.11 Parallel Execution and Streaming
 
 Not all work in an agent system must happen sequentially.
 
@@ -4977,7 +4979,7 @@ The distinction matters: parallel execution reduces actual waiting time by overl
 
 Figure 12.5: Parallel execution and streaming
 
-### 12.12 Asynchronous Workflows
+#### 12.12 Asynchronous Workflows
 
 Some tasks should not be handled as interactive requests.
 
@@ -4995,7 +4997,7 @@ The main challenge is state management. The system must track job status, partia
 
 Asynchronous execution should not be treated as an excuse for uncontrolled work. Long-running agent jobs still need limits. They should have timeouts, retry policies, cost budgets, step limits, and audit trails.
 
-### 12.13 Rate Limits and Backpressure
+#### 12.13 Rate Limits and Backpressure
 
 At scale, performance is not only about making one request faster. It is about keeping the whole system stable when many requests arrive at the same time.
 
@@ -5017,7 +5019,7 @@ Without load management, an agent system can behave well in testing and fail bad
 
 Figure 12.6: Load management protects the agent system under pressure
 
-### 12.14 Timeouts, Retries, and Circuit Breakers
+#### 12.14 Timeouts, Retries, and Circuit Breakers
 
 A slow dependency can make the whole agent workflow slow.
 
@@ -5047,7 +5049,7 @@ Failure handling should not be improvised by the model. The model may decide wha
 
 Timeouts are soft by default. Hard timeouts must be designed.
 
-### 12.15 Scaling Strategies
+#### 12.15 Scaling Strategies
 
 Scaling an agent system is not only an infrastructure problem. It is also an architectural problem.
 
@@ -5063,7 +5065,7 @@ Distributed boundaries improve scalability, but they also introduce complexity. 
 
 State management is one of the most important scaling concerns. Agent workflows often carry state across steps: user request, conversation history, selected tools, retrieved evidence, intermediate results, approvals, and final output. If this state is stored only in memory inside one runtime instance, scaling becomes difficult. A production system usually needs external state storage, durable workflow records, or a job execution model that can survive restarts and retries.
 
-### 12.16 Measuring Performance and Cost
+#### 12.16 Measuring Performance and Cost
 
 Optimization without measurement is guesswork. Before improving an agent system, teams need visibility into how it behaves. This requires more than ordinary infrastructure metrics. CPU, memory, and request count are useful, but they do not explain why an AI workflow is slow, expensive, or unreliable.
 
@@ -5097,7 +5099,7 @@ Observability should connect the full execution path. A team should be able to i
 
 Good measurement changes engineering behavior. It allows teams to optimize based on evidence instead of intuition.
 
-### 12.17 Cost Versus Quality
+#### 12.17 Cost Versus Quality
 
 There is always a trade-off between cost and quality.
 
@@ -5123,11 +5125,11 @@ The final performance lesson is that agent systems need hard operational boundar
 
 Timeouts are soft by default. Hard timeouts must be designed.
 
-# Real System Design
+## Real System Design
 
 Chapter 13
 
-## Multi-Agent Systems
+### Multi-Agent Systems
 
 A single agent can go a long way.
 
@@ -5157,7 +5159,7 @@ The goal is to split responsibility only when the split makes the system easier 
 
 This chapter looks at multi-agent systems from that angle: not as a more advanced version of agents, but as an architectural option for controlling work that has become too broad for one agent to carry cleanly.
 
-### 13.1 What a Multi-Agent System Actually Is
+#### 13.1 What a Multi-Agent System Actually Is
 
 A multi-agent system is an architecture in which multiple agents participate in the same workflow, each with a defined responsibility, and collaborate toward a shared goal.
 
@@ -5223,7 +5225,7 @@ Who owns the final output contract?
 
 A multi-agent system is not defined only by the number of agents. It is defined by how responsibility, state, communication, tools, and control are organized.
 
-### 13.2 Why Split an Agent?
+#### 13.2 Why Split an Agent?
 
 There are good reasons to split a single agent into multiple specialized agents. There are also bad reasons.
 
@@ -5272,7 +5274,7 @@ If three agents all need the same context, same prompt, same tools, and same out
 
 The strongest reason to use multiple agents is not that the task is large. Large tasks can still have a clean single workflow. The stronger reason is that the task contains different kinds of decisions that need different instructions, different context, different tools, or different safety boundaries.
 
-### 13.3 Single-Agent vs Multi-Agent
+#### 13.3 Single-Agent vs Multi-Agent
 
 A single-agent system is usually the right starting point.
 
@@ -5308,7 +5310,7 @@ If the answer is mostly no, keep one agent.
 
 If the answer is yes, the boundary may be real.
 
-### 13.4 Core Multi-Agent Patterns
+#### 13.4 Core Multi-Agent Patterns
 
 The word “pattern” can make multi-agent design sound cleaner than it really is.
 
@@ -5320,7 +5322,7 @@ The four patterns worth discussing are coordinator-worker, planner-executor, spe
 
 The important question is not which pattern looks best on a diagram. The important question is where ownership lives.
 
-#### 13.4.1 Coordinator-Worker Pattern
+##### 13.4.1 Coordinator-Worker Pattern
 
 The coordinator-worker pattern appears when one part of the system needs to own the workflow while other parts perform narrower tasks.
 
@@ -5334,7 +5336,7 @@ The trap is that the coordinator can quietly become overloaded. It starts by rou
 
 The clean version of this pattern is boring: the coordinator assigns, collects, reconciles, and returns. It should not become the place where all hard reasoning eventually returns to hide.
 
-#### 13.4.2 Planner-Executor Pattern
+##### 13.4.2 Planner-Executor Pattern
 
 The planner-executor pattern is one of the most useful boundaries in production agent systems.
 
@@ -5365,7 +5367,7 @@ This is where I want deterministic software. The model can propose intent. The e
 
 A useful test for this pattern is simple: the planner output should be something you can reject. If the executor cannot reject it, then the executor is not really in control.
 
-#### 13.4.3 Specialist Agents Pattern
+##### 13.4.3 Specialist Agents Pattern
 
 Specialist agents are useful when the workflow contains different kinds of judgment.
 
@@ -5389,7 +5391,7 @@ That is normal. A security-focused agent may flag something that a general analy
 
 A multi-agent system needs an accountable owner for the final decision. That owner may be the orchestrator, policy code, a ranking rule, or a human reviewer. Without that owner, specialist agents become a meeting with no chair.
 
-#### 13.4.4 Review and Critique Pattern
+##### 13.4.4 Review and Critique Pattern
 
 The review and critique pattern is useful because generation and inspection are different activities.
 
@@ -5418,7 +5420,7 @@ The risk is endless revision. A generator writes. A reviewer critiques. The gene
 
 I would put a hard cap on review loops. After one or two passes, the system should accept the result, reject it, request more context, or escalate.
 
-### 13.5 Communication and State
+#### 13.5 Communication and State
 
 Communication is where multi-agent systems often lose their shape.
 
@@ -5448,7 +5450,7 @@ Remember that a good communication design makes the workflow debuggable. You sho
 
 Without those answers, the system is not collaborating. It is passing fog from one model call to another.
 
-### 13.6 Controlled Multi-Agent Runtime
+#### 13.6 Controlled Multi-Agent Runtime
 
 A production multi-agent system needs two things at the same time: flexible reasoning and strict control.
 
@@ -5478,7 +5480,7 @@ The architecture should also make failure visible. If the answer is poor, the te
 
 Without that visibility, a multi-agent system becomes impressive only from the outside. Inside, it is just a longer chain of guesses.
 
-### 13.7 Execution Flow
+#### 13.7 Execution Flow
 
 A multi-agent workflow should feel like a controlled execution path, not an open conversation.
 
@@ -5500,7 +5502,7 @@ This is where multi-agent systems can help. They let the workflow separate plann
 
 If the system cannot say why a step ran, why a tool was allowed, why an output passed validation, or why the workflow stopped, then the design is not controlled enough for production.
 
-### 13.8 Where Multi-Agent Systems Fail
+#### 13.8 Where Multi-Agent Systems Fail
 
 Multi-agent systems rarely fail because the idea of multiple agents is wrong. They fail because the engineering around the agents is weak.
 
@@ -5538,7 +5540,7 @@ A demo shows agents collaborating. An incident asks harder questions. Which agen
 
 If the system cannot answer those questions, it is not production-ready. It may still be useful as a prototype, but it is not something I would trust around important workflows.
 
-### 13.9 When Multi-Agent Is the Wrong Move
+#### 13.9 When Multi-Agent Is the Wrong Move
 
 Multi-agent design is the wrong move when the split makes the system look more structured than it really is.
 
@@ -5562,7 +5564,7 @@ A useful multi-agent system makes responsibility easier to see. A weak one sprea
 
 That is the version to avoid.
 
-### 13.10 Finding the Boundary
+#### 13.10 Finding the Boundary
 
 The safest multi-agent systems usually beginning with one controlled agent.
 
@@ -5588,7 +5590,7 @@ That is the standard I would use for multi-agent design.
 
 The split is successful when the system becomes less mysterious after adding another agent. If the new design needs more explanation than the old one, the extra agent probably did not earn its place.
 
-### 13.11 Closing Thoughts
+#### 13.11 Closing Thoughts
 
 Multi-agent systems are useful, but they are not magic architecture dust.
 
@@ -5614,7 +5616,7 @@ The system decides what is allowed to happen.
 
 Chapter 14
 
-## Evaluation in Agent Systems
+### Evaluation in Agent Systems
 
 Building an agent system is not the same as proving that it works well.
 
@@ -5658,7 +5660,7 @@ Evaluation is not there to admire the agent. It is there to make the system bett
 
 Figure 14.1: An AI agent reasons, while evaluation measures its behavior
 
-### 14.1 Why Evaluation Is Different for LLM Systems
+#### 14.1 Why Evaluation Is Different for LLM Systems
 
 Traditional software usually gives software developers a clearer evaluation target.
 
@@ -5684,7 +5686,7 @@ But the model-driven part of the workflow needs additional evaluation methods be
 
 Traditional software testing asks whether defined logic behaved as expected. Agent evaluation asks whether a partly probabilistic workflow remained useful, grounded, safe, and controlled.
 
-### 14.2 What to Evaluate
+#### 14.2 What to Evaluate
 
 Evaluation should focus on system behavior, not only model output.
 
@@ -5714,7 +5716,7 @@ A weak final answer may require prompt changes or better reference examples. Poo
 
 The output is what the user receives. The path is what tells me whether the system deserved to produce it.
 
-### 14.3 Evaluation as a Pipeline
+#### 14.3 Evaluation as a Pipeline
 
 Evaluation should be a repeatable pipeline, not occasional manual checking.
 
@@ -5740,7 +5742,7 @@ Instead of saying, “The new prompt feels better,” the team can ask whether g
 
 Evaluation becomes useful when it makes those trade-offs visible.
 
-### 14.4 Evaluation Dataset
+#### 14.4 Evaluation Dataset
 
 An evaluation pipeline is only as strong as the dataset behind it.
 
@@ -5815,7 +5817,7 @@ Evaluation data should be treated as a living engineering asset. It should grow 
 
 The dataset should not exist to make the system look good. It should exist to show where the system is still weak.
 
-### 14.5 AI-as-a-Judge
+#### 14.5 AI-as-a-Judge
 
 Manual review is valuable, but it does not scale well.
 
@@ -5865,7 +5867,7 @@ I would not use AI-as-a-judge as the only evaluation method for a serious system
 
 Use AI-as-a-judge to scale evaluation, but do not outsource engineering judgment to it.
 
-### 14.6 Rubrics for AI Judges
+#### 14.6 Rubrics for AI Judges
 
 A vague judge prompt creates vague evaluation.
 
@@ -5892,7 +5894,7 @@ The rubric should be versioned. The judge prompt should be reviewed. The scoring
 
 When the rubric is vague, the team may still get numbers, but those numbers will not explain much. In production-minded AI systems, the judge prompt is part of the quality infrastructure, and it deserves the same review discipline as the rest of the evaluation setup.
 
-### 14.7 Catching Regressions Early
+#### 14.7 Catching Regressions Early
 
 Evaluation is not a one-time activity.
 
@@ -5926,7 +5928,7 @@ For agent systems, prompt changes, model upgrades, retrieval changes, tool-defin
 
 That does not mean every small edit needs a heavy release process. It means the team should know which changes can affect behavior and have a practical way to check them before users find the regression first.
 
-### 14.8 Testing Parts Before Workflows
+#### 14.8 Testing Parts Before Workflows
 
 End-to-end evaluation is necessary, but it is not enough.
 
@@ -5952,7 +5954,7 @@ Then I look at the execution boundary. Tool arguments should be validated before
 
 By the time I reach the final answer again, I know more than “the response was bad.” I know which part of the system made the answer bad.
 
-### 14.9 Human Review for Judgment Calls
+#### 14.9 Human Review for Judgment Calls
 
 Human evaluation is still necessary in serious AI systems.
 
@@ -5988,7 +5990,7 @@ That kind of feedback gives the team something to work with. It points toward re
 
 The human review becomes valuable when it turns expert judgment into a concrete improvement target.
 
-### 14.10 Metrics That Explain Behavior
+#### 14.10 Metrics That Explain Behavior
 
 Metrics are useful only when they help the team make better decisions.
 
@@ -6022,7 +6024,7 @@ The exact metrics depend on the system.
 
 The standard I use is practical: if a metric does not help the team decide what to fix next, I do not give it much space on the dashboard.
 
-### 14.11 Production Feedback Loops
+#### 14.11 Production Feedback Loops
 
 Evaluation should not live only in development.
 
@@ -6054,7 +6056,7 @@ This is one of the most practical habits a team can build. When production expos
 
 The point is simple: production failures should not disappear after the immediate fix. The best ones become regression cases.
 
-### 14.12 Evaluation That Improves the System
+#### 14.12 Evaluation That Improves the System
 
 Evaluation earns it’s real place when it changes engineering decisions.
 
@@ -6082,7 +6084,7 @@ The result is usually more practical than dramatic. The team learns that one pro
 
 That is enough. Evaluation does not need to produce a grand conclusion every time. It needs to keep the system moving in the right direction, with evidence instead of guesswork.
 
-### 14.13 Where Evaluation Misleads
+#### 14.13 Where Evaluation Misleads
 
 Evaluation can create false confidence when the test set is too friendly.
 
@@ -6108,7 +6110,7 @@ A useful evaluation process should be treated with the same skepticism as any ot
 
 A green report is useful only after the team has looked closely at what the evaluation did not test.
 
-### 14.14 Closing the Evaluation Loop
+#### 14.14 Closing the Evaluation Loop
 
 Evaluation should leave the system different from how it found it.
 
@@ -6134,7 +6136,7 @@ Notice that distinction matters. Without evaluation, the team argues from impres
 
 Chapter 15
 
-## Observability in AI Systems (Logs, Metrics, and Traces)
+### Observability in AI Systems (Logs, Metrics, and Traces)
 
 Once an agent system is running in production, one question becomes unavoidable:
 
@@ -6166,7 +6168,7 @@ The rest of this chapter treats observability as part of the agent runtime, not 
 
 The goal is practical: make agent behavior visible enough that engineers can operate the system with confidence.
 
-### 15.1 Monitoring Shows; Observability Explains
+#### 15.1 Monitoring Shows; Observability Explains
 
 Monitoring and observability are related, but they are not the same thing.
 
@@ -6188,7 +6190,7 @@ Monitoring tells the team that the system needs attention. Observability gives t
 
 For traditional backend systems, this distinction is already useful. For agent systems, it becomes essential because many failures are behavioral rather than purely infrastructural. The service can be healthy, the API can return 200 OK, and the final answer may still be wrong.
 
-### 15.2 What Makes Agent Observability Different
+#### 15.2 What Makes Agent Observability Different
 
 AI systems introduce visibility problems that ordinary request logs do not fully solve.
 
@@ -6232,7 +6234,7 @@ Agent observability is not only about failures. It is also about understanding d
 
 The model may make a reasonable decision, a risky decision, an unnecessary decision, or a confusing decision. The surrounding system needs enough visibility to tell the difference.
 
-### 15.3 The Signals That Make Agent Behavior Visible
+#### 15.3 The Signals That Make Agent Behavior Visible
 
 Observability is usually built around three primary signal types: logs, metrics, and traces.
 
@@ -6260,7 +6262,7 @@ In ordinary backend systems, these three signals are already useful. In agent sy
 
 That shifting path is exactly why observability has to be designed into the runtime.
 
-### 15.4 Logs Preserve the Story of the Request
+#### 15.4 Logs Preserve the Story of the Request
 
 Logs record events that happen while the system is running.
 
@@ -6314,7 +6316,7 @@ For agent systems, I prefer structured logs over plain text logs. A plain text l
 
 Logs matter because they make behavior inspectable. When a user reports a bad answer, the team should be able to inspect what the system saw, what it decided, which components were used, and where the workflow began to drift.
 
-### 15.5 Metrics Show Patterns Across Many Requests
+#### 15.5 Metrics Show Patterns Across Many Requests
 
 Metrics turn runtime behavior into numbers.
 
@@ -6384,7 +6386,7 @@ Are fallback paths being used too often?
 
 Metrics should make system behavior visible at scale. They should not exist only because dashboards look more professional when they contain more charts.
 
-### 15.6 Traces Connect Workflow Steps
+#### 15.6 Traces Connect Workflow Steps
 
 Traces show the execution path of a request.
 
@@ -6418,7 +6420,7 @@ For agent systems, traces are not only technical diagnostics. They are behaviora
 
 The difference between the guessing and debugging is that visibility.
 
-### 15.7 Observability Architecture
+#### 15.7 Observability Architecture
 
 Observability should be designed into the system, not added as an afterthought.
 
@@ -6450,7 +6452,7 @@ Third, improvement. The team should be able to use observability data to improve
 
 Observability architecture is not only about collecting data. It is about preserving enough connected evidence to understand the system.
 
-### 15.8 Instrumentation
+#### 15.8 Instrumentation
 
 Instrumentation is the process of adding observability into the system.
 
@@ -6503,7 +6505,7 @@ How will we observe this in production?
 
 If the answer is unclear, the feature is not finished.
 
-### 15.9 Debugging with Observability
+#### 15.9 Debugging with Observability
 
 The system observability turns debugging from guessing into investigation.
 
@@ -6557,7 +6559,7 @@ Good observability allows the team to find the failure point instead of treating
 
 That is especially important because “the model gave a bad answer” is often not a good diagnosis. In many production systems, the bad answer is only the visible symptom.
 
-### 15.10 Alerts and Anomaly Detection
+#### 15.10 Alerts and Anomaly Detection
 
 Observability should not depend only on someone manually checking dashboards.
 
@@ -6602,7 +6604,7 @@ The practical rule is simple: alerts should protect the system from silent degra
 
 A system that fails loudly is easier to fix than a system that quietly becomes less reliable.
 
-### 15.11 Data Privacy and Observability
+#### 15.11 Data Privacy and Observability
 
 Observability can create privacy and security risks if it is handled carelessly.
 
@@ -6644,7 +6646,7 @@ A good rule is this:
 
 Observe enough to debug the system, but not so much that observability becomes a privacy problem of its own.
 
-### 15.12 Observability Supports Evaluation
+#### 15.12 Observability Supports Evaluation
 
 Observability and evaluation solve different problems, but they work best together.
 
@@ -6696,7 +6698,7 @@ Evaluation provides judgment.
 
 Together, they create a feedback system for improving agent behavior.
 
-### 15.13 Where Observability Becomes Noise
+#### 15.13 Where Observability Becomes Noise
 
 More data does not mean more clarity.
 
@@ -6734,7 +6736,7 @@ Bad observability creates noise.
 
 Good observability creates clarity.
 
-### 15.14 The Architect’s Rules for AI Observability
+#### 15.14 The Architect’s Rules for AI Observability
 
 A few rules help keep observability useful in production AI systems.
 
@@ -6796,7 +6798,7 @@ The model may generate the answer, but observability lets the engineering team u
 
 Chapter 16
 
-## End-to-End Agent System Design
+### End-to-End Agent System Design
 
 An agent system becomes real when its parts have to work together under constraints.
 
@@ -6810,7 +6812,7 @@ We will design an end-to-end agent system from the outside in: the use case, the
 
 The goal is not to build a magical agent. The goal is to build a normal software system that uses an LLM safely, selectively, and usefully.
 
-### 16.1 Use Case: Code Review Agent
+#### 16.1 Use Case: Code Review Agent
 
 To make the design concrete, we will use a Code Review Agent.
 
@@ -6842,7 +6844,7 @@ So the Code Review Agent is not “an LLM that reviews code.”
 
 It is a controlled software system that uses an LLM as one reasoning component inside a larger review pipeline.
 
-### 16.2 System Requirements
+#### 16.2 System Requirements
 
 Before designing the architecture, we need to define the agent’s actual responsibility.
 
@@ -6854,7 +6856,7 @@ Given a merge request, inspect the relevant change context and produce structure
 
 That responsibility creates three groups of requirements: functional requirements, runtime requirements, and design constraints.
 
-#### Functional Requirements
+##### Functional Requirements
 
 The agent needs access to the information required for a useful review.
 
@@ -6891,7 +6893,7 @@ This branch silently ignores failed validation for inactive accounts. If this me
 
 The second comment gives the developer something to inspect. That is the standard the agent should aim for.
 
-#### Runtime Requirements
+##### Runtime Requirements
 
 The runtime has requirements that may never appear in the final review comment, but they decide whether the system can survive production use.
 
@@ -6912,7 +6914,7 @@ That sequence cannot be left as an open-ended conversation with a model. The orc
 
 This is where the design stops being a prompt and becomes software architecture.
 
-#### Design Constraints
+##### Design Constraints
 
 A useful code review agent must be selective.
 
@@ -6924,7 +6926,7 @@ The central rule is simple:
 
 The model can reason about the code, but the system must control the review process.
 
-### 16.3 High-Level Architecture
+#### 16.3 High-Level Architecture
 
 The system is built from cooperating components, not from one large model call.
 
@@ -6958,7 +6960,7 @@ The model may suggest the next action, but the Agent Service decides whether tha
 
 That control boundary is the architecture.
 
-### 16.4 System Boundaries
+#### 16.4 System Boundaries
 
 Before implementing the agent, we need to define what belongs inside the agent system and what remains external.
 
@@ -6966,7 +6968,7 @@ Without this boundary, agent systems become messy quickly. The model, tools, mem
 
 A clean boundary gives the system shape.
 
-#### Inside the Agent Service
+##### Inside the Agent Service
 
 The Agent Service owns the runtime flow.
 
@@ -6983,7 +6985,7 @@ The main responsibilities inside the Agent Service are:
 
 The Agent Service does not need to perform every task itself. Its job is orchestration, not direct business execution.
 
-#### External Components
+##### External Components
 
 Several parts remain outside the Agent Service:
 
@@ -7018,7 +7020,7 @@ Backend Services: own the real business capabilities
 
 That separation makes the system easier to test, debug, secure, and operate.
 
-### 16.5 Runtime Flow
+#### 16.5 Runtime Flow
 
 The runtime flow starts with a user request and ends with structured review output.
 
@@ -7056,7 +7058,7 @@ The user does not need to see this internal path. But the system must record it.
 
 When the review is wrong, slow, incomplete, or too expensive, engineers need to inspect the path and understand what happened.
 
-### 16.6 Tools
+#### 16.6 Tools
 
 Tools represent the actions the agent is allowed to request.
 
@@ -7099,7 +7101,7 @@ A model-generated tool request is only a proposal. The application still validat
 
 For a code review agent, that validation is especially important. Source code may be private. Merge requests may belong to different teams. Some repositories may have stricter access rules. The agent should never bypass those controls because the model asked for more context.
 
-### 16.7 Planner: The Decision Engine
+#### 16.7 Planner: The Decision Engine
 
 The planner determines the next action in the workflow.
 
@@ -7129,7 +7131,7 @@ The planner does not execute anything. It only proposes the next step. If the mo
 
 A production planner should also be boring in the best possible way. It should choose the next reasonable step, not invent a clever workflow every time. The more creative the planner becomes, the harder the system is to test.
 
-### 16.8 Execution Loop
+#### 16.8 Execution Loop
 
 The execution loop is the core of the agent runtime. It turns planning, tool execution, state updates, and validation into a controlled sequence. A simplified loop looks like this:
 
@@ -7163,7 +7165,7 @@ A practical implementation may use a mostly deterministic workflow for the main 
 
 I prefer that style for production systems: deterministic where possible, model-driven where useful.
 
-### 16.9 Memory and State
+#### 16.9 Memory and State
 
 Memory stores the agent’s execution state.
 
@@ -7205,7 +7207,7 @@ This example is intentionally simple. A real system may store state in Redis, Po
 
 Without state, each step becomes isolated. The agent forgets what it already retrieved, repeats tool calls, loses intermediate findings, and cannot reliably complete a multi-step review.
 
-### 16.10 Retrieval-Augmented Generation Integration
+#### 16.10 Retrieval-Augmented Generation Integration
 
 Retrieval gives the agent access to knowledge that is not present in the merge request itself.
 
@@ -7227,7 +7229,7 @@ Retrieval also introduces risk. Stale documentation can mislead the model. Irrel
 
 The final review should still be grounded primarily in the actual code change. Retrieval can explain the rule, but the diff must remain the main evidence.
 
-### 16.11 Tool Registry
+#### 16.11 Tool Registry
 
 The Tool Registry is the controlled execution layer.
 
@@ -7268,7 +7270,7 @@ The registry is also the right place to apply operational rules: timeouts, retri
 
 A tool should not return random text if the rest of the system expects structure. It should return predictable data that the agent can store, validate, and pass to the next step.
 
-### 16.12 Guardrails
+#### 16.12 Guardrails
 
 Guardrails enforce the boundaries of the system. They should exist before model calls, before tool execution, after tool execution, and before final output.
 
@@ -7297,7 +7299,7 @@ The last rule is especially useful.
 
 A review finding should point to something real: a file, a diff, a line range if available, or a retrieved rule. If the agent cannot attach a finding to evidence, the system should either reject it or lower its confidence.
 
-### 16.13 Observability
+#### 16.13 Observability
 
 Each step of the agent must be traceable. A code review agent can fail in many ways. It may miss a file, retrieve stale documentation, call the wrong tool, repeat a step, produce invalid JSON, or generate a weak final review. Without observability, all of those failures look the same from the outside.
 
@@ -7316,7 +7318,7 @@ This is not only for debugging. It also helps with cost control, quality evaluat
 
 When a developer asks, “Why did the agent leave this comment?”, the system should be able to answer with evidence.
 
-### 16.14 Performance Considerations
+#### 16.14 Performance Considerations
 
 Performance is not only a model problem.
 
@@ -7339,7 +7341,7 @@ These numbers are only examples. The important part is not the exact values. The
 
 Without a budget, agent systems drift toward slow and expensive behavior. They call the model too often, retrieve more context than they need, analyze more files than the user expects, and return more findings than developers want to read. Performance has to be designed into the workflow, not cleaned up after the agent is already too slow.
 
-### 16.15 Failure Handling
+#### 16.15 Failure Handling
 
 Failures are normal in production.
 
@@ -7369,7 +7371,7 @@ A good failure response is honest:
 
 Partial output is better than fake completeness. In production systems, that difference matters.
 
-### 16.16 Structured Output
+#### 16.16 Structured Output
 
 The final output must be structured.
 
@@ -7407,7 +7409,7 @@ This structure gives the rest of the platform something reliable to work with. T
 
 The final response can still include readable prose, but the source of truth should be structured. The prose is for the developer. The schema is for the system.
 
-### 16.17 Review Quality Evaluation
+#### 16.17 Review Quality Evaluation
 
 A Code Review Agent should not be judged only by whether it returns valid JSON. Valid structure does not mean useful review.\
 
@@ -7428,7 +7430,7 @@ A practical evaluation loop should track:\
 
 The goal is not to make the agent sound intelligent. The goal is to make its review behavior measurable enough to improve.
 
-### 16.18 Putting the Design Together
+#### 16.18 Putting the Design Together
 
 The complete Code Review Agent can be reduced to a simple flow:
 
@@ -7472,9 +7474,9 @@ The model makes the review more intelligent. The system makes it trustworthy.
 
 Chapter 17
 
-## Implementing the Code Review Agent
+### Implementing the Code Review Agent
 
-### 17.1 From Architecture to Running Code
+#### 17.1 From Architecture to Running Code
 
 The previous chapter designed the Code Review Agent as a controlled agent system. It defined the responsibilities of the Agent Service, agent reasoner, tools, memory, retrieval, guardrails, observability, and final structured output.
 
@@ -7492,7 +7494,7 @@ The application owns the runtime.
 
 That rule shapes every class in this chapter.
 
-### 17.2 Implementation Shape
+#### 17.2 Implementation Shape
 
 The implementation follows the runtime flow introduced in Chapter 16, but now the architecture becomes executable code.
 
@@ -7512,7 +7514,7 @@ In both cases, GPT output is treated as a proposal, not as trusted execution. Th
 
 That boundary turns the implementation from a simple GPT API call into a controlled agentic system.
 
-### 17.3 Project Structure
+#### 17.3 Project Structure
 
 The project structure should make the system boundaries visible. A Code Review Agent has several responsibilities, and each one needs a clear place in the codebase.
 
@@ -7573,7 +7575,7 @@ ReviewOutputBuilder returns the contract.
 
 That is what turns the implementation from a collection of classes into a controlled agent runtime.
 
-### 17.4 Dependencies
+#### 17.4 Dependencies
 
 The first implementation does not need a large framework stack. Keep the dependencies boring until the runtime shape is correct.
 
@@ -7587,7 +7589,7 @@ testImplementation "org.springframework.boot:spring-boot-starter-test"\
 
 A production implementation may add OpenTelemetry, Redis, PostgreSQL, pgvector, Qdrant, LangSmith, or another model gateway. Those are infrastructure choices. They should not blur the core design: HTTP boundary, orchestration service, tools, retrieval, model interfaces, validation, and structured output.
 
-### 17.5 Domain Contracts
+#### 17.5 Domain Contracts
 
 The public request should be small and stable. A caller does not need to know how many planner steps, tool calls, or retrieval queries the agent will perform.
 
@@ -7617,7 +7619,7 @@ public record ReviewIssue(\
 
 Keep internal state separate from the public response. AgentState can track completed tools, inspected files, trace entries, collected findings, and loop counters without leaking runtime details into the API contract.
 
-### 17.6 Tool and Retrieval Boundaries
+#### 17.6 Tool and Retrieval Boundaries
 
 Tools are deterministic application capabilities. They load merge-request metadata, list changed files, fetch diffs, and expose only the operations the agent is allowed to request. The model can ask for a tool call, but the application validates and executes it.
 
@@ -7635,7 +7637,7 @@ public interface RetrievalService {\
 
 Memory should also be explicit. A first version can use an in-memory map keyed by sessionId. A production version can replace it with Redis or PostgreSQL without changing the orchestration contract.
 
-### 17.7 LLM Boundaries
+#### 17.7 LLM Boundaries
 
 The implementation uses the model in two places: one component decides the next bounded action, and another analyzes a specific file diff with supplied context. Those are separate responsibilities and should stay behind interfaces.
 
@@ -7649,7 +7651,7 @@ public interface CodeAnalyzer {\
 
 This separation keeps the planner from becoming a general code reviewer and keeps the analyzer from controlling the workflow. The reasoner chooses among allowed next steps. The analyzer produces evidenced findings for one file at a time.
 
-### 17.8 Planner Decision Contract
+#### 17.8 Planner Decision Contract
 
 The planner returns a small contract. It does not return Java code, hidden instructions, or arbitrary commands. It returns either one allowed tool request or a final decision.
 
@@ -7671,7 +7673,7 @@ A valid tool decision is specific and bounded:
 
 The application checks that the tool name exists, the arguments match the schema, the file belongs to the current merge request, and the loop has not exceeded its step budget. If any check fails, the decision is rejected.
 
-### 17.9 Code Analysis Contract
+#### 17.9 Code Analysis Contract
 
 The analyzer receives only the file diff and retrieved guidance selected by the system. It should not invent files, tests, policies, or APIs that were not provided.
 
@@ -7685,7 +7687,7 @@ The analyzer prompt should ask for concrete, evidenced findings. Each finding sh
 
 This design keeps model-based judgment useful but bounded. The model can notice a missing validation path. It cannot decide that the merge request touched files it never saw.
 
-### 17.10 Guardrails and Validation
+#### 17.10 Guardrails and Validation
 
 Guardrails are not a separate product feature in this implementation. They are normal application checks placed around model output and tool execution.
 
@@ -7709,7 +7711,7 @@ if (issue.evidence() == null \|\| issue.evidence().isBlank()) {\
 
 Prompts help the model behave. Validation decides what the system accepts. That difference is the main reliability lesson of the implementation.
 
-### 17.11 Agent Service Loop
+#### 17.11 Agent Service Loop
 
 AgentService is the runtime boundary where the workflow comes together. It loads state, executes deterministic prefetch steps, asks the reasoner for the next valid action, validates the decision, executes tools through the registry, analyzes selected diffs, records trace events, and stops when the review is complete or the loop budget is exhausted.
 
@@ -7743,7 +7745,7 @@ memory.save(state);\
 
 The code can be implemented in several ways, but the control shape should remain the same. The application owns the loop. The model participates inside constrained calls. Every step is inspectable.
 
-### 17.12 API and First Run
+#### 17.12 API and First Run
 
 The HTTP layer stays thin. It validates the request and delegates to AgentService.
 
@@ -7775,7 +7777,7 @@ A completed response should be predictable enough for another system to consume:
 
 The response does not expose every prompt or internal decision by default. Those details belong in traces and logs, not necessarily in the public API.
 
-### 17.13 Production Hardening
+#### 17.13 Production Hardening
 
 The demo version proves the shape. Production hardening changes the implementations behind the boundaries, not the boundaries themselves.
 
@@ -7797,7 +7799,7 @@ require human approval for high-risk actions if the system later moves beyond re
 
 These changes make the implementation more operational, but they do not change the architecture. The model still reasons. The system still executes. The runtime still stays in control.
 
-### 17.14 What This Chapter Implements
+#### 17.14 What This Chapter Implements
 
 The shortened implementation still contains the essential system shape:
 
@@ -7821,7 +7823,7 @@ structured output suitable for downstream systems
 
 The implementation is intentionally small, but the shape is real. It shows how the architecture from Chapter 16 becomes code without turning the LLM into an uncontrolled execution engine.
 
-### Summary
+#### Summary
 
 This chapter turned the Code Review Agent design into a compact Spring Boot implementation. The important result is not the amount of code. The important result is the separation of responsibilities.
 
@@ -7829,11 +7831,11 @@ The controller accepts requests. AgentService owns the workflow. Tools execute d
 
 That structure is what makes the system practical. The model adds judgment where judgment is useful. The application keeps control where control is required.
 
-# Looking Forward
+## Looking Forward
 
 Chapter 18
 
-## The Future of Agent Systems
+### The Future of Agent Systems
 
 The major patterns of modern agent systems are already visible.
 
@@ -7857,7 +7859,7 @@ This chapter is not a prophecy. It is a snapshot of the field as it stands in 20
 
 The book began with the internal mechanics of language models. It ends with a broader architectural claim: the future of agentic AI belongs to teams that know how to turn probabilistic models into controlled software systems.
 
-### 18.1 From Single Agents to Multi-Agent Systems
+#### 18.1 From Single Agents to Multi-Agent Systems
 
 Most early agent systems are built around a single coordinating agent. The user provides a task, the agent interprets the request, chooses tools, observes results, and produces an answer. This design is useful because it is easy to understand. One runtime owns the workflow. One orchestrator manages state. One loop decides whether to retrieve, call a tool, ask for clarification, or stop.
 
@@ -7883,7 +7885,7 @@ The practical advice is simple: split agents only when responsibility boundaries
 
 The future will include more multi-agent systems, but the best ones will look less like magic collaboration and more like disciplined service decomposition.
 
-### 18.2 Increasing Role of Memory
+#### 18.2 Increasing Role of Memory
 
 Memory will move from a supporting feature to a core system component.
 
@@ -7907,7 +7909,7 @@ Future agent systems will use layered memory. Short-term memory will handle the 
 
 A useful agent remembers deliberately.
 
-### 18.3 Stronger Integration with Enterprise Systems
+#### 18.3 Stronger Integration with Enterprise Systems
 
 Agentic AI systems are moving from assistants to system components.
 
@@ -7929,7 +7931,7 @@ The future of enterprise agents will depend heavily on trust boundaries. Some ag
 
 Enterprise integration will not reward the team with the most powerful prompt. It will reward the team with the clearest boundaries.
 
-### 18.4 Shift Toward Structured Interaction
+#### 18.4 Shift Toward Structured Interaction
 
 Early AI applications relied heavily on free-form text. The user typed a request, the model returned prose, and the application displayed it. That pattern works for open-ended assistance, but it does not work well when AI becomes part of a software system.
 
@@ -7949,7 +7951,7 @@ The future will be contract-driven rather than prompt-only. Prompts will still m
 
 This is one of the clearest signs that AI is becoming part of software engineering. Free-form text is flexible. Structured interaction is operable. The next generation of agent platforms will be built around that difference.
 
-### 18.5 Tool Platforms and Registries
+#### 18.5 Tool Platforms and Registries
 
 Tools are the bridge between model reasoning and real system capability.
 
@@ -7973,7 +7975,7 @@ Tool versioning will become especially important. A prompt that works against on
 
 The future will not be one agent with a handful of helper functions. It will be controlled tool ecosystems where agents operate through approved, observable, versioned capabilities.
 
-### 18.6 Evaluation as a Continuous Process
+#### 18.6 Evaluation as a Continuous Process
 
 Evaluation will move from a testing activity to a runtime responsibility.
 
@@ -7993,7 +7995,7 @@ Evaluation also needs humility. Not every quality dimension can be reduced to on
 
 The future of agent systems will make evaluation part of the product itself. A production agent that cannot be evaluated continuously is an experiment running in front of users.
 
-### 18.7 Human-in-the-Loop Systems
+#### 18.7 Human-in-the-Loop Systems
 
 Fully autonomous systems are not always the right goal.
 
@@ -8011,7 +8013,7 @@ Human-in-the-loop systems also create better learning signals. When users accept
 
 The aim is augmentation, not replacement. The best agent systems will automate the mechanical parts of work, surface evidence clearly, and leave judgment where judgment still belongs.
 
-### 18.8 Limits of Current Systems
+#### 18.8 Limits of Current Systems
 
 Current agent systems are powerful, but their limits remain real.
 
@@ -8035,7 +8037,7 @@ A production system must assume the model can fail, the output can be wrong, the
 
 Agent systems should not be trusted blindly. They should be designed so that trust is earned step by step.
 
-### 18.9 The Role of Architecture
+#### 18.9 The Role of Architecture
 
 As agent systems grow, architecture becomes the primary control mechanism.
 
@@ -8053,7 +8055,7 @@ For the Code Review Agent, architecture determines whether the system remains un
 
 The future will reward architectural restraint. Teams that treat agent systems as ordinary software systems with probabilistic components will build more reliable products than teams that treat the model as the architecture.
 
-### 18.10 Practical Perspective
+#### 18.10 Practical Perspective
 
 The future of agentic AI depends on more than better models.
 
@@ -8075,7 +8077,7 @@ A better approach is to make the first version boring and inspectable. Boring is
 
 Agentic AI will change software systems, but not by making engineering obsolete. It will make engineering judgment more valuable because the systems become less deterministic, more adaptive, and more connected to real-world actions.
 
-### 18.11 What You Should Build Next
+#### 18.11 What You Should Build Next
 
 The next step is to strengthen one real workflow, not to build the biggest possible agent.
 
@@ -8095,7 +8097,7 @@ For the Code Review Agent, the next practical version could include persistent m
 
 Start small, but design for evolution. A good agent system is built by adding intelligence where the system can control it.
 
-### 18.12 Closing Thoughts
+#### 18.12 Closing Thoughts
 
 Agentic AI systems are not magic; they are software systems built around probabilistic models.
 
@@ -8123,7 +8125,7 @@ That is the path from prompts to production.
 
 Agentic AI does not replace software engineering. It raises the standard for it.
 
-# About the Author
+## About the Author
 
 Ediz Najim is a Technical Team Lead and Software Architect with more than 20 years of experience designing, delivering, and operating large-scale distributed systems, production-critical platforms, and modern AI-enabled applications.
 
@@ -8133,7 +8135,7 @@ Ediz’s work is shaped by direct engagement with real systems: code, runtimes, 
 
 Systems Thinking for Agentic AI reflects that same practical architectural mindset. Large language models are powerful, but production AI systems require more than model capability. They require prompts, retrieval, tools, memory, orchestration, evaluation, guardrails, observability, runtime control, and clear system boundaries working together as one reliable architecture. The book applies the discipline of production software engineering to AI system design, helping developers and architects build applications they can understand, control, and operate with confidence.
 
-# Glossary
+## Glossary
 
 A
 
@@ -8353,7 +8355,7 @@ Z
 
 Zero-shot prompting — A prompting style in which the model receives only the task instruction, without worked examples.
 
-# Bibliography
+## Bibliography
 
 Systems Thinking for Agentic AI
 

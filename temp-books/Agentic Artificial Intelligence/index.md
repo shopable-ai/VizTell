@@ -1,4 +1,4 @@
-# Agentic Artificial Intelligence
+# Agentic Artificial Intelligence: Harnessing AI Agents to Reinvent Business, Work, and Life
 
 ![](assets/cover.jpeg)
 

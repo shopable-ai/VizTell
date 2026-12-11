@@ -1,6 +1,8 @@
+# Mastering AI Agents: A Comprehensive Guide for Evaluating AI Agents
+
 ![](images/page_0_image_0.jpg)
 
-## Preface
+### Preface
 
 In our previous e-book, “[Mastering RAG](https://www.galileo.ai/mastering-rag),” our goal was clear: building enterprise-grade RAG systems, productionizing them, monitoring their performance, and improving them. At the core of it, we understood how RAG systems enhance an LLM’s ability to work with specific knowledge by providing relevant context.
 
@@ -14,7 +16,7 @@ Companies have quickly adapted, adopted, and integrated AI agents into their wor
 
 This e-book aims to be your go-to guide for all things AI agents. If you’re a leader looking to guide your company to build successful agentic applications, this e-book can serve as a great guide to get you started. We also explore approaches to measuring how well your AI agents perform, as well as common pitfalls you may encounter when designing, measuring, and improving them.
 
-## The book is divided into five chapters:
+### The book is divided into five chapters:
 
 **Chapter 1** introduces AI agents, their optimal applications, and scenarios where they might be excessive. It covers various agent types and includes three real-world use cases to illustrate their potential.
 
@@ -28,17 +30,17 @@ This e-book aims to be your go-to guide for all things AI agents. If you’re a 
 
 We hope this book will be a great stepping stone in your journey to build trustworthy agentic systems.
 
-## - Pratik Bhavsar
+### - Pratik Bhavsar
 
-## Contents
+### Contents
 
-## Chapter 1:
+### Chapter 1:
 
-## What are AI agents
+### What are AI agents
 
-## Chapter 2:
+### Chapter 2:
 
-## Frameworks for Building Agents
+### Frameworks for Building Agents
 
 ![](images/page_3_image_5.jpg)
 
@@ -119,13 +121,13 @@ Popular Use Cases Centered Around These Frameworks
 - Case Study 5: Enhancing the Lead
 - Scoring Agent
 
-## Chapter 3: How to Evaluate Agents
+### Chapter 3: How to Evaluate Agents
 
-## 44/61
+### 44/61
 
-## Chapter 4: Metrics for Evaluating AI Agents
+### Chapter 4: Metrics for Evaluating AI Agents
 
-## 62/79
+### 62/79
 
 - Requirements
 - 44
@@ -144,7 +146,7 @@ Popular Use Cases Centered Around These Frameworks
 
 ![](images/page_4_image_8.jpg)
 
-## Chapter 5: Why Most AI Agents Fail & How to Fix Them
+### Chapter 5: Why Most AI Agents Fail & How to Fix Them
 
 ![](images/page_5_image_2.jpg)
 
@@ -177,7 +179,7 @@ WHAT ARE AI
 AGENTS?
 </details>
 
-# What are AI agents?
+## What are AI agents?
 
 Let’s start by understanding what AI agents are and which tasks you should use them for to maximize their potential.
 
@@ -187,17 +189,17 @@ AI agents are software applications that use large language models (LLMs) to aut
 
 Let’s use an example to understand this better. Imagine you run an online retail business and receive hundreds of customer inquiries every day about order statuses, product details, and shipping information. Instead of answering each and every query yourself, you can integrate an AI agent into your solution to handle these queries.
 
-## Here’s how it would typically work:
+### Here’s how it would typically work:
 
-## 1. Customer Interaction
+### 1. Customer Interaction
 
 A customer messages your service asking, “When will my order ship?”
 
-## 2. Data Retrieval
+### 2. Data Retrieval
 
 The AI agent accesses the order management system to find the specific order details.
 
-## 3. Response Generation
+### 3. Response Generation
 
 Based on the data retrieved, the agent automatically provides an updates to the customer, such as sending “Your order will ship tomorrow and you’ll receive a tracking link via email once it’s on its way.”
 
@@ -215,7 +217,7 @@ The return to having an AI agent is multifold here:
 
 Fig 1.1: Automated AI-Driven Development using AI agents
 
-## Types of AI Agents
+### Types of AI Agents
 
 Now that we’re familiar with what AI agents are, let’s look at different types of AI agents along with their characteristics, examples, and when you can use them. See **Table 1.1** below to get a quick idea of the types of AI agents and where and when you can use them.
 
@@ -235,7 +237,7 @@ Table 1.1: Types of agents and their characteristics
 
 ![](images/page_9_image_5.jpg)
 
-# Fixed Automation – The Digital Assembly Line
+## Fixed Automation – The Digital Assembly Line
 
 This level of AI agents represents the simplest and most rigid form of automation. These agents don’t adapt or think—they just execute pre-programmed instructions. They are like assembly-line workers in a digital factory: efficient but inflexible. Great for repetitive tasks, but throw them a curveball, and they’ll freeze faster than Internet Explorer. (See **Table 1.2** below)
 
@@ -257,7 +259,7 @@ Fig 1.2: Workflow of a fixed automation agent
 
 ![](images/page_10_image_8.jpg)
 
-# LLM-Enhanced – Smarter, but Not Exactly Einstein
+## LLM-Enhanced – Smarter, but Not Exactly Einstein
 
 These agents leverage LLMs to provide contextual understanding and handle ambiguous tasks while operating within strict boundaries. <u>LLM-Enhanced Agents</u> balance intelligence and simplicity, making them highly efficient for low-complexity, high-volume tasks. Take a look at their features below in **Table 1.3**.
 
@@ -279,7 +281,7 @@ Fig 1.3: Workflow of a LLM-enhanced agent
 
 ![](images/page_11_image_8.jpg)
 
-# ReAct – Reasoning Meets Action
+## ReAct – Reasoning Meets Action
 
 ReAct agents combine Reasoning and Action to perform tasks that involve strategic thinking and multi-step decision-making. They break complex tasks into manageable steps, reasoning through problems dynamically and acting based on their analysis. These agents are like your type-A friend who plans their weekend down to the minute. **Table 1.4** lists their characteristics.
 
@@ -301,7 +303,7 @@ Fig 1.4: Workflow of a ReAct agent
 
 ![](images/page_12_image_8.jpg)
 
-## ReAct + RAG – Grounded Intelligence
+### ReAct + RAG – Grounded Intelligence
 
 Now, moving on to agents who are much more intelligent, we come to ReAct + RAG agents that combine reasoning, action, and real-time access to external knowledge sources. This integration allows them to make informed decisions grounded in accurate, domain-specific data, making them ideal for high-stakes or precision-critical tasks (especially when you add evaluations). These agents are your ultimate trivia masters with Google on speed dial. See **Table 1.5** to learn how this agent works.
 
@@ -323,7 +325,7 @@ Fig 1.5: Workflow of a ReAct + RAG agent
 
 ![](images/page_13_image_8.jpg)
 
-## Tool-Enhanced – The Multi-Taskers
+### Tool-Enhanced – The Multi-Taskers
 
 Tool-enhanced agents are versatile problem solvers that integrate multiple tools, leveraging APIs, databases, and software to handle complex, multi-domain workflows. They combine reasoning, retrieval, and execution for seamless, dynamic task completion. Think of them as tech-savvy Swiss Army knives capable of combining reasoning, retrieval, and execution seamlessly! (See **Table 1.6**)
 
@@ -345,7 +347,7 @@ Fig 1.6: Workflow of tool-enhanced agents
 
 ![](images/page_14_image_8.jpg)
 
-## Self-Reflecting – The Philosophers
+### Self-Reflecting – The Philosophers
 
 These agents think about their thinking. Self-reflecting agents introduce metacognition—they analyze their reasoning, assess their decisions, and learn from mistakes. This enables them to solve tasks, explain their reasoning, and improve over time, ensuring greater reliability and accountability. (See **Table 1.7**)
 
@@ -367,7 +369,7 @@ Fig 1.7: Workflow of self-reflecting agents
 
 ![](images/page_15_image_8.jpg)
 
-# Memory-Enhanced – The Personalized Powerhouses
+## Memory-Enhanced – The Personalized Powerhouses
 
 Give an agent a little memory, and you have the ultimate personal assistant. Memoryenhanced agents bring personalization to the forefront by maintaining historical context and remembering user preferences, previous interactions, and task history. They act as adaptive personal assistants, providing tailored experiences and continuous, contextaware support. These agents remember your preferences, track your history, and theoretically — would never (ever) forget your coffee order! (See Table 1.8)
 
@@ -389,7 +391,7 @@ Fig 1.8: Workflow of memory-enhanced agents
 
 ![](images/page_16_image_8.jpg)
 
-# Environment Controllers – The World Shapers
+## Environment Controllers – The World Shapers
 
 Environment-controlling agents extend beyond decision-making and interaction—they actively manipulate and control environments in real time. These agents are equipped to perform tasks that influence the digital landscape or the physical world, making them ideal for applications in automation, robotics, and adaptive systems. Think smart thermostats, but on steroids! (See **Table 1.9**)
 
@@ -411,7 +413,7 @@ Fig 1.9: Workflow of an environment-controlled agent
 
 ![](images/page_17_image_8.jpg)
 
-## Self-Learning – The Evolutionaries
+### Self-Learning – The Evolutionaries
 
 The holy grail of AI agents: those that can improve themselves over time. They learn, adapt, and evolve without needing constant babysitting. These agents improve themselves over time, learning from interactions, adapting to new environments, and evolving without constant human intervention. They combine elements of reasoning, memory, environment control, and self-reflection with autonomous learning capabilities to adapt and optimize their behavior.
 
@@ -439,7 +441,7 @@ Fig 1.10: Workflow of a self-learning agent
 
 What’s fascinating is that each type has its own sweet spot—there’s no “one-size-fitsall” solution. The key is matching the right agent type to your specific needs, whether you need the reliable consistency of fixed automation for routine tasks or the adaptive intelligence of self-learning agents for cutting-edge research.
 
-## When to Use Agents?
+### When to Use Agents?
 
 We’ve looked at the agent types and where each one excels. That said, you still need to be able to gauge where you’ll need an AI agent. Agents are highly beneficial when tasks require complex decision-making, autonomy, and adaptability. They excel in environments where the workflow is dynamic and involves multiple steps or interactions that can benefit from automation. You’ll see how workflows in different domains can benefit from the use of AI agents in **Table 1.11** below:
 
@@ -455,7 +457,7 @@ Table 1.11: Domains and applications that can benefit from the use of AI agents
 
 ![](images/page_20_image_5.jpg)
 
-## When Not to Use Agents?
+### When Not to Use Agents?
 
 Agents offer many advantages, but there are certain scenarios in which deploying them might not be the best option.
 
@@ -469,33 +471,33 @@ Implementing agents also requires a significant investment from you in terms of 
 
 ![](images/page_22_image_0.jpg)
 
-# 10 Questions to Ask Before You Consider an AI Agent
+## 10 Questions to Ask Before You Consider an AI Agent
 
 Before you consider using AI agents, you’ll need to ask yourself a set of questions to help you evaluate if it’s actually worth the time, capital, and resources you’ll be putting into it:
 
-## 01 What is the complexity of the task?
+### 01 What is the complexity of the task?
 
 Is the task simple and repetitive, or does it involve complex decision-making that could benefit from automation?
 
-## 02 How often does the task occur?
+### 02 How often does the task occur?
 
 Is this a frequent task where automation could save significant time and resources, or is it a rare event that might not justify the investment?
 
 ![](images/page_22_image_8.jpg)
 
-## What is the expected volume of data or queries?
+### What is the expected volume of data or queries?
 
 Will the agent be handle large volumes of data or queries where speed and efficiency are crucial?
 
-## Can the task benefit from learning and evolving over time?
+### Can the task benefit from learning and evolving over time?
 
 Is there a benefit to having a system that learns from its interactions and improves its responses or strategies over time?
 
-## 04 Does the task require adaptability?
+### 04 Does the task require adaptability?
 
 Are the conditions under which the task is performed constantly changing, requiring adaptive responses that an AI can manage?
 
-## 06 What level of accuracy is required?
+### 06 What level of accuracy is required?
 
 Is it critical that the task is performed with high accuracy, such as in medical or financial settings, where AI might need to meet high standards?
 
@@ -503,21 +505,21 @@ Is it critical that the task is performed with high accuracy, such as in medical
 
 ![](images/page_23_image_0.jpg)
 
-## Is human expertise or emotional intelligence essential?
+### Is human expertise or emotional intelligence essential?
 
 Does the task require deep domain knowledge, human intuition, or emotional empathy that AI currently cannot provide?
 
-## 08 What are the privacy and security implications?
+### 08 What are the privacy and security implications?
 
 Does the task involve sensitive information that must be handled with strict privacy and security measures?
 
 ![](images/page_23_image_6.jpg)
 
-## What are the regulatory and compliance requirements?
+### What are the regulatory and compliance requirements?
 
 Are there specific industry regulations or compliance issues that need to be addressed when using AI?
 
-## 10 What is the costbenefit analysis?
+### 10 What is the costbenefit analysis?
 
 Does the return on investment in terms of time saved, efficiency gained, and overall performance outweigh the costs of implementing and maintaining an AI system?
 
@@ -540,37 +542,37 @@ to go through some interesting real-world use cases of AI agents.
 
 Wiley
 
-## Problem:
+### Problem:
 
 **AI Agent:**
 
-## Use Case:
+### Use Case:
 
 Customer service automation
 
 Agentforce by Salesforce
 
-## Need:
+### Need:
 
 Wiley faced challenges handling spikes in service calls during peak times, particularly at the start of new semesters when thousands of students use Wiley’s educational resources.
 
-## Solution:
+### Solution:
 
 The company needed an efficient customer service system to manage the increased volume and maintain positive customer experiences.
 
 Wiley invested in Salesforce’s Agentforce, an AI agent designed to enhance customer service operations.
 
-## ROI:
+### ROI:
 
-## This integration has significantly improved case
+### This integration has significantly improved case
 
 resolution rates and faster resolution of customer queries, especially during peak times, such as the start of new semesters when demand spikes.
 
 A 40%+ increase in case resolution compared to their previous chatbot, a 213% ROI, and \$230K in savings
 
-## 2.[Oracle Health and Clinical AI agent](https://www.oracle.com/news/announcement/oracle-clinical-ai-agent-2024-10-29/)
+### 2.[Oracle Health and Clinical AI agent](https://www.oracle.com/news/announcement/oracle-clinical-ai-agent-2024-10-29/)
 
-## Use Case:
+### Use Case:
 
 Enhancing patientprovider interactions
 
@@ -580,19 +582,19 @@ Enhancing patientprovider interactions
 
 Oracle Health
 
-## Problem:
+### Problem:
 
 Clinical AI Agen
 
-## Need:
+### Need:
 
 Healthcare providers faced documentation and time management challenges during patient visits, leading to burnout and reduced patient engagement.
 
 There was a need for a solution that could streamline clinical workflows and improve documentation accuracy while allowing providers more time to interact with patients.
 
-## Solution:
+### Solution:
 
-## ROI:
+### ROI:
 
 AtlantiCare, using the Clinical AI Agent, reported a 41% reduction in total documentation time, saving approximately 66 minutes per day, which translates to improved productivity and enhanced patient satisfaction.
 
@@ -612,7 +614,7 @@ RAG-based system
 
 powered with real-time observability capabilities
 
-## Use Case:
+### Use Case:
 
 Empowering newsrooms with generative AI technology
 
@@ -641,7 +643,7 @@ FRAMEWORKS FOR
 BUILDING AGENTS
 </details>
 
-## CHAPTER 2 FRAMEWORKS FOR BUILDING AGENTS
+### CHAPTER 2 FRAMEWORKS FOR BUILDING AGENTS
 
 The first chapter examined what AI agents are and when to use them. Before we move on to the frameworks you can use to build these agents, let’s do a quick recap.
 
@@ -651,31 +653,31 @@ However, they are not ideal for straightforward tasks that traditional software 
 
 That said, the framework you choose to build these agents can significantly affect their efficiency and effectiveness. In this chapter, we’ll evaluate three prominent frameworks for building AI agents — LangGraph, Autogen, and CrewAI — to help you make an informed choice.
 
-## LangGraph vs. Autogen vs. CrewAI
+### LangGraph vs. Autogen vs. CrewAI
 
 Below are three frameworks you can consider when building AI agents:
 
-## LangGraph
+### LangGraph
 
 LangGraph is an open-source framework designed by Langchain to build stateful, multi-actor applications using LLMs. Inspired by the long history of representing data processing pipelines as directed acyclic graphs (DAGs), LangGraph treats workflows as graphs where each node represents a specific task or function.
 
 This graph-based approach allows for fine-grained control over the flow and state of applications, making it particularly suitable for complex workflows that require advanced memory features, error recovery, and human-in-the-loop interactions. LangGraph integrates seamlessly with LangChain, providing access to various tools and models and supporting various multi-agent interaction patterns.
 
-## Autogen
+### Autogen
 
 Autogen is a versatile framework developed by Microsoft for building conversational agents. It treats workflows as conversations between agents, making it intuitive for users who prefer interactive ChatGPT-like interfaces.
 
 Autogen supports various tools, including code executors and function callers, allowing agents to perform complex tasks autonomously. The highly customizable framework allows you to extend agents with additional components and define custom workflows. Autogen is designed to be modular and easy to maintain, making it suitable for both simple and complex multi-agent scenarios.
 
-## CrewAI
+### CrewAI
 
 CrewAI is a framework designed to facilitate the collaboration of role-based AI agents. Each agent in is assigned specific roles and goals, allowing them to operate as a cohesive unit. This framework is ideal for building sophisticated multi-agent systems such as multi-agent research teams. CrewAI supports flexible task management, autonomous interagent delegation, and customizable tools.
 
-## Practical Considerations
+### Practical Considerations
 
 For practical consideration, let’s compare LangGraph, Autogen, and CrewAI across several key aspects.
 
-## How easy are they to use?
+### How easy are they to use?
 
 Ease of use determines how quickly and efficiently you can start using a framework. It also affects the learning curve and the time required to build and deploy agents.
 
@@ -687,7 +689,7 @@ CrewAI, on the other hand, focuses on role-based agent design, where each agent 
 
 **Winner:** Autogen and CrewAI have an edge due to their conversational approach and simplicity.
 
-## What tools and functionalities do they support?
+### What tools and functionalities do they support?
 
 Tool coverage is an essential aspect you’ll want to consider when evaluating a framework. It refers to the range of tools and functionalities that a framework supports, enhancing the capabilities of your agents.
 
@@ -699,7 +701,7 @@ Lastly, CrewAI is built on top of LangChain, which means it inherits access to a
 
 **Winner:** LangGraph and Crew have an edge due to their seamless integration with LangChain, which offers a comprehensive range of tools. All the frameworks allow the addition of custom tools.
 
-## How well do they maintain context?
+### How well do they maintain context?
 
 Memory support is crucial for agents to maintain context across interactions, enabling them to provide more coherent and relevant responses. There are different types of memory that agents can use:
 
@@ -722,7 +724,7 @@ CrewAI features a comprehensive memory system that includes short-term, long-ter
 
 **Winner:** Both LangGraph and CrewAI have an edge due to their comprehensive memory system, which includes short-term, long-term, and entity memory.
 
-# Are They Well-Organized and Easy to Interpret?
+## Are They Well-Organized and Easy to Interpret?
 
 Structured output is vital for ensuring that the responses generated by agents are wellorganized and easily interpretable. Structured output can include JSON, XML, or other formats that facilitate further processing and analysis.
 
@@ -734,7 +736,7 @@ CrewAI supports structured output by allowing agents to parse outputs as Pydanti
 
 **Winner:** LangGraph and CrewAI have an edge due to their ability to define structured output.
 
-## What’s the Quality of Documentation?
+### What’s the Quality of Documentation?
 
 Documentation quality affects how easily developers can understand and use the framework. Good documentation can reduce the learning curve and improve the overall developer experience.
 
@@ -746,7 +748,7 @@ CrewAI provides detailed documentation, including how-to guides and examples. Th
 
 **Winner:** All frameworks have excellent documentation, but it’s easy to find more examples of LangGraph and CrewAI.
 
-## Do They Provide Multi-Agent Support?
+### Do They Provide Multi-Agent Support?
 
 Multi-agent support is crucial when you’re dealing with complex applications that involve various interaction patterns among multiple agents. This includes:
 
@@ -768,7 +770,7 @@ CrewAI supports role-based interactions and autonomous delegation among agents. 
 
 **Winner:** LangGraph has an edge due to its graph-based approach, which makes it easier to visualize and manage complex interactions.
 
-## What About Caching?
+### What About Caching?
 
 Caching is critical for enhancing agent performance by reducing latency and resource consumption. It does this by storing and reusing previously computed results, which can significantly speed up operations.
 
@@ -780,7 +782,7 @@ All tools in CrewAI support caching, which enables agents to reuse previously ob
 
 **Winner:** All frameworks support caching, but LangGraph and CrewAI might have an edge.
 
-## Looking at the Replay Functionality
+### Looking at the Replay Functionality
 
 Replay functionality allows you to revisit and analyze previous interactions, which is useful for debugging and improving agent performance. This helps you understand the decisionmaking process and identify areas for improvement.
 
@@ -792,7 +794,7 @@ CrewAI provides the ability to replay from a task specified from the latest crew
 
 **Winner:** LangGraph and CrewAI make it easy to replay with inbuilt capabilities.
 
-## What About Code Execution?
+### What About Code Execution?
 
 Code execution capabilities enable agents to perform complex tasks by writing and executing code. This is particularly useful for tasks that require dynamic calculations or interactions with external systems.
 
@@ -808,7 +810,7 @@ CrewAI supports code execution through customizable tools. You can define tools 
 
 **Winner:** Autogen might have a slight edge due to its built-in code executors, but the other two are also capable.
 
-## Human in the Loop Support?
+### Human in the Loop Support?
 
 Human-in-the-loop interactions allow agents to receive human guidance and feedback, improving their performance and reliability. This is particularly important for tasks that require human judgment or intervention.
 
@@ -820,7 +822,7 @@ CrewAI supports human-in-the-loop interactions by allowing agents to request hum
 
 **Winner:** All frameworks support humans in the loop in different ways.
 
-## How Well Do They Accommodate Customization?
+### How Well Do They Accommodate Customization?
 
 Customization options determine how easily you can tailor the framework to your specific needs and requirements. This includes the ability to define custom workflows, tools, and interactions.
 
@@ -834,17 +836,17 @@ CrewAI offers extensive customization options, including role-based agent design
 
 **Winner:** All the frameworks provide customization, but the mileage might vary.
 
-## How Good Are They At Scaling?
+### How Good Are They At Scaling?
 
 Scalability is a must to ensure that the framework can grow alongside your requirements. The framework should sustain its performance and reliability as you incorporate more agents, tools, and interactions. We have no winners here. All three frameworks offer the flexibility to scale the system by adding agents, tools, and customizations according to your needs.
 
 **Winner:** It remains unclear which framework scales more effectively as more elements are added. We recommend experimenting with them to get a better idea.
 
-## Let’s Compare Them All
+### Let’s Compare Them All
 
 Well, that’s a lot of information to process at once! Refer to the table below (Table 2.2) for a quick overview of what we discussed in this chapter.
 
-## To sum it up:
+### To sum it up:
 
 **LangGraph** excels
 
@@ -919,19 +921,19 @@ CrewAI on core features, technical capabilities, and development experience
 
 **Table 2.2:** Overview of comparisons between LangGraph, Autogen, and
 
-## Popular Use Cases Centered Around These Frameworks
+### Popular Use Cases Centered Around These Frameworks
 
 All the comparisons aside, here are some interesting use cases and collaborations centered around LangGraph, Autogen, and CrewAI.
 
-## LangGraph
+### LangGraph
 
 Chaos Labs has developed the Edge AI Oracle using LangChain and LangGraph for enhanced decision-making in prediction markets. This system utilizes a multi-agent council to ensure accurate, objective, and transparent resolutions. Each agent, ranging from data gatherers to bias analysts and summarizers, plays a role in processing queries through a decentralized network. This setup effectively reduces single-model biases and allows for consensus-driven, reliable outputs in high-stakes environments.
 
-## Autogen
+### Autogen
 
 Built on top of Autogen, OptiGuide employs LLMs to simplify and enhance supply chain operations. It integrates these models to analyze and optimize scenarios efficiently, such as assessing the impact of different supplier choices. The system ensures data privacy and doesn’t transmit proprietary information. Applied within Microsoft’s cloud infrastructure for server placement, OptiGuide improves operational efficiency and stakeholder communication and reduces the need for extensive manual oversight.
 
-## CrewAI
+### CrewAI
 
 Waynabox has transformed travel planning by partnering with CrewAI, offering personalized, hassle-free travel experiences. This collaboration utilizes CrewAI’s multi-agent system to automatically generate tailored itineraries based on real-time data and individual preferences. The integration of AI agents—handling activities, preferences, and itinerary customization—allows travelers to enjoy unique adventures without the stress of planning. This has helped simplify itinerary planning and enhanced Waynabox’s service to create a more exciting and seamless travel experience .
 
@@ -950,9 +952,9 @@ HOW TO
 EVALUATE AGENTS
 </details>
 
-## HOW TO
+### HOW TO
 
-# EVALUATE AGENTS
+## EVALUATE AGENTS
 
 In the previous chapter, we examined three frameworks, LangGraph, Autogen, and CrewAI, and some interesting use cases related to them.
 
@@ -962,21 +964,21 @@ Evaluating AI agents is like checking the work of a new employee. You have to ma
 
 The best way to understand this is through an example. So, in this chapter, we’re going to build a financial research agent, and we’ll cover how, much like humans, agents can be taught to solve problems by first understanding the issue, making a plan, taking action, and lastly, evaluating the result.
 
-## Let’s jump in!
+### Let’s jump in!
 
-## Requirements
+### Requirements
 
-## You can install these dependencies in a Python 3.11 environment.
+### You can install these dependencies in a Python 3.11 environment.
 
-## pip install --quiet -U langgraph==0.2.56 langchain-community==0.3.9
+### pip install --quiet -U langgraph==0.2.56 langchain-community==0.3.9
 
-# langchain-openai==0.2.11 tavily-python==0.5.0 promptquality==0.69.1
+## langchain-openai==0.2.11 tavily-python==0.5.0 promptquality==0.69.1
 
 To do so, sign up on [Tavily](https://tavily.com/) and [OpenAI](https://platform.openai.com/docs/overview) to generate an API key. Save the keys in a .env file, as shown below.
 
-## OPENAI\_API\_KEY=KKK TAVILY\_API\_KEY=KKK
+### OPENAI\_API\_KEY=KKK TAVILY\_API\_KEY=KKK
 
-## Defining the Problem
+### Defining the Problem
 
 This chapter aims to build a financial research agent that “thinks” through and acts on problems within a financial dataset. We can create a workflow that receives a question, breaks it down into granular questions, searches the web using Tavily, and analyzes the results.
 
@@ -984,7 +986,7 @@ To analyze the results, we use the ReAct agent, which works with the Tavily API 
 
 ![](images/page_43_image_10.jpg)
 
-## Define the ReAct Agent
+### Define the ReAct Agent
 
 Within your IDE of choice, you can create a new Jupyter Notebook agent.ipynb.
 
@@ -998,7 +1000,7 @@ Fig. 3.1: Setting up the agent
 
 ![](images/page_44_image_7.jpg)
 
-## State Management
+### State Management
 
 Now, let’s talk about how our agent keeps track of everything it needs to do. Think of it like a smart to-do list system with three main parts.
 
@@ -1030,7 +1032,7 @@ This template, called planner\_prompt (See **Fig 3.3**), gives our agent clear i
 
 Fig. 3.3: Guiding the agent to create a step-by-step plan that should lead to the correct
 
-## answer for a given objective
+### answer for a given objective
 
 We then connect this template to **ChatOpenAI** using gpt-4o-mini with temperature set to 0 for consistent results. We take gpt-4o-mini being low on cost. The “structured output” part means the plan will come out in a specific format we can easily work with.
 
@@ -1044,9 +1046,9 @@ Fig. 3.4: Testing the agent with a question
 
 Think of re-planning as the agent’s ability to adjust its strategy based on what it has already learned. This is similar to how we might revise our research approach after discovering new information. Let’s break down how this works.
 
-## First, we create two types of possible actions the agent can take:
+### First, we create two types of possible actions the agent can take:
 
-# • Response: When the agent has enough information to answer the user’s question • Plan: When the agent needs to do more research to get a complete answer
+## • Response: When the agent has enough information to answer the user’s question • Plan: When the agent needs to do more research to get a complete answer
 
 The re-planning prompt is like giving our agent a structured way to think about what to do next. It looks at three things:
 
@@ -1056,7 +1058,7 @@ The re-planning prompt is like giving our agent a structured way to think about 
 
 • What steps have already been completed and what was learned
 
-## Using this information, the agent can decide to either:
+### Using this information, the agent can decide to either:
 
 • Create new steps to gather more needed information
 
@@ -1072,7 +1074,7 @@ We connect this re-planning ability to gpt-4o with the temperature set to 0. By 
 
 Fig. 3.5: Replanner\_prompt to review and update a given plan based on past actions
 
-## Create the Graph
+### Create the Graph
 
 Think of this graph as a roadmap that shows how our agent moves from one task to another. We have three main functions that work together:
 
@@ -1098,7 +1100,7 @@ First, we create the basic structure of the workflow with its three main stops:
 
 • A reviewing station (“replan”)
 
-## Then, we connect these stations in a logical order:
+### Then, we connect these stations in a logical order:
 
 1. Everything starts at the planning station
 
@@ -1106,7 +1108,7 @@ First, we create the basic structure of the workflow with its three main stops:
 
 3. After research, it goes to reviewing what it learned
 
-## At the reviewing station, the agent makes an important decision: • Either continue with more research if needed
+### At the reviewing station, the agent makes an important decision: • Either continue with more research if needed
 
 • Or finish up if it has a complete answer
 
@@ -1139,7 +1141,7 @@ tools        _end_
 
 Fig. 3.9: Mermaid Chart workflow output
 
-## Create the LLM Judge
+### Create the LLM Judge
 
 Next, we create a [LLM judge](https://www.galileo.ai/blog/llm-as-a-judge-vs-human-evaluation) to evaluate our agent’s performance. This ensures our agents’ responses adhere to the given context and maintain relevance and accuracy.
 
@@ -1157,7 +1159,7 @@ We then set up a Galileo evaluation callback that will track and record our agen
 
 • It must use our evaluation system (callbacks).
 
-## Use Galileo Callbacks
+### Use Galileo Callbacks
 
 You’ll observe in Fig 3.11 that we’re using the Galileo callback, GalileoPromptCallback, which is used to log the execution of chains in applications like Langchain.
 
@@ -1185,7 +1187,7 @@ You can run several experiments to evaluate the research agent’s performance. 
 
 The standout performer was test-3, which earned the top rank with impressive results.
 
-## Performance of test-3:
+### Performance of test-3:
 
 • Context Adherence Score: 0.844 (High relevance to the research questions)
 
@@ -1195,7 +1197,7 @@ The standout performer was test-3, which earned the top rank with impressive res
 
 • Cost: \$0.0025 per run (Low cost)
 
-## Overall Test Performances:
+### Overall Test Performances:
 
 • Response Time Range: From 134,000 to 228,000 milliseconds
 
@@ -1295,9 +1297,9 @@ EVALUATING AI
 AGENTS
 </details>
 
-## Metrics for
+### Metrics for
 
-# Evaluating AI Agents
+## Evaluating AI Agents
 
 Before we explore metrics for evaluating AI, let’s recall our key insights into agent evaluation. Using LLM-based judges (like GPT-4o) and robust metrics (such as context adherence), we effectively measured an agent’s performance across various dimensions, including accuracy, speed, and cost efficiency. We then set up Galileo’s evaluation callback to track and record the agent’s performance.
 
@@ -1363,9 +1365,9 @@ A healthcare network implemented an AI agent to automate insurance claims proces
 
 • The error rate in complex cases raised alarms with the compliance team, especially critical given the stringent regulatory demands of healthcare claims processing.
 
-## Functionality
+### Functionality
 
-## The AI was designed to:
+### The AI was designed to:
 
 • Analyze medical codes
 
@@ -1379,35 +1381,35 @@ A healthcare network implemented an AI agent to automate insurance claims proces
 
 • Calculate expected payments and generate preliminary approvals for straightforward claims
 
-## Challenges
+### Challenges
 
 To counter these issues, the network focused on three key performance indicators to transform their AI agent’s capabilities:
 
-## 1. LLM Call Error Rate
+### 1. LLM Call Error Rate
 
 **• Problem:** API failures during claims analysis led to incomplete processing and incorrect approvals.
 
 **• Solution:** Implementing robust error recovery protocols and strict state management ensured accurate rollbacks and reprocessing.
 
-## 2. Task Completion Rate
+### 2. Task Completion Rate
 
 **• Problem:** The agent incorrectly marked claims as ‘complete’ without conducting all necessary verifications.
 
 **• Solution:** Mandatory verification checklists and completion criteria were introduced to meet all regulatory requirements before finalizing claims.
 
-## 3. Number of Human Requests
+### 3. Number of Human Requests
 
 **• Problem:** The agent took on complex cases beyond its capability, such as experimental procedures or cases requiring coordination of benefits across multiple policies.
 
 **• Solution:** Stricter escalation protocols automatically route high-risk cases to human experts based on claim complexity and regulatory requirements.
 
-## 4. Token Usage per Interaction
+### 4. Token Usage per Interaction
 
 **• Problem:** Unnecessary inclusion of patient details in processing routine claims heightened privacy risks.
 
 **• Solution:** Strict data minimization protocols and context-cleaning practices were adopted to ensure that only essential protected health information is used
 
-## Outcomes
+### Outcomes
 
 The enhanced agent delivered:
 
@@ -1465,9 +1467,9 @@ At a mid-sized accounting firm, their deployed AI audit agent created unexpected
 
 • A growing backlog of partially completed audits requiring manual review What should have streamlined their operations was instead causing senior auditors to spend more time supervising the AI’s work than doing their specialized analysis. The firm needed to understand why its significant investment in AI wasn’t delivering the anticipated productivity gains.
 
-## Functionality
+### Functionality
 
-## The AI audit agent was designed to:
+### The AI audit agent was designed to:
 
 • Process various tax documents, from basic expense receipts to complex corporate financial statements.
 
@@ -1481,29 +1483,29 @@ At a mid-sized accounting firm, their deployed AI audit agent created unexpected
 
 • The system was integrated with the firm’s tax software and document management systems to access historical records and precedents.
 
-## Challenges
+### Challenges
 
 The team focused on three critical metrics to reshape their agent’s capabilities:
 
-## 1. Tool Success Rate
+### 1. Tool Success Rate
 
 **• Problem:** The agent struggled with document processing efficiency, especially with complex document hierarchies.
 
 **• Solution:** Implementation of structured document classification protocols and validation frameworks improved handling of complex documents.
 
-## 2. Context Window Utilization
+### 2. Context Window Utilization
 
 **• Problem:** The agent’s processing of tax histories in their entirety was suboptimal, often missing connections between related transactions.
 
 **• Solution:** Smart context segmentation was introduced, allowing the agent to focus on relevant time periods and maintain historical context. This enhanced the detection of subtle tax patterns.
 
-## 3. Steps per Task
+### 3. Steps per Task
 
 **• Problem:** The agent applied the same level of analysis intensity to all tasks, regardless of complexity.
 
 **• Solution:** Adaptive workflows were implemented to adjust analytical depth based on the complexity of the task.
 
-## Outcomes
+### Outcomes
 
 The refined capabilities of the AI agent led to:
 
@@ -1552,9 +1554,9 @@ At a boutique investment firm, their AI-enhanced analysis service was under scru
 
 This situation undermined the firm’s competitive edge of providing rapid market insights as analysts spent excessive time reformatting and verifying the AI’s outputs. The inability of the AI to adjust its analysis depth based on varying market conditions resulted in either overly superficial or unnecessarily detailed reports, compromising client confidence in the service.
 
-## Functionality
+### Functionality
 
-## The AI analysis agent was developed to:
+### The AI analysis agent was developed to:
 
 • Process multiple data streams, including market prices, company financials, news feeds, and analyst reports.
 
@@ -1564,29 +1566,29 @@ This situation undermined the firm’s competitive edge of providing rapid marke
 
 • The system was integrated with the firm’s trading platforms and research databases, providing real-time market intelligence.
 
-## Challenges
+### Challenges
 
 Through analyzing three crucial metrics, the team improved the AI agent’s performance:
 
-## 1. Total Task Completion Time
+### 1. Total Task Completion Time
 
 **• Problem:** The agent applied a uniform analysis depth across all stock types, regardless of their complexity.
 
 **• Solution:** Adaptive analysis frameworks based on stock characteristics were implemented to improve processing efficiency while maintaining insight quality.
 
-## 2. Output Format Success Rate
+### 2. Output Format Success Rate
 
 **• Problem:** Inconsistencies in how the agent presented market analysis for different user roles. Analysts and business managers received inappropriate levels of detail for their specific needs.
 
 **• Solution:** Role-specific output templates and better parsing of output requirements were introduced, enabling the agent to format its analyses appropriately for different audiences while maintaining analytical accuracy.
 
-## 3. Token Usage per Interaction
+### 3. Token Usage per Interaction
 
 **• Problem:** The agent inefficiently reprocessed entire documents for new queries, such as analyzing a company’s quarterly earnings report multiple times for related questions.
 
 **• Solution:** Improved memory management and progressive analysis techniques were adopted, allowing the agent to reuse relevant insights across related queries while ensuring analytical precision.
 
-## Outcomes
+### Outcomes
 
 The enhancements to the AI agent delivered:
 
@@ -1632,9 +1634,9 @@ A software development company implemented an AI coding assistant to enhance eng
 
 Developers experienced delays as the agent struggled with large codebases and provided irrelevant suggestions that failed to consider project-specific requirements. Additionally, rising infrastructure costs from inefficient resource usage further exacerbated the situation, prompting a need for transformative improvements to make the AI assistant a genuine productivity tool.
 
-## Functionality
+### Functionality
 
-## The AI coding assistant was designed to:
+### The AI coding assistant was designed to:
 
 • Analyze codebases to provide contextual suggestions, identify potential bugs, and recommend optimizations.
 
@@ -1644,31 +1646,31 @@ Developers experienced delays as the agent struggled with large codebases and pr
 
 • The system integrated with common development tools and version control systems, supporting developers throughout the development cycle.
 
-## Challenges
+### Challenges
 
 By optimizing three pivotal indicators, the team significantly enhanced the agent’s capabilities:
 
-## 1. LLM Call Error Rate
+### 1. LLM Call Error Rate
 
 **• Problem:** Frequent API timeouts when processing large code files and connection failures during peak usage.
 
 **• Solution:** Robust error handling, automatic retries, and request queuing mechanisms were implemented, greatly enhancing API call reliability and minimizing workflow disruptions.
 
-## 2. Task Success Rate
+### 2. Task Success Rate
 
 **• Problem:** Inconsistencies in the relevance and completeness of code suggestions. The agent sometimes provided overly complex rewrites for simple style fixes or inadequate details for required refactoring.
 
 **• Solution:** Standardized response templates for various code issues, including style guides, bug fixes, refactoring suggestions, and optimization recommendations, were introduced, making the agent’s suggestions more consistently actionable.
 
-## 3. Cost per Task Completion
+### 3. Cost per Task Completion
 
 **• Problem:** Inefficient resource allocation in debugging workflows, using the same computational power for minor and major tasks.
 
 **• Solution:** Tiered processing was implemented based on the complexity and scope of code changes, optimizing resource usage while maintaining high analysis quality.
 
-## Outcomes
+### Outcomes
 
-## The optimizations delivered:
+### The optimizations delivered:
 
 • Enhanced code analysis accuracy
 
@@ -1712,7 +1714,7 @@ Sales Ready        Nurture Track        Keep Warm
 
 A software development company implemented an AI lead scoring agent to optimize sales strategies. Despite the promise of enhancing lead qualification efficiency, the agent was initially ineffective, leading to misclassification of prospects and declining conversion rates. Sales representatives found themselves pursuing low-potential leads due to outdated or inaccurate scores, especially during peak times, which resulted in increased costs per qualified lead and compromised growth targets.
 
-## Functionality
+### Functionality
 
 • Evaluate data from multiple sources like website interactions, email responses, social media engagement, and CRM records to assess potential customers.
 
@@ -1722,37 +1724,37 @@ A software development company implemented an AI lead scoring agent to optimize 
 
 • Integrate with the company’s sales tools, providing sales representatives with prioritized lead lists and engagement recommendations.
 
-## Challenges
+### Challenges
 
-## 1. Token Usage per Interaction
+### 1. Token Usage per Interaction
 
 **• Problem:** The agent repetitively generated new analyses for similar company profiles instead of leveraging existing insights.
 
 **• Solution:** Implementation of intelligent pattern matching and context reuse improved processing efficiency while maintaining lead quality assessment accuracy.
 
-## 2. Latency per Tool Call
+### 2. Latency per Tool Call
 
 **• Problem:** Performance bottlenecks arose from sequential database querying patterns, causing delays.
 
 **• Solution:** Introduction of parallel processing and smart data caching transformed the agent’s analysis speed.
 
-## 3. Tool Selection Accuracy
+### 3. Tool Selection Accuracy
 
 **• Problem:** The agent inefficiently selected between similar analysis methods, using more computationally expensive tools for basic tasks.
 
 **• Solution:** Developing smarter selection criteria allowed the agent to match tool complexity with the analysis needs, using simpler tools for straightforward tasks and reserving intensive tools for complex cases.
 
-## Outcomes
+### Outcomes
 
-## • Faster prospect analysis processing
+### • Faster prospect analysis processing
 
 • Higher lead qualification accuracy
 
-## • Improved resource utilization efficiency
+### • Improved resource utilization efficiency
 
 These use cases reveal a crucial truth: **effective AI agents require careful measurement and continuous optimization.** As these systems become more sophisticated, the ability to measure and improve their performance becomes increasingly important.
 
-## Here’s a quick takeaway:
+### Here’s a quick takeaway:
 
 • Metric-driven optimization must align with business objectives
 
@@ -1776,15 +1778,15 @@ AI AGENTS FAIL
 & HOW TO FIX THEM
 </details>
 
-## CHAPTER 5 WHY MOST AI AGENTS FAIL & HOW TO FIX THEM
+### CHAPTER 5 WHY MOST AI AGENTS FAIL & HOW TO FIX THEM
 
 In the previous chapter, we looked at different metrics for evaluating our AI agents, namely along four core dimensions: Technical efficiency, Task Completion, Quality Control, and Tool interaction. In our journey, we’ve also seen how agents are powerful tools capable of automating complex tasks and processes with many frameworks that make it possible to build complex agents in a few lines of code. However, many AI agents fail to deliver the expected outcomes despite their potential.
 
 In this chapter, we’ll examine why agents fail, providing insights into common pitfalls and strategies to overcome them.
 
-# AI Agent Challenges and Solutions
+## AI Agent Challenges and Solutions
 
-## DEVELOPMENT ISSUES
+### DEVELOPMENT ISSUES
 
 Poorly Defined Prompts
 
@@ -1808,7 +1810,7 @@ Evaluation
 
 **ISSUES**
 
-## Difficult to Steer
+### Difficult to Steer
 
 • Specialized Prompts
 
@@ -1822,7 +1824,7 @@ Evaluation
 
 • Cloud-Based Solutions
 
-## Planning Failures
+### Planning Failures
 
 • Task Decomposition
 
@@ -1832,21 +1834,21 @@ Evaluation
 
 Refinement
 
-## Reasoning Failures
+### Reasoning Failures
 
 • Enhance Reasoning
 
-## Capabilities
+### Capabilities
 
 • Fine-Tune LLMs with Feedback
 
 • Use Specialized Agents
 
-## Tool Calling Failures
+### Tool Calling Failures
 
-## PRODUCTION ISSUES
+### PRODUCTION ISSUES
 
-## Guardrails
+### Guardrails
 
 • Rule-Based Filters & Validation
 
@@ -1854,7 +1856,7 @@ Refinement
 
 • Ethical & Compliance Frameworks
 
-## Agent Scaling
+### Agent Scaling
 
 • Scalable Architectures
 
@@ -1862,7 +1864,7 @@ Refinement
 
 • Monitor Performance
 
-## Fault Tolerance
+### Fault Tolerance
 
 • Redundancy
 
@@ -1870,7 +1872,7 @@ Refinement
 
 • Stateful Recovery
 
-## Infinite Looping
+### Infinite Looping
 
 • Clear Termination Conditions
 
@@ -1888,55 +1890,55 @@ VerificationLoops
 
 ![](images/page_80_image_0.jpg)
 
-# Development Issues
+## Development Issues
 
-## Poorly Defined Task or Persona
+### Poorly Defined Task or Persona
 
 A well-defined task or persona is essential for effectively operating your AI agents. It clarifies the agent›s objectives, constraints, and expected outcomes, ensuring that your agent can make appropriate decisions and perform effectively. Without it, agents may struggle to make appropriate decisions, leading to suboptimal performance.
 
-## Define Clear Objectives
+### Define Clear Objectives
 
 You should specify the goals, constraints, and expected outcomes for each agent.
 
-## Craft Detailed Personas
+### Craft Detailed Personas
 
 Develop personas that outline the agents role, responsibilities, and behavior for you.
 
-## Prompting
+### Prompting
 
 Use research-backed prompting techniques to reduce hallucinations for your agents.
 
-## Evaluation Issues
+### Evaluation Issues
 
 Evaluation helps you identify weaknesses and ensures your agents operate reliably in dynamic environments. However, evaluating agents› performance is inherently challenging. Unlike traditional software, where outputs can be easily validated against expected results, agents operate in dynamic environments with complex interactions, making it difficult for you to establish clear metrics for success.
 
-## Continuous Evaluation
+### Continuous Evaluation
 
 Implement an ongoing evaluation system to assess your agents performance and identify areas for improvement.
 
-## Use Real-World Scenarios
+### Use Real-World Scenarios
 
 Test your agents in real-world scenarios to understand their performance in dynamic environments.
 
-## Feedback Loops
+### Feedback Loops
 
 Incorporate feedback loops to allow for continuous improvement based on performance data.
 
-## LLM Issues
+### LLM Issues
 
-## Difficult to Steer
+### Difficult to Steer
 
 You can steer LLMs towards specific tasks or goals for consistent and reliable performance. Effective steering ensures that agents can perform their intended functions accurately and efficiently. LLMs are influenced by vast amounts of training data, which can lead to unpredictable behavior, and [fine-tuning](https://www.galileo.ai/blog/optimizing-llm-performance-rag-vs-finetune-vs-both) them for specific tasks requires significant expertise and computational resources.
 
-## Specialized Prompts
+### Specialized Prompts
 
 Use specialized prompts to guide the LLM toward specific tasks.
 
-## Hierarchical Design
+### Hierarchical Design
 
 Implement a hierarchical design where specialized agents handle specific tasks, reducing the complexity of steering a single agent. **(See Fig 5.1)**
 
-## Fine-Tuning
+### Fine-Tuning
 
 Continuously fine-tune the LLM based on task-specific data to improve performance.
 
@@ -1944,19 +1946,19 @@ Continuously fine-tune the LLM based on task-specific data to improve performanc
 
 Fig 5.1: Hierarchical design with specialized agents performing specific tasks
 
-## High Cost of Running
+### High Cost of Running
 
 Running LLMs, especially in production environments, can be prohibitively expensive. The computational resources required for inference, particularly for large models, can lead to high operational costs. This makes it difficult for organizations to scale their agent deployments cost-effectively.
 
-## Reduce Context
+### Reduce Context
 
 Agents can run for a while in their iterative loops. Introduce mechanisms to use as low context as possible to reduce the tokens.
 
-## Use Smaller Models
+### Use Smaller Models
 
 Where possible, use smaller models or distill larger models to reduce costs.
 
-## Cloud Solutions
+### Cloud Solutions
 
 Use cloud-based solutions to manage and scale computational resources efficiently. Design a serverless system to save wasting of resources. **(See Fig 5.2.)**
 
@@ -1964,7 +1966,7 @@ Use cloud-based solutions to manage and scale computational resources efficientl
 
 Fig 5.2: A serverless architecture where Lambda Controller makes intelligent decisions about request handling
 
-## Components of Fig 5.2
+### Components of Fig 5.2
 
 • The **SQS Queue** acts as our request buffer.
 
@@ -1982,19 +1984,19 @@ Fig 5.2: A serverless architecture where Lambda Controller makes intelligent dec
 
 ![](images/page_82_image_20.jpg)
 
-## Planning Failures
+### Planning Failures
 
 Effective planning is crucial for agents to perform complex tasks. Planning enables agents to anticipate future states, make informed decisions, and execute tasks in a structured manner. Without effective planning, agents may struggle to achieve desired outcomes. However, LLMs often struggle with planning, as it requires strong reasoning abilities and the ability to anticipate future states.
 
-## Task Decomposition
+### Task Decomposition
 
-## Multi-Plan Selection
+### Multi-Plan Selection
 
 Generate multiple plans and select the most appropriate one based on the context.
 
 Continuously refine plans based on new information and feedback.and scale computational resources efficiently. Design a serverless system to save wasting of resources. **(See Fig 5.2.)**
 
-## Reflection and Refinement
+### Reflection and Refinement
 
 Break down tasks into smaller, manageable subtasks.
 
@@ -2002,21 +2004,21 @@ Break down tasks into smaller, manageable subtasks.
 
 ![](images/page_83_image_10.jpg)
 
-## Reasoning Failures
+### Reasoning Failures
 
 Reasoning is a fundamental capability that enables agents to make decisions, solve problems, and understand complex environments. Strong reasoning skills are essential for agents to interact effectively with complex environments and achieve desired outcomes. LLMs lacking strong reasoning skills may struggle with tasks that require multi-step logic or nuanced judgment. **(See Fig 5.4)**
 
-## Enhance Reasoning Capabilities
+### Enhance Reasoning Capabilities
 
 Use prompting techniques like Reflexion to enhance the reasoning capabilities. Incorporate external reasoning modules that can assist the agent in complex decision-making processes. These
 
 modules can include specialized algorithms for logical reasoning, probabilistic inference, or symbolic computation.
 
-## Finetune LLM
+### Finetune LLM
 
 Establish training with data generated with a human in the loop. Feedback loops allow the agent to learn from its mistakes and refine its reasoning over time. You can use data with traces of reasoning that teach the model to reason or plan in various scenarios.
 
-## Use Specialized Agents
+### Use Specialized Agents
 
 Develop specialized agents that focus on specific reasoning tasks to improve overall performance.
 
@@ -2024,97 +2026,97 @@ Develop specialized agents that focus on specific reasoning tasks to improve ove
 
 ![](images/page_84_image_11.jpg)
 
-## Tool Calling Failures
+### Tool Calling Failures
 
-## One key benefit of agent abstraction
+### One key benefit of agent abstraction
 
 over prompting base language models is the ability to solve complex problems by calling multiple tools to interact with external systems and data sources. Robust tool calling mechanisms ensure agents can perform complex tasks by leveraging various tools accurately and efficiently. However, agents often face challenges in effectively calling and using these tools. Tool calling failures can occur due to incorrect parameter passing, misinterpretation of tool outputs, or failures in integrating tool results into the agent’s workflow.
 
-## Production Issues Guardrails
+### Production Issues Guardrails
 
-## domains such as healthcare,
+### domains such as healthcare,
 
 Guardrails help ensure that agents adhere to safety protocols and regulatory requirements. This is particularly important in sensitive finance, and legal services, where non-compliance can have severe consequences. Guardrails define the operational limits within which agents can function.
 
-## Implement rule-based filters and
+### Implement rule-based filters and
 
 validation mechanisms to monitor and control the actions and outputs of AI agents.
 
-## Content Filters
+### Content Filters
 
 Use predefined rules to filter inappropriate, offensive, or harmful
 
-## Define Clear Parameters
+### Define Clear Parameters
 
 Ensure that tools have well-defined parameters and usage guidelines for you.
 
-## Validate Tool Outputs
+### Validate Tool Outputs
 
 Implement validation checks to ensure that tool outputs are accurate and relevant.
 
-## Tool Selection Verification
+### Tool Selection Verification
 
 Use a verification layer to check if the tool selected is correct for the job.
 
 content. For example, content filters can scan the agent’s outputs for prohibited words or phrases and block or modify responses that contain such content.
 
-## Input Validation
+### Input Validation
 
 Before processing, inputs received by the agent must be validated to ensure they meet specific criteria. This can prevent malicious or malformed inputs from causing unintended behavior.
 
-## Action Constraints
+### Action Constraints
 
 Define constraints on the actions that agents can perform. For example, an agent managing financial transactions should have rules that prevent it from initiating transactions above a certain threshold without additional authorization.
 
 Incorporate human-in-the-loop mechanisms to provide oversight and intervention capabilities.
 
-## Approval Workflows:
+### Approval Workflows:
 
 Implement workflows where certain actions or outputs require human approval before execution. For example, an agent generating legal documents can have its drafts reviewed by a human expert before finalization.
 
-## Feedback Loops:
+### Feedback Loops:
 
 Allow humans to provide feedback on the agent’s performance and outputs. You can use this feedback to refine the agent’s behavior and improve future interactions.
 
-## Escalation Protocols:
+### Escalation Protocols:
 
-## Establish protocols for escalating
+### Establish protocols for escalating
 
 complex or sensitive tasks to human
 
-## operators. For example, if an agent
+### operators. For example, if an agent
 
 encounters a situation it cannot handle, it can escalate the issue to a human supervisor for resolution.
 
 Develop and enforce ethical and compliance frameworks to guide the behavior of AI agents.
 
-## Ethical Guidelines:
+### Ethical Guidelines:
 
 Establish ethical guidelines that outline the principles and values the agent must adhere to. These guidelines can cover areas such as fairness, transparency, and accountability.
 
-## Compliance Checks:
+### Compliance Checks:
 
 Implement compliance checks to ensure that the agent’s actions and outputs align with regulatory requirements and an agent handling personal data must comply with data protection regulations such as GDPR.
 
-## organizational policies. For example,
+### organizational policies. For example,
 
-## Audit Trails:
+### Audit Trails:
 
 Maintain audit trails that record the agent’s actions and decisions. This allows for retrospective analysis and accountability, ensuring that any deviations from ethical or compliance standards can be identified and addressed.
 
-## Agent Scaling
+### Agent Scaling
 
 Scaling agents to handle increased workloads or more complex tasks is a significant challenge. As the number of agents or the complexity of interactions grows, the system must efficiently manage resources, maintain performance, and ensure reliability.
 
-## Scalable Architectures
+### Scalable Architectures
 
 Design architectures that can efficiently manage increased workloads and complexity. Implement a microservices architecture where each agent or group of agents operates as an independent service. This allows for easier scaling and management of individual components without affecting the entire system.
 
-## Resource Management
+### Resource Management
 
 Integrate load balancers to distribute incoming requests evenly across multiple agents. This prevents any single agent service from becoming overwhelmed and ensures a more efficient use of resources.
 
-## Monitor Performance
+### Monitor Performance
 
 Implement real-time monitoring tools to track each agent’s performance. Metrics such as response time, resource utilization, and error rates should be continuously monitored to identify potential issues. **(See Fig 5.5)**
 
@@ -2122,19 +2124,19 @@ Implement real-time monitoring tools to track each agent’s performance. Metric
 
 ![](images/page_87_image_10.jpg)
 
-## Fault Tolerance
+### Fault Tolerance
 
 AI agents need to be fault-tolerant to ensure that they can recover from errors and continue operating effectively. Without robust fault tolerance mechanisms, agents may fail to handle unexpected situations, leading to system crashes or degraded performance. **(See Fig 5.6)**
 
-## Redundancy
+### Redundancy
 
 Deploy multiple instances of AI agents running in parallel. If one instance fails, the other instances can continue processing requests without interruption. This approach ensures high availability and minimizes downtime.
 
-## Automated Recovery
+### Automated Recovery
 
 Incorporate intelligent retry mechanisms that automatically attempt to recover from transient errors. This includes exponential backoff strategies, where the retry interval increases progressively after each failed attempt, reducing the risk of overwhelming the system. Develop self-healing mechanisms that automatically restart or replace failed agent instances.
 
-## Stateful Recovery
+### Stateful Recovery
 
 Ensure that AI agents can recover their state after a failure. This involves using persistent storage to save the agent’s state and context, allowing it to resume operations from the last known good state after a restart.
 
@@ -2142,19 +2144,19 @@ Ensure that AI agents can recover their state after a failure. This involves usi
 
 ![](images/page_88_image_10.jpg)
 
-## Infinite Looping
+### Infinite Looping
 
 Looping mechanisms are essential for agents to perform iterative tasks and refine their actions based on feedback. Agents can sometimes get stuck in loops, repeatedly performing the same actions without progressing toward their goals. **(See Fig 5.7)**
 
-## Clear Termination Conditions
+### Clear Termination Conditions
 
 Implement clear criteria for success and mechanisms to break out of loops.
 
-## Enhance Reasoning and Planning
+### Enhance Reasoning and Planning
 
 Improve the agent’s reasoning and planning capabilities to prevent infinite looping.
 
-## Monitor Agent Behavior
+### Monitor Agent Behavior
 
 Monitor agent behavior and adjust to prevent looping issues.
 
@@ -2170,7 +2172,7 @@ That said, remember that building effective agents is an iterative process.
 
 Always start small, test thoroughly, and gradually expand your agent’s capabilities as you learn from real-world usage. Pay special attention to the fundamentals we’ve covered— from clear task definition and evaluation to proper planning and reasoning capabilities. This will help you establish a strong foundation when you begin to experiment with your AI agents.
 
-## Glossary
+### Glossary
 
 | Term | Description |
 | --- | --- |

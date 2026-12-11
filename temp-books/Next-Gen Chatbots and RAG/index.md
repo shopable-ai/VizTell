@@ -1,4 +1,4 @@
-# Next-Gen Chatbots & RAG From Zero to Hero: Architect Chatbots & Autonomous Agents with LangChain using advanced RAG & Vector Databases for Highly Accurate, ... AI Engineering From Zero to Hero. Book 3)
+# Next-Gen Chatbots & RAG: From Zero to Hero
 
 ![](assets/image_rsrc4FP.jpg)
 

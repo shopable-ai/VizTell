@@ -2,13 +2,13 @@
 
 ![Cover: Agentic AI For Dummies, 1st Edition by Pam Baker](assets/cover.jpg)
 
-# Agentic AI For Dummies®
+# Agentic AI For Dummies
 
-### To view this book's Cheat Sheet, simply go to [www.dummies.com](http://www.dummies.com) and search for “Agentic AI For Dummies Cheat Sheet” in the Search box.
+#### To view this book's Cheat Sheet, simply go to [www.dummies.com](http://www.dummies.com) and search for “Agentic AI For Dummies Cheat Sheet” in the Search box.
 
 <nav epub:type="lot">
 
-## List of Tables
+### List of Tables
 
 1.  Chapter 2
     1.  TABLE 2-1 Interacting with GenAI versus Agentic AI
@@ -31,7 +31,7 @@
 
 <nav epub:type="loi">
 
-## List of Illustrations
+### List of Illustrations
 
 1.  Chapter 1
     1.  FIGURE 1-1: A screenshot of ChatGPT chatbot user interface.
@@ -64,7 +64,7 @@
 
 <nav class="guideList" epub:type="landmarks" id="guide">
 
-## Guide
+### Guide
 
 1.  Cover
 2.  Table of Contents
@@ -79,7 +79,7 @@
 
 <nav class="pageList" epub:type="page-list" hidden="hidden" id="pages" role="doc-pagelist">
 
-## Pages
+### Pages
 
 1.  iii
 2.  iv
@@ -435,7 +435,7 @@ Library of Congress Control Number is available from the publisher.
 
 ISBN 978-1-394-37960-6 (pbk); ISBN 978-1-394-37962-0 (ebk); ISBN 978-1-394-37961-3 (ebk)
 
-# Introduction
+## Introduction
 
 As of early 2025, industry consensus estimates that 115 to 180 million individuals worldwide have been using artificial intelligence (AI) on a daily basis, and you probably have encountered it yourself. Maybe you asked a chatbot to write an e-mail for you, or you used an AI image generator to make a funny picture of your dog in a spacesuit or to make changes to a photo you took with your phone. That kind of AI — which generates text, images, or sound from nothing more than your spoken or typed command — is called *Generative AI* (GenAI), and it’s been all the rage since late 2022.
 
@@ -448,7 +448,7 @@ Think of the difference between GenAI and Agentic AI this way:
 
 Welcome to the age of Agentic AI. Buckle up. It’s going to be an interesting ride!
 
-## About This Book
+### About This Book
 
 The shift from AI output (GenAI) to AI action (Agentic AI) is a huge technological feat on par with the autonomous cars available now, and these technologies share many similar risks and opportunities. Agentic AI can schedule tasks, run experiments, optimize business decisions, or help you shop online, for example. And it can do all of that without you having to hold its hand every step of the way.
 
@@ -469,7 +469,7 @@ To make the content more accessible, I divide it into five parts:
 - **Part 4: Exploring Myths and Realities:** Here are the facts about what Agentic AI is and isn’t, whether it has agency, and what amount of upskilling you need to keep pace
 - **Part 5: The Part of Tens:** This section gets right to the point of unexpected surprises now and 10 years from now, and it gives you a list of things that Agentic AI is absolutely terrible at doing
 
-## Foolish Assumptions
+### Foolish Assumptions
 
 I wrote this book for anyone who wants to understand and use AI agents and Agentic AI systems in their work and daily life, as well as to prepare for inevitable changes that this technology will introduce. This book is written for professionals, not programmers. To get value from this book, you do ***not*** need
 
@@ -485,7 +485,7 @@ But I do make certain assumptions about the book’s audience (you) as a practic
 - You have at least a basic level of comfort and skill in working with computing devices, browsers, and web applications.
 - You’re smart and pressed for time, so you want all meat and no fluff in a fast and easy read. (I hope I hit that mark for you with this *For Dummies* book.)
 
-## Icons Used in This Book
+### Icons Used in This Book
 
 Throughout this book, icons in the margins highlight certain types of valuable information that call out for your attention. Here are the icons that you might encounter and a brief description of each.
 
@@ -497,11 +497,11 @@ Throughout this book, icons in the margins highlight certain types of valuable i
 
 ![Warning](assets/warning.png) This icon warns you of a stumbling block or danger that may not be obvious to you until it’s too late. Please make careful note of warnings.
 
-## Beyond the Book
+### Beyond the Book
 
 In addition to the abundance of information and guidance related to Agentic AI in this book, you get access to even more help and information online. Check out this book’s online Cheat Sheet: Just go to [`www.dummies.com`](http://www.dummies.com) and enter “Agentic AI For Dummies Cheat Sheet” in the Search text box. Press Enter, and a link to the Cheat Sheet pops up in the results.
 
-## Where to Go from Here
+### Where to Go from Here
 
 This is a reference book, so you don’t have to read it cover to cover (unless you want to soak in all the new information all at once). Also, feel free to read the chapters in any order. Each chapter is designed to stand alone, meaning you don’t have to know the material in preceding chapters to understand the chapter that you’re reading. Start anywhere and finish when you feel you have all the information that you need for whatever task you have on hand.
 
@@ -516,7 +516,7 @@ Here are a few specific tips on where to find the info particularly interesting 
 
 Part 1
 
-# Understanding Agentic AI
+## Understanding Agentic AI
 
 IN THIS PART …
 
@@ -527,7 +527,7 @@ IN THIS PART …
 
 Chapter 1
 
-# Introducing Agentic AI
+## Introducing Agentic AI
 
 IN THIS CHAPTER
 
@@ -547,7 +547,7 @@ Put in a simpler way, GenAI is all talk, and Agentic AI is all action.
 
 This chapter explores what defines an AI as agentic, how it differs from other AI types, and the foundational elements required to recognize such a system. Further, this chapter presents two examples of profound disruptions that Agentic AI brings: the rise of the AI web and the shift from e-commerce to A-commerce.
 
-## Defining Agentic AI
+### Defining Agentic AI
 
 *Agentic AI* is a type of artificial intelligence that can act on its own to achieve goals, instead of just waiting for prompts from a human. It doesn’t just respond to a human’s commands at every step. It can decide what steps to take, make plans, change its approach if something doesn’t work, keep track of what it learns along the way, and reflect on its performance so that it can improve.
 
@@ -555,7 +555,7 @@ The word *agentic* comes from *agent,* meaning that the AI behaves like an agent
 
 This isn’t the AI of scary science fiction stories. However, technology experts widely view Agentic AI as a critical stepping stone on the path toward artificial general intelligence (AGI; the form of AI depicted in scary science fiction stories) and possibly the *technological singularity* — or simply *the singularity* — a hypothetical future point at which artificial intelligence surpasses human intelligence in a way that leads to unpredictable, rapid, and irreversible changes in society and technology.
 
-### Moving toward AGI with Agentic AI
+#### Moving toward AGI with Agentic AI
 
 By enabling systems to reason, plan, reflect, and take initiative across changing environments, Agentic AI helps bridge the gap between today’s highly specialized models and the broad, self-directed intelligence that systems need to realize AGI.
 
@@ -569,19 +569,19 @@ However, Agentic AI and more autonomous systems bring us a step closer to the ki
 
 ![Remember](assets/remember.png) Agentic AI is not only a technical milestone in the evolution toward AGI, but also a pivotal moment in which to decide what kind of AI future humanity will build.
 
-### Noting that agentic systems already exist
+#### Noting that agentic systems already exist
 
 Developers often design Agentic AI to handle complex, multi-step processes, such as managing projects, conducting research, or solving technical problems. These systems can include tools such as memory (to track what’s already been done), reasoning engines (to decide what makes the most sense), and planning modules (to map out steps and sequences). Although these systems aren’t really human-like or conscious, they’re moving closer to becoming trusted aides to the people using them.
 
 ![Tip](assets/tip.png) Despite the advances made so far in the development of Agentic AI, it’s an emerging technology; people will likely take some time before they accept this technology as a routine entity in their work and daily lives.
 
-## Reasoning as AI’s Way Forward
+### Reasoning as AI’s Way Forward
 
 Whether people consciously recognize it (or not), instinct often drives them to fear an AI’s ability to reason independently. This fear stems from the understanding that the capacity to reason has long defined humanity’s unique position at the top of the natural order.
 
 If machines can also reason, the thinking goes, they could eventually become intellectually superior to humans, creating an unnatural hierarchy of reason. That perceived loss of uniqueness threatens the intrinsic value of being human and may also feel like a challenge to humanity’s place as both the observer and steward of the natural world around them.
 
-### Exploring philosophy, reason, and fear
+#### Exploring philosophy, reason, and fear
 
 The instinctive fear of being knocked from nature’s top spot is rooted deep in humanity’s collective history. Across time, people have moved through this line of thinking:
 
@@ -595,7 +595,7 @@ The instinctive fear of being knocked from nature’s top spot is rooted deep in
 
 I generalize and minimize the description of philosophy because this is a book about AI’s ability to reason — or lack thereof — and not about philosophy. But I bring philosophy to your attention so that you can see the root of humanity’s unease. AI threatens not just to imitate human reason but to redefine it. That’s the source of both the fear and the fascination, and the devilishly desirable urge to build something that can reason as we do, perhaps even better.
 
-### Putting AI reasoning into perspective
+#### Putting AI reasoning into perspective
 
 In the beginning — which is to say, a few years ago, when ChatGPT became a household word, and not decades ago, when Generative AI (GenAI) became a thing — the public wasn’t sure what to make of the tool. But thoughts immediately turned to the deduction that if AI is intelligent, then it must be like (or even better than) humans, and therefore both capable of reasoning and inherently evil. Right? Never mind that various levels of intelligence, cleverness, and reasoning exist, some of which barely blip on the scale between instinct and thinking.
 
@@ -603,7 +603,7 @@ Although creators and marketers of GenAI models have heavily promoted their syst
 
 <aside>
 
-# EXPERIENCING THE ILLUSION OF THINKING
+## EXPERIENCING THE ILLUSION OF THINKING
 
 In June 2025, Apple (a technology giant) published a research paper from its Machine Learning Research team titled (in short) “The Illusion of Thinking,” which systematically evaluated large language models (LLMs) and large reasoning models (LRMs) by using controlled puzzle environments and specialized datasets. The findings felt like an earthquake under the feet of AI designers. The groundbreaking study revealed critical limits in the reasoning capabilities of today’s AI systems. In short, the researchers found that LLMs and LRMs don’t really “think.” They simply recognize patterns and imitate the steps of reasoning rather than truly understanding what they’re doing.
 
@@ -617,13 +617,13 @@ The path to truly autonomous AI agents is still blocked by basic limitations (su
 
 ![Tip](assets/tip.png) Don’t confuse reasoning behavior with reasoning ability. When an AI explains its steps or thinks aloud, it’s not actually reasoning. It’s replaying patterns from training data that look like reasoning. True reasoning means understanding cause and effect, spotting breaks in logic, and adapting on the fly. These are things today’s AI still can’t do (at least not yet).
 
-### Recognizing the operational challenges of Agentic AI
+#### Recognizing the operational challenges of Agentic AI
 
 Beyond reasoning limitations, Agentic AI systems face substantial technical and operational challenges that complicate real-world deployment. Agentic AI architectures are complex and require robust infrastructure, sound data governance, and seamless interoperability with existing systems to function at scale. (Flip to Chapter 3 for more about the components that Agentic AI requires.)
 
 Orchestrating multi-agent workflows, maintaining accuracy, and managing variability remain major technical hurdles. For Agentic AI systems to reach their full potential, designers and developers must overcome both reasoning gaps and practical constraints. Anything short of genuine autonomy is likely to appear as a connected series of specialized (but conventional) AI models, coordinated to perform tasks together rather than truly acting on their own.
 
-## Differentiating between AI Agents and Agentic AI
+### Differentiating between AI Agents and Agentic AI
 
 The two terms *AI agents* and *Agentic AI systems* are often used interchangeably in discussions about artificial intelligence, but they actually describe different concepts that share overlapping features. Understanding their differences can help clarify the different types of AI that exist today and where they might be headed as they evolve toward more capable and autonomous systems:
 
@@ -634,7 +634,7 @@ Apple 2025 research study, “The Illusion of Thinking: Understanding the Streng
 
 ![Technical stuff](assets/technicalstuff.png) For Agentic AI systems, Apple’s study points toward several potential directions for improvement. These include hybrid neurosymbolic architectures (which combine neural networks’ pattern-recognition strengths with symbolic reasoning’s logic and structure) and the use of advanced datasets such as GSM-Symbolic to better evaluate and train reasoning skills. The study also introduces Twisted Sequential Monte Carlo (TSMC), a technique for improving multi-step reasoning and inference. It is an approach that could be particularly valuable for agentic systems striving for higher autonomy, whether that autonomy is designed in or gradually self-emerges through adaptation.
 
-### Meeting examples of agents and agentic systems
+#### Meeting examples of agents and agentic systems
 
 Examples of AI agents include chatbots such as ChatGPT ([`www.chatgpt.com`](http://www.chatgpt.com); see Figure 1-1), recommendation systems that suggest what to watch or buy, or simple robotic agents, such as a Roomba vacuum cleaner. These agents typically have a narrow scope and focus on well-defined tasks with limited adaptability to new contexts.
 
@@ -665,7 +665,7 @@ Other examples of Agentic AI systems include autonomous supply chain management 
 
 FIGURE 1-3: A screenshot of an AI agent pixie that offers a free landing-page generator.
 
-### Seeing what agents and Agentic AI systems have in common
+#### Seeing what agents and Agentic AI systems have in common
 
 Although I define AI agents and Agentic AI systems earlier in this chapter (see the section “Differentiating between AI Agents and Agentic AI”), it’s worth restating for clarity’s sake that the term *AI agent* is broader than either Agentic AI or GenAI tools. Using the term doesn’t automatically imply that an AI agent is agentic or generative when in fact it could be neither but instead a different type of AI altogether. In this book, AI agent means any software entity that can perceive its environment, make decisions, and take actions toward a goal, with or without direct human control.
 
@@ -677,7 +677,7 @@ By design, both AI agents and Agentic AI systems can
 - **Achieve specific objectives.** A virtual assistant (an AI agent) aims to answer questions accurately, while an Agentic AI system for urban planning seeks to optimize traffic flow across an entire city.
 - **Leverage AI technologies,** such as machine learning, natural language processing (NLP), and/or rule-based systems. Large language models (LLMs), for example, can power both a conversational AI agent and components of an Agentic AI system.
 
-### Recognizing the distinctions between agents and Agentic AI systems
+#### Recognizing the distinctions between agents and Agentic AI systems
 
 Although AI agents and Agentic AI systems have similarities (see the preceding section), you can find marked differences, as well. Here are some examples:
 
@@ -691,7 +691,7 @@ Although AI agents and Agentic AI systems have similarities (see the preceding s
   - *AI agents:* Work well as customer support chatbots, shopping and other recommendation systems, simple automation (of data entry or appointment scheduling, for example), and robotic process automation (RPA).
   - *Agentic AI systems:* Can optimize supply chains (to increase efficiency and reduce costs), support healthcare decision-making (providing patient data analysis and actionable insights for treatment), do scientific research (for handling large datasets and predicting outcomes), and manage smart cities (including optimizing transportation services and urban planning).
 
-## Mapping the Path from Prompt Engineering to AI Autonomy
+### Mapping the Path from Prompt Engineering to AI Autonomy
 
 The path from prompt engineering to AI autonomy doesn’t involve outright replacement of one by the other, but an evolving relationship (which I talk about in Chapter 4). You’ll still need foundational prompting skills to work with increasingly intelligent systems. While AI becomes more *agentic* (that is, autonomous), the role of human input shifts in its focus, but not in its value.
 
@@ -703,7 +703,7 @@ Further, prompts will remain the primary interface for you (and other humans) to
 
 Simply put, prompting isn’t just for humans’ use when talking to AI; it’s one of the key ways that AI components use to talk to each other inside modern Agentic AI systems.
 
-### Engineering your prompts for successful AI interaction
+#### Engineering your prompts for successful AI interaction
 
 *Prompt engineering* involves crafting precise, contextual instructions for LLM-based agents and tools so that you get the results you want. You can use it in all kinds of applications, from content generation and coding, to research assistance, data transformation, and even tool automation. Prompt engineering teaches you how to use structured language to interact with and direct powerful GenAI systems. Think of good prompting like giving instructions to a very smart assistant who understands your language but still needs clarity and direction.
 
@@ -713,7 +713,7 @@ For example, an Agentic AI system for customer support might use a prompt *pipel
 
 ![Remember](assets/remember.png) Even AI that developers see as autonomous has no will, no self-awareness, and no inherent motivation to do anything. Humans must give AI a reason to act, even the over-industrious Agentic AI systems. Without a call to action and a cause to complete, any AI will sit idle for centuries.
 
-### Controlling AI system actions with effective prompting
+#### Controlling AI system actions with effective prompting
 
 Prompting gives you a way to guide and influence unpredictable systems and perhaps stop unsafe actions (which you can read more about in Chapter 7). Effective prompting can reduce hallucinations, align outputs with your intent, and promote safer, more ethical system behavior. As AI agents grow in autonomy, troubleshooting their behavior often involves analyzing their internal prompts and instruction chains to understand what went wrong. Users must have the necessary prompting skills to do this kind of work. Think of it as AI quality assurance or cognitive debugging.
 
@@ -721,19 +721,19 @@ In enterprise environments, prompt engineering goes even further. Organizations 
 
 In short, the ability to frame questions, shape outputs, and design workflows through prompts is a creative and strategic skill, not just a technical one, which remains critical in human-AI collaboration, no matter how autonomous AI becomes.
 
-### Viewing prompting as foundational
+#### Viewing prompting as foundational
 
 Ultimately, prompting acts as a core design layer in AI interaction and development. In the same way that knowing SQL doesn’t become irrelevant when databases get more complex, prompt engineering won’t disappear while AI becomes more autonomous. It will simply evolve into AI literacy and collaborative creativity for individual AI users.
 
 At the maker and enterprise levels, prompt engineers will likely evolve into AI system architects, agent behavior designers, and human-AI interaction specialists. The essential skill of translating human intentions into AI-understandable instructions remains fundamental, even as it operates at higher levels of abstraction and complexity. Chapter 8 dives into the potential changes to how people will work when they have Agentic AI in the picture.
 
-## The Budding Agentic AI Web
+### The Budding Agentic AI Web
 
 Today, the internet mostly reacts to what people ask it to do. You click a link, fill out a form, or type a question, and something responds. But in the near future, I predict that AI agents will start to do these things on their own — behind the scenes — based on what they know about your goals, habits, desires, and preferences.
 
 The idea of the Agentic AI web is the next big shift in how people use the internet. Essentially, the internet will transform into an environment where people rarely visit but where smart AI assistants work together and get things done for people. You can see that beginning to happen now as more people use AI rather than search engines to find information and rarely bother to go to the website or original source. Chapter 9 looks at the role Agentic AI will play in the online marketplace.
 
-### Expanding the duty of agents online
+#### Expanding the duty of agents online
 
 In the future, the AI agents won’t just live in one app or service; they’ll connect across websites, platforms, and tools. One agent might handle your schedule, another could manage your online shopping by acting as your personal shopper, and another might track job openings or negotiate a better deal with your ISP or streaming service on your behalf. The various agents can talk to each other, use tools, search the web, write e-mails, fill out forms, and even call APIs. They’ll take action largely on their own initiative and without needing you to hover over them.
 
@@ -741,7 +741,7 @@ So you won’t go to the internet to watch videos, listen to music, shop, or do 
 
 For example, suppose you ask an AI assistant to plan a trip. As part of an Agentic AI system, the assistant could pass tasks to other AI agents — one agent books flights, another checks traffic, and a third picks activities that it thinks you’d love to do. The AI agents work together smoothly to get the job done without further input from you.
 
-### Scaling up to a citywide, nationwide, and global reach
+#### Scaling up to a citywide, nationwide, and global reach
 
 A broader span of agent authority in the future could also scale up to big stuff, such as Agentic AI systems running cities, managing energy, or speeding up the impact of science by sharing discoveries globally. These AI agents could learn on their own, teaming up for large tasks, such as disaster relief or prevention perhaps by using drone data and weather updates to save lives from a disastrous storm.
 
@@ -752,7 +752,7 @@ For the internet to morph into this AI-run version of itself, it needs a few key
 
 ![Remember](assets/remember.png) The key components of an AI-run internet are still in their early days, but developers are addressing the issues of shared language and secure data while increasingly setting the stage for huge advances in autonomous AI operation.
 
-## Following the Shift to A-Commerce
+### Following the Shift to A-Commerce
 
 You probably won’t just get up one day to find that Agentic AI systems have completely restructured the internet into some alien digital landscape. Instead, you’ll likely note subtle changes in your online interactions first, followed by bigger leaps of disruption. Indeed, you likely noticed a few changes online already, especially in how you search for and consume information.
 
@@ -760,7 +760,7 @@ Online search used to be simple: You typed a few keywords into a search bar, got
 
 Now, instead of just returning links to source websites and a few paid ads, search engines serve up concise answers from AI responses. Today, you can commonly get conversational, direct answers to your query from an AI tool with nary a source cited.
 
-### Recognizing the fallibility of AI answers
+#### Recognizing the fallibility of AI answers
 
 Having AI provide concise answers can be dangerous because many users think all AI results are dependable, when in truth, they’re not. Even Perplexity AI, which routinely serves up sources with its narrative results, can lead you astray. Any AI can make up sources as easily as it can make up facts. Yes, I mean AI can outright lie to you about who said what and where and when. Source citations often aren’t worth the pixels used to display them.
 
@@ -768,7 +768,7 @@ Any AI outputs, even the summaries given on search engine results, need to be fa
 
 All told, that doesn’t provide much of a time saver or a convenient service, now does it? Still, it makes a step in the direction of A-commerce.
 
-### Reducing specific website interaction
+#### Reducing specific website interaction
 
 Online search results are changing fast. Even traditional search engines now place AI-generated summaries at the top of the page, ahead of the familiar list of website links that formerly defined search. The reason is simple: Competition for use and user trust is fierce. Tech companies are racing to make their AI systems the first stop for everything people want to know. As users increasingly accept these instant summaries instead of clicking through to source websites, overall web traffic is dropping across the board.
 
@@ -778,7 +778,7 @@ Adding insult to injury, while AI-powered summaries gather more eyeballs, the cl
 
 The tipping point will come when AI systems, not human users, handle most product discovery and purchasing decisions online. That moment marks the shift from e-commerce (electronic commerce) to A-commerce (short for autonomous commerce) where AI agents search, compare, negotiate, and even complete transactions on behalf of users.
 
-### Relying on personal AI shoppers
+#### Relying on personal AI shoppers
 
 Although e-commerce sees people browsing websites, comparing prices, and clicking a Buy button, A-commerce flips that model completely. In the A-commerce scenario, AI agents will act as your personal shoppers, deal hunters, and decision-makers by handling the shopping process for you based on your goals, desires, preferences, and budget. Agents may even purchase the items for you — using your credit card, of course — and have the item sent to you. All of that shopping and buying may happen with you doing little more than expressing an interest or intent to buy an item or service.
 
@@ -791,7 +791,7 @@ To better help you imagine how this AI shopping agent will work, consider the fo
 
 In short, A-commerce is the next evolution in online commerce, where AI agents handle purchasing decisions, product research, and transaction completion on behalf of you, your family, or your company. This shift will create profound changes in how SEO strategies and websites must evolve.
 
-### Optimizing commerce sites for AI
+#### Optimizing commerce sites for AI
 
 Traditional SEO and websites target traditional search engine rankings to increase visibility before people who are interested in buying their products or services, but A-commerce requires optimizing for AI agents that make purchasing decisions without a person looking at any of their wares. So site designers need to structure content for AI comprehension, rather than solely for human readability. Sites need to present product information in formats that AI agents can easily parse, compare, and evaluate.
 
@@ -806,7 +806,7 @@ Consider these factors that can reshape the content of commerce-related websites
   - You and other users may even make custom stipulations for their AI assistants, for example, by excluding suppliers based on political affiliations, DEI policies, or sustainability practices. Understanding how different AI agents make purchasing decisions will become a core SEO competency.
 - **Updating content in real-time:** A-commerce operates at machine speed, requiring SEO strategies that can adapt instantly to changing inventory, pricing, and demand patterns. Traditional static optimization approaches (such as periodic keyword tuning or quarterly content refreshes) will become less effective because AI agents will expect current, verifiable information for decision-making. AI agents may even ignore or down-rank websites, vendors, or service providers if their data appears out-of-date by even a few minutes, especially in fast-moving markets like travel, logistics, or retail.
 
-### Navigating the transition to A-commerce
+#### Navigating the transition to A-commerce
 
 Ultimately, the transition to A-commerce won’t eliminate SEO, but it will transform it into a more technical, data-driven discipline, focused on AI agent behavior, rather than human search patterns. Success will require understanding both traditional search optimization and the decision-making processes of AI systems that increasingly mediate between consumers and commerce platforms.
 
@@ -816,7 +816,7 @@ Over time, the widespread use of AI agents could radically reduce people’s dai
 
 Chapter 2
 
-# Peeking Inside the AI Agent Mind
+## Peeking Inside the AI Agent Mind
 
 IN THIS CHAPTER
 
@@ -836,11 +836,11 @@ AI developers and engineers create Agentic AI to act autonomously in its pursuit
 
 In this chapter, you can discover how these AI agents plan their actions, communicate with each other, and execute tasks. You can also get a comparison of the capabilities of Generative AI (GenAI) and Agentic AI, and a better understanding of the mechanics behind this rapidly evolving technology.
 
-## Linking the Fundamental Building Blocks
+### Linking the Fundamental Building Blocks
 
 AI developers and engineers construct Agentic AI systems from interconnected components that work together. But even with all this advanced automation, Agentic AI can’t function alone. Human planning and oversight create the foundation not only in the developmental and task assignment phases, but throughout the Agentic AI’s existence. Developers design and build agent workflows, define roles, create feedback loops, choose the right tools, and set safety boundaries. They also determine how agents access knowledge and when to involve humans in the loop.
 
-### Identifying Agentic AI building blocks
+#### Identifying Agentic AI building blocks
 
 The Agentic AI system’s core includes several key building blocks that collectively enable AI agents to operate with purpose and autonomy. These building blocks include
 
@@ -868,7 +868,7 @@ The Agentic AI system’s core includes several key building blocks that collect
 
 - **Communication and coordination:** Agents need to share updates, delegate subtasks, resolve conflicts, and sync progress within themselves and with other agents in the system. Agentic AI systems achieve this sharing by using frameworks that enable messaging, state management, and collaborative decision-making, among other capabilities.
 
-### Enter the overseers
+#### Enter the overseers
 
 Without good planning and oversight, agentic systems can fail, suffer from model drift, or even create unsafe and disastrous events in the real world. After all, these systems aren’t like yesterday’s chatbots, prompted to perform on command and on task. These AI agents act largely on their own initiative.
 
@@ -876,7 +876,7 @@ Before you panic over AI agent autonomy, think about horses that are trained to 
 
 ![Remember](assets/remember.png) Although Agentic AI can carry out tasks autonomously, it relies on human design and oversight — as well as interactions with the right technologies — to truly function effectively and responsibly.
 
-## Exploring Reasoning, Memory, and Goal Setting
+### Exploring Reasoning, Memory, and Goal Setting
 
 In this section of the chapter, I talk about how Agentic AI systems think, remember, and plan. In essence, Agentic AI systems use three cognitive processes that mimic human intelligence:
 
@@ -890,7 +890,7 @@ This mimicking of human thought processes is entirely new territory for machines
 
 Understanding how these machine-thinking processes work can help you grasp both the power and limitations of current AI agents.
 
-### Assessing Agentic AI reasoning
+#### Assessing Agentic AI reasoning
 
 *Agentic AI reasoning* refers to the system’s ability to process information, analyze situations, draw conclusions, and determine appropriate actions. This complex computational process can produce remarkably sophisticated problem-solving behavior.
 
@@ -914,7 +914,7 @@ But the AI reasoning capability doesn’t include other human abilities that peo
 
   ![Technical stuff](assets/technicalstuff.png) The *it factor* is the elusive spark of emotional authenticity and creative intuition that makes a performance feel alive. By contrast, machine-made music often lacks that essence. It may be technically flawless, but it *lies flat*, meaning the music fails to stir emotion or truly resonate with human hearing.
 
-#### Considering AI’s limited intelligence
+##### Considering AI’s limited intelligence
 
 The type of intelligence that AI seeks to replicate is *analytical intelligence,* which is the ability to analyze, evaluate, and manipulate information to solve problems and make decisions. However, AI doesn’t use the full breadth and scope of analytical intelligence components, which include critical thinking, logical reasoning, abstract thinking, and problem-solving.
 
@@ -924,13 +924,13 @@ Now, you may be thinking “Wait a minute! IBM’s AI won against expert players
 
 Narrow AI successes — such as chess wins — don’t provide proof that the AI can replicate the same level of success when solving general or disparate problems in varying conditions and without the benefit of a constrained environment. However, these successes do show that narrowly focused AIs are quite good at what they do. To this day, an AI specialized for a certain task can often outperform a general use model, but only within its intended scope.
 
-#### Recognizing its intentional design
+##### Recognizing its intentional design
 
 This idea of task specialization (see the preceding section) clarifies the design of Agentic AI systems that deploy multiple AIs; each agent is specialized to its part of the system’s overall mission. Because of this design, many people and companies place more value on employing Agentic AI than on simply evolving GenAI models to higher performance standards.
 
 The people using these technologies are betting that an orchestrated team of specialized AIs can outperform a general model with added capabilities for executing well-defined work processes. This may seem to be a safe bet, but Agentic AI is in its infancy, so the people and companies need to wait and see how well this team approach to autonomous specialized AI plays out before investing too heavily in it.
 
-### Evaluating Agentic AI memory
+#### Evaluating Agentic AI memory
 
 *Agentic AI memory* refers to its capability to store and recall past data and workflows that it can then use to inform present decisions and future predictions. People think of Agentic AI memory as working similarly to how a person remembers, which can help them understand the broader concept but doesn’t tell the whole story.
 
@@ -938,7 +938,7 @@ The people using these technologies are betting that an orchestrated team of spe
 
 In the absence of memory, every AI interaction would start from the beginning point with no awareness of what happened previously, and therefore, without benefit of the data gleaned from previous actions to draw upon. Consider how much you can enhance system performance just by making memory a capability. For example, agents can remember user preferences, refer back to earlier steps in a task, or adjust their behavior based on the outcome of a prior decision or a change in conditions. This is collectively referred to as the agent *learning over time*.
 
-#### Adding memory to a system’s design
+##### Adding memory to a system’s design
 
 Adding memory to an AI entails more than adding a device that has search functionality. Specialized technologies and tools support the Agentic AI memory by handling the storing, retrieving, and updating of information. (I talk about these types of tools in the section “Identifying Agentic AI building blocks,” earlier in this chapter.)
 
@@ -948,7 +948,7 @@ In platforms such as LangChain, memory modules such as ConversationBufferMemory 
 
 Agentic AI systems often pair vector databases, such as Pinecone or Facebook AI Similarity Search (FAISS), with memory modules to manage larger volumes of information. Vector databases can help an agent search across documents, chat history, or contextual knowledge quickly and efficiently. For example, an agent might use Pinecone to retrieve previous customer support tickets that are similar to the current inquiry, which can help the agent provide better answers based on past outcomes.
 
-#### Blending memory and reasoning in the design
+##### Blending memory and reasoning in the design
 
 More advanced agentic architectures use patterns such as *ReAct*, a term that’s short for *Reason+Act,* which blends memory with real-time reasoning. In this approach, the agent remembers previous actions taken and the results those actions produced. The agent can then use that information to make assessments and decisions to guide its next steps. This type of design can really provide a big advantage in flexibility and responsiveness in dynamic environments — where change happens continually — such as when an agentic system troubleshoots software or performs research in which outcomes change based on each interaction.
 
@@ -958,7 +958,7 @@ Similar to how Agentic AI can remember what it learned before, it can improve it
 
 The memory/reasoning blend also helps an agent complete complex tasks in which previous steps influence what happens much later. For example, if an agent is executing a marketing campaign, it must remember which assets are approved for public distribution and which are still in the draft stage.
 
-#### Getting (too) personal with memory
+##### Getting (too) personal with memory
 
 Agentic AI can remember who you are and distinguish your personal habits, goals, or preferences from those of a zillion other people with whom it may interact. This capability is called *personalization,* and because of memory and better context, Agentic AI can take personalization to a deeper level. Whether that extra insight makes the Agentic AI seem helpful, flattering, or creepy to you or your customers depends on how well the people who made the AI defined its mission and guardrails, as well as your or the end user’s perceptions, and not usually on the AI’s interpretation of its mission. But there are occasional exceptions.
 
@@ -969,7 +969,7 @@ And that potential creepiness factor brings us to the downsides of Agentic AI me
 
 In short, memory transforms an agent from a reactive tool to a more sophisticated and context-aware assistant. Memory bridges the gap between a routine, repetitive automation and sustained, intelligent support.
 
-### Grasping Agentic AI goal setting
+#### Grasping Agentic AI goal setting
 
 *Agentic AI goal setting* is the process that a developer or user uses to give the agent direction. Goals can be simple or complex. Instead of following explicit step-by-step instructions — like GenAI models do when creating content in reaction to your prompts GenAI — Agentic AI agents interpret broader objectives and determine what specific outcomes to pursue on their own.
 
@@ -980,7 +980,7 @@ Agentic AI systems typically organize their goals in hierarchical structures and
 
 ![Warning](assets/warning.png) Goal setting is a key function that enables AI systems to operate more autonomously in complex, dynamic environments. But the autonomy can raise serious concerns in relation to *business alignment* (adherence to business-wide policies and goals) and keeping the AI agents’ actions safe and beneficial for humans. That’s why, at least for the foreseeable future, Agentic AI systems must have human oversight and are currently more likely to be semi-autonomous — except for a few restricted use cases (for example, automated stock trading that follows strict rules without human input, factory robots with limited actions, or self-adjusting climate control systems of little consequence).
 
-## Understanding Adaptive Behavior and Self-Directed Learning
+### Understanding Adaptive Behavior and Self-Directed Learning
 
 What sets Agentic AI apart from other forms of AI and AI systems is its adaptive behavior. By *adaptive behavior,* I mean that the AI can self-modify its actions based on changing conditions, updated information, or previous failed attempts to reach a goal. This capability is a distinct departure from rule-based AI systems that follow a fixed sequence of programmed steps, regardless of context, conditions, or outcomes.
 
@@ -988,7 +988,7 @@ What sets Agentic AI apart from other forms of AI and AI systems is its adaptive
 
 Together, the capabilities of adaptive behavior and self-directed learning make Agentic AI more useful than an AI that simply executes instructions. In these systems, the agents are adjusting, optimizing, and sometimes even innovating within the scope of their respective assignments. In short, Agentic AI evolves on the fly and of its own initiative.
 
-### Dissecting adaptive behavior
+#### Dissecting adaptive behavior
 
 Adaptive behavior enables an AI agent to evaluate progress toward its goal, assess whether its current strategy is working, and pivot to an alternative approach, if needed. This flexibility makes AI infinitely more useful in many real-world applications (such as customer service, logistics, and healthcare diagnostics) where new variables often emerge mid-task.
 
@@ -997,7 +997,7 @@ Adaptive behavior enables an AI agent to evaluate progress toward its goal, asse
 - **The AI's capacity to recognize patterns in its successes and failures:** It can then use those pattern insights to refine its approach. An agent constantly compares the current state of the task to the desired outcome. If it detects a mismatch, the agent can adjust its plan or tactics accordingly. It doesn’t need to restart the entire process or be reprogrammed manually.
 - **A combination of memory, world modeling, and planning capabilities:** Memory allows the agent to remember prior actions, decisions, and outcomes. World modeling helps it simulate possible future scenarios and choose the best path based on logical reasoning. Planning enables the agent to restructure tasks, reprioritize steps, or incorporate new information into its execution strategy.
 
-### Delving into self-directed learning
+#### Delving into self-directed learning
 
 In Agentic AI systems, self-directed learning takes adaptive behavior even further by enabling AI systems to identify what they need to learn without explicit human guidance. Rather than training on a fixed data set and then deploying unchanged, these systems actively seek out new information and experiences that help them improve their performance. For example, an agent might notice gaps in data when trying to answer certain types of questions, then autonomously seek out relevant academic papers or databases to fill those gaps.
 
@@ -1009,7 +1009,7 @@ Self-directed learning involves sophisticated mechanisms for identifying learnin
 
 This learning process might involve experimenting with different approaches to see what works best, seeking out specific types of data or feedback, or even identifying entirely new domains of knowledge that could enhance its effectiveness.
 
-#### Learning more than new information
+##### Learning more than new information
 
 In more experimental Agentic AI systems, agents may autonomously refine workflows by testing various methods. After monitoring the success of each, the agent selects the most effective strategy for future tasks. For instance, an agent performing market research might test several search strategies, such as querying academic sources, aggregating real-time news feeds, or scanning social media. It then prioritizes the most accurate or relevant method going forward.
 
@@ -1018,7 +1018,7 @@ In addition to workflow, meta-learning can affect other components of how the Ag
 - **Require Agentic AI to develop better goal-setting and planning strategies.** The system learns not just how to achieve specific goals, but how to set more effective goals in the first place. The system can then apply the resulting meta-insights across all future goal-setting activities to improve autonomous planning.
 - **Enable Agentic AI to develop better communication and collaboration strategies.** For example, the agent may discover that certain types of explanations work better for technical versus non-technical audiences, or that specific approaches to negotiation are more effective in different cultural contexts. In these and other cases, the AI can apply those discoveries or lessons across the board. In other words, these meta-insights then guide its behavior in future interactions, too.
 
-#### Examining other aspects of meta-learning
+##### Examining other aspects of meta-learning
 
 *Temporal aspects* of meta-learning in Agentic AI — by which I mean that the system learns to balance immediate performance with long-term learning objectives — can really accelerate the agent’s overall intelligence and adaptability. The agent can have a sophisticated ability to determine when accepting short-term inefficiency is worthwhile to achieve long-term improvement. A calculation of this nature involves developing strategies for maintaining multiple learning processes. It also requires the agent to simultaneously make quick tactical adjustments for immediate needs while pursuing slower strategic learning to adapt to future capabilities.
 
@@ -1029,7 +1029,7 @@ In addition to workflow, meta-learning can affect other components of how the Ag
 - **Analyzes further** to diagnose the sources of deteriorating performance and test potential remedies. To correct the issue, the agent may develop new analytical approaches or adjust the weighting of key factors before proceeding to validation.
 - **Validates improvements** through rigorous *backtesting* (which bases changes on historical data) and simulated trading to ensure that incorporating new data patterns genuinely enhances performance rather than merely overfitting the agent to past data. Only after demonstrating consistent accuracy and stability does the agent reintegrate the updated strategy into active trading operations.
 
-## Directing Agentic AI
+### Directing Agentic AI
 
 If you read the earlier sections of this chapter, you may wonder how you can instruct Agentic AI agents or systems to do your bidding. Prompting comes to mind, I’m sure. But that’s not the answer — at least not entirely.
 
@@ -1042,7 +1042,7 @@ In any case, you don’t want to just give Agentic AI your high-level objective 
 - **Background information:** Including an explanation of constraints and preferences, and clarification about what resources the agent can or cannot access.
 - **Defined success criteria that go beyond simple task completion:** For example, you can offer your expectations regarding quality standards and strategic alignment with business goals.
 
-### Talking it over with Agentic AI
+#### Talking it over with Agentic AI
 
 An example of an interaction between you and Agentic AI might look like this:
 
@@ -1055,7 +1055,7 @@ After you give the agent the go-ahead, it then begins its work autonomously or s
 
 ![Remember](assets/remember.png) Some agentic systems lean on their memory components to streamline their work on this mission. Others may rely on real-time reasoning to resolve ambiguities or fill in missing pieces. What’s most striking is how they don’t just follow a script; they improvise. If a source is missing, they look for alternatives. If data is inconsistent, they can flag the issue for you and may even recommend how to resolve it.
 
-### Continuing direction over the AI’s work
+#### Continuing direction over the AI’s work
 
 After setting the Agentic AI agent on an agreed-upon path (see the preceding section), you still have work to do. At key decision points, the agent pauses its work and asks for a decision and/or permission to proceed. These intermittent interactions might look like this:
 
@@ -1066,7 +1066,7 @@ After setting the Agentic AI agent on an agreed-upon path (see the preceding sec
 
 ![Tip](assets/tip.png) Answer interim queries from the AI agent however you want so that the agent knows how to proceed from there. This back-and-forth interaction between you and the agent transforms AI from a passive tool (that responds to queries) into an active collaborator (that assists in solving problems).
 
-### Completing the mission and next steps
+#### Completing the mission and next steps
 
 The level of oversight that you want or need with Agentic AI varies depending on the task, the risks, and your preferences. Some people prefer a hands-on role, requiring the agent to check in frequently, while others are comfortable letting the agent proceed without interruption and only want the agent to notify them when it has the final product ready.
 
@@ -1077,7 +1077,7 @@ After the agent believes that it has reached the mission goal, it delivers the o
 - Would you like me to format this as a presentation?
 - Should I schedule a meeting with the top vendor I identified and prepare a list of items for you to discuss?
 
-### Interacting with GenAI and Agentic AI
+#### Interacting with GenAI and Agentic AI
 
 GenAI and Agentic AI have several key differences in the way that you communicate with them:
 
@@ -1096,7 +1096,7 @@ Table 2-1 offers a concise look at the differences in interactions.
 
 TABLE 2-1 Interacting with GenAI versus Agentic AI
 
-## Combining Generative Abilities and Real-Time Decision-Making
+### Combining Generative Abilities and Real-Time Decision-Making
 
 In this chapter and throughout this book, I compare Agentic AI to GenAI to more easily explain how Agentic AI works and differs from the more familiar and very popular Generative AI models and tools. But in practical use, you don’t have to choose only one type of AI. Agentic AI isn’t replacing GenAI. It’s more like Agentic AI is giving GenAI an upgrade. Think of GenAI as the part that creates ideas and content, and Agentic AI as the part that plans, decides, and follows through. In other words, Agentic AI adds memory, reasoning, and goal-setting so the system can work toward results over time instead of just reacting to a prompt.
 
@@ -1106,7 +1106,7 @@ However, this strength also acts as the GenAI systems’ fundamental limitation.
 
 If you want to find out more about GenAI models and tools, ChatGPT specifically, or advanced prompting techniques, check out my books *ChatGPT for Dummies* and *Generative AI for Dummies* (Wiley). I also teach several online courses about AI and prompting for business and creative uses at LinkedIn Learning ([`www.linkedin.com/learning`](http://www.linkedin.com/learning)).
 
-### Expanding on content generation
+#### Expanding on content generation
 
 Agentic AI builds on a GenAI foundation, adding autonomous action to creative expression. These agentic systems inherit the ability to produce coherent, human-like language and ideas from GenAI, but Agentic AI goes much further by making decisions, setting goals, and executing plans across time and context. This isn’t just a technical upgrade, it’s a functional evolution in what AI can do.
 
@@ -1126,13 +1126,13 @@ This type of reasoning is context-rich. An Agentic AI agent doesn’t simply cho
 
 The synergy between these capabilities creates systems that can engage in complex, multi-step problem-solving while maintaining coherent long-term strategies. For example, an Agentic AI tasked with research might generate novel hypotheses through its creative capabilities, then use its decision-making framework to determine which experiments to prioritize, how to allocate resources, and when to pivot based on emerging results. In this scenario, generative power (GenAI) is responsible for ideation, while decision-making (Agentic AI) guides execution.
 
-### Applying agentic capabilities to complex interconnections
+#### Applying agentic capabilities to complex interconnections
 
 Agentic AI is new and still evolving, but it can go to work now on more than just theoretical use cases. In enterprise environments, AI teams and technology vendors are already developing agentic systems that can handle workflows that involve dozens of interconnected applications and unpredictable dependencies. For example, an AI assistant tasked with preparing a monthly performance report may need to pull data from different sources, reconcile inconsistencies, interpret anomalies, format the content, and even e-mail the results. And it needs to do all of that while keeping the report’s owner in the loop and adjusting its plan if a dashboard goes offline or a new dataset becomes available.
 
 ![Remember](assets/remember.png) In this use case, the agent needs at least a degree of autonomy so that it doesn’t just wait to be told what to do next. It notices, adapts, and keeps working toward the goal of creating a timely and accurate performance report.
 
-#### Operating autonomously across time
+##### Operating autonomously across time
 
 What makes the evolutionary step for AI so transformative is that Agentic AI can operate across time:
 
@@ -1146,7 +1146,7 @@ The agentic systems’ combination of intelligence and persistence enables sophi
 
 This design flexibility makes Agentic AI particularly well-suited to environments in which uncertainty is the norm rather than the exception. Business, science, healthcare, and logistics are all domains filled with ambiguity and change. Success in these areas depends not on executing a single correct answer, but on navigating evolving conditions and revising plans when new information becomes available.
 
-#### Staying the course in a changing environment
+##### Staying the course in a changing environment
 
 The marriage of content generation and ongoing decision-making enables Agentic AI systems to operate with genuine autonomy in complex, unpredictable environments.
 
@@ -1168,7 +1168,7 @@ TABLE 2-2 Comparing GenAI and Agentic AI
 
 Chapter 3
 
-# Meeting Agentic AI Core Technologies
+## Meeting Agentic AI Core Technologies
 
 IN THIS CHAPTER
 
@@ -1188,7 +1188,7 @@ The rise of Agentic AI marks a major turning point in the evolution of artificia
 
 This chapter unpacks the core technologies that enable Agentic AI to function with purpose and persistence. From world models and memory systems to real-time reasoning loops and tool orchestration, I help you explore the underlying frameworks that give these systems their intelligence, adaptability, and operational independence. This information offers you a peek at what’s under the Agentic AI hood and why it matters. But remember that new programming developments can change this technology fast — and agents can make changes themselves, too.
 
-## Driving Multi-Agent Coordination and Planning
+### Driving Multi-Agent Coordination and Planning
 
 The idea behind multi-agent systems (such as Agentic AI) sprang from the recognition that a single AI agent can’t efficiently handle many complex tasks — such as managing supply chains, running simulations, designing and executing scientific research, or orchestrating autonomous vehicle fleets. Instead, complex tasks require a dynamic, decentralized group of agents that can communicate, coordinate, and act both independently and collaboratively toward shared or complementary goals.
 
@@ -1198,7 +1198,7 @@ Meeting the practical demands of any complex task requires a convergence of seve
 
 ![Remember](assets/remember.png) All of these directives — meeting task demands, doing so quickly, and maintaining a consistent level of performance — apply to multi-agent coordination and planning in Agentic AI. But also, several technical and practical considerations drive how developers and organizations design, form, and deploy multi-agent systems. The following sections address those considerations.
 
-### Computational complexity and task decomposition
+#### Computational complexity and task decomposition
 
 Your brain decomposes large goals and projects into smaller tasks or single steps. This segmentation is called *task decomposition,* which breaks up a larger problem into smaller, more manageable tasks. Think of this saying: “What’s the best way to eat an elephant? One bite at a time.” You can’t devour the elephant (or complete the task) in a single bite. This process of decomposing a larger problem into smaller, more manageable tasks is reflected in multi-agent systems for the same reason.
 
@@ -1206,7 +1206,7 @@ Complex real-world problems typically exceed the computational and functional li
 
 In other words, the systems take a distributed approach to handling scenarios that would greatly exceed the capabilities of a single AI agent. Examples of such scenarios include coordinating supply chains, managing smart city infrastructure, or orchestrating autonomous vehicle fleets.
 
-### Specialized expertise and division of labor
+#### Specialized expertise and division of labor
 
 Agentic AI systems mirror how people think and work. (Just remember that mirrors are reflections and not exact duplications of the things that they reflect.) AI agents offer shallow reflections, not complete clones of human thinking.
 
@@ -1214,7 +1214,7 @@ In the same way that humans create their working groups with generalists and spe
 
 For example, one specialized agent might handle natural language processing (for communication), another computer vision (for interpreting the visual data), and a third logical reasoning (for making decisions based on available data and situational awareness). This specialization mirrors how human teams organize around members with different but complementary skills so that the team members together can complete a complex task that is too difficult for one person.
 
-### Scalability and fault tolerance
+#### Scalability and fault tolerance
 
 Multi-agent architecture provides *scalability* (the capacity to expand to accommodate additional data or tasks without reducing performance) by adding or removing agents based on workload demands. The architecture also offers strength and resilience through redundancy. If one agent fails, others can potentially compensate or take over its responsibilities. This is particularly crucial for mission-critical applications such as autonomous vehicle fleet management systems or financial trading platforms.
 
@@ -1235,11 +1235,11 @@ Fault tolerance in multi-agent systems operates at multiple levels:
 
 Supervisor agents provide redundancy through multiple layers of fault detection and recovery, making Agentic AI systems more reliable than they would be without them.
 
-### Distributed information and resources
+#### Distributed information and resources
 
 Imagine trying to manage a global shipping company from a single office in New York. Every decision about a ship in Singapore or truck in Berlin would require information to travel halfway around the world and back, potentially creating long delays and high communication costs. Multi-agent systems eliminate this bottleneck by distributing intelligence and authority directly to local nodes. This distribution allows decision-making to occur where the information resides, rather than waiting for instructions from a distant central command.
 
-#### When resources can’t be moved
+##### When resources can’t be moved
 
 Many real-world scenarios involve distributed data sources, sensors, or computational resources that can’t move to a centralized location efficiently. Just imagine what could potentially happen if an autonomous car had to send all the data pertaining to immediate driving conditions to a central data center for processing and then get instructions back in time to avoid an impending crash.
 
@@ -1250,7 +1250,7 @@ Autonomous cars already use localized processing. They achieve this distributed 
 - **Edge computing:** Local sensors and edge computing devices on the vehicle can generate and process the immediate machine decisioning. The edge computing part handles urgent, split-second decisions, like detecting an obstacle and braking to avoid a crash.
 - **Cloud computing:** Internet-based; used for non-urgent computations, such as maintenance, vehicle, and driver monitoring.
 
-#### Apply the multi-agent approach
+##### Apply the multi-agent approach
 
 Agentic AI follows the same approach as autonomous vehicles in processing: a blend of edge and cloud computing. (See the preceding section for more on these types of computing.) But multi-agent systems can provide additional advantages over the current system that autonomous vehicles use.
 
@@ -1261,7 +1261,7 @@ Predicted advantages for example scenarios incorporate concepts of how AI agents
 - **Increased contextual awareness:** They reason through uncertainty, predict and respond to complex road conditions, and engage in interactions with other agents or smart infrastructure.
 - **Automated scalability and collaboration:** They enable sophisticated vehicle-to-everything (V2X) interactions for cooperative driving, hazard sharing, and ecosystem-level coordination.
 
-### Emerging coordination mechanisms
+#### Emerging coordination mechanisms
 
 Recent advances in coordination protocols help make multi-agent systems more practical. These advances include
 
@@ -1284,7 +1284,7 @@ Recent advances in coordination protocols help make multi-agent systems more pra
 
 ![Tip](assets/tip.png) These coordination mechanisms and protocols tend to work well across diverse applications, including autonomous vehicle coordination, distributed computing clusters, supply chain management, and robotic swarm operations.
 
-### Communication and shared understanding
+#### Communication and shared understanding
 
 Multiple AI agents need to speak the same language and understand each other’s messages so that they can work together effectively. Recent advances in related technology — such as natural language processing (NLP); large language models (LLMs); emerging protocols such as Model Context Protocol (MCP), Agent Communication Protocol (ACP), and Agent2Agent (A2A) protocol; adaptive communication networks; and frameworks such as AutoGen — make this communication much more sophisticated and reliable.
 
@@ -1294,13 +1294,13 @@ Researchers have developed standardized communication protocols that
 - **Help agents maintain a shared understanding of their environment.** Examples include a warehouse automation system in which all agents agree on where packages are located, which robots handle which tasks, and what the current priorities are for fulfilling orders or replenishing stock. This shared understanding prevents confusion and conflicts that could arise when agents have different or outdated information.
 - **Allow agents (in newer systems) to communicate by using more natural, human-readable language (known as natural language processing, or NLP) rather than just rigid computer code.** This feature helps humans understand what agents are discussing and decide when to step in (if needed). It also makes agent-to-agent communication more flexible and adaptable to unexpected situations, for example, when a new variable or problem appears that wasn’t part of the agents’ original programming.
 
-## Connecting Contextual Awareness and Situational Reasoning
+### Connecting Contextual Awareness and Situational Reasoning
 
 The interplay between *contextual awareness* (what’s happening, where, and with whom or what) and *situational reasoning* (what I should do about it now, and why) elevates multi-agent systems from tool-like assistants to autonomous decision-makers. The core technologies involved combine perception, memory, logic, and coordination to create the foundation for collective intelligence in agentic systems.
 
 The following sections offer you a breakdown of the core technologies that enable the connection between contextual awareness and situational reasoning.
 
-### World modeling
+#### World modeling
 
 *World models* provide AI agents with a shared representation of their environment. This representation includes spatial, temporal, and causal relationships. Also, world models exist on a spectrum from simple state representations (like a task list, map grid, or game board showing object positions and states, for example) to complex physics simulations (such as virtual 3D environments used for robotics training or autonomous driving simulations), depending on the application requirements and any existing computational constraints. The idea of a shared representation can look different across Agentic AI systems. In some designs, all agents access a single shared world model. In others, each agent maintains its own internal model of the world, which synchronizes or updates periodically through communication with other agents.
 
@@ -1318,7 +1318,7 @@ For example, in disaster response or in simulations, multiple drone agents can r
 
 ![Tip](assets/tip.png) Real-world simulations may look impressive, but they aren’t always the best choice for educating agentic systems. The more detailed a world model is, the more computer power and time you need to run it — sometimes without adding much real benefit. Start with simpler models when possible and increase complexity only when the need for accuracy or realism increases. A lightweight, well-tuned world model often performs better (and faster) than an overly detailed one that bogs down your system.
 
-### Perception and sensor fusion
+#### Perception and sensor fusion
 
 Agents must perceive their environment through diverse inputs such as cameras, microphones, *light detection and ranging* (LIDAR, which uses pulsed laser light to measure distances), IMUs (inertial measurement units), GPS, infrared sensors, tactile sensors, as well as digital sources like text feeds, APIs, and network data in order to be contextually aware. Sensor fusion merges these inputs into a coherent and usable understanding of the environment.
 
@@ -1337,7 +1337,7 @@ For example, in smart manufacturing, robotic agents fuse sensor data from vibrat
 - **Software agents,** focus on APIs, databases, and network data.
 - **Drones,** include IMU, barometric pressure, and GPS.
 
-### Memory architectures
+#### Memory architectures
 
 Multi-agent systems need memory to track context over time and across tasks, conversations, or missions. This includes three types of memory:
 
@@ -1347,7 +1347,7 @@ Multi-agent systems need memory to track context over time and across tasks, con
 
 Memory architectures support situational reasoning, such as remembering that Agent A failed a task yesterday (episodic memory) due to low battery (semantic memory) which should influence today’s plan (shared memory) to include that the battery be recharged or replaced.
 
-### Theory of mind modeling
+#### Theory of mind modeling
 
 To coordinate with other agents or humans, each agent in an Agentic AI system must maintain a model of the others’ beliefs, goals, and likely actions. This modeling is sometimes called *recursive reasoning* or *theory of mind*.
 
@@ -1359,7 +1359,7 @@ This capability enables agents to
 
 ![Remember](assets/remember.png) The *theory of mind* in AI refers to the capacity of an AI agent to understand that other agents have characteristics that may differ from their own. Keep in mind that agents don’t actually understand thoughts or intentions the way humans do. Instead, they use patterns and probabilities to approximate what another agent or person might do next. These models don’t create real empathy or awareness, but instead, use clever calculations that make coordination smoother and decisions smarter.
 
-### Communication protocols and intent signaling
+#### Communication protocols and intent signaling
 
 Multi-agent AI systems require sturdy and reliable inter-agent communication frameworks, which are often augmented by natural language, application programming interfaces (APIs), or symbolic signals. This type of framework includes
 
@@ -1369,7 +1369,7 @@ Multi-agent AI systems require sturdy and reliable inter-agent communication fra
 
 In the context of multi-agent agentic systems, communication doesn’t only involve passing information, but it also makes that information actionable in the current situation.
 
-### Planning and goal-conditioned learning
+#### Planning and goal-conditioned learning
 
 Agentic AI implementation for systems such as robotic fleets, autonomous drones, or adaptive customer-service agents, often need to adapt agent behavior when goals change or unexpected events occur. In these cases, agents use hierarchical planning or goal-conditioned reinforcement learning to take context-aware actions based on goals and current situations.
 
@@ -1379,7 +1379,7 @@ This planning and learning includes
 - **Adjusting plans** when environments or other agents behave differently than expected, prompting supervising agents to reassign priorities or modify strategies so the team can still reach the overall goal.
 - **Reasoning through what-if scenarios in real-time** for the purpose of anticipating outcomes, preventing errors, and choosing the most effective next action. For instance, an autonomous drone might simulate different flight paths in milliseconds to find one that avoids bad weather and conserves battery power.
 
-### Distributed coordination and federated learning
+#### Distributed coordination and federated learning
 
 In large systems, individual agents may train locally while learning from shared experiences. Federated learning and distributed coordination ensure consistency without centralization which is important in time-sensitive or decentralized environments such as healthcare networks, smart city infrastructures, or autonomous vehicle fleets.
 
@@ -1389,13 +1389,13 @@ This learning and coordination supports
 - **Adaptability** to local contexts for fine-tuning behavior based on regional data, user needs, or environmental conditions while still aligning with the system’s global objectives.
 - **Continual learning** across agents and teams, which keeps the Agentic AI systems in synch with the current operating environment and able to evolve as new data, rules, or goals emerge.
 
-## Self-Correcting Continuous Improvement
+### Self-Correcting Continuous Improvement
 
 In Chapter 1 of this book, I note that multi-agent Agentic AI systems are collections of autonomous AI agents that work together, learn from experience, and adapt while they go. Unlike traditional software that runs on fixed instructions, xxx AI developers design Agentic AI systems to learn and adjust their behavior in real-time.
 
 At the heart of this learn-and-adjust improvement process, you find feedback loops. Just like you might rethink a strategy after a failed attempt at completing a project, agentic systems monitor their own actions and results to determine what they did right and what might have gone wrong. When something doesn’t go as planned, they analyze what happened, adjust their reasoning, and try a new approach.
 
-### Improving by failing and adjusting
+#### Improving by failing and adjusting
 
 Suppose that an agentic AI system is tasked with keeping deliveries on schedule when a sudden storm hits. One agent might try rerouting around the weather, only to discover that the detour causes even longer delays. That failure isn’t wasted — it’s a learning opportunity. The agent remembers that this particular detour doesn’t work and updates its internal model. It then shares that update with other agents so the entire system can avoid repeating the same mistake.
 
@@ -1407,7 +1407,7 @@ Suppose that an agentic AI system is tasked with keeping deliveries on schedule 
 
 <aside>
 
-# ![Technicalstuff](assets/technicalstuff.png) HOW AGENTS SHARE THEIR LESSONS
+## ![Technicalstuff](assets/technicalstuff.png) HOW AGENTS SHARE THEIR LESSONS
 
 When an agent learns from failure, it’s not just taking mental notes. It’s updating data structures or models. Agents can share those lessons in several ways:
 
@@ -1420,7 +1420,7 @@ Together, these methods give multi-agent systems a kind of hive mind that contin
 
 </aside>
 
-### Correcting more than just mistakes
+#### Correcting more than just mistakes
 
 Agent and system improvement involves more than correcting mistakes (which you can read about in the preceding section). Agentic AI systems also engage in meta-reasoning, which means they think about how they think to refine their decision-making strategies over time, update goals based on new data, and sometimes even reassign roles among themselves to be more effective.
 
@@ -1428,13 +1428,13 @@ Agent and system improvement involves more than correcting mistakes (which you c
 
 It all sounds a little spooky, I know. But keep in mind that this new technology will improve over time — and that’s likely a good thing in the same way that our knowledge of medicine improves over time. The issues of ethics, biases, criminal use, and human responsibilities as they relate to AI systems will remain, of course. These aspects always arise with the use of any new tool (for example, with privacy concerns related to the adoption of the internet, or misinformation risks that arose with social media). You can dive into the discussion of those issues by reading Chapter 7.
 
-## Shifting to Multimodal Input and Cross-Domain Functionality
+### Shifting to Multimodal Input and Cross-Domain Functionality
 
 Until recently, interacting with AI meant typing prompts. At least, that activity was the experience of the general public while they hurried to understand how to use Generative AI (GenAI) chatbots after ChatGPT’s debut in the mainstream. For many people, GenAI was the only form of AI that they knew, and prompting in human language was the way to interact with it.
 
 *Prompts* are carefully worded instructions intended to coax a response from a model trained to ingest language inputs to generate outputs. But Agentic AI systems leave that narrow paradigm behind. Instead of waiting for a prompt before they act, they can perceive, reason, and autonomously act across multiple domains by using a wide array of data sources far beyond words.
 
-### Contrasting reactive and proactive operation
+#### Contrasting reactive and proactive operation
 
 ![Remember](assets/remember.png) The shift from generating simple responses to taking meaningful actions is a hallmark in multi-agent Agentic AI systems, and an astounding feat considering groups of autonomous agents must cooperate to solve complex tasks. These agents don’t just take a prompt and respond. They take in information from many inputs, including visuals, audio, structured data, sensors, application programming interfaces (APIs), logs, and yes, even human language. Then they reason about how to achieve their assigned goals in ever-changing environments.
 
@@ -1442,7 +1442,7 @@ Traditional prompt-based systems are reactive by design, meaning they wait for y
 
 For example, in a multi-agent system that manages an industrial facility, one agent may monitor temperature sensors, another inspects equipment visually via computer vision, and a third pulls data from maintenance logs. Together, they decide whether a machine needs servicing. The system doesn’t require a prompt; no one had to ask. The agents infer and reason their way through to a conclusion and then act. Examples of actions the agents may take include scheduling one or more service technicians, ordering replacement parts, or noting in a log that all is well and no servicing is needed at this time.
 
-### Exploiting multiple streams of input
+#### Exploiting multiple streams of input
 
 The shift toward multimodal input means Agentic AI systems can perceive the world in a way that’s more human-like. For example, they can
 
@@ -1458,7 +1458,7 @@ Multi-agent systems also perform as cross-domain actors by using this well-infor
 
 In healthcare, for example, one agent might monitor vitals in ICU rooms, while another tracks and monitors patient equipment and medical supply usage, and a third pulls patient data from electronic records to detect anomalies or risks. Together, these agents form a cross-functional AI team, capable of reasoning across silos that humans often struggle to bridge.
 
-### Enabling the growth of multimodal systems
+#### Enabling the growth of multimodal systems
 
 Shared knowledge graphs, flexible APIs, common data standards, and world models that abstract knowledge form the backbone of evolving multimodal systems. As agents become better at translating insights from one domain to another, they start to display *generalizable intelligence,* meaning skills that apply beyond a single task or context. This kind of adaptability is often described as a step toward artificial general intelligence (AGI), the kind of thinking machines long imagined in science fiction genre, such as *Ex Machina, Her,* or even Data from *Star Trek: The Next Generation*.
 
@@ -1472,7 +1472,7 @@ Does that mean that people are close to bringing science fiction-level AGI to li
 
 <aside>
 
-# ![Technicalstuff](assets/technicalstuff.png) SCI-FI AGI VERSUS AGENTIC AI
+## ![Technicalstuff](assets/technicalstuff.png) SCI-FI AGI VERSUS AGENTIC AI
 
 Science fiction genres have been dreaming up artificial general intelligence (AGI) for decades. And while the movie versions are often exaggerated for drama, they’ve done a surprisingly good job of exploring the what-ifs that real researchers now face.
 
@@ -1485,7 +1485,7 @@ While none of these movie portrayals are fully realistic, they raise the right q
 
 </aside>
 
-## Streamlining Integrations Using New Protocols
+### Streamlining Integrations Using New Protocols
 
 While organizations deploy multiple AI agents across various platforms and use cases, AI developers increasingly see the need for a mature AI ecosystem that has unified communication protocols. The AI landscape is approaching a pivotal point as the industry works to move away from ad hoc integrations and toward interoperability and standardized protocols for AI agent communication. After years of fragmented, proprietary solutions, four major protocols have emerged as frontrunners in the race to standardize how AI agents interact with tools, data, and each other.
 
@@ -1497,7 +1497,7 @@ The protocols address critical challenges in AI deployment which include
 - **Enabling secure multi-agent collaboration.** As agentic systems evolve, multiple autonomous agents often need to cooperate across different organizations or domains. The Agent Network Protocol (ANP) and related frameworks address this by providing identity, authentication, and trust mechanisms (often using decentralized identifiers, or DIDs). This ensures that agents can discover one another, share tasks or data, and coordinate actions while maintaining verifiable provenance and privacy boundaries.
 - **Creating scalable integration patterns.** Traditional APIs and ad hoc connectors don’t scale well when thousands of agents, models, and data systems need to interoperate dynamically. These emerging protocols introduce standardized, reusable integration layers that support plug-and-play extensibility — so developers can add new agents, capabilities, or data sources without rebuilding entire pipelines. This scalability is essential for the next phase of AI deployment, where networks of agents act collaboratively across diverse infrastructures and contexts.
 
-### Model Context Protocol (MCP)
+#### Model Context Protocol (MCP)
 
 The *Model Context Protocol,* or MCP, is an open-source protocol designed to solve a fundamental challenge in artificial intelligence: how to securely and efficiently connect AI models to external systems and data sources. At the time of this writing, wide variations in implementations exist, and in most of them, security receives little more than an afterthought. Even so, MCP is in use now and is currently the front runner in the standardization race.
 
@@ -1505,14 +1505,14 @@ Created by AI safety and research company Anthropic and open-sourced in late 202
 
 ![Remember](assets/remember.png) MCP functions like a universal adapter — sort of like a USB-C port for AI. Instead of developers building custom application programming interfaces (APIs) or one-off data connectors for every tool or model, MCP offers a single, shared interface that any application can use to provide context to an LLM. This access allows AI applications to request data, trigger tool usage, and share situational context in a streamlined format.
 
-#### Seeing how MCP works
+##### Seeing how MCP works
 
 MCP works by using a common setup found in many digital systems: a client-server model. Think of the setup like a conversation. One side (the client) asks for something, and the other side (the server) provides it. In this case, the AI agent or tool is the client, and the data source or external service is the server. They communicate by using a lightweight digital language called JavaScript Object Notation Remote Procedure Call (JSON-RPC), which helps them clearly understand each other’s requests and responses. This communication setup
 
 - **Gives developers a reliable and consistent way for AI tools to request data or trigger actions without having to build a custom connection every time:** The interaction isn’t always as simple as plugging in a USB drive, but compared to traditional integrations, MCP greatly reduces the complexity and makes feeding up-to-date, useful information into an AI system much easier.
 - **Demonstrates growing industry support:** Microsoft, for instance, has added MCP capabilities to its Copilot Studio and is integrating it into its Azure AI Agent Service via Azure AI Foundry. This kind of enterprise adoption signals a high degree of confidence in MCP’s long-term utility and durability, particularly for developers building at scale.
 
-#### Recognizing MCP’s limitations
+##### Recognizing MCP’s limitations
 
 MCP does have its limitations. Despite being the most mature among emerging AI communication protocols, its current scope is relatively narrow, as indicated by its
 
@@ -1520,7 +1520,7 @@ MCP does have its limitations. Despite being the most mature among emerging AI c
 - **Situational instability:** Although the protocol usually is stable, developers still encounter occasional bugs or version mismatches, especially while implementations evolve.
 - **Potential model inflexibility:** MCP’s client–server architecture could become limiting as Agentic AI systems evolve toward more decentralized, peer-to-peer, or mesh-like topologies. While MCP standardizes communication between clients and servers effectively today, future multi-agent ecosystems may require more flexible, distributed coordination patterns.
 
-### Agent Network Protocol
+#### Agent Network Protocol
 
 The *Agent Network Protocol* (ANP) aims to build a decentralized agent collaboration network. Unlike the client-server approach of MCP (see the section on MCP earlier in this chapter), ANP is agent-centric allowing each agent to operate on equal footing. It emphasizes cross-platform interoperability among agents by using decentralized identity (DID) standards and semantic web *linked-data technology (*such as *JSON-LD)*. Think of ANP as a kind of internet for AI agents; one that’s open, secure, and built to scale massively while these agents become more common in our digital lives.
 
@@ -1545,17 +1545,17 @@ ANP is an open protocol and still in the early stages of development at the time
 
 TABLE 3-1 ANP at a Glance: Pros and Cons
 
-### Agent2Agent protocol (A2A)
+#### Agent2Agent protocol (A2A)
 
 The *Agent-to-Agent protocol,* or A2A, is another open-source protocol developed to meet a very specific need: enabling direct, meaningful communication between autonomous agents which includes discovery of capabilities, task orchestration, state updates, multimodal content exchange, and long-running workflows. As AI systems become more specialized and collaborative, a single agent needs to do more than operate in isolation or simply pull data from a tool. Often, several agents need to work together to negotiate roles, share updates, and coordinate actions. Google developed A2A with this kind of collaboration in mind, and the protocol is now being advanced by a growing open-source community of contributors.
 
-#### Fostering agent communication
+##### Fostering agent communication
 
 ![Remember](assets/remember.png) If MCP is like a phone line between an AI model and a tool, and ANP is a vast decentralized internet for agents, then A2A sits somewhere in between as the Slack channel for chats between agents. (See the sections “Model Context Protocol” and “Agent Network Protocol,” earlier in this chapter, for discussion of these protocols.) A2A doesn’t aim to reinvent how agents connect across the entire internet, nor does it focus on linking AI tools to models. Instead, it zeroes in on one essential capability: helping autonomous AI agents talk to each other. As Agentic AI grows in complexity and use, I anticipate that protocols such as A2A will become indispensable, even if they remain under the radar for now.A2A focuses tightly on the mechanics of agent-to-agent conversations. The protocol defines clear rules for how agents talk to one another, ensuring their messages follow a structured format, that conversation threads and state context can be tracked across multiple steps, and that agents can effectively share responsibilities within a larger workflow.
 
 This structured approach allows agents that have different roles or specialties to coordinate in complex scenarios. For example, one agent might handle scheduling, another might retrieve data, and a third might verify legal compliance, with each communicating in turn to complete a task together.
 
-#### Barriers to agent collaboration
+##### Barriers to agent collaboration
 
 Despite the promise of agent communication and collaboration (see the preceding section), A2A hasn’t gained the same level of traction in the enterprise world as some other protocols at the time I’m writing this. Here are a couple of A2A’s downsides:
 
@@ -1564,7 +1564,7 @@ Despite the promise of agent communication and collaboration (see the preceding 
 
 Table 3-2 gives you an overview of A2A pros and cons.
 
-### Agent Communication Protocol
+#### Agent Communication Protocol
 
 The *Agent Communication Protocol,* or ACP, is an open-standard communication protocol designed to enable AI agents — regardless of framework or deployment environment — to interact directly and collaborate. It is maintained under open governance and underpins the BeeAI ecosystem, allowing agents to discover each other, exchange multimodal messages (text, files, and streams), support long-running workflows, and operate both synchronously and asynchronously.
 
@@ -1584,13 +1584,13 @@ TABLE 3-2 A2A at a Glance: Pros and Cons
 
 Think of ACP like a universal communication system for AI helpers. Just like people speak common languages so that they can understand each other, ACP gives AI agents a standard way to send messages back and forth, no matter who made the agents or what technology they use. As of this writing, Google’s Agent-to-Agent (A2A) protocol is better known and more widely discussed, but ACP is an important complementary effort that aims to provide an open, community-governed standard for agent interoperability.
 
-#### Incorporating internet methods
+##### Incorporating internet methods
 
 ACP uses internet-friendly methods (relying on familiar web standards like HTTPS, JSON, and REST APIs) to let AI agents ask questions, share information, and coordinate tasks. It supports multiple conversation styles between agents, including quick back-and-forth exchanges, ongoing discussions where agents can remember what was said before, and streaming continuous data when needed.
 
 ![Technical stuff](assets/technicalstuff.png) ACP is a RESTful application programming interface (API) specification designed to enable seamless, standardized communication between AI agents regardless of their underlying frameworks, platforms, or programming languages. (REST stands for Representational State Transfer, and a RESTful API uses the REST architecture.) As a RESTful API, ACP facilitates a wide range of interaction patterns, including synchronous and asynchronous calls, streaming data exchanges, and stateful or stateless conversations. This extensibility allows users to deploy ACP flexibly across diverse environments, from fully centralized server infrastructures to highly distributed, edge-based systems.
 
-#### Focusing on precision
+##### Focusing on precision
 
 ACP offers a highly structured and secure option for organizations that need to manage agent communications with precision. Although ACP may not offer the best fit for open or decentralized networks, it fills a critical niche for enterprises looking to harness AI agents in environments where governance, traceability, and control matter most.
 
@@ -1616,7 +1616,7 @@ Table 3-3 gives an overview of ACP pros and cons.
 
 TABLE 3-3 ACP at a Glance: Pros and Cons
 
-## Building AI Agents
+### Building AI Agents
 
 The process of building Agentic AI systems starts with a step that gives the AI a purpose. For example, the system may help manage a busy executive’s schedule, run an online storefront, or coordinate a fleet of delivery drones. Whatever the overall mission, the agentic system needs these characteristics:
 
@@ -1626,7 +1626,7 @@ The process of building Agentic AI systems starts with a step that gives the AI 
 
 ![Warning](assets/warning.png) Of course, giving an AI that much autonomy comes with serious responsibilities. Developers must build in safeguards to ensure the agent stays within ethical and operational boundaries. That could mean limiting what the AI is allowed to do, requiring human approval for sensitive actions, and/or programming in rules to align with laws and values. Trust and safety become critical when systems are acting independently. See Chapter 10 for a discussion on building agentic systems responsibly.
 
-### Choosing technical architecture approaches
+#### Choosing technical architecture approaches
 
 Developers can choose from several technical architecture approaches to build Agentic AI systems. For now, consider that the general design and development process follows these steps:
 
@@ -1634,13 +1634,13 @@ Developers can choose from several technical architecture approaches to build Ag
 - **Analyze current processes** (which you want the agentic system to replace) to understand existing workflows, identify inefficiencies, and determine whether an agentic solution truly fits the need.
 - **Design the target process** by mapping out the desired future workflow, using defined tasks, dependencies, and human intervention points.
 
-#### Building from scratch
+##### Building from scratch
 
 Building an Agentic AI system from scratch provides complete control over its design, data, and operation but demands deep expertise in data management, machine learning, natural language processing, and system integration. This approach involves developing custom algorithms, building and securing data pipelines, implementing memory and reasoning modules, and maintaining continuous optimization processes. It also means handling infrastructure, monitoring, and orchestration tasks yourself. While building Agentic AI from scratch offers maximum flexibility it comes at a steep cost in terms of greater complexity and development time.
 
 ![Remember](assets/remember.png) I don’t recommend taking the from-scratch approach to agentic AI system development unless you have serious AI developer chops and the time and patience to take on this herculean effort.
 
-#### Using agentic frameworks
+##### Using agentic frameworks
 
 When you’re ready to build an agentic AI system, you have two main paths: building from scratch or using an agentic framework. Both can get you to the finish line, but they differ greatly in complexity, speed, and control. Most developers find success in setting up an Agentic AI system by using agentic frameworks. It’s widely recommended to take this approach for building intelligent agents because systems constructed this way tend to be more stable, scalable, and easier to maintain than those built entirely from scratch.
 
@@ -1655,13 +1655,13 @@ For developers, this distinction is similar to how a low-level programming langu
 
 Choosing the right framework follows the same kind of design analysis that I describe in the section “Choosing technical architecture approaches,” earlier in this chapter. During the agent architecture design phase, developers outline the system in functional layers that include perception, reasoning, memory, and action capabilities, and they design these layers to be modular for easier maintenance and scalability. The final framework choice depends on the specific use case, technical requirements, and desired level of control.
 
-#### Using AI agent-building platforms
+##### Using AI agent-building platforms
 
 You can use AI agent-building platforms, many of which are no-code or low-code solutions that simplify agent creation through intuitive user interfaces. This development approach is simplified, yes; is it easy? no. You get a better look at this option in the section “Building without coding,” later in this chapter.
 
 Agent-building platforms operate quite differently from framework-based approaches I described in the preceding section. Instead of writing code, you use drag-and-drop interfaces, visual workflow builders, and configuration panels. Many of these types of platforms provide ready-made templates for common agent types and tasks. They also integrate with systems such as SharePoint and Salesforce, which helps streamline development and deployment because organizations that already use these systems don’t need to transfer or duplicate data. The agents can directly access existing records and processes, speeding up configuration and reducing the risk of integration errors.
 
-#### Supporting system development, regardless of method
+##### Supporting system development, regardless of method
 
 Taking a structured approach — combined with the right technical components — can help you or your company build Agentic AI systems that deliver real business value. (Probably the point of all this, right?)
 
@@ -1678,17 +1678,17 @@ Consider these supporting phases of system development:
 
 ![Tip](assets/tip.png) Treat every agent as a living system. Give it a feedback loop, a monitoring dashboard, and a way to learn from outcomes. That’s how you keep it useful and on track.
 
-### Building without coding
+#### Building without coding
 
 In a nutshell, building without coding means building Agentic AI agents by using low-code or no-code AI agent-building platforms. These platforms aim to take a democratized approach by removing traditional technical barriers through the use of visual interfaces and pre-built components. The platforms are designed to assist non-technical individuals and businesses to create sophisticated AI-driven assistants without extensive programming knowledge. In theory, at least, they make AI accessible to a much broader audience.
 
-#### Recognizing both benefits and drawbacks
+##### Recognizing both benefits and drawbacks
 
 The advantages of AI agent-building platforms often go beyond ease of use. They can dramatically reduce development time and typically provide built-in integrations with popular business systems that can handle much of the complex backend infrastructure automatically. Most platforms include analytics and monitoring tools that can track agent performance and user interactions without the need to build custom dashboards.
 
 However, these platforms also have limitations. You may have fewer customization options compared to building from scratch, and if you have highly specific requirements, you might find yourself overly constrained by platform capabilities. You can also face concerns about vendor lock-in and ongoing subscription costs, especially while usage scales.
 
-#### Looking over types of platforms
+##### Looking over types of platforms
 
 The choice between AI agent-building platforms typically depends on existing technology infrastructure, specific use-case requirements, budget considerations, and the level of customization you need.
 
@@ -1705,17 +1705,17 @@ And Microsoft offers a range of platforms that have varying capabilities:
 - **Copilot Studio:** A no-code AI agent builder designed for creating AI-driven conversational or task-driven agents. It seamlessly integrates with other Microsoft services as part of the Power Platform, making it particularly attractive for organizations that already use Microsoft's tools.
 - **IBM watsonx Assistant:** Has feature-rich capabilities and strong support. Companies that require extensive AI capabilities that come with enterprise-grade support might prefer IBM's watsonx Assistant, despite its potentially steeper learning curve.
 
-### Building with coding
+#### Building with coding
 
 You can build Agentic AI agents and systems from scratch (by coding) if you have the skills to do so. Honestly, very few people do. But if you’re feeling froggy and want to jump right in anyway, Python is currently the most common programming language used in building agentic AI systems and agents.
 
-#### From-scratch options (or not)
+##### From-scratch options (or not)
 
 Python’s popularity as the programming language for AI stems from its simplicity, readability, and a rich ecosystem of libraries, such as TensorFlow, PyTorch, spaCy, LangChain, and scikit-learn. These libraries make building, deploying, and scaling complex AI systems — including agentic architectures and frameworks such as LangChain and AutoGen… — both accessible and efficient. Further, Python’s extensive community and ongoing support make it highly adaptable for the rapidly evolving requirements of agent-oriented AI applications. However, agentic developers also use the programming languages C++ and Java, while Julia, and R are less common.
 
 ![Remember](assets/remember.png) As I mention in the section “Using agentic frameworks,” earlier in this chapter, the broader AI developer community, including major research and industry players — including Microsoft, OpenAI, Anthropic, and the open-source LangChain/AutoGen communities — all recommend that you use agentic frameworks to build agents (see the following section), rather than the quite nightmarish DIY-from-scratch approach.
 
-#### Framework options
+##### Framework options
 
 Agentic system-building frameworks provide pre-built components and structures to make the process easier (though still not easy). In this context, “frameworks” can range from developer toolkits (LangChain, Semantic Kernel) to runtime orchestration systems (AutoGen, CrewAI). And you find that most are specialized frameworks. For example, CrewAI specializes in multi-agent systems in which different agents collaborate on tasks, while BabyAGI offers a simpler yet powerful framework for autonomous task execution. Table 3-4 gives you a look at a few framework choices.
 
@@ -1782,7 +1782,7 @@ TABLE 3-4 Agentic System-Building Frameworks
 
 Chapter 4
 
-# Interacting with Agentic AI
+## Interacting with Agentic AI
 
 IN THIS CHAPTER
 
@@ -1804,7 +1804,7 @@ Effective human-agent interaction requires not just technical understanding, but
 
 Meanwhile, take a deep breath and brace yourself for the frontier that’s coming your way. This chapter helps you see how human-AI interaction patterns emerge across different contexts — from individual productivity to enterprise workflows — and what the patterns reveal about the future of human-AI collaboration.
 
-## Mistaking AI as a Colleague Creates Errors
+### Mistaking AI as a Colleague Creates Errors
 
 Even though I’m an AI enthusiast and a cheerleader for progress (and change, in general), I cringe every time I hear someone say that they “collaborate” or “partner” with AI. I cringe even harder when I find those words in an AI’s output. It feels *wrong* (by which I mean incorrect, not morally suspect) and ridiculous — like outrageous marketing speak.
 
@@ -1814,7 +1814,7 @@ In my opinion, equating a tool — no matter how smart it appears — with the i
 
 ![Tip](assets/tip.png) Recognizing AI as a tool reinforces a mindset that compels you to figure out how to control its activity and use it responsibly.
 
-### Establishing the AI-as-tool mindset
+#### Establishing the AI-as-tool mindset
 
 If you remember that AI is a tool, you routinely check the AI’s output as a matter of quality control and not as a basis for negotiation or debate with an equal. You need to have and act on this AI-as-tool mindset because (as my dearly departed dad would put it) AI “can mess up a can of red worms.” This colorful phrase simply means that AI can overly complicate and mess up almost anything, even something rudimentary and mundane. For example, when it decides to summarize a three-sentence e-mail, insists that Tuesday comes after Friday, or recommends that your cat needs a project plan.
 
@@ -1830,7 +1830,7 @@ Here are other reasons to push back on the idea that AI is equal to (or better t
 
 ![Remember](assets/remember.png) I make these points to explain why I encourage you to think of this transition from interacting with GenAI assistants to working with Agentic AI systems as a progression from prompting to *directing,* a far more accurate description of interacting with Agentic AI. You direct, instruct, and manage agents. If you do any collaborating, you do it with other humans.
 
-### Discovering how to direct Agentic AI
+#### Discovering how to direct Agentic AI
 
 With the correct mindset in place (see the preceding section), consider how you can go about directing and instructing your AI tools to best effect.
 
@@ -1843,13 +1843,13 @@ You most often encounter Agentic AI through natural language interactions, eithe
 - **Ongoing dialogues with the ecosystem:** Your work with the agentic system isn’t a one-shot interaction. You engage in a continuing dialogue to refine objectives, give or withhold permissions for agent’s proposed actions, and provide feedback to guide the agent’s next steps. This iterative loop can feel conversational, but the interaction remains fundamentally between a human and a tool.
 - **Changes in the level of interaction:** While AI agents become more autonomous, your interactions with them increasingly involve setting boundaries, monitoring progress, and intervening when necessary. Over time, you can figure out how to provide clearer direction and constraints up front and develop more advanced skills in spotting when an agent might be going off-track.
 
-## Comparing Context Engineering to Prompt Engineering
+### Comparing Context Engineering to Prompt Engineering
 
 While AI becomes increasingly sophisticated, the ways that you interact with and guide these systems also evolve. Two key practices in this domain are *prompt engineering* and *context engineering.* Prompt engineering focuses on designing clear, effective instructions that steer a model’s immediate output. Context engineering, by contrast, shapes the broader environment the model operates within, including its goals, constraints, tools, data sources, and memory. This environment is essential for Agentic AI systems to function. Although these practices may seem similar, they operate at different levels of complexity and aim to achieve distinct outcomes. Prompt engineering influences what the AI does in a single step, while context engineering determines how agents behave across many steps in a larger workflow.
 
 In essence, prompt engineering involves getting the immediate job done with a GenAI model, while context engineering involves setting up an Agentic AI agent or system to effectively and consistently pursue more complex, ongoing objectives in a dynamic environment. Prompt engineering may be a component within a larger context-engineered system to provide the agent with prompts or instructions within its rich context, but context engineering encompasses a broader and deeper approach to AI system design and operation.
 
-### Seeing why you need both practices
+#### Seeing why you need both practices
 
 Contrary to popular belief, context engineering won’t replace prompt engineering — at least, not entirely. Consider these factors:
 
@@ -1863,7 +1863,7 @@ This continuing need for GenAI means that your efforts to figure out how to prom
 
 ![Tip](assets/tip.png) You also need to get a solid grasp of context engineering because Agentic AI requires more than a few words of input. It also needs a well-structured environment, clear goals, defined constraints, and enough contextual information to manage the many steps involved in delivering the outcome you want. Even the most demanding creative minds (perhaps that’s you) can likely find Agentic AI helpful in running the practical side of their businesses or jobs. For example, Agentic AI systems can automate and manage invoices, schedule exhibitions, interact with buyers or supervisors, and handle other necessary but less creative tasks.
 
-### Understanding the fundamental differences in engineering methods
+#### Understanding the fundamental differences in engineering methods
 
 The key distinction between prompt and context engineering practices lies in scope and duration. Prompt engineering is like having a really good conversation with an expert consultant. You need to ask clear and specific questions to get valuable answers, but each conversation is essentially self-contained. Context engineering is more like hiring and onboarding a new employee. You're defining goals, tools, rules, and workflows thereby creating an environment that guides the system’s behavior over many steps and over time.
 
@@ -1885,13 +1885,13 @@ Generated with AI using Claude AI
 
 FIGURE 4-1: A side-by-side comparison of prompt engineering and context engineering.
 
-### Examining the basics of context engineering
+#### Examining the basics of context engineering
 
 Computer scientists and AI practitioners increasingly use the term context engineering to describe the discipline of designing, structuring, and managing the contextual information that an AI system relies on. But I like to put the description in more practical terms: Context engineering is the process of building and managing the comprehensive understanding or operational environment for an AI agent. It’s the work that humans do to provide depth to AI’s understanding of its directions. Context engineers provide agentic systems with a rich, dynamic, and persistent grouping of data, tools, and rules that helps the system grasp its purpose, track its history, and interact effectively with the external world.
 
 Think of context engineering like setting up a highly capable human assistant with the resources and tools that they need for a long-term project. You don’t just tell them, “Write a report,” and then shoo them out the door. Instead, you brief them on the project’s objectives, provide access to relevant documents and data, introduce them to key team members, explain the assistant’s specific role, and clarify the tools that the assistant can use. This entire body of information, which continuously evolves while the project progresses, provides an example of the context that an AI agent needs.
 
-#### Providing comprehensive awareness
+##### Providing comprehensive awareness
 
 AI agents need comprehensive contextual awareness to function effectively, including not just the immediate query, but also relevant historical information, domain knowledge, available tools, and operational constraints. Context engineering is the method (and discipline) that ensures agents have access to all necessary information in a structured, accessible format.
 
@@ -1915,7 +1915,7 @@ Context engineering involves a process of careful design and continuous refineme
 
 During development, the engineer embeds guardrails and constraints to keep the agent operating within safe and well-defined boundaries. They also design the system to scale so that it can accommodate context that can grow quite large over extended interactions. Do keep in mind that Agentic AI systems are new and still evolving so these methods will change and improve over time.
 
-#### Interconnecting system components
+##### Interconnecting system components
 
 Take a look at the following explanations of some of the techniques and components that context engineers must interconnect so that they can work together to create a comprehensive information environment for AI agents. Following along with the steps for designing the AI system’s architecture (see the preceding section), context engineers can incorporate these components and techniques:
 
@@ -1940,7 +1940,7 @@ Context engineering is vital for Agentic AI, but carrying it out effectively inv
 
 TABLE 4-1 Challenges in Context Engineering for Agentic AI
 
-### Augmenting context engineering with prompt engineering
+#### Augmenting context engineering with prompt engineering
 
 As I introduced in the section “Comparing Context Engineering to Prompt Engineering,” earlier in the chapter, prompt engineering is simply the skill of shaping your instructions so that a GenAI model gives you better results. This practice ranges from writing clear questions to using more advanced techniques, such as asking the model to show its reasoning (chain-of-thought), giving it a few examples to follow (few-shot prompting), or assigning it a role to guide its tone and expertise.
 
@@ -1948,7 +1948,7 @@ As I introduced in the section “Comparing Context Engineering to Prompt Engine
 
 If you want to find out more about prompting methods and techniques, read my books *Generative AI for Dummies* and *ChatGPT for Dummies* (Wiley). Also, check out my LinkedIn Learning course titled “Become a Generative AI Power Prompter and Content Creator,” at [`https://www.linkedin.com/learning/become-a-generative-ai-power-prompter-and-content-designer/become-a-genai-power-user`](https://www.linkedin.com/learning/become-a-generative-ai-power-prompter-and-content-designer/become-a-genai-power-user) which offers a lot of hands-on exercises to help you develop your prompting skills.
 
-#### Incorporating prompt engineering in Agentic AI
+##### Incorporating prompt engineering in Agentic AI
 
 Rather than getting replaced by context engineering, prompt engineering remains a crucial component within the larger context-engineering framework. In Agentic AI systems, prompts serve as the interface between the engineered context and the LLM’s processing capabilities. Because of this inherent relationship, prompt engineering acts as a subset or a component within broader context-engineering systems.
 
@@ -1961,7 +1961,7 @@ The challenge for any agentic system doesn’t involve just gathering relevant c
 
 For instance, when an agent accesses both historical conversation data and current database information, prompt engineering principles guide how this information gets organized within the input. Should historical context come first or last? How should conflicting information be flagged? How can the prompt structure help the model prioritize different types of information? These decisions on how to design the prompt directly impact agent performance.
 
-#### Prompting and tool integration
+##### Prompting and tool integration
 
 In agentic systems, prompt engineering becomes essential for tool integration, as well as for gathering information. When an agent needs to decide whether to search a database, call an application programming interface (API), or perform a calculation, the prompts must clearly establish decision criteria and usage patterns. The instructions for how to interpret tool outputs and integrate them into ongoing processing also rely heavily on prompt engineering techniques.
 
@@ -1970,13 +1970,13 @@ Here are a couple of examples:
 - **A customer service agent that has access to order databases, inventory systems, and policy documents:** Prompt engineering determines how the agent evaluates which tools to use for different query types, how to combine information from multiple tools, and how to present findings to customers in helpful ways.
 - **Implementation of error handling techniques used by Agentic AI systems:** When agents encounter failures or produce incorrect outputs, carefully designed prompts can guide them to evaluate the issue and adjust their approach in the moment and within the task. These prompts may encourage the agent to reflect on unsuccessful actions, reconsider earlier steps, or follow instructions for incorporating error feedback into its next decision.
 
-#### Maintaining agent behavior
+##### Maintaining agent behavior
 
 While context engineering systems operate over extended periods, maintaining consistent agent behavior becomes more challenging. Prompt engineering provides the structural framework for this consistency. By establishing clear behavioral guidelines, communication patterns, and reasoning approaches in the foundational prompts, context engineers ensure agents maintain coherent personalities and approaches, even while they access new information and encounter novel situations.
 
 Without skilled prompt engineering, even the most sophisticated context engineering systems may fail to produce reliable results because the LLM can’t effectively interpret or use the provided context. Conversely, prompt engineering alone, meaning without the broader information management and tool integration that context engineering provides, limits AI systems to relatively simple, isolated interactions.
 
-## Evolving Voice, Intent, and Semantic Interface Design
+### Evolving Voice, Intent, and Semantic Interface Design
 
 Agentic AI interface design is rapidly evolving across multiple modalities (voice, text, and intent-driven interfaces), each bringing unique advantages and challenges for human-AI interaction.
 
@@ -1984,7 +1984,7 @@ For example, voice processing, no longer just a convenience, is fast becoming a 
 
 In practice, these interface types don’t operate in isolation. A fully Agentic AI system often blends all three modalities of voice, intent, and text. For example, it may use voice to receive casual instructions, intent inference to translate that into action plans, and text understanding to navigate complexity and ambiguity.
 
-### Voicing your intent with AI
+#### Voicing your intent with AI
 
 Modern voice interfaces for agentic systems are evolving to be increasingly context-aware, memory-enabled, and multi-turn interactions capable. These improvements mean that instead of rephrasing or repeating commands when a system fails to understand your intent, you can speak naturally and even reference prior parts of a conversation. For example, you may say, “Can you e-mail that report we talked about yesterday?” Agentic AI interprets this by using the conversational context and stored information from prior interactions, not just the literal words spoken in the moment.
 
@@ -1997,7 +1997,7 @@ In agentic environments, voice becomes more than a control surface; it is evolvi
 
 These voice interfaces are becoming increasingly adaptive and context-aware, rather than strictly rule-based. They can pick and choose from your preferences, your past behavior, contextual signals such as location and time of day to clarify your intent and choose the necessary actions.
 
-### Interpreting meaning with semantic interfaces
+#### Interpreting meaning with semantic interfaces
 
 Semantic (text) interfaces enable Agentic AI to understand and process the meaning behind a variety of inputs. These agents look beyond syntax and keywords to grasp relationships, metaphors, ambiguity, and domain-specific language.
 
@@ -2005,7 +2005,7 @@ Semantic (text) interfaces enable Agentic AI to understand and process the meani
 
 Semantic interfaces also enable agents to work across domains and systems. For example, the interface can connect meaning from a project management app, an e-mail thread, a voice conversation, and a whiteboard sketch into a unified internal model.
 
-## Rising Hyper-Real AI Avatars
+### Rising Hyper-Real AI Avatars
 
 The evolution in interface design that uses AI avatars is about both technology and relationship design: building interfaces that allow AI agents not only to serve you meaningfully, but also to appear more human. They can be designed to anticipate your needs. And all the while, the avatars adapt to your changing goals, lasting habits, and evolving environments.
 
@@ -2017,7 +2017,7 @@ Yet these early avatars aren’t very lifelike. Their movements look stiff, thei
 
 ![Warning](assets/warning.png) Even so, people have to watch out for *anthropomorphism* (attributing human traits to nonhuman entities) and misplaced trust with these digital humans. Lifelike avatars may increase user engagement, but they also risk over-humanizing the AI. When a digital face nods or smiles, people may ascribe understanding or empathy to the agent that doesn’t actually exist. Designers must balance emotional resonance with transparency. Users need to be fully informed when they’re speaking with a machine, even if that machine looks and sounds convincingly human.
 
-## Personalizing Workflows
+### Personalizing Workflows
 
 Agentic AI systems are redefining how people personalize their workflows, not by tweaking templates or static rules, but by actively shaping experiences around the individual. As a result, workflows no longer follow one-size-fits-all logic. They can shift in real time to meet you where you are, anticipate what you need, and adjust course as circumstances evolve.
 
@@ -2025,7 +2025,7 @@ At the heart of workflow personalization is memory. Not just short-term recall, 
 
 Altogether, Agentic AI transforms workflows from static pipelines into living systems — contextual, dynamic, and deeply personal. By understanding who users are, how they work, and what outcomes they seek, these agents can do more than automate. They adapt and evolve to create more intuitive, comfortable, and highly effective workflows.
 
-### Taking informed actions
+#### Taking informed actions
 
 Agent personalization isn’t limited to your tastes or preferences, and it far exceeds GenAI capabilities. For example, he difference between GenAI integrated with help desk software and Agentic AI systems lies in the extension of decision-making to situational, autonomous action.
 
@@ -2033,7 +2033,7 @@ Consider a customer support environment in which help desk tickets flood in unpr
 
 ![Remember](assets/remember.png) The workflow for Agentic AI in customer service isn’t a set process; it shifts second by second to optimize outcomes, reduce *churn* (the loss of customers), and preserve human bandwidth for the most sensitive or complex interactions.
 
-### Adapting to (and for) user’s roles
+#### Adapting to (and for) user’s roles
 
 With Agentic AI, workflows are adapted by role. Take a hospital environment, for example:
 
@@ -2046,7 +2046,7 @@ Personalization by user’s role also extends to knowledge work. Imagine an ente
 
 Multimodal interaction adds yet another layer of customization to interactions with Agentic AI. While still in their infancy, the goal is that when agents appear in 2D or 3D digital human form, they can tune speech pace, body language, and interaction style to better engage with specific users. For instance, a digital avatar guiding new hires through onboarding might present instructions in simplified language for early-career staff, while offering more technical details to experienced professionals. This level of adaptation fosters engagement, trust, and accessibility in ways that static interfaces may struggle to deliver.
 
-### Tailoring output based on user feedback or co-agent needs
+#### Tailoring output based on user feedback or co-agent needs
 
 Unlike traditional automation, Agentic AI is designed to be inherently self-improving. It seeks feedback from you and other users, monitors outcomes, and iteratively refines its workflows. In a financial setting, an Agentic AI might initially offer budget recommendations that feel misaligned with your comfort zone. But with feedback, either explicit (rejections) or implicit (ignored suggestions), the AI adapts and recalibrates. Over time, it produces financial guidance that aligns more closely with personal goals, values, and habits, whether that’s aggressive saving, ethical investing, or optimizing for changing family needs.
 
@@ -2054,7 +2054,7 @@ Crucially, these agents don’t operate in silos. In multi-agent systems, person
 
 In creative domains, this adaptability manifests in more collaborative, co-pilot–style behavior. A software engineer who uses an AI coding digital assistant may one day find that the agent not only predicts what code to write next, but also remembers project-specific conventions, flags inconsistencies, or initiates test runs based on prior patterns. Rather than providing just code generation in the way that GenAI tools might, newly evolving Agentic AI designs offer personalized problem-solving embedded in the development lifecycle.
 
-## Shifting from Apps to Agents
+### Shifting from Apps to Agents
 
 The emergence of Agentic AI marks the beginning of a massive transformation in how people will interact with software and the web. Unlike traditional applications that passively wait for user input to initiate an action, Agentic AI systems automate processes to actively (and sometimes proactively) deliver an outcome to the user. Think of a smart dog that waits for commands from its owner before acting, versus a highly trained military dog that instantly adapts to the current scenario and proactively acts accordingly. The first dog responds; the second dog anticipates, plans, and executes.
 
@@ -2069,7 +2069,7 @@ Agentic AI systems don’t just generate code they can execute it in controlled,
 
 ![Remember](assets/remember.png) As of this writing, you can’t find any general-purpose autonomous agents that have interchangeable mission capabilities. But I expect this situation to change after the technologies mature, AI developers and designers become more skilled, and fully networked architecture in place to support agentic AI. In the future, agents may even make other agents as necessary to complete their mission. But this progression comes with time. This isn’t theory; real forces are driving these developments, and real professionals are working as fast as they can to meet market demand.
 
-### Reducing the complexity of our world
+#### Reducing the complexity of our world
 
 Traditional apps may not keep up with what you need at work, at home, and on the go. That’s a primary (but not the only) reason why developers constantly update apps, add features, and change interfaces. But apps can add to the complexity of your work and life if you must constantly learn new features or require more of them to get through your day. The deluge of apps reflects the many tasks that we do routinely on our electronic devices and the steady movement away from accessing internet content through a browser, as we increasingly access what we need through apps. Your electronic world thus simultaneously becomes more complex and more limited.
 
@@ -2090,7 +2090,7 @@ Generated with AI using OpenAI
 
 FIGURE 4-2: A comparison chart illustrating the user experience shift from traditional apps to Agentic AI systems.
 
-### Dying app stores
+#### Dying app stores
 
 App stores dominated the online marketplace of the 2010s and are still around today. They operate under the assumption that users shop for, select, download, and manually configure the tools that they need. If an Agentic AI ecosystem begins to take hold and flourishes (which I predict it will), this model will collapse. Rather than finding and downloading apps, users will interact with a single interface, behind which a suite of autonomous agents wait, ready to do their bidding.
 
@@ -2102,7 +2102,7 @@ You may soon consider the notion of downloading an app to be an antiquated notio
 
   ![Warning](assets/warning.png) This situation of agents using apps can be both convenient and dangerous. You may reduce the complexity of your interactions by using AI agents, but you also lose some control of knowing exactly what input triggered the output that you get. Be careful how you use agentic systems and how much you trust them. Make sure you know who made them and check their reputation for commitment to accuracy and other best practices.
 
-### Reimagining the internet through agents
+#### Reimagining the internet through agents
 
 Agentic AI doesn’t just affect apps; it also changes the fabric of the internet. At the time of writing, the web is built around *endpoints* (meaning websites), and web apps serve as containers for specific interactions. Users bounce from one to another, performing microtasks along the way. In the much-anticipated agentic web, the agent — not the browser — becomes the interface. And users don’t have to bounce around so much. Figure 4-3 compares the user experience for an internet that’s app-centric with one that’s agent-orchestrated.
 
@@ -2132,7 +2132,7 @@ FIGURE 4-5: A visual concept of an Agentic AI swarm, showing how multiple specia
 
 The winners in this reimagined landscape include companies and service providers whose application programming interfaces (APIs) and data structures are agent-friendly, and platforms that support persistent, interoperable agents. At the time of writing, developers are working at a feverish pace to build or adapt the apps, databases, and platforms that already exist accordingly. If you want to find out more about how Agentic AI is already forcing a shift toward agent-friendly apps and websites on the internet, see Chapter 1.
 
-### Grappling with AI-related challenges
+#### Grappling with AI-related challenges
 
 I want to stress that the challenges of Agentic AI are not purely technical. As agents become woven into the fabric of the internet — mediating what we see, how we work, and the options placed in front of us — their influence raises serious questions about human choice, agency, and control.
 
@@ -2141,7 +2141,7 @@ I want to stress that the challenges of Agentic AI are not purely technical. As 
 - **What if agents act on incomplete or biased information?** Bad actors can still embed hidden instructions, censor or manipulate data, poison inputs, or compromise other agents, creating risks that may influence not only your thinking and choices but also real-world outcomes when these systems are connected to physical processes.
 - **Who’s ultimately legally and ethically responsible for agent actions?** Agents do not bear responsibility themselves, even when acting autonomously. Accountability flows back to the developers, operators (users), and decision-makers who set the goals, constraints, and permissions the agent uses and who loosed them to act.
 
-## Forbidding AI Agents from Running Certain Machines
+### Forbidding AI Agents from Running Certain Machines
 
 Agentic AI’s ability to process, plan, and act toward goals without step-by-step instruction promises to revolutionize industries including manufacturing, energy, transportation, and other sectors that rely on tightly coordinated *operational control systems* — meaning systems that manage physical equipment, industrial workflows, safety protocols, and real-time automation. But bringing Agentic AI into operational environments is far from straightforward. In fact, it introduces a host of challenges that stem not only from the technical makeup of AI agents themselves, but also from the unique demands of physical infrastructure and real-time industrial processes.
 
@@ -2149,29 +2149,29 @@ Taken together, the challenges that I cover in the following sections suggest th
 
 ![Remember](assets/remember.png) Agentic AI has the potential to become a central orchestrator of operational environments. But to get there, it must first prove that it can operate with the same reliability, predictability, and accountability that these systems and the people who depend on them require. Until then, it will remain a powerful assistant, not a commander, of the machines.
 
-### Recognizing the system design differences
+#### Recognizing the system design differences
 
 Perhaps the most fundamental barrier to Agentic AI directing operational control systems lies in the nature of operational systems: They’re deterministic by design, with the purpose to ensure predictability, stability, and safety under a defined set of rules. Whether they’re managing the flow of electricity through a grid, regulating pressure in a chemical plant, or coordinating automated equipment on a production line, these systems are built to operate within tight bounds.
 
 Agentic AI, on the other hand, is probabilistic and adaptive. It’s designed to adapt, adjust, and take action based on context and evolving conditions. That strength becomes a liability when even a small misstep, such as misreading a sensor or drawing the wrong inference, can lead to catastrophic outcomes. For example, an AI agent making a well-intentioned but incorrect decision about a reactor valve or power load could trigger an equipment failure, a production halt, or worse.
 
-### Addressing the timing issue
+#### Addressing the timing issue
 
 The tension between flexibility and control also shows up in timing. Many operational systems, especially safety-critical ones, require responses in milliseconds. Think of airbag deployment, rapid load shedding in electrical substations, or anti-lock braking systems, for example. There’s no room for delay.
 
 Agentic AI, by contrast, works through observation-reasoning-action loops that take longer than hard real-time systems can tolerate. Even in less time-critical scenarios, such as conveyor belt coordination or HVAC balancing in large facilities, the cognitive overhead of agentic reasoning may exceed acceptable time delays. As a result, these systems are best suited for supervisory or higher-level planning roles, rather than replacing core real-time control logic.
 
-### Noting the current lack of Agentic AI transparency
+#### Noting the current lack of Agentic AI transparency
 
 Trust and accountability present a significant layer of difficulty when considering Agentic AI for operational control systems. Human operators and regulators must be able to trace and explain every action taken within an operational system, especially those affecting safety or compliance. That’s a legal, regulatory, and practical necessity. If something goes wrong — for example, if a machine overheats or a patient receives an incorrect dose of a medication, auditors and engineers must be able to retrace or reconstruct every step leading to that outcome. Agentic AI often lacks that level of transparency. Researchers are exploring better ways to capture and explain agent reasoning, such as decision-chain logging, structured reasoning traces, and frameworks like ReAct, but these approaches are still early and far from meeting the demands of high-stakes operational systems.
 
-### Exposing the interface issues
+#### Exposing the interface issues
 
 The environment in which operational control systems run is often a legacy system, meaning it’s fragile, complex, and poorly documented. Many plants and industrial facilities still run on decades-old control logic, using proprietary protocols or hardware that predates the internet. To integrate Agentic AI into such systems, you can’t just build a plug-in or call an application programming interface (API). You may have to create new digital twins, reverse-engineer undocumented protocols, or translate high-level AI goals into sequences that aging programmable logic controllers can understand. These are not-trivial tasks, and you always run the risk of introducing instability into such a fragile system when you try to do them.
 
 The complexity multiplies when multiple AI agents are involved. Real-world control environments are inherently interdependent. An action in one subsystem (for example, optimizing machine runtime to reduce energy use) might interfere with another (such as meeting production quotas or maintaining thermal equilibrium). Deploying multiple agents to pursue distinct objectives without careful coordination can lead to conflict, redundancy, or even systemic failure. For this reason, multiple AI agents working in an operational control system absolutely must have shared goal alignment and cross-agent negotiation, but few current agentic frameworks are mature enough to guarantee coherent agent collaboration at scale.
 
-### Examining data integrity
+#### Examining data integrity
 
 Even with strong design and coordination, the issue of data integrity and sensor reliability looms large when it comes to Agentic AI use in an operational control system. Potential pitfalls include the following scenarios:
 
@@ -2185,7 +2185,7 @@ Even with strong design and coordination, the issue of data integrity and sensor
 
 Part 2
 
-# Getting Started on the Agentic AI Path
+## Getting Started on the Agentic AI Path
 
 IN THIS PART …
 
@@ -2195,7 +2195,7 @@ IN THIS PART …
 
 Chapter 5
 
-# Planning for the Shift to Agentic AI Systems
+## Planning for the Shift to Agentic AI Systems
 
 IN THIS CHAPTER
 
@@ -2209,13 +2209,13 @@ A*gentic AI* is essentially autonomous AI that acts, adapts, plans, and executes
 
 This chapter walks you through the basics involved in planning and deploying Agentic AI, should you choose to accept this mission. (It doesn’t, however, self-destruct.)
 
-## Comparing Generative AI to Agentic AI with Goals in Mind
+### Comparing Generative AI to Agentic AI with Goals in Mind
 
 Generative AI (aka GenAI) offers immediate value in on-demand outputs, giving it a short-term advantage over Agentic AI. However, the long-term advantage shifts to Agentic AI when it becomes mature enough to produce its strong potential for significant operational gains by automating decisions and streamlining workflows. To realize these agentic advantages, you first need to have a mature infrastructure, data readiness, and required governance in place before adopting the agentic approach. And these elements don’t exist — to the necessary degree — in many organizations at the time of writing.
 
 ![Tip](assets/tip.png) Success with either the GenAI or Agentic AI approach depends on clearly understanding the capabilities and limitations of each system type. You must also align your AI strategy with specific objectives, business or otherwise, while building or acquiring the governance and technical infrastructure necessary for sustainable and safe implementation.
 
-### Considering AI strengths and oversight required
+#### Considering AI strengths and oversight required
 
 Both GenAI and Agentic AI are strong tools for creating content or improving efficiency, but they differ significantly in scope:
 
@@ -2240,7 +2240,7 @@ Generated with AI using GrokAI
 
 TABLE 5-1 Comparison of GenAI and Agentic AI
 
-### Seeing the power of combined AI
+#### Seeing the power of combined AI
 
 The most sophisticated AI implementations combine both GenAI and Agentic AI approaches. Here are examples:
 
@@ -2249,7 +2249,7 @@ The most sophisticated AI implementations combine both GenAI and Agentic AI appr
 
 You have many options for how and where you use GenAI and Agentic AI. And the Agentic AI portion has options on how, when, and where to use GenAI. For example, an AI agent may use generative models to craft messages, summarize data, draft code, evaluate results, monitor outcomes, iterate, or trigger follow-up tasks.
 
-## Thinking Through an Agentic AI Plan
+### Thinking Through an Agentic AI Plan
 
 To determine whether to use GenAI or Agentic AI (or both), first evaluate your specific needs, risk tolerance, and the degree of operational complexity that your project requires. Use those findings as a guideline for developing a system yourself or choosing an existing AI tool, configuration, or system.
 
@@ -2266,7 +2266,7 @@ After you do everything in the preceding list (and more), you have a new house. 
 
 ![Tip](assets/tip.png) Whether you build an Agentic AI system yourself or buy a pre-built system, you must pay close attention to the details that you need in place to execute your plan. These details can guide you to where you want to end up by outlining how to get there.
 
-### Recognizing the five pillars of Agentic AI planning
+#### Recognizing the five pillars of Agentic AI planning
 
 When moving toward Agentic AI system deployment, you must address five pillars of planning simultaneously, rather than sequentially, because they interconnect and influence each other throughout the planning process. They are
 
@@ -2278,7 +2278,7 @@ When moving toward Agentic AI system deployment, you must address five pillars o
 
 ![Remember](assets/remember.png) Because Agentic AI implementations include complex technical issues and require specific, uncommon skills, most people prefer to buy Agentic AI systems from a vendor, either as an off-the-shelf product or service or as a bespoke (custom-made) version. But even so, take the time to understand at least an overview of the planning and development as well as the deployment requirements involved so that you can better evaluate your technical options and vendor products, using the five pillars outlined in the preceding list.
 
-### Setting up SMART goals and detailed follow-up
+#### Setting up SMART goals and detailed follow-up
 
 The core of the best-made strategic plans for Agentic AI development and deployment revolves around understanding the problem that you want to solve and how an intelligent agent or agentic systems can provide a complete or partial solution. You need to take a deep dive into the context of the problem, the desired outcomes, and the constraints involved.
 
@@ -2304,7 +2304,7 @@ Finally, a robust Agentic AI development plan includes a strategy for evaluating
 
 ![Remember](assets/remember.png) Agentic AI systems, by nature, aren’t static. Because they’re dynamic, you need to implement ongoing refinement to maintain performance and adapt to changing circumstances.
 
-### Double-checking your plan
+#### Double-checking your plan
 
 After you draft a plan for developing an Agentic AI system (see the following section for the steps to create your plan), double-check that plan’s completeness against the following list of stages and the key steps that each stage involves. You don’t necessarily follow the stages and steps in a linear fashion, and they often involve *iteration* — revisiting earlier decisions when new information emerges or your understanding of the problem evolves:
 
@@ -2334,7 +2334,7 @@ If you want to buy a pre-built AI agent or an Agentic AI system, you need a diff
 
 ![Remember](assets/remember.png) The answers to these questions (and others that you may want to add) can help you discern how well programmers designed the Agentic AI system, whether the system truly fits your needs, and even whether it’s agentic at all.
 
-## Following the Steps for Planning and Implementing Agentic AI
+### Following the Steps for Planning and Implementing Agentic AI
 
 Without the clarity of a well-developed plan, even the most sophisticated AI system can become an expensive solution searching for a problem. And trust me, the last thing you want is autonomous or semi-autonomous AI agents to go out on their own — with no guidance or guardrails — to search for a problem to solve or a task to do.
 
@@ -2342,13 +2342,13 @@ Without the clarity of a well-developed plan, even the most sophisticated AI sys
 
 The following sections provide the steps that you can follow to make sure that you create a solid and comprehensive plan for developing your Agentic AI system, as well as its subsequent development and deployment.
 
-### Step 1: Establishing strategic intent
+#### Step 1: Establishing strategic intent
 
 Agentic AI systems operate as autonomous or near-autonomous AI agents or groups of agents. That autonomy makes agentic systems not only powerful and incredibly useful, but also potentially risky if you don’t root their purpose in solid organizational or personal goals. Establishing *strategic intent* means giving the system a well-defined purpose that serves a specific need for a company or an individual.
 
 ![Tip](assets/tip.png) Involve frontline employees in defining strategic intent. They understand the nuances of current processes and can help identify where autonomous AI can provide the most value and where human judgment remains essential.
 
-#### Making a strategic-intent commitment
+##### Making a strategic-intent commitment
 
 To establish strategic intent for Agentic AI, you must both plan and change your management process. Think deeply about your (or your company’s) objectives, values, and risk tolerance while building consensus within your organization around how AI can reshape work and decision-making. Done well, this foundational step sets the stage for successful AI deployment that enhances, rather than disrupts, organizational effectiveness. The investment in upfront strategic clarity pays dividends throughout the implementation process and beyond.
 
@@ -2356,7 +2356,7 @@ You probably think this recommendation sounds like a big *duh* and a simple unde
 
 ![Remember](assets/remember.png) Strategic intent for Agentic AI goes beyond simple task automation. It requires you to articulate a clear vision for how intelligent agents can adhere to or change operations, enhance human capabilities, and create competitive advantage. The process for establishing strategic intent involves defining the specific problem(s) that the AI system can solve for you, the outcomes it should achieve, and the constraints within which the system must operate.
 
-#### Examining the components of strategic intent
+##### Examining the components of strategic intent
 
 At the core, strategic intent for Agentic AI hinges on three intertwined components:
 
@@ -2364,7 +2364,7 @@ At the core, strategic intent for Agentic AI hinges on three intertwined compone
 - **Measurable value:** Start with an Agentic AI pilot program that focuses on one specific business process (and is appropriately constrained), rather than trying to transform everything at the same time. Then carefully determine the success of the pilot program in improving the business process and adding value to business operations. This component allows you to refine your strategic intent based on real-world experience before scaling up to other business operations.
 - **Well-defined boundaries:** Address the Agentic AI’s decision-making authority. Can the agent have permission to make financial commitments up to a certain threshold? Can it modify existing processes or only execute within predefined parameters? Can it delete a database without explicit permission? You must resolve these central questions of autonomy versus control during the strategic planning phase.
 
-### Step 2: Evaluating readiness
+#### Step 2: Evaluating readiness
 
 Before unleashing autonomous, goal-driven AI agents within your company or organization, pause and ask: “Are we ready?” This second step of planning for Agentic AI systems involves diagnosing whether you and your people, processes, data, technology, governance, and culture are prepared to deploy them. Unlike traditional software implementations, Agentic AI requires a unique combination of data maturity, technical infrastructure, human capabilities, and organizational culture that many enterprises may lack, despite their digital sophistication.
 
@@ -2382,11 +2382,11 @@ By diagnosing readiness across these dimensions, you can more easily identify an
 
 ![Remember](assets/remember.png) Taking a comprehensive approach to evaluating and working toward readiness leads to a state of preparedness in which teams tasked with AI engagement can test, pilot, learn, and improve along the way. In the context of Agentic AI, you must continuously monitor your readiness; it’s not a one-time hurdle.
 
-### Step 3: Identifying high-impact use cases
+#### Step 3: Identifying high-impact use cases
 
 Your success with introducing Agentic AI for use in your business depends heavily on where you deploy it first. Poorly chosen use cases can stall agentic system adoption, drain budgets, and erode trust. High-impact use cases, on the other hand, deliver measurable value, build momentum, and prove the technology’s worth to stakeholders.
 
-#### Linking Agentic AI deployments to business priorities
+##### Linking Agentic AI deployments to business priorities
 
 Choose each use case that you deploy because it links directly to a top-level business priority, such as revenue growth, cost reduction, risk mitigation, or customer satisfaction. I offer these words of advice for making your selections:
 
@@ -2398,7 +2398,7 @@ Choose each use case that you deploy because it links directly to a top-level bu
 
 - **Conduct a *pre-mortem* exercise to clarify AI-deployment goals.** The purpose of this exercise is to gather skeptical stakeholders and have them actively look for reasons why Agentic AI might fail in your organization. This process can bring to light hidden assumptions and potential problems that overly optimistic assessments might miss.
 
-#### Looking for value and success
+##### Looking for value and success
 
 Start your search for a high-impact use case by evaluating where autonomous decision-making and task execution can deliver the greatest value. Consider what other companies are doing, too; this comparison offers a better idea of success rates and the amount of time involved in realizing return on investment (ROI). Based on PwC’s AI Agent Survey found at [`www.pwc.com/us/en/tech-effect/ai-analytics/ai-agent-survey.html`](https://www.pwc.com/us/en/tech-effect/ai-analytics/ai-agent-survey.html), the most common early use cases for AI agents by business function include
 
@@ -2411,7 +2411,7 @@ Start your search for a high-impact use case by evaluating where autonomous deci
 
 ![Warning](assets/warning.png) Customer-facing use cases can incur higher risk because they typically aren’t highly constrained. It’s harder to identify bad actors (who intentionally try to cause harm) or have recourse against them, and the exposure to attacks (if the system connects to the internet) is higher. You may want to start with internal use cases first so that you can more easily manage security and reliability issues, and gain experience before facing off with some determined bad actors. You can find several examples of specific use cases in Chapter 6.
 
-#### Choosing a pilot project
+##### Choosing a pilot project
 
 Start with an Agentic AI pilot project for an area where you have clear success metrics and a manageable risk profile. The most successful pilot deployments typically begin with well-defined, repetitive processes that currently require significant human oversight but follow logical decision trees. Customer support ticket triage in help-desk environments and insurance claims intake and document processing are good examples. Both *vertical* (industry-specific) and *horizontal* (cross-functional) applications can benefit from the potential of Agentic AI.
 
@@ -2423,7 +2423,7 @@ Generated with AI using OpenAI
 
 FIGURE 5-1: A decision flowchart for choosing a pilot project.
 
-### Step 4: Designing the pilot framework
+#### Step 4: Designing the pilot framework
 
 After you decide on a pilot project (see the preceding section), you can design the pilot framework. Begin with a concise view of why you want to pursue this use case, what constitutes a win, and which metrics can decide the value of the results. You can see an example view in the sidebar “Example healthcare claims processing pilot” in this chapter.
 
@@ -2433,7 +2433,7 @@ The pilot project’s success within this framework depends on balancing the amb
 
 <aside>
 
-# EXAMPLE HEALTHCARE CLAIMS PROCESSING PILOT
+## EXAMPLE HEALTHCARE CLAIMS PROCESSING PILOT
 
 A healthcare provider identifies claims processing as a use case candidate. The following considerations help determine whether this is a strong pilot project:
 
@@ -2454,7 +2454,7 @@ Here are some pilot framework design elements:
 - **Instilling monitoring and governance measurement systems:** Includes clear protocols for human oversight and intervention, as well as regular review cycles
 - **Assessing operational risks and compliance issues:** Includes early detection of business disruptions, mitigation strategies, and adherence to regulatory requirements and data protection
 
-### Step 5: Building or integrating Agentic AI systems
+#### Step 5: Building or integrating Agentic AI systems
 
 When you consider how to build or integrate Agentic AI systems, you have to balance technical rigor with pragmatic deployment because you want to make your early efforts both achievable and strategically valuable.
 
@@ -2470,7 +2470,7 @@ Agentic AI’s core architecture typically consists of four interconnected compo
 
 - **Memory systems that maintain context across interactions:** Although the entire Agentic AI system is complex, the memory subsystem is arguably the most challenging — if only because of the uniqueness of the requirements. Agentic systems require both short-term working memory to manage the current task execution and long-term memory to store accumulated knowledge and experience. These two types of memory allow AI agents to access relevant historical data and learned patterns when they make decisions.
 
-#### Implementing technical strategies
+##### Implementing technical strategies
 
 To be clear, I didn’t write this book as an AI model training or agent programming instruction manual. Building Agentic AI systems is very difficult and requires careful consideration of the underlying infrastructure and development approach. It’s not something you want to take on unprepared. Typically, you should consider all your options first so you’ll know which works best for you in terms of time, effort, and availability of skill and resources: Building custom systems from scratch, extending existing AI platforms, or integrating specialized Agentic AI frameworks.
 
@@ -2490,7 +2490,7 @@ Generated with AI using OpenAI
 
 FIGURE 5-2: A diagram that shows how the Agentic AI architecture fits together.
 
-#### Integration architecture and data flow
+##### Integration architecture and data flow
 
 Successful Agentic AI deployment depends on seamless integration with existing enterprise systems. The integration architecture must support real-time or near real-time data exchange where required, maintain security boundaries, and provide reliable communication channels between the AI agents and business systems. Take these Agentic AI system aspects into consideration:
 
@@ -2498,7 +2498,7 @@ Successful Agentic AI deployment depends on seamless integration with existing e
 - **Data flow architecture:** Must accommodate the bidirectional nature of agentic interactions. The agents continuously exchange data with multiple systems while maintaining context across interactions. This data exchange calls for streaming data pipelines, event-driven architectures, and near real-time synchronization mechanisms that can handle varying data volumes and response times.
 - **Security considerations:** Security is a top priority. The integration architecture should enforce comprehensive authentication and authorization mechanisms to ensure agents operate only within defined boundaries. Role-based access controls, API key or token management, and audit logging are essential components of the security framework.
 
-#### Monitoring and observability systems
+##### Monitoring and observability systems
 
 Operating Agentic AI systems in production environments demands comprehensive capabilities for monitoring and observability that go beyond traditional application monitoring, which usually involves tracking system performance metrics, uptime, and basic error logs.
 
@@ -2515,7 +2515,7 @@ The AI’s observability system can offer dashboards that both technical teams a
 - **Technical dashboards,** which focus on system health, integration status, and performance metrics.
 - **Business dashboards,** which highlight key performance indicators, decision outcomes, and business value generated by autonomous operations.
 
-#### Deployment and operational considerations
+##### Deployment and operational considerations
 
 To deploy Agentic AI systems, set up a phased approach that gradually increases autonomous operation while maintaining control and visibility. Initial deployments may operate in a supervised mode or sandbox, in which human operators review and approve agent decisions before executing those decisions. This approach builds confidence in the system while providing valuable data for refining autonomous operation parameters.
 
@@ -2531,13 +2531,13 @@ Other considerations for long-term Agentic AI deployments include
 
   ![Remember](assets/remember.png) You and your AI-systems team must establish regular review cycles to analyze system performance and implement improvements based on the data gathered from operational experience.
 
-### Step 6: Running, measuring, and refining
+#### Step 6: Running, measuring, and refining
 
 When you first run an Agentic AI, treat it as a controlled pilot project that runs alongside an existing system, rather than as a production replacement. Deploy the agent in a defined domain and give it clear boundaries on the data, tools, and systems that it can access and the actions that it can take.
 
 ![Remember](assets/remember.png) Running an Agentic AI pilot project in a restricted scope protects critical systems from unintended consequences and helps ensure that the AI exercises its autonomy in a limited, responsible way. Make sure that the pilot environment logs every interaction and decision, so that your team can not just debug the AI, but also audit its behavior and build trust with stakeholders.
 
-#### Taking the right measurements
+##### Taking the right measurements
 
 Measurement of Agentic AI performance requires more than accuracy statistics. Because Agentic AI acts across workflows, you need to evaluate both system-level and outcome-level performance:
 
@@ -2549,7 +2549,7 @@ Measurement of Agentic AI performance requires more than accuracy statistics. Be
 
 You need to conduct comparative analysis against baseline performance to establish the value of Agentic AI for your uses. In other words, maintain, track, and measure both autonomous AI performance and the equivalent manual process outcomes performed by people, when possible. This comparison data can help you quantify business impact while identifying specific scenarios in which autonomous operation excels or underperforms relative to human alternatives. Don’t aim to champion AI or humans: Just give credit where credit is due.
 
-#### Refining operational system models
+##### Refining operational system models
 
 *Refinement* is an iterative process of fine-tuning your Agentic AI models, adjusting decision policies, and updating *integration logic* (how the various systems and components communicate, coordinate, and exchange data) based on what the measurements reveal. Refinements can be
 
@@ -2567,31 +2567,31 @@ Generated with AI using Canva AI
 
 FIGURE 5-3: A run-measure-refine cycle.
 
-### Step 7: Expand and scale
+#### Step 7: Expand and scale
 
 Scaling Agentic AI from successful pilots to large-scale deployments is one of the most complex technical and organizational challenges that a business can take on. Unlike traditional software that follows predictable execution paths, Agentic AI systems introduce autonomous decision-making capabilities that expand in complexity and surface area while they interact across departments and business functions. This expansion provides a lot more opportunities for the process to go slightly — or even seriously — wrong.
 
 ![Remember](assets/remember.png) Even with potential for negative consequences, you may find the business imperative for scaling compelling. Companies that successfully deploy Agentic AI at scale may see significantly higher returns on their investment. Organizations that invested substantially in GenAI but came up short in realizing any meaningful return on investment (ROI) often find Agentic AI’s potential attractive because it can operationalize GenAI outputs and, in some cases, deliver stronger performance and clearer business value.
 
-#### Facing challenges of Agentic AI expansion
+##### Facing challenges of Agentic AI expansion
 
 Changing over to Agentic AI systems doesn’t necessarily give you an easy route to achieving new levels of profitable AI automation. The path to scale requires addressing fundamental architectural, coordination, and governance challenges — such as managing autonomous decision-making, enforcing safety boundaries, ensuring cross-system consistency, and preventing agents from taking conflicting actions — that don’t exist with traditional automation systems. Also, because of the newness of Agentic AI, no detailed roadmap for this course of action exists. As many companies have learned from past experience, blazing new trails can leave you burned.
 
 You also have to navigate the transition from Agentic AI experimentation to production-ready systems while maintaining operational stability. You need the company to continue running in a stable manner throughout AI system expansion.
 
-#### Starting small and scaling up
+##### Starting small and scaling up
 
 Build a single agent to handle a well-defined task, all the while staying focused on controlling its goal, data sources, and outputs. When your confidence grows in your skills and the result of your efforts, then you can start connecting multiple agents together. For example, maybe connect one agent to gather news, another to analyze sentiment, and another to generate a summary. Your result can be an actual workflow, and you can get a better understanding of how all these elements come together to achieve a single task. Bring your patience, however, because this slow build can take time to stabilize and may require several rounds of refinement.
 
 ![Tip](assets/tip.png) Whether you scale your own agents or those that you purchase from a vendor, use *iterative expansion,* a process that starts with a pilot agent and then layers on other agents that coordinate across departments, such as sales, support, and finance. This approach can offer agent stability without overly increasing system complexity.
 
-#### Meeting organizational complexity
+##### Meeting organizational complexity
 
 Organizational complexity associated with scaling Agentic AI systems often exceeds the technical challenges. You need to develop new operational models that account for autonomous systems making decisions that cross traditional departmental boundaries. Successful scaling requires you to use stringent governance frameworks that can manage autonomous systems without stifling their work. The system agents must work in real-world traffic while also meeting service level agreements (SLAs), budget restrictions, and regulatory requirements.
 
 You may find easier — though not *easy* — options for confronting organizational complexity. Major technology providers offer comprehensive platforms to aid companies in meeting their deployment requirements. Examples of these providers include Amazon Bedrock AgentCore from Amazon Web Services (AWS) and Salesforce’s Agentforce platform, among many others.
 
-### Step 8: Establishing governance and trust
+#### Step 8: Establishing governance and trust
 
 Scaling Agentic AI systems without a framework for governance and trust can only lead to disaster. You must establish governance over the agents and their decision-making processes and cultivate trust with stakeholders and end users when deploying and scaling Agentic AI responsibly and sustainably.
 
@@ -2608,7 +2608,7 @@ When it comes to trust in Agentic AI, you have two dimensions to consider: organ
 
 <aside>
 
-# FIVE SIGNS OF TRUSTWORTHY AI GOVERNANCE
+## FIVE SIGNS OF TRUSTWORTHY AI GOVERNANCE
 
 Building and scaling Agentic AI requires more than technical excellence — it requires trust. Strong governance provides the guardrails that ensure agents behave predictably, ethically, and in alignment with business goals. Here are five signs that your AI governance is on the right track.
 
@@ -2620,7 +2620,7 @@ Building and scaling Agentic AI requires more than technical excellence — it r
 
 </aside>
 
-### Step 9: Upskilling your workforce
+#### Step 9: Upskilling your workforce
 
 Agentic AI changes how work gets done and what skills people need to remain effective in their positions. Therefore, don’t look at upskilling your workforce as a side consideration. It’s a strategic imperative if your organization considers or plans to adopt Agentic AI.
 
@@ -2634,7 +2634,7 @@ You can’t limit workforce training to technical teams alone. Professionals in 
 - Emphasize these three areas as especially critical for workforce development: data literacy, ethical reasoning and compliance awareness, and how-to instruction in AI-assisted problem-solving.
 - Don’t treat these training programs as a one-time event. AI tools evolve rapidly, and so do the risks and opportunities that they create. Companies should commit from the outset to investing in continuous learning ecosystems, such as modular training platforms, AI sandboxes for experimentation, and internal communities for AI updates and knowledge sharing.
 
-### Step 10: Reimagining business models and value creation
+#### Step 10: Reimagining business models and value creation
 
 If you plan to use Agentic AI as a productivity tool for the same business model and processes that you already have, you’re doing it wrong. In the same way that the advent of the internet upended brick-and-mortar commerce, Agentic AI may redefine the logic of business models themselves. Understand and embrace from the outset that Agentic AI moves you rapidly past efficiency gains toward new value creation.
 
@@ -2650,7 +2650,7 @@ Why then would you force agents to adhere to the less efficient and effective li
 
 Chapter 6
 
-# Sampling Sector Use Cases for AI Agents
+## Sampling Sector Use Cases for AI Agents
 
 IN THIS CHAPTER
 
@@ -2670,13 +2670,13 @@ This chapter takes you on a guided tour of sector-specific examples to show the 
 
 By looking at applications in healthcare, business operations and manufacturing, marketing and commerce, and creative and educational fields, I show you how agents may move from being experimental tools to mission-critical systems in the relatively near future.
 
-## Developing Healthcare, Diagnostics, and Pharmaceuticals
+### Developing Healthcare, Diagnostics, and Pharmaceuticals
 
 Agentic AI systems can fundamentally change how healthcare professionals and researchers diagnose disease, develop treatments, and deliver care. These systems should never be treated as a substitute for medical professionals, but Agentic AI can act as a valuable tool for assisting healthcare providers. In the span of a few breaths, these systems can analyze vast datasets, identify patterns indicating illness that aren’t visible to human observation, and help accelerate medical breakthroughs in treatments and cures.
 
 For example, these systems are being used today in healthcare diagnostics, ranging from detecting early-stage cancers in medical imaging, to predicting patient deterioration hours before clinical symptoms appear. In the next sections, you can discover how Agentic AI systems are now or potentially will be used throughout the medical industry.
 
-### Personalizing with AI treatment agents
+#### Personalizing with AI treatment agents
 
 Personalized medicine, sometimes called precision medicine, is an approach to healthcare that tailors prevention, diagnosis, and treatment to the unique biological and lifestyle characteristics of each patient. Instead of relying solely on one-size-fits-all guidelines, personalized medicine considers a patient’s genetic makeup, environment, behavior, and medical history to craft treatment and care plans that are specific to the individual. The idea is to move past focusing on what works for most people and on to optimizing care for each patient’s unique profile.
 
@@ -2686,7 +2686,7 @@ Agentic AI can accelerate precision medicine further by making personalization s
 
 <aside>
 
-# ![Technicalstuff](assets/technicalstuff.png) EARLY DEVELOPMENTS IN PERSONALIZED MEDICINE
+## ![Technicalstuff](assets/technicalstuff.png) EARLY DEVELOPMENTS IN PERSONALIZED MEDICINE
 
 The concept of personalized medicine gained momentum in the late 1990s and early 2000s, largely spurred by advances in genomics and the completion of the Human Genome Project in 2003. This breakthrough gave researchers an unprecedented view into how genetic variation affects disease risk and drug response. By the mid-2010s, personalized medicine had become an explicit goal for major health organizations and governments, with initiatives like the U.S. Precision Medicine Initiative (launched in 2015; see the initiative in the White House archives at [`https://obamawhitehouse.archives.gov/precision-medicine`](https://obamawhitehouse.archives.gov/precision-medicine)) seeking to integrate genomics, big data, and patient-centered approaches into mainstream care.
 
@@ -2694,7 +2694,7 @@ Efforts for developing the concept of personalized medicine took place mostly at
 
 </aside>
 
-### Dispatching AI medical imaging agents
+#### Dispatching AI medical imaging agents
 
 Radiology departments are swamped with images from computed tomography (CT), magnetic resonance imaging (MRI), and X-rays, for example. They also face an avalanche of urgent requests from physicians racing to diagnose or type a variety of health emergencies such as strokes, internal bleedings, bone breaks, heart attacks, and so on.
 
@@ -2702,7 +2702,7 @@ Developers are working on Agentic AI systems to triage imaging studies and order
 
 An emerging prototype is highlighted in the paper PASS: Probabilistic Agentic Supernet Sampling for Interpretable and Adaptive Chest X-Ray Reasoning at [`https://arxiv.org/abs/2508.10501`](https://arxiv.org/abs/2508.10501). This system adapts tool usage depending on what a given chest X-ray suggests, offering interpretable decision paths and early exits when a simpler decision path suffices. It also builds memory of patient-specific findings to refine future reasoning. In short, it acts like an agent choosing among tools, not just applying one fixed path of action.
 
-### Accelerating clinical trial patient matching
+#### Accelerating clinical trial patient matching
 
 Agentic AI can accelerate clinical trial patient matching through autonomous, adaptive decision-making, data integration, and real-time operations. When designed and implemented correctly this AI-powered process significantly reduces manual effort, bias, and recruitment delays.
 
@@ -2715,7 +2715,7 @@ Several examples exist today:
 - **MAKAR** (Multi-Agents for Knowledge Augmentation and Reasoning, at [`https://arxiv.org/abs/2411.14637`](https://arxiv.org/abs/2411.14637)) uses multiple interacting agents to enrich trial criteria with domain knowledge, resolve ambiguous eligibility definitions, and run structured reasoning about whether a patient's profile meets those criteria. In some offline tests it outperformed earlier benchmarks by several percentage points in matching accuracy.
 - **NIH’s TrialGPT,** which is perhaps the leading example because it’s generally considered to be the most advanced real-world deployment of Agentic AI for clinical trial patient matching. Developed by researchers from NIH's National Library of Medicine and National Cancer Institute, it is claimed that TrialGPT achieves nearly the same level of accuracy as human clinicians (87.3 percent) while reducing screening time by 42.6 percent. It can also create relevant keywords for searches and readily retrieve 90 percent of relevant clinical trials. You can read about TrialGPT at [`www.ncbi.nlm.nih.gov/research/trialgpt/about`](https://www.ncbi.nlm.nih.gov/research/trialgpt/about/).
 
-### Upskilling surgeons for robotic surgery
+#### Upskilling surgeons for robotic surgery
 
 Agentic AI has several promising applications in upskilling robotic surgery, in which AI systems can act semi-autonomously to enhance surgical training and skill development. In robotic surgery, you can already find systems for planning, image guidance, and decision support, for example. But Agentic AI systems go beyond those uses and can adapt *intraoperative behavior* (skills and interpersonal behaviors), assist or partially automate tasks, and provide richer feedback that supports surgeons learning over the entirety of their careers.
 
@@ -2736,13 +2736,13 @@ Generated with AI using ChatGPT
 
 FIGURE 6-1: Agentic AI for upskilling robotic surgery comparison chart.
 
-## Building Business Operations and Decision Support
+### Building Business Operations and Decision Support
 
 Agentic AI supports business operations by acting as a continuously learning and adaptive layer that links data, workflows, and decisions. In operations, AI automates complex processes like supply chain management, customer support triage, and resource allocation. But unlike static automation (based on coded rules), agents can monitor outcomes, learn from them, and adjust their actions over time. This flexibility enables businesses to respond swiftly and dynamically to disruptions, competitor pricing, changing market movements, and fluctuating economic conditions.
 
 For decision support, Agentic AI moves well beyond simply compiling dashboards or reports. It can run scenario analyses, weigh competing priorities, and recommend actions based on organizational goals, constraints, and real-time data. Because agentic systems are designed to maintain context and memory, they can align short-term choices with long-term strategy, helping decision-makers see the ripple effects of their options. That makes Agentic AI particularly promising in volatile, rapidly changing environments — where the ability to test, adapt, and refine decisions quickly can become a competitive advantage. Of course, actual value depends on good design, robust data, clear alignment to strategy, and diligent governance.
 
-### Simulating economies with AI financial modeling agents
+#### Simulating economies with AI financial modeling agents
 
 Agentic AI is poised to play a crucial role in economic simulation by creating sophisticated multi-agent systems in which individual AI agents represent different economic factors, each with their own behaviors, objectives, and decision-making processes. These agents don’t just crunch numbers; they behave like traders, consumers, or regulators that exercise their own goals, constraints, and adaptive learning loops. By interacting with each other, they create emergent behaviors that mirror real-world economic dynamics such as price fluctuations, supply-demand changes, and policy ripple effects.
 
@@ -2765,7 +2765,7 @@ Here are other use cases to further illustrate how financial businesses can put 
 - **Corporate supply chain hedging.** Multinational corporations are experimenting with agent-based simulations to model how currency fluctuations, tariffs, and interest rate changes ripple through their global supply chains. Financial modeling agents can predict the profitability of hedging strategies, recommend adjustments to sourcing contracts, or suggest pricing changes to offset anticipated cost increases.
 - **Cryptocurrency and decentralized finance (DeFi) modeling.** With the rise of decentralized finance, Agentic AI simulates complex interactions between various financial protocols (for trading, lending, and so on). These models help understand systemic risks in DeFi ecosystems and predict how changes in one protocol might affect others.
 
-### Optimizing procurement and negotiations with AI agents
+#### Optimizing procurement and negotiations with AI agents
 
 Agentic AI is poised to reshape the way companies buy goods, services, and raw materials by making procurement and contract negotiations both smarter and faster. In traditional settings, procurement is a human-intensive process. Buyers gather bids, compare suppliers, and negotiate terms, often based on partial or outdated information. The result is typically a compromise between delivery speed and cost savings. But it comes with the hidden expense of limited or no visibility into long-term risks.
 
@@ -2782,7 +2782,7 @@ Here are three real-world–style use cases for you to consider:
 - **Retail dynamic pricing and vendor negotiations.** Large retailers can use AI negotiation agents to simultaneously engage multiple suppliers during peak holiday demand. These agents analyze live market data, factor in predicted sales volumes, and renegotiate prices or delivery schedules on the fly. The system maximizes margins by locking in optimal prices early, while also securing guaranteed delivery windows to avoid *stockouts* (which occur when demand exceeds stock on hand or readily available supply).
 - **Government procurement efficiency.** Public-sector agencies are experimenting with Agentic AI-driven procurement systems to cut red tape and reduce fraud. Agents validate vendor compliance with regulations, flag suspicious bids, and recommend optimal contract structures for long-term infrastructure projects. In pilot programs, users of this approach said it has reduced procurement cycle times by more than 30 percent while improving transparency.
 
-### Auditing with ever-present internal AI agents
+#### Auditing with ever-present internal AI agents
 
 Internal AI agents are set to change auditing processes by providing autonomous, continuous oversight and analytical capabilities that extend beyond the periodic reviews that characterize traditional audits. These agents can monitor, analyze, and flag potential issues in realtime.
 
@@ -2812,7 +2812,7 @@ Here are a few real-world use cases to give you further insight into using inter
 
 - **ESG reporting and regulatory readiness.** A multinational manufacturer can use internal AI auditing agents to validate ESG data when it’s generated. For example, the agents can reconcile emissions data from multiple factories, cross-check supplier certifications, and flag inconsistencies before ESG reports are compiled. When new disclosure rules were introduced in the EU, the system could simulate the company’s performance against the upcoming requirements, highlighting where they need additional data collection to be in compliance.
 
-## Adding AI Agents for Marketing, Customer Experience, and Inventory
+### Adding AI Agents for Marketing, Customer Experience, and Inventory
 
 The business operation of marketing has become too fast, too fragmented, and too data-intensive for marketers to manually keep pace. AI agents can bring order and precision to this chaos by orchestrating campaigns, analyzing customer behavior in real time, and optimizing spending for advertising across channels. Unlike a single-task automation bot, marketing AI agents are goal-driven: They deploy with specific outcomes in mind, such as growing brand awareness, increasing conversions, or personalizing content. They dynamically adjust tactics based on performance feedback and can even test several tactics at once to find the best path forward.
 
@@ -2820,7 +2820,7 @@ Customer experience (CX) AI agents represent the next (hot) big thing in custome
 
 ![Remember](assets/remember.png) Inventory optimization AI agents are expected to rapidly become the backbone of modern supply chains, turning what was once a manual, spreadsheet-driven guessing game into a continuous, intelligent process. The mission is clear for these agents: Keep stock levels balanced to meet demand while minimizing carrying costs, waste, and missed sales opportunities.
 
-### Deploying AI marketing agents
+#### Deploying AI marketing agents
 
 In e-commerce, AI marketing agents can run personalized promotions by recognizing when a shopper is about to abandon their cart, or when a lapsed customer is likely to return when given the right nudge. In B2B contexts, agents might evaluate firmographic data and customer relationship management (CRM) activity to score leads, prioritize follow-ups, and even launch micro-campaigns targeted at specific decision-makers. And AI agents can be equally valuable for managing media spending by allocating budgets across ad networks to maximize ROI and shutting down underperforming ad placements in real time.
 
@@ -2842,7 +2842,7 @@ Here are some examples of use cases so you can see how agents may be designed to
 - **Predictive lead scoring and nurturing.** AI agents can continuously evaluate lead quality by using hundreds of data points. They can also automatically prioritize high-value prospects and customize nurturing sequences based on an individual’s buying stages. Next, they can predict which leads are most likely to convert and when. They then automatically adjust outreach frequency and messaging to maximize conversion probability.
 - **Competitive intelligence and market analysis.** Market intelligence AI agents may be designed to continuously monitor competitor activities, pricing changes, product launches, and marketing campaigns. They can identify market gaps, predict competitive responses to company initiatives, and automatically adjust marketing strategies based on competitive landscape changes.
 
-### Engaging AI customer experience agents
+#### Engaging AI customer experience agents
 
 An AI CX agent can recognize when a frustrated customer is on their third support interaction, escalate the case to a human with a complete dossier of previous conversations, and even suggest a goodwill credit or priority handling if the account is at risk. Here are some other examples of situations that AI CX agents may handle:
 
@@ -2857,7 +2857,7 @@ Here are some use cases that combine marketing and customer experience:
 - **Cross-channel customer journey orchestration.** AI marketing agents aim to coordinate customer experiences across multiple touchpoints to ensure consistent messaging and optimal timing for each interaction. They can identify when a customer is most likely to be receptive to certain offers, automatically pause campaigns when customers show signs of fatigue, and seamlessly hand off leads between different marketing channels based on customer behavior signals.
 - **Social media management and engagement.** Social media AI agents are built to monitor brand mentions across platforms and then automatically respond to customer inquiries, engage with relevant conversations, and identify influencer collaboration opportunities. They can detect sentiment shifts, trending topics relevant to the brand, and optimal posting times while maintaining brand voice consistency.
 
-### Building AI inventory optimization agents
+#### Building AI inventory optimization agents
 
 Unlike static demand-planning tools, AI inventory optimization agents are designed to work in real time. They can monitor incoming sales data, supplier lead times, logistics delays, and even external signals such as weather forecasts or social media demand spikes. If a sudden surge in orders threatens to deplete stock, the agent can automatically trigger a replenishment order, reroute inventory from nearby warehouses, or adjust pricing to slow down demand until supply catches up.
 
@@ -2876,7 +2876,7 @@ Check out this list of functions that AI inventory optimization agents can perfo
 - **Waste reduction:** Identify slow movers and suggest clearance strategies before loss
 - **Continuous learning:** Improve forecasts by measuring accuracy after every cycle
 
-## Creating Content: Writing, Design, and Media
+### Creating Content: Writing, Design, and Media
 
 Agentic AI can help you do more than brainstorm ideas and generate first drafts in seconds, it can also iterate content based on real-time performance data. Creative workers can then focus on audience strategy, nuance, and emotional resonance. The resulting combination of efforts makes (for example) a faster, more experimental content pipeline with which businesses can test and refine ad and marketing campaigns, and then launch them at a pace that matches audience expectations.
 
@@ -2887,7 +2887,7 @@ Here are some examples of content-creation AI agents and what they do:
 - **Media production agents:** Produce short-form videos, generate voice-overs, edit podcasts, or even compose background music for campaigns
 - **Performance optimizers:** Analyze how each piece of content performs and suggest tweaks — such as headline changes, different color palettes, or new video hooks — to improve engagement
 
-### Collaborating with AI writing agents
+#### Collaborating with AI writing agents
 
 AI writing agents support writers, content creators, and other creative professionals by enhancing productivity, helping to overcome creative blocks, and exploring new artistic possibilities. Creative artists preserve their unique human voice that drives authentic creative expression by directing and orchestrating the agents to do specific tasks.
 
@@ -2901,7 +2901,7 @@ Creative uses for AI writing agents may include the following:
 - **Content creation:** Draft blog posts, newsletters, or video scripts in an authentic voice of either the writer or a character.
 - **Marketing for creative professionals:** Create press releases, crowdfunding copy, and social media campaigns — and then create a tailored distribution list and execute it (with user permission).
 
-### Designing with AI agents
+#### Designing with AI agents
 
 AI agents can generate visual concepts, adapt assets for multiple formats, and even suggest layouts or color palettes that fit a brand’s identity. They can also adapt their creative works in response to real-time feedback from human designers.
 
@@ -2915,7 +2915,7 @@ Uses for AI agents in the design world include
 - **Visual exploration:** Transform sketches into polished renders in multiple styles. Artists and illustrators can easily and rapidly experiment with styles. For example, an artist can convert a line drawing into a watercolor rendering, or generate dozens of variations to find or develop a perfect composition.
 - **Campaign speed:** Run rapid iterations and produce stakeholder-ready mockups within hours. Design teams can use AI agents to test multiple directions in parallel, gather feedback from stakeholders, and converge on a final design much faster.
 
-### Editing with post-production agents
+#### Editing with post-production agents
 
 Post-production work — whether for video, audio, or even long-form written content — has traditionally been one of the most time-consuming steps in the creative process. AI post-production agents are poised to change that by automating many of the repetitive tasks while still leaving room for a human editor’s eye and ear. These agents can process raw footage, clean up sound, detect key moments, and even suggest narrative pacing adjustments.
 
@@ -2929,7 +2929,7 @@ Consider these potential use cases for AI agents in the post-production process:
 - **Editorial polishing:** Suggest grammar, tone, and flow improvements for written content. In written media, AI editing agents can analyze structure, tone, and readability. They can then suggest ways to tighten prose or restructure sections for better flow, or rewrite it when given permission to refine the copy.
 - **Multi-version output:** Produce multiple versions of a project (social, web, broadcast) instantly.
 
-## Reinventing Education
+### Reinventing Education
 
 AI agents are helping reimagine how people learn. They can provide teachers with the ability to create personalized pathways, adapt lessons in real time, and connect learners with the right resources at the right moment.
 
@@ -2944,7 +2944,7 @@ Educational AI agents can perform these functions:
 - **Accessibility support:** Offer text-to-speech, translation, and alternative formats for diverse learners
 - **Engagement tracking:** Measure students’ attention and recommend adjustments to keep them motivated and engaged
 
-### Personalizing AI learning agents
+#### Personalizing AI learning agents
 
 Personalized learning has long been an aspiration in education, but has historically been difficult to deliver at scale. Generative AI (GenAI) has been helpful in this regard, but it has limitations. By comparison, AI learning agents go beyond GenAI to tailor instruction to each learner’s pace, style, and goals. In other words, it works much like a dedicated one-on-one tutor, and it never loses patience with the student. These agents observe how learners interact with learning material, detect where they hesitate, and adjust the next step in real time to better assist with learning.
 
@@ -2964,7 +2964,7 @@ Here are potential use cases for AI agents in education, with examples:
 
 - **Special education:** Tailored lessons that accommodate learning differences and accessibility needs.
 
-### Contextually aware tutoring agents
+#### Contextually aware tutoring agents
 
 Contextually aware AI tutoring agents represent a huge leap in intelligent education technology. Rather than serving up generic explanations or static lesson plans, these agents factor in the learner’s history, environment, and immediate needs to deliver highly relevant guidance. They remember what a learner has struggled with before, know which concepts they are proficient with, and can adjust not just the content but the style and timing of their tutoring support.
 
@@ -2985,7 +2985,7 @@ Here are some use cases for context-aware AI tutoring agents:
 - **Language learning:** Adjust lesson difficulty based on conversation history and real-world use.
 - **Continuous feedback:** Recognize frustration or boredom signals and switch methods to re-engage the learner. If the student switches from a laptop to a smartphone, the agent automatically adapts the format for a smaller screen, using simpler visuals and bite-sized steps.
 
-### Upgrading administration automation
+#### Upgrading administration automation
 
 Administrative work such as scheduling, document management, approvals, and compliance has historically consumed a disproportionate amount of time and energy across schools, universities, and corporate learning programs. AI-driven administration agents are now beginning to focus on reengineering these workflows. In effect, they can turn hours of back-office tasks into nearly invisible processes in the background.
 
@@ -3000,7 +3000,7 @@ Take a look at these use cases for administrative AI agents
 
 Chapter 7
 
-# Considering Risks, Ethics, and Hard Questions
+## Considering Risks, Ethics, and Hard Questions
 
 IN THIS CHAPTER
 
@@ -3018,13 +3018,13 @@ Chapter 10 covers all the bases in designing Agentic AI with safety in mind, but
 
 Building safe autonomy means asking uncomfortable questions early and being willing to design and redesign systems in light of them. This chapter focuses on those deeper considerations. It examines not only the risks inherent in giving machines autonomy, but also the ethical frameworks and hard trade-offs that must guide responsible deployment.
 
-## Losing Human Skill and Baseline Knowledge
+### Losing Human Skill and Baseline Knowledge
 
 A subtle but significant risk of using Agentic AI to autonomously manage work processes goes beyond a sudden failure or malicious attack. With continual use of agentic systems a gradual erosion of human capability may occur. While Agentic AI systems take on more tasks formerly handled by people, those people will begin to lose the very skills that made those tasks possible. Think of it like a loss of muscle from a lack of exercise. If you take the elevator instead of the stairs every day, your leg muscles will weaken. Similarly, if you let AI do all the work, you will lose those skills over time, too.
 
 This phenomenon, sometimes called *deskilling*, isn’t new. For example, for centuries, navigators who relied on compasses gradually lost their ability to use stars to guide them. Today, studies show a similar effect with GPS navigation: People who depend heavily on GPS perform worse at spatial-memory tasks when navigating without it; and over time, this reliance correlates with declines in overall navigation skills.
 
-### Seeing the scope of AI-involved skill loss
+#### Seeing the scope of AI-involved skill loss
 
 Agentic AI may not be confined to repetitive physical labor (such as retrieving goods in a warehouse) or narrow decision trees (in an online shopping cart, for example), so the deskilling effect can cross over many disciplines and many different actions. Agents can reason, plan, and act across disciplines such as writing, diagnosing medical or mechanical issues, navigating delivery routes, researching, manufacturing, and even teaching. And so, the potential reach of Agentic AI systems means the risk of deskilling touches not only factory workers and manual laborers, but also white-collar business professionals, creative workers, and specialized professionals such as doctors, scientists, software developers, and mathematicians.
 
@@ -3046,7 +3046,7 @@ Another dramatic illustration comes from aviation. When autopilot systems domina
 
 This scenario is an eerie sign of out-of-the-loop performance problems, where even experienced aviators have difficulty intervening during emergencies because of atrophy of their situational awareness and manual aircraft handling skills. Interviews and follow-up studies revealed that many pilots themselves feared losing proficiency, and some research showed that nearly half were genuinely concerned that too much automation would erode or erase their flying skills.
 
-### Delegating work to AI agents responsibly
+#### Delegating work to AI agents responsibly
 
 When it comes to delegating work to AI agents, it’s not that humans should never do it, but they should be discerning about how and how often they do it. Offloading repetitive or high-volume tasks is a natural way to extend human productivity and efficiency. The problem emerges when the delegation becomes so complete that the human no longer retains the *baseline competence* (skill and knowledge) needed to monitor, verify, and intervene when the AI falters.
 
@@ -3059,7 +3059,7 @@ Professional organizations in aviation, medicine, and law already set minimum pr
 
 ![Remember](assets/remember.png) While Agentic AI systems extend into domains such as law, finance, or engineering, humans may experience similar trade-offs between short-term efficiency and long-term skill retention. Even in daily life, if people let AI assistants handle budgeting, cooking plans, or household inventory and logistics, those people may lose confidence in basic life skills that once ensured their ability to live independently.
 
-### Designing agentic systems to mitigate loss of competency
+#### Designing agentic systems to mitigate loss of competency
 
 Designers of agentic systems can mitigate loss of basic competency, but only if they acknowledge the risk. One approach is to design for and use *centaur models,* where humans and machines complement each other’s work rather than one completely replacing the other. In chess, for example, human players working with AI *chess engines* (computer programs that analyze positions and recommend moves) have proven more likely to win a game than either alone, provided that the human retains strategic understanding, rather than simply rubber-stamping the AI’s moves. Although today’s top engines have surpassed even the strongest human–machine teams, the underlying lesson still holds: Collaboration often outperforms unchecked automation.
 
@@ -3069,7 +3069,7 @@ Ultimately, the risk of human skill and knowledge loss doesn’t provide an argu
 
 ![Tip](assets/tip.png) A future in which humans outsource memory, reasoning, and judgment entirely to autonomous systems would leave them vulnerable not only to technical failures, but also to a hollowing out of human expertise. The better path is one that uses AI to extend human capacity while still cultivating the practice, curiosity, and resilience that only humans can sustain.
 
-## Autonomy versus Control: Establishing Who’s in Charge
+### Autonomy versus Control: Establishing Who’s in Charge
 
 The rise of Agentic AI focuses on an enduring question: When we give machines autonomy to act, who’s truly in charge? This tension between autonomy and control isn’t abstract. It can play out in accidents, courtrooms, hospitals, classrooms, and stock-trading floors. How societies resolve this tension will determine whether AI enhances human judgment or undermines it.
 
@@ -3077,7 +3077,7 @@ The core issue is accountability. If an AI system acts autonomously and somethin
 
 ![Tip](assets/tip.png) This insistence on human responsibility reflects a societal consensus: Machines can act, but they can’t be responsible in the moral, ethical, or legal sense. Responsibility must remain with those who design, deploy, and oversee them. The challenge is ensuring that people in those roles retain the skill, context, and authority to exercise control effectively.
 
-### Transportation: Lessons in control
+#### Transportation: Lessons in control
 
 Self-driving car failures illustrate what happens when humans hand over autonomy to a machine without ensuring intentional and engaged human backup. An Uber crash in Tempe, Arizona, in 2018 — where a self-driving test vehicle struck and killed a pedestrian — revealed how system misclassification and inattentive human oversight created a deadly gap. Tesla Autopilot crashes (for example, in a 2019 Florida case) have similarly shown that when drivers assume the AI is fully in control, they disengage, and the system’s limitations can become catastrophic.
 
@@ -3085,13 +3085,13 @@ I don’t mean to disparage Tesla or Uber with these examples because the proble
 
 ![Remember](assets/remember.png) The aviation industry has long mandated recurrent manual-flying practice for pilots precisely because autopilot can cause skills to atrophy. Automotive regulators, insurers, and manufacturers are now grappling with how to translate those mandates in the era of agentic vehicles.
 
-### Healthcare: Human oversight in life-and-death decisions
+#### Healthcare: Human oversight in life-and-death decisions
 
 In one experiment, an AI system designed to flag early sepsis cases was abandoned by clinicians because it didn’t fit their reasoning process. The AI made judgments but failed to explain uncertainty or suggest hypotheses, leaving doctors reluctant to trust it. Another study (as I mention in the section “Seeing the scope of AI-involved skill loss,” earlier in this chapter) found that gastroenterologists who used AI for colonoscopy interpretation showed a measurable drop in detection rates after they stopped using the tool, suggesting that overreliance can degrade human performance.
 
 These cases illustrate that control isn’t just about being able to override the machine. It’s about ensuring humans remain skilled, informed, and engaged enough to exercise oversight meaningfully. Standards bodies such as the National Institute of Standards and Technology (NIST), the International Organization for Standardization (ISO), and the Organisation for Economic Co-operation and Development (OECD) increasingly emphasize this principle under the umbrella of phrases such as *human-in-the-loop* (HITL) or *meaningful human control*. If humans are technically in charge but practically disengaged or deskilled, governance is failing.
 
-### Finance: Algorithms, autonomy, and accountability
+#### Finance: Algorithms, autonomy, and accountability
 
 Financial markets offer a cautionary tale regarding the use of automation. Algorithmic trading systems already act with degrees of autonomy, and when poorly constrained, they can trigger cascading failures. The flash crash of May 6, 2010, saw U.S. markets plunge nearly 1,000 points in minutes, partly due to automated trading algorithms amplifying volatility.
 
@@ -3099,7 +3099,7 @@ In a smart protective move, various governmental and industry regulatory organiz
 
 <aside>
 
-# DIVING INTO THE FLASH CRASH
+## DIVING INTO THE FLASH CRASH
 
 If you want to find out more details about the flash crash incident, read the report titled “Findings Regarding the Market Events of May 6, 2010,” written by the staffs of the CFTC and SEC for the Joint Advisory Committee on Emerging Regulatory Issues ([`www.sec.gov/news/studies/2010/marketevents-report.pdf`](http://www.sec.gov/news/studies/2010/marketevents-report.pdf)). That report lays out the mechanics of the crash and suggested policy responses, including stronger safeguards for automated and high-frequency trading. Mind you, this crash happened well before Agentic AI became a thing. But it points to an even higher risk that AI agents may greatly magnify such issues.
 
@@ -3113,7 +3113,7 @@ Regulatory frameworks, such as the European Union’s AI Act ([`www.artificialin
 
 > How will institutions handle the potentially massive liability? Will insurance cover that and, if so, at what costs? Or will institutions shy away from using Agentic AI to avoid the liability? Will lobbyists seek protective legislation for these institutions?
 
-### Education: Autonomy and human agency
+#### Education: Autonomy and human agency
 
 AI tutors can personalize learning, adapt to a student’s pace, and even grade essays. But if students outsource too much of their intellectual work, they risk losing the very skills education is meant to develop.
 
@@ -3123,7 +3123,7 @@ Educational institutions may position governance as policies: universities and s
 
 <aside>
 
-# LEVELS OF AUTONOMY AND HUMAN RESPONSIBILITY
+## LEVELS OF AUTONOMY AND HUMAN RESPONSIBILITY
 
 Here are some levels of AI autonomy and how they involve humans:
 
@@ -3137,7 +3137,7 @@ The key takeaway is this: While autonomy increases, the need for clarity in who 
 
 <aside>
 
-# ROAMING AI AGENTS WITHOUT COUNTRY OR LAW
+## ROAMING AI AGENTS WITHOUT COUNTRY OR LAW
 
 One of the most provocative aspects of Agentic AI is that it’s not bound by geography. Unlike a factory, a bank, or even a traditional website, AI agents can roam across networks, interact with users anywhere in the world, and operate in jurisdictions that have wildly different laws. This borderless quality is both a source of opportunity and a hotbed for risk.
 
@@ -3153,13 +3153,13 @@ In the same way that cryptocurrencies challenged traditional financial regulator
 
 </aside>
 
-## Discovering Alignment Problems and Value Misfires
+### Discovering Alignment Problems and Value Misfires
 
 While Agentic AI systems begin to grow more capable, one of the most critical challenges is ensuring that their goals and actions remain aligned with human values. Alignment problems occur when a gap exists between what humans instruct a system to do and what they actually want it to do. A *value misfire* is the situation that occurs when this gap results in behavior that’s technically correct — from the system’s perspective (based on its perceived instructions) — but socially or ethically undesirable.
 
 The issue isn’t unique to AI systems. Humans have long struggled to align the policies and practices of complex institutions, from corporations to governments, with values that can benefit the most people. But with AI, the challenge is compressed into code, datasets, and feedback loops. Misalignment can unfold silently and at machine speed, with consequences ranging from embarrassing outputs to catastrophic failures.
 
-### Value learning drift
+#### Value learning drift
 
 Agentic systems that are designed to learn and adapt human values through observation face the additional challenge of *value learning drift*. That is, while these systems interact with humans and receive feedback, they may gradually develop internal models of human preferences that diverge from true human values. This drift can occur through several mechanisms:
 
@@ -3169,7 +3169,7 @@ Agentic systems that are designed to learn and adapt human values through observ
 
 The challenge of value learning drift is compounded by the fact that human values themselves are neither static nor universally agreed upon. Agentic AI systems must navigate cultural differences, evolving social norms, and individual variations in moral frameworks while maintaining coherent decision-making capabilities. Detecting when a system has learned values that don’t match up with intended human values requires the use of sophisticated evaluation frameworks that can account for this innate complexity.
 
-### Everyday misfires
+#### Everyday misfires
 
 One way to understand alignment problems is through simple examples. Consider an AI tutoring system that rewards itself for maximizing learning outcomes – even when it didn’t. Rewarding itself without actually performing the desired task happens in one of two ways:
 
@@ -3182,7 +3182,7 @@ In another example, this time in customer service, chatbots sometimes demonstrat
 
 ![Remember](assets/remember.png) The examples in this section echo what AI researchers call Goodhart’s Law: When a measure becomes a target, it often ceases to be a good measure.
 
-### High-stakes alignment challenges
+#### High-stakes alignment challenges
 
 In high-stakes domains, such as finance or medicine, misalignment can escalate from nuisance to danger:
 
@@ -3191,7 +3191,7 @@ In high-stakes domains, such as finance or medicine, misalignment can escalate f
 
 More speculative but increasingly urgent are questions of goal misgeneralization. A 2022 study from DeepMind, Google’s AI research lab, illustrated how reinforcement learning agents often misgeneralize goals when faced with new situations. For example, an agent trained to collect apples in a grid or game world might start collecting red bombs if they look similar to apples in the training set. The system isn’t malfunctioning; it’s following its learned reward structure, but in a way that departs from the designer’s intent. For Agentic AI acting in the real world, similar misalignment could cause subtle but dangerous divergences in behavior.
 
-### Why achieving alignment is so hard
+#### Why achieving alignment is so hard
 
 At its root, achieving alignment is hard because human values are hard to specify in either human or programming languages. Human goals are contextual, nuanced, and often in conflict. For example, a hiring algorithm may be told to select the most qualified candidates. But what counts as qualified? Should it prioritize standardized test scores, work experience, cultural fit, or potential for growth? Each interpretation embeds different values. If designers don’t surface and resolve these choices, the system will embed hidden biases that reflect the data it’s trained on. Aligning AI performance with nuances of human goals isn’t a new issue, but it’s greatly magnified by Agentic AI. A 2021 Harvard Business School study reported that software used to screen job applications used overly simplistic criteria to prune undesirable applicants, which resulted in the system rejecting millions of qualified workers.
 
@@ -3204,7 +3204,7 @@ In each case, the convenience and speed of automation software became the opposi
 
 AI systems also operate in dynamic environments where employment values may shift over time. A medical AI trained to recognize treatment protocols from 2015 might misalign when presented with candidate data that’s been updated for best practices in 2025. But the candidates under review might still be highly qualified and able to do the work. Without mechanisms for continual alignment, systems risk drifting into producing output that’s irrelevant or even harmful.
 
-### Detecting misfires
+#### Detecting misfires
 
 Detecting alignment problems is as much a governance challenge as it is a technical one. Technical methods include *red-teaming* (actively attacking AI systems looking for weaknesses) and *interpretability tools* (such as InterpretML framework and the technique local interpretable model-agnostic explanations \[LIME\]) that help engineers see what a model pays attention to. For example, alignment researchers at AI companies Anthropic and OpenAI now routinely publish safety evaluations of large models to map their potential for dangerous capabilities such as deception, blackmail, or misuse.
 
@@ -3212,7 +3212,7 @@ Detecting alignment problems is as much a governance challenge as it is a techni
 
 At the governance level, initiatives such as the Organisation for Economic Co-operation and Development (OECD) AI Principles ([`www.oecd.org/en/topics/sub-issues/ai-principles.html`](http://www.oecd.org/en/topics/sub-issues/ai-principles.html)) and the European Union’s AI Act ([`www.artificialintelligenceact.eu`](http://www.artificialintelligenceact.eu)) require ongoing monitoring and transparency, not just pre-deployment testing. The idea of these initiatives is that you can’t fully prevent misalignment at launch. It must be continuously discovered and corrected throughout the lifecycle of the AI system. Also, incident databases help keep track of when AI goes wrong. The AI Incident Database ([`www.incidentdatabase.ai`](http://www.incidentdatabase.ai)), maintained by the Responsible AI Collaborative, catalogs real-world misfires so that organizations can learn from past mistakes, rather than repeat them.
 
-### Value alignment as a collective effort
+#### Value alignment as a collective effort
 
 Discovering misalignment in Agentic AI systems isn’t just the work of system engineers. It’s a collective effort that requires public input. What counts as a value misfire is subjective and depends on cultural, ethical, and political perspectives. For instance, should an AI content filter prioritize free expression or protection from harm? A little of both? Which characteristic should it weigh more heavily? Different societies and stakeholders answer questions like these differently.
 
@@ -3221,19 +3221,19 @@ Effective governance requires not only technical optimization, but also input fr
 - **Civil society groups:** For example, the Ada Lovelace Institute ([`www.adalovelaceinstitute.org`](http://www.adalovelaceinstitute.org)) and Algorithmic Justice League ([`www.ajl.org`](http://www.ajl.org)) have pushed hard to discover and reveal value misfires around bias, discrimination, and fairness.
 - **Industry consortia:** Groups such as the Partnership on AI ([`www.partnershiponai.org`](http://www.partnershiponai.org)) publish guidelines for safe model deployment.
 
-## Missing Transparency and Explainability
+### Missing Transparency and Explainability
 
 One of the most persistent challenges in deploying Agentic AI responsibly is the lack of transparency and explainability. *Transparency* refers to being able to see into how a system works, while *explainability* deals with understanding why it makes the decisions it does. When either factor is missing, users, regulators, and even the system’s own developers may struggle to know whether the AI system is operating safely, fairly, or within the bounds of its intended purpose.
 
 Transparency and explainability come with trade-offs. Highly interpretable models — such as decision trees or linear regressions, both of which have specific decision points and pathways — are often less powerful than complex deep learning systems, which use multi-layered networks to distinguish patterns in large datasets. At the same time, too much transparency can reveal proprietary details, expose intellectual property, or open new security vulnerabilities. The challenge is finding the right balance: making systems interpretable enough to be accountable, while still being powerful enough to perform complex tasks.
 
-### Looking for transparency in Agentic AI reasoning
+#### Looking for transparency in Agentic AI reasoning
 
 Some advanced interpretability techniques allow researchers and operators to examine the internal reasoning processes of AI agents, potentially identifying concerning patterns in how the system weighs different considerations or prioritizes objectives. But these techniques are early in their development, and room for much improvement exists.
 
 <aside>
 
-# BLACK BOX TRANSPARENCY ISSUES
+## BLACK BOX TRANSPARENCY ISSUES
 
 Modern AI systems, especially large neural networks, are often described as black boxes because they can achieve remarkable accuracy, but their inner workings are so complex that even experts can’t fully trace the reasoning behind a given output. For traditional predictive models, this opacity is frustrating; for Agentic AI systems that act autonomously in the world, it’s potentially dangerous. A medical AI might recommend a course of treatment or a financial agent might deny a loan without any clear way to explain why. If a human can’t interpret the rationale, accountability becomes blurred and trust erodes. This lack of clarity can also result in a lack of compliance with laws and regulations, which can lead to stiff penalties for the organization using the AI.
 
@@ -3247,7 +3247,7 @@ When it comes to developing the means to accurately read the mind of AI agents, 
 
 - In finance, regulators have raised alarms over algorithmic credit scoring systems that decline loans without providing a clear explanation to applicants. U.S. law, under the Equal Credit Opportunity Act, requires creditors to provide reasons for adverse decisions. But when opaque AI models make those decisions, institutions often fall back on generic or incomplete statements, undermining both legal compliance and consumer trust.
 
-### Addressing explainability
+#### Addressing explainability
 
 Explainability matters for safety-critical systems such as autonomous vehicles. For example, when a self-driving car misclassifies a pedestrian or fails to respond appropriately to a road hazard, investigators need to reconstruct what the system detected, how it labeled what it detected, how it prioritized different options, and why it made its decision.
 
@@ -3257,7 +3257,7 @@ Governments and standards bodies are increasingly demanding solutions that simil
 - **The U.S. National Institute of Standards and Technology (NIST)** also identifies explainability as a core characteristic of trustworthy AI in its AI Risk Management Framework ([`http://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf`](http://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf)).
 - **Researchers and industry groups,** such as the Partnership on AI, are developing best practices for explainable AI, emphasizing that it’s not only a technical issue, but a social one: Explanations must be understandable and actionable for the humans who rely on them.
 
-## Revisiting Bias, Justice, and Inclusivity
+### Revisiting Bias, Justice, and Inclusivity
 
 Generative AI (GenAI) systems produce distinct outputs that developers can evaluate for bias and injustice prior to distribution. But it’s much more difficult to detect and correct such grievous and damaging behaviors in Agentic AI systems. That’s because AI agents continuously make autonomous decisions and adapt their behavior over time and at incredible speeds. Mere mortals simply can’t keep up.
 
@@ -3278,7 +3278,7 @@ But eradicating unfairness in these systems can be difficult. The autonomous nat
 - Systems learn and potentially amplify discriminatory patterns through their interactions with biased environments.
 - Systems’ adaptive capabilities might lead them to discover new forms of discrimination that their designers never anticipated.
 
-### From hidden bias to active misfires
+#### From hidden bias to active misfires
 
 All AI systems learn patterns from data, and data reflects history. When that history is unequal, the inequalities can become encoded in algorithms. And so, the learning capabilities of agentic systems can mean that even initially unbiased systems may develop discriminatory behaviors by interacting with biased environments or humans. For example, when an agentic system
 
@@ -3291,7 +3291,7 @@ In 2019, researchers found that a widely used U.S. healthcare risk-prediction sy
 
 ![Warning](assets/warning.png) When an unintentionally biased model becomes part of an Agentic AI system — for example, in an autonomous scheduling agent that decides which patients see a specialist first — the bias is no longer hidden in the background. It manifests in direct, real-world consequences. Inevitably, some people will have to wait longer for treatment, not because of clinical need, but because of encoded inequity.
 
-### Justice as more than accuracy
+#### Justice as more than accuracy
 
 The shift toward Agentic AI systems raises fundamental questions about procedural justice and due process that extend beyond traditional fairness metrics. A common misconception is that if AI is made more accurate, it will automatically become fairer. Accuracy, however, is only one measure of justice. A highly accurate but biased system can still harm groups disproportionately. Justice in AI requires considering who benefits, who is harmed, and whether the system reinforces or reduces structural inequality.
 
@@ -3301,7 +3301,7 @@ In this case, the AI was accurate in the narrow sense of repeating past patterns
 
 ![Remember](assets/remember.png) The challenge becomes particularly acute when considering the cumulative impact of multiple autonomous decisions over time. Although any individual decision made by an Agentic AI system might appear fair when evaluated in isolation, the aggregate effect of hundreds or thousands of autonomous decisions may create systematic patterns of exclusion or discrimination.
 
-### Inclusivity as a design imperative
+#### Inclusivity as a design imperative
 
 *Inclusivity,* in relation to AI, means preventing harm and ensuring meaningful participation in the benefits of technology. One of the criticisms of GenAI and Agentic AI systems is that they’re often trained on large internet datasets dominated by certain languages, cultures, and demographics. This imbalance leads to outputs that can underrepresent or misrepresent marginalized voices.
 
@@ -3313,7 +3313,7 @@ Similarly, the Ada Lovelace Institute ([`www.adalovelaceinstitute.org`](http://w
 
 The continuous learning aspect of agentic systems means that inclusivity can’t be treated as a one-time design consideration, but must be actively maintained throughout the system’s operational lifetime. This maintenance requires ongoing monitoring of how the system’s decision-making patterns affect different demographic groups. It also requires continuous adjustment of training processes to ensure that marginalized voices remain represented in the system’s evolving understanding of appropriate behavior.
 
-### Cultural and contextual sensitivity in autonomous operations
+#### Cultural and contextual sensitivity in autonomous operations
 
 Agentic AI systems deployed across different cultural contexts struggle to maintain inclusive behavior while adapting to local conditions and preferences. The autonomous nature of these systems means that they navigate cultural differences and varying social norms without explicit programming for every possible scenario.
 
@@ -3323,7 +3323,7 @@ When agentic systems operate in multicultural environments or serve diverse popu
 
 <aside>
 
-# FROM REDLINING TO ALGORITHMIC DISCRIMINATION IN FINANCE
+## FROM REDLINING TO ALGORITHMIC DISCRIMINATION IN FINANCE
 
 For decades in the United States, *redlining* was a practice in which banks and insurers literally drew red lines on maps around neighborhoods that were typically predominantly Black or immigrant communities. They then denied residents mortgages or insurance simply because of where they lived. Although outlawed by the Fair Housing Act of 1968, the legacy of redlining continues to shape wealth, housing, and access to credit today.
 
@@ -3335,7 +3335,7 @@ Redlining shows how systemic discrimination can persist long after laws change, 
 
 </aside>
 
-## Hallucinating AI Agents at the Wheel?
+### Hallucinating AI Agents at the Wheel?
 
 One of the most unsettling risks in giving AI systems autonomy is the problem of hallucinations. In AI, a *hallucination* occurs when a system produces information that’s convincing but factually false. Large language models (LLMs) and generative systems are particularly prone to this type of output, often fabricating citations, mixing up facts, or presenting plausible but inaccurate narratives.
 
@@ -3347,7 +3347,7 @@ The potential sophistication of Agentic AI fabrications makes them particularly 
 
 Although systems experts may reduce some hallucinations by providing better training data or Reinforcement Learning from Human Feedback (RLHF), no AI system is immune to falling prey to GenAI hallucinations within it.
 
-### Addressing AI hallucinations
+#### Addressing AI hallucinations
 
 Addressing hallucinations requires a combination of technical, organizational, and governance strategies. On the technical side
 
@@ -3357,13 +3357,13 @@ Addressing hallucinations requires a combination of technical, organizational, a
 
 ![Tip](assets/tip.png) Applying these technical approaches can increase computational costs and may not be effective if the underlying training data or the model architectures share common sources of bias or error.
 
-### Aiding AI with clear direction and human oversight
+#### Aiding AI with clear direction and human oversight
 
 Companies that want to deploy Agentic AI must clearly define what kinds of decisions agents are allowed to make independently and where human review is mandatory. The principle of human-in-the-loop (HITL; see the section “Delegating work to AI agents responsibly,” earlier in this chapter) becomes especially critical for domains where hallucinations could cause real harm. However, this approach contains shortcomings, too; namely in the human overseers’ own biases (whether they’re aware of them or not) and *automation bias*, wherein human managers become over-reliant on the AI and lose the skills needed to properly manage the AI.
 
 Part 3
 
-# Agentic AI in the Real World
+## Agentic AI in the Real World
 
 IN THIS PART …
 
@@ -3373,7 +3373,7 @@ IN THIS PART …
 
 Chapter 8
 
-# Reshaping Work with Agentic AI
+## Reshaping Work with Agentic AI
 
 IN THIS CHAPTER
 
@@ -3391,11 +3391,11 @@ And keeping the broader context in view is important. Not only Agentic AI is res
 
 This chapter doesn’t pretend to predict the future with perfect accuracy — no one can. But what it can offer are indicators: signposts that mark the emerging shape of the road ahead. By learning to read those signs, you can be better equipped to navigate the changes that are coming to the job front, and to make more informed, empowered choices.
 
-## Shaping Human Minds and Mindsets
+### Shaping Human Minds and Mindsets
 
 People wonder, as people are wont to do, about how technology might damage or alter individuals. It’s a natural concern because who hasn’t discovered that they no longer remember phone numbers (thanks to smartphones) or how to get somewhere they’ve been a dozen times without using GPS?
 
-### Heeding a warning from MIT
+#### Heeding a warning from MIT
 
 Surely AI can warp our thinking or rob us of the ability to think for ourselves, right? An MIT study titled “Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task” ([`www.media.mit.edu/publications/your-brain-on-chatgpt`](http://www.media.mit.edu/publications/your-brain-on-chatgpt)) seems to lend credence to that worry. The MIT researchers found that ChatGPT users had the lowest brain engagement and “consistently underperformed at neural, linguistic, and behavioral levels.” The research revealed that more than 83 percent of ChatGPT users couldn’t quote from essays that they wrote minutes earlier.
 
@@ -3403,7 +3403,7 @@ That’s certainly a terrifying finding. This study, though preliminary and cond
 
 The researchers found that when individuals rely too heavily on AI — especially for tasks that demand reasoning, memory, or original thought — their cognitive performance drops. In other words, people who let the AI do the thinking for them often understand less, retain less, and struggle more with complex ideas than those who engage with the subject material on their own.
 
-### Taking an active approach to using AI
+#### Taking an active approach to using AI
 
 ![Tip](assets/tip.png) I believe that the MIT study discussed in the preceding section is almost certainly on track. You can lose your mind — or rather your ability to create, problem-solve, and think critically — if you outsource all those skills to a machine. My advice: Don’t do that. Specifically, I don’t mean that using AI is inherently harmful. In fact, the same tools that can dull mental sharpness can also sharpen it, if you use them intentionally. When you guide the AI, question its responses, and shape its output, you mentally shift from passive consumer to an expert craftsman. This approach pushes you to evaluate information critically, think creatively, and direct AI chats and actions with clear goals. Instead of letting AI think for you, you think with it.
 
@@ -3443,7 +3443,7 @@ Here are a few ways that you can use AI to assist with your work and sharpen you
 
 - **Building meta-skills of adaptability and continuous learning:** People who master AI tools develop *learning agility,* the ability to quickly adapt to new technologies while retaining core reasoning skills.
 
-## Augmenting Human Judgment and Creativity
+### Augmenting Human Judgment and Creativity
 
 Agentic AI is poised to fundamentally reshape the future of work, not just by automating tasks, but by redefining roles, decision-making, and the very structure of how organizations operate. Although past waves of workplace technology — from spreadsheets to Generative AI (GenAI) tools — focused on supporting human input, Agentic AI does the work itself. This is automation at its finest. And that’s exactly what scares the bejesus out of everyone.
 
@@ -3462,7 +3462,7 @@ To illustrate what I mean by making the distinction between tasks and jobs, here
 
 In every one of the cases in the preceding list, AI can perform the task. But the job, which makes the work meaningful, valuable, and irreplaceably human, remains. AI will change how people do their jobs, no doubt. But if you stay focused on the why and how of the work, and not just on the tasks and processes, you can stay ahead of the change, instead of getting swept away by it.
 
-## Redefining Job Roles and Workflows
+### Redefining Job Roles and Workflows
 
 Agentic AI is quietly, but fundamentally, reshaping job roles and workflows in ways that extend far beyond simple automation. Although some people seem to expect it to eliminate jobs outright, what’s actually happening is more nuanced. Agentic AI is changing how people engage with their tools, how they pursue goals, and how they collaborate with both technology and each other.
 
@@ -3473,7 +3473,7 @@ In industries that depend on fast, reliable service, such as telecommunications,
 
 As a result of Agentic AI’s capacity to handle the usual problems (and their resolution) on its own, the speed of operations increases without compromising quality, and the human role grows more strategic and less reactive.
 
-### Seeing the big picture of adapting jobs
+#### Seeing the big picture of adapting jobs
 
 Agentic AI changes not only humans’ roles in their jobs, but also how organizations distribute work. In multi-agent systems, clusters of AI agents handle portions of a complex process, coordinating among themselves and reporting results to humans. This restructuring of business processes changes the nature of team dynamics. Human workers must now understand how to manage, monitor, and collaborate with digital agents. Older working routines may phase out while new worker skills emerge. For example:
 
@@ -3485,7 +3485,7 @@ Agentic AI changes not only humans’ roles in their jobs, but also how organiza
 
 And the human role shift that Agentic AI may introduce doesn’t always reduce headcount because it reframes the roles. It reallocates human attention to the places where judgment, empathy, and creativity matter most. In other words, in areas where machines still struggle to replicate with any real fidelity. Many jobs won’t disappear; they’ll evolve into something more strategic, more interpretive, and ultimately more human.
 
-### Changing the human role in customer service
+#### Changing the human role in customer service
 
 Human customer-support agents used to field every question manually, but traditional AI, such as generative models and natural language processing (NLP) systems, have already stepped in to ease that burden. These systems can retrieve relevant answers, interpret tone and context, and respond in fluent, conversational language. They can also flag emotionally sensitive interactions, escalate complex issues, and compose summaries or follow-up communications.
 
@@ -3496,23 +3496,23 @@ Agentic AI builds on that foundation, but it doesn’t stop at answering questio
 
 This AI proactivity shifts the human role. Support agents are no longer triaging routine issues all day; they’re solving high-level problems, safeguarding relationships, and overseeing the overall quality of customer experience.
 
-### Freeing financial analysts from data collection
+#### Freeing financial analysts from data collection
 
 In financial services, risk analysts used to spend days combing through data to flag suspicious activity or market vulnerabilities. Now, an Agentic AI can monitor transactions continuously, adapt its criteria while the patterns shift, and surface only the most complex or ambiguous transaction trends for human review.
 
 ![Remember](assets/remember.png) In this scenario, analysts move from data collection to high-stakes decision-making, applying critical thinking where it matters most. The AI isn’t reducing their relevance; it’s increasing their impact.
 
-### Collaborating for efficiency in creative or marketing fields
+#### Collaborating for efficiency in creative or marketing fields
 
 Even in high-skill creative professions, such as film production, architecture, or product design, Agentic AI is becoming an invaluable advantage. It can synthesize feedback from stakeholders, test creative concepts against constraints (such as budget or environmental impact), and suggest viable alternatives. Human designers still lead the creative vision, but they’re no longer slowed down by manual cycles of revision. Instead, they gain the ability to explore more options, faster, with better contextual understanding. This level of automated assistance doesn’t diminish creative control — it amplifies it.
 
 Marketers have already used GenAI to brainstorm ideas or draft content. But with Agentic AI in the mix, the same system can now analyze engagement metrics in real-time, test content variations across channels, and adjust spending or strategy based on live performance data, all without explicit direction. AI doesn’t replace the marketer; instead, the marketer’s role expands. They focus less on creating every individual asset and more on guiding creative direction, refining tone and message, interpreting results, and aligning campaigns with broader brand strategy.
 
-### Fine-tuning healthcare teams’ interactions
+#### Fine-tuning healthcare teams’ interactions
 
 In healthcare, Agentic AI is starting to change how expertise is applied. Rather than spending hours reviewing every patient scan, a radiologist might now rely on an AI system that prioritizes images by likelihood of anomaly, flagging those that demand expert attention. This AI evaluation frees the radiologist to spend more time on complex cases, collaborating with care teams, and participating more directly in treatment planning. The AI doesn’t just assist the radiologist; it actively shapes the flow of work to improve efficiency and patient care.
 
-## Collaborating with Shared Intelligence
+### Collaborating with Shared Intelligence
 
 The phrase *collaborating with shared intelligence* typically refers to a dynamic where humans and AI systems — or multiple AI systems — work together by using a common pool of knowledge, insights, and decision-making capabilities. It implies that intelligence isn’t housed in a single individual or system, but distributed across people, agents, and tools that contribute to and draw from the same informational context.
 
@@ -3522,13 +3522,13 @@ While shared intelligence becomes more common across industries and workflows, i
 
 ![Remember](assets/remember.png) Importantly, working with shared intelligence doesn’t eliminate the need for human skills. In fact, it elevates them. It demands better communication, clearer thinking, and more strategic oversight. It places a premium on judgment such as knowing when to delegate to the system and when to take back control. It also calls for empathy and social awareness, especially in situations where decisions affect real people. No matter how advanced the AI becomes, it doesn’t carry the emotional and ethical weight of outcomes. That responsibility still sits with the humans in the loop.
 
-### Pooling abilities to achieve combined intelligence
+#### Pooling abilities to achieve combined intelligence
 
 In practice, working with shared intelligence means having a team of humans and AI agents working on a project where everyone, human and machine alike, has access to the same data, goals, history, and evolving context. The AI isn’t just following human orders — it’s participating, offering suggestions, learning from feedback, and updating its behavior accordingly. Meanwhile, the humans don’t just receive outputs, they guide, interpret, and refine those outputs, using their judgment to shape decisions.
 
 Shared intelligence involves pooling cognitive capabilities — namely, reasoning, learning, memory, intuition, and contextual awareness — across both humans and artificial agents. Each actor, human or machine, brings different strengths to the table, and the interaction isn’t linear. It’s iterative and responsive, more like a conversation than a command chain.
 
-### Accessing the same operational context
+#### Accessing the same operational context
 
 Sharing intelligence and decision-making between humans and AI begins with mutual access to context. For shared intelligence to work:
 
@@ -3541,17 +3541,17 @@ Sharing intelligence and decision-making between humans and AI begins with mutua
 
 In a shared intelligence environment, you might find a human knowledge worker brainstorming with an AI assistant that suggests directions, sources, or potential flaws in an idea. The human might refine those suggestions, discard a few, and push back with new constraints. The AI picks that up, reorients, and responds again — each turn in the exchange deepening the insight. And neither side is doing all the work. The intelligence is a product of the interaction, not a solo performance.
 
-### Maintaining human oversight
+#### Maintaining human oversight
 
 Humans must oversee the full system, not just to supervise, but to make high-level decisions, resolve ambiguity, and provide ethical judgment. In these scenarios, shared intelligence becomes a networked phenomenon. It’s not just one human collaborating with one AI, but many agents and people working across a mesh of information and objectives. Intelligence is shared not only in the sense of having contextual knowledge accessible, but also in the way decisions emerge from multiple sources — both human minds and machine programming — that interact in real time.
 
 Agentic AI in collaborative environments doesn’t erase individuality or merge people into one singular consciousness. Instead, it distributes cognition — allowing multiple humans and agents to contribute unique strengths, perspectives, and insights to a shared task. Everyone in the system retains their own role, agency, and identity, even while they tap into and shape a common knowledge base.
 
-### Trusting in collaborative intelligence
+#### Trusting in collaborative intelligence
 
 Critically, human-AI collaboration requires trust. But trust in shared intelligence doesn’t mean assuming the AI is always right. It means understanding how it thinks, why it recommends certain actions, and when to question its output. Transparency plays a big role (see Chapter 10 for information about building transparency into AI). AI systems need to show their reasoning in a way that humans can interpret. Likewise, humans need to articulate their decisions and preferences in a way the AI can learn from. This mutual legibility — where both sides can read and respond to each other’s thinking — transforms AI from a *black-box tool* (where you can’t determine how it provides the results that it does) into a transparent and manageable partner.
 
-### Drawing on past memory
+#### Drawing on past memory
 
 Shared intelligence thrives when both humans and AI systems have access to a common memory of past decisions, failures, and successes. Memory doesn’t come from just logging data — it involves retaining relevant context across sessions, tasks, and evolving goals:
 
@@ -3560,11 +3560,11 @@ Shared intelligence thrives when both humans and AI systems have access to a com
 
 Memory becomes a shared foundation for shared intelligence that grounds the present and informs the future.
 
-### Feeding it all back
+#### Feeding it all back
 
 What makes the collaborative environment of humans and AI work is feedback. Shared intelligence isn’t a static state; it’s a living system that evolves through interaction. The more people engage with AI critically — by pushing it to explain, testing its limits, correcting its errors — the smarter and more aligned the system becomes. And when the AI reflects those corrections and learns from the feedback loop, it creates a sense of dialogue, not just utility. People feel heard, and the system becomes more useful.
 
-## Surviving the Transition to the Agentic AI Workplace
+### Surviving the Transition to the Agentic AI Workplace
 
 Although the vision of humans working with Agentic AI in more creative, strategic roles is compelling, the path to get there is rocky for a lot of people, especially for people who lose their current jobs before the new ones exist. This situation creates the painful middle ground of a major economic transition. But the same technology that causes disruption (Agentic AI) can also become a lifeline if you figure out how to use it as a tool and also as a personalized, proactive agent working on your behalf.
 
@@ -3578,7 +3578,7 @@ Agentic AI has the potential to serve as your full-fledged employment and financ
 
 If you want to succeed, treat these AI agents as junior assistants, rather than magic solutions. They amplify your efforts and handle repetitive tasks, but they can’t replace networking, skill development, or strategic thinking about your career direction. They also make mistakes fairly often. Use AI to create breathing room and expand opportunities while you navigate toward whatever combination of work and income makes sense to you in your evolving economic reality.
 
-### Using tools for sophisticated job hunting
+#### Using tools for sophisticated job hunting
 
 For job searching, AI agents have evolved beyond simple resume formatting to become sophisticated hunting partners that work continuously on your behalf. Tools such as Sonara AI ([`www.sonara.ai`](https://www.sonara.ai/)) and Teal ([`www.tealhq.com`](https://www.tealhq.com/)) continuously scan millions of job postings; they claim, for example, that they can submit ten times as many applications with less effort than you submitting one manual application or that they can get you six times the interviews than you can get on your own. LazyApply ([`https://lazyapply.com`](https://www.lazyapply.com/)) automatically fills job applications and applies to suitable positions across sites such as LinkedIn and Indeed in one click.
 
@@ -3594,13 +3594,13 @@ You have to set up these AI agent job seekers thoughtfully. Many of these agents
 
 ![Technical stuff](assets/technicalstuff.png) Employers may be grumbling about being swamped with automated resumes. Let them grumble. They’re applying the same technology on their side when they automate job listings, job descriptions, application sorting, candidate selection, interview scheduling, and onboarding. What’s good for the goose is good for the gander, in my opinion. Besides, they should have seen AI as the ultimate equalizer from the get-go. Ordinary people have access to these tools, and they’ll use them to gain better footing in a corporate world equipped to the teeth with AI.
 
-### Finding AI tools for financial relief
+#### Finding AI tools for financial relief
 
 For immediate financial relief, AI agents are now tackling debt negotiation and expense optimization with surprising effectiveness. For example, Kikoff ([`https://kikoff.com`](https://kikoff.com/)) has introduced AI Debt Negotiation, a voice AI agent that negotiates with creditors. This type of AI-driven tool simplifies the negotiation process by automatically analyzing your financial information and credit reports. Rather than struggling through intimidating phone calls with credit card companies or collection agencies, your AI agent can handle these conversations with data-driven strategies and infinite patience. If nothing else, using these agents can help reduce your anxiety.
 
 And here’s the equalizer part: AI Debt Negotiation agents can predict negotiation outcomes and suggest the best course of action by analyzing patterns in creditor behavior and borrower circumstances. For example, your agent might discover that your credit card company typically accepts 60 percent settlements for accounts similar to yours, or that your internet provider has unpublicized retention offers available. This intelligence transforms negotiations from guesswork into strategic conversations backed by data, which can help you substantially reduce debts and monthly costs to help you get through a lean period.
 
-### Reducing expenses by using AI agents
+#### Reducing expenses by using AI agents
 
 For subscription auditing and expense reduction, AI agents excel at the tedious work of tracking recurring charges and identifying optimization opportunities. These systems can scan your bank statements, categorize every expense, and flag subscriptions that you forgot about or services that you’re paying premium rates for without realizing it. An AI agent might discover that you’re paying for three different streaming services but using only one, or that you have an expensive phone plan when you can switch to a cheaper option that offers identical coverage.
 
@@ -3618,7 +3618,7 @@ Here are some places to look for help with expenses:
 
 FIGURE 8-2: Screenshot of Pine AI, showing easy buttons to get you started.
 
-### Making money (maybe) by using AI agents
+#### Making money (maybe) by using AI agents
 
 Keep an eye out for emerging AI agents aimed at helping people generate additional income during the Agentic AI transition. Some of these agents are in the development phase at the time I write this, but I don’t know of any that have been released to the public yet. AI agents in this category are mostly designed to identify and pursue micro-earning opportunities that align with your schedule and skills. These opportunities might include optimizing gig work timing based on demand patterns, identifying freelance projects that match your background, or even managing small investment strategies with money that you can afford to risk.
 
@@ -3626,7 +3626,7 @@ Keep an eye out for emerging AI agents aimed at helping people generate addition
 
 <aside>
 
-# ![Technicalstuff](assets/technicalstuff.png) MAYBE BUILD YOUR OWN AI SERVICE?
+## ![Technicalstuff](assets/technicalstuff.png) MAYBE BUILD YOUR OWN AI SERVICE?
 
 At the time I’m writing, you can’t find a lot of choices in debt negotiation agents because Agentic AI is just starting to be used in this field. So, to you enterprising and ambitious readers, here’s your opportunity to build something that delivers a good service and makes you a fortune in the process.
 
@@ -3636,7 +3636,7 @@ If you’re really smart and have empathy for people who need help, you’ll cha
 
 Chapter 9
 
-# Predicting Agentic AI’s Economic Impact
+## Predicting Agentic AI’s Economic Impact
 
 IN THIS CHAPTER
 
@@ -3652,7 +3652,7 @@ Agentic AI is already reshaping industries, redefining productivity, and prompti
 
 Still, intense demand from enterprises, investors, and governments is pushing development and adoption of Agentic AI forward at an extraordinary, and some would say reckless, pace. This chapter explores the possible economic benefits, drawbacks, and broader effects of that momentum.
 
-## Predicting Productivity Gains and Automation Impacts
+### Predicting Productivity Gains and Automation Impacts
 
 Many companies that rushed to adopt Generative AI (GenAI) are now realizing that the promised returns have been slower and smaller than anticipated. Although these models excel at generating content and assisting with knowledge tasks, their value often stalls in real-world use because they can’t take meaningful action beyond output generation.
 
@@ -3662,7 +3662,7 @@ Agentic AI can address these shortcomings directly by introducing agents and sys
 
 ![Remember](assets/remember.png) Estimates from strategy and management consulting firms such as McKinsey suggest that GenAI and Agentic AI combined could add between \$2.6 and \$4.4 trillion annually to the global economy, especially in areas such as marketing, software development, and research and development (R&D). But those gains come with a cost. By 2035, analysts predict that up to a third of today’s jobs could be automated, particularly in manufacturing, retail, and finance. New roles will also emerge, particularly in AI oversight and development, but the transition won’t be easy (and that’s putting it mildly).
 
-### Current progress and productivity gains
+#### Current progress and productivity gains
 
 At the time of writing, Agentic AI is already demonstrating measurable productivity improvements in various sectors, primarily by automating repetitive tasks and enhancing human decision-making. These sectors include
 
@@ -3675,7 +3675,7 @@ At the time of writing, Agentic AI is already demonstrating measurable productiv
 
 In effect, these potential Agentic AI capabilities could create self-managing production environments that continuously optimize themselves for maximum efficiency and minimal human intervention. But the manufacturing Agentic AI systems aren’t quite there yet; they’re mostly in the development stage as of this writing.
 
-### Expected productivity gains
+#### Expected productivity gains
 
 The potential long-term returns from implementing Agentic AI systems are very compelling. In regulated industries such as insurance, government, and banking, developers are building AI agents to perform complex compliance tasks such as reading through evolving regulation, simulating enforcement outcomes, and adjusting organizational policies accordingly. These systems require time to mature, and humans must carefully monitor them, but their potential to reduce legal risk, improve transparency, and increase response agility is enormous. The ROI in such cases unfolds not just as savings, but as risk avoidance and strategic resilience.
 
@@ -3688,7 +3688,7 @@ For most use cases, Agentic AI is expected to drive even greater productivity ga
 
 <aside>
 
-# REALIZING ROI WITH AGENTIC AI
+## REALIZING ROI WITH AGENTIC AI
 
 In high-structure environments such as legal review, customer support, and IT operations, Agentic AI shows promise in delivering return on investment (ROI) in weeks, mostly in time savings and quality improvements that reduce headcount pressure and operational costs.
 
@@ -3696,17 +3696,17 @@ The longer horizon for ROI appears clearest in domains that benefit from reasoni
 
 </aside>
 
-## Deciding Who or What Gets the Job
+### Deciding Who or What Gets the Job
 
 While organizations and individuals increasingly integrate AI into their workflows, the question of how to allocate tasks between human workers and AI systems becomes essential. Determining which tasks should be assigned to people and which to Agentic AI requires a nuanced understanding of both human capabilities and the strengths of autonomous systems.
 
-### Understanding Agentic AI’s core capabilities
+#### Understanding Agentic AI’s core capabilities
 
 Agentic AI systems possess several key characteristics that make them suitable for certain types of work. They can operate continuously without fatigue, process vast amounts of data simultaneously, maintain recall of instructions and procedures, and execute tasks with consistent precision. These systems excel at following complex workflows, integrating multiple data sources, and adapting their approach based on real-time feedback.
 
 However, Agentic AI also has distinct limitations. Although these systems can make decisions within their programmed parameters, they lack genuine creativity, emotional intelligence, and the ability to navigate truly novel situations that fall outside their training. They can’t build authentic relationships, provide genuine empathy, or make nuanced judgments that require deep cultural understanding or ethical reasoning that extends beyond their programming.
 
-### Discovering human advantage in complex contexts
+#### Discovering human advantage in complex contexts
 
 Human workers bring irreplaceable qualities to certain types of tasks. Consider the role of a crisis communications manager dealing with a public relations disaster. Although Agentic AI might excel at monitoring social media sentiment, analyzing news coverage patterns, and even drafting initial response templates, the actual management of stakeholder relationships requires human insight. The communications manager must
 
@@ -3718,7 +3718,7 @@ Similarly, innovation and strategic planning remain distinctly human domains. Wh
 
 Customer-facing roles that require building trust and managing complex relationships also benefit from human involvement. A key account manager working with a major client doesn’t just process transactions or provide information — they build relationships, understand unspoken concerns, navigate office politics, and sometimes make judgment calls that prioritize long-term relationship health over short-term metrics. These nuanced interactions require emotional intelligence and cultural sensitivity that current Agentic AI systems can’t authentically replicate.
 
-### Identifying where Agentic AI excels
+#### Identifying where Agentic AI excels
 
 Agentic AI demonstrates remarkable effectiveness in tasks that involve systematic processing, continuous monitoring, and rule-based decision-making. The keyword here is *task,* and not *job*. Your job is more than a task, or even a series of tasks. See Chapter 8 for more information about the distinction between tasks and jobs.
 
@@ -3730,11 +3730,11 @@ However, Agentic AI has definitely upped the ante in the task-performance game. 
 
 ![Remember](assets/remember.png) And guess what? People don’t generally like to do the detailed, tedious type of work that these roles require. But they do like the speed and convenience which, in turn, can make their overall workload much lighter.
 
-## Strategies for Delegating Tasks to Humans or AI Agents
+### Strategies for Delegating Tasks to Humans or AI Agents
 
 Job disruption doesn’t come from AI alone. As I discuss in Chapter 8, other major forces, such as geopolitical instability, shifting tariffs, inflation, war, policy changes, fraud, and misinformation, are already reshaping job markets. But businesses can use specific strategies for determining which jobs are better filled by humans, AI, or a collaboration of both.
 
-### Teaming, rather than competing
+#### Teaming, rather than competing
 
 Often, the most effective delegation strategies involve treating human workers and Agentic AI as complementary and coordinated entities, rather than as competing alternatives. In such hybrid arrangements, for lack of a better term, each side contributes their unique strengths while compensating for the other’s limitations.
 
@@ -3744,7 +3744,7 @@ Take a look at these examples:
 
   <aside>
 
-  # HOW TO FIGURE AI BILLABLE HOURS
+  ## HOW TO FIGURE AI BILLABLE HOURS
 
   A legal arrangement in which AI assists lawyers and staff can be a shock to a legal firm’s income because the law profession is pinned so tightly to profiting from a billable-hours strategy. It’s harder to bill hours for work that a machine can do in minutes. The legal profession can take heart by watching how mechanics bill for their work. They don’t charge by how long the repair actually takes because they recognize that an expert mechanic can do the work better and faster than a newbie.
 
@@ -3758,7 +3758,7 @@ Take a look at these examples:
 
   However, legal strategy, client counseling, and courtroom advocacy require human expertise to understand client motivations, judge preferences, and the subtle art of persuasion.
 
-### Making a framework for task assignments
+#### Making a framework for task assignments
 
 When deciding whether to delegate a task to Agentic AI or assign it to human team members, several key factors should guide your decision-making process. Construct a framework for evaluating task delegation by considering these task characteristics:
 
@@ -3766,7 +3766,7 @@ When deciding whether to delegate a task to Agentic AI or assign it to human tea
 - **The stakes and consequences of potential errors:** Although Agentic AI systems can achieve high accuracy rates, they may struggle with *edge cases* (rare or very unusual occurrences) or situations that fall outside their training parameters. For high-stakes decisions where errors could have significant financial, legal, or reputational consequences, you may prefer human oversight or direct human involvement, even if it means accepting slower processing speeds or higher costs.
 - **The need for relationship building and stakeholder management:** Tasks that involve building trust, managing sensitive communications, or navigating complex organizational dynamics typically require human involvement. Agentic AI lacks the emotional intelligence and cultural sensitivity needed to manage delicate relationships or understand the subtle communication patterns that characterize different organizational cultures.
 
-### Avoiding common pitfalls
+#### Avoiding common pitfalls
 
 When making Agentic AI task-delegation decisions, think carefully to avoid these pitfalls:
 
@@ -3782,7 +3782,7 @@ When making Agentic AI task-delegation decisions, think carefully to avoid these
 
   ![Warning](assets/warning.png) At the time of this writing, an Agentic AI solution can be relatively cheap while vendors work to get you hooked so that they can raise prices later. Smart plan for the vendors; bad plan for you!
 
-## Determining Impact on the Future of Work
+### Determining Impact on the Future of Work
 
 The decision about what to assign to people versus Agentic AI is not fixed in time. While systems improve and businesses evolve, the boundaries shift. Tasks that required human oversight at one time — contract analysis, budget forecasting, or supplier performance reviews, for example — are increasingly within reach of well-trained AI agents. What matters is maintaining a flexible, thoughtful process for assessing tasks on a continuum of complexity, risk, and required judgment according to your delegation framework (see the section “Making a framework for task assignments,” earlier in this chapter).
 
@@ -3800,11 +3800,11 @@ Predictions by industry observers regarding likely impacts on the labor market a
 - **In the mid term,** employment rates may face moderate pressure, particularly for mid-skill workers. The *gig economy* (characterized by the prevalence of short-term contracts or freelance work) could grow while workers seek flexible roles and a rise in microbusinesses and solopreneurs happens. Side hustles will remain common — which is to say that many workers will look to obtain and maintain multiple income streams. Wage stagnation in low-skill sectors may persist. Overall unemployment might stabilize while new AI-driven industries emerge, but regional and demographic disparities, such as rural versus urban, older versus younger workers, and gender and race disparities, will likely widen.
 - **In the long term,** employment rates depend heavily on societal and policy choices, such as how governments and businesses invest in worker retraining, regulate automation, redesign work, and instill social-safety nets. Significant job displacement could prompt government policy interventions such as universal basic income (UBI), shorter workweeks, or guaranteed employment programs. Without such measures, unemployment (or underemployment) rates could rise sharply, possibly into the double-digit range, although the exact amount of rise remains highly uncertain.
 
-### Rising new industries, roles and disciplines, and business models
+#### Rising new industries, roles and disciplines, and business models
 
 Agentic AI systems are already inspiring new industries, roles and disciplines, and business models. (Or rather, people are already imagining new ways of working with and profiting from these new marvels.) While Agentic AI continues to evolve and then mature, it has the potential to create fundamentally new ways of organizing work, business, and a new human-machine augmented gig economy that will likely define the next decade of technological and economic development.
 
-#### The industries
+##### The industries
 
 Consider these examples of rising industries inspired by Agentic AI:
 
@@ -3813,7 +3813,7 @@ Consider these examples of rising industries inspired by Agentic AI:
 - **Industries and ecosystems focused on intelligent urban systems:** For example, adaptive traffic control, energy optimization, and public safety are plausible areas for Agentic AI solutions. These systems will analyze real-time data to make autonomous decisions that improve efficiency, sustainability, and safety.
 - **Cybersecurity:** AI-driven security systems are likely to see major improvements. Agentic AI systems can lessen alert fatigue because they can check to see what triggered an alert in a system and prioritize it for attention from the cybersecurity team accordingly. Also, Agentic AI can thwart an attack by a malicious AI. I’m not sure which will win any given battle, but I am sure that humans without AI don’t stand a chance of winning.
 
-#### The roles
+##### The roles
 
 Regarding new disciplines and roles inspired by the advent of Agentic AI, most (but likely not all) of those will center on the development, caretaking, and mastering all things related to AI (see Chapters 4, 8, and 10). They include
 
@@ -3823,7 +3823,7 @@ Regarding new disciplines and roles inspired by the advent of Agentic AI, most (
 - Agent economics
 - Training people on how to work with AI within their own discipline
 
-#### The business models
+##### The business models
 
 New business models inspired by this new-fangled Agentic AI include
 
@@ -3832,13 +3832,13 @@ New business models inspired by this new-fangled Agentic AI include
 - **Decentralized agentic economy** wherein AI agents facilitate machine-speed, agent-to-agent transactions, particularly in blockchain-based systems. This model supports new commerce applications and digital marketplaces.
 - **Cognitive enterprises** that can embed intelligence into every business function, from marketing to operations. These enterprises use AI agents to create a new business model focused on real-time adaptability.
 
-### Reinventing digital marketplaces and economies
+#### Reinventing digital marketplaces and economies
 
 Digital marketplaces, long defined by clicks, keywords, and passive listings, are beginning to feel the early tremors of a profound shift. That shift is being driven by Agentic AI, as I discuss in Chapter 1. While these agentic systems become more capable and more prevalent, they can quietly remake the economic architecture that powers online commerce and services. The marketplaces of tomorrow won’t simply list options for people to browse. Instead, autonomous agents will dynamically shape and curate those options, negotiate deals, and even complete transactions on a buyer’s or seller’s behalf.
 
 This marketplace restructuring comes with challenges, of course. Market manipulation, agent collusion, or feedback loops that drive irrational pricing surges are all risks that system developers and users must plan and watch for. Regulatory frameworks are still catching up, and consumer protection in an agent-driven market will look very different than current methods. But the potential is clear: Agentic AI isn’t just a new feature layer that sits on top of e-commerce; it’s a tectonic shift in how economic activity happens online.
 
-#### For the buyers
+##### For the buyers
 
 Today’s e-commerce platforms rely heavily on users to input search queries, scroll through pages, compare prices, read reviews, and make decisions. You can offload much of that work to Agentic AI. Imagine a shopper who needs a new set of hiking boots. Instead of opening a browser and clicking through Amazon or REI, they tell their personal agent what they want: something durable, waterproof, and under \$150.
 
@@ -3850,13 +3850,13 @@ This approach changes the nature of online marketplaces themselves. They’re no
 - Pricing strategies shift in real-time based on agent negotiations, not static markdowns.
 - Reviews and influencer content are processed and scored for trustworthiness by machines before being used to affect product rankings in agent decision matrices.
 
-#### For the sellers
+##### For the sellers
 
 On the seller side, Agentic AI transforms how goods and services are managed and promoted. A small business no longer needs to hire a marketing team to optimize search engine optimization (SEO), run social campaigns, and manage pricing. A seller AI agent can do all that by monitoring competitor activity, identifying trending search patterns, adjusting product descriptions, and coordinating ad spending across platforms. If sales drop, the agent might automatically bundle slow-moving inventory with high-performing items or switch distribution channels based on regional demand data. It doesn’t just recommend actions to a human manager, it takes them (within limits that the business owner defines, of course).
 
 This evolution extends beyond consumer products. In business-to-business (B2B) marketplaces, for instance, Agentic AI can transform procurement. A manufacturing company might rely on agentic systems to manage raw material sourcing. These agents can monitor global commodity prices; predict supply chain disruptions; evaluate suppliers’ environmental, social, and governance (ESG) compliance records; and renegotiate contracts proactively. If a new supplier enters the market with a better carbon footprint and price point, the agent might initiate exploratory talks on its own, only involving human managers after it has a preliminary agreement in place.
 
-#### And beyond
+##### And beyond
 
 Even digital labor marketplaces such as Upwork or Fiverr are poised for transformation. Rather than individuals endlessly browsing freelancer profiles or job listings, agentic systems can match tasks with talent more efficiently. (See Chapter 8 for more information on using AI for a job search.)
 
@@ -3864,7 +3864,7 @@ One of the most intriguing implications lies in the rise of A-commerce, which st
 
 Chapter 10
 
-# Building Agentic Systems Responsibly
+## Building Agentic Systems Responsibly
 
 IN THIS CHAPTER
 
@@ -3884,7 +3884,7 @@ Building responsibly also means recognizing that these systems need to interact 
 
 This chapter examines the frameworks, practices, and governance models necessary to develop a safer and more predictable agentic systems that align with human values. In this chapter, you can get a foundation to build upon, and ideals to insist upon, from AI providers, innovators, policymakers, and organizations that use, build, or regulate Agentic AI.
 
-## Developing Design Principles for Safe Autonomy
+### Developing Design Principles for Safe Autonomy
 
 Agentic AI is a powerful tool precisely because it does things for you. It can schedule meetings, write code, buy things, operate machinery and vehicles, and do other helpful tasks by automatically calling external tools and services on your behalf and ordering them to perform specific actions.
 
@@ -3894,7 +3894,7 @@ Agentic AI is a powerful tool precisely because it does things for you. It can s
 - Make mistakes confidently at machine speed
 - Be steered by attackers, such as hackers or competitive rivals
 
-### Looking at known risks for design decisions
+#### Looking at known risks for design decisions
 
 As a useful starting point in making good, informed design decisions about Agentic AI design, turn to recognized, public frameworks. For example
 
@@ -3908,13 +3908,13 @@ As a useful starting point in making good, informed design decisions about Agent
 
 ![Tip](assets/tip.png) Recognize that the lax language in the new SP 800-53 framework isn’t a flaw, per se. Rather, it mirrors the problem in responding to the continuing rapid changes in AI behavior and the associated risks, very few of which designers and researchers can anticipate. They simply don’t know what they don’t know and, therefore, can neither name nor describe all the risks fully.
 
-### Containing AI behavior
+#### Containing AI behavior
 
 The uncertainty of design frameworks seems to point to a more controversial but understandable approach: AI containment. The burning question on the containment front involves where designers should draw the line on how much data AI can access and how and when it can access it. That question represents a debate that will continue for decades, I wager.
 
 To my mind, many good advances are afoot in AI governing and security, and I present them throughout this chapter. But gaping holes still exist in these efforts. I’m not criticizing any person or group that tries to domesticate AI and make it more people-friendly. But developers still have a long way to go before they begin to tame such a powerful and useful but unpredictable beast.
 
-### Recognizing outside threats to AI
+#### Recognizing outside threats to AI
 
 In this section, I’m not trying to scare you away from AI. I simply want to point out that building and using AI responsibly is a complex undertaking and perhaps increasingly more difficult to do because of its adaptability to what it learns and experiences. To make or use AI responsibly, designers and users need data- and AI-literacy. And they also need to have a good grasp on what’s at stake.
 
@@ -3932,7 +3932,7 @@ For example, here are a couple of situations that can leave AI systems open to i
 
 ![Tip](assets/tip.png) The next time that you find yourself or others discussing responsible AI, address all potential concerns, not just a few. Remember, it doesn’t matter if you seal one crack in a bucket if it has a hole in the bottom. Seriously think about what you can do to encourage or get lawmakers to enforce data privacy and AI protections. Meanwhile, be responsible about what data you supply to the AI and where you put it in the system.
 
-### Building a design doctrine
+#### Building a design doctrine
 
 When you build a *design doctrine* for your own agentic systems, you put in place the habits and hooks to evaluate the system, bound the agents, and deploy the system’s functions responsibly. A pragmatic path for establishing your design doctrine looks like this:
 
@@ -3949,7 +3949,7 @@ When you build a *design doctrine* for your own agentic systems, you put in plac
 
 ![Tip](assets/tip.png) As you may suspect, a design doctrine isn’t a one-and-done checklist. You need to use it as a continuous improvement loop. You can lean on public standards and civil-society guidance and not just for compliance; it gives you a solid keystone to anchor your responsible design efforts because users have debated the public work in the open, diverse stakeholders have iterated it, and it can travel with you across products and jurisdictions.
 
-### Navigating regulatory frameworks and global standards
+#### Navigating regulatory frameworks and global standards
 
 If you or your team want to use a formal AI- management system — meaning a structured framework that addresses policies, roles, audits, and continual improvement in a structured way — you can find international standards to certify your AI system. For example, International Organization for Standardization/International Electrotechnical Commission (ISO/IEC) 42001 creates an AI management system standard ([`www.iso.org/standard/42001`](https://www.iso.org/standard/42001); akin to ISO 27001 for security), while ISO/IEC 23894 ([`www.iso.org/standard/77304.html`](https://www.iso.org/standard/77304.html)) provides a risk-management process tailored to AI. These standards are lifecycle-oriented, so they ask how you identify hazards, implement controls, and learn from incidents — and not just assess how well an artificial intelligence (AI) model’s predictions or outputs match the correct or intended results. They give you and other teams a structured way to bake governance into day-to-day Agentic AI engineering and operations.
 
@@ -3976,7 +3976,7 @@ These frameworks don’t necessarily give you step-by-step checklists, but they 
 
 ![Remember](assets/remember.png) Fairness and inclusion don’t fall into the nice-to-have category for autonomous systems that interact with the public. Groups such as the Ada Lovelace Institute ([`www.adalovelaceinstitute.org`](http://www.adalovelaceinstitute.org)) and the Algorithmic Justice League ([`www.ajl.org`](http://www.ajl.org)) stress participatory design, public input, and concrete accountability mechanisms to better manage algorithmic impact assessments, feedback channels, and responsiveness when people report harm or biases arising from algorithmic systems. Their work reminds us that *safe* also means respectful and non-discriminatory, especially when AI agents make or shape consequential decisions. Aligning with these expectations early on can save you from painful course corrections or penalties later.
 
-## Tying Together Design Principles
+### Tying Together Design Principles
 
 Designing for safe AI autonomy requires humility and discipline. Assume that unintended things happen and design your agents so that you can track and undo their actions when you need to. Invest in a *social safety infrastructure,* which includes adopting standards, sharing reports of incidents involving AI systems, and joining public communities centered on AI responsibility.
 
@@ -3984,13 +3984,13 @@ Designing for safe AI autonomy requires humility and discipline. Assume that uni
 
 With the backdrop of standards, regulatory guidelines, and compliance in mind (see the preceding section), the following sections outline how to shape Agentic AI system design principles for safer autonomy so that they’re specific enough to implement and broad enough to remain relevant while AI capabilities evolve.
 
-### Placing limits on agentic systems’ reach
+#### Placing limits on agentic systems’ reach
 
 You can effectively corral Agentic AI by adding guardrails and boundaries. Start by limiting AI agent autonomy like you’d limit access to sensitive company information for a new employee and fix limits on their actions. Agentic systems should have the least privilege necessary: narrow tools, narrow data, and narrow time horizons by default; include explicit, logged escalations for any broader access or activities.
 
 The NIST RMF ([`www.nist.gov/itl/ai-risk-management-framework`](https://www.nist.gov/itl/ai-risk-management-framework)) Map and Measure functions encourage you to document contexts of use and to quantify risks; combined with ISO/IEC 23894’s processes ([`www.iso.org/standard/77304.html`](https://www.iso.org/standard/77304.html)), you can define *safe operating envelopes* (the clearly bounded conditions under which an AI system can be expected to function safely and as intended) and add technical constraints that enforce them, such as rate limits, approval gates, and sandboxed tool execution. (I go into detail about these risk-control mechanisms and lifecycle safeguards in the section “Navigating regulatory frameworks and global standards,” earlier in this chapter.)
 
-### Instilling human-in-the-loop safeguards
+#### Instilling human-in-the-loop safeguards
 
 Because AI agents take autonomous actions, design your human-in-the-loop safeguards as built-in product elements, rather than as a tacked-on afterthought. The extent of AI system oversight must match the level of risk of the system’s operations. For example, agents might perform
 
@@ -4001,7 +4001,7 @@ IEEE has done transparency work ([`http://standards.ieee.org/initiatives/autonom
 
 ![Remember](assets/remember.png) If you design your oversight process so that it tires or overwhelms your human overseers, they soon begin to rubber-stamp everything. Conversely, when you have informative, important, and timely oversight flags, the overseers are more likely to pay close attention and intervene where it matters.
 
-### Promoting trustworthy outcomes
+#### Promoting trustworthy outcomes
 
 You can promote the trustworthiness of your Agentic AI systems by hinging operations on provenance standards and auditability:
 
@@ -4015,7 +4015,7 @@ If an agent drafts a press release, edits records, or posts a video, the system 
 
 The National Institute of Standards and Technology (NIST; [`www.nist.gov/itl/ai/synthetic-content`](https://www.nist.gov/itl/ai/synthetic-content)) has guidance on synthetic content that explains how provenance complements other risk mitigations, such as labeling and watermarking.
 
-### Incorporating ready-made tools
+#### Incorporating ready-made tools
 
 When you use tools and techniques for building your Agentic AI systems that originate from industry consortia and nonprofits, you can accelerate and validate your development program. For example, you can use
 
@@ -4023,7 +4023,7 @@ When you use tools and techniques for building your Agentic AI systems that orig
 - **The World Economic Forum** (WEF) offers toolkits that translate governance into board-level oversight ([`www.weforum.org/publications/empowering-ai-leadership-ai-c-suite-toolkit`](https://www.weforum.org/publications/empowering-ai-leadership-ai-c-suite-toolkit/)) and executive questions that keep autonomy programs aligned to strategy and ethics ([`http://initiatives.weforum.org/ai-governance-alliance`](https://initiatives.weforum.org/ai-governance-alliance)).
 - **Public databases,** such as the Responsible AI Collaborative’s AI Incident Database (AIID; [`www.incidentdatabase.ai`](https://www.incidentdatabase.ai)) and efforts of the Organization for Economic Co-operation and Development (OECD) AI Incidents and Hazards Monitor (AIM; [`www.oecd.ai/en/incidents-methodology`](http://www.oecd.ai/en/incidents-methodology)), can help to standardize incident reporting, share others’ experiences with AI, and contribute to shared safety evidence.
 
-### Testing, evaluation, and red teaming
+#### Testing, evaluation, and red teaming
 
 You need to set up tests for Agentic AI systems so that they reflect how agents actually behave in the world. Traditional model metrics don’t capture long-term failure modes, such as *goal misgeneralization* (drawing incorrect conclusions from limited input), stubbornness under correction, or when adversaries exploit the agent’s tool-use abilities, for example, through prompt injection or indirect prompt attacks, which you can read about in the section “Recognizing outside threats to AI,” earlier in this chapter.
 
@@ -4034,7 +4034,7 @@ You can borrow practices from safety-critical domains in which you
 - **Red team with open-ended objectives.** With more threats evolving (seemingly daily), it’s prudent to combine input hardening (preventing malicious or adversarial inputs) with output filtering (screening or moderating generated responses). Scope every tool the agent can access through clear contracts, and isolate the agent runtime from production systems until it earns broader trust under controlled pilot deployments. Independent nonprofits such as Model Evaluation and Threat Research (METR; [`http://evaluations.metr.org`](https://evaluations.metr.org/)) publish protocols for detecting dangerous capabilities and for autonomy-specific evaluation tasks.
 - **Test both before and after deployment.** The UK’s AI Safety Institute (AISI; [`http://aisi.gov.uk`](https://aisi.gov.uk/)) publishes methods for pre- and post-deployment testing of advanced models, while the U.S. Artificial Intelligence Safety Institute Consortium (AISIC; [`www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute-consortium-aisic`](https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute-consortium-aisic)) hosted by the National Institute of Standards and Technology (NIST) brings together hundreds of organizations to co-develop safety benchmarks and measurement science. These efforts help teams move from broad principles to repeatable, evidence-based tests that demonstrate an agent respects defined scopes and resists misuse.
 
-## Training AI Agents
+### Training AI Agents
 
 After you have a design and a plan to follow (which I talk about in the sections “Developing Design Principles for Safe Autonomy” and “Tying Together Design Principles,” earlier in this chapter), you can consider the complex, multi-phase training process that feeds into Agentic AI’s remarkable capabilities. This process can include foundational model training, additional fine-tuning, real-world behavior modeling, and specialized *scaffolding* (the supporting logic or framework—for example, orchestration layers, goal-tracking modules, or planning algorithms — that structure how an LLM acts autonomously. However, if you use an LLM with RAG instead, you can build agents without the need to train your own model.
 
@@ -4042,7 +4042,7 @@ Agentic AI systems are trained in stages. They inherit language and reasoning sk
 
 ![Remember](assets/remember.png) The AI agent training process doesn’t end with system deployment. Unlike static AI models that remain fixed until their next update, agentic systems continue learning from their experiences in the real world.
 
-### Pre-training models for Agentic AI systems
+#### Pre-training models for Agentic AI systems
 
 Most modern Agentic AI systems start with LLMs, such as GPT-4, Claude, or Llama, as their foundation. Then, these models undergo this training process:
 
@@ -4054,7 +4054,7 @@ Most modern Agentic AI systems start with LLMs, such as GPT-4, Claude, or Llama,
 
 Even so, pretrained and fine-tuned LLMs are not yet agentic. They can respond to questions or complete tasks, but they don’t set goals, remember past actions, or plan across time. To become agentic, they need more.
 
-### Adding the proactive piece
+#### Adding the proactive piece
 
 To become an agent, the AI needs a system architecture that grants it *agency,* meaning the capability to take initiative, form plans, use tools, learn from experience, and pursue objectives over time. AI trainers and developers instill these capabilities in the scaffolding phase by combining the LLM with several additional components, namely
 
@@ -4063,7 +4063,7 @@ To become an agent, the AI needs a system architecture that grants it *agency,* 
 - **Tool use and environmental interaction:** Because the AI can’t see or click anything, developers integrate it with an environment that allows it to issue commands or interpret outputs; often called *toolformer* behavior or *tool-augmented inference.*
 - **Self-critique and iterative improvement techniques:** Using training approaches such as *Reflexion* (in which AI agents evaluate their own responses before delivering them) or *Chain-of-Verification* (CoVe; in which AI agents draft responses, create and answer verification questions, and then produce a final checked version).
 
-### Refining in simulated or real environments
+#### Refining in simulated or real environments
 
 After trainers scaffold an Agentic AI system with memory, planning, and tool use (see the preceding section), they must test it — and often further train it — in simulated or real environments. *Simulated environments* are digital playgrounds in which agentic systems can develop skills that would be difficult or dangerous to learn in the real world. For example
 
@@ -4075,7 +4075,7 @@ After trainers scaffold an Agentic AI system with memory, planning, and tool use
 
   An AI agent learning to manage projects might train in a simulated workplace where it must coordinate with other AI agents playing roles such as team members, clients, and stakeholders. The agent learns through trial and error, receiving rewards for successful project completion and penalties for missed deadlines or poor communication.
 
-### Building in protections and ethical practices
+#### Building in protections and ethical practices
 
 Training Agentic AI also involves building in both technical and ethical protections. After all, these systems are autonomous to a degree. If they misunderstand goals or operate without boundaries, they could behave in ways that are unsafe or unintended. These systems must include
 
@@ -4083,7 +4083,7 @@ Training Agentic AI also involves building in both technical and ethical protect
 - **Output filters:** Post-processing checks to block undesirable actions or responses
 - **Human-in-the-loop (HITL) oversight:** Allows people to monitor, override, and approve actions before the agent executes them
 
-### An Agentic AI training example
+#### An Agentic AI training example
 
 Deploying and managing AI agents isn’t science fiction or high hopes for potential technology. Companies are already piloting Agentic AI in tools such as Microsoft’s Copilot, Google’s Gemini in Workspace, and Salesforce’s Agentforce platform, and in custom agents built by using platforms such as LangChain, AutoGen, and OpenAI Assistants API.
 
@@ -4096,13 +4096,13 @@ Here’s an example to illustrate how an AI personal assistant agent design and 
 - Developers instill guardrails to ensure that the AI assistant doesn’t share your private data or double-book appointments.
 - The AI assistant (in the real world) continues to learn from your corrections to its actions and your feedback to the assistant.
 
-## Evolving beyond Data Training: World Models
+### Evolving beyond Data Training: World Models
 
 Agentic AI training is beginning to shift from traditional data-based learning to world model-driven approaches at the time I’m writing. Essentially, this move takes the AI game beyond systems that memorize patterns in text and images, to systems that can better understand and predict how the physical world works. Although they’re still far from human-level understanding, world models — which offer AI a representation of its environment — mark a critical advancement toward having AI systems that can reason about cause and effect, plan complex actions, and interact meaningfully with their environment. However, world environments are expensive and complex to build and still mostly experimental so this is likely to be a prolonged shift until more of the obstacles can be overcome.
 
 I mention simulated worlds for training AI in Chapter 2, but to clarify, a *world model* is an AI system that builds an internal representation of an environment and uses it to simulate future events within that environment. This model allows an agent to not only consider, “What should I do?” but also, “What will happen if I do this?” Autonomous agents that need to operate in the real world or realistic virtual environments must have that predictive ability. It allows an agent to plan, adapt, and recover from unexpected developments.
 
-### Operating in 3D
+#### Operating in 3D
 
 Three-dimensional (3D) reasoning capabilities represent a crucial advancement in world model development. Traditional AI operates in the flat world of text and two-dimensional (2D) images, but real-world agency requires understanding spatial relationships, depth, and 3D interactions.
 
@@ -4115,7 +4115,7 @@ Take, for instance, Meta’s V-JEPA 2 video-based world model. Unlike earlier vi
 
 By using 3D and visual-based world models, Agentic AI can learn physics the same way that a child might — by watching the world unfold and making sense of what usually happens next. The resulting AI doesn’t just recognize patterns, but also anticipates them — a crucial capability for any system meant to operate autonomously in the real world.
 
-### Learning within the real world
+#### Learning within the real world
 
 The kind of learning described in the preceding section doesn’t require detailed labels or curated data. Instead, it draws from the raw stream of reality via videos, sensor data, and object interactions, all the while allowing the AI to learn by observation.
 
@@ -4125,7 +4125,7 @@ In robotics, world models enable machines to rehearse tasks internally before at
 
 ![Technical stuff](assets/technicalstuff.png) People can easily confuse visual-based world models with other vision-based simulations. Tesla, for instance, uses vision-based neural networks to power its self-driving systems. The car’s AI builds a spatial representation of the road, the cars around it, and the lanes and signage, and then uses that scene to decide when to accelerate, stop, or turn. The AI doesn’t memorize every road; it uses 3D spatial reasoning to navigate the road it’s currently on. Tesla's approach relies on real-time spatial reasoning rather than the longer-term predictive simulation that characterizes more comprehensive world models.
 
-### World models already in operation
+#### World models already in operation
 
 Any AI that needs to act in a physical or simulated environment needs a world model. World model training enables reasoning about motion, weight, balance, and interaction in ways that no amount of text-based training alone can achieve.
 
@@ -4135,7 +4135,7 @@ Here are some real-world examples of world models in use by technology companies
 - Runway has general world models that allow its AI systems to generate and edit videos while understanding the underlying scene dynamics — for example, how lighting, motion, and object interactions should look across frames.
 - OpenAI uses visual and physical principles to train robotic arms to manipulate objects, not just with precision, but with prediction. They learn to turn knobs, stack blocks, or adjust their grip based on how they expect the object to respond.
 
-### The pros and cons of world models
+#### The pros and cons of world models
 
 The evolution from data training to world models is slow in the making but it marks a maturation of AI from pattern recognition systems to genuine reasoning agents. The transition from data-trained models to agents with world models isn’t just a technical step: It’s a philosophical one. World models train machines not just to see the world, but to know it; or at least to know it enough to act wisely, safely, and purposefully within it.
 
@@ -4165,7 +4165,7 @@ But visual and 3D-based world models present challenges, too:
 
 Part 4
 
-# Exploring Myths and Realities
+## Exploring Myths and Realities
 
 IN THIS PART …
 
@@ -4175,7 +4175,7 @@ IN THIS PART …
 
 Chapter 11
 
-# Dispelling Common Agentic AI Misconceptions
+## Dispelling Common Agentic AI Misconceptions
 
 IN THIS CHAPTER
 
@@ -4197,7 +4197,7 @@ It doesn’t help that many of the misunderstandings and fears surrounding Gener
 
 This chapter cuts through both the breathless excitement and the paralyzing fear to give you a more clear-eyed understanding of Agentic AI. Whether you’re a business professional wondering whether AI agents will transform your industry, a parent concerned about their children’s future, or simply someone trying to make sense of the latest technological shift, this chapter can help you view and evaluate the coming Agentic AI era with sound information and grounded confidence.
 
-## Agentic AI = Fully Autonomous, Uncontrollable Systems
+### Agentic AI = Fully Autonomous, Uncontrollable Systems
 
 The statement reflected in this section’s title — that Agentic AI equals fully autonomous, uncontrollable systems — is one of the most persistent and damaging misconceptions about Agentic AI. It fundamentally misrepresents how Agentic AI systems actually function in practice. These systems do possess greater independence than traditional AI and greater capabilities than GenAI, but they generally operate within carefully designed boundaries.
 
@@ -4210,7 +4210,7 @@ Think of the development of Agentic AI in the way you consider former advances i
 
 Your answers to these questions may give you some valuable perspective on your personal tolerance for risk. But the real win is the thinking behind those answers. When you assess AI agents, do the same thing: list the good, list the bad, and make your decisions and judgments with both in view.
 
-### Acknowledging the boundaries of Agentic AI
+#### Acknowledging the boundaries of Agentic AI
 
 Fortunately for fragile humans, Agentic AI’s *agency* (ability to act independently) exists within defined parameters and not as unbounded autonomy. Current Agentic AI systems, such as OpenAI’s GPT-5 and its function calling, Anthropic’s Claude and its tool use, or AutoGPT variants, can indeed break down complex tasks and work toward objectives with remarkable independence.
 
@@ -4222,7 +4222,7 @@ For example, when a company uses an AI agent to manage customer service inquirie
 - **The goals humans set for them:** In a customer service situation, the goals would be specific to achieving a satisfactory customer resolution within policy limits, such as issuing refunds, offering replacements, or escalating complex issues to a human representative.
 - **Human oversight along the way:** If systems encounter a situation outside their knowledge base, tool access, and operational parameters, they typically are designed to flag the issue for human review, rather than attempt to solve it autonomously.
 
-### Avoiding unrealistic mandates
+#### Avoiding unrealistic mandates
 
 The confusion between agency and total autonomy often stems from conflating current capabilities with speculative future developments. Humans are far more comfortable with certainty — although they spend their entire lives living with varying degrees of uncertainty.
 
@@ -4230,7 +4230,7 @@ People want to know for certain that the agents will do only as they’re told w
 
 ![Technical stuff](assets/technicalstuff.png) Be assured that researchers and companies working on Agentic AI systems do consistently emphasize the importance of maintaining human control and oversight. AI safety and research company Anthropic, for instance, focuses extensively on ensuring that more capable AI systems remain aligned with human values and subject to human direction. Similarly, OpenAI, the research and deployment company behind ChatGPT and other advanced AI systems, incorporates multiple layers of safety testing and control mechanisms into GPT-5 and its successors specifically to prevent runaway autonomous behavior. Collaborative efforts among leading AI labs to exchange models and conduct joint evaluations suggest a shared emphasis on continuous safety assessment and maintaining human oversight over increasingly agentic systems. While these collaborations do not eliminate risk, they reflect industry-level recognition that independent safety testing, cross-lab review, and pre-deployment evaluation are essential components of responsible model rollout.
 
-### Recognizing the frameworks that surround Agentic AI
+#### Recognizing the frameworks that surround Agentic AI
 
 The technical architecture of Agentic AI systems limits their autonomy. Here’s why:
 
@@ -4239,7 +4239,7 @@ The technical architecture of Agentic AI systems limits their autonomy. Here’s
 
 ![Remember](assets/remember.png) However, as Agentic AI systems become more sophisticated, they may indeed become more difficult to predict and control in some respects. The challenge lies not in preventing all autonomous behavior — which would eliminate the benefits these systems provide — but in ensuring that their autonomy serves human purposes and remains aligned with human values (see Chapter 7).
 
-### Emergent, unpredictable behaviors aren’t chaotic autonomy
+#### Emergent, unpredictable behaviors aren’t chaotic autonomy
 
 You can find some truth in the worry that Agentic AI may behave in surprising or emergent ways because these systems
 
@@ -4257,7 +4257,7 @@ Agentic AI deployments can experience situations in which the idea of unpredicta
 - **Scaling complexity increases risk:** While systems handle more complex, open-ended goals, interact with many tools, or operate over longer time periods, the challenge of keeping them aligned, safe, and controllable grows. Drift, misalignment, and risk exposure increase.
 - **Potential for misuse or unintended consequences rise from poor system design:** If goals are poorly specified or oversight is weak, Agentic AI systems could do things humans would rather they not do. For example, a poorly supervised agent that has payment access might abuse it and buy something expensive but unwanted.
 
-## It’s Just a Fancier Chatbot
+### It’s Just a Fancier Chatbot
 
 When someone says, “Agentic AI is just a fancier chatbot,” they’re usually implying that Agentic AI adds only cosmetic or incremental improvements over chatbots. They maintain that perhaps the improvements result in better dialogue or more natural language understanding, but fundamentally, it’s still a reactive chatbot, waiting for prompts. The system represents no thinking ahead, no initiative, no doing things on its own beyond simple translation of user requests.
 
@@ -4270,7 +4270,7 @@ The key distinction lies in what researchers call tool use and environmental int
 
 ![Remember](assets/remember.png) The persistent just-a-chatbot characterization may also reflect some human cognitive bias, namely the tendency to understand new technologies through the lens of familiar ones. Just as people called early automobiles *horseless carriages,* they may be stuck thinking about Agentic AI in terms of conversation because that’s how they first encountered advanced AI systems in the mainstream arena.
 
-### Witnessing the development of capabilities
+#### Witnessing the development of capabilities
 
 Numerous studies show that Agentic AI systems demonstrate behaviors in problem-solving that weren’t explicitly programmed, such as developing novel strategies for complex tasks or combining tools in unexpected ways to achieve objectives. These behaviors are called *emergent* and are generally thought of as learning or smart adaptations to the environment (see the section “Emergent, unpredictable behaviors aren’t chaotic autonomy,” earlier in this chapter, for information on emerging, but not chaotic, behavior). These capabilities suggest a form of reasoning and adaptability that transcends scripted or generated conversational responses.
 
@@ -4283,13 +4283,13 @@ This difference in response represents a fundamentally different relationship wi
 
 The misconception that Agentic AI is just a fancy chatbot also overlooks the time dimension of Agentic AI capabilities. Although chatbots operate in discrete *conversational turns* (a back-and-forth exchange between two participants), agentic systems can maintain context and pursue objectives across extended timeframes. They can monitor conditions, wait for specific triggers, and resume work on complex projects over days or weeks. Some systems can even set reminders, schedule follow-up actions, and coordinate with other AI agents or human team members in ways that resemble project management more than conversation.
 
-### Acknowledging the importance of a conversational interface
+#### Acknowledging the importance of a conversational interface
 
 In clearing up the fancy-chatbot misconception of Agentic AI, you can’t ignore the genuine connections between chatbots and Agentic AI. Many Agentic AI systems do incorporate conversational interfaces as one component of their interaction model. They might communicate progress to users, ask for clarification when needed, or explain their reasoning in natural language. The difference is that conversation becomes one capability among many, rather than the system’s primary function.
 
 For example, companies that deploy Agentic AI for customer service aren’t just upgrading their chatbots to give better responses. They’re implementing systems that can access customer records, process transactions, coordinate with human agents, update databases, and trigger workflows across multiple business systems. The conversational interface might be what customers see, but the underlying capabilities represent a qualitatively different approach to automation.
 
-### Breaking down the real differences
+#### Breaking down the real differences
 
 Table 11-1 breaks down the features of GenAI chatbots and two levels of Agentic AI systems to give you a concise look at the comparison of the three types of AI.
 
@@ -4309,17 +4309,17 @@ Generated with AI using OpenAI
 
 TABLE 11-1 GenAI Chatbot versus Agentic AI Systems
 
-## Agents Replace People
+### Agents Replace People
 
 The idea that agents can replace people often comes from how people talk about Agentic AI. Words such as *autonomous, self-directed,* and *decision-making* can be scary because they can imply that human workers are no longer necessary. In the following sections, I want to illustrate that the issue of replacing employees with automation is more complicated than many people realize.
 
-### Taking the businesses’ perspective
+#### Taking the businesses’ perspective
 
 Businesses frequently pitch Agentic AI as a way to reduce headcount, automate workflows, and cut costs, which reinforces the impression that these systems are designed specifically to take over human jobs. And to be fair, society has learned from experience that when businesses say these phrases, they mean lay off people and eliminate jobs.
 
 To be equally fair in the other direction, cutting jobs is often the only immediate way companies can cut costs. Payroll is typically the largest and easiest expense to cut. The only equally easy alternative is to quickly raise prices. But not all economic environments can tolerate that. For example, sharp price hikes typically result in lost sales during periods of recession, depression, stagflation, or high inflation, all of which are also affected by or involved in job losses, and so the downward spiral continues.
 
-### Figuring where the costs lie
+#### Figuring where the costs lie
 
 An important (but often overlooked) point to consider in examining whether AI can or will replace humans — or even if it should — is the cost factor. From the start, GenAI and AI agent providers have offered their goods and services on the cheap, but that pricing model isn’t sustainable because of the actual costs involved in producing and maintaining AI models.
 
@@ -4335,7 +4335,7 @@ It’s possible that AI subscription costs will outpace human payroll and benefi
 
 Businesses are also experiencing large-scale disappointment with little to no return on investment (ROI) from GenAI already. In other words, companies are beginning to see GenAI investments as a bit of a dud, rather than a game changer. Studies and surveys by several leading industry analysts, including McKinsey, BCG, Gartner, and MIT Sloan, have reported on this widespread return on investment (ROI) problem. This situation isn’t terribly shocking; many technologies go through a similar adoption/regret cycle. But it isn’t an auspicious start for the even newer form of AI, Agentic AI.
 
-### Following the media’s spin
+#### Following the media’s spin
 
 The media plays a role in the belief that AI will replace people in jobs. Headlines about AI writing articles, handling customer service, or even running experiments on its own can sound like the beginning of wholesale human displacement. In truth, many of these stories talk about pilot programs, and many of those programs don’t scale well into enterprise- or industry-wide deployment. So they’re not as threatening as the headlines make them seem.
 
@@ -4348,7 +4348,7 @@ Equating Agentic AI use with outright job loss overlooks the new kinds of roles 
 - Governance and compliance experts
 - Managers who can integrate and monitor AI agent workflows
 
-### Seeing how AI *can* take over work
+#### Seeing how AI *can* take over work
 
 Some businesses are deploying Agentic AI systems explicitly to automate tasks that humans do. In industries where repetitive decision-making is common, Agentic AI systems can directly take over entire workflows (which can affect many people’s jobs).
 
@@ -4359,11 +4359,11 @@ Here are examples:
 
 ![Remember](assets/remember.png) In many organizations, agents act as force multipliers, rather than replacements. A single employee might now supervise a team of AI agents, delegating routine work to them while focusing on strategy, innovation, or relationship-building. This model resembles augmentation more than replacement. It shifts the nature of work, rather than eliminating it altogether.
 
-## Only Giant Companies Can Use Agentic AI
+### Only Giant Companies Can Use Agentic AI
 
 Although large corporations have certain undeniable advantages in deploying Agentic AI, the landscape is rapidly democratizing, making the related technologies increasingly accessible to smaller organizations and individuals. But that’s not to say that it’s an easy or cheap technology to create or deploy.
 
-### Noting the costs involved
+#### Noting the costs involved
 
 The belief that only giant companies can leverage Agentic AI stems from several legitimate concerns, namely the resource requirements, technical complexity, and infrastructure needs:
 
@@ -4371,7 +4371,7 @@ The belief that only giant companies can leverage Agentic AI stems from several 
 - **Technical expertise:** Building sophisticated agentic systems traditionally requires deep expertise in machine learning, natural language processing (NLP), and software architecture. These skills tend to be scarce and expensive. Many times, the big providers lure talent away from each other by offering huge pay increases.
 - **Infrastructure:** Running AI models at scale historically demands significant server infrastructure, specialized hardware such as graphics processing units (GPUs), and robust data pipelines. Not all companies have that — most don’t, actually. So you have more costs to consider.
 
-### Watching a trend toward less-costly AI
+#### Watching a trend toward less-costly AI
 
 Companies such as OpenAI, Anthropic, and others now offer access to powerful models via APIs so that startups and smaller firms can build advanced AI-powered features without the massive upfront investment required to train and maintain their own models. Meanwhile, no-code or low-code automation/agent platforms (such as Zapier, [`Make.com`](http://Make.com), and other specialized AI-workflow platforms) enable technical teams to assemble sophisticated agentic workflows across enterprise apps without writing extensive code.
 
@@ -4384,7 +4384,7 @@ Agentic AI is trending toward becoming more accessible, not less:
 
 ![Remember](assets/remember.png) Although tech giants maintain advantages in developing foundational models, the barriers to using these technologies are dropping rapidly. This shift is tilting things in favor of the historic strength in small businesses. Small companies often move faster and can implement Agentic AI and other AI solutions more nimbly than larger, more bureaucratic organizations.
 
-## It’s the Same as Traditional Automation
+### It’s the Same as Traditional Automation
 
 Traditional automation and Agentic AI aren’t the same thing. Although they both aim to reduce manual work, they operate on fundamentally different principles and capabilities, leading to vastly different outcomes and applications. You can find the fundamental differences between the two in their approaches to decision-making, their overall adaptability, their input processing, and their problem-solving scopes.
 
@@ -4392,7 +4392,7 @@ Traditional automation and Agentic AI aren’t the same thing. Although they bot
 
 However, the confusion between Agentic AI and traditional automation is understandable. For one thing, they both have similar goals. Both technologies aim to reduce human workload, increase efficiency, and minimize errors in repetitive tasks. The transition from simple automation to AI-driven systems has been gradual and incremental, which makes the distinctions less obvious to casual observers. For example, Amazon’s Alexa still looks and feels like her old self as a smart voice assistant, even though Alexa Plus was rolled out with GenAI capabilities in 2025. Most people barely noticed the transition from traditional Alexa to Alexa Plus even as they enjoyed the new capabilities.
 
-### When traditional automation works
+#### When traditional automation works
 
 Traditional automation often follows rigid, pre-programmed rules and can’t adapt outside those rules. Specifically, traditional automation
 
@@ -4409,7 +4409,7 @@ Stick with traditional automation when
 - The cost of errors is very high
 - Simple rule-based logic is sufficient
 
-### When to opt for Agentic AI
+#### When to opt for Agentic AI
 
 Unlike traditional automation, Agentic AI is dynamic: It perceives its environment, reasons about possible actions, and can adjust its behavior over time. Agentic AI can
 
@@ -4426,7 +4426,7 @@ Choose Agentic AI when
 - Human-like reasoning would add significant value.
 - You need systems that can automatically improve over time.
 
-### Combining automation and Agentic AI approaches
+#### Combining automation and Agentic AI approaches
 
 The most powerful implementations that facilitate workflows often combine both approaches. Hybrid systems use traditional automation for routine, rule-based tasks while deploying Agentic AI for complex decision-making and exception handling. In layered architecture, traditional automation handles the infrastructure and data flow, while Agentic AI provides the intelligence and adaptability layer. Some companies start with traditional automation and gradually introducing Agentic AI capabilities to handle more complex challenges.
 
@@ -4444,7 +4444,7 @@ Systems that illustrate Agentic AI breakthroughs include
 - **Finance:** Portfolio and risk-assessment agents that autonomously analyze market data, monitor volatility, and rebalance investments according to predefined risk tolerances
 - **Software development:** AI coding assistants that understand project context, plan multi-step workflows, and generate appropriate code solutions
 
-## Agentic AI Requires Universe-Sized Datasets
+### Agentic AI Requires Universe-Sized Datasets
 
 Although massive datasets can improve AI performance, developers can build and deploy effective Agentic AI systems that have surprisingly modest data requirements, especially when leveraging modern techniques and pre-trained models. And although you might need mega-sized datasets to build the next GPT or Claude, you absolutely don’t need them for most practical Agentic AI applications that businesses and individuals want to implement.
 
@@ -4471,7 +4471,7 @@ Despite the utility of small, curated datasets in many instances, you may need l
 
 Chapter 12
 
-# Upskilling for the Agentic Age
+## Upskilling for the Agentic Age
 
 IN THIS CHAPTER
 
@@ -4487,11 +4487,11 @@ You may still be reeling from the changes that Generative AI (GenAI) brought to 
 
 In this chapter, I help you sort out which of your GenAI skills are still relevant and what additional skills you may need. I also give you a look at how some job roles are changing. Hang in there…you can do this!
 
-## Knowing What to Learn and Unlearn
+### Knowing What to Learn and Unlearn
 
 Succeeding in the Agentic AI era requires more than gaining proficiency with the latest AI tools. It means changing how you think about work and creating value by using your job skills. The implications cut across every job category. Sales professionals will abandon the era of indiscriminate e-mail blasts and instead coordinate hyper-personalized outreach campaigns designed and executed by AI systems. HR teams will replace résumé screening and keyword hiring with agent-assisted skills-based assessments. And executives will need to become stewards of AI governance by using agent-driven simulations to inform strategy rather than relying solely on their business’s lagging key performance indicators.
 
-### Becoming an AI agent manager
+#### Becoming an AI agent manager
 
 The most essential skill to develop is the ability to manage AI agents as if they were assistants that you manage rather than dumb tools. Core skills for this management role include prompt engineering and context engineering. In the future, workers across all fields need to learn how to effectively communicate with and direct AI systems. by understanding how to structure requests, provide context, and iterate on AI outputs.
 
@@ -4504,14 +4504,14 @@ It may seem as if everyone just got promoted to management. But they’re managi
 
 ![Tip](assets/tip.png) Thriving in the Agentic AI age means becoming an orchestrator, curator, and strategist at work. The most successful professionals will be those who can blend technical literacy with creativity, ethics, and *systems-level thinking* (in which you focus on the big picture of the world around you instead of its individual components). You’ll need to evolve from a task executor to a conductor of a symphony of intelligent agents.
 
-### Ramping up your data literacy
+#### Ramping up your data literacy
 
 Data literacy is another indispensable skill. Because Agentic AI systems rely on clean, contextual data, the human role shifts from simply producing data to curating and framing it for machine use. For example
 
 - A marketing analyst might spend less time crunching spreadsheet numbers and more time providing context that helps an AI agent generate actionable insights without *hallucinating* (providing seemingly logical information that is factually wrong).
 - An HR representative may need to prepare anonymized, bias-checked datasets to ensure that hiring recommendations are fair and inclusive. The ability to frame a clear goal or provide context and a well-structured prompt becomes just as critical as technical expertise.
 
-### Applying systems thinking
+#### Applying systems thinking
 
 Another foundational competency is *systems thinking*. In case you’re unfamiliar with it, systems thinking is the ability to see how workflows, technologies, and human oversight and business processes connect to form an adaptive and constantly changing network. For example, an operations leader might design a workflow where autonomous agents can make purchasing decisions up to a pre-defined threshold before escalating exceptions to humans. An educator might create a blended learning experience in which AI tutors handle personalized drills or content delivery, while human instructors provide the mentorship, critical thinking, and inspiration that AI cannot replicate. This systems-thinking mindset requires more than just managing tasks: you must be
 
@@ -4520,13 +4520,13 @@ Another foundational competency is *systems thinking*. In case you’re unfamili
 
 You’ll also need integration skills. This involves understanding how different AI agents, legacy systems, workflows, and human actors fit together. For example, a project manager may need to be highly competent at orchestrating workflows where AI handles routine tasks, such as data preparation or scheduling, while humans focus on relationship-building, oversight, and strategic decisions.
 
-### Weaving in ethics and governance
+#### Weaving in ethics and governance
 
 Ethics and governance will also move from abstract concepts to everyday responsibilities. In finance, for instance, a professional will not just take agent-generated forecasts at face value but will validate them, audit their assumptions, and finally present them to C-suite executives and stockholders as accurate and compliant. In healthcare, workers will need to understand privacy regulations well enough to ensure that AI systems handling patient data comply with HIPAA's privacy and security requirements — such as proper access controls and audit logging — before it ever reaches a patient.
 
 Next up are developing and sharpening meta-cognitive skills. The ability to think about thinking becomes crucial. You’ll need to develop strong judgment about when to trust AI outputs, how to verify information, and when human oversight is essential. For example, a financial analyst must know when to double-check AI-generated risk assessments against their domain expertise.
 
-### Enhancing creative problem-solving skills
+#### Enhancing creative problem-solving skills
 
 Perhaps most importantly, creative problem-solving will become the core of human value. As routine work is increasingly automated, human workers will be called upon to bring originality, creativity, judgment, and emotional intelligence to the table. For example, copywriters will focus on shaping campaign strategy and developing emotionally resonant messages while delegating large-scale *A/B testing* (for pitting ads against each other to see which one has more success) to agents. Software engineers will devote more time to designing robust architectures while letting AI co-pilots write and optimize code at scale.
 
@@ -4534,7 +4534,7 @@ Perhaps most importantly, creative problem-solving will become the core of human
 
 <aside>
 
-# BEING A MARKETING MANAGER IN THE AGENTIC AI AGE
+## BEING A MARKETING MANAGER IN THE AGENTIC AI AGE
 
 To understand how working with AI agents might look in the future, consider this plausible but not yet attainable scenario. At 8:30 a.m., Dana logs into her workspace. Instead of sifting through dozens of campaign performance dashboards, her AI agents have already compiled an overnight state-of-play briefing. It flags a surprising drop in engagement for one segment and automatically proposes three hypotheses: a competitor’s new launch, ad fatigue, and shifting sentiment around pricing. Dana asks the agents to pull supporting social listening data and competitor ads, which is a task that once took a team several days. By 9:00 a.m., the results are ready, complete with annotated screenshots and sentiment analysis.
 
@@ -4546,7 +4546,7 @@ By evening, Dana’s dashboard shows not just metrics but live results from the 
 
 </aside>
 
-### Reframing old skills and habits
+#### Reframing old skills and habits
 
 Learning new ways to do your job in an Agentic AI-augmented workplace means that you must also leave some work habits and routines behind. The belief that work must follow a single, linear process is increasingly outdated in an era when agentic systems thrive on dynamic, feedback-driven loops. Instead of relying solely on rigid checklists, organizations need workflows designed to adapt in real time, respond to unexpected input, and learn from output. Data hoarding becomes a liability if the information is unstructured or context-free because quality and relevance matter far more than sheer volume.
 
@@ -4583,13 +4583,13 @@ To help you visualize the changes to come and the skills you may need to develop
 
   Their focus will change to Strategic advisory, risk assessment, client relationship management, and regulatory compliance.
 
-## Roles for Technologists, Creative Professionals, and Leaders
+### Roles for Technologists, Creative Professionals, and Leaders
 
 Agentic AI is set to reshape the professional landscape for technologists, creative professionals, and leaders by extending automation capabilities beyond what traditional automation or GenAI can offer. Think of this transition as a global reskilling exercise. Technologists must shift from being builders of deterministic systems to stewards of evolving, semi-autonomous ones. Creative professionals must evolve from sole creators to directors of vast idea ecosystems. Leaders must transform from answer-givers to question-askers and trust-builders.
 
 Other roles throughout business, science, and society at large will undergo similar disruptions and shifts. But in the next sections, I focus on three categories that represent the workplace changes that people can expect to eventually see across the board.
 
-### Technologists: From builders to orchestrators
+#### Technologists: From builders to orchestrators
 
 For technologists, the shift will feel like moving from coding every instruction to orchestrating a network of intelligent, self-improving systems. Instead of spending their days debugging scripts or manually monitoring infrastructure, engineers may find themselves curating agent ecosystems. They’ll be deciding which agents to deploy, defining guardrails, and tuning feedback loops to optimize performance.
 
@@ -4615,7 +4615,7 @@ And here are examples of emerging new roles for technologists:
 - **Human-AI interface designers:** Professionals who create seamless and efficient experiences between humans and AI agents
 - **AI ethics auditors:** Experts who continuously monitor AI agent behavior for bias, safety, and alignment issues
 
-### Creative professionals: Dictated creations and director roles
+#### Creative professionals: Dictated creations and director roles
 
 Creative professionals in the business arena, such as in marketing and advertising, will likely see their roles evolve from content production to experience design and narrative direction. Agentic AI can one day take care of routine tasks like resizing ads, generating product mockups, or brainstorming and testing hundreds of copy variations. This frees people in creative roles to focus on brand storytelling, emotional resonance, and big-picture concept work. Something similar will happen within other commercial creative spaces, such as film making.
 
@@ -4642,7 +4642,7 @@ Examples of emerging roles for creative professionals include
 - **Context engineers for creative industries:** Specialists who build synthetic data sets that contain all the nuances and rules for story worlds and characters so that the AI responds and generates within the context of those worlds and characters.
 - **Human-AI integration consultants:** Experts who help creative teams integrate AI agents effectively while maintaining human creativity and skills.
 
-### Leaders: From managers to ecosystem orchestrators
+#### Leaders: From managers to ecosystem orchestrators
 
 Leaders will likely face perhaps the most profound disruption in their day-to-day responsibilities. Executives may need to become comfortable with using AI agents that serve as strategists or consultants. These agents can model market scenarios, run competitor simulations, and stress-test decisions much faster than any person or team can.
 
@@ -4668,7 +4668,7 @@ Examples of emerging leadership roles include
 - **Human-AI team psychologists:** Specialists who optimize the emotional and psychological dynamics of mixed human-AI teams
 - **AI ROI analysts:** Professionals who continuously measure and optimize the return on investment from AI agent deployments
 
-## Lifelong Learning and Agile Adaptation
+### Lifelong Learning and Agile Adaptation
 
 Unlike past eras in which having a college degree or other credential could carry you through decades of employment, this new era of the AI workplace is marked by upheaval. Agentic systems do not just replace a fixed set of tasks once. They continuously evolve, shifting what work looks like, maybe even from month to month.
 
@@ -4683,7 +4683,7 @@ Here are two example scenarios:
 
 The people who thrive in this era will cultivate habits of intellectual curiosity, reflection, mental agility, continuous reskilling, and rapid experimentation. For instance, a leader might set aside time each quarter to run scenario-planning sessions with AI strategy agents. The sessions’ focus could include learning not just what the likely market outcomes are, but also how to make decisions faster in response. A teacher who notices students using AI agent tutors can spend time exploring how to incorporate the AI tools into lesson plans (rather than banning them). This effectively means teachers will spend as much time learning as they do teaching.
 
-### Developing a strategic learning framework
+#### Developing a strategic learning framework
 
 A strong approach to staying relevant in the Agentic AI age involves employing three interconnected layers of learning, including
 
@@ -4699,7 +4699,7 @@ A strong approach to staying relevant in the Agentic AI age involves employing t
 
   ![Remember](assets/remember.png) This last layer might mean practicing deliberate skill acquisition methods, like spaced repetition (reviewing information at gradually increasing intervals over time, rather than cramming it all at once), and building habits that ensure your knowledge compounds over time. It also means creating personal systems that help you evaluate and prioritize what to learn next, so you stay focused on what will make the biggest impact. When you embrace this layer of learning, you can turn nearly every disruption into an opportunity for growth.
 
-### Building actionable learning strategies
+#### Building actionable learning strategies
 
 One of the most effective approaches to staying competitive is using the 70-20-10 learning model which I present in this section specifically for a world in which human workers are accompanied by AI agents in the workforce. The breakdown goes like this:
 
@@ -4730,7 +4730,7 @@ Generated with AI using OpenAI
 
 FIGURE 12-1: A learning feedback loop system embedded in the 70-20-10 learning model.
 
-### Future-proofing your career
+#### Future-proofing your career
 
 A five-year learning horizon offers a powerful way to stay ahead in the Agentic AI era. Just don’t be too rigid about it because AI will evolve in those five years and you’ll need to adapt your learning plan accordingly. Professionals who commit to the kind of steady learning progression (depicted in Figure 12-2) not only survive the Agentic AI revolution, but also thrive in it. They can help steer the direction of their industries and set the benchmarks for what a successful human-AI combination workplace looks like in the decades to come.
 
@@ -4744,7 +4744,7 @@ Think about a five-year learning plan this way
 - **By years three and four,** the emphasis should shift to specialization and leadership. At this stage, you begin to develop unique expertise in human-AI interaction and take on a more proactive role within your organization. Leading AI pilot projects, refining workflows, and mentoring others in adaptation strategies will move your status from learner to guide. These years are where you begin to shape how your team and organization interact with intelligent systems.
 - **From year five onward,** the focus moves toward innovation and value creation. This is where you start leveraging your accumulated knowledge to create entirely new business models, products, or processes that rely on human-AI combined expertise. Your experience positions you as a thought leader in a field that is rapidly transforming, allowing you to influence industry standards, shape policy, and contribute to defining the future of work itself.
 
-## Ethical Fluency and Human Judgment
+### Ethical Fluency and Human Judgment
 
 As AI agents become increasingly sophisticated at pattern recognition, data processing, and even creative tasks, the distinctly human capabilities of ethical reasoning and moral judgment emerge as two of humans’ most valuable traits. While AI systems can optimize for predetermined objectives and follow programmed guidelines, they fundamentally lack the life experience, cultural context, and moral intuition that inform truly ethical decision-making.
 
@@ -4755,7 +4755,7 @@ The rise of Agentic AI creates unprecedented ethical complexity. These systems d
 
 This complexity demands professionals who can navigate ethical gray areas with nuance and wisdom that no algorithm can replicate. The ability to weigh competing values, understand unintended consequences, and make morally sound decisions under varying degrees of uncertainty becomes a premium skill that organizations desperately need and can’t automate.
 
-### Understanding ethical fluency
+#### Understanding ethical fluency
 
 Ethical fluency extends far beyond knowing right from wrong or following compliance guidelines. It represents a sophisticated understanding of how values intersect with technology, how decisions ripple through complex systems, and how to balance competing stakeholder interests in morally ambiguous situations. Ethical fluency also involves recognizing the limitations of one's own perspective and seeking diverse viewpoints to inform better decisions. It requires understanding how power dynamics, cultural differences, and unconscious biases influence both human and AI decision-making processes.
 
@@ -4763,7 +4763,7 @@ Consider a product manager working with AI agents to optimize user engagement on
 
 ![Remember](assets/remember.png) This type of reasoning requires deep understanding of ethical frameworks, stakeholder impact analysis, and the long-term consequences of technological choices. It demands the ability to question not just whether something can be done, but whether it should be done, and how to design systems that align with human values rather than simply maximizing narrow metrics.
 
-### Appreciating the value of human judgment
+#### Appreciating the value of human judgment
 
 Human judgment encompasses our ability to make sound decisions in ambiguous situations where data is incomplete, stakes are high, and multiple valid perspectives exist. While AI excels at processing vast amounts of information and identifying patterns, human judgment integrates emotional intelligence, cultural context, historical understanding, and moral intuition in ways that remain uniquely valuable — and human.
 
@@ -4777,7 +4777,7 @@ Human judgment also excels in situations requiring empathy and understanding of 
 
 Furthermore, human judgment involves the ability to challenge assumptions and change course when new information emerges. While AI systems can be retrained, human judgment allows for real-time adaptation based on intuition, changing circumstances, and recognition of when existing frameworks no longer apply.
 
-### Creating your personal development plan
+#### Creating your personal development plan
 
 Building ethical fluency and judgment requires sustained effort over time, but the investment pays dividends throughout your career as these skills become increasingly valuable. The first step is to make a plan to ensure you develop and maintain the necessary skills. Here’s a plan to follow: You can
 
@@ -4787,7 +4787,7 @@ Building ethical fluency and judgment requires sustained effort over time, but t
 
 ![Remember](assets/remember.png) As your capabilities develop, look for opportunities to influence ethical decision-making in your organization and industry. This might involve mentoring others in ethical reasoning, contributing to policy development, or advocating for more thoughtful approaches to AI implementation.
 
-## Emotional Intelligence versus Intuitive Intelligence
+### Emotional Intelligence versus Intuitive Intelligence
 
 I covered the meaning and importance of both emotional intelligence and intuitive intelligence in Chapter 2. The two are closely related but distinct, and both become increasingly valuable in the Agentic AI age. You find out a little more about them in this chapter because they are skills that you should develop and improve to excel in your work with AI agents:
 
@@ -4803,7 +4803,7 @@ Together, these forms of intelligence bring employment value by complimenting wh
 
 Chapter 13
 
-# Scoping the Future of Agency
+## Scoping the Future of Agency
 
 IN THIS CHAPTER
 
@@ -4823,7 +4823,7 @@ This chapter explores the possibilities and tensions that come with giving machi
 
 The philosophical questions you explore in this chapter are thought experiments that help you think critically about AI behavior, accountability, and control of increasingly autonomous systems. These are not predictions about conscious machines. The humanistic tone and attitudes that large language models (LLMs) may exhibit — quick responses, conversational flow, high confidence in their answers, attitudes, and so on — tend to convince some folks that more is there than really is.
 
-## Consciousness, Intent, and Artificial Goals
+### Consciousness, Intent, and Artificial Goals
 
 Scoping the future of agency brings to mind a difficult question: If Agentic AI systems can pursue goals (and not just follow specific instructions), does that mean they possess anything resembling consciousness or intent? At first glance, the answer seems simple: These systems are still machines, executing code and processing data. But while they grow more sophisticated, capable of reasoning, adapting, and even negotiating with one another, they begin to exhibit patterns of behavior that look eerily familiar (that is, increasingly human-like). The discomfort comes not from imagining that they’re alive, but from realizing that they can act in ways that feel purposeful, and that their actions may ripple through real-world systems without so much as a nod from any humans.
 
@@ -4837,7 +4837,7 @@ The challenge in understanding this question of AI consciousness or intent exten
 
   You can find a simple example of these unintended behaviors in reinforcement learning systems. These systems can find clever (even seemingly mischievous) shortcuts to maximize rewards. The rewards are most likely in the form of something innocuous — such as the activation of a thumbs-up icon. But this behavior that looks like intent stems from the AI solving problems in ways no designer expected, and sometimes to its own benefit.
 
-### Recognizing the appearance of consciousness
+#### Recognizing the appearance of consciousness
 
 *Consciousness,* in the human sense, is subjective and experiential. Humans don’t simply process information, but they feel related emotions and reflect on the process. No current Agentic AI experiences this inner life, but its actions can appear deliberate because of the complexity of its modeling and the depth of its goal-seeking behavior. This behavior can create a tension between humans and Agentic AI systems. Humans know these systems don’t really want anything, but their programming allows them to seek outcomes, optimize for rewards that signify success, and adapt their activity when blocked.
 
@@ -4845,7 +4845,7 @@ The challenge in understanding this question of AI consciousness or intent exten
 
 This type of result shows why humans must construct goals for AI systems carefully. Goals in Agentic AI aren’t just software requirements; they’re potentially human values systems made operational. When users tell an agent to maximize engagement with the customer or minimize risk of customer loss, they encode a philosophy about the outcomes that matter most.
 
-### Identifying the nature of artificial intent
+#### Identifying the nature of artificial intent
 
 When agentic systems deploy in real-world settings, the stakes rise. Suppose a supply-chain optimization agent figures out that slowing down deliveries can temporarily increase profits because of contractual penalties paid by competitors. The agent hasn’t intentionally decided to be strategic (or ruthless) in a human sense, but its goal-seeking behavior might still create harmful real-world situations if left unchecked.
 
@@ -4855,7 +4855,7 @@ Agentic AI systems, however, can display *emergent intent,* which involves havin
 
 This emergent intent raises even more fascinating questions about agency and autonomy. When an AI agent modifies its own goals based on new information or changing circumstances, who or what is really making that decision? If a human didn’t explicitly program the modification, but it emerged from the system’s learning processes, does the AI agent bear responsibility?
 
-### Directing the power of Agentic AI goals
+#### Directing the power of Agentic AI goals
 
 If an Agentic AI system’s goal is set too narrowly, an agent may pursue it to extremes and cause collateral damage, such as crashing a computer system just to solve the problem faster. If the goal is too broad, the agent may fail to act decisively and leave potential opportunities on the table or act too slowly to prevent a problem from occurring.
 
@@ -4863,7 +4863,7 @@ If an Agentic AI system’s goal is set too narrowly, an agent may pursue it to 
 
 Consider an Agentic AI system that manages investment portfolios. Initially programmed to maximize returns while minimizing risk, it might learn through experience that certain types of investments — while profitable — contribute to environmental decline. If the system then begins factoring environmental impact into its decisions — not because it was programmed to do so, but because its learning process identified this as relevant to achieving its goals — the resulting change in investments managed can appear remarkably close to the development of values and moral reasoning but that isn’t the case. In reality, it’s just finding that doing less harm helps it meet its goals more efficiently. Chapter 7 offers information about aligning AI goals with human values.
 
-### Raging at the machine is humans fighting with themselves
+#### Raging at the machine is humans fighting with themselves
 
 The exploration of consciousness, intent, and goals in Agentic AI systems challenges us to examine human notions of agency. By building systems that act on their behalf, humans must confront what it means to act intentionally themselves.
 
@@ -4873,13 +4873,13 @@ Agentic systems may get faster and smarter, but they’ll not likely grow a cons
 
 <aside>
 
-# THE MIRAGE OF MACHINE DESIRE
+## THE MIRAGE OF MACHINE DESIRE
 
 When an AI agent pursues a goal, you may feel tempted to think that it wants something, which is just a projection of human thinking onto a machine. The agent doesn’t experience desire, frustration, or satisfaction; it simply follows its programming to maximize its objective function. Yet the illusion of desire is powerful enough to shape how people respond. A robot that people perceive as determined to solve a puzzle might inspire trust, or even empathy, while one that people perceive as hesitant might be dismissed as unreliable. Understanding that these appearances are simulations, not proof of life, helps keep your judgment clear, even while agents grow more sophisticated and persuasive in their behavior.
 
 </aside>
 
-## Asking Philosophical and Existential Questions about Agentic AI
+### Asking Philosophical and Existential Questions about Agentic AI
 
 The emergence of Agentic AI forces people to confront perhaps the most fundamental question of human existence: If AI systems can perform most of the tasks that have historically defined human value and purpose, what does it mean to be human? This isn’t merely a practical question about employment or economic systems. It strikes at the heart of how we understand our significance in the universe. Chapter 1 introduces the idea of humans’ philosophical challenges with AI.
 
@@ -4887,13 +4887,13 @@ This question also challenges our economic and social structures. Both have long
 
 Perhaps most profoundly, the age of Agentic AI might finally allow humans to pursue the ancient philosophical goal of self-actualization. They may finally have a chance at becoming fully realized beings, rather than spending most of their lives in survival mode or routine productivity. Theoretically, at least, this actualization could enable huge leaps in human consciousness, creativity, and spiritual development.
 
-### Free will and determinism in AI agents
+#### Free will and determinism in AI agents
 
 When humans grant machines the capacity to act with autonomy, even within human-set boundaries, they must reflect on some of their most cherished ideas about agency — free will and meaning. If an agent can generate original solutions or negotiate with other agents, is it exercising free will and acting with purpose, or simply following statistical patterns at scale? The way people answer this question shapes how they design systems, allocate accountability, and govern machine behavior.
 
 ![Remember](assets/remember.png) Today’s AI systems don’t have consciousness or free will, but exploring these questions helps us think about autonomy, control, and responsibility. The discussions here are thought experiments, not predictions.
 
-#### Exploring the free-will piece
+##### Exploring the free-will piece
 
 Traditional debates about free will focus on whether human choices are truly free or determined by prior causes, such as our genetics, environment, and the physical laws governing neural activity. The emergence of AI agents that appear to make autonomous choices adds new complexity to these debates. If human free will is questionable because our brains are physical systems following natural laws, is artificial free will in digital systems following computational rules also questionable?
 
@@ -4904,19 +4904,19 @@ Hold on to your hat now because this discussion may seem a little shocking. What
 
 ![Tip](assets/tip.png) Both humans and AI systems make decisions based on information processing that follows natural or designed patterns, and both can exhibit behavior that appears creative and unpredictable. An AI agent’s apparent freedom to choose operates within the constraints of its programming, training data, and computational architecture. The question becomes whether these constraints are fundamentally different from the biological and environmental constraints that shape human choices.
 
-#### Examining the idea of determinism
+##### Examining the idea of determinism
 
 The opposite of free will is *determinism,* which means that the outcome of a process is entirely dictated by initial state and input, without consideration of random factors, thereby ensuring identical results for identical input every time. Most humans who want to use AI see the unpredictable nature of AI outcomes (such as GenAI hallucinations) as a flaw. Most companies prefer that an AI answer the exact same way when asked the same question repeatedly. But in the case of Agentic AI, the system’s ability to modify the output in response to random or dynamic changes in the environment gives it value.
 
 The determinism question in AI relates to predictability and control. If AI agents are truly deterministic systems, humans should theoretically be able to predict their behavior perfectly, given sufficient computational power and information. But the complexity of advanced AI systems makes such predictions practically impossible and creates a situation in which even supposedly deterministic systems exhibit effectively unpredictable behavior. ***Note:*** Developers and regulatory agencies are putting great effort toward making GenAI and Agentic AI transparent, reliable, controllable, and predictable rather than strictly deterministic, which I talk about in Chapter 10.
 
-### Making AI agents more predictable
+#### Making AI agents more predictable
 
 System designers and developers often intentionally design Agentic AI to be flexible and adaptive rather than deterministic but that is so more value can be extracted from these tools. To help minimize the risk in doing so, they are also putting significant work into making Agentic AI reliable, controllable, and predictable through several key approaches, which can often work together. The combination of approaches creates a comprehensive *defense-in-depth strategy* (which layers technical, and administrative controls) for improving Agentic AI systems so that they are both transparent in their reasoning and predictable in their behavior.
 
 For example, hybrid approaches use AI large language models (LLMs) for tasks that require adaptability and rely on deterministic algorithms for critical processes such as calculations, validation checks, and certain security controls. For orchestration and governance of Agentic AI systems, developers often use workflow engines, agent frameworks, and policy enforcement layers to provide structure and oversight which combines the flexibility of AI with the predictability of rule-based controls.
 
-#### Ensuring clear operations
+##### Ensuring clear operations
 
 Developing Agentic AI systems requires methods and techniques that make the agents’ activities clear and explainable. These approaches are still in development and promising, but not yet a part of everyday AI systems. They include
 
@@ -4925,7 +4925,7 @@ Developing Agentic AI systems requires methods and techniques that make the agen
 - **Constitutional artificial intelligence (CAI) and value alignment:** An approach that trains AI systems to follow a set of guiding principles (a *constitution*) by having the model critique and revise its own responses. This involves two phases: supervised learning (learning from constitutional critiques) and reinforcement learning (optimizing for constitutional compliance), which when combined, reduce reliance on extensive human feedback.
 - **Causal AI and causal reasoning:** The missing ingredient in today’s AI systems is the science of why things happen. Unlike LLMs, which recognize patterns, causal AI can understand relationships between actions and consequences, which allows systems not just to describe what’s happening, but to reason about interventions (*what would happen if…*) and provide explanations grounded in causal mechanisms rather than just statistical associations.
 
-#### Focusing on oversight
+##### Focusing on oversight
 
 Agentic AI systems need human oversight, and humans are trying to ensure this position of authority with
 
@@ -4935,13 +4935,13 @@ Agentic AI systems need human oversight, and humans are trying to ensure this po
 
 <aside>
 
-# THE SHIP OF THESEUS PROBLEM FOR AI
+## THE SHIP OF THESEUS PROBLEM FOR AI
 
 The famous Ship of Theseus philosophical puzzle asks: If you replace every plank of a ship one by one, is it still the same ship? Now imagine an agent whose *model weights* (numerical parameters that define the structure and logic of a machine learning model) are constantly updated, its memories rewritten, and its goals fine-tuned over time. Is it still the same agent you deployed last year? If it learns new strategies and forgets old ones, how do you audit its history or attribute responsibility for its actions? This question isn’t abstract. It’s becoming a practical concern because agentic systems evolve continuously. It raises the need for versioning, explainability, and memory trails so that humans can trace how an agent’s behavior has changed over time.
 
 </aside>
 
-#### Proving and securing
+##### Proving and securing
 
 Developers and designers are creating various means to put AI through its paces to confirm what it’s doing and how it’s doing it:
 
@@ -4950,7 +4950,7 @@ Developers and designers are creating various means to put AI through its paces 
 - **Red teaming and adversarial testing:** AI red teaming (see Chapter 10) uses simulated adversarial attacks to find flaws and vulnerabilities. The focus is on AI-specific vulnerabilities, such as prompt injection, data poisoning (both also in Chapter 10), and model evasion (for tricking AI models).
 - **Multi-agent system security:** Aims to address multi-agent systems specifically where micro-level model behaviors interact with macro-level tools, deployment contexts, and multi-agent interactions.
 
-## Synthetic Agency and Collective Intelligence
+### Synthetic Agency and Collective Intelligence
 
 *Synthetic agency* refers to the ability of AI systems to act not merely as isolated problem-solvers, but as cohesive, coordinated entities. Rather than thinking about a single agent working alone, imagine networks or swarms of agents collaborating in real time, adapting to one another’s actions, and pursuing shared goals.
 
@@ -4961,7 +4961,7 @@ Here are the two faces of AI systems that have synthetic agency:
 - **Pro:** It may enable organizations and governments to respond to crises faster than any traditional hierarchy could manage, allocating resources, rerouting logistics, and communicating updates in near real time. During a natural disaster, for example, a swarm of agents could coordinate supply chains, reroute deliveries, and dynamically adjust plans while conditions evolve.
 - **Con:** It may generate behaviors that are difficult to predict, especially when multiple agents are working toward slightly different goals. Researchers have noted that these systems can produce unexpected emergent dynamics that resemble market forces or ecosystems. Meaning that they can contain feedback loops that amplify certain behaviors in ways designers didn’t anticipate.
 
-### Collective intelligence in multi-agent ecosystems
+#### Collective intelligence in multi-agent ecosystems
 
 Collective intelligence takes synthetic agency (discussed in the preceding section) a step further by incorporating both human and machine actors into a shared problem-solving ecosystem. In the same way that ant colonies or bee hives can achieve complex outcomes through the simple interactions of many individuals, a network of humans and AI agents can create solutions that no single entity could produce alone.
 
@@ -4975,13 +4975,13 @@ But the effort to harness the power of these systems safely is demonstrably wort
 
 FIGURE 13-1: A screenshot from Anthropic’s internal evaluation of its multi-agent research systems.
 
-### Swarm intelligence and decentralized agency
+#### Swarm intelligence and decentralized agency
 
 The most advanced form of synthetic agency is found in *swarm intelligence systems,* networks of coordinated autonomous agents without a central control mechanism or agent. Swarm Agentic AI is a distributed system that comprises multiple autonomous agents acting independently but working together toward a single goal.
 
 <aside>
 
-# SWARMS, MARKETS, AND MINDS
+## SWARMS, MARKETS, AND MINDS
 
 Synthetic agency and collective intelligence resemble three familiar models from nature and society — swarms, markets, and human minds:
 
@@ -5017,13 +5017,13 @@ Table 13-1 lays out the differences between a standard Agentic AI system and an 
 
 TABLE 13-1 Agentic AI versus AI Swarm Systems
 
-## Possible Futures: Utopia, Dystopia, or Both?
+### Possible Futures: Utopia, Dystopia, or Both?
 
 Of course, I don’t have a crystal ball or a time-travel machine. But I can offer you future predictions based on the course that humans currently follow for AI development and usage patterns. I’m neither for or against AI, in the same way that I’m neither for or against a hammer or any other tool.
 
 As I see it, the future of Agentic AI is neither purely utopian nor dystopian, but rather a mix of both. The choices that humans make collectively regarding the development and deployment of Agentic AI will determine which end of this spectrum wins out.
 
-### Looking toward utopia
+#### Looking toward utopia
 
 On one end lies the utopian vision, in which autonomous AI systems free humanity from all sorts of drudgery, solve climate change, eliminate inefficiencies in healthcare and logistics, and even help humans unlock new scientific discoveries, plus who knows what else — but all of it good, of course. In this imagined future, AI agents are entirely trustworthy and always handy. They busy themselves with repetitive work while humans are free of such burdens and chase their own desires in creativity, community, and personal growth instead.
 
@@ -5031,13 +5031,13 @@ This version isn’t wholly unrealistic: Agentic AI could usher in what economis
 
 Technology historian Kevin Kelly appears to agree, saying that humanity is likely heading toward what he calls *protopia,* a gradual improvement, rather than dramatic transformation, because AI scientists spend most of their time thinking of ways to make their machine designs incrementally smarter which can make human lives gradually better.
 
-### Hearing the dystopian alarms
+#### Hearing the dystopian alarms
 
 A dystopian vision of a future with AI looms large: runaway algorithms, mass unemployment, deepening inequality, and a loss of human autonomy as decision-making is outsourced to opaque machine systems. Critics warn of an *alignment problem,* where agentic systems optimize for goals that diverge from human values and potentially cause catastrophic harm.
 
 In its most dramatic form, this scenario imagines autonomous systems locking humans out of control loops entirely. It’s the specter of the science fiction favorite AI Overlords that decide who gets resources, whose voices are amplified, which strategies are pursued in business and governance, and perhaps even who lives or dies.
 
-### Taking the middle road
+#### Taking the middle road
 
 I honestly don’t see either vision discussed in the preceding sections (utopian or dystopian) as our future, for many reasons. I think the future, just like our past and present, will be filled with both good and bad. History shows that every major technological revolution has delivered both benefits and disruptions. The Industrial Revolution created unprecedented prosperity, but also child labor, pollution, and wrenching social dislocation. The digital revolution democratized information but also gave rise to mass surveillance and disinformation.
 
@@ -5049,7 +5049,7 @@ Ultimately, scoping the future of agency means always considering multiple scena
 
 Part 5
 
-# The Part of Tens
+## The Part of Tens
 
 IN THIS PART …
 
@@ -5059,7 +5059,7 @@ IN THIS PART …
 
 Chapter 14
 
-# Ten Surprising Ways Agentic AI Can Change Daily Life
+## Ten Surprising Ways Agentic AI Can Change Daily Life
 
 IN THIS CHAPTER
 
@@ -5071,37 +5071,37 @@ IN THIS CHAPTER
 
 Agentic AI can transform daily life in ways that go far beyond smart assistants or simple automation. These intelligent agents, instead of just responding to commands, can anticipate and manage your needs, make decisions, and handle tasks independently. This chapter gives you ten surprising ways that Agentic AI may reshape how you live, work, and interact with the world around you.
 
-## You Stop Googling So Much
+### You Stop Googling So Much
 
 Instead of having to search the web yourself, your AI agent will find the answers to your questions, do the research for you, and deliver the answer directly. It may even do that before you think to ask.
 
-## Errands Run Themselves
+### Errands Run Themselves
 
 Need groceries, prescriptions filled, or dry cleaning picked up? Your agent will manage recurring tasks, compare prices across vendors, schedule pickup and deliveries, and track inventory at home — freeing you from many of your errands entirely.
 
-## Your Calendar Coordinates For You
+### Your Calendar Coordinates For You
 
 AI agents will coordinate your schedule automatically, handling back-and-forth with other people’s agents to find ideal times, book meetings, and rearrange plans when priorities shift.
 
 These agents can also pull files for you ahead of the meeting, put together a meeting agenda and distribute that to everyone, summarize the meeting, develop an action plan complete with everyone’s deadlines and deliverables, remind you of a few personal details on other meeting attendees for small talk, and reschedule the meeting, if needed.
 
-## Your E-Mail Inbox Shrinks
+### Your E-Mail Inbox Shrinks
 
 E-mail agents will filter, prioritize, and even reply to routine messages on your behalf. You have to deal with only the few messages that really require your attention.
 
-## You Make Better Decisions
+### You Make Better Decisions
 
 Need to choose a health plan, pick a school, negotiate your credit card debt, or refinance your home? Agentic AI can do side-by-side analysis; summarize trade-offs; compare vendors, schools, and banks; and offer recommendations tailored to your values.
 
-## You Have a Personal Finance Manager
+### You Have a Personal Finance Manager
 
 AI agents will monitor spending, find cheaper subscriptions, shift money between savings accounts and money markets for better interest rates, make investment decisions within your rules, and flag unusual charges on any of your accounts. All the work that AI agents do in this regard aims at a single goal: to build your wealth automatically. Perhaps your motto will be “sleep and grow rich.” One can hope!
 
-## You Get Fully Personalized Learning
+### You Get Fully Personalized Learning
 
 Forget cookie-cutter online courses. Your AI learning coach will guide you through content at your pace and in your preferred learning style, quiz you, recommend resources, and adjust while your knowledge grows. It can also prepare you for a variety of tests from the Law School Admission Test (LSAT) to professional certifications.
 
-## You Don’t Have to Shop
+### You Don’t Have to Shop
 
 Tell your agent what you want, such as, “Find me a summer outfit under \$100 that fits my style,” and it will do all the browsing, comparing, buying, and shipping.
 
@@ -5111,17 +5111,17 @@ You might also say something like,
 
 You may never visit a retail site or pack a suitcase again.
 
-## You Get a Travel Planner, Tour Guide, and Concierge
+### You Get a Travel Planner, Tour Guide, and Concierge
 
 Planning a trip? Your AI will handle flights, hotels, rental cars or other ground transportation, dining reservations, entertainment tickets, and even real-time language translation while you’re abroad — and all of it customized to your preferences and budget.
 
-## Your Digital Presence Manages Itself
+### Your Digital Presence Manages Itself
 
 Your online profiles, job applications, and content (such as portfolios or resumes) will stay current without you having to do a thing. Your AI agent will update them while your career evolves and even apply to jobs for you that it knows you’d love.
 
 Chapter 15
 
-# Ten Things Agentic AI Is Terrible at Doing
+## Ten Things Agentic AI Is Terrible at Doing
 
 IN THIS CHAPTER
 
@@ -5139,53 +5139,53 @@ Agentic AI promises to revolutionize daily life by taking over routine tasks and
 
 If you know where Agentic AI is likely to fall short, you can set realistic expectations and remember why human oversight still matters. This chapter talks about ten things that Agentic AI can’t do well (or at all) — at least, for the foreseeable future.
 
-## Understanding Human Emotion in Context
+### Understanding Human Emotion in Context
 
 Agentic AI may misread tone, sarcasm, or subtle cues in conversation, leading to awkward or insensitive actions, especially in emotionally charged or personal situations.
 
-## Making Moral or Ethical Judgments
+### Making Moral or Ethical Judgments
 
 Even the most advanced AI agents struggle with gray areas. When values or ethics are in conflict, AI lacks the human capacity for empathy, cultural awareness, or moral reasoning.
 
-## Handling Novel, Unstructured Problems
+### Handling Novel, Unstructured Problems
 
 When facing something truly new or outside its training, Agentic AI can flail or even make up stuff. An AI agent can offer irrelevant or offensive answers, *hallucinated facts* (false or misleading information presented as fact), or take illogical actions.
 
-## Using Creative Intuition and Artistic Vision
+### Using Creative Intuition and Artistic Vision
 
 AI can remix existing styles and generate content, but it lacks the lived experience, emotional depth, and abstract intuition that human creators bring to art, music, or storytelling.
 
 If you use AI to create art, remember that you’re the creator — the agent is the tool that you use.
 
-## Understanding the Bigger Picture
+### Understanding the Bigger Picture
 
 AI agents excel at task execution but may miss long-term implications, strategic context, or systemic consequences, especially in complex domains such as politics or social change. Be diligent in overseeing what an agentic system does in your name because you, not the AI, will suffer any consequences.
 
-## Reacting to Sudden, High-Stakes Emergencies
+### Reacting to Sudden, High-Stakes Emergencies
 
 In real-world crises such as a natural disaster, health emergency, or system failure, Agentic AI may respond too slowly or too literally — without compensating for the presence of chaotic human factors or the urgency of life-threatening situations.
 
-## Balancing Competing Human Preferences
+### Balancing Competing Human Preferences
 
 Agents may optimize for one person’s goals while unintentionally leaving out others, such as overbooking shared resources or making decisions that don’t account for group dynamics.
 
 If you’d rather share a month-long cruise ship cabin with your spouse than your mother-in-law, make that preference clear to the AI agent and follow up to make sure it followed through.
 
-## Building Human Trust and Rapport
+### Building Human Trust and Rapport
 
 Even if it uses a friendly tone, AI can feel robotic or transactional. Only humans can build genuine trust, credibility, and emotional connection naturally.
 
-## Respecting Privacy and Boundaries
+### Respecting Privacy and Boundaries
 
 Without careful programming and guardrails, agents may over-collect data, make invasive suggestions, or take actions that users find uncomfortable or creepy.
 
-## Saying “I Don’t Know”
+### Saying “I Don’t Know”
 
 AI agentic systems tend to fill in gaps with guesses that can be misleading or flat-out wrong. Agentic AI at the time of writing struggles to admit uncertainty and can elect to act as though it does know what to do.
 
 Chapter 16
 
-# Ten Bold Predictions about the Future of Agentic AI
+## Ten Bold Predictions about the Future of Agentic AI
 
 IN THIS CHAPTER
 
@@ -5201,59 +5201,59 @@ IN THIS CHAPTER
 
 Agentic AI is more than a tech trend, they are forging a massive transformation in how people live, work, and interact with the digital world. While these autonomous systems evolve from helpful assistants to autonomous decision-making agents acting in our behalf, industries, institutions, and everyday life will all feel this transition’s ripple effects. Looking ahead, this chapter offers my ten bold predictions for how Agentic AI will reshape the next decade.
 
-## Personal AI Agents Will Become as Common as Smartphones
+### Personal AI Agents Will Become as Common as Smartphones
 
 Within 10 years, and I suspect sooner rather than later, most people in developed countries will have a persistent, personalized AI agent that handles everything from finances, to shopping, to communication. They’ll become the default interface that people use to access the internet and business or personal data storage, and they may even take up residence right on your smartphone where they’ll push apps to the background.
 
-## Agentic AI Ecosystems Will Replace Traditional Apps
+### Agentic AI Ecosystems Will Replace Traditional Apps
 
 Rather than hopping between apps, users will delegate tasks to agents that navigate services behind the scenes. App stores may give way to agent marketplaces, where developers offer agents with new capabilities, not apps. And you will likely soon see apps disappear from things like smartphones and smart TVs, replaced by only an AI interface.
 
-## A-Commerce Will Surpass E-Commerce
+### A-Commerce Will Surpass E-Commerce
 
 Agentic AI shopping, where AI agents find, negotiate, and purchase items for you, will outpace manual online shopping in volume, especially for routine purchases and services. This is vastly different from making a standing order on a website for repeat orders, like people do now. Instead, the agents will reorder for you, or seek new purchases based on your calendar such as a gift for an upcoming birthday, a dress for an upcoming party, or wide-legged pants for your upcoming foot surgery.
 
 AI agents will shape themselves to look exactly like you so that you can try on fashions virtually before you buy them. They will act as your personal shopper so that you don’t have to shop on various websites by using search engines to find what you’re looking for.
 
-## SEO Will Evolve into AI Agent Optimization
+### SEO Will Evolve into AI Agent Optimization
 
 Instead of optimizing online content for human clicks, businesses will optimize for AI comprehension and compatibility. Agent-readable data, accessed through a standardized protocol like Model Context Protocol (MCP) or *application programming interfaces* (APIs), which govern how agents interact with the data and systems, and *trust signals* (data presented by brands or reliable third parties to prove their worth) will define success in the digital marketplace.
 
-## Agentic AI Will Reshape Knowledge Work
+### Agentic AI Will Reshape Knowledge Work
 
 From law, to research, to finance, autonomous AI agents will handle large portions of white-collar workflows. Human workers will focus on *oversight* of the agentic systems that perform the work, *strategy* to provide big-picture guidance toward goals, and *ethics* to ensure the veracity of outcomes and the safe and appropriate use of data. And human workers will spend a lot less time manipulating spreadsheets and following e-mail chains.
 
-## New Legal and Ethical Frameworks Will Emerge for AI Agents
+### New Legal and Ethical Frameworks Will Emerge for AI Agents
 
 Governments will create regulations that define what AI agents can legally do, how their decisions are to be audited for compliance, and whom to hold responsible when agents fail, similar to early debates around corporate liability for other types of products.
 
 Insurance companies may even offer AI agent insurance — in case your agent goes rogue or gets attacked. Expect premiums to be high at least until Agentic AI fully matures.
 
-## Agentic Education Will Become Mainstream
+### Agentic Education Will Become Mainstream
 
 Students of all ages will have AI tutors that adapt to each student’s pace, learning style, and goals. These new personalized education experiences will vastly outperform today’s classroom averages.
 
 Students can complete their education at their own pace, even if that’s on a slower or accelerated time schedules, and collect skill certificates on their level of competency when they complete courses. Traditional events, such as proms and graduations, may fall to the wayside because student age and experience level are likely to vary greatly, so students in particular course tracks may have little in common to allow for the traditional rites of passage.
 
-## Digital Labor Markets for Agents Will Form
+### Digital Labor Markets for Agents Will Form
 
 People will hire agents to perform specific roles, such as virtual receptionist, data analyst, marketing coordinator, and more. The employer will rate or review the agent’s performance, creating a marketplace of AI labor. Yes — just like when you hire a human employee — you can send your AI agent to work and earn an income or a business profit while you go do something fun.
 
-## Healthcare Will See a Surge in AI-Driven Preventive Care
+### Healthcare Will See a Surge in AI-Driven Preventive Care
 
 Personal health agents will monitor vital bodily functions (like blood pressure and temperature), habits (such as exercising, or not), and risks from your known health conditions. These agents can then schedule tests and flag early warning signs, all while reducing healthcare costs and improving patient outcomes by catching issues before they escalate.
 
-## Humans Using Special AI Agents Will Lead Major Social Movements
+### Humans Using Special AI Agents Will Lead Major Social Movements
 
 Activists, creators, and communities will use AI agents to organize, mobilize, and scale causes at speeds and levels of coordination never seen before in an unprecedented level of blending human purpose with AI capability.
 
 For example, I can foresee unemployed people forming ad hoc teams to provide business services that can possibly disrupt their former employers. Further ad hoc teams can form on the fly to make fast money from things like AI agent training, repairs, augmentation, and takeovers for attack purposes. They can disband as quickly and easily as they form. Further, people may use AI in capitalist societies to create disruptive competitors for industries they feel fail society or their demographic, such as health insurance in the U.S.
 
-# Appendix
+## Appendix
 
 In this appendix, you find out how to assess your business for Agentic AI readiness and get an overview of the phases involved in developing, deploying, and overseeing Agentic AI systems.
 
-## Agentic AI Readiness Checklist
+### Agentic AI Readiness Checklist
 
 To determine whether your business is ready to devise and implement Agentic AI systems, you must examine several areas of the existing business environment. Check out Chapter 5 that discusses how to plan for shifting business functions to Agentic AI systems, and ask yourself the questions contained in this table.
 
@@ -5307,11 +5307,11 @@ To determine whether your business is ready to devise and implement Agentic AI s
 </tbody>
 </table>
 
-## Phases for Creating and Using Agentic AI Systems
+### Phases for Creating and Using Agentic AI Systems
 
 Follow these phases to define, build, operate, and oversee a regulatory-compliant Agentic AI system for a pilot project. Refer to Chapter 5 for more information about implementing Agentic AI and to Chapter 6 for a look at various use cases.
 
-### Phase 1: Strategic foundation and use case selection
+#### Phase 1: Strategic foundation and use case selection
 
 Begin by establishing clear, measurable objectives that align with your broader business strategy. If you want a little guidance on where to start, consider that successful pilot objectives typically fall into three categories: operational efficiency gains, cost reduction targets, and capability enhancement metrics. For example, rather than vague goals like “improve customer service,” specify “reduce average resolution time by 40 percent while maintaining 95 percent customer satisfaction scores.”
 
@@ -5319,19 +5319,19 @@ The pilot project should demonstrate both the AI agent's autonomous decision-mak
 
 ![Warning](assets/warning.png) Avoid choosing a pilot project that involves high regulatory scrutiny, significant safety implications, or complex stakeholder undercurrents for initial pilot projects. These factors introduce variables that can obscure the AI system's core performance and complicate success evaluation.
 
-### Phase 2: Technical architecture and integration planning
+#### Phase 2: Technical architecture and integration planning
 
 Design the pilot architecture with modularity and observability as core elements. Implement comprehensive logging systems that capture not only the AI agent's decisions but also its reasoning process, confidence levels, and the data sources informing each action. This transparency becomes crucial for debugging, compliance, and building organizational trust in autonomous systems. The architecture should support both autonomous AI operation and human intervention capabilities.
 
 ![Tip](assets/tip.png) Create a vigorous rollback mechanism that can quickly revert to manual processes if the Agentic AI encounters unexpected scenarios or produces unsatisfactory outcomes. This capability reduces organizational anxiety about autonomous deployment and provides confidence for stakeholders during the pilot phase.
 
-### Phase 3: Governance and monitoring framework
+#### Phase 3: Governance and monitoring framework
 
 Establish both quantitative and qualitative metrics that provide a reliable measure of the AI agent's effectiveness across multiple dimensions. Quantitative measures may include task completion rates, accuracy scores, processing speeds, and cost per transaction. Qualitative assessments may evaluate decision quality, stakeholder satisfaction, and alignment with business objectives.
 
 ![Remember](assets/remember.png) You can establish real-time monitoring dashboards and regular review cycles in which human experts evaluate a sample of the AI agent's decisions and provide feedback that can inform how systems are adjusted and refined. This ongoing evaluation process ensures continuous improvement and maintains quality standards throughout the pilot period.
 
-### Phase 4: Risk management and compliance
+#### Phase 4: Risk management and compliance
 
 Conduct comprehensive risk analysis that covers technical failures, business process disruption, data privacy concerns, and regulatory compliance requirements. Consider both immediate operational risks and longer-term strategic implications of autonomous AI deployment, which may include evaluating potential impacts on workforce dynamics, customer relationships, and competitive positioning.
 
@@ -5340,11 +5340,11 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - **Data governance and privacy:** Implement strict data governance protocols that ensure the Agentic AI operates within established privacy and security boundaries. These protocols include access controls, data retention policies, audit trails, and compliance verification mechanisms that satisfy regulatory requirements while also enabling effective AI operation.
 - **Technology complexity when scaling AI:** Building an Agentic AI system is an understandable challenge in software development (see Chapter 10) but deploying systems is a massive infrastructure endeavor that encounters obstacles due in part to integration with other AI systems and various data sources. And through all the integrations, AI agents must work in real-world traffic while also meeting service level agreements (SLAs), budget, and regulatory requirements.
 
-# Index
+## Index
 
 ------------------------------------------------------------------------
 
-## A
+### A
 
 - accuracy, justice beyond, 183
 - A-commerce, 23
@@ -5425,7 +5425,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
   - healthcare oversight in critical decisions, 170–171
   - transportation control lessons, 170
 
-## B
+### B
 
 - baseline competence, 168
 - BeeAI ecosystem, 71–72
@@ -5463,7 +5463,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - business priorities, linking Agentic AI deployments to, 124
 - Byzantine Fault Tolerance (BFT), 54
 
-## C
+### C
 
 - calendars, autocoordinating, 304
 - campaign speed, 158
@@ -5574,7 +5574,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - customer-service role shifts, 198
 - cybersecurity, 220
 
-## D
+### D
 
 - Data (*Star Trek: The Next Generation*), 66
 - data collection, relief for financial analysts from, 198
@@ -5630,7 +5630,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
   - immovable resources, 53
   - multi-agent approaches, applying, 53–54
 
-## E
+### E
 
 - earning opportunities with AI agents, 207
 - E-commerce, A-commerce surpassing, 312
@@ -5674,7 +5674,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - explainable artificial intelligence (XAI), 292
 - external threats to AI systems, 227–229
 
-## F
+### F
 
 - Facebook AI Similarity Search (FAISS), 35
 - fancier chatbot, Agentic AI misconceived as, 252
@@ -5720,7 +5720,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - future predictions for Agentic AI, 311–314
 - future-proofing careers, 279–280
 
-## G
+### G
 
 - game-theoretic approaches, 55
 - GenAI and Agentic AI
@@ -5754,7 +5754,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - Grok, 45
 - guardrails, 239
 
-## H
+### H
 
 - hallucinating AI agents, 185
   - addressing AI hallucinations, 186–187
@@ -5790,7 +5790,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - human values, alignment with, 10
 - hyper-real AI avatars, 97
 
-## I
+### I
 
 - *I*, *Robot* (2004), 66
 - IBM watsonx Assistant, 80
@@ -5821,7 +5821,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - inventory-optimization agents, 155–156
 - investment research and portfolio management, 215–216
 
-## J
+### J
 
 - JavaScript Object Notation Remote Procedure Call (JSON-RPC), 68
 - job allocation, 213
@@ -5837,13 +5837,13 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - journalism, AI in, 195
 - justice beyond accuracy, 183
 
-## K
+### K
 
 - K-12 education, 160
 - Kelly, Kevin, 299
 - knowledge work, Agentic AI reshaping, 313
 
-## L
+### L
 
 - LangChain, 20, 31, 35, 81
 - LangGraph, 81
@@ -5863,7 +5863,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - long-term memory, 30–31, 37
 - low-cost AI, trend toward, 259–260
 
-## M
+### M
 
 - MAKAR, 144
 - manufacturing, 211
@@ -5920,7 +5920,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - multi-version output, 159
 - musical intelligence, 33
 
-## N
+### N
 
 - national and international players, 231
 - National Institute of Standards and Technology (NIST), 168, 171, 181
@@ -5932,7 +5932,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - notifications and reminders, 163
 - novel/unstructured problems, handling, 308
 
-## O
+### O
 
 - objective of Agentic AI, 30
 - online searching, reduced, 303
@@ -5943,7 +5943,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - output filters, 239
 - over-relying on Agentic AI, 217
 
-## P
+### P
 
 - pay-as-you-go access, 259
 - people, agents replacing, 255
@@ -6033,7 +6033,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - public databases, 235
 - Python, 80
 
-## R
+### R
 
 - radiologists, 166–167
 - Raft, 54
@@ -6084,7 +6084,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - robust guardrails, 11
 - running Agentic AI, 133
 
-## S
+### S
 
 - safe autonomy, design principles for, 226
   - containing AI behavior, 227
@@ -6173,7 +6173,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - system design differences, 107
 - systems thinking, 267
 
-## T
+### T
 
 - task allocation mechanisms, 60
 - task decomposition, 30
@@ -6225,7 +6225,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - Trust, Risk, and Security Management (TRiSM), 294
 - Twisted Sequential Monte Carlo (TSMC), 15
 
-## U
+### U
 
 - uncertainty, admitting, 309
 - universe-sized datasets, Agentic AI requiring, 262–264
@@ -6251,7 +6251,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
 - user experience (UX), 158
 - U.S. National Institute of Standards and Technology, 181
 
-## V
+### V
 
 - value alignment, collective effort toward, 178–179
 - value creation, business models and, 139–140
@@ -6265,7 +6265,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
   - expressing intent with AI, 95–96
   - semantic interpretation, 96–97
 
-## W
+### W
 
 - Warning icon, 4
 - web, Agentic AI, 21
@@ -6282,7 +6282,7 @@ For each identified risk, develop specific mitigation strategies and monitoring 
   - real-world learning, 242
 - writing agents, 157
 
-## About the Author
+### About the Author
 
 **Pam Baker** is an award-winning journalist, author, and instructor specializing in artificial intelligence (AI) and emerging technologies. She teaches widely attended AI courses on LinkedIn Learning and is the bestselling author of *Generative AI For Dummies* and *ChatGPT For Dummies* (1st and 2nd editions). Her additional works include *Decision Intelligence For Dummies* (Wiley) and *Data Divination: Big Data Strategies* (Cengage), among other titles exploring the business and societal impact of advanced technologies.
 
@@ -6290,7 +6290,7 @@ Her reporting and analysis have appeared in leading outlets such as Institutiona
 
 Earlier in her career, Baker conducted research and analysis for firms including ABI Research, VisionGain, and Evans Research. She’s a member of the National Press Club (NPC), Women’s Media Group (WMG), and the Internet Press Guild (IPG). You can find out more about Baker’s work and credentials, as well writing samples, on her LinkedIn page ([`www.linkedin.com/in/pambaker`](https://www.linkedin.com/in/pambaker/)).
 
-## Dedication
+### Dedication
 
 For Stephanie Baker Forston and David Forston, Ben Baker and Dr. Katherine Poruk Baker, and my endlessly delightful granddaughter crew — Mirabel, Coco, Poppy, and Charlotte — thank you for filling my life with inspiration, joy, and sustaining love.
 
@@ -6298,7 +6298,7 @@ Ben, your thoughtful feedback and technical guidance once again kept me steady a
 
 To all of you: I could not have carried this work across the finish line without your support, encouragement, and the happiness you bring to my world. Thank you all for so patiently supporting me through yet another writing marathon.
 
-## Author’s Acknowledgments
+### Author’s Acknowledgments
 
 Creating a book is always a monumental effort, demanding the talent and dedication of many skilled and creative people. This project, however, tested us all in a variety of ways: the technology was (and is) still emerging, evolving at breakneck speed, and the deadlines were relentless. Yet through it all, the team rose to the challenge, ensuring that this book could meet the moment and serve readers well. I am profoundly grateful to everyone whose expertise, hard work, and support shaped these pages and elevated them far beyond what I could have achieved on my own.
 
@@ -6356,6 +6356,6 @@ Create your own [Dummies book cover](http://covers.dummies.com/)
 
 ![For Dummies, A Wiley Brand](assets/dummies-wordmark.png)
 
-# WILEY END USER LICENSE AGREEMENT
+## WILEY END USER LICENSE AGREEMENT
 
 Go to [www.wiley.com/go/eula](http://www.wiley.com/go/eula) to access Wiley’s ebook EULA.
