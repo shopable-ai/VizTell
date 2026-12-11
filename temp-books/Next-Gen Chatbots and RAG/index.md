@@ -203,8 +203,6 @@ This book teaches you that approach, starting with the “open-book” framework
 
 2. or autonomous routing (Chapter 10). 【图片文字待复核】
 
-![](assets/image_rsrc4GC.jpg)
-
 ### Quick Win: Choose Your First Document
 
 Right now, pick one document from your business, a product manual, an HR policy, or a customer FAQ. This will be your first “open-book” test. In Chapter 2, you’ll learn how to structure this document so AI can read it, and answer questions about it with 100% accuracy.
@@ -216,6 +214,8 @@ For example: If you choose a product manual, you’ll learn how to extract text 
 This isn’t about building one-off AI responses. It’s about building a system that evolves with your business, adapts to new documents, learns from feedback, and never lies. That’s what makes this book different, and why it’s so powerful.
 
 You’re not just learning how to build an AI assistant, you’re learning how to design a system that becomes smarter, faster, and more accurate over time, without hiring engineers or spending thousands of dollars.
+
+![](assets/image_rsrc4GC.jpg)
 
 
 
