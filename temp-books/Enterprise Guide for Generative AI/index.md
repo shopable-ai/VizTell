@@ -232,13 +232,9 @@ Time is valuable more so in today's fast-paced world. We thank you for choosing 
 
 xv
 
-### CHAPTER 1
+## Chapter 1: Evolution of AI and Large Language Models
 
-## Evolution of AI and Large
-
-### Language Models
-
-### Generative AI has hit the ground running – so fast that it can feel hard to keep up.
+Generative AI has hit the ground running – so fast that it can feel hard to keep up.
 
 —McKinsey report on future of GenAI
 
@@ -254,17 +250,9 @@ Figure 1-1. % change in acknowledgment of AI benefits across countries<sup>1</su
 
 The above figure shows how perception is changing toward AI—specifically, the interest in understanding AI and its potential benefits. It highlights a shift from initial curiosity or uncertainty to awareness. Generative AI and large language models are accelerating the general public's shifting perception of AI while also impacting the AI adoption across various sectors and industries, pushing the boundaries of what an AI-enabled system can achieve. Investments in AI space are increasing, and projections indicate that it will surpass \$1 trillion in the coming year.
 
-## 1. The market size in the Generative AI market is projected to reach
-
-### US\$36.06bn in 2024.
-
-2. The market size is expected to show an annual growth rate
-
-### (CAGR 2024-2030) of 46.47%, resulting in a market volume of US\$356.10bn by 2030.
-
-3. In global comparison, the largest market size will be in the United
-
-### States (US\$11.66bn in 2024).
+1. The market size in the Generative AI market is projected to reach US\$36.06bn in 2024.
+2. The market size is expected to show an annual growth rate (CAGR 2024-2030) of 46.47%, resulting in a market volume of US\$356.10bn by 2030.
+3. In global comparison, the largest market size will be in the United States (US\$11.66bn in 2024).
 
 —Generative AI worldwide<sup>2</sup>
 
@@ -304,15 +292,13 @@ The **Turing machine,** among other developments, emerged as an answer to Hilber
 
 ### Inception of AI
 
-## The 1940s and 1950s witnessed the formalization of AI.
+The 1940s and 1950s witnessed the formalization of AI.
 
 The beginning of AI is often dated back to the 1940s and 1950s, a period that saw the formalization of the AI field. During the 1940s, AI’s usage was primarily confined to government, academic, and scientific research. One of the significant developments of the era was the Turing machine, a machine capable of executing multiple different tasks that could be programmed without altering its machinery. The realization of the concept and promise of AI began with the advent of the first programmable digital computers. Though primitive by today’s standards, these computers enabled the implementation of the first generation of AI methods through their ability to perform complex calculations with speed and accuracy. In the subsequent sections, we will explore few of the key advancements of the 1940s and 1950s which transformed the theoretical concept of AI into a dynamic field of research and practical applications.
 
 ### Turing Machine
 
-### A machine that can execute multiple tasks, each of which can be programmed with a set of instructions without making any changes in the
-
-physical machinery.
+A machine that can execute multiple tasks, each of which can be programmed with a set of instructions without making any changes in the physical machinery.
 
 The Turing machine is a conceptual model that played a pivotal role in the history of computing. Alan Turing, a distinguished mathematician and computer scientist, laid the foundation work for the age of computers. In 1936, while doing his PhD, he published a paper which formed the foundation for the development of computers.
 
@@ -346,7 +332,7 @@ Figure 1-6. ENIAC, the first computer
 
 ### Test for Machine Intelligence
 
-## “Computers as intelligent as humans.” The Turing test opened doors for AI.
+“Computers as intelligent as humans.” The Turing test opened doors for AI.
 
 Alan Turing’s vision extended beyond the creation of computers to the field of artificial intelligence. In 1950, Alan Turing went ahead and published a paper called “Computing Machinery and Intelligence,” in which he envisaged a future where artificial intelligence (AI) would become a reality. He proposed the idea that computers would become so powerful that they would be capable of thinking.
 
@@ -354,7 +340,7 @@ To prove that a machine is intelligent, he devised the **Turing test**. The core
 
 ![](images/page_21_image_3.jpg)
 
-### Figure 1-7. Turing test, visual representation
+Figure 1-7. Turing test, visual representation
 
 While the Turing test laid the conceptual foundation, it was the Dartmouth workshop that marked a major leap forward in the formal development of the field.
 
@@ -416,9 +402,10 @@ This methodology allowed the program to recognize certain patterns in the input 
 
 Sample pseudocode:
 
-### function ELIZA GENERATOR (user sentence) returns response
+```text
+function ELIZA GENERATOR (user sentence) returns response
 
-## Let w be the word in sentence that has the highest keyword rank
+Let w be the word in sentence that has the highest keyword rank
 
 if w exists
 
@@ -431,6 +418,7 @@ else (no keyword applies)
 Either response ← Apply the transform for the NONE keyword to sentence
 
 Or response ← Pop the oldest response from the memory queue Return response
+```
 
 This ability to process natural language was a significant leap forward for AI, laying the groundwork for the development of more advanced and sophisticated natural language processing systems and intelligent assistants that we see today.
 
@@ -456,11 +444,7 @@ As research progressed, it became evident that programs require significant comp
 
 ### AI Revolutionary Leap
 
-### Resurrection in the 1980s marked a revolutionary leap in AI research, paving the way for today’s intelligent systems. This era led to creation of expert
-
-## systems, knowledge databases, parallel processing and neural network
-
-### reinvention.
+Resurrection in the 1980s marked a revolutionary leap in AI research, paving the way for today’s intelligent systems. This era led to creation of expert systems, knowledge databases, parallel processing and neural network reinvention.
 
 From the 1980s till the year 2000, the AI field saw significant advancements. It began with rule-based expert systems that encapsulated the knowledge of a human expert in a specific domain to mimic their decision-making abilities. Parallel processing emerged as a solution to the computational limits that previously limited AI experimentation. Knowledge databases grew in importance, enabling AI to learn from vast amounts of information. The resurgence of neural networks was a pivotal development that led to the emergence of algorithms that could not only learn patterns from data but also improve over time. Probabilistic model also came to the forefront, enabling the AI
 
@@ -482,11 +466,9 @@ The hypothesis was that by encoding all the knowledge into databases, the AI sys
 
 Researchers started creating massive databases filled with mundane facts that an average person knows which is crucial for understanding, making inferences, reasoning, and acting.
 
-### The only way for machines to know the meaning of human concepts is to teach them, one concept at a time in granular and systematic way, similar
-
-to how humans learn over time.
-
-### —Douglas Lenat
+> The only way for machines to know the meaning of human concepts is to teach them, one concept at a time in granular and systematic way, similar to how humans learn over time.
+>
+> —Douglas Lenat
 
 One of the most significant efforts in this direction was the initiation of the **Cyc** project by **Douglas Lenat,** where he and his team manually entered facts and rules into the Cyc database. The Cyc project captured not only facts but also relationships and contexts that govern their application, for example, where the system needed to know that birds typically fly, but penguins are an exception to that fact.
 
@@ -494,7 +476,7 @@ Other notable projects include WordNet, which groups words into synonym sets (sy
 
 Despite their successes, these systems had limitations, including expensive and time-consuming efforts required for build and maintenance. Consequently, other approaches were explored and gained significant momentum during this period, which we will discuss in the upcoming sections.
 
-## Neural Network Revival—The Connectionist Approach
+### Neural Network Revival—The Connectionist Approach
 
 The 1980s saw a pivotal revival in neural network research. This was driven by two key developments: the publication of the “Parallel Distributed Processing” paper by David Rumelhart, James McClelland, and their colleagues and the influential work of John Hopfield. Together, they addressed the limitations of the earlier neural network model, the single-layer perceptron, and reignited interest in the field.
 
