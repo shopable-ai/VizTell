@@ -2,9 +2,9 @@
 
 ![](images/page_0_image_0.jpg)
 
-### The Bible of
+The Bible of
 
-### Agentic AI Systems
+Agentic AI Systems
 
 Building Intelligent Agents with Python
 
@@ -12,13 +12,13 @@ A practical guide with the OpenAI Agents SDK and the Claude Agent SDK
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-### Dr Stefanos Drakos
+Dr Stefanos Drakos
 
 2026
 
 **Agentic AI: Building Intelligent Agents with Python**
 
-### Copyright © 2026 Dr. Stefanos Drakos
+Copyright © 2026 Dr. Stefanos Drakos
 
 All rights reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without the prior written permission of the author.
 
@@ -34,175 +34,9 @@ While every precaution has been taken in the preparation of this book, the autho
 
 - Claude Agent SDK 0.3.x • Python 3.11+
 
-### First Edition, 2026
+First Edition, 2026
 
-### Πίνακας περιεχομένων Prologue The Genesis of This Book Who This Book Is For Why Two Frameworks How to Read This Book A Note About the Code Acknowledgments
-
-<u>Chapter 1 What Are Agentic AI Systems</u>
-
-### 1.1 From chatbots to autonomous agents 1.2 The difference between an LLM call and an agent
-
-<u>1.3 The perception, reasoning, and action loop</u>
-
-### 1.4 Why we need frameworks instead of raw API calls 1.5 The two frameworks of this book OpenAI Agents SDK Claude Agent SDK 1.6 Real-world applications in industry today Chapter 2 The Python You Need 2.1 Environment setup
-
-<u>2.2 Async/await: why agents are asynchronous 2.3 asyncio.run, asyncio.gather, async for 2.4 Dataclasses and Pydantic 2.5 Type hints</u>
-
-### 2.6 Decorators 2.7 Context managers (async with) 2.8 Practical exercise Chapter 3 Installation and First Steps 3.1 Installing the OpenAI Agents SDK 3.2 Configuring API keys for OpenAI 3.3 Installing the Claude Agent SDK 3.4 Configuring API keys for Anthropic 3.5 Project structure 3.6 Your first agent: Hello World Hello World with OpenAI Agents SDK Hello World with Claude Agent SDK 3.7 What happens beneath the surface OpenAI Agents SDK: internals Claude Agent SDK: internals The bill A note about Windows Summary
-
-<u>Chapter 4 Your First Agent with the OpenAI SDK 4.1 The Agent class: parameters and their role 4.2 Instructions: how to write system prompts that work 4.3 Model selection 4.4 ModelSettings</u>
-
-### 4.5 Three execution modes 4.6 The agent loop 4.7 max\_turns: the safety valve 4.8 Real-world example: research agent Chapter 5 Tools: The Agent's Hands 5.1 What is a tool 5.2 The function\_tool decorator 5.3 Docstrings as descriptions 5.4 Parameters and types 5.5 Synchronous and asynchronous tools 5.6 Return types 5.7 FunctionTool: full control 5.8 Hosted tools 5.9 Timeouts and error handling
-
-<u>5.10 Real-world example: agent that reads emails and saves notes</u>
-
-### Chapter 6 Structured Output 6.1 Why structured data 6.2 Pydantic BaseModel as output\_type 6.3 How it works: JSON mode internally 6.4 Nested models and complex structures 6.5 Validation and error handling
-
-<u>6.6 Real-world example: data extraction from invoices Chapter 7 Context: The Execution Memory</u>
-
-### 7.1 What is context 7.2 RunContextWrapper 7.3 Passing context to tools and hooks 7.4 ToolContext 7.5 What the model sees and what it doesn't 7.6 Dynamic instructions
-
-<u>7.7 Real-world example: personalized customer assistant Chapter 8 Handoffs: Transferring Control Between Agents</u>
-
-### 8.1 The handoff concept 8.2 Basic handoff 8.3 Customized handoffs 8.4 Input filters 8.5 Handoff with input data 8.6 Conditional handoffs
-
-<u>8.7 Real-world example: customer service system</u>
-
-### Chapter 9 Multi-Agent Systems 9.1 Two philosophies 9.2 Pattern: Triage agent with handoffs
-
-<u>9.3 Pattern: Manager agent with sub-agents as tools 9.4 Pattern: Sequential chaining 9.5 Pattern: Parallel execution 9.6 Pattern: Evaluator loop 9.7 Pattern: Router with structured output</u>
-
-### 9.8 When to use which pattern
-
-<u>9.9 Real-world example: content production system</u>
-
-### Chapter 10 Guardrails: Safety and Control 10.1 Why we need guardrails 10.2 Input guardrails 10.3 Output guardrails 10.4 Tool guardrails 10.5 Tripwires 10.6 Parallel vs blocking execution 10.7 Global guardrails via RunConfig 10.8 Real-world example: banking agent 11.1 Why streaming instead of batch 11.2 run\_streamed and stream\_events 11.3 Raw response events: token-by-token 11.4 Run item events: tools and messages 11.5 Agent updated events
-
-<u>11.6 Real-world example: interactive chat with streaming</u>
-
-### Chapter 12 Sessions: Conversation Memory 12.1 The problem 12.2 Manual history: to\_input\_list 12.3 SQLiteSession: quick start 12.4 SQLAlchemySession: production-ready
-
-<u>12.5 AdvancedSQLiteSession: branches and analytics</u>
-
-### 12.6 Server-managed conversations
-
-<u>12.7 Real-world example: chatbot for an eshop</u>
-
-### Chapter 13 Human-in-the-Loop 13.1 When the agent should ask 13.2 needs\_approval: static and dynamic 13.3 The approval loop 13.4 Serialization: saving state 13.5 Durable workflows
-
-<u>13.6 Real-world example: order management system</u>
-
-### Chapter 14 MCP: Model Context Protocol 14.1 What is MCP 14.2 Hosted MCP: the easy way 14.3 Streamable HTTP and SSE 14.4 Stdio: local MCP servers 14.5 Tool filtering and approval
-
-<u>14.6 Real-world example: agent with an external database Chapter 15 Voice and Realtime Agents 15.1 The evolution: from text to voice 15.2 VoicePipeline: STT, agent workflow, TTS 15.3 Audio input: buffer and streaming 15.4 Multi-agent voice: handoffs with voice 15.5 RealtimeAgent: low latency via WebSocket 15.6 Session handling</u>
-
-<u>15.7 VoicePipeline vs Realtime: when to use which</u>
-
-### 15.8 Real-world example: hotel voice assistant Chapter 16 Models and Providers 16.1 The default model 16.2 Two API backends 16.3 ModelSettings: behavior tuning 16.4 LiteLLM: hundreds of models 16.5 Mixing models in the same workflow 16.6 Custom provider 16.7 Usage monitoring 16.8 Visualization and debugging
-
-<u>16.9 Real-world example: report system with three models Chapter 17 Introduction to the Claude Agent SDK</u>
-
-### 17.1 The philosophy: agent as executor 17.2 Installation and first steps 17.3 The built-in tools 17.4 allowed\_tools: the security mechanism 17.5 ClaudeAgentOptions: configuration 17.6 The message flow 17.7 Practical example: code analyzer Chapter 18 Skills: The Agent's Knowledge 18.1 The structure of a Skill 18.2 SKILL.md: the heart of the Skill
-
-### 18.3 Searching Skills: find\_skill\_for\_task 18.4 Creating a new Skill 18.5 Scripts: executable tools 18.6 References: reference documentation 18.7 Project Skills vs User Skills 18.8 Skill-first execution 18.9 Listing installed Skills
-
-<u>18.10 Real-world example: creating a Skill for web crawling</u>
-
-### Chapter 19 MCP in the Claude Ecosystem 19.1 The @tool decorator 19.2 create\_sdk\_mcp\_server: packaging tools 19.3 SdkMcpTool: how to call them 19.4 .mcp.json: declarative configuration 19.5 The five transport types 19.6 The Windows workaround: CLI bridge 19.7 Tool filtering and approval
-
-<u>19.8 Real-world example: MCP server for memory management Chapter 20 Subagents: The Power of the Claude SDK</u>
-
-### 20.1 What is a subagent 20.2 AgentDefinition: the definition 20.3 First subagent 20.4 The rule: never Task in a subagent 20.5 The general-purpose subagent
-
-### 20.6 Tool restriction patterns 20.7 Automatic vs manual invocation 20.8 Context isolation 20.9 Real-world example: code review pipeline
-
-<u>Chapter 21 Multiple Subagents and Parallel Execution</u>
-
-### 21.1 Multiple agents in one dictionary 21.2 How they run in parallel 21.3 Context isolation 21.4 Dynamic Agent Factory 21.5 Practical considerations
-
-<u>21.6 Real-world example: simultaneous full review</u>
-
-### Chapter 22 Resume and Session Persistence 22.1 The flow 22.2 Capturing session\_id and agentId 22.3 Resume: waking up again 22.4 Transcript persistence
-
-<u>22.5 Real-world example: architecture analysis in two phases</u>
-
-### Chapter 23 Events and Subagent Monitoring 23.1 A subagent's messages 23.2 Detecting spawning
-
-<u>23.3 parent\_tool\_use\_id: messages from a subagent</u>
-
-### 23.4 Practical logging Chapter 24 Filesystem Agents
-
-### 24.1 The idea 24.2 The structure of a filesystem agent 24.3 When filesystem vs programmatic 24.4 Precedence 24.5 Team sharing
-
-<u>24.6 Practical examples: three filesystem agents Chapter 25 OpenAI vs Claude SDK: Detailed Comparison</u>
-
-### 25.1 Design philosophy 25.2 Agent definition 25.3 Tools 25.4 Multi-agent 25.5 Memory 25.6 Guardrails 25.7 Streaming 25.8 Voice 25.9 MCP 25.10 Skills 25.11 Cost tracking 25.12 Todo tracking 25.13 Plugins 25.14 Comparison table 25.15 Which framework for which need 25.16 Hybrid architectures
-
-<u>Chapter 26 Patterns for Production Systems</u>
-
-### 26.1 Error handling and retry strategies 26.2 Logging and observability 26.3 Rate limiting and cost 26.4 Testing agents 26.5 Deployment: FastAPI 26.6 Monitoring
-
-<u>26.7 Real-world example: production agent API Chapter 27 Security of Agentic Systems 27.1 Prompt injection: the biggest threat</u>
-
-### 27.2 Tool abuse 27.3 Data leakage 27.4 Sandboxing 27.5 Audit trails 27.6 Defense in depth 27.7 Security checklist
-
-<u>Chapter 28 Project 1: Research Assistant</u>
-
-### 28.1 Architecture 28.2 Implementation with OpenAI Agents SDK 28.3 Implementation with Claude Agent SDK 28.4 Comparison 28.5 Improvements
-
-<u>Chapter 29 Project 2: Customer Service</u>
-
-### 29.1 Design 29.2 Implementation with OpenAI SDK 29.3 Implementation with Claude SDK 29.4 What We Learned
-
-<u>Chapter 30 Project 3: Autonomous Daemon</u>
-
-### 30.1 Architecture 30.2 Memory: SQLite database 30.3 Daemon: the execution cycle 30.4 SSE event stream 30.5 React UI 30.6 PM2 deployment
-
-<u>Chapter 31 Project 4: Voice Agent for Businesses 31.1 VoicePipeline vs Realtime: the choice</u>
-
-### 31.2 Designing a multi-agent voice workflow 31.3 Tools 31.4 Agents 31.5 Connecting with VoicePipeline 31.6 SIP integration 31.7 Guardrails in voice 31.8 Testing voice agents 31.9 Production deployment
-
-<u>Chapter 32 The Future of Agentic AI 32.1 Trends: where the technology is heading</u>
-
-### 32.2 The evolution of frameworks
-
-<u>32.3 New standards: MCP and A2A</u>
-
-### 32.4 From agents to agentic organizations 32.5 Advice for the journey ahead
-
-<u>Appendix A Complete API Reference: OpenAI Agents SDK</u>
-
-### A.1 Agent A.2 ModelSettings A.3 Runner RunResult A.4 function\_tool A.5 Handoffs A.6 Guardrails A.7 Sessions A.8 RunConfig A.9 Hooks A.10 Streaming Events A.11 MCP A.12 Voice
-
-<u>Appendix B Complete API Reference: Claude Agent SDK B.1 query() B.2 ClaudeAgentOptions B.3 AgentDefinition B.4 Built-in Tools</u>
-
-### Read Write Edit
-
-### Bash
-
-### Grep Glob Task (Subagent) B.5 Custom Tools and MCP @tool decorator MCP Server
-
-<u>Using custom tools with query()</u>
-
-### .mcp.json SdkMcpTool B.6 Skills Skill Structure SKILL.md format Skill CLI B.7 Filesystem Agents Structure Format Priority order B.8 Models B.9 Message objects
-
-### B.10 Cost Tracking B.11 Todo Tracking B.12 Plugins B.13 Windows workaround Appendix C Troubleshooting C.1 OpenAI Agents SDK Error: "API key not found" Error: "Rate limit exceeded" Error: "Max turns reached" Error: "Tool output too long"
-
-<u>Error: Guardrail tripwire triggered Error: Handoff not happening Error: Structured output validation</u>
-
-### C.2 Claude Agent SDK
-
-<u>Error: "Control request timeout: initialize" Error: "ANTHROPIC\_API\_KEY not set" Error: Tool not allowed Error: Subagent not being created Error: MCP server timeout on Windows Error: Unicode on Windows console</u>
-
-### Error: Resume fails C.3 General Problems The agent does not use its tools
-
-<u>The agent responds in English instead of Greek High token cost The agent enters a loop Error: pip install fails Error: asyncio event loop Appendix D Sources and Bibliography</u>
-
-### D.1 Official Documentation OpenAI Anthropic MCP (Model Context Protocol) D.2 Python D.3 Deployment D.4 Research Papers D.5 Books D.6 Communities and Resources Forums and discussions Newsletters Video tutorials D.7 Development Tools D.8 Standards and Specifications
-
-.
-
-### Prologue
+## Prologue
 
 ### The Genesis of This Book
 
@@ -282,11 +116,9 @@ To the researchers of the foundational works on which this field rests: Vaswani 
 
 And finally, to you, the reader. The decision to devote time to studying a 340-page book on a rapidly evolving technology reveals something important: that you believe deep understanding outweighs superficial familiarity. That you want to build, not merely use. This book was written precisely for that mindset. Let's begin.
 
-### PART I The Foundations
+**PART I The Foundations**
 
-## Chapter 1 What Are Agentic AI
-
-### Systems
+## Chapter 1 What Are Agentic AI Systems
 
 ### 1.1 From chatbots to autonomous agents
 
@@ -300,9 +132,7 @@ The difference is enormous. In the first case, we're asking for knowledge. In th
 
 This exact transition, from knowledge to action, defines the shift from chatbots to agents. A chatbot knows. An agent does. But don't imagine something futuristic. An AI agent is not an autonomous entity with consciousness. It's a program. A program that uses a language model as its "brain" and has access to tools to interact with the real world. It sends HTTP requests. It reads files. It executes commands in the terminal. It writes to databases. And it does this by following a loop: it thinks, decides, acts, observes the result, and thinks again.
 
-## 1.2 The difference between an LLM call
-
-### and an agent
+### 1.2 The difference between an LLM call and an agent
 
 ### Let's see this with a concrete example.
 
@@ -364,9 +194,7 @@ If you think about it, this closely resembles the way we ourselves work. Someone
 
 The difference is that in the agent's case, the reasoning is done by a language model, and the action is done through Python code.
 
-## 1.4 Why we need frameworks instead of
-
-### raw API calls
+### 1.4 Why we need frameworks instead of raw API calls
 
 Theoretically, you can build an agent system without any framework. You call the model's API, send the tool definitions via function calling, execute the tools manually, send the results back, and call again. It can be done.
 
@@ -382,7 +210,7 @@ Guardrails. What happens if the user attempts prompt injection? What happens if 
 
 Streaming. The user doesn't want to wait ten seconds for an answer. They want to see words appearing one by one, in real time. Frameworks do exactly this: they take all these repetitive, complex, error-prone parts and wrap them in a clean API. You define the agent, its tools, and its instructions. The framework handles the rest.
 
-## 1.5 The two frameworks of this book
+### 1.5 The two frameworks of this book
 
 Let's meet the two protagonists.
 
@@ -416,9 +244,7 @@ Second, the subagent system. Through the Task tool, the main agent can create sp
 
 If the OpenAI SDK is the Swiss Army knife, the Claude SDK is a hammer and chisel. Fewer pieces, but in the hands of someone who knows what they're doing, you create masterpieces.
 
-## 1.6 Real-world applications in industry
-
-### today
+### 1.6 Real-world applications in industry today
 
 Let's see where agentic systems are already being used in the real world. We're not talking about academic experiments or proof-of-concept demos. We're talking about production systems that work every day.
 
@@ -470,9 +296,7 @@ python-dotenv
 
 ### Install them: pip install -r requirements.txt
 
-## 2.2 Async/await: why agents are
-
-### asynchronous
+### 2.2 Async/await: why agents are asynchronous
 
 This is perhaps the most important section for those who haven't worked with asynchronous Python. If you already know async/await, you can read through it quickly and move on. If you don't, spend time here. Without this, nothing in the following chapters will make sense. Let's start with the why.
 
@@ -686,7 +510,7 @@ add(3, 4)
 
 The function\_tool does something analogous, but instead of printing messages, it converts the function into an object that the agent knows how to use.
 
-## 2.7 Context managers (async with)
+### 2.7 Context managers (async with)
 
 A context manager ensures that something is opened at the beginning and closed at the end, even if something goes wrong. You already know this from files:
 
@@ -786,11 +610,11 @@ This is exactly what we'll do in the following chapters, but instead of simulati
 
 If you understood this program, you're ready. Let's go to Chapter 3.
 
-### Chapter 3 Installation and First Steps
+## Chapter 3 Installation and First Steps
 
 It's time to get our hands dirty. In this chapter we'll install both frameworks, configure the API keys, create our first agent in each framework, and understand exactly what happens beneath the surface.
 
-## 3.1 Installing the OpenAI Agents SDK
+### 3.1 Installing the OpenAI Agents SDK
 
 Make sure you're inside the virtual environment we created in the previous chapter. Installation is a single command:
 
@@ -838,7 +662,7 @@ export OPENAI\_API\_KEY="sk-xxxxxxxxxxxxxxxxxxxxxxxx" One thing you should never
 
 \_\_pycache\_\_/
 
-## 3.3 Installing the Claude Agent SDK
+### 3.3 Installing the Claude Agent SDK
 
 The Claude Agent SDK is installed differently. It's not a Python package that you install with pip. It's part of Claude Code, a CLI tool installed via npm:
 
@@ -1018,7 +842,7 @@ Look at what this agent does. It uses Glob to find Python files, Read to read th
 
 This is the fundamental difference. In the OpenAI SDK, you write your tools. In the Claude SDK, you start with a set of powerful tools and can add your own if needed.
 
-## 3.7 What happens beneath the surface
+### 3.7 What happens beneath the surface
 
 Now that we've run our first agents, let's understand exactly what happens behind the scenes.
 
@@ -1116,13 +940,11 @@ Third, we understood what happens behind the scenes. The execution loop, the int
 
 From here on, we part ways. Part II is dedicated entirely to the OpenAI Agents SDK, exploring every capability in depth. In Chapter 4 we'll get to know the Agent in all its glory: parameters, models, settings, and our first truly useful agent. Let's go.
 
-### PART II
+**PART II**
 
-### OpenAI Agents SDK in Depth
+**OpenAI Agents SDK in Depth**
 
-## Chapter 4 Your First Agent with
-
-### the OpenAI SDK
+## Chapter 4 Your First Agent with the OpenAI SDK
 
 In the previous chapter we built an agent in five lines of code. It worked, but it was like driving a car without knowing where the buttons are. In this chapter we'll open the hood and see what's hidden inside.
 
@@ -1340,7 +1162,7 @@ final\_output="I'm sorry, I could not complete the search. " "Could you try a mo
 
 print(result.final\_output) # Prints the error message instead of crashing What value should you set? It depends. For simple agents without tools, 3-5 are sufficient. For agents with many tools, 10-15. For complex multi-step workflows, you might need 20-25. Start low and increase if needed.
 
-## 4.8 Real-world example: research agent
+### 4.8 Real-world example: research agent
 
 Let's build something useful. An agent that takes a topic, searches the web, collects information, and gives you a structured summary.
 
@@ -1438,9 +1260,7 @@ Also notice a small but important thing: the instructions say "use English terms
 
 In the next chapter we'll dive deep into tools: the mechanism that gives the agent hands to touch the real world.
 
-## Chapter 5 Tools: The Agent's
-
-### Hands
+## Chapter 5 Tools: The Agent's Hands
 
 If the instructions are the agent's soul, the tools are its hands. Without tools, an agent can only talk. With tools, it can do things. In this chapter we'll explore everything about tools in the OpenAI Agents SDK. From the simple decorator to hosted tools, timeouts, and error patterns.
 
@@ -1536,7 +1356,7 @@ product\_id: Product ID. score: Rating from 1 to 5. review: Brief review. """...
 
 The Field constraints (ge, le, max\_length) appear in the JSON schema. The model sees them and tries to follow them. It doesn't guarantee it will always comply, but it follows them in the vast majority of cases.
 
-## 5.5 Synchronous and asynchronous tools
+### 5.5 Synchronous and asynchronous tools
 
 ### Tools can be synchronous or asynchronous: # Synchronous tool @function\_tool def calculate(expression: str) -> str: """Calculate a mathematical expression.""" return str(eval(expression))
 
@@ -1664,9 +1484,7 @@ endpoint: URL endpoint.
 
 The failure\_error\_function is called every time the tool throws an exception. The string it returns goes to the model instead of a technical error traceback. This helps the agent understand what went wrong and react appropriately.
 
-## 5.10 Real-world example: agent that reads
-
-### emails and saves notes
+### 5.10 Real-world example: agent that reads emails and saves notes
 
 Let's build something truly useful. An agent that can read the recent emails of an account, analyze them, and save notes for the important ones.
 
@@ -1820,7 +1638,7 @@ The solution is structured output. Instead of free text, the agent returns a str
 
 The second version is reliable. The data arrives in a known format, with known types, validated.
 
-## 6.2 Pydantic BaseModel as output\_type
+### 6.2 Pydantic BaseModel as output\_type
 
 The setup is simple. You define a Pydantic model and pass it as
 
@@ -1848,7 +1666,7 @@ print(f"Sentiment: {analysis.sentiment}") print(f"Confidence: {analysis.confiden
 
 How it works internally. The SDK takes the Pydantic model, extracts the JSON schema, and sends it to the model as response\_format. The model is forced to produce JSON that follows this schema. The SDK then parses this JSON into an instance of the Pydantic model and gives it to you as final\_output.
 
-## 6.3 How it works: JSON mode internally
+### 6.3 How it works: JSON mode internally
 
 The model doesn't "know" Pydantic. What it sees is a JSON schema, something like this:
 
@@ -1864,7 +1682,7 @@ The model doesn't "know" Pydantic. What it sees is a JSON schema, something like
 
 This means the descriptions in the Fields are important. They're not just documentation. The model sees them and uses them to understand what data should go in each field.
 
-## 6.4 Nested models and complex structures
+### 6.4 Nested models and complex structures
 
 Pydantic models can contain other models. This allows you to create complex structures:
 
@@ -1904,9 +1722,7 @@ try: result = await Runner.run(agent, "Analyze this text") print(result.final\_o
 
 A practical tip: if validation errors are frequent, the schema is probably too strict or the descriptions are not clear enough. Relax the constraints or improve the descriptions before blaming the model.
 
-## 6.6 Real-world example: data extraction
-
-### from invoices
+### 6.6 Real-world example: data extraction from invoices
 
 Let's build a complete example. An agent that takes invoice text, extracts the data in structured form, and saves them.
 
@@ -1980,9 +1796,7 @@ The output\_type guarantees that the data will always have the same structure. Y
 
 This capability -- structured output -- is what transforms agents from an interesting experiment into a production tool. In the next chapter we'll see how context carries information within the agent, creating personalized experiences.
 
-## Chapter 7 Context: The Execution
-
-### Memory
+## Chapter 7 Context: The Execution Memory
 
 Imagine you're building a customer service assistant. The agent needs to know who the customer is, what subscription plan they have, whether they're a VIP. The tools need access to a database connection. The hooks need to write analytics.
 
@@ -2036,7 +1850,7 @@ Why RunContextWrapper and not just AppContext? Because the wrapper contains more
 
 The wrapper gives you access to usage statistics -- useful if you want to monitor costs during execution.
 
-## 7.3 Passing context to tools and hooks
+### 7.3 Passing context to tools and hooks
 
 Context is not limited to tools. It's available everywhere:
 
@@ -2078,9 +1892,7 @@ query: Search query.
 
 ToolContext inherits from RunContextWrapper, so you have access to everything you had before, plus the call metadata.
 
-## 7.5 What the model sees and what it
-
-### doesn't
+### 7.5 What the model sees and what it doesn't
 
 This is critical to understand: the context is never sent to the model. Never.
 
@@ -2298,9 +2110,7 @@ This is the power of context: one agent, many personalities, zero code changes.
 
 In the next chapter we'll see handoffs, the mechanism that allows agents to pass control between each other, building entire service networks.
 
-## Chapter 8 Handoffs: Transferring
-
-### Control Between Agents
+## Chapter 8 Handoffs: Transferring Control Between Agents
 
 Until now, each agent worked alone. But in reality, most issues aren't solved by a single specialist. Think about what happens when you call a bank. You first speak with someone at the call center. They listen to what you want and transfer you to the appropriate department. You don't get disconnected, you don't get lost, you don't start from scratch. The person you're speaking with simply changes.
 
@@ -2412,9 +2222,7 @@ agent=premium\_support\_agent, is\_enabled=lambda ctx, agent: ctx.context.tier =
 
 If the customer is not enterprise, this handoff doesn't even appear in the tools. The agent doesn't know it exists.
 
-## 8.7 Real-world example: customer service
-
-### system
+### 8.7 Real-world example: customer service system
 
 """
 
@@ -2564,9 +2372,7 @@ name="Triage", instructions="Route to the right specialist",
 
 When to use it: when you have clear departments, each with its own specialization. Like a call center with departments. Advantages: simple, the user sees a unified experience. Disadvantages: one-way, doesn't easily go back.
 
-## 9.3 Pattern: Manager agent with sub-
-
-### agents as tools
+### 9.3 Pattern: Manager agent with sub- agents as tools
 
 Instead of a handoff that hands over control, the manager keeps control and calls sub-agents as tools:
 
@@ -2688,7 +2494,7 @@ f"Improve this text based on feedback:\n"
 
 This resembles the way an editorial process works: write, review, rewrite, review again, until it's good.
 
-## 9.7 Pattern: Router with structured output
+### 9.7 Pattern: Router with structured output
 
 Instead of a handoff where the triage decides on its own, you can use structured output for deterministic routing:
 
@@ -2818,9 +2624,7 @@ This system combines three patterns: sequential chaining (research, write, revie
 
 In the next chapter we'll tackle a topic that becomes critical in such systems: guardrails -- the safety mechanisms that protect both the user and the system.
 
-## Chapter 10 Guardrails: Safety and
-
-### Control
+## Chapter 10 Guardrails: Safety and Control
 
 Guardrails are what separates a demo from a production system. Up to now, our agents do whatever the user asks without a second thought. In a real system, this is dangerous.
 
@@ -2946,7 +2750,7 @@ Blocking: The guardrail completes first. Only if it passes does the agent start.
 
 The choice depends on your needs. If security is critical (banking, medical), use blocking. If speed matters and the guardrails are supplementary, use parallel.
 
-## 10.7 Global guardrails via RunConfig
+### 10.7 Global guardrails via RunConfig
 
 Instead of putting guardrails on each agent, you can set them at the RunConfig level:
 
@@ -3090,13 +2894,13 @@ This is defense in depth: multiple layers of protection, each catching different
 
 In the next chapter, we will see how to do streaming, giving the user a live experience instead of leaving them waiting.
 
-### Chapter 11 Streaming: Live Response Flow
+## Chapter 11 Streaming: Live Response Flow
 
 There is something psychologically important about watching words appear one by one. When you press Enter and wait five seconds staring at a blank screen, you feel anxious. Is it working? Did it freeze? What is going on? But when you see the agent "typing" in real time, you feel that something is happening. That someone is thinking and answering you.
 
 That is what streaming does. It does not change what the agent does. It changes how the user sees it.
 
-## 11.1 Why streaming instead of batch
+### 11.1 Why streaming instead of batch
 
 Beyond the psychology, there are practical reasons as well. First, faster time-to-first-token. In batch mode, the user sees nothing until the agent finishes completely. This can take fifteen, twenty seconds if the agent is calling tools. With streaming, the user starts seeing text within one second.
 
@@ -3118,7 +2922,7 @@ async for event in result.stream\_events():
 
 Pay attention: run\_streamed is not an async function. You do not put await in front of it. It returns immediately a RunResultStreaming object. The actual work happens inside stream\_events().
 
-## 11.3 Raw response events: token-by-token
+### 11.3 Raw response events: token-by-token
 
 These are the low-level events -- each token as it is produced:
 
@@ -3132,7 +2936,7 @@ print() # New line at the end
 
 The event.data.delta is a chunk of text -- sometimes a word, sometimes part of a word, sometimes a punctuation mark. You print them immediately, without a newline (end=""), and with flush=True so they appear on screen right away.
 
-## 11.4 Run item events: tools and messages
+### 11.4 Run item events: tools and messages
 
 At a higher level, run item events tell you what the agent is doing:
 
@@ -3164,9 +2968,7 @@ if event.type == "agent\_updated\_stream\_event":
 
 This allows you to change the UI, show a message like "Transferring you to the specialist...", or change the color of the chat bubble.
 
-## 11.6 Real-world example: interactive chat
-
-### with streaming
+### 11.6 Real-world example: interactive chat with streaming
 
 ### """ streaming\_chat.py
 
@@ -3258,9 +3060,7 @@ In a web application, you would send these events via Server-Sent Events (SSE) o
 
 In the next chapter, we will look at exactly that piece: sessions and how they give the agent memory between conversations.
 
-## Chapter 12 Sessions: Conversation
-
-### Memory
+## Chapter 12 Sessions: Conversation Memory
 
 An agent without memory is like a doctor who forgets every patient the moment they leave the office. Every time you walk in, you have to explain everything from scratch. In a chat, this means the agent forgets what you told it three messages ago. Sessions solve this problem.
 
@@ -3310,9 +3110,7 @@ When the Runner is called again with the same session, it automatically loads th
 
 The ID (here "conversation\_001") defines which conversation is loaded. A different ID means a different conversation. You can use it to separate users, sessions, or conversation threads.
 
-## 12.4 SQLAlchemySession: production-
-
-### ready
+### 12.4 SQLAlchemySession: production- ready
 
 SQLiteSession is excellent for development. But in production, you want something more powerful. A PostgreSQL database. Connection pooling. Replication.
 
@@ -3332,9 +3130,7 @@ max\_overflow=10,) session = SQLAlchemySession("user-stefanos-conv-001",
 
 The usage is exactly the same as SQLiteSession. You simply replace the constructor. The rest of the code does not change.
 
-## 12.5 AdvancedSQLiteSession: branches
-
-### and analytics
+### 12.5 AdvancedSQLiteSession: branches and analytics
 
 For scenarios that need more:
 
@@ -3362,7 +3158,7 @@ the 2nd turn await session.switch\_to\_branch(branch\_id)
 
 \# Now the conversation continues from the 2nd turn Branching is extremely useful for testing. You can try different responses without losing the original thread. Like git branching, but for conversations.
 
-## 12.6 Server-managed conversations
+### 12.6 Server-managed conversations
 
 OpenAI also offers server-side conversation management:
 
@@ -3596,9 +3392,7 @@ Temporal: For long-running workflows that may wait days for human approval.
 
 DBOS: For reliable agents with progress preservation. These go beyond the scope of this book, but it is worth knowing they exist.
 
-## 13.6 Real-world example: order
-
-### management system
+### 13.6 Real-world example: order management system
 
 """
 
@@ -3696,9 +3490,7 @@ This demonstrates a realistic flow. The agent first does the work that does not 
 
 In the next chapter, we will explore MCP -- a protocol that allows agents to connect with external tools and services.
 
-## Chapter 14 MCP: Model Context
-
-### Protocol
+## Chapter 14 MCP: Model Context Protocol
 
 Imagine that every tool you want to give to an agent has to be written from scratch. Want access to GitHub? Write a tool. To Slack? Another one. To a database? Another one. To every SaaS application? One for each.
 
@@ -3772,9 +3564,7 @@ name="Server", params={"url": "http://localhost:8000/mcp"}, tool\_filter={"block
 
 params={"url": "http://localhost:8000/mcp"}, require\_approval="always",)
 
-## 14.6 Real-world example: agent with an
-
-### external database
+### 14.6 Real-world example: agent with an external database
 
 ### """ mcp\_database\_agent.py
 
@@ -3814,9 +3604,7 @@ asyncio.run(main())
 
 The agent knows nothing about the database in advance. It automatically discovers the MCP server's tools (query, list\_tables, describe\_table) and uses them. This means that if you change the database, the agent adapts automatically. MCP is a rapidly evolving protocol. New servers are created every day: for GitHub, Slack, Notion, Google Drive, PostgreSQL, and dozens more. Every time someone creates an MCP server, every agent in the world can use it. In the next chapter, we will take a big step: from text to voice.
 
-## Chapter 15 Voice and Realtime
-
-### Agents
+## Chapter 15 Voice and Realtime Agents
 
 Up to now, our agents communicate via text. The user types, the agent types. But the most natural form of communication is not writing. It is speech. In this chapter, we will see how to transform our text agents into voice agents.
 
@@ -3890,9 +3678,7 @@ chunk = get\_audio\_chunk() await streamed\_input.add(chunk) await streamed\_inp
 
 result = await pipeline.run(streamed\_input)
 
-## 15.4 Multi-agent voice: handoffs with
-
-### voice
+### 15.4 Multi-agent voice: handoffs with voice
 
 Handoffs work in voice mode too:
 
@@ -3912,9 +3698,7 @@ workflow=SingleAgentVoiceWorkflow(english\_agent),)
 
 The user starts speaking in English; the English agent responds. If the user switches to Greek, the agent hands off to the Greek agent. Seamlessly, without the user noticing the change.
 
-## 15.5 RealtimeAgent: low latency via
-
-### WebSocket
+### 15.5 RealtimeAgent: low latency via WebSocket
 
 ### For applications where latency matters: from agents import function\_tool from agents.realtime import RealtimeAgent, RealtimeRunner
 
@@ -3962,17 +3746,13 @@ async with runner.session(agent) as session:
 
 ### async for event in session: if event.type == "transcript": print(f"Agent: {event.text}") elif event.type == "audio": play\_audio(event.audio) elif event.type == "tool\_start": print(f"[Tool: {event.tool\_name}]") elif event.type == "tool\_end": print(f"[Result: {event.output}]") elif event.type == "handoff": print(f"[Handoff to: {event.agent.name}]") elif event.type == "agent\_end": break
 
-## 15.7 VoicePipeline vs Realtime: when to
-
-### use which
+### 15.7 VoicePipeline vs Realtime: when to use which
 
 VoicePipeline: Higher text quality (uses a full LLM), supports input guardrails, works with any model. Higher latency. RealtimeAgent: Low latency, native voice processing, VAD. Only output guardrails, only OpenAI realtime models.
 
 For a customer service call center, Realtime is preferable. For an application that analyzes large texts vocally, the Pipeline is better.
 
-## 15.8 Real-world example: hotel voice
-
-### assistant
+### 15.8 Real-world example: hotel voice assistant
 
 ### """ hotel\_voice\_agent.py Hotel reception voice assistant. """ import asyncio from dotenv import load\_dotenv from agents import Agent, function\_tool from agents.voice import VoicePipeline, SingleAgentVoiceWorkflow,
 
@@ -4098,7 +3878,7 @@ model="gpt-5-nano", openai\_client=AsyncOpenAI(),
 
 When will you need Chat Completions? When you use a thirdparty provider (Azure, Together AI, Groq) that does not yet support the Responses API. In every other case, stay with Responses.
 
-## 16.3 ModelSettings: behavior tuning
+### 16.3 ModelSettings: behavior tuning
 
 Beyond model selection, you can tune how it behaves:
 
@@ -4120,7 +3900,7 @@ temperature: From 0 (deterministic) to 2 (very random). For agents that execute 
 
 tool\_choice: How the agent decides whether to use a tool. "auto" lets the model choose. "required" forces it. "none" prevents it. reasoning: For models that support extended thinking. The effort can be "low", "medium", "high". Use "high" for complex problems.
 
-## 16.4 LiteLLM: hundreds of models
+### 16.4 LiteLLM: hundreds of models
 
 The real power comes with LiteLLM. A library that gives you access to over a hundred models from dozens of providers, all through a unified interface.
 
@@ -4146,7 +3926,7 @@ model="anthropic/claude-3-5-sonnet-20240620", api\_key="sk-ant-...",
 
 This means you can use the tools, handoffs, guardrails, sessions -- everything we learned in previous chapters -- but with an Anthropic, Google, Mistral, Llama, or any other model. The framework stays the same. Only the model changes.
 
-## 16.5 Mixing models in the same workflow
+### 16.5 Mixing models in the same workflow
 
 This is where it gets really interesting. Not all of your agents need
 
@@ -4242,9 +4022,7 @@ instructions="You are an assistant for testing.", tools=[...],) await run\_demo\
 
 This opens an interactive chat in the terminal. Ideal for testing an agent before putting it in production.
 
-## 16.9 Real-world example: report system
-
-### with three models
+### 16.9 Real-world example: report system with three models
 
 ### """ multi\_model\_reports.py Report generation system that uses a different model for each stage. """ import asyncio from dotenv import load\_dotenv from agents import Agent, Runner, function\_tool, ModelSettings
 
@@ -4328,13 +4106,11 @@ This was the last chapter of Part II. If you have made it this far, you know how
 
 In Part III, we will get to know an entirely different philosophy: the Claude Agent SDK. An approach that instead of defining agents with Python classes, defines them with Markdown files. An approach that instead of designing workflows, lets the agent think for itself.
 
-### PART III
+**PART III**
 
-## Claude Agent SDK in Depth
+**Claude Agent SDK in Depth**
 
-## Chapter 17 Introduction to the
-
-### Claude Agent SDK
+## Chapter 17 Introduction to the Claude Agent SDK
 
 ### We are changing worlds.
 
@@ -4420,9 +4196,7 @@ print(message.result)
 
 Here we did not define any tool. We simply told the agent which tools it can use, and it decided on its own how. It will use Glob to find the .py files, Read to read them, and will write a summary.
 
-## 17.4 allowed\_tools: the security
-
-### mechanism
+### 17.4 allowed\_tools: the security mechanism
 
 The allowed\_tools list is not just a list. It is your security mechanism. If you do not include a tool in the list, the agent cannot use it.
 
@@ -4484,7 +4258,7 @@ print(f"Text: {block.text}")
 
 These messages are your way of monitoring what the agent is doing in real time. You see which tools it calls, which subagents it creates, and what the final result is.
 
-## 17.7 Practical example: code analyzer
+### 17.7 Practical example: code analyzer
 
 """ code\_analyzer.py A simple agent that analyzes a Python project. """ import asyncio from claude\_agent\_sdk import query, ClaudeAgentOptions async def analyze\_project(path: str): print(f"Analyzing project: {path}\n") async for message in query(
 
@@ -4524,9 +4298,7 @@ Notice the difference: we did not need to write any tool. We did not need to def
 
 In the next chapter, we will look at a unique feature of the Claude ecosystem: Skills. How the agent stores knowledge, learns from every task, and gradually becomes more effective.
 
-## Chapter 18 Skills: The Agent's
-
-### Knowledge
+## Chapter 18 Skills: The Agent's Knowledge
 
 Imagine a new employee on their first day. Every task they take on, they learn from scratch. They ask, search, make mistakes, learn. On the second day, they forget everything. They start again from zero. On the third day, the same. Every day, as if it were the first. This is exactly what an agent without Skills does. Every time you ask it something, it starts from zero. It does not remember that it helped you yesterday with the exact same problem. It does not know that the same task has already been solved. It wastes time, tokens, and patience.
 
@@ -4562,7 +4334,7 @@ scripts/: Executable files. Python scripts, shell scripts, whatever the agent ne
 
 references/: Reference documentation. API documentation, examples, patterns, setup guides. Whatever the agent needs to understand the domain.
 
-## 18.2 SKILL.md: the heart of the Skill
+### 18.2 SKILL.md: the heart of the Skill
 
 ### Each SKILL.md starts with YAML frontmatter: --- name: crawl4ai-knowledge-base description: >-
 
@@ -4598,7 +4370,7 @@ description: The description. This is what the search algorithm uses to find whe
 
 The rest of the file is Markdown. Free text. Instructions, steps, examples. Whatever the agent needs to do the job.
 
-## 18.3 Searching Skills: find\_skill\_for\_task
+### 18.3 Searching Skills: find\_skill\_for\_task
 
 Before starting a task, the agent searches for a relevant Skill:
 
@@ -4684,7 +4456,7 @@ The agent, instead of writing this script again every time, simply runs:
 
 python .Claude/Skills/pdf-invoice-extractor/scripts/extract\_invoice.py \ --file invoice.pdf --output result.json
 
-## 18.6 References: reference documentation
+### 18.6 References: reference documentation
 
 References store knowledge that the agent can consult:
 
@@ -4754,9 +4526,7 @@ This returns a list of all installed Skills, their descriptions, and how many sc
 
 A real project can have dozens of Skills: one for web crawling, one for PDF processing, one for Excel creation, one for sending emails, one for every API you use. Each one was created at the moment it was needed, and is now available forever.
 
-## 18.10 Real-world example: creating a Skill
-
-### for web crawling
+### 18.10 Real-world example: creating a Skill for web crawling
 
 """
 
@@ -4888,9 +4658,7 @@ The next time the agent receives the command "crawl this site," it will search S
 
 In the next chapter, we will see how MCP -- the protocol we met in Chapter 14 -- works within the Claude ecosystem, and how Skills, MCP tools, and agents work together.
 
-## Chapter 19 MCP in the Claude
-
-### Ecosystem
+## Chapter 19 MCP in the Claude Ecosystem
 
 In Chapter 14, we got to know MCP through the OpenAI Agents SDK: HostedMCPTool, MCPServerStdio,
 
@@ -4920,9 +4688,7 @@ return {
 
 First: the name of the tool. This is what the agent sees. Second: the description. When and why this tool should be used. Third: the parameter schema. A dictionary with Python types. The function takes an args dictionary and returns the MCP response format: a dictionary with a content list containing text blocks.
 
-## 19.2 create\_sdk\_mcp\_server: packaging
-
-### tools
+### 19.2 create\_sdk\_mcp\_server: packaging tools
 
 After writing the tools, you package them into an MCP server:
 
@@ -4974,7 +4740,7 @@ print(message.result)
 
 control: you can enable only certain tools from a server.
 
-## 19.3 SdkMcpTool: how to call them
+### 19.3 SdkMcpTool: how to call them
 
 The tools created by the @tool decorator are SdkMcpTool objects. Two key attributes:
 
@@ -5088,9 +4854,7 @@ version="1.0.0", tools=[list\_tasks], # Read-only, without add/complete)
 
 Security in the Claude SDK relies on two mechanisms: allowed\_tools (which built-in tools the agent can use) and MCP server configuration (which MCP tools are exposed). The combination of these provides precise control.
 
-## 19.8 Real-world example: MCP server for
-
-### memory management
+### 19.8 Real-world example: MCP server for memory management
 
 """ memory\_mcp\_server.py MCP server that gives the agent access to persistent memory. Stores notes, tasks, and lessons in SQLite. """ import sqlite3 import json from datetime import datetime from claude\_agent\_sdk import tool, create\_sdk\_mcp\_server
 
@@ -5170,9 +4934,7 @@ init\_db() print(f"Memory MCP server ready. {len(ALL\_TOOLS)} tools available.")
 
 The power of this architecture becomes apparent when you combine the three chapters of this section: Skills (Ch. 18) give the agent knowledge about tasks. MCP servers (this chapter) give it tools for interacting with external systems. And in the next chapter, subagents will give it the ability to delegate tasks to specialized agents. Three axes of power, one agent.
 
-## Chapter 20 Subagents: The Power
-
-### of the Claude SDK
+## Chapter 20 Subagents: The Power of the Claude SDK
 
 If the Claude Agent SDK were a factory, subagents would be the specialized craftsmen. The main agent, the manager, doesn't do every job himself. He delegates. He finds the right craftsman, explains what's needed, and gets back the result.
 
@@ -5254,7 +5016,7 @@ There is an irrevocable rule: never put the Task tool in a subagent's tools. Sub
 
 Why? Safety and predictability. If a subagent could create its own subagents, we would have an uncontrolled chain. Cost, time, complexity, all out of control.
 
-## 20.5 The general-purpose subagent
+### 20.5 The general-purpose subagent
 
 If you don't define any agent in the dictionary, Claude always has access to a built-in general-purpose subagent. This one can do everything but is not specialized.
 
@@ -5286,7 +5048,7 @@ description="Test execution specialist.", prompt="Run tests and report results."
 
 The principle of least privilege: each subagent gets only the tools it needs.
 
-## 20.7 Automatic vs manual invocation
+### 20.7 Automatic vs manual invocation
 
 The main agent can decide on its own whether to use a subagent:
 
@@ -5300,9 +5062,7 @@ If the description is clear, automatic invocation works. If you want certainty, 
 
 Each subagent has its own context. It doesn't see the main agent's conversation. It doesn't see the work of other subagents. It can read dozens of files without filling up the main agent's context. This is critical in large projects. If the main agent tried to read hundreds of files on its own, it would fill the context window. With subagents, each one reads its own files in its own context, and returns only the conclusions.
 
-## 20.9 Real-world example: code review
-
-### pipeline
+### 20.9 Real-world example: code review pipeline
 
 """
 
@@ -5384,9 +5144,7 @@ Three subagents, each one specialized. The doc-checker uses haiku, a lighter mod
 
 In the next chapter we'll see how these subagents run in parallel, dramatically reducing the total execution time.
 
-## Chapter 21 Multiple Subagents
-
-### and Parallel Execution
+## Chapter 21 Multiple Subagents and Parallel Execution
 
 One subagent is useful. Three subagents running simultaneously is a different thing entirely.
 
@@ -5602,9 +5360,7 @@ This example shows three subagents running simultaneously. The security-scanner 
 
 In the next chapter we'll see how to keep a subagent's memory alive: how to wake it up again with exactly the same context, for follow-up questions.
 
-## Chapter 22 Resume and Session
-
-### Persistence
+## Chapter 22 Resume and Session Persistence
 
 Imagine you ask an analyst to examine a project's architecture. The analyst works for half an hour, reads dozens of files, forms a complete picture. Then you ask: "Which modules are the most complex and how would you refactor them?" If the analyst forgets everything between the two questions, they have to start from scratch. Time, cost, effectiveness, all wasted.
 
@@ -5796,9 +5552,7 @@ Without resume, each phase would need to re-read the entire project. Triple the 
 
 In the next chapter we'll learn how to monitor what subagents are doing in real time: events, logging, and monitoring.
 
-## Chapter 23 Events and Subagent
-
-### Monitoring
+## Chapter 23 Events and Subagent Monitoring
 
 When a subagent runs, you can't see what it's doing. You simply wait. For a demo, this is acceptable. For production, it's not enough. You need to know when it started, what tools it's using, how far along it is, whether it's stuck.
 
@@ -6004,7 +5758,7 @@ Always reference specific file paths and line numbers.
 
 That's all. The file is a system prompt. Nothing more, nothing less. The agent is loaded automatically when the application starts.
 
-## 24.3 When filesystem vs programmatic
+### 24.3 When filesystem vs programmatic
 
 ### Each approach has its strengths. Filesystem agents are preferred when:
 
@@ -6062,9 +5816,7 @@ agents/ code-reviewer.md # Same review rules for everyone test-generator.md # Sa
 
 The entire team shares the same agents. If someone improves the code-reviewer, they commit it, and the whole team gets the improvement. Like shared libraries, but for AI agents.
 
-## 24.6 Practical examples: three filesystem
-
-### agents
+### 24.6 Practical examples: three filesystem agents
 
 ### Let's create three agents for a Django project. First, django-reviewer.md: You are a Django code review specialist.
 
@@ -6118,9 +5870,9 @@ You are a Django database migration specialist.
 
 Three files, three specialized agents. Every developer on the team can use them directly in Claude Code without any setup. This was the last chapter of Part III. We explored the Claude Agent SDK's philosophy, Skills and how the agent learns, MCP and how it connects to external tools, subagents and how they delegate tasks, parallel execution, resume, events, and filesystem agents. In Part IV we'll put the two frameworks side by side. We'll see where they're similar, where they differ, and how to choose.
 
-### PART IV
+**PART IV**
 
-## Comparison and Advanced Topics
+**Comparison and Advanced Topics**
 
 ## Chapter 25 OpenAI vs Claude SDK: Detailed Comparison
 
@@ -6378,7 +6130,7 @@ Cost tracking: Through usage stats -- total\_cost\_usd, modelUsage, CostTracker 
 
 Models: 100+ via LiteLLM -- Anthropic models (sonnet/opus/haiku)
 
-## 25.15 Which framework for which need
+### 25.15 Which framework for which need
 
 ### Choose OpenAI Agents SDK if:
 
@@ -6432,15 +6184,13 @@ The OpenAI agent orchestrates, produces structured output, applies guardrails. T
 
 In the next chapter we'll see how to take these systems to production: error handling, logging, deployment, monitoring.
 
-### Chapter 26 Patterns for
-
-**Production Systems**
+## Chapter 26 Patterns for Production Systems
 
 An agent that works on your laptop is not a production system. An agent that works 24 hours, serves hundreds of users, handles errors without going down, and costs a reasonable amount -- that is a production system.
 
 In this chapter we'll look at the patterns that turn a demo into something you can trust.
 
-## 26.1 Error handling and retry strategies
+### 26.1 Error handling and retry strategies
 
 Agents fail. Always. The API may not respond. The rate limit may be exceeded. A tool may crash. The question is how you handle the failure.
 
@@ -6700,9 +6450,7 @@ Tokens: How much it costs. If tokens spike suddenly, something went wrong. The a
 
 Error rate: How reliable it is. If it exceeds 5%, something needs to change.
 
-## 26.7 Real-world example: production
-
-### agent API
+### 26.7 Real-world example: production agent API
 
 ### """ production\_agent.py
 
@@ -6792,9 +6540,7 @@ import uvicorn uvicorn.run(app, host="0.0.0.0", port=8000)
 
 This is a production-ready setup. Logging at every step, per-user sessions, metrics, error handling, health check. Put nginx in front, PostgreSQL instead of SQLite behind, and you're ready. In the next chapter we'll talk about the most serious topic: security. How you protect your agents and your users.
 
-## Chapter 27 Security of Agentic
-
-### Systems
+## Chapter 27 Security of Agentic Systems
 
 An agent is not a chatbot. A chatbot says words. An agent does things. It reads files. It executes commands. It sends emails. It transfers money. This means that if something goes wrong, the consequences are not a wrong answer. They are deleted files, data leaks, unauthorized actions.
 
@@ -7038,11 +6784,9 @@ Security is not a state. It's a process. Models change, attacks evolve, systems 
 
 This was the last chapter of Part IV. In Part V we'll apply everything in four real projects: a research assistant, customer service, an autonomous daemon, and a voice agent.
 
-### PART V Real-World Projects
+**PART V Real-World Projects**
 
-## Chapter 28 Project 1: Research
-
-### Assistant
+## Chapter 28 Project 1: Research Assistant
 
 The time has come to build something real. In this chapter we'll create a research assistant system: it accepts a topic, searches for information, analyzes it, and produces a structured report. We'll implement it with both frameworks.
 
@@ -7134,9 +6878,7 @@ if \_\_name\_\_ == "\_\_main\_\_":
 
 asyncio.run(research\_topic("Artificial intelligence in the Greek labor market"))
 
-## 28.3 Implementation with Claude Agent
-
-### SDK
+### 28.3 Implementation with Claude Agent SDK
 
 """ research\_assistant\_claude.py Research assistant with parallel subagents. """ import asyncio from claude\_agent\_sdk import query, ClaudeAgentOptions, AgentDefinition
 
@@ -7238,9 +6980,7 @@ Caching so if someone asks the same topic, the research doesn't happen again. Ex
 
 In the next project we'll build something more complex: a customer service system.
 
-## Chapter 29 Project 2: Customer
-
-### Service
+## Chapter 29 Project 2: Customer Service
 
 This is perhaps the most common use case for agentic systems: a system that receives customer inquiries, routes them to the appropriate specialist, and handles them from start to finish. With memory, streaming, and human-in-the-loop for sensitive actions.
 
@@ -7516,9 +7256,7 @@ The choice depends on what experience you want. If you want a smooth user experi
 
 In the next project we will build something entirely different: an autonomous daemon that works without human intervention.
 
-## Chapter 30 Project 3: Autonomous
-
-### Daemon
+## Chapter 30 Project 3: Autonomous Daemon
 
 Until now our agents worked reactively. The user asks, the agent responds. But what if you want the agent to work on its own? To check emails every morning. To generate reports every Monday. To execute tasks without anyone needing to ask. This is an autonomous daemon: a background system that runs continuously, executes tasks, learns, and evolves.
 
@@ -7784,9 +7522,7 @@ This project shows how an agent becomes an autonomous system. It does not wait f
 
 In the final project we will return to human interaction: a voice agent for businesses.
 
-## Chapter 31 Project 4: Voice Agent
-
-### for Businesses
+## Chapter 31 Project 4: Voice Agent for Businesses
 
 In the three previous projects, the interaction was text-based. The user types, the agent types back. But in the real world, many businesses need voice-based service. A hotel that takes reservations by phone. A medical office that books appointments. A company that receives complaints. In this project we will build a complete multi-agent voice system.
 
@@ -8000,7 +7736,7 @@ Complaints - "Information" / "Hours" / "Breakfast" → Answer directly - "Front 
 
 \- Warm: "Good morning! Welcome to Island Paradise." - Brief: remember you are speaking, not writing - Professional but friendly""", tools=[hotel\_info], handoffs=[booking\_agent, complaints\_agent],)
 
-## 31.5 Connecting with VoicePipeline
+### 31.5 Connecting with VoicePipeline
 
 """ voice\_system.py Complete voice service system. """ import asyncio import numpy as np from agents import Runner from agents.voice import (
 
@@ -8264,11 +8000,9 @@ This project demonstrates the unique challenges of voice interaction. The agent 
 
 In the final chapter we will look ahead: where agentic AI is heading and what it means for you.
 
-### PART VI Epilogue and Future
+**PART VI Epilogue and Future**
 
-## Chapter 32 The Future of Agentic
-
-### AI
+## Chapter 32 The Future of Agentic AI
 
 We have reached the end. In 31 chapters we built agents from scratch, learned two frameworks, saw patterns, security, production deployment, and built four complete projects. Now let us look ahead.
 
@@ -8292,7 +8026,7 @@ New frameworks are appearing constantly. LangGraph, CrewAI, AutoGen, Semantic Ke
 
 But the principles you learned in this book apply everywhere: tools, multi-agent patterns, memory, guardrails, human-in-the-loop. If you understand these principles, you can use any framework.
 
-## 32.3 New standards: MCP and A2A
+### 32.3 New standards: MCP and A2A
 
 The Model Context Protocol (MCP) that we saw in chapters 14 and 19 is a standard for connecting agents with external tools. It was started by Anthropic, adopted by OpenAI, and is becoming a de facto standard. The idea is simple: an MCP server exposes tools, any agent can use them. Plug and play.
 
@@ -9056,7 +8790,7 @@ title: str description: Optional[str] = None # Can be missing score: float = 0.0
 
 ### C.2 Claude Agent SDK
 
-## Error: "Control request timeout: initialize"
+### Error: "Control request timeout: initialize"
 
 Error: Control request timeout: initialize
 
@@ -9096,7 +8830,7 @@ Solution: Make sure that:
 
 },)
 
-## Error: MCP server timeout on Windows
+### Error: MCP server timeout on Windows
 
 Solution: Use the CLI bridge pattern instead of MCP servers:
 
@@ -9142,7 +8876,7 @@ Solution: The instructions must clearly state when and how to use
 
 ### # GOOD instructions = """Help the user. Always use the available tools: - check\_balance: to check balance - get\_orders: for order history Don't guess answers. Use tools."""
 
-## The agent responds in English instead of Greek
+### The agent responds in English instead of Greek
 
 Solution: Explicitly set the language in the instructions:
 
