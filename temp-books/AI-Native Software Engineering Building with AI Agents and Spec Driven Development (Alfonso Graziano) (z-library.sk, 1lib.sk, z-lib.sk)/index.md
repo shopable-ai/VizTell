@@ -2,11 +2,11 @@
 
 # AI-Native Software Engineering
 
-## Building with AI Agents and Spec-Driven Development
+**Building with AI Agents and Spec-Driven Development**
 
 With Early Release ebooks, you get books in their earliest form—the author’s raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
-## Alfonso Graziano
+**Alfonso Graziano**
 
 ![](images/page_1_image_4.jpg)
 
@@ -36,31 +36,29 @@ The views expressed in this work are those of the author and do not represent th
 
 [LSI]
 
-## Brief Table of Contents (Not Yet
-
-**Final)**
+## Brief Table of Contents (Not Yet Final)
 
 ## Preface (unavailable)
 
 Chapter 1: The AI-Native Engineer (unavailable) Chapter 2: The AI Tool Landscape (unavailable)
 
-## Chapter 3: Context Engineering
+### Chapter 3: Context Engineering
 
 Chapter 4: Rules, Skills, and Custom Agents (unavailable) Chapter 5: Model Context Protocol (unavailable)
 
-## Chapter 6: Spec-Driven Development
+### Chapter 6: Spec-Driven Development
 
-## Chapter 7: Spec-Driven Development Workflows (unavailable)
+### Chapter 7: Spec-Driven Development Workflows (unavailable)
 
 Chapter 8: Spec-Driven Development Frameworks (unavailable) Chapter 9: Agent Orchestration Patterns (unavailable) Chapter 10: The Software Development Lifecycle (unavailable)
 
 ## Chapter 1. Context Engineering Fundamentals
 
-## Context engineering is the delicate art and science of filling the context window with just the right information for the next step.
+> Context engineering is the delicate art and science of filling the context window with just the right information for the next step.
+>
+> —Andrej Karpathy
 
-—Andrej Karpathy
-
-## A NOTE FOR EARLY RELEASE READERS
+### A NOTE FOR EARLY RELEASE READERS
 
 With Early Release ebooks, you get books in their earliest form—the author’s raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
@@ -88,9 +86,7 @@ You can think of it as the infrastructure layer of working with AI. Rules files,
 
 This infrastructure focus is what makes context engineering compound over time in a way that prompt improvements don’t. A well-crafted prompt benefits only the session that uses it. A rules file committed to your repository benefits every engineer on the team, in every session, automatically. A skill written once for a recurring task type provides its benefits every time that task is performed. In 2025, the Anthropic engineering team [described](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) context engineering as “the natural progression of prompt engineering.” The primary question shifts from “how should I phrase this?” to “what configuration of context is most likely to generate the desired behavior?”
 
-# From Prompt Engineering to Context
-
-## Engineering
+### From Prompt Engineering to Context Engineering
 
 Prompt engineering remains a prerequisite for working well with AI. But the shift from single-prompt interactions to multi-step agentic sessions changes how you diagnose and fix problems.
 
@@ -100,21 +96,19 @@ right role for this task? These are different diagnostic questions, and they lea
 
 Prompt engineering is a local optimization: tuning one input for one interaction. Context engineering is a systems discipline: managing the full state the model sees across an entire session, and across all the sessions your team runs over the lifetime of a project. You’re not gaming the model or finding workarounds for its limitations. You’re giving the model what it needs to reason well.
 
-## PRACTICE
+#### PRACTICE
 
 Take a recent AI coding interaction where the output disappointed you.
 
 What was missing from its context? Was a relevant file absent? Was a constraint you consider obvious never actually stated? Did the session accumulate enough history that the original goal got buried? Write down one piece of context that, if it had been present, would likely have produced a better result. Try using it in a new conversation.
 
-# The Core Problem: Right Context, Right
-
-## Time, Limited Window
+### The Core Problem: Right Context, Right Time, Limited Window
 
 Context engineering exists because of a hard constraint: the context window is finite, and models don’t process all of it equally. Getting context right means working within this constraint thoughtfully.
 
 Every LLM has a context window measured in tokens, roughly three to four characters each on average. Everything outside that window is invisible to the model. Modern frontier models support large windows, some exceeding one million tokens, but the size of the window doesn’t tell the whole story.
 
-## The Attention Problem
+#### The Attention Problem
 
 [The transformer architecture described in the pivotal 2017 paper “Attention Is All You Need” underlies virtually every modern language model. It](https://arxiv.org/abs/1706.03762) computes pairwise attention between tokens. Every token attends to every other token in the context, and the model learns which relationships matter. This is what allows an LLM to track a variable name defined at the top of a file and use it correctly 300 lines later, or follow a logical argument through multiple paragraphs without losing the thread.
 
@@ -122,7 +116,7 @@ But this mechanism scales as n² in the number of tokens. As context length grow
 
 [Position encoding interpolation](https://arxiv.org/pdf/2306.15595) and other techniques allow models to handle longer sequences, but the fundamental tension between context size and attention focus remains. Models develop their attention patterns from training data, where shorter, more focused sequences are more common than very long ones. This means models have less experience with contextwide dependencies, creating a performance gradient: they tend to be highly capable at shorter contexts, but measurably less reliable as context length grows.
 
-## The Lost-in-the-Middle Phenomenon
+#### The Lost-in-the-Middle Phenomenon
 
 In a [2023 study](https://arxiv.org/abs/2307.03172), researchers asked models to retrieve relevant information from contexts of varying lengths, placing the target information at different positions within the window. The Models reliably attended to information near the beginning and end of the context window, while performance on information placed in the middle degraded significantly. In multidocument question-answering tasks, models consistently underperformed when the relevant document was positioned in the middle of a long context, even when the total context length was well within the model’s supported window. Adding more documents to the context made the models less
 
@@ -130,7 +124,7 @@ accurate, not better informed. The researchers dubbed this the “lost in the mi
 
 This matters for how you structure context. A security constraint buried on line 800 of a 1,200-line rules file gets less attention than the same constraint stated in the first ten lines. A critical file reference added in the middle of a long conversation history may receive less reliable attention than one added at the beginning of a fresh session. The position of information in the context window matters, not just its presence.
 
-## Context Rot
+#### Context Rot
 
 As agents work through multi-turn sessions, the context window fills from both ends. The static context established at the start (containing the system prompt, rules, and tool schemas) sits at the beginning. The conversation history and tool results accumulate as the session progresses. As the session grows longer, earlier content gets pushed toward the middle of the window– precisely where attention is weakest.
 
@@ -138,11 +132,11 @@ As agents work through multi-turn sessions, the context window fills from both e
 
 Context rot can be hard to diagnose because the degradation is gradual. The agent doesn’t suddenly stop working. It starts making subtle mistakes: using a library it knew to avoid early in the session, forgetting a constraint that shaped earlier decisions, losing track of a goal established at the beginning. The output still looks plausible. It’s just increasingly wrong for your specific system, because the context that defined your specific system is now buried in the middle of a long conversation history.
 
-## The Human Working-Memory Parallel
+#### The Human Working-Memory Parallel
 
 Humans can reliably hold a limited number of items in working memory at [once: roughly four chunks of meaningful information, as Nelson Cowan’s research shows. Ask someone to hold ten unrelated facts in mind while](https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/) solving a complex problem, and performance degrades not because they are insufficiently capable but because the cognitive resource is limited.
 
-## PRACTICE
+#### PRACTICE
 
 Try this yourself: memorize the following ten items while simultaneously calculating 47 times 23 in your head: “red bicycle, 9:45 AM, contractual obligation, the smell of rain, Portugal, 7.3 percent, a broken hinge, next Thursday, maple syrup, the word ‘ephemeral.”’
 
@@ -152,7 +146,7 @@ LLMs face the same kind of constraint. The attention budget available for any gi
 
 This analogy points to the solution humans use: external memory. We write things down when they are too important to leave only in working memory. An agent working on a long-horizon task should do the same: persist critical information to files, rather than relying on it surviving intact through dozens of context turns. I’ll return to this in the section “Avoiding Context Rot.”
 
-## The Right-Time Problem
+#### The Right-Time Problem
 
 Even with infinite context windows and uniform attention, a second problem would remain: not all context is useful at all times. A constraint about database-migration procedures isn’t relevant when the agent is updating a CSS layout. Tool definitions for a web-scraping server are wasted tokens in a session about refactoring TypeScript types. A detailed skill description for adding API endpoints is noise when the task is writing documentation.
 
@@ -160,7 +154,7 @@ Context that is present but irrelevant occupies attention budget and competes fo
 
 This is the motivation for on-demand context loading: keeping the baseline context lean and retrieving specialized information only at the moment a task actually requires it. A well-designed context system loads project-wide constraints automatically, but pulls in task-specific workflows only when the agent is performing that type of task.
 
-## The Two Failure Modes
+#### The Two Failure Modes
 
 The core problem has two failure modes, and they pull in opposite directions.
 
@@ -174,7 +168,7 @@ There’s also a simpler cost. Every token in the context window costs money and
 
 Context engineering is the practice of navigating between these two failure modes: assembling enough context for the model to reason well, structured so attention lands where it should and updated to stay accurate as conditions change.
 
-## Mandatory and Optional Context Components
+#### Mandatory and Optional Context Components
 
 Here’s a useful simplification: the only piece of context that is strictly mandatory is the user’s query. Without a user message, there is nothing to respond to. Everything else is optional.
 
@@ -186,17 +180,17 @@ A useful discipline is to evaluate each context component against two questions:
 
 How often does this information actually influence the output in a positive direction?
 
-## What would break if this were absent for a session?
+#### What would break if this were absent for a session?
 
 If the answer to the first question is “rarely” and the answer to the second is “nothing obvious,” the component belongs in on-demand loading rather than always-on context.
 
 Treating every context component as something that earns its place, rather than something added by default and left there, is one of the most useful habits you can develop in this work.
 
-## A Taxonomy of Context Components
+#### A Taxonomy of Context Components
 
 Agents built on modern LLMs can receive many different kinds of context. Understanding each component, what it is, what it costs, and what it contributes helps you compose them well. The following sections provide a conceptual map. Chapter 7 then shows you how to implement each component in real codebases and build them into a sustainable context system.
 
-## System Prompts
+#### System Prompts
 
 The system prompt is the base layer of the agent’s context. It sets the model’s identity, goals, behavioral constraints, tone, and output expectations. Think of it as the standing instruction set that shapes how the model interprets and responds to everything else it receives. A well-structured system prompt typically includes a role definition (who this agent is and what domain it operates in), a statement of goals (what it should try to accomplish), behavioral rules (what it must always do and what it must never do), and output format expectations (how it should structure responses and what level of detail is appropriate). In tools like Cursor, Copilot, and Claude Code, the system prompt is assembled automatically by the tool’s runtime, with your configuration files contributing key sections.
 
@@ -208,17 +202,17 @@ With a realistic per-rule adherence of 95%, five rules yield 77% all-rules compl
 
 When you do write rules, clarity of language matters as much as brevity. Vague instructions like “always make sure URLs are properly formatted” leave the model to interpret what “properly” means. I recommend the Easy Approach to Requirements Syntax (EARS) technique, which provides four unambiguous templates for different rule types:
 
-## Ubiquitous rule
+#### Ubiquitous rule
 
-## The system shall [action]
+#### The system shall [action]
 
-## Event-driven rules
+#### Event-driven rules
 
-## When [trigger], the system shall [action]
+#### When [trigger], the system shall [action]
 
-## State-driven rules
+#### State-driven rules
 
-## While [condition], the system shall [action]
+#### While [condition], the system shall [action]
 
 Unwanted-behavior rules::imagesim If [situation], the system shall [response]
 
@@ -230,7 +224,7 @@ Anthropic’s engineering team puts it well: the right altitude for a system pro
 
 Figure 1-1. The system prompt spectrum. On the left extreme, over-specification: every edge case hardcoded, producing brittle rules that break with any change. On the right extreme, underspecification: vague guidance that assumes shared context the model doesn’t have. The effective zone sits in the middle, where rules are specific enough to guide behavior but flexible enough to let the model exercise judgment.
 
-## User Input and User-Provided Context
+#### User Input and User-Provided Context
 
 User input is the request that begins or advances the current task. It defines what the agent should focus on right now, sets the task boundary, and shapes which other context components matter. Without a user message, the agent has no goal to work toward.
 
@@ -240,7 +234,7 @@ This user-provided context is one of your most direct ways to shape agent behavi
 
 When you find yourself repeatedly providing the same additional context for a recurring task type, that’s a signal: the recurring context belongs in a persistent component (a rule or a skill) rather than being re-explained in every user message.
 
-## Rules, Style Guides, and Constraints
+#### Rules, Style Guides, and Constraints
 
 Rules are persistent context: project conventions, coding standards, architectural decisions, security constraints, and behavioral guardrails that the agent should follow consistently across all tasks, without being reminded in every message. Each AI coding assistant implements rules in slightly different ways; refer to the documentation of your tool of choice for more information.
 
@@ -250,7 +244,7 @@ What makes rules different from other context components is that they are always
 
 Chapter 7 covers the full instruction hierarchy, from global personal preferences to project-level team conventions to file-specific task rules, with concrete examples for each level.
 
-## Skills
+#### Skills
 
 Many tasks have a recurring shape. You review pull requests using the same focus areas every time. You generate commit messages from diffs using the same format. You write test files following the same structure. [Skills](http://agentskills.io/) are the standard for capturing that recurring structure and injecting it into context at runtime. A skill is a Markdown file that describes how to perform a specific type of task following your team’s conventions. Where a rule states a constraint, a skill describes a workflow. “Always validate inputs with Zod” is a rule. “When adding a new API endpoint, follow these eight steps, including validation, error handling, repository pattern, integration test, and OpenAPI spec update” is a skill. Skills are the right container for the kind of step-by-step domain knowledge that a senior engineer carries about how to do recurring work correctly in a specific codebase.
 
@@ -258,19 +252,17 @@ Skills earn their place in the context engineering taxonomy because they solve t
 
 A skill is a discoverable instruction bundle, but who triggers it and when varies by implementation. In practice, there are several common patterns:
 
-## Model-driven activation
+#### Model-driven activation
 
 **The agent sees the catalog of available skills and decides on its own when one is relevant. When it determines a match, it loads the skill’s full instructions via a file-read tool. The catalog entries cost tokens up front, but the bulk of the content, the actual instructions and resources, loads only when the model decides it’s needed.**
 
-## User-explicit activation
+#### User-explicit activation
 
 **The harness intercepts a slash command like /skill-name and injects that skill’s instructions into the next turn. The user decides when the skill is relevant, not the model. Cursor, Codex, Claude Code, and other tools follow this pattern.**
 
-## Disabled or hidden
+#### Disabled or hidden
 
-## A skill can opt out of model-driven activation entirely, so it never appears in the agent’s catalog and can only be
-
-**triggered by the user or the system. This is useful for skills that are powerful but context-expensive and should only run when deliberately requested.**
+A skill can opt out of model-driven activation entirely, so it never appears in the agent’s catalog and can only be **triggered by the user or the system.** This is useful for skills that are powerful but context-expensive and should only run when deliberately requested.
 
 Some implementations add metadata to mark a skill as user-only, agentonly, or both. This distinction matters: a skill that generates database migrations might be safe for the model to invoke autonomously, while a skill that sends emails should require explicit user invocation.
 
@@ -280,7 +272,7 @@ Beyond creating your own, community-driven skill registries are emerging as a wa
 
 Multiple tool vendors also publish best practices for writing effective skills. [Anthropic’s skill authoring guide](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) is one example, covering structure, naming, trigger conditions, and common pitfalls. Checking the documentation for your tool of choice before writing your first skill will save you iteration time.
 
-## Tools
+#### Tools
 
 Tools define the actions an agent can take. When the runtime injects tool schemas into the context, the model learns what functions it can call, what parameters each function expects, and what each function returns. This is the mechanism that lets an agent read files, run terminal commands, query external services, search a codebase, or interact with any system the tool provides access to.
 
@@ -290,7 +282,7 @@ The number of tools available to an agent matters. A bloated tool set with many 
 
 To make this concrete, consider what a typical AI coding agent needs. The tool set usually breaks down into a few categories: file operations (reading, writing, and editing files), codebase search (pattern matching by filename and content search by regex), shell execution (running commands in a terminal), web access (fetching URLs and searching the web), task management (tracking progress across multi-step work), and user interaction (asking clarifying questions). More advanced agents add tools for notebook editing, spawning sub-agents for parallel work, plan management, and integration with external services through protocol-based extensions. Each tool’s schema, its name, parameter types, and description occupy tokens in the context window. The more tools you expose, the higher the baseline cost before the agent has even started working. Chapter 8 covers the Model Context Protocol, the emerging standard for how agents discover and call tools across different systems, in depth.
 
-## Environment Context: Runtime and Metadata
+#### Environment Context: Runtime and Metadata
 
 Environment context covers the background facts the agent needs to orient itself: what operating system and runtime version are in use, what the project structure looks like, what dependencies are installed, what architectural patterns the team follows, and what areas of the codebase are sensitive or off-limits. This is the information a new engineer would receive during onboarding, translated into something an agent reads at the start of a session.
 
@@ -300,7 +292,7 @@ question the agent has before it can start any task: “where am I, and what is 
 
 Environment context is static in the sense that it doesn’t change turn-by-turn, but it’s editable by the team and version-controlled alongside the codebase. When your stack changes, you update this file. When you add a new module with its own conventions, you add a section. The file is both a tool for the agent and useful documentation for humans onboarding to the project.
 
-## Conversation History and Memory Management
+#### Conversation History and Memory Management
 
 In a multi-turn session, the conversation history is everything that has happened so far: the messages, tool calls, and tool results accumulated since the session began. It provides continuity: the agent can refer back to earlier decisions, understand what has already been tried, and maintain coherence across a complex task that spans many turns.
 
@@ -314,11 +306,11 @@ This is the same strategy humans use instinctively. You don’t rely on remember
 
 Chapter 3 covers the full spectrum of memory mechanisms in detail, including file-based persistence, retrieved memory through RAG, and agent-generated notes. From a context engineering perspective, the key insight is simpler: anything that must survive beyond the current session, or that must remain reliable as the context window fills, belongs in a file, not just in the conversation history. The section “Avoiding Context Rot” later in this chapter covers the practical strategies for making this work.
 
-## PRACTICE
+#### PRACTICE
 
 Map out the context components that are active in a typical session with your AI coding tool. Which ones are always-on and which load on demand? Which ones do you control explicitly? Identify one component that is always present but rarely relevant, and one category of information that matters for your codebase but is never explicitly provided. This gap analysis will be the starting point for your first context improvement.
 
-## The Context Assembly Process
+#### The Context Assembly Process
 
 Before your first message reaches the model, the agent runtime has already done substantial work assembling the context the model will receive. Understanding this assembly process helps you design context that works reliably and diagnose context that doesn’t.
 
@@ -346,13 +338,13 @@ Understanding assembly also helps you diagnose problems. When an agent consisten
 
 5. Has the context rotted? In a long session, the constraint may have been prominent early on but has since been pushed into the compacted or summarized portion of the history, where details are quietly dropped.
 
-## Autonomous Context Discovery: How Agents Explore Before They Write
+#### Autonomous Context Discovery: How Agents Explore Before They Write
 
 So far this chapter has focused on the context you deliberately provide: rules you write, files you reference, system prompts you configure. But modern AI coding tools have another lever: agents can discover context on their own, before writing a single line.
 
 No matter how well you engineer your persistent context, the agent will sometimes encounter a task where the most relevant information isn’t in any rule file or preloaded document. It’s somewhere in the codebase, and the agent needs to go find it.
 
-## Code Indexing and Semantic Search
+#### Code Indexing and Semantic Search
 
 Most major AI coding tools maintain a semantic index of your codebase. When you ask Cursor a question, the tool is doing a similarity search against an embedding index of your code: it finds the files and symbols most relevant to your query and loads them into the context window automatically.
 
@@ -362,13 +354,13 @@ Still, its limitations are worth knowing about. Semantic indexes are built from 
 
 The agent also has no way to know what it doesn’t know. It searches for what its query suggests is relevant and stops when it has enough context to proceed. It won’t find the constraint you forgot to mention if that constraint doesn’t show up in a similarity search against the task description.
 
-## CLI-based Exploration
+#### CLI-based Exploration
 
 Agents that can execute terminal commands have a second exploration path: they can use tools like grep, find, ls, and git log to navigate the codebase the way a developer would in a terminal session.
 
 This is more targeted than semantic search. An agent that needs to understand how authentication is currently handled can run grep -r “verifyToken” src/ and immediately see every call site. An agent that needs to find where a database connection is initialized can run grep -r “new Pool” . and get a precise answer. An agent assessing what changed recently can run git log --oneline -20 and use the output to orient its investigation. CLI exploration tends to produce more precise results than embedding search for structural questions (where is this thing called, what files import this module, what has changed in the last week) but is slower and consumes more context budget. Every grep result and every ls output lands in the context window and stays there. An agent that spends ten tool calls on exploration before doing any work has used a meaningful fraction of its context budget on orientation.
 
-## Language Servers and Symbolic Code Understanding
+#### Language Servers and Symbolic Code Understanding
 
 Language servers give agents a third way to explore a codebase, one that goes beyond text search and embeddings. Instead of matching keywords or vector similarity, an agent can perform the same operations your editor already supports, like “go to definition” or “find references”. These aren’t ad-hoc searches. They’re powered by a separate process that parses your code into abstract syntax trees, builds symbol tables, and exposes them through the [Language Server Protocol](https://langserver.org/) (LSP), a standard JSON-RPC API for navigation, completion, and diagnostics.
 
@@ -376,7 +368,7 @@ Your IDE already delegates most language-aware features to these servers, which 
 
 The trade-offs mirror the earlier tools but sit at a different level of abstraction. Language servers require setup per language and might not be available for every stack. Their answers are bounded by what static analysis can see: dynamic imports, code generation, and reflection can still confuse them. The APIs are also lower-level than “implement this feature.” An agent has to compose primitive LSP calls (hover, definition, references, documentSymbols) into its own exploration strategies and budget context carefully when turning rich server responses into working memory. But when they’re available, language servers offer something neither embeddings nor shell commands provide: a live, symbolic view of the program that closely matches how the editor and type checker already understand your code.
 
-## What Autonomous Discovery Does and Doesn’t Replace
+#### What Autonomous Discovery Does and Doesn’t Replace
 
 Autonomous exploration is a real capability, and tools that support it produce better results on unfamiliar codebases or tasks with unclear scope. But it’s a mitigation for missing context, not a substitute for deliberate context engineering.
 
@@ -386,19 +378,17 @@ Think of autonomous exploration as a capable engineer who has been given access 
 
 The best outcomes come from combining both. You provide the ground rules and the task-specific pointers you know matter. The agent supplements that with its own exploration to fill in what you didn’t anticipate. Neither half replaces the other.
 
-## PRACTICE
+#### PRACTICE
 
 Ask your coding agent to tackle a task without providing any file references or context beyond the request itself. Watch what it explores:
 
 which files does it read first, what does it search for, what does it use to orient itself? Then run the same task again with two or three explicit file references and a brief task preamble. Compare the exploration phase in each session: how much context budget did autonomous exploration consume, and did it surface the right things? The comparison will show you exactly where your codebase’s explicit context coverage is strong and where the agent had to improvise.
 
-# The Agent Runtime Pipeline: From Request
-
-## to Action
+### The Agent Runtime Pipeline: From Request to Action
 
 As you learned in Chapter 3, when you give an agent a task, the model doesn’t just generate a response. It works through a structured loop: assembling context, reasoning about what it needs to know, calling tools to retrieve information and act on the world, observing the results, and updating its plan. In this chapter, the focus is narrower: I’ll look at what happens to the context at each stage and how that shapes what the agent can do.
 
-## Context Assembly, Planning, and Tool Execution
+#### Context Assembly, Planning, and Tool Execution
 
 When a request arrives, the runtime assembles the full context the model will see, as described in the preceding section. The model’s first job is to reason about that context: understand the task, identify what information it already has, and identify what information it still needs to proceed. This planning phase is also a context discovery phase. The agent asks itself: “what do I already know from my context, and what do I still need to find?” The answer shapes its first tool calls. An agent asked to refactor an
 
@@ -406,7 +396,7 @@ authentication service will typically read the relevant files before writing any
 
 Each tool call retrieves new context and adds it to the window. A file read brings the file’s contents in. A test run brings the output in. An external API call brings back structured data. The model’s picture of the task grows richer with each iteration, as does the size of the context window. This dynamic retrieval pattern matters. Rather than preloading everything the agent might possibly need (a strategy that quickly exhausts the context window on any real codebase), well-designed agents maintain lightweight references like file paths, query strings, and API identifiers, and retrieve the actual data just in time when a task requires it. Claude Code uses exactly this approach: it drops CLAUDE.md configuration files into context at the start, then navigates the rest of the codebase dynamically using tools like glob and grep, loading files only when the task requires them.
 
-## The Iterative Loop: Reason, Act, Observe, Adjust
+#### The Iterative Loop: Reason, Act, Observe, Adjust
 
 Each tool call completes one iteration of the agent’s work loop: reason (what should I do next?), act (call the tool), observe (what did it return?), adjust (update the plan based on the new information). The context window holds the running record of this loop, including every action the agent has taken and every result it has received.
 
@@ -420,9 +410,7 @@ reasoning step keep the context lean. The difference between a tool that returns
 
 Figure 1-3. Each iteration of the agent loop adds tool results to the context window. The context grows with every action, and managing that growth is part of what context engineering addresses.
 
-# The Golden Balance: Too Little Focus, Too
-
-## Much Distraction
+### The Golden Balance: Too Little Focus, Too Much Distraction
 
 The two failure modes described earlier pull in opposite directions, and navigating between them is the central design tension in context engineering. The practical approach is progressive disclosure: start with a lean baseline, retrieve specific context on demand, and keep the always-on context focused on constraints that should never be forgotten. Always-on context should contain only what every session actually needs: core architectural constraints, security rules, team conventions that apply to all work. The system prompt should be clear and precise, not a comprehensive specification of every edge case. Rules should be short and specific, with one constraint per entry.
 
@@ -430,15 +418,15 @@ Context for specific tasks should arrive at the moment those tasks start. File r
 
 Imagine showing a junior colleague everything you include in a typical session prompt before they start a task. Would they absorb all of it? Would some of it confuse them or distract from the main point? Context engineering is the discipline of giving the agent the right briefing before the work starts: focused, accurate, and free of noise.
 
-## PRACTICE
+#### PRACTICE
 
 Run the same task twice: once with the minimal context you would normally provide, and once with everything you can think of that might be relevant: the relevant files, documentation, rules, and conversation history from previous related sessions. Compare the outputs. Which approach produced a more accurate result? Which required more editing? What does the comparison tell you about where your current context balance sits?
 
-## Avoiding Context Rot
+#### Avoiding Context Rot
 
 Context rot is the single most common reason agents that start a session well begin producing unreliable output an hour later. The good news is that you can design around it. The strategies in this section help you anticipate context rot and manage it before it silently derails a complex task.
 
-## Session Management
+#### Session Management
 
 The most direct response to context rot is the one your agent tool probably already suggests: start a new session when a task is complete. A fresh session begins with a clean, focused context containing only what the runtime loads automatically. There’s no accumulated noise from previous work, no old tool results taking up space, and no history that has migrated toward the inattentive middle of the window.
 
@@ -456,71 +444,55 @@ When you do reset, preserving continuity requires a handoff artifact: a brief su
 
 Some tools handle long sessions by compacting the context automatically, summarizing early conversation turns once the window fills. This preserves continuity at the cost of precision. Summaries are generated by the model, which means they may lose nuances if their importance isn’t obvious. If your tool supports compaction, treat it as useful for straightforward tasks and monitor carefully for complex ones. Decisions made early in a session that will shape everything that follows should be written to a file, not left only in the conversation history.
 
-## Token Efficiency for Large Payloads
+#### Token Efficiency for Large Payloads
 
 Some tasks require working with large payloads: a full database schema, a long log file, a JSON response from an external API, a configuration file with hundreds of entries. Pasting these wholesale into the context is a fast path to context exhaustion, and that exhaustion usually hits at the worst moment: right in the middle of a complex task.
 
 A few techniques that help are:
 
-## Summarize before injecting
+#### Summarize before injecting
 
 **If you need the agent to understand a large document, ask it to summarize the relevant parts first, then use that summary as context for the actual task. The summary carries the signal at a fraction of the token cost.**
 
-## Slice rather than dump
+#### Slice rather than dump
 
 **When working with structured data, provide only the relevant slice. If the task involves a specific database table, provide that table’s schema rather than the full schema for every table. If the issue is in one module, reference that module rather than pointing to the entire src directory.**
 
-## Let tools retrieve rather than pre-load
+#### Let tools retrieve rather than pre-load
 
 **Rather than pasting a large file into the prompt, reference it by path and let the agent use a file-reading tool when it needs the content. This keeps the file out of the initial context and ensures it’s loaded only if and when the task actually requires it.**
 
-## Use structured, compact formats
+#### Use structured, compact formats
 
-**When you need to pass machine-readable data, prefer compact formats. Well-structured JSON with concise key names occupies less context than verbose XML with full attribute names and nested metadata. Logs trimmed to the**
-
-## relevant lines occupy less context than a full dump of everything the system produced.
+**When you need to pass machine-readable data, prefer compact formats. Well-structured JSON with concise key names occupies less context than verbose XML with full attribute names and nested metadata. Logs trimmed to the relevant lines occupy less context than a full dump of everything the system produced.**
 
 The principle is the same as the golden balance: every token should earn its place. Large payloads injected speculatively, on the assumption that the agent might need some part of them, are the most common way sessions run out of context before a complex task reaches completion.
 
-## PRACTICE
+#### PRACTICE
 
 Find a task in your work that typically involves a large payload: a long log file, a full database schema, a large JSON API response. Run it twice: First, paste the full payload. Then run the same task using only the slice directly relevant to your question: the specific log lines around the error, the relevant tables and columns, the fields your task touches.
 
 Compare which session stays coherent longer and which produces more accurate output with less editing.
 
-## Summary
+### Summary
 
 Context engineering is the discipline of managing what an AI agent knows at each step of its work. It’s the difference between agents that produce consistently good output and agents that require constant correction. The key insights from this chapter:
 
-## Context is everything the model receives, not just your prompt.
+- **Context is everything the model receives, not just your prompt.** The system prompt, rules files, tool schemas, referenced files, conversation history, and tool results all shape what the agent does next. Managing this full picture is context engineering.
 
-**The system prompt, rules files, tool schemas, referenced files, conversation history, and tool results all shape what the agent does next. Managing this full picture is context engineering.**
+- **The context window is finite and models don’t process it uniformly.** Research consistently shows that models attend most reliably to content at the beginning and end of the context window. Information buried in the middle, and information that arrived many turns ago, receives less reliable attention. More context isn’t always better.
 
-## The context window is finite and models don’t process it uniformly.
+- **Context rot accumulates across long sessions.** As history and tool results pile up, earlier context gets pushed toward the part of the window where models are least reliable. Starting fresh sessions, writing handoff artifacts, and using compaction are the practical responses.
 
-## Research consistently shows that models attend most reliably to content at the beginning and end of the context window. Information buried in the middle, and information
+- **The only mandatory context component is the user’s query.** Every other component is optional and should earn its place by making the agent’s output concretely better.
 
-**that arrived many turns ago, receives less reliable attention. More context isn’t always better.**
-
-## Context rot accumulates across long sessions.
-
-## As history and tool results pile up, earlier context gets pushed toward the part of the window where models are least reliable. Starting fresh sessions, writing handoff
-
-**artifacts, and using compaction are the practical responses.**
-
-## The only mandatory context component is the user’s query.
-
-**Every other component is optional and should earn its place by making the agent’s output concretely better.**
-
-## Context engineering has two failure modes.
-
-**Too little context makes it hard for the agent to see the specific constraints and conventions of your system. Too much context distracts it with noise and degrades reasoning quality across the board.**
+- **Context engineering has two failure modes.** Too little context makes it hard for the agent to see the specific constraints and conventions of your system. Too much context distracts it with noise and degrades reasoning quality across the board.
 
 The taxonomy of context components (system prompts, user input, rules, commands, skills, tools, environment context, and conversation history) gives you a vocabulary for analyzing what your agent currently receives and identifying what’s missing. In the next chapter, I’ll show you how to apply each component in a real codebase, build an instruction hierarchy, define skills and commands, manage sessions and handoffs, and keep the whole system accurate as the codebase evolves.
 
 ## Chapter 2. Spec-Driven Development
 
-## A NOTE FOR EARLY RELEASE READERS
+### A NOTE FOR EARLY RELEASE READERS
 
 With Early Release ebooks, you get books in their earliest form—the author’s raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
@@ -534,7 +506,7 @@ The answer isn’t obvious until you’ve been burned. Most engineers experience
 
 That experience has a structural explanation, and this chapter is about understanding it well enough that you stop repeating it. Here’s the other thing: you already know how to write specifications. You’ve been doing it for years. The shift is learning to do it deliberately as the first step in every significant AI-assisted task, not as an afterthought.
 
-# The Root Problem: Why Do We Need SDD?
+### The Root Problem: Why Do We Need SDD?
 
 Imagine you receive a ticket on a Monday morning. The title reads: “Fix the login bug.” That’s it. No description, no steps to reproduce, no expected behavior, no affected user segment, no environment details. Just five words and a priority label.
 
@@ -552,7 +524,7 @@ Second, silence: a human developer who doesn’t understand a requirement will u
 
 These two properties, speed without friction and confidence without understanding, are why specifications are more important in AI-assisted development, not less. The faster and more confidently your builder works, the more precisely you need to define the target.
 
-## Garbage In, Garbage Out: At Scale
+#### Garbage In, Garbage Out: At Scale
 
 You’ve probably heard “garbage in, garbage out” applied to data pipelines and ML training sets. It applies to LLM-driven code generation, too, but with a twist: the garbage coming out of the LLM looks clean. When a data pipeline ingests corrupted data, the output is usually obviously wrong: there are numbers that don’t add up, fields that are empty, results that fail validation. When an LLM generates code from a vague specification, however, the output looks like reasonable code. It compiles. It runs. It may even pass superficial testing. The problem is in the semantics, not the syntax: the code does something sensible, just not the thing you actually needed.
 
@@ -566,13 +538,13 @@ The vibe coding trap is the antipattern of describing your goal loosely and acce
 
 The tricky part is that the model’s confidence doesn’t scale with the quality of the input. An agent given a vague description produces code with the same apparent confidence as one given a detailed spec. There’s no “I’m not sure about this” signal in the output: just code, formatted cleanly, ready to copy. The model has silently resolved the ambiguity, often in the direction of the most common pattern in its training data, rather than the most appropriate pattern for your system.
 
-## The Compounding Problem
+#### The Compounding Problem
 
 The root problem gets worse over time, not better. When an agent makes a wrong assumption early in a task (say, choosing to implement a feature as a synchronous operation when your system requires asynchronous processing), every subsequent decision builds on that foundation. By the time the agent has written 500 lines of code, the wrong assumption is buried inside a reasonable-looking implementation that doesn’t fit your architecture.
 
 This is the compounding effect I discussed in [Link to Come] when examining the snowball: in long-running agentic tasks, small early errors amplify. The further you go without correcting a misalignment, the more expensive correcting it becomes. You don’t just need to fix the wrong code; you need to unwind the decisions that have accumulated on top of it. A spec stops that compounding at the source. The early decisions (the ones that all other decisions build on) are made by the human in the spec, not by the agent during implementation. The scope of autonomy the agent has is bounded: it can make implementation decisions, but it can’t make intent decisions. Those are already fixed in the spec before the agent begins.
 
-## The Human Parallel
+#### The Human Parallel
 
 The human parallel makes the stakes concrete.
 
@@ -590,7 +562,7 @@ Figure 2-1 illustrates this contrast between vague prompts and spec-driven input
 
 Figure 2-1. Caption to come
 
-## You Already Write Specs
+#### You Already Write Specs
 
 Here’s something that often surprises engineers when they first encounter SDD: you’ve been writing specifications for years. You just haven’t been calling them that.
 
@@ -602,7 +574,7 @@ The key difference is the audience. PRDs are written for human teammates; SDD sp
 
 If your team already writes good PRDs and ADRs, you’re closer to SDD than you think. The transition is more about formalization and habit than it is about learning something entirely new.
 
-## When These Documents Are Missing
+#### When These Documents Are Missing
 
 Now consider what happens when specification documents don’t exist. Many teams find themselves in this situation when they start accelerating with AI.
 
@@ -610,11 +582,11 @@ If you’re working in a codebase with no ADRs, you have a system full of unexpl
 
 When you ask an agent to work in a codebase like this, it operates with the same incomplete picture. It reads the code, infers some of the reasoning, and makes implementation decisions based on what it can see. Sometimes that’s fine. Often, it’s a recipe for subtle breakage: the agent “helpfully” consolidates two authentication paths that were deliberately kept separate for compliance reasons, or introduces a synchronous call in a context that was asynchronous for performance reasons that aren’t obvious from the code. Code usually tells you the “what,” but lacks the “why”. This is also why starting SDD in an existing codebase is different from starting it in a greenfield project. When you begin writing specs for an existing system, one of the first things you discover is how much undocumented reasoning has accumulated. The specs you write become the records of that reasoning, rescued from the heads of whoever made those decisions and committed to a format that agents and future teammates can actually use. The value of that work extends well beyond any single AI-assisted task.
 
-# The Case for Spec-Driven Development
+### The Case for Spec-Driven Development
 
 The pragmatic argument for SDD is simple: agents produce better output when they have better input. But the benefits go beyond code quality. Two of the most valuable effects happen before the agent is even involved.
 
-## The Power of Learning by Writing a Spec
+#### The Power of Learning by Writing a Spec
 
 You’ve probably experienced this: you think you understand a problem, you sit down to write about it, and within two paragraphs you’ve discovered an assumption you hadn’t examined, a constraint you’d forgotten about, or a dependency you hadn’t considered. Explaining something forces you to understand it more deeply than you did before.
 
@@ -624,7 +596,7 @@ Writing a spec leverages this effect deliberately. When you sit down to describe
 
 There’s a professional skill dimension, too: engineers who regularly write specs get better at decomposing problems, spotting dependencies, and scoping work. These skills matter, regardless of whether AI is in the picture. The time it takes to write a spec isn’t time away from building. It’s time that compresses everything that follows: the implementation, the review, the corrections, the future extensions. Most engineers who adopt the habit report that they consistently complete tasks with a written spec faster endto-end than tasks without one, even accounting for the time spent writing. The clarity you gain in writing the spec is clarity you don’t have to recover through trial and error during implementation.
 
-## Uncovering Unclear Requirements with a Spec
+#### Uncovering Unclear Requirements with a Spec
 
 A related but different point is that specs also surface unclear requirements. What seems clear in conversation is often ambiguous when written down.
 
@@ -650,7 +622,7 @@ named. For the agent, that’s the difference between complete instructions and 
 
 Writing specs also reveals cross-functional dependencies that would otherwise only emerge mid-implementation. You can’t write a complete spec for adding OAuth2 authentication without running into questions that belong to Product (“what happens to existing accounts?”), Security (“what token lifetimes are acceptable under our compliance requirements?”), and Design (“what does the error state look like in the UI?”). Writing the spec forces you to recognize those dependencies and resolve them early, which, again, is much cheaper than discovering them after the code is written. This is why good teams often review specs collaboratively before implementation begins, just as they review designs and PRDs. A spec review has a different feel than a code review: you’re aligning on what will be built, not evaluating what has been built. That alignment is often the spec’s most valuable output, whether or not an AI agent ever touches the document.
 
-## The Economics of Writing Specs
+#### The Economics of Writing Specs
 
 The most common objection to writing specs is practical: “I don’t have time for this.” So let’s be precise about where the time actually goes. The cost of writing a spec is front-loaded and visible. When you sit down and write, you spend 20 minutes or 40 minutes or an hour producing a document before any implementation has started. That cost is real, and it feels like a delay.
 
@@ -672,7 +644,7 @@ There’s also a leverage asymmetry here. A spec written today doesn’t just se
 
 This doesn’t mean every task warrants writing a full spec. The right amount of investment scales with the stakes and complexity of the work. A fiveword task that’s genuinely trivial doesn’t need documentation. A feature that touches a public interface, has external dependencies, or will live in the codebase for years almost certainly pays back the investment in a spec many times over.
 
-## When SDD Is Not the Right Fit
+#### When SDD Is Not the Right Fit
 
 Everything in this chapter rests on an assumption I should make explicit:
 
@@ -690,9 +662,7 @@ What matters is what happens after the spike. Once you’ve explored enough to k
 
 The workflow looks like this: explore, then specify, then build. The spike answers the question “what should we build and how?” The spec captures those answers precisely. The implementation follows from the spec. Each phase has a different tool and a different mode of working, and trying to collapse them into one is where teams get frustrated with SDD. This also means that a spike that never produces a spec is a spike that never shipped, and that’s okay. Not every exploration leads to a production feature. But when one does, the transition from “we learned something” to “we’re building something” is the moment to write the spec. Skipping that step and going straight from spike to production code is how teams end up running prototype-quality systems in production, with no record of what they were supposed to do or why.
 
-# Specs as Durable Artifacts That Survive Tool
-
-## Changes
+### Specs as Durable Artifacts That Survive Tool Changes
 
 AI tools move fast. The tools you’re using today (as I write this in spring 2026, perhaps Cursor, GitHub Copilot, Claude Code) will look different in six months. New tools will emerge, existing ones will change their behavior, and APIs will shift. If you’ve worked with AI coding tools for even a year, you’ve already seen this.
 
@@ -704,19 +674,17 @@ A spec.md file in a Git repository is readable by any agent, tool, or engineer. 
 
 This matters in practice in several ways:
 
-## Tool migration
+#### Tool migration
 
 **When you switch from one AI coding tool to another, a specdriven codebase migrates cleanly. The new tool can read the same** spec.md **file that guided the original implementation and has the same understanding of intent as its predecessor.**
 
 **Without specs, the new tool has only the code to work from, and code is a lossy representation of intent.**
 
-## Onboarding
+#### Onboarding
 
-## When a new engineer (or a new agent session) joins a project, the codebase tells them what the system does. Specs tell them why: what constraints were in play, what alternatives were considered and rejected. That context is often what separates a contributor who moves confidently
+When a new engineer (or a new agent session) joins a project, the codebase tells them what the system does. Specs tell them why: what constraints were in play, what alternatives were considered and rejected. That context is often what separates a contributor who moves confidently **from one who breaks things while trying to help.**
 
-**from one who breaks things while trying to help.**
-
-## Evolution
+#### Evolution
 
 **Features change. When you extend or modify a feature months after it was implemented, the spec tells you what the original design intended and, critically, what constraints apply to the change. It prevents the slow erosion of intent that happens when each incremental change is made by someone who only understands the immediately preceding state of the code.**
 
@@ -724,7 +692,7 @@ ADRs are a good example of this durability. An ADR written when your team chose,
 
 In AI-native engineering, specs are the memory of the system. Code tells you what was built. Specs tell you what was intended and why. Both are necessary, and the spec is the one most teams neglect.
 
-## Specs and Organizational Knowledge
+#### Specs and Organizational Knowledge
 
 In most engineering teams, a lot of knowledge lives in the heads of specific people. The engineer who designed the payment flow knows why it’s structured the way it is. The platform engineer who chose the current message queue topology knows what alternatives they rejected and why. When those engineers move teams, go on leave, or leave the company, that knowledge either walks out the door with them or survives only in informal channels like Slack threads, collective memory, or the occasional wellintentioned README.
 
@@ -732,7 +700,7 @@ AI agents don’t have access to informal channels. They read what’s in the re
 
 Specs, when consistently written and maintained, turn tacit knowledge into explicit knowledge. They create a record of reasoning that’s available to every agent and every engineer who ever touches the codebase, regardless of who was in the room when the decisions were made. That matters more as teams grow, as codebases age, and as AI plays a larger role in development.
 
-## SDD and Human-in-the-Loop
+#### SDD and Human-in-the-Loop
 
 In [Link to Come], I examined failure modes that are specific to AI-assisted development: hallucination, confident wrongness, and the snowball effect that happens when an agent makes small wrong assumptions that compound over a long-running task. I established that human oversight isn’t optional:
 
@@ -742,21 +710,21 @@ Without a spec, reviewing AI output requires fully reconstructing the agent’s 
 
 The SDD workflow creates natural pause points for human review at each stage:
 
-## Spec review
+#### Spec review
 
 **Before implementation begins, the human reviews and approves the spec. This is the highest-leverage checkpoint.**
 
 **Catching a misunderstanding here costs minutes; catching it in code costs hours.**
 
-## Plan review
+#### Plan review
 
-## Once the agent has read the spec and produced an implementation plan, the human reviews the plan. Does the approach make sense? Does it respect the constraints? Are there edge cases the agent missed?
+Once the agent has read the spec and produced an implementation plan, the human reviews the plan. Does the approach make sense? Does it respect the constraints? Are there edge cases the agent missed?
 
-## Implementation review
+#### Implementation review
 
 **After the agent writes code, the human verifies it against the spec’s acceptance criteria. Does the code actually do what the spec says it should?**
 
-## Iteration
+#### Iteration
 
 **When something doesn’t match, the human updates the spec (if the spec was wrong) or the implementation (if the code was wrong). The spec remains the source of truth.**
 
@@ -772,17 +740,17 @@ Figure 2-2 shows the full SDD loop, including its human checkpoints.
 
 Figure 2-2. Caption to come
 
-## Why Engineers Resist Writing Specs
+#### Why Engineers Resist Writing Specs
 
 If writing specs is so useful, why do most engineers avoid it? The resistance is real and has recognizable causes:
 
-## The blank-page problem
+#### The blank-page problem
 
 **Coding has a natural on-ramp: you open a file, you write a function signature, and the momentum builds. Writing a spec starts with a blank document and a question you don’t yet know how to answer. The entry cost feels higher. In practice, a spec template with a few standard headings eliminates most of the blank-page friction: you’re filling in sections, not inventing a structure from nothing. A minimal template might just be:**
 
 \## Goal **(What does success look like?)**
 
-## ## Constraints (What must the implementation respect?)
+\## Constraints (What must the implementation respect?)
 
 \## Acceptance Criteria **(How will you verify it’s done?)**
 
@@ -790,7 +758,7 @@ If writing specs is so useful, why do most engineers avoid it? The resistance is
 
 **Most SDD frameworks (covered in [Link to Come]) solve this for you by providing well-tested templates as starting points, so you don’t need to design your own format from scratch.**
 
-## The “coding is faster” illusion
+#### The “coding is faster” illusion
 
 **It feels faster to start prompting than to write a document first. But, as covered in the economics section, the illusion breaks down over the full task. Slower to start means faster to finish.**
 
@@ -798,55 +766,45 @@ The cultural bias toward action
 
 **In many engineering cultures, “moving fast” and “shipping” are the virtues, and anything that looks like process or documentation is suspect. This is a reasonable response to the specific failure mode of excessive process, where bureaucratic overhead adds delay without adding value. But this approach generalizes too broadly. The cure for bad process isn’t no process; it’s the right-sized process. A 15- minute spec is right-sized for most nontrivial features.**
 
-## The documentation hangover
+#### The documentation hangover
 
-## Engineers who’ve lived through projects where documentation was mandated, totally unused, and perpetually out of date have a visceral reaction when they’re told to “write more documents.” SDD specs are different: they’re short, they’re used immediately (by the agent that reads them), and they go stale visibly (you notice fast when the code diverges). They’re closer to a working note than a
+Engineers who’ve lived through projects where documentation was mandated, totally unused, and perpetually out of date have a visceral reaction when they’re told to “write more documents.” SDD specs are different: they’re short, they’re used immediately (by the agent that reads them), and they go stale visibly (you notice fast when the code diverges). They’re closer to a working note than a **compliance document.**
 
-**compliance document.**
-
-## The maintenance burden
+#### The maintenance burden
 
 **Even engineers who see the value will ask: “Who updates the spec when requirements change midsprint?” That’s a fair question. A spec that’s accurate on day one and stale by day ten is a liability. The short answer: a spec update belongs in the same pull request as the corresponding code change, and the cost is typically five to ten minutes. The longer answer, including how to detect drift and when to refactor versus append, is in [Link to Come].**
 
 The reframe that tends to work best is this: a spec isn’t documentation you write after you understand something. It’s the thinking that you do to understand something. The output is a document; the value is the clarity you develop while producing it. Once that shift lands, the resistance usually softens, because engineers generally enjoy thinking clearly about hard problems. The spec is just a tool for doing that more deliberately.
 
-# Plan Mode: The Bridge Between Vibe Coding
-
-## and SDD
+### Plan Mode: The Bridge Between Vibe Coding and SDD
 
 Most engineers who start working with AI coding tools naturally gravitate toward vibe coding: describing what you want conversationally, letting the agent write code, and iterating from the output. As you saw earlier, this works for small tasks but breaks down for anything complex. Full SDD sits at the other end: it’s a structured process where you write a specification document before any implementation begins, maintain it alongside the code, and use it as the source of truth for verification. It’s more reliable and more scalable, but requires a different discipline–one that takes some getting used to if you’ve been working conversationally. Between vibe coding and full SDD, there’s a practical middle ground that most engineers can adopt immediately, with minimal friction: planning
 
 before executing. The concept is simple: Before you ask the agent to write any code, ask it to tell you what it plans to do. Describe the task, and instead of saying “do this,” say “describe how you would approach this.” Review the plan. Verify that the agent has understood the task correctly. Point out anything it missed or got wrong. Then, and only then, should you ask it to execute. This planning phase can be as lightweight as a conversation or as formal as a written document. The key is the separation: you’re asking the agent to reason and plan before it acts, rather than acting and reasoning simultaneously.
 
-## Plan Mode in Practice
+#### Plan Mode in Practice
 
 Multiple tools implement this pattern explicitly as Plan Mode. When you enable it, prompting the agent doesn’t trigger any file edits. Instead, the agent describes its intended approach: which files it will modify, what changes it plans to make, and how it intends to structure the solution. You review the plan, ask follow-up questions or make corrections, and then switch to execution mode when you’re satisfied.
 
 This is a small workflow change with outsized results. The most common source of wasted time in AI-assisted development isn’t bad code: it’s code that solves the wrong problem because it’s built on a misunderstanding of the task. Plan Mode surfaces that misunderstanding before any code is written. The cost of the correction is the time it take to update the prompt; without it, the cost would include reviewing the generated code, understanding what went wrong, and potentially starting over. Consider what a Plan Mode interaction might look like. You ask your tool: “Add pagination to the /api/orders endpoint. The frontend is already expecting a cursor-based pagination API.” The agent, in Plan Mode, responds with something like:
 
-## I’ll add cursor-based pagination to the GET /api/orders endpoint. My plan:
+> I’ll add cursor-based pagination to the GET /api/orders endpoint. My plan:
 
 1. Update src/routes/orders.ts to accept optional cursor and limit query parameters
 
 2. Modify the database query in src/services/orderService.ts to use a WHERE clause on the cursor field rather than OFFSET
 
-3. Update the response shape to include nextCursor and
-
-## hasMore fields
+3. Update the response shape to include nextCursor and hasMore fields
 
 4. Update the TypeScript types in src/types/api.ts
 
-5. Add tests for cursor pagination in
+5. Add tests for cursor pagination in tests/routes/orders.test.ts
 
-## tests/routes/orders.test.ts
-
-## One question: should cursor be based on the order ID (opaque, stable) or the createdAt timestamp (sortable but potentially duplicable)? I’ll
-
-assume ID-based unless you specify otherwise.
+> One question: should cursor be based on the order ID (opaque, stable) or the createdAt timestamp (sortable but potentially duplicable)? I’ll assume ID-based unless you specify otherwise.
 
 Now you can review this plan before a single line of code is written. You notice that the agent has correctly identified the cursor-versus-offset approach, has asked a useful clarifying question about the cursor field, and is planning to update the types and tests. Maybe you spot that it forgot to include updating the API documentation. Maybe the cursor question reveals an assumption you need to resolve. Either way, you correct it now, at the cost of a sentence or two, rather than after it writes 200 lines of code.
 
-## Plan Mode and Spec-Driven Development
+#### Plan Mode and Spec-Driven Development
 
 Plan Mode is not SDD. It has two important limitations. First, the plan the agent produces isn’t a persistent spec document; it’s a transient artifact of a single conversation. When the session ends, that plan is gone. If a teammate picks up the task later, the plan won’t be there to inform them. Second, and more importantly, Plan Mode answers the question of how to build something, not what to build. The agent takes your description at face value and proposes an implementation approach. It doesn’t question whether your description is complete, whether the requirements are coherent, or whether you’ve considered the right constraints. A plan for “add authentication to the admin panel” will tell you which files to change and which libraries to use, but it won’t surface the dozen questions about token lifetimes, session handling, and error states that writing a spec document forces you to answer. You need a way to clarify what you’re building before you define how to build it. That’s what a spec provides. Plan Mode is the best first step toward SDD for engineers who aren’t there yet. It builds the habit of reviewing intent before implementation and trains you to notice when the agent’s understanding doesn’t match yours, a skill that carries over directly into spec writing. It also produces tangible value immediately, with no process overhead.
 
@@ -858,11 +816,11 @@ spec.md file before the conversation begins. Over time, the spec will becomes yo
 
 Figure 2-3. Caption to come
 
-## Three Levels of SDD Maturity
+#### Three Levels of SDD Maturity
 
 SDD isn’t a binary switch you flip. It’s a practice you build toward, and the value accumulates at every stage. Teams move through different levels of maturity as they invest more in SDD, and each level is useful on its own. You don’t need to reach the third level before you get value from the first. Understanding these levels helps you know where you are and where to go next.
 
-## 1. Spec-First: Writing Specs Before Implementation
+##### 1. Spec-First: Writing Specs Before Implementation
 
 The first level of SDD maturity (I’ll call it spec-first) is the most accessible: you write a specification before any agent writes any code. The spec doesn’t have to be long or formal. It doesn’t require a template or a framework. You just need to answer three questions before implementation begins:
 
@@ -876,11 +834,11 @@ A spec that answers these three questions clearly is enough to eliminate most of
 
 The discipline here is writing the spec before you start the agent, not after the first draft comes back and you’re trying to figure out why it’s wrong. The habit to build is: task arrives, write spec, then prompt.
 
-## When to apply
+#### When to apply
 
 Use spec-first for any task that will take more than 30 minutes of agent time, any change to a public interface, any feature with nonobvious constraints, and anything that touches shared infrastructure. Tasks that are truly simple and self-contained, like “rename this function” or “add a docstring to this file” don’t always need a spec. A good rule of thumb: if you’d want a human teammate to ask you clarifying questions before starting, write a spec.
 
-## A minimal spec-first spec
+#### A minimal spec-first spec
 
 I’ll go much deeper on spec writing in [Link to Come] and [Link to Come], but here’s a minimal example to make the concept concrete. Suppose you’re adding rate limiting to an API endpoint.
 
@@ -902,7 +860,7 @@ A minimal spec-first spec might look like this:
 
 This spec took maybe ten minutes to write. It answers the three core questions. It also explicitly states what’s out of scope, which prevents the agent from “helpfully” doing more than you asked.
 
-## 2. Spec-Anchored: Keeping Specs During Evolution
+##### 2. Spec-Anchored: Keeping Specs During Evolution
 
 The second level of SDD maturity introduces a different challenge: maintaining specs over time.
 
@@ -912,13 +870,13 @@ The second level of SDD maturity, spec-anchored development, means treating the 
 
 this: you update the spec first, then change the code to match. The spec is always one step ahead of the implementation.
 
-## Why this matters for agents
+#### Why this matters for agents
 
 When an agent is asked to extend or modify a feature, it needs to understand the original intent. Without a maintained spec, the agent reads the code and infers your intent. Code inference is imperfect: it tells you what the code does, but not why it does it that way, what constraints shaped it, or what alternatives were considered and rejected. A maintained spec provides all of that context explicitly.
 
 Consider the difference between asking an agent to “extend the authentication feature” with and without a spec. Without a spec, the agent reads the implementation, sees JWT tokens, and produces code that extends the JWT pattern. It can’t know that the original design chose JWT specifically to stay stateless for horizontal scaling, or that there’s a constraint against adding shared state. With a maintained spec, those constraints are explicit and the agent can respect them.
 
-## In practice
+#### In practice
 
 Spec-Anchored means checking your specs into version control as firstclass artifacts, typically in a specs/ or docs/specs/ directory, or colocated with the code they describe (like spec.md in the feature’s directory). When a feature changes, the spec changes in the same PR. Code review includes reviewing the spec update. A PR that modifies a feature without touching its spec is a warning sign: either the change is so trivial it doesn’t warrant a spec update, or the spec is being left to drift. This workflow change is smaller than it sounds. In most cases, updating a spec when you change a feature takes five to ten minutes. The spec update forces you to articulate, in plain language, what’s changing and why. That’s useful not just for future readers, but for you right now. It’s a forcing function for clear thinking about the change you’re making.
 
@@ -926,25 +884,23 @@ For teams that practice code review, the spec update belongs in the same review 
 
 Treating a stale spec as a form of technical debt is the right mental model. Like dead code, commented-out sections, or outdated READMEs, a spec that no longer reflects the current behavior is a liability: it misleads anyone who reads it, including agents. Keeping specs current is part of keeping the codebase healthy. [Link to Come] covers practical patterns for maintaining specs over time, including how to detect drift and when to refactor versus append.
 
-## 3. Spec-as-Source: The Spec as Primary Artifact
+##### 3. Spec-as-Source: The Spec as Primary Artifact
 
 The third level of SDD maturity is the most ambitious, and it represents a fundamental shift in how software development is organized: the spec becomes the primary artifact, and code becomes a derived artifact from it. In spec-as-source development, you don’t start with code and document it afterward or maintain the spec alongside it. You start with the spec, refine it until it’s complete and unambiguous, and then generate the implementation from it. When you need to change the feature, you change the spec. When you need to understand the feature, you read the spec. The code is almost secondary: it’s the output of the process, not the center of it.
 
-## What spec-as-source requires
+##### What spec-as-source requires
 
 Specs at this level need to be precise enough that an agent can produce a correct, complete implementation without much iteration. They need clear acceptance criteria that can be tested automatically and enough structural clarity that the agent can decompose the spec into tasks without guidance.
 
 This is hard to do consistently, and not every team or feature needs to reach it. Most production systems will operate at the Spec-First or Spec-Anchored level for most features.
 
-## The philosophical shift Spec-as-source takes the principle from
-
-earlier in this chapter–that specs encode intent and intent is durable–to its logical conclusion. If your specifications are complete and correct, the implementation is recoverable. If your implementation is complete but your intentions aren’t written down anywhere, you’ve built something you can’t reliably evolve.
+The philosophical shift Spec-as-source takes the principle from earlier in this chapter–that specs encode intent and intent is durable–to its logical conclusion. If your specifications are complete and correct, the implementation is recoverable. If your implementation is complete but your intentions aren’t written down anywhere, you’ve built something you can’t reliably evolve.
 
 As of this writing, no well-recognized tool implements spec-as-source effectively on larger codebases. The pattern remains theoretical: it has not been tested against real-world codebases on a meaningful scale. The core critique is that informal specs precise enough to generate correct implementations without iteration start to resemble formal specifications, which carry their own well-documented adoption problems. Writing a spec at that level of precision can become as costly as writing the code itself, which undermines the productivity argument for the approach. For now, spec-as-source is worth understanding as a direction, but not as a practice you should adopt today. If and when the tooling matures enough to close the gap between natural-language specs and reliable code generation, this level will become practical. Until then, spec-first and spec-anchored development deliver the vast majority of the value. Figure 9-4 summarizes the three maturity levels.
 
 Vertical stack or staircase shape with three labeled levels from bottom to top: Level 1 “Spec-First” (description: “Write a spec before implementation begins; agent implements against it”), Level 2 “Spec-Anchored” (description: “Spec lives in the repo; evolves with the code; checked into version control”), Level 3 “Spec-as-Source” (description: “Spec is the primary artifact; code is generated from it”). An arrow or staircase visual suggests progression upward. Style: clean, minimal technical diagram, black on white, suitable for a technical book.
 
-## What Good Specs Look Like
+#### What Good Specs Look Like
 
 [Link to Come] goes deep on spec writing, including patterns for acceptance criteria, how to handle constraints and nongoals, and how to structure specs for different task types. But before closing this chapter, let me make the concept concrete with a brief example. “Write a spec” is advice that’s easy to agree with in the abstract–and hard to act on without a model to follow.
 
@@ -952,7 +908,7 @@ A bad spec is one that leaves the agent room to guess. A good spec is one that m
 
 Here’s a bad spec:
 
-## Add a caching layer to improve performance.
+> Add a caching layer to improve performance.
 
 And here’s a better version:
 
@@ -974,7 +930,7 @@ This is the practical meaning of “garbage in, garbage out” for specs: the mo
 
 Both examples here are backend API tasks, but the same format (Goal, Constraints, Acceptance Criteria, Out of Scope) applies across all sorts of task types, like UI features, data migrations, infrastructure changes, and refactors. The specific constraints and acceptance criteria change, but the structure stays the same. [Link to Come] covers how to adapt the format for common patterns, including how to write testable acceptance criteria, express constraints without overspecifying implementation details, and handle specs for changes to existing systems.
 
-## Summary
+### Summary
 
 Spec-Driven Development addresses the fundamental challenge of AI-assisted engineering: that agents resolve ambiguity silently instead of asking for clarification. Writing specifications before implementation gives both you and the agent an unambiguous target, reducing the costly cycle of misalignment and correction.
 
