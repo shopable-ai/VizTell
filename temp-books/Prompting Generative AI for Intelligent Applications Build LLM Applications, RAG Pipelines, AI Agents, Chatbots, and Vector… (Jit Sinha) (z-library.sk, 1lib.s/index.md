@@ -4,21 +4,18 @@
 
 <article epub:type="titlepage">
 
-Prompting Generative\
-AI for Intelligent\
-Applications
-=====================
+# Prompting Generative AI for Intelligent Applications
 
 ![](assets/line.jpg)
 
 *Build LLM Applications, RAG Pipelines, AI Agents,\
 Chatbots, and Vector Database Workflows\
 Faster with Prompt Engineering*
-===================================================
+---
 
 ![](assets/line.jpg)
 
-# Jit Sinha
+**Jit Sinha**
 
 ![](assets/logo.jpg)
 
@@ -50,72 +47,24 @@ N1 7AA, United Kingdom
 
 **ISBN (E-BOOK):** 978-81-69646-09-3
 
-**Scan the QR code to explore our entire catalogue**
 
-![](assets/cqr.jpg)
+
+
 
 [www.orangeava.com](http://www.orangeava.com)
 
 </article>
 
-<article epub:type="frontmatter">
 
-# Get a Free eBook
-
-We hope you’re enjoying your recent book purchase! Your feedback is incredibly valuable to us and helps other readers discover books that truly make a difference.
-
-If you found this book useful or enjoyable, we’d greatly appreciate it if you could leave a short review with a 5-star rating on Amazon. Your review supports our work and allows us to reach more learners worldwide.
-
-As a thank-you, we’re happy to offer you a **free digital copy of this book** plus a **30% discount code** for your next purchase on our official websites:
-
-**[www.orangeava.com](http://www.orangeava.com)**
-
-**[www.orangeava.in](http://www.orangeava.in)** (For the Indian Subcontinent).
-
-![](assets/tick.jpg) **Here's how:**
-
-Leave your review on Amazon, take a screenshot of the confirmation or use the following link to submit the claim and email it to **<info@orangeava.com>.** Once received the required detail, we will send your rewards within 24 hours, **along with one month free subcription to the book on** **AVA SkillShelf!**
-
-**Claim Form**\
-<https://rebrand.ly/4d2477>
-
-Thank you for your support—it truly means a lot to us.
-
-</article>
 
 <article epub:type="frontmatter">
 
-# Enjoy 1 Month of Free Access to AVA SkillShelf!
-
-The future belongs to lifelong learners. With AVA SkillShelf, you go beyond reading books and start building real, job-ready skills curated by industry experts.
-
-Your membership unlocks **200+ learning products** covering AI, Cloud, Python, Cybersecurity, Data Science, DevOps, and more—all in one platform. Our bestselling technical books are transformed into structured courses designed for practical, real-world application.
-
-Learn directly from experienced professionals and published authors, with no filler—just actionable insights. Earn **verified digital certifications** to strengthen your CV, LinkedIn profile, and professional credibility.
-
-Learn anytime, anywhere, on any device, at your own pace. Ideal for students, professionals, career switchers, and tech leaders.
-
-For full access to all current and future courses, choose our **Annual Membership**. Simply scan the QR to get started!
-
-**For 1 month Free access, simply refer to the steps on the previous page titled:\
-Get a Free ebook!**
-
-![](assets/skill.jpg)
-
-<https://www.avaskillshelf.com/>
-
-</article>
-
-<article epub:type="frontmatter">
-
-Downloading the code\
-bundles and colored images
-==========================
+## Downloading the code bundles and colored images
 
 Please follow the link or scan the QR code to download the\
 ***Code Bundles and Images*** of the book:
 
-# <https://github.com/ava-orange-education/Prompting-Generative-AI-for-Intelligent-Applications>
+<https://github.com/ava-orange-education/Prompting-Generative-AI-for-Intelligent-Applications>
 
 ![](assets/qr.jpg)
 
@@ -126,7 +75,7 @@ The code bundles and images of the book are also hosted on\
 
 In case there’s an update to the code, it will be updated on the existing GitHub repository.
 
-# Errata
+## Errata
 
 We take immense pride in our work at **Orange Education Pvt Ltd** and follow best practices to ensure the accuracy of our content to provide an indulging reading experience to our subscribers. Our readers are our mirrors, and we use their inputs to reflect and improve upon human errors, if any, that may have occurred during the publishing processes involved. To let us maintain the quality and help us reach out to any readers who might be having difficulties due to any unforeseen errors, please write to us at :
 
@@ -138,7 +87,7 @@ Your support, suggestions, and feedback are highly appreciated.
 
 <article epub:type="dedication">
 
-# Dedicated To
+## Dedicated To
 
 *Ma,*
 
@@ -154,7 +103,7 @@ Your support, suggestions, and feedback are highly appreciated.
 
 <article epub:type="frontmatter">
 
-# About the Author
+## About the Author
 
 **Jit Sinha** is an accomplished Enterprise Architect with over 15 years of experience in designing and delivering enterprise-scale technology solutions across cloud computing, data platforms, analytics, and artificial intelligence. Currently, working with a leading multinational technology organization, he specializes in building scalable, secure, and practical architectures that help businesses address complex challenges using modern technologies.
 
@@ -170,7 +119,7 @@ Through this book, Jit aims to empower readers to move beyond theory, and confid
 
 <article epub:type="frontmatter">
 
-# About the Technical Reviewers
+## About the Technical Reviewers
 
 **Mainak Saha** is a technology leader with more than 20 years of experience architecting large-scale platforms across wealth management, trading, data, cloud, and artificial intelligence. He currently serves as a Principal Architect at Morgan Stanley, where he has led major initiatives in Generative AI adoption, enterprise AI platforms, and modernization across wealth management technology.
 
@@ -190,7 +139,7 @@ Beyond her corporate responsibilities, Shruti serves as a judge and coach for in
 
 <article epub:type="frontmatter">
 
-# Acknowledgements
+## Acknowledgements
 
 Writing this book has been a meaningful and fulfilling journey. I would like to express my sincere gratitude to everyone who supported and encouraged me throughout this process.
 
@@ -206,7 +155,7 @@ Finally, I thank every reader who chooses this book as part of their learning jo
 
 <article epub:type="preface">
 
-# Preface
+## Preface
 
 Generative AI is transforming the way we build software, automate work, and interact with technology. From intelligent chat assistants and copilots to document understanding systems and autonomous agents, AI is no longer limited to research labs. It is becoming a practical tool that professionals across industries can use to improve productivity, solve problems faster, and create new digital solutions. In a highly competitive job market, the ability to understand and apply Generative AI is quickly becoming an important skill that helps individuals stay relevant, adapt faster, and create higher value in their roles.
 
@@ -298,35 +247,17 @@ This chapter provides project ideas that allow you to apply everything learned i
 
 <article epub:type="frontmatter">
 
-# DID YOU KNOW
-
-Did you know that Orange Education Pvt Ltd offers eBook versions of every book published, with PDF and ePub files available? You can upgrade to the eBook version at [**www.orangeava.com**](http://www.orangeava.com) and as a print book customer, you are entitled to a discount on the eBook copy. Get in touch with us at: **<info@orangeava.com>** for more details.
-
-At **[www.orangeava.com](http://www.orangeava.com)**, you can also read a collection of free technical articles, sign up for a range of free newsletters, and receive exclusive discounts and offers on Books and eBooks.
-
-# PIRACY
+## PIRACY
 
 If you come across any illegal copies of our works in any form on the internet, we would be grateful if you would provide us with the location address or website name. Please contact us at **<info@orangeava.com>** with a link to the material.
-
-# ARE YOU INTERESTED IN AUTHORING WITH US?
-
-If there is a topic that you have expertise in, and you are interested in either writing or contributing to a book, please write to us at [**business@orangeava.com**](mailto:business@orangeava.com). We are on a journey to help developers and tech professionals to gain insights on the present technological advancements and innovations happening across the globe and build a community that believes Knowledge is best acquired by sharing and learning with others. Please reach out to us to learn what our audience demands and how you can be part of this educational reform. We also welcome ideas from tech experts and help them build learning and development content for their domains.
-
-# REVIEWS
-
-Please leave a review. Once you have read and used this book, why not leave a review on the site that you purchased it from? Potential readers can then see and use your unbiased opinion to make purchase decisions. We at Orange Education would love to know what you think about our products, and our authors can learn from your feedback. Thank you!
-
-For more information about Orange Education, please visit **[www.orangeava.com](http://www.orangeava.com)**.
 
 </article>
 
 <article epub:type="bodymatter">
 
-# CHAPTER 1
+## CHAPTER 1: Discover the GenAI Revolution from Hype to Real Impact
 
-# Discover the GenAI Revolution from Hype to Real Impact
-
-# Introduction
+### Introduction
 
 Welcome to an exciting journey into a world where machines can create, write, design, and think in ways that once had seemed impossible.
 
@@ -344,7 +275,7 @@ Before diving into the details of this chapter, let us first look at the bigger 
 
 Let us begin this journey together and discover how this technology is transforming our future.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -370,7 +301,7 @@ In this chapter, we will cover the following topics:
 - A Day in the Life with Generative AI
 - What You Will Learn in This Book
 
-# The Evolution of AI
+### The Evolution of AI
 
 Every powerful technology has an origin story. The smartphone in your pocket today, began as a room-sized computer decades ago. The internet you use every minute, started as a military communication experiment. Understanding where something comes from helps you see where it is going and why it matters now.
 
@@ -386,7 +317,7 @@ You may have heard about tools like ChatGPT, Gemini, or Claude that can write em
 
 In this section, you will explore these three stages in that journey. First, you will look at systems that followed strict if-then rules. Then you will explore how machines began learning from examples. Finally, you will discover how systems gained the ability to create entirely new content.
 
-# Rule-Based Systems
+#### Rule-Based Systems
 
 Imagine using a GPS device that only shows one fixed route from a preloaded map. If a new road opens or traffic conditions change, it cannot adjust. Early intelligent systems worked in a similar way. They followed a strict set of instructions. If a situation was not part of that set, the system would not know what to do.
 
@@ -394,7 +325,7 @@ These early systems were hardcoded. A virtual assistant, for example, might unde
 
 This kind of system worked for simple, specific tasks but could not handle change or new situations. That made it less useful in real life. Everything had to be programmed step by step, creating rigid systems that could not adapt.
 
-# Machine Learning
+#### Machine Learning
 
 As more data became available, a new method emerged. Instead of manually writing every rule, systems began to learn from examples. This marked a fundamental shift in how machines could work. They no longer needed explicit instructions for every possible situation. They could find patterns in data and make decisions based on what they had learned.
 
@@ -402,7 +333,7 @@ This learning approach led to practical tools such as spam filters, voice assist
 
 These systems were better at handling complex tasks, adjusting to new information, and improving over time. They could adapt to changes without needing a programmer to rewrite their rules. This made them far more practical and useful in real world situations.
 
-# Generative AI
+#### Generative AI
 
 The third stage represents the creative leap. Tools like ChatGPT, Claude, and Gemini that you might have heard about or tried, are examples of Generative AI, systems that can create entirely new content rather than just analyzing the existing information.
 
@@ -418,7 +349,7 @@ Together, these three stages show how you have moved from rigid rule followers t
 
 Can you think of a tool in your daily life that evolved from doing one thing to doing many things? Your smartphone used to be just for calling, now it is a camera, computer, GPS, and much more. This is similar to how intelligent systems evolved through these three stages.
 
-# Understanding the AI Landscape
+### Understanding the AI Landscape
 
 We have just seen how intelligent systems evolved over time, from simple rule-following machines to creative systems that can generate new content. Now, let us step back and look at the bigger picture. Where does Generative AI fit in today’s world of intelligent technology?
 
@@ -426,7 +357,7 @@ Think of Artificial Intelligence as a large family. At the broadest level, you h
 
 In this section, let us walk through these different layers. We will start from the outermost idea of Artificial Intelligence and move inward through machine learning and deep learning, finally arriving at Generative AI and understanding what makes it special.
 
-# Definition of Artificial Intelligence
+#### Definition of Artificial Intelligence
 
 Artificial Intelligence, or AI, is a term that covers any system that can perform tasks we usually associate with human intelligence. These tasks include recognizing what people say, answering questions, translating text from one language to another, understanding pictures, and making smart decisions using available information.
 
@@ -436,7 +367,7 @@ For example, a basic customer service bot might respond to “What are your hour
 
 These systems were useful for basic tasks, such as checking spelling, calculating numbers, or filtering out spam. Even though they were not very smart, they helped build the first generation of digital assistants and automated tools.
 
-# The Role of Machine Learning and Deep Learning
+#### The Role of Machine Learning and Deep Learning
 
 As computing power improved and data became more available, developers started building smarter systems. Instead of writing rules for every possible case, they created systems that could learn from examples. This approach is called Machine Learning.
 
@@ -446,7 +377,7 @@ Deep learning takes this idea even further. It uses many layers of connected pro
 
 Deep learning has made it possible to build tools that can recognize faces in pictures, translate spoken words in real time, write captions for videos, and much more. It brought a huge jump in accuracy and allowed intelligent systems to tackle much more complex tasks than ever before.
 
-# Positioning Generative AI in the AI Landscape
+#### Positioning Generative AI in the AI Landscape
 
 At the very center of this intelligent system family is Generative AI. This is where all the advances in machine learning and deep learning come together to create something fundamentally new.
 
@@ -468,13 +399,13 @@ Look at *Figure 1.2*. Notice how each layer builds on the previous one. This is 
 
 Understanding this layered structure helps us see why Generative AI is such a big deal. It is not a separate branch of technology. It is the latest and the most creative outcome of how intelligent systems have grown over time. It represents decades of progress, with each layer adding new capabilities and opening new possibilities.
 
-# Welcome to Generative AI
+### Welcome to Generative AI
 
 Now that you understand where Generative AI fits in the bigger family of intelligent systems, let us explore what makes it so special and different from everything that came before. At the core of all this progress is a technology that does more than recognize patterns or make predictions. It creates. This is Generative AI.
 
 In this section, you will explore what makes Generative AI different, how it stands apart from traditional systems, and how it works at a high level without going deep into technical details.
 
-# Understanding Generative AI
+#### Understanding Generative AI
 
 Think of a cook creating a new recipe. After years of tasting different dishes and understanding how flavors work together, they start creating their own unique combinations. They do not copy from a cookbook. They build the dish step by step, guided by experience and creativity. Generative AI works in a similar way.
 
@@ -482,7 +413,7 @@ It learns from large collections of examples such as text, images, music, or eve
 
 Unlike older systems that only classify data or give straightforward answers, Generative AI brings a new level of flexibility. It is already helping the writers draft content, designers experiment with visuals, and developers speed up their coding process. It is not just a productivity booster. It is a creative partner.
 
-# Generation versus Prediction
+#### Generation versus Prediction
 
 Let us explore a key difference at the heart of how Generative AI works: the difference between predicting and generating.
 
@@ -509,7 +440,7 @@ To understand this concept better, following tables gives a comparison between p
 
 This makes Generative AI ideal for tasks where flexibility and creativity matter, such as writing product descriptions, composing music, answering complex questions, or designing unique graphics. It transforms intelligent systems from decision makers into creators.
 
-# A High-Level Look at Generative AI
+#### A High-Level Look at Generative AI
 
 Think of a composer crafting a new melody. After years of listening to music and understanding different styles, they begin composing their own tune. They do not rely on sheer music. They build it one note at a time, guided by instinct and experience. Generative AI works in a similar way.
 
@@ -535,7 +466,7 @@ To understand this better, here is a simple overview of how Generative AI works 
 
 Try this right now: Type “The weather today is” in your phone’s notes app, and see what your keyboard suggests. That is prediction. Now imagine, if instead of just suggesting the next word, it could write an entire weather report for your city. That would be generation.
 
-# Real World Applications of Generative AI
+### Real World Applications of Generative AI
 
 Understanding what Generative AI is and how it works is just the beginning. The real excitement starts when you see how it is being used in the real world, and you might be surprised by how many places you will find it.
 
@@ -543,7 +474,7 @@ Generative AI is not just a research concept or something used only by tech comp
 
 In this section, you will look at how Generative AI is being applied in real scenarios. First, you will explore how it generates different types of content such as text, images, code, and voice. Then you will see how various industries are adopting it to solve practical problems. Finally, you will look at familiar tools and platforms that already use Generative AI to make tasks easier for everyone.
 
-# Text, Image, Code, and Voice Generation
+#### Text, Image, Code, and Voice Generation
 
 Imagine being able to write a full article just by typing a few key points, or generating a new logo in seconds based on a short description. These are examples of what Generative AI can do across different types of content.
 
@@ -555,7 +486,7 @@ In software development, Generative AI is being used to write and complete a cod
 
 Generative AI can also create human-like voices in multiple languages and accents. It can read text aloud, imitate different tones, or even create custom voices for videos, games, and learning content. This is helpful in customer service, e-learning, and content creation across different regions.
 
-# Industry Use Cases
+#### Industry Use Cases
 
 Different industries are adopting Generative AI to improve efficiency, reduce costs, and open up new possibilities. It is no longer limited to experiments or pilot projects. From healthcare to law, from classrooms to marketing teams, Generative AI is being actively used to support professionals, automate repetitive work, and spark creativity.
 
@@ -573,7 +504,7 @@ Different industries are adopting Generative AI to improve efficiency, reduce co
 
 **Table 1.3:** Industry Use Cases
 
-# Examples of Everyday Tools Powered by GenAI
+#### Examples of Everyday Tools Powered by GenAI
 
 You may already be using Generative AI without realizing it. When your email suggests a complete reply, your camera app automatically enhances photos, or when a design tool helps you create layouts automatically, that is often powered by Generative AI.
 
@@ -592,7 +523,7 @@ These tools are built to be user-friendly. You do not need to be an expert to us
 
 Look at the industries mentioned in *Table 1.3*. Which one matches your field of work or study? Can you think of one specific task in your daily routine that Generative AI could help with? This exercise helps you see the practical applications in your own context.
 
-# Understanding Business Interest in Generative AI
+### Understanding Business Interest in Generative AI
 
 We have seen Generative AI in action across different industries and tools. But there is a bigger story here. Businesses are not just using these tools casually. They are making it a core part of their strategy. Let us understand why.
 
@@ -600,7 +531,7 @@ Think about the time when email first became common in offices. Initially, some 
 
 This section explores why organizations across sectors are rapidly embracing Generative AI. You will look at the specific benefits it brings in terms of efficiency, cost, and creativity. You will also examine current market trends and how companies are investing in this technology to prepare for the future.
 
-# Strategic Benefits and Efficiencies
+#### Strategic Benefits and Efficiencies
 
 Generative AI helps businesses do more work in less time. It makes content creation faster, speeds up decisions, and letthe teams focus on more important tasks.
 
@@ -614,7 +545,7 @@ Think about a small business owner who used to spend three hours every week writ
 
 Because of these practical benefits, businesses see Generative AI not just as a helpful tool, but as something that makes them faster, more scalable, and more creative. Companies that adopt it early often move ahead of their competitors in speed and quality.
 
-# Market Trends and Investment Landscape
+#### Market Trends and Investment Landscape
 
 Interest in Generative AI is growing rapidly around the world. Large tech companies are spending significant amounts on research and new products. Startups that focus on Generative AI are getting record amounts of funding. Companies in all industries are testing it and rolling it out across their operations.
 
@@ -636,7 +567,7 @@ For instance, a restaurant owner might use it to write daily specials descriptio
 
 The key is not replacing human judgment or creativity, but reducing time spent on repetitive tasks, so that you can focus on what truly requires your expertise and personal touch.
 
-# A Day in the Life with Generative AI
+### A Day in the Life with Generative AI
 
 After learning about what Generative AI is, and seeing how industries are adopting it, you might be thinking: this sounds powerful, but how does it actually fit into a regular person’s day? Not in a tech company or a research lab, but in your life, right now.
 
@@ -644,25 +575,25 @@ Here is the exciting part. You do not need to wait for years, or become a techni
 
 It is Monday morning, and instead of dreading your to-do list, you are actually excited about the day ahead. Here is how Generative AI quietly supports you without taking over.
 
-# Morning: Getting Organized
+#### Morning: Getting Organized
 
 Your phone buzzes with a gentle reminder. Your AI assistant has read through your emails overnight and created a simple summary: “5 emails need responses, 3 are just updates, and 1 is about the project deadline moving to Friday.” It even suggests quick replies for the simple ones, written in your usual style. You approve two responses, edit one to add a personal touch, and handle the important project as well as email yourself.
 
 While having breakfast, you ask your AI to help plan the meals of the week using the ingredients you already have at home. It suggests a mix of familiar comfort food and one new recipe to try. Shopping list? Done. You even get portion suggestions for your family size.
 
-# Work: Boosting Productivity
+#### Work: Boosting Productivity
 
 At work, you are preparing a presentation about improving customer service. Instead of starting with a blank slide, you give the AI your main points: “better response time, training staff, and using technology.” Within minutes, you have a clear outline with talking points. You spend your time refining the ideas and adding your team’s specific experiences, rather than struggling with structure.
 
 Your colleague asks for help writing a policy update. Together, you use AI to draft the initial version, making sure to review every line for accuracy and company tone. The AI handles the formal language structure while you focus on the actual policy details that matter.
 
-# Afternoon: Creative and Personal Tasks
+#### Afternoon: Creative and Personal Tasks
 
 During lunch break, you are helping your neighbour’s teenager with a school essay about environmental protection. The AI helps break down complex concepts into simple explanations and suggests how to organize the arguments. The student does the research and writing, but now has a clear roadmap to follow.
 
 Later, you are creating social media content for your friend’s small business, a local bakery. You describe their best products and the cozy atmosphere. The AI generates several caption options, from casual and fun, to more professional. Your friend picks the style they like and adds their own personal touches.
 
-# Evening: Family and Learning
+#### Evening: Family and Learning
 
 At home, your family is planning a weekend trip to a nearby city. You describe what you enjoy: good food, local culture, not too much walking. The AI suggests an itinerary with restaurant recommendations, cultural sites, and realistic timing. You research the suggestions, check reviews, and build your perfect family weekend.
 
@@ -682,7 +613,7 @@ This is not some distant future scenario. Every single example in this day can b
 
 Pick one task from this daily scenario that matches something you actually need to do this week. Try using any available AI tool like ChatGPT, Google Gemini, or others to help with that specific task. Start small, stay curious, and notice how it feels to have an intelligent assistant supporting your ideas rather than replacing them.
 
-# What You Will Learn in This Book
+### What You Will Learn in This Book
 
 You have just seen what is possible when you know how to work with Generative AI. Now, you might be wondering: how do I actually get from where I am now to living that kind of day? This is exactly what this book is designed to teach you.
 
@@ -692,7 +623,7 @@ This book follows the same kind of journey, but instead of learning to cook, you
 
 Let me walk you through what lies ahead so that you can see the path clearly.
 
-# Your Learning Journey in Four Phases
+#### Your Learning Journey in Four Phases
 
 **Phase 1: Building Your Foundation**
 
@@ -798,7 +729,7 @@ Let us continue this journey together.
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or interviews.
 
@@ -813,7 +744,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  How does data privacy become a concern in the context of Generative AI? What should developers or organizations do to protect users?
 10. Imagine a day in your life when you are using Generative AI tools regularly. What tasks would it help you with, and how would you balance automation with human judgment?
 
-# Points to Remember
+### Points to Remember
 
 - Generative AI is a branch of Artificial Intelligence that focuses on creating new content such as text, images, code, and audio by learning patterns from data.
 - Traditional AI systems often classify, recommend, or predict based on data. Generative AI, in contrast, generates new outputs that feel original and human-like.
@@ -826,7 +757,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Generative AI tools are already part of many people’s daily lives, helping with emails, presentations, coding, design, and even storytelling.
 - Understanding Generative AI is not about replacing humans, but about learning how to work alongside these systems to boost productivity, creativity, and problem-solving.
 
-# Further Reading
+### Further Reading
 
 If you are interested in exploring more about the basics of AI and Generative AI, these beginner-friendly resources will help you build a solid foundation:
 
@@ -856,11 +787,9 @@ If you are interested in exploring more about the basics of AI and Generative AI
 
 <article epub:type="bodymatter">
 
-# CHAPTER 2
+## CHAPTER 2: How Large Language Models Understand and Generate Text
 
-# How Large Language Models Understand and Generate Text
-
-# Introduction
+### Introduction
 
 Have you ever started typing “Happy…” and watched your phone suggest “birthday”? Or, begun writing an email only to see the perfect ending appear like magic? This happens because your phone has learned the patterns from millions of messages. It knows that after “Happy” comes “birthday” more often than “Tuesday” or “elephant.” Simple predictions, yet yields remarkable results.
 
@@ -876,7 +805,7 @@ By the end, the mystery disappears. What makes ChatGPT sound so human becomes cl
 
 Ready to see how Large Language Models (LLMs) actually think? Let us begin.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -911,7 +840,7 @@ In this chapter, we will cover the following topics:
   - Using Imagination to Grasp the Concept
   - Explaining the Process without Technical Jargon
 
-# Understanding Large Language Systems
+### Understanding Large Language Systems
 
 Think of the most knowledgeable person you know, someone who seems to have read everything and can discuss any topic with confidence. Now imagine that person could read and remember a thousand times more information, process it instantly, and help you with anything involving language, from writing emails to explaining quantum physics in simple terms. That is what the large language systems are designed to do.
 
@@ -925,7 +854,7 @@ These systems have become the superstars of AI, because they have cracked two pi
 
 As you can see in the figure, large language systems sit at the heart of today’s AI revolution. But what makes them so special? It comes down to the understanding of what “large” really means, and why focusing on language was such a breakthrough.
 
-# Exploring the Scale of Language Systems
+#### Exploring the Scale of Language Systems
 
 Imagine walking into the most incredible library you have ever seen. Instead of thousands of books, there are millions. Fiction, textbooks, newspapers, blogs, movie scripts, chat conversations, technical manuals, poetry, and even internet comments. Now picture someone who has actually read every single one and can instantly recall patterns, connections, and insights from all of them.
 
@@ -939,7 +868,7 @@ This is why a simple chatbot might only handle basic questions, while a large la
 
 **Personal Reflection:** Can you think of a time when talking to someone really knowledgeable changed how you understood a topic? Large language systems aim to be that knowledgeable person, available anytime you need them.
 
-# Focusing on Language as the Core Skill
+#### Focusing on Language as the Core Skill
 
 You just learned about the massive scale of these systems, how they process millions of books and use countless parameters to understand patterns. That scale is impressive, but it raises an important question: why did researchers choose to focus all that power on language specifically? Why not images, videos, or something else?
 
@@ -961,7 +890,7 @@ This is why language is not just a feature of these systems. It is their superpo
 
 But here is an interesting question: if these systems are so good with language, how do they actually read text? Do they see words the way you do? Let us find out.
 
-# Breaking Text into Tokens
+### Breaking Text into Tokens
 
 Now that you understand why language is so powerful, let us see how these systems actually read and process text. Here is something fascinating: unlike humans, these systems do not see full sentences the way you do. Instead, they break the text into smaller pieces before making a sense of it.
 
@@ -969,7 +898,7 @@ These smaller pieces are called tokens. Think of the tokens as the building bloc
 
 In the next parts, you will see what tokens actually are and how they help the system work faster and more accurately.
 
-# Turning Sentences into Smaller Parts
+#### Turning Sentences into Smaller Parts
 
 Think of a sentence like a long train. Before the system can understand where the train is going, it breaks it into coaches. Each coach is a smaller part of the sentence, sometimes a word, sometimes a part of a word, or even just a few letters.
 
@@ -985,7 +914,7 @@ Each piece is called a token. These are not always full words. Sometimes longer 
 
 By breaking everything into smaller parts, the system can manage text efficiently, compare patterns, and build replies that make sense.
 
-# A Simple Example to Understand Tokens
+#### A Simple Example to Understand Tokens
 
 Imagine you have a set of word cards spread out on a table. Each card contains a part of a word, a full word, or even a small group of letters. You want to build a sentence using these cards. You start picking them one by one, arranging them based on what makes sense.
 
@@ -999,7 +928,7 @@ This way of working helps the system deal with all kinds of inputs, whether shor
 
 Once the system has broken everything into tokens, it is ready to learn from those pieces and build knowledge, which you will explore next.
 
-# Training the System with Massive Data
+### Training the System with Massive Data
 
 You just learned how text is broken into tokens. Those tokens are like puzzle pieces waiting to be understood. But how does the system actually learn what these pieces mean and how they fit together? Just like people learn by reading, listening, and practicing, these systems also learn from examples, but on a much larger scale.
 
@@ -1007,7 +936,7 @@ The learning process involves going through huge collections of text, such as bo
 
 But how does this massive learning actually happen? Let us explore this fascinating process and discover why recognizing patterns is the secret behind the system’s intelligence.
 
-# Learning through Books, Articles, and Online Content
+#### Learning through Books, Articles, and Online Content
 
 Imagine a student preparing for a public speaking contest. Instead of practicing only with one book, they read stories, speeches, blogs, news articles, and even chat messages. With each new type of content, they get better at understanding tone, style, and structure. Over time, they can speak about many topics in different ways because they have seen so many examples.
 
@@ -1021,7 +950,7 @@ Large language systems learn in a remarkably similar way. During training, they 
 
 Here is what makes this approach so powerful: the goal is not to memorize facts, but to understand how language works. By seeing how words are used in different places and contexts, the system begins to learn how to build replies that sound natural, accurate, and helpful.
 
-# Recognizing Patterns and Frequency in Text
+#### Recognizing Patterns and Frequency in Text
 
 Say you hear the sentence “Nice to meet you” many times when people greet each other. After a while, you begin to expect it whenever someone is introduced. You are not memorizing a script. You are noticing a pattern. This is exactly how learning happens.
 
@@ -1033,7 +962,7 @@ This ability to recognize and learn from patterns is what gives the system its s
 
 Now that you understand how the system learns from examples, let us explore the exciting part: how it actually builds a reply, one piece at a time.
 
-# Generating Text: One Step at a Time
+### Generating Text: One Step at a Time
 
 You just saw how the system learns patterns from massive amounts of data. It knows which words usually appear together and how sentences are typically structured. But how does it use all that knowledge to actually create a reply? Here is where things get fascinating: this does not happen all at once. Instead, the system builds the response gradually, moving one small piece at a time.
 
@@ -1041,7 +970,7 @@ It is similar to how someone might compose a melody. They do not play the entire
 
 In this part, you will explore the process called autoregression and see how it helps the system decide what to say next. You will also discover how building a reply word by word makes the output feel more natural and flexible.
 
-# Using the Autoregression Process
+#### Using the Autoregression Process
 
 Imagine writing a sentence on a piece of paper, but doing it one word at a time without planning the full sentence in advance. You write the first word, think about what should come next, then choose another word based on how the sentence is shaping up. You repeat this process again and again until the sentence feels complete.
 
@@ -1059,7 +988,7 @@ This method allows the system to be remarkably flexible. It can create different
 
 **Try This Now:** Start writing a sentence, but stop halfway through: “The most interesting thing about today is…” Now pause and think about what word should come next. Notice how you consider multiple options, weigh them against the tone you want, and pick one that fits best. That mental process of “what comes next?” is exactly what autoregression does, but at lightning speed.
 
-# Building Responses Step by Step
+#### Building Responses Step by Step
 
 Let us watch this process in action. Suppose you type: “Tell me a joke about dogs.”
 
@@ -1081,7 +1010,7 @@ This is not random guessing. At every step, the system considers what it has wri
 
 Now that you have seen how the system builds replies one token at a time, let us explore how it keeps track of earlier parts of the conversation to make responses feel connected and natural.
 
-# Paying Attention to Context
+### Paying Attention to Context
 
 You just learned how the system builds responses one token at a time, carefully choosing each word based on what came before. But here is an important question: how does it remember what you said at the beginning of the conversation when it is building a response five minutes later? This ability to track earlier parts of the conversation is what makes AI responses feel connected and natural.
 
@@ -1097,7 +1026,7 @@ When the question is about why the loan was rejected, the model does not treat e
 
 But how does an AI system actually remember what you said earlier? Let us explore how the system keeps track of previous input and uses it to build better replies, especially when messages are related to each other.
 
-# Tracking Previous Input During a Conversation
+#### Tracking Previous Input During a Conversation
 
 Imagine you tell a friend, “I watched a movie last night,” and later they ask, “Did you like it?” You instantly know they are talking about the movie. You do not need them to say “the movie” again, because your brain remembers the earlier sentence.
 
@@ -1111,7 +1040,7 @@ Language systems follow a similar approach. When you type something, the system 
 
 But here is where it gets clever: the system does not treat all parts equally. Some words or phrases carry more meaning. For example, in a sentence like “Let us talk about solar power and wind power,” the words “solar” and “wind” are more important than “let us” or “talk.” The system learns to focus more on the meaningful parts. This helps it stay clear and focused when responding to follow-up messages.
 
-# Importance of Meaningful Flow
+#### Importance of Meaningful Flow
 
 Let us look at a simple example. You ask the system: “Tell me the capital of Japan.” It replies: “Tokyo is the capital of Japan.”
 
@@ -1123,13 +1052,13 @@ By holding on to useful information from earlier messages, the system can respon
 
 Now that you understand how the system tracks context, let us explore an important limitation: how much can it actually remember at once?
 
-# Understanding the Context Window
+### Understanding the Context Window
 
 You just saw how the system tracks earlier parts of a conversation to keep responses connected and meaningful. This sounds powerful, and it is. But here is something important to know: there is a limit to how much the system can hold in memory at one time. Just like humans cannot remember an entire book word for word, these systems also have a limit to how much previous text they can keep in memory while generating a reply.
 
 This limit is known as the context window. It defines how much recent input the system can pay attention to while preparing its response. In this part, you will explore what this limit means and what happens when a conversation becomes longer than what the system can handle at once.
 
-# Memory Limitations in a Conversation
+#### Memory Limitations in a Conversation
 
 Say you are reading a long article and someone asks you a question about a sentence you read twenty pages ago. Unless you go back and check, it is difficult to remember the exact line. In the same way, large language systems have a range of memory, and anything beyond that range is not available while creating a reply.
 
@@ -1149,7 +1078,7 @@ Let us make this practical. Imagine the model can only remember 100 tokens. If y
 
 **Try This Now:** Test this concept yourself! Next time you use any AI tool, start a conversation about your favourite movie. After 10 to 15 exchanges, suddenly ask “What movie were we discussing?” If the conversation gets long enough, you might see the AI struggle to remember, just like you might forget what someone said at the beginning of a very long phone call.
 
-# Managing Long Inputs and Important Details
+#### Managing Long Inputs and Important Details
 
 When working with longer inputs, it becomes helpful to repeat key details or keep the important parts closer to the final question. This way, the system can still see the most relevant information when generating a reply.
 
@@ -1159,13 +1088,13 @@ Knowing that there is a limit to memory helps you design better prompts. You can
 
 Now that you have learned how the system manages memory, let us move forward and see how the complete prompt to response cycle works, from input to output.
 
-# Understanding Prompts Leading to Responses
+### Understanding Prompts Leading to Responses
 
 You now understand how the system breaks text into tokens, learns patterns from massive data, builds responses one token at a time, and keeps track of context within its memory limits. All of these pieces come together every time you type something into a Generative AI tool. That typed message is called a prompt, and it is your way of starting the conversation or asking for a specific reply.
 
 A prompt can be a question, a sentence, or even just a few words. What makes this process fascinating is how the system takes that input, understands the meaning, and then produces a useful and thoughtful response. Let us see how this complete cycle works.
 
-# Starting with an Input to Trigger Output
+#### Starting with an Input to Trigger Output
 
 A prompt is like the starting point of a conversation. You give the system a few words or a sentence, and based on that, it begins to generate a reply. It does not need exact instructions. Even short or open-ended messages can lead to useful responses because the system has learned how to handle many types of input.
 
@@ -1175,7 +1104,7 @@ The system understands that you want a simple explanation. It will try to avoid 
 
 The important point here is that the system always starts by looking at your input and sets the direction based on that. It does not plan ahead. It creates the reply one part at a time, always guided by what came before.
 
-# Complete Cycle of Language Generation
+#### Complete Cycle of Language Generation
 
 Once the system receives your prompt, it uses everything it has learned, from language structure to sentence patterns, to start building the response. It looks at the first few tokens and chooses the next one based on what seems most likely. Then it does the same thing again and again, until the reply is complete.
 
@@ -1193,13 +1122,13 @@ Understanding this complete cycle, from prompt to final reply, helps you write b
 
 Now that you have followed the entire flow of how a reply is built from a prompt, let us see these systems in action with some real-world examples.
 
-# Seeing the System in Action
+### Seeing the System in Action
 
 So far, you have learned how large language systems are built, how they understand text, and how they generate replies. Now it is time to look at some real examples to see how all of these pieces come together.
 
 This part shows how the system behaves in different situations, such as writing, chatting, and coding. You will also discover where the system performs well and where it can sometimes face challenges. These examples will help you understand how to get the most out of the system and what to expect when using it in real-world scenarios.
 
-# Examples from Writing, Chat, and Code Support
+#### Examples from Writing, Chat, and Code Support
 
 Let us watch these systems in action across different tasks and see exactly how they handle various types of requests.
 
@@ -1241,7 +1170,7 @@ The system chose the modulo operator (%) because it has learned that this is the
 
 The system succeeds because it recognizes these situations as variations of patterns it has seen thousands of times before, then adapts the response to fit your specific request.
 
-# Strengths and Gaps in Real Scenarios
+#### Strengths and Gaps in Real Scenarios
 
 In day to day situations, large language systems perform impressively. They write emails, answer questions, fix grammar, translate languages, and help with programming. These tasks work because the system has learned patterns from millions of examples.
 
@@ -1251,7 +1180,7 @@ For example, if you ask about very recent events or private data, the system mig
 
 Still, for most common tasks, it gives reliable results when questions are clear and well structured. The more direct and specific your input, the better it performs. Next, you will explore some common limitations that explain why these errors happen and how to recognize them.
 
-# Common Limitations in Large Language Systems
+### Common Limitations in Large Language Systems
 
 You just saw how well these systems perform in everyday tasks like writing emails, answering questions, and generating code. They are powerful and often feel intelligent. But they are not perfect. There are certain areas where they make mistakes, repeat themselves, or get confused. Understanding these limitations can help you use the system more effectively and avoid being misled by answers that only sound correct.
 
@@ -1263,7 +1192,7 @@ What is fascinating is that these limitations often mirror human thinking patter
 
 **Figure 2.10:** Common Limitations in Large Language Systems
 
-# Issues such as Repetition, Gaps in Memory, and Hallucinations
+#### Issues such as Repetition, Gaps in Memory, and Hallucinations
 
 In this part, you will explore a few common problems, such as repeating information, forgetting earlier parts of a conversation, and giving answers that are completely wrong but seem believable.
 
@@ -1281,7 +1210,7 @@ Then there is something called hallucination. In simple terms, this means the sy
 
 This is why it is always a good idea to double check anything important or factual that the system tells you.
 
-# Moments the System Misses
+#### Moments the System Misses
 
 There are some situations where the system regularly struggles. These include questions that require up to date news, personal or private information that is not publicly available, complex reasoning that needs many steps or facts to be combined correctly, and open ended topics that are too vague or unclear.
 
@@ -1291,13 +1220,13 @@ It is also not good at saying “I do not know,” which is something a human wo
 
 By understanding where the system might go wrong, you become a more informed user. You can guide the system better, avoid surprises, and know when to rely on it and when to do your own checking.
 
-# Thought Experiments to Understand the Behavior
+### Thought Experiments to Understand the Behavior
 
 Now that you have seen how large language systems work and where they sometimes struggle, you might be wondering: how can I explain all of this to someone who has never used AI? The technical details like tokens, training data, and autoregression are helpful, but they can feel overwhelming.
 
 This is where simple mental pictures come in handy. Let us try a few friendly analogies that capture how these systems really behave. These are the kind of explanations you can share with anyone, whether they are your colleague at work, a family member at dinner, or a friend curious about AI.
 
-# Using Imagination to Grasp the Concept
+#### Using Imagination to Grasp the Concept
 
 Imagine meeting someone at a party who has read almost every book, article, and conversation ever written. Impressive, right? Now imagine they have an unusual ability: they can finish your sentences incredibly well, but they cannot remember what happened yesterday because they have no access to current news.
 
@@ -1309,7 +1238,7 @@ This is exactly how a large language system works. When you type “The weather 
 
 Here is what makes this both powerful and limited. The system is incredibly fast at recognizing patterns and sounds remarkably intelligent. But it is not truly understanding your meaning the way a human friend would. It is predicting based on what it has seen before, not knowing based on real experience.
 
-# Explaining the Process without Technical Jargon
+#### Explaining the Process without Technical Jargon
 
 Here is another way to picture it. Imagine you are cooking a dish you have never made before, but you have watched hundreds of cooking shows. You do not have a written recipe in front of you. Instead, you are creating the dish one step at a time based on what feels right.
 
@@ -1327,7 +1256,7 @@ But what they can do is remarkable. They can recognize patterns across millions 
 
 Understanding this helps you work with AI more effectively. You know when to trust it (common writing tasks, explanations, and brainstorming) and when to double check (specific facts, recent events, or complex reasoning). You know how to write better prompts (be specific, give context, and ask clearly) and what to expect in return.
 
-# Conclusion
+### Conclusion
 
 Think back to when you had started this chapter. You probably wondered how AI could understand and respond to your messages so naturally. Now you know exactly how it works.
 
@@ -1343,7 +1272,7 @@ This deeper understanding makes you not just a user of AI, but a thoughtful coll
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or interviews.
 
@@ -1358,7 +1287,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  What does hallucination mean in the context of Generative AI? Can you think of an example?
 10. If someone told you these systems are truly intelligent, how would you explain their actual limitations?
 
-# Points to Remember
+### Points to Remember
 
 - Large language systems are trained using huge collections of text such as books, websites, and articles.
 - These systems break text into smaller pieces called tokens, which help them understand and manage language.
@@ -1370,7 +1299,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - The system can sometimes repeat itself, forget things, or give wrong answers confidently. This is called hallucination.
 - Simple mental models such as completing a sentence or building a puzzle help explain how the system works in everyday terms.
 
-# Further Reading
+### Further Reading
 
 If you are interested in exploring more about how AI systems understand language and generate text, these beginner-friendly resources will help you build a solid foundation:
 
@@ -1382,11 +1311,9 @@ If you are interested in exploring more about how AI systems understand language
 
 <article epub:type="bodymatter">
 
-# CHAPTER 3
+## CHAPTER 3: Build Your AI Vocabulary with Tokens, Prompts, and Embeddings
 
-# Build Your AI Vocabulary with Tokens, Prompts, and Embeddings
-
-# Introduction
+### Introduction
 
 Have you ever had that moment when you are talking to someone and they finish your sentence perfectly? Maybe you start saying, “Could you pass me that…” and they immediately hand you exactly what you needed, even though you never said “salt” or “remote control.” This is not mind reading. Your friend understood the context, remembered past conversations, picked up on tone, and connected similar words. They know that when you are eating dinner, “that” probably means salt. When you are watching TV, “that” likely means the remote. They are processing language at multiple levels simultaneously.
 
@@ -1402,7 +1329,7 @@ In the next few pages, you will test these concepts yourself using ChatGPT, Clau
 
 Ready to discover what is really happening when you chat with AI? Let us begin.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -1429,7 +1356,7 @@ In this chapter, we will cover the following topics:
   - Use Cases from Real Projects
 - Hands-On Practice: Applying What You Have Learned
 
-# Understanding Tokens
+### Understanding Tokens
 
 Have you ever tried to eat a whole apple in one bite? Impossible, right? You naturally break it into smaller, manageable pieces. Language models do the same thing with your text.
 
@@ -1441,7 +1368,7 @@ Earlier, you learned about tokens while discovering how large language models ge
 
 Even though tokenization happens behind the scenes, it plays a major role in how much the model can handle and how well it can respond.
 
-# Tokens in Language Models
+#### Tokens in Language Models
 
 Tokens are used not just for reading and writing, but also for measuring. Every time you interact with a language model, it counts the number of tokens in your input and its output. This count determines how much the model can process, how long it can remember the previous messages, and how much of a reply it can generate.
 
@@ -1470,7 +1397,7 @@ When your total input and output go beyond the model’s token limit, older part
 
 Understanding token limits helps you make better decisions. You will know how much to include in your input and how to manage longer tasks or follow-up instructions.
 
-# Breaking Text into Smaller Pieces
+#### Breaking Text into Smaller Pieces
 
 Here is how the same sentence can vary dramatically in token count.
 
@@ -1500,7 +1427,7 @@ The model does not count characters or words. Everything is measured in tokens. 
 
 **Figure 3.1:** Tokenization in Language Models
 
-# Everyday Examples to Make It Clear
+#### Everyday Examples to Make It Clear
 
 Imagine you want the model to simplify a long paragraph. You could say:
 
@@ -1520,7 +1447,7 @@ Over time, you will begin to develop an instinct for writing clearly and briefly
 
 Understanding tokens is pivotal, but it is only a half of the story. The model does not just break your words into pieces. It needs to understand what those pieces actually mean and how they relate to each other. A human can instantly know that “dog” and “puppy” are related, but how does a computer figure that out? This is where one of AI’s cleverest tricks comes in, something called embeddings.
 
-# Exploring Embeddings
+### Exploring Embeddings
 
 Imagine you are at a party where you do not speak the language. But you notice something interesting. People talking about dogs naturally gather in one corner, movie fans cluster near the snacks, and sports enthusiasts find each other by the TV.
 
@@ -1528,7 +1455,7 @@ Even without understanding the words, you can see that similar topics bring peop
 
 You now understand how models break text into tokens. But tokens are just the first step. The model needs to figure out what those tokens actually mean and how they relate to each other. This is where embeddings come in. They are like invisible maps that show the model how different words and ideas connect.
 
-# Definition of Embeddings
+#### Definition of Embeddings
 
 Here is where things get really interesting. Each token gets transformed into a special list of numbers called an embedding. But these are not just random numbers. They are like a secret code that captures the meaning of each word.
 
@@ -1538,7 +1465,7 @@ How does this happen? The AI noticed that “dog” and “puppy” show up in s
 
 Think of it like a city where similar people naturally end up living in the same neighborhood. Embeddings work the same way, but instead of people, it is the words that cluster together based on how they are used.
 
-# Creating Meaning Maps Using Embeddings
+#### Creating Meaning Maps Using Embeddings
 
 Imagine this numerical space like a vast map of meaning. Words with similar usage or context are placed close to each other, forming a natural neighborhood.
 
@@ -1580,7 +1507,7 @@ Bonus experiment: Try this with “OCEAN” and “BEACH.” You will probably s
 
 This is exactly how AI models learn that different words can have related meanings.
 
-# Embeddings Making Models Smarter
+#### Embeddings Making Models Smarter
 
 Thanks to embeddings, language models can do far more than just match exact words. They can understand and work with meaning itself.
 
@@ -1598,7 +1525,7 @@ Later in this book, you will see embeddings used in practical tasks such as inte
 
 You have now seen how AI breaks down your text into tokens and then transforms those tokens into meaningful embeddings that capture relationships between words. But there is still one crucial piece missing. How do you actually communicate with these models? How do you tell them what you want? This brings us to the most practical part of working with AI: prompts.
 
-# The Role of Prompts in Language Models
+### The Role of Prompts in Language Models
 
 Think of the last time you asked someone for directions. Compare these two approaches:
 
@@ -1634,7 +1561,7 @@ You now understand how AI processes your words through tokens and embeddings. Bu
 
 Every time you type something into ChatGPT, Claude, or any AI tool, you are writing a prompt. And just like with humans, how you ask determines what kind of answer you get. In this section, you will learn how to ask in ways that get you exactly what you need.
 
-# Prompts as Input Instructions
+#### Prompts as Input Instructions
 
 Every time you type something into a language model, you are giving it a prompt. This prompt tells the model what you want it to do. Based on your words, the model chooses a direction and builds a response that it thinks will match your intent.
 
@@ -1650,7 +1577,7 @@ Take a look at two simple examples:
 
 Both the prompts ask about the same topic, but the answers are very different. This is because the model pays attention not just to the topic, but also to the tone, audience, and style you suggest through your words.
 
-# Different Inputs Give Different Outcomes
+#### Different Inputs Give Different Outcomes
 
 Here are three prompts that aim to summarize an article:
 
@@ -1674,7 +1601,7 @@ This shows that the way you write your prompt directly affects what you get back
 
 **Figure 3.3:** Different Ways of Writing a Prompt on the Same Topic
 
-# Crafting Prompts That Make Sense
+#### Crafting Prompts That Make Sense
 
 Clear and focused prompts lead to better responses. A good prompt usually includes three things:
 
@@ -1704,7 +1631,7 @@ Prompts act like instructions to a smart assistant, shaping what it says, how it
 
 You have seen how changing your prompt can completely change the AI’s response. The words you choose, the details you include, and the way you structure your request all matter. But what if there is actually a skill to writing better prompts? Good news: there is, and it is simpler than it sounds. This skill is called prompt engineering, and it is your key to getting consistently better results from any AI tool.
 
-# Testing Prompts with Real AI Tools
+### Testing Prompts with Real AI Tools
 
 You have seen how changing your prompt can completely change the AI’s response. The words you choose, the details you include, and the way you structure your request all matter. Writing better prompts is actually a learnable skill called prompt engineering. It is not about memorizing formulas or using technical language. It is simply about communicating clearly with AI, just like you would guide a helpful assistant.
 
@@ -1714,7 +1641,7 @@ Ready to become a prompt experimenter? The best way to learn is by trying things
 
 The great news is that you do not need to install anything or write a single line of code. There are free, easy-to-use tools waiting for you right now. Think of them as your AI playground where you can test ideas, make mistakes, and discover what works.
 
-# Places to Try and Learn Prompting
+#### Places to Try and Learn Prompting
 
 Here are a few beginner-friendly platforms where you can write prompts and instantly see how a model replies:
 
@@ -1727,7 +1654,7 @@ These tools work just like messaging apps. Type your prompt in the box, hit ente
 
 All of these tools have free versions. You do not need to buy a plan or create a complex setup. For most users, the free tier is more than enough to test ideas, write drafts, or study model behavior.
 
-# Getting Started: Your First AI Account
+#### Getting Started: Your First AI Account
 
 Ready to try these tools yourself? Setting up your first AI account takes just a few minutes. It is as easy as creating any other online account, and the best part is that it is free to start.
 
@@ -1763,7 +1690,7 @@ Pro tip: Start with just one tool. ChatGPT is most popular, so getting comfortab
 
 Now you are ready to follow along with all the exercises in this chapter.
 
-# Step by Step: Trying Your First Prompt across Models
+#### Step by Step: Trying Your First Prompt across Models
 
 Start by visiting a prompt-based tool such as ChatGPT, Claude, or Gemini. All of them offer a chat window that works like a regular message box. You can use the free versions to begin.
 
@@ -1797,9 +1724,17 @@ You are now beginning to experience how different models handle the same task di
 
 ![](assets/Figure-3.4.jpg)
 
+**截图文字转写（可辨识内容）：**
+- 左侧 Claude：提示为 “Summarize this paragraph in one line: The Taj Mahal stands beside the Yamuna River in Agra. It is known for its beautiful architecture, white marble walls, and peaceful gardens. Many tourists visit it from all over the world.”
+- 左侧摘要： “The Taj Mahal in Agra is a famous white marble monument on the Yamuna River, admired for its beauty and peaceful gardens that attract visitors worldwide.”
+- 左侧后续提示： “Write a fun fact about the Taj Mahal for a school textbook.”
+- 左侧趣闻： “The Taj Mahal appears to change colors throughout the day! In the soft morning light, the white marble looks pinkish, it gleams bright white at noon, and takes on a golden hue at sunset. This magical effect happens because the marble reflects the changing light of the sky.”
+- 右侧 ChatGPT 使用相同的摘要提示，并继续要求撰写 Taj Mahal 趣闻；可见输出说明其白色外观会随日光变化，在日间呈白色、日落时呈金色、月光下呈银色。
+
+
 **Figure 3.4:** Comparison of Responses Generated from Claude (Left Side) and ChatGPT (Right Side) Using the Same Prompt
 
-# Reflecting on Prompt Behavior across Models
+#### Reflecting on Prompt Behavior across Models
 
 As you compare the responses, pause and think about everything you have learned so far.
 
@@ -1814,7 +1749,7 @@ This habit of writing, testing, comparing, and reflecting builds a strong founda
 
 Sometimes, however, better prompts alone are not enough. Some tasks need the model to develop deeper, specialized knowledge. This is where fine-tuning comes in, and understanding when to use prompts versus when to fine-tune is an important decision you will face as you work with AI.
 
-# Comparing Fine Tuning and Prompt Engineering
+### Comparing Fine Tuning and Prompt Engineering
 
 Imagine you are trying to teach someone to cook. Sometimes, clear instructions are enough. “Add salt to taste” or “Cook until golden brown” works perfectly well. But what if they need to master a specific cuisine, like authentic Italian pasta? At this point, they might need a specialized training from an Italian chef.
 
@@ -1822,7 +1757,7 @@ AI models face the same choice. Sometimes, better prompts are all you need to ge
 
 So when do you improve your prompts, and when do you train the model further? Understanding this difference will help you make the right choice for your needs.
 
-# Tuning a Model for Specific Tasks
+#### Tuning a Model for Specific Tasks
 
 Fine-tuning means taking an existing model and training it further on new data. This data usually comes from your domain or use case. It teaches the model how to behave more accurately in a specific context.
 
@@ -1834,7 +1769,7 @@ For example:
 
 Fine-tuning gives the model focused expertise. It requires labelled examples, technical setup, and some time. But in return, you get a model that performs like a domain specialist.
 
-# Choosing between Prompting and Tuning
+#### Choosing between Prompting and Tuning
 
 Here is a quick comparison to help you decide when prompt engineering is enough, and when fine-tuning is the better choice.
 
@@ -1853,7 +1788,7 @@ Here is a quick comparison to help you decide when prompt engineering is enough,
 
 Prompt engineering is often the first step. It works well in most of the everyday scenarios and gives you a lot of flexibility. Fine-tuning comes in when prompt control is no longer enough, and the model needs to perform like it has learned your business.
 
-# Use Cases from Real Projects
+#### Use Cases from Real Projects
 
 Here are real examples where prompt engineering was enough and where fine-tuning added more value.
 
@@ -1875,7 +1810,7 @@ Prompt engineering helps you shape the reply. Fine-tuning helps the model learn 
 
 You now understand the key building blocks of how AI understands and responds to your words. You know about tokens, embeddings, prompts, and the difference between prompting and fine-tuning. But understanding concepts is one thing. Making them stick is another. The best way to truly grasp these ideas is to apply them yourself through hands-on practice.
 
-# Hands-On Practice: Applying What You have Learned
+### Hands-On Practice: Applying What You have Learned
 
 Time to put everything into action! You have learned about tokens, embeddings, prompts, and fine-tuning. Now it is your turn to apply these concepts through simple, practical exercises.
 
@@ -1883,7 +1818,7 @@ Think of this as your “AI Vocabulary Practice Lab.” Each exercise is designe
 
 Ready to see how well you understand AI’s building blocks? Let us begin!
 
-# Exercise 1: The Token Counting Challenge
+#### Exercise 1: The Token Counting Challenge
 
 **Your Task:** Compare these two sentences and predict which one uses more tokens.
 
@@ -1899,7 +1834,7 @@ Questions to think about:
 
 **Bonus Challenge:** Try typing both sentences into ChatGPT or Claude and ask “How many tokens is this?” Compare your prediction with the actual count.
 
-# Exercise 2: The Embedding Clustering Game
+#### Exercise 2: The Embedding Clustering Game
 
 **Your Mission:** Arrange the topics into groups based on a meaning, just like embeddings do.
 
@@ -1918,7 +1853,7 @@ Questions to explore:
 
 **Reflection:** Notice how your groupings reveal relationships that go beyond simple categories. This is exactly how embeddings help models understand that “happy” and “joyful” belong near each other, even though they are different words.
 
-# Exercise 3: The Prompt Quality Comparison
+#### Exercise 3: The Prompt Quality Comparison
 
 **Your Task:** Compare two prompts and predict which will give a better response.
 
@@ -1978,7 +1913,7 @@ Now think about how all four concepts work together in a single interaction:
 
 What you have accomplished: You can now think like the model thinks. You understand how it processes your input and generates responses. This foundation will serve you well as you explore more advanced AI applications in the coming chapters.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. Someone finishes your sentence perfectly, even though you never said the final word. That same understanding powers every conversation with AI today.
 
@@ -1994,7 +1929,7 @@ Everything covered here forms the foundation for choosing the right AI model. Th
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or interviews.
 
@@ -2009,7 +1944,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  Why do token limits matter when you are working on longer conversations or complex tasks?
 10. Which topic in this chapter did you find most surprising or useful, and why?
 
-# Points to Remember
+### Points to Remember
 
 - Tokens are the smallest pieces of text a language model understands. They help break input into manageable chunks.
 - Different models have different context windows. Understanding token limits helps you know how much text the model can process at once.
@@ -2022,7 +1957,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Fine-tuning is used to train a model further for a specific task or domain using new examples.
 - Choosing between prompting and fine-tuning depends on your goal. Prompting gives flexibility, while fine-tuning offers consistency for repeated tasks.
 
-# Further Reading
+### Further Reading
 
 If you are interested in exploring more about tokens, embeddings, and prompts, these beginner-friendly resources will help you build a deeper understanding:
 
@@ -2048,11 +1983,9 @@ If you are interested in exploring more about tokens, embeddings, and prompts, t
 
 <article epub:type="bodymatter">
 
-# CHAPTER 4
+## CHAPTER 4: Choose Your AI Partner by Exploring GPT, Claude, and Gemini
 
-# Choose Your AI Partner by Exploring GPT, Claude, and Gemini
-
-# Introduction
+### Introduction
 
 Imagine walking into a smartphone store for the first time. You see many different phones everywhere. Apple, Samsung, Google Pixel, OnePlus. Each brand says it is the best. The salesperson starts talking about their respective processor speeds, camera megapixels, RAM capacity, and benchmark scores. You hear so many technical terms. Your head starts spinning. All you want is a simple answer. You need a phone that takes good photos, works well for daily use, and does not cost too much.
 
@@ -2070,7 +2003,7 @@ By the end, model names will stop feeling overwhelming. Instead, you will think 
 
 The journey begins with meeting your potential AI partners. Each one has a different personality, and understanding them makes every decision much easier.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -2097,7 +2030,7 @@ In this chapter, we will cover the following topics:
   - Real-World Decision Examples
 - Hands-On Practice: Applying What You Have Learned
 
-# Understanding the GenAI Model Zoo
+### Understanding the GenAI Model Zoo
 
 Imagine you walk into a large bookstore. One corner has bestselling novels, another has cookbooks, while one section is full of technical manuals. Each section is useful, but they serve a different kind of reader. The world of Generative AI works exactly the same way.
 
@@ -2107,7 +2040,7 @@ Think of it as your personal AI team where each member has different skills. You
 
 In this section, you will get a quick overview of the most well-known models in the market today. You will understand who built them and what kind of tasks they are generally good at, not through a list of use cases, but by imagining their personality in a more human way. Think of this as meeting the potential teammates before deciding who to work with.
 
-# Overview of Popular Models
+#### Overview of Popular Models
 
 Now that you understand the idea of different AI personalities, it is time to actually meet them. Each model in the AI world has been designed with specific strengths in mind. Some are excellent conversationalists. Some are careful thinkers. Some are fast workers. Getting to know their personalities helps you choose the right partner for your specific task.
 
@@ -2149,13 +2082,13 @@ Each of these models has its own role in the AI ecosystem. You do not need to me
 
 Think of them as friendly teammates, each bringing something different to your AI toolkit. Understanding their personalities gives you the confidence when making choices. But knowing who they are is just the first step. The next question becomes more practical: what can each of them actually do well?
 
-# Comparing Model Capabilities
+### Comparing Model Capabilities
 
 Now that you have met the AI personalities, the natural next question is: what can each one actually do well? Think about assembling a sports team. You would not pick players randomly. You would want to know who is best at offense, who is great at defense, and who performs well under pressure.
 
 AI models work the same way. Some shine at creative writing, others excel at analyzing complex documents, and some are coding experts. Understanding these strengths helps you pick the right AI for your specific task. This is not about finding the smartest model overall. This is about finding the model that solves your particular problem best.
 
-# Strengths in Language, Code, and Context
+#### Strengths in Language, Code, and Context
 
 Just like people have different talents, each AI model has certain areas where it truly shines. Some are natural storytellers, others are methodical analysts, and some are coding experts. Instead of comparing dozens of features, focus on three key areas that matter most in real-world work: how well they handle language tasks, how capable they are at coding, and how much conversation or document length they can manage at once.
 
@@ -2179,7 +2112,7 @@ If your work involves lots of conversation, or document analysis, Claude and Gem
 
 But, knowing what each model can do still leaves an important question unanswered. How do you actually match these capabilities to your specific goals? This is where practical decision-making begins.
 
-# Matching Models to Specific Goals
+#### Matching Models to Specific Goals
 
 Here is where theory meets practice. Instead of asking which AI is the smartest, smart users ask which AI solves my problem best. The key is starting with your goal, not the technology.
 
@@ -2204,7 +2137,7 @@ Instead of trying every model and hoping one works, you can now plan with more c
 
 But even the perfect model will not work, if it does not fit your practical constraints. Beyond capabilities, you need to think about how you will actually access and use these models. This brings you to an important choice that affects everything from cost to privacy to technical setup.
 
-# Closed versus Open Models
+### Closed versus Open Models
 
 Now that you know what different AI models can do, there is another important choice to make: how do you actually access and use them?
 
@@ -2214,7 +2147,7 @@ Other AI models are like buying ingredients and cooking yourself. It takes more 
 
 Both approaches have their place, and the right choice depends on your specific needs, technical comfort level, and budget. Neither option is universally better. Each serves different situations, and understanding when to choose which one makes all the difference.
 
-# Choosing between Closed and Open Models
+#### Choosing between Closed and Open Models
 
 Closed models such as ChatGPT, Claude, and Gemini work exactly like ordering from a restaurant. You visit their website, type your request, and get instant results. No setup required. No technical knowledge needed. Everything just works right away. The AI company handles all the servers, updates, and maintenance for you behind the scenes.
 
@@ -2246,7 +2179,7 @@ Not sure which type to choose? Walk through the questions mentioned in the follo
 
 Most beginners will answer “No” to steps one and two, and end up with a closed model. That is the right starting point. You can always revisit this decision later, as your needs grow or your technical skills develop.
 
-# Applicability of Open Models
+#### Applicability of Open Models
 
 Open models shine in three key situations. First, when privacy matters deeply. If you are handling sensitive data such as medical records, legal documents, or confidential business information, keeping everything on your own servers eliminates privacy concerns completely. No external company ever sees your data.
 
@@ -2260,7 +2193,7 @@ The trade-off is simple and honest. Closed models give you convenience and insta
 
 Understanding this choice helps you make informed decisions, but there is one more capability you should know about before moving forward. Some models are gaining new abilities that go far beyond just reading and writing text.
 
-# Introduction to Multi-Modal Models
+### Introduction to Multi-Modal Models
 
 You now understand both AI personalities and access methods. But, there is an exciting evolution happening in the AI world. Some models are gaining new abilities beyond just reading the text.
 
@@ -2270,7 +2203,7 @@ Multi-modal models are the AI systems with multiple skills. Just like you can re
 
 Instead of being limited to text conversations, these models can understand images, audio, and even video. This opens up entirely new possibilities for how you interact with AI and what problems it can help you solve. Think of it as upgrading from a text-only conversation to a conversation where you can show, tell, and even speak naturally.
 
-# Text Plus Image or Voice
+#### Text Plus Image or Voice
 
 Here is where AI gets really exciting. Multi-modal models can look at pictures, listen to audio, and understand text all in one conversation. It is like having a friend who can see what you see, hear what you hear, and discuss it all intelligently.
 
@@ -2289,7 +2222,7 @@ You can try some practical examples today with models that already have these ca
 
 Models such as GPT-5.2, Gemini, and newer versions of Claude make this possible. Instead of being limited to typing, you can now communicate with AI the way you naturally share information with friends, through photos, voice messages, and visual content. This feels more natural and often saves time compared to describing everything in words.
 
-# Real-World Examples That Use It
+#### Real-World Examples That Use It
 
 Multi-modal models are already being used in tools you might know or encounter in daily life:
 
@@ -2303,7 +2236,7 @@ As more of your work and communication becomes visual or voice-based, models tha
 
 With this understanding of different model capabilities and types, you might wonder what actually determines how powerful or capable a model is. This brings you to one of the most talked about, but least understood aspects of the AI models.
 
-# Model Size and Parameters
+### Model Size and Parameters
 
 You have seen what different models can do, from text-only to multi-modal capabilities. But what actually determines how powerful or capable a model is?
 
@@ -2313,7 +2246,7 @@ Think of it this way. If AI models were cars, parameters would be like engine si
 
 In this section, you will understand what these mysterious numbers really represent and why choosing the right size of the AI model is more about matching your needs than picking the biggest number available.
 
-# Meaning of Parameters
+#### Meaning of Parameters
 
 Parameters are like the AI’s memory bank of learned experiences. Imagine someone who has traveled to hundred countries versus someone who has visited only ten. The well-traveled person has more experiences to draw from when advising about the places to visit, the local customs, or any travel tips. They have seen more situations and can offer a richer, and a more nuanced advice.
 
@@ -2323,7 +2256,7 @@ But here is the important catch. More parameters also mean the AI needs a more p
 
 When people say “GPT-5.2 is a large model,” they mean that it has hundreds of billions of learned connections, making it very knowledgeable, but also resource-intensive to run. This understanding leads to a crucial insight that challenges what many people assume about AI models.
 
-# Bigger Models versus Smarter Use
+#### Bigger Models versus Smarter Use
 
 Here is the most important lesson about AI model size. Bigger is not always the better. It is like choosing between a luxury SUV and a compact car. The SUV has more features and power, but the compact car might be perfect for your daily commute, costs less to fuel, and is easier to park. Both vehicles serve their purpose well in the right kind of situation.
 
@@ -2343,7 +2276,7 @@ Smart AI users choose, based on the job, and not the size. This practical approa
 
 Understanding model size helps, but how do you actually measure which models perform better at specific tasks? You need a fair way to compare them beyond just looking at parameter counts or company claims.
 
-# Understanding Benchmarks
+### Understanding Benchmarks
 
 Understanding the model size helps you know what resources a model needs, but how do you actually measure which models perform better at specific tasks? Just like hiring someone for a job, you would not just ask, “Are you smart?” Instead, you would give them specific tests: a writing sample, a problem to solve, maybe a coding challenge. You want to see what they can actually do.
 
@@ -2353,7 +2286,7 @@ Benchmarks are like report cards for AI models. They give you a fair way to comp
 
 You will often see these scores mentioned in AI news or when choosing between the models. Understanding what they mean helps you make better decisions about which AI to use for your specific needs. The good news is that you do not need to become an expert in benchmarks. You just need to understand the basics.
 
-# Common Tests and Score Meaning
+#### Common Tests and Score Meaning
 
 Different benchmarks test different skills, just like school subjects. Some focus on general knowledge, others test coding ability, and some check mathematical reasoning. Knowing which benchmark measures what helps you focus on the scores, that actually matter for your intended use.
 
@@ -2386,7 +2319,7 @@ But here is the important part. No single score tells the whole story. Just like
 
 Understanding these numbers in theory is helpful, but seeing them in practice makes everything clearer.
 
-# Reading Scores with Simplicity
+#### Reading Scores with Simplicity
 
 Want to see these benchmarks in action and understand what they actually mean for your work? Here are practical ways to explore and understand AI model testing without getting overwhelmed by technical details.
 
@@ -2408,7 +2341,7 @@ Benchmarks are helpful guides, but remember that they measure performance in con
 
 Now that you understand model capabilities, access methods, sizes, and performance scores, the practical question emerges. How do you actually choose the right model for your specific needs? This is where everything you have learned comes together into a clear decision-making process.
 
-# Picking the Right Model
+### Picking the Right Model
 
 Here is the most practical part of this entire chapter. How do you actually choose which AI model to use? The answer is not “pick the smartest one” or “use whatever everyone else is using.” The best AI model is the one which solves your specific problem with the least hassle and fits into your real-world constraints.
 
@@ -2416,7 +2349,7 @@ Think of it like choosing a vehicle. A race-car is faster than a bicycle, but if
 
 The same principle applies to AI models. The right choice depends on what you are trying to accomplish, not what sounds most impressive, or what has the highest benchmark scores.
 
-# Use Case First, Model Second
+#### Use Case First, Model Second
 
 The smartest approach is to start with what you want to accomplish, then work backwards to find the right AI. This simple shift in thinking eliminates most of the confusion and leads to better decisions faster.
 
@@ -2452,7 +2385,7 @@ PACE turns model selection from guesswork into a systematic process. Write it do
 
 But, even the perfect model will not work, if it does not fit into your practical constraints. Capabilities matter, but real-world factors often determine what you can actually use.
 
-# Thinking about Cost and Access
+#### Thinking about Cost and Access
 
 Beyond capabilities, practical constraints often determine which model you can actually use. Here is a reality check framework that considers what matters in the real world, not just in theory.
 
@@ -2476,7 +2409,7 @@ Your constraints often matter more than pure performance. A slightly less capabl
 
 Understanding the framework is helpful, but seeing it applied to real situations makes everything click into place.
 
-# Real-World Decision Examples
+#### Real-World Decision Examples
 
 Here is how the decision process works in practice. Notice how the choice depends on the specific situation, not because one model scored highest on benchmarks or has the most parameters.
 
@@ -2512,13 +2445,13 @@ Seeing a decision reasoned through from start to finish teaches more than any ta
 
 The same question, “Which AI should I use?”, leads to very different answers depending on your situation. This is the whole point.
 
-# Hands-On Practice: Applying What You Have Learned
+### Hands-On Practice: Applying What You Have Learned
 
 Now is the time to put your knowledge to work. You have learned about different AI models, their capabilities, and how to choose between them. Therefore, you will apply this understanding through some practical exercises that mirror real-world decision-making.
 
 These exercises are not just about getting the right answer. They are about building your decision-making instincts. Each scenario helps you think through the factors that matter when choosing AI models in actual situations.
 
-# Exercise 1: Model Personality Match
+#### Exercise 1: Model Personality Match
 
 Look at these three scenarios and decide which AI model personality fits best:
 
@@ -2532,7 +2465,7 @@ Think about:
 - Which model personalities from this chapter would work best?
 - What practical constraints (cost, privacy, setup) matter most?
 
-# Exercise 2: Open versus Closed Decision
+#### Exercise 2: Open versus Closed Decision
 
 A startup is building an internal tool to help customer service agents respond to support tickets. The tool will process customer emails and suggest responses.
 
@@ -2542,7 +2475,7 @@ Think about:
 - What are the trade-offs for each choice?
 - How might company size, budget, and data sensitivity affect the decision?
 
-# Exercise 3: Benchmark Reality Check
+#### Exercise 3: Benchmark Reality Check
 
 You see these benchmark scores for two models:
 
@@ -2555,7 +2488,7 @@ Think about:
 - If you need general knowledge help, which would you choose?
 - What does this tell you about using benchmark scores for decisions?
 
-# Exercise 4: Real-World Consultation
+#### Exercise 4: Real-World Consultation
 
 Pick someone you know (friend, family member, or a colleague) who could be benefitted from an AI tool. Think through their specific situation:
 
@@ -2597,7 +2530,7 @@ This mindset transforms you from someone who follows AI trends into someone who 
 
 Six months from now, when everyone is talking about the next big AI breakthrough, you will be the calm voice asking the right questions. That is the real skill this chapter teaches. This confidence in making the right decisions does not come from memorizing model names. It comes from understanding how to think about the choices you face.
 
-# Conclusion
+### Conclusion
 
 Well done on completing this chapter! You now have a clear understanding of the Generative AI model landscape and a practical framework for choosing the right AI partner for any project.
 
@@ -2609,7 +2542,7 @@ In the next chapter, you will move into a more hands-on space. You will explore 
 
 Till then, keep calm and let us prompt to Generative AI.
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or interviews.
 
@@ -2624,7 +2557,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  Which model from this chapter would you most like to experiment with and for what task?
 10. Which part of this chapter changed how you think about AI tools, and how might that affect what you build next?
 
-# Points to Remember
+### Points to Remember
 
 - Generative AI models differ not just by name but by design, focus, and use case. Popular models include GPT, Claude, Gemini, Mistral, LLaMA, and Grok.
 - Closed models such as GPT and Claude are easy to access through APIs or web platforms. Open models such as LLaMA and Mistral give more control and privacy.
@@ -2637,7 +2570,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Smaller models like Mistral can be a smart choice for focused tasks, edge devices, or cost-sensitive projects.
 - The best model is not the one with the highest score. It is the one that fits your problem, your user, and your budget.
 
-# Further Reading
+### Further Reading
 
 If you would like to dive deeper into how different GenAI models compare, what benchmarks actually measure, or how to think practically when choosing a model, these beginner-friendly resources are a great next step:
 
@@ -2649,11 +2582,9 @@ If you would like to dive deeper into how different GenAI models compare, what b
 
 <article epub:type="bodymatter">
 
-# CHAPTER 5
+## CHAPTER 5: Create AI Solutions without Code Using No-Code Platforms
 
-# Create AI Solutions without Code Using No-Code Platforms
-
-# Introduction
+### Introduction
 
 Remember your first day with a smartphone? All those apps looked intimidating, until you realized that most worked with simple taps and swipes. No programming knowledge required. You did not need to understand the code behind Instagram to post your first photo, or know how GPS algorithms work to get directions home.
 
@@ -2673,7 +2604,7 @@ And if you are wondering, “Will this really help in my job or project?” the 
 
 By the end of this chapter, you will not only be comfortable using these tools, but will also be able to design GenAI apps on your own using nothing more than logic and curiosity.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -2696,7 +2627,7 @@ In this chapter, we will cover the following topics:
   - Creating Simple Automations
 - Hands-on Practice: Build Your First Bot
 
-# Why No-Code AI Exists
+### Why No-Code AI Exists
 
 Imagine that you wanted to create a beautiful photo slideshow ten years ago. You would need to learn complex software, understand file formats, and maybe even write some codes. Today, you just drag photos into an app, pick a template, and you are done in minutes.
 
@@ -2704,7 +2635,7 @@ This same transformation is happening with AI right now. What used to require te
 
 But why did this shift happen? And how can you take advantage of it? Let us explore the forces that made AI accessible to everyone, the tools you are probably already using without realizing it, and the real people who are building real solutions every day.
 
-# AI is Not Only for Programmers
+#### AI is Not Only for Programmers
 
 For a long time, people assumed that building anything with AI required deep technical knowledge. If you could not write Python scripts or configure servers, you were told to stay on the sidelines. This is no longer true.
 
@@ -2714,7 +2645,7 @@ No-code platforms give you the same advantage. Instead of worrying about the pro
 
 This shift is important because it opens AI to teachers, small business owners, students, and hobbyists. You do not need to be an engineer. You only need an idea and the willingness to try.
 
-# Everyday No-Code Tools We Already Use
+#### Everyday No-Code Tools We Already Use
 
 Before even talking about AI, think about how many tools you already use that follow the no-code approach. When you build a presentation in PowerPoint, design a flyer in Canva, or create a survey in Google Forms, you are working without a code. These platforms quietly take care of the technical details in the background while you focus on the design, the questions, or the message.
 
@@ -2726,7 +2657,7 @@ Open any app on your phone, Instagram, WhatsApp, or even your camera. Notice how
 
 Once you recognize that you are already using no-code tools in your daily life, the idea of building AI solutions feels less intimidating. You realize that AI is not a giant leap from where you are today; rather, it is simply the next natural step.
 
-# Real People Creating Real Solutions
+#### Real People Creating Real Solutions
 
 Meet Rina, a school teacher who wanted to help her students revise lessons quickly. She used a no-code platform to create a small chatbot that could answer simple questions from the textbook. With just a few clicks, her students, now, had a study companion that felt interactive and fun.
 
@@ -2736,7 +2667,7 @@ Stories like these are everywhere. Shopkeepers, freelancers, community organizer
 
 When you see people from all walks of life creating useful AI helpers without programming, the fear of code starts to fade. You begin to think, “If they can do it, maybe I can too.”
 
-# Your First AI Wins
+### Your First AI Wins
 
 You might be thinking, “This sounds great in theory, but where do I actually start?” The good news is that you do not need to download special software or sign up for expensive courses. Some of the most powerful no-code AI tools are probably already at your fingertips.
 
@@ -2744,7 +2675,7 @@ This section will show you three ways to get immediate results with AI: using to
 
 Think of this as your “quick wins” section, designed to give you confidence and show you what is possible, before you dive into building more complex solutions.
 
-# Exploring Popular No-Code AI Tools
+#### Exploring Popular No-Code AI Tools
 
 Before you dive into how templates and visual builders work, let us look at a few no-code AI tools that are already available online. These tools are designed for people who want to build something useful without needing to program.
 
@@ -2770,7 +2701,7 @@ These examples show that the no-code AI tools come in different shapes. Some are
 
 Pick any AI tool you can access right now (even ChatGPT works). Ask it: “Write a professional email declining a meeting invitation.” Notice how it gives you a complete, usable result. You have just used AI without coding; that is the power we are about to amplify with specialized no-code tools.
 
-# Chat-Based AI with Templates
+#### Chat-Based AI with Templates
 
 One of the easiest ways to begin with no-code AI is through the chat-based tools that come with templates. A template is like a ready-made frame where most of the structure is already created for you. Instead of starting from a blank page, you only need to fill in a few details, and the AI completes the rest.
 
@@ -2841,7 +2772,7 @@ This approach removes the fear of not knowing where to start. Just like filling 
 
 Choose any one tool from Copy.ai, Jasper, or Notion AI. Pick the Welcome Email template. Fill the fields using the preceding example. Generate one draft. Ask the tool to shorten it and to add a subject line. You just created a complete email without writing any code.
 
-# Ready-to-Use AI Assistants
+#### Ready-to-Use AI Assistants
 
 Templates give you structured creativity, helpful when you know roughly what you want to create. But what if you just want to have a conversation with AI and see where it leads? This is where ready-to-use assistants excel.
 
@@ -2855,7 +2786,7 @@ The benefit of these assistants is speed. You do not need to design anything or 
 
 Ready-made assistants are perfect for quick tasks, but sometimes you need something more tailored to your specific workflow. What if you could design the entire process yourself, step by step? This is exactly what visual building lets you do.
 
-# Building with Visual Blocks
+### Building with Visual Blocks
 
 You have just experienced how powerful no-code AI tools can be when they are already built for you. But what if you want to create something completely custom? What if your specific need does not match any existing template or ready-made assistant?
 
@@ -2865,7 +2796,7 @@ Think of it like building with actual LEGO blocks. You do not need to understand
 
 In this section, you will discover how visual blocks replace programming, learn to connect them into working flows, and even build a practical FAQ assistant that could help a real business or organization.
 
-# Visual Blocks instead of Lines of Code
+#### Visual Blocks instead of Lines of Code
 
 When programmers build software, they usually write lines of code one after another. Each line tells the computer what to do in a very specific way. For non-programmers, this can feel confusing and difficult to follow. Visual platforms solve this problem by replacing lines of code with blocks that you can see and move around.
 
@@ -2889,7 +2820,7 @@ This is exactly how every no-code AI tool thinks, whether it is summarizing text
 
 This visual style has two benefits. First, it lowers the barrier for beginners who do not want to learn programming. Second, even for programmers, it provides a faster way to test ideas without spending time on detailed coding.
 
-# Connecting Blocks to Build Simple Flows
+#### Connecting Blocks to Build Simple Flows
 
 Once you understand that each block represents a single function, the next step is to connect them. When connected in the right order, the flow of information becomes easy to follow, just like water moving through pipes.
 
@@ -2929,11 +2860,20 @@ Add another instruction inside the *AI Response* block such as “If you do not 
 
 ![](assets/Figure-5.3.jpg)
 
+**截图文字转写：**
+- AI Response；Model：ChatOpenAI；ChatOpenAI Parameters
+- Messages；Role：Assistant
+- Content：What is the capital of France?
+- Add Messages；Enable Memory；Memory Type：All Messages
+- Input Message：Answer the question in two sentences using clear and simple English. If you do not know the answer, politely say so.
+- Return Response As：Assistant Message
+
+
 **Figure 5.3:** Connecting with OpenAI in Flowise
 
 This step-by-step process shows how connecting blocks can turn a blank canvas into a working AI tool. Instead of lines of code, you are simply arranging steps visually, which makes it easy for beginners and faster even for programmers who want to test ideas quickly.
 
-# Using Input, Process, and Output Nodes
+#### Using Input, Process, and Output Nodes
 
 The easiest way to design any AI solution without code is to think in three simple parts: *input*, *process*, and *output*. Every no-code platform, no matter how advanced it looks, follows this pattern.
 
@@ -2968,7 +2908,7 @@ This is where the result appears. It could be a chat window, a document, or a di
 
 This simple way of dividing tasks makes it easier to build even slightly complex solutions. You can always add more steps between process and output, such as “Translate into Spanish” or “Summarize first,” but the core idea never changes.
 
-# Example: Creating an FAQ Assistant
+#### Example: Creating an FAQ Assistant
 
 Let us now put the idea of input, process, and output into action by creating a simple FAQ assistant. This kind of tool can be very useful for answering common questions in a school, a shop, or even a workplace. The best part is that you can build it in a few easy steps without writing the code.
 
@@ -3031,7 +2971,7 @@ In just a few minutes, you now have a working FAQ assistant that saves time and 
 
 This small example shows how no-code platforms let you create something practical in record time. The next step is to see how prompts, which you already learned in earlier chapters, can fit inside these visual platforms to build richer workflows.
 
-# From Prompts to Workflows
+### From Prompts to Workflows
 
 You have just learned how to build with visual blocks and even created your first FAQ assistant. But here is where things get really exciting: remember those prompt-writing skills you learned in earlier chapters? They do not become obsolete in the no-code world; they become superpowers.
 
@@ -3039,7 +2979,7 @@ You have just learned how to build with visual blocks and even created your firs
 
 In this section, you will discover how to take the prompt skills you already have, place them inside visual workflows, and create solutions that are more powerful than any single AI conversation could be.
 
-# Reusing Prompt Skills in No-Code Tools
+#### Reusing Prompt Skills in No-Code Tools
 
 You have already learned how to write prompts in earlier chapters. Short, clear, and specific prompts usually give better results. The good news is that you do not need to learn anything new when you move into no-code tools. The same skills work here as well.
 
@@ -3056,7 +2996,7 @@ The instruction inside the AI block behaves just like a normal prompt. But becau
 
 By reusing the same prompt skills you already know, you can now chain tasks together and create workflows that do more than a single reply.
 
-# Turning Simple Instructions into Structured Flows
+#### Turning Simple Instructions into Structured Flows
 
 When you write a single prompt, the AI gives you one reply. That is useful, but often you need more than one step to reach your goal. A structured flow allows you to break the task into smaller instructions, connect them, and get results that feel organised and reliable.
 
@@ -3092,7 +3032,7 @@ In this flow, each step uses a simple instruction that you could have written as
 
 This is the power of workflows. They let you move beyond single responses and design repeatable processes that save time.
 
-# Creating Simple Automations
+#### Creating Simple Automations
 
 So far, you have seen how prompts can be placed inside workflows to create structured solutions. But what if you could take those solutions and connect them to everyday tasks, so they run automatically? That is the idea behind no-code automations.
 
@@ -3146,7 +3086,7 @@ These automations show how outputs are not meant to stay on the screen. They can
 
 Now that you have seen how automations make your work smoother, it is time to try building one yourself. In the next section, you will practice creating your first simple bot with a no-code tool.
 
-# Hands-on Practice: Build Your First Bot
+### Hands-on Practice: Build Your First Bot
 
 You’ve learned the theory, seen the examples, and understand how visual blocks work together. Now comes the exciting part: building something yourself. This isn’t just an exercise; it is your proof that you can create AI solutions without writing the code.
 
@@ -3214,7 +3154,7 @@ This hands-on experience proves a powerful point: you don’t need to wait for a
 
 In the next chapter, you will learn how to make these solutions even more powerful through advanced prompt engineering. But remember this moment, which you are already building with AI, and that puts you ahead of most people who are still just talking about it.
 
-# Conclusion
+### Conclusion
 
 You have now seen how creating with AI does not have to begin with coding. No-code platforms have opened a new door, allowing anyone, teachers, business owners, students, or hobbyists; to build meaningful AI solutions. This chapter showed you that AI creation is about curiosity and structure, not syntax and scripts.
 
@@ -3228,7 +3168,7 @@ You have built your confidence with tools. Now it is the time to master your lan
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -3243,7 +3183,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  If you were to design your first no-code bot, what problem would you want it to solve?
 10. Which part of this chapter gave you the most confidence that you can create with AI, and why?
 
-# Points to Remember
+### Points to Remember
 
 - No-code AI platforms remove the need for programming and make it possible for anyone to build practical solutions.
 - Templates are ready-made frames that guide you step by step, making it easier to create content such as emails, blog posts, or product descriptions.
@@ -3256,7 +3196,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Building a simple bot through no-code platforms proves that AI creation is not limited to experts; anyone with an idea can try.
 - No-code AI is a starting point. It builds confidence and creativity, preparing you for more advanced technical work in later chapters.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore no-code AI tools in more depth, try building with templates, or understand how visual workflow platforms operate, these beginner-friendly resources are a great next step:
 
@@ -3292,11 +3232,9 @@ If you would like to explore no-code AI tools in more depth, try building with t
 
 <article epub:type="bodymatter">
 
-# CHAPTER 6
+## CHAPTER 6: Master Prompt Engineering to Make AI Work for You
 
-# Master Prompt Engineering to Make AI Work for You
-
-# Introduction
+### Introduction
 
 Have you ever watched a child learn to ask for something? At two years old, they point and say “Cookie!” Sometimes they get the cookie. Sometimes they don’t. But by the age of five, something magical happens. They have learned that how they ask changes everything: “Cookie!” might work, might not. “Can I have a cookie, please?” stands a better chance. “Mom, may I please have one cookie after I finish my vegetables?” —this is almost guaranteed success. The child did not become smarter. They just learned the art of asking clearly. Your relationship with AI works exactly the same way.
 
@@ -3308,7 +3246,7 @@ And it is not about fancy tricks or secret commands. It is about something you a
 
 By the end of this chapter, you will not just use AI tools. You shall conduct them like an orchestra, getting exactly the performance you want. And this skill will make everything you learned in the previous chapter ten times more powerful. Ready to begin? Your journey from AI user to AI director starts right here.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -3350,7 +3288,7 @@ In this chapter, we will cover the following topics:
   - Simple Examples You Can Try Today
 - Hands-on Practice: Applying What You Have Learned
 
-# Understanding the Power of Prompts
+### Understanding the Power of Prompts
 
 Imagine sitting beside a friend using the same AI tool as you. You both ask it to write a travel post. Your friend gets a lively story with vivid descriptions. Your version feels flat and generic. Same tool. Same topic. Yet, completely different results.
 
@@ -3360,7 +3298,7 @@ Prompts are simply how you communicate with a language model. Think of them like
 
 This section shows you how small changes in phrasing create dramatically different results. More importantly, you will see why understanding this bridge between your words and the model’s response transforms you from someone who uses AI into someone who directs it.
 
-# How Prompts Bridge Human Intent and AI Response
+#### How Prompts Bridge Human Intent and AI Response
 
 Every time you type something into a language model, you are setting a direction. Think of it like GPS coordinates. Vague coordinates? You might end up anywhere. Precise coordinates? You arrive exactly where you intended.
 
@@ -3374,7 +3312,7 @@ Watch this difference. “Tell me about Kolkata” gets you a Wikipedia-style fa
 
 This is the heart of prompt engineering: learning to express your intent clearly enough that the AI delivers exactly what you need, every single time.
 
-# Examples of Weak versus Strong Prompts
+#### Examples of Weak versus Strong Prompts
 
 The difference between an average AI reply and a great one often comes down to how you ask the question. A weak prompt leaves the model guessing. A strong prompt guides it with clarity and confidence.
 
@@ -3418,7 +3356,7 @@ Notice the difference. Save both responses. You will see how the specificity tra
 
 Once you see this difference in action, something clicks. Prompting is not about being clever or knowing secret tricks. It is about clear communication. The next question is: why do these small wording changes have such a big impact?
 
-# Why Words Shape Outcomes
+#### Why Words Shape Outcomes
 
 Every word in your prompt acts as a signpost guiding the model toward your goal. The clearer those signposts, the better the journey. When words are missing or vague, the model takes its own path, often nowhere near where you wanted to go.
 
@@ -3437,7 +3375,7 @@ Therefore, your words are the steering wheel. They shape what the model says, ho
 
 You have seen the power of prompts and why wording matters. Now comes the practical part: how do you actually write prompts that work every time? The answer comes down to three simple principles that form what we call the **3 C Formula**.
 
-# What Makes a Good Prompt
+### What Makes a Good Prompt
 
 Now that you understand how prompts shape AI behavior, the next step is learning what separates a prompt that works from one that does not. A good prompt is like a well-written instruction. It leaves no confusion about what needs to be done.
 
@@ -3445,7 +3383,7 @@ The key lies in balance. Your prompt should be clear, so AI knows your intent. I
 
 In the following sections, you will explore each of these three elements one by one and see how a few small changes can make your prompts more focused and reliable.
 
-# The 3 C Formula: Clear, Complete, Contextual
+#### The 3 C Formula: Clear, Complete, Contextual
 
 Writing an effective prompt is not about using a complex language or any secret techniques. It is about giving clear and complete instructions with enough context for the model to understand your goal. The 3 C Formula, Clear, Complete, and Contextual, captures this idea perfectly.
 
@@ -3473,7 +3411,7 @@ See the difference? This is the 3 C Formula in action.
 
 Now that you know the foundation of good prompting, here is how to take it even further by adding few extra layers of control.
 
-# Adding Role, Tone, and Purpose for Better Control
+#### Adding Role, Tone, and Purpose for Better Control
 
 Once you understand the 3 C Formula, the next step is learning how to add extra guidance that shapes the model’s behavior and voice. You can do this by defining role, tone, and purpose within your prompt. These three elements help you move from a basic instruction to a controlled, professional response.
 
@@ -3491,7 +3429,7 @@ Simple details like these, give the model structure and direction, thereby, maki
 
 Next, you shall discover how to avoid the most common mistakes which might weaken the prompts, even when they look correct at first glance.
 
-# Avoiding Common Prompting Mistakes
+#### Avoiding Common Prompting Mistakes
 
 Even with the best intentions, prompts can sometimes miss the mark. The good news is that most mistakes are easy to spot once you know what to look for. A few quick checks can save you time and subsequently, lead to much better results.
 
@@ -3511,7 +3449,7 @@ The following table discusses four common mistakes made while writing prompts an
 
 **Quick Check:** Before sending any prompt, ask yourself: “Could someone else read my prompt and know exactly what I want?” If not, add more detail.
 
-# Common Prompt Patterns That Work
+### Common Prompt Patterns That Work
 
 Now that you know how to make your prompts clear and complete, it is time to look at the patterns that work consistently well, across different situations. These are simple templates that help you shape your ideas quickly and get reliable results without guessing.
 
@@ -3519,7 +3457,7 @@ Think of these as your prompting toolkit. Just like cooking has recipes you can 
 
 In this section, you will be exploring five of the most useful ones: Instructional prompts, Role-based prompts, Example-based prompts, Comparative prompts, and Reasoning prompts. Each type shows how small changes in phrasing can shift the style, tone, or depth of AI’s response.
 
-# Instructional Prompts for Direct Tasks
+#### Instructional Prompts for Direct Tasks
 
 Instructional prompts are the simplest and most widely used type. They tell the AI exactly what task to perform, step by step. Think of them as clear directions that leave no space for interpretation.
 
@@ -3533,7 +3471,7 @@ Each of these prompts starts with an action word: summarize, write, list, explai
 
 Instructional prompts are perfect for quick, direct outcomes such as summaries, definitions, or short explanations. Once you are comfortable with these, you can move to role-based prompts, which help you add personality and perspective to AI’s response.
 
-# Role-Based Prompts for Perspective and Expertise
+#### Role-Based Prompts for Perspective and Expertise
 
 Role-based prompts allow you to assign a specific identity or viewpoint to AI so that its response reflects the tone and expertise of that role. Instead of just giving information, AI begins to “think” like the role you assign to it.
 
@@ -3557,7 +3495,7 @@ Did you notice how the tone, vocabulary, and examples change automatically? This
 
 Role-based prompting is helpful, when you want your answers to sound professional, human-like, or tailored to a specific audience. Next, you shall explore example-based prompts, which help AI learn from the patterns you show and create results that match your preferred style.
 
-# Example-Based Prompts for Guided Learning
+#### Example-Based Prompts for Guided Learning
 
 Example-based prompts help the AI learn from the samples you provide. Instead of explaining a style, you show what you expect. The model studies your examples and follows the same pattern while creating new content.
 
@@ -3573,7 +3511,7 @@ Example-based prompts are especially useful for writing, marketing, or learning 
 
 Now, you will look at comparative prompts, which help you explore differences, advantages, and options side by side.
 
-# Comparative Prompts for Analysis and Contrast
+#### Comparative Prompts for Analysis and Contrast
 
 Comparative prompts are designed to help AI analyze differences, similarities, or trade-offs between two or more ideas. They are useful when you want clear, side-by-side insights, rather than general explanations.
 
@@ -3587,7 +3525,7 @@ This kind of prompt pushes the model to think in an organized way. It encourages
 
 Comparative prompts work well for decision-making, research summaries, or learning exercises. Once you get used to them, you can extend the idea further with reasoning prompts, which help the AI explain how it arrived at an answer, rather than just giving the final response.
 
-# Reasoning Prompts for Step-by-Step Thinking
+#### Reasoning Prompts for Step-by-Step Thinking
 
 Reasoning prompts guide AI to explain its thinking process before giving the final answer. Instead of jumping straight to a conclusion, the model works through each step, making the response clearer and more logical.
 
@@ -3618,7 +3556,7 @@ Think of these as your prompting toolkit. You do not need to use all the five ev
 
 Now that you have explored the main prompt patterns, you are ready to dive deeper. The next section introduces advanced prompting techniques that take your skills to the next level.
 
-# Advanced Prompting Techniques
+### Advanced Prompting Techniques
 
 You have learned the basic patterns that make prompts work: instructional, role-based, example-based, comparative, and reasoning. These cover most of the everyday situations. But, as you build more sophisticated applications or tackle complex problems, you will encounter scenarios where standard prompts are not quite enough.
 
@@ -3628,7 +3566,7 @@ These are not harder to use. They are just more specialized. Think of them as po
 
 In this section, you will discover four powerful techniques that researchers and practitioners use to get better, more reliable results from AI models. Each technique solves a specific challenge, and once you understand when to use them, your prompting skills will reach a new level.
 
-# Zero-Shot Prompting When AI Solves without Examples
+#### Zero-Shot Prompting When AI Solves without Examples
 
 Zero-shot prompting is the simplest advanced technique. You ask the AI to perform a task without giving it any examples. You rely entirely on the model’s training and your clear instructions.
 
@@ -3656,7 +3594,7 @@ Zero-shot works remarkably well for tasks AI has seen during training: translati
 
 Zero-shot prompting is your default starting point. It is fast, simple, and often sufficient. But when results are not quite right, this is when you move to the next technique.
 
-# Few-Shot Prompting Teaching through Examples
+#### Few-Shot Prompting Teaching through Examples
 
 Few-shot prompting means you teach the AI by showing it examples before asking it to perform the task. Instead of hoping the model understands, you demonstrate exactly what you want.
 
@@ -3718,7 +3656,7 @@ Many learners get confused about when to use zero shot and when to use few shot 
 
 Few-shot prompting bridges the gap between what AI knows and what you need. When you want even more reliability, especially for complex reasoning, the next technique becomes essential.
 
-# Chain-of-Thought Prompting: Making AI Show Its Work
+#### Chain-of-Thought Prompting: Making AI Show Its Work
 
 Chain-of-thought prompting asks the AI to think aloud, explaining its reasoning step-by-step before giving the final answer. This technique dramatically improves the accuracy for logical, mathematical, or multi-step problems.
 
@@ -3752,7 +3690,7 @@ The model will add up costs, compare to budget, and explain why the answer is no
 
 Chain-of-thought prompting turns the AI from a quick answer machine into a thoughtful reasoning partner. For tasks where you need the most reliable answer possible, the next technique takes this even further.
 
-# Self-Consistency Prompting Getting Reliable Answers
+#### Self-Consistency Prompting Getting Reliable Answers
 
 Self-consistency prompting is about asking AI the same question multiple times in slightly different ways, then looking for the answer that appears most consistently. This technique helps you identify the most reliable response when uncertainty exists.
 
@@ -3812,7 +3750,7 @@ If the question has one clear factual answer, asking multiple times will not add
 
 Now that you understand these four core advanced techniques, here is a brief look at other methods you might encounter as you continue your AI journey.
 
-# Other Techniques Worth Knowing
+#### Other Techniques Worth Knowing
 
 As the field of prompt engineering evolves, researchers continue discovering new ways to improve AI responses. You do not need to master these now, but knowing that they exist, helps you recognize them, when you come across their names mentioned in articles, tutorials, or documentation.
 
@@ -3833,11 +3771,11 @@ For now, focus on mastering the four core techniques covered in this section: ze
 
 You have now expanded your prompting toolkit with powerful advanced techniques. Next, you shall learn how to combine everything you have learned into a systematic process for building any prompt from scratch.
 
-# Building Prompts Step-by-Step
+### Building Prompts Step-by-Step
 
 You have been experimenting with AI for a while now. Sometimes, it gives you exactly what you need. However, at other times, the response feels off, like the AI did not quite understand what you want. This happens because the AI needs a structure. When you organize your request into clear pieces, you get better results faster. This chapter shows you how to build prompts that work consistently, every time.
 
-# Breaking a Task into Goal, Role, Tone, and Constraints
+#### Breaking a Task into Goal, Role, Tone, and Constraints
 
 Every good prompt starts with understanding what you actually want AI to do. Breaking your request into smaller parts makes it easier for the model to follow. The four parts that matter most are Goal, Role, Tone, and Constraints.
 
@@ -3854,7 +3792,7 @@ This single sentence gives the model complete direction: task, role, tone, and l
 
 Next, you will see how to build on this by layering prompts to handle more complex or multi-step tasks.
 
-# Layering Prompts for Complex Outputs
+#### Layering Prompts for Complex Outputs
 
 Sometimes a single prompt cannot capture everything you need. When this happens, do not try to cram it all into one instruction. Instead, layer your prompts. Break the task into steps, each building on the last.
 
@@ -3872,7 +3810,7 @@ This approach works brilliantly for reports, creative writing, or any project wh
 
 Once you are comfortable at layering prompts, the next step is organizing your thoughts visually. A simple table or framework can help you design prompts more efficiently.
 
-# Using Simple Tables and Frameworks to Plan Prompts
+#### Using Simple Tables and Frameworks to Plan Prompts
 
 Organizing your ideas before writing a prompt makes the process smoother and the results are more predictable. A simple table or framework helps you see what you are asking, who it is for, and how it should sound. It also keeps your instructions clear and consistent across multiple tasks.
 
@@ -3912,13 +3850,13 @@ Think of building a prompt like giving directions to a helpful but literal frien
 
 With your prompts now clearly built, the next stage is improving and testing them to make sure that they perform consistently and give reliable results every time.
 
-# Improving and Testing Your Prompts
+### Improving and Testing Your Prompts
 
 Even the best prompts can be refined. Sometimes the first attempt gives you a fair answer, but not quite what you wanted. Improving prompts is about recognizing what went wrong, adjusting a few words, and testing again. It is a simple loop: write, test, and refine, the same way you improve any skill.
 
 In this section, you will learn three quick ways to make your prompts stronger. You shall see how to rewrite weak prompts into stronger ones, how to debug unclear prompts, and how to use AI feedback to test and fine-tune your instructions.
 
-# Rewriting Weak Prompts into Strong Ones
+#### Rewriting Weak Prompts into Strong Ones
 
 A weak prompt sounds simple, but it lacks direction. It tells the AI what to do without explaining how. A strong prompt adds three small things: clarity, purpose, and audience, and transforms everything.
 
@@ -3935,7 +3873,7 @@ Rewriting is not about making prompts longer. It is about making them sharper. P
 
 Next, you will look at prompt debugging, which helps you identify exactly where and why a prompt fails to deliver as expected.
 
-# Prompt Debugging: Finding Gaps and Overlaps
+#### Prompt Debugging: Finding Gaps and Overlaps
 
 Sometimes a prompt looks perfect, but still it gives a confusing or an incomplete answer. This happens when there are small gaps or overlaps in your instructions: missing details or too many mixed directions. Prompt debugging is about spotting these issues and fixing them, before you waste time in rephrasing everything.
 
@@ -3947,7 +3885,7 @@ Debugging is about asking one simple question: What is confusing about my prompt
 
 Next, you shall learn how to use AI feedback itself to test and refine your prompts more effectively.
 
-# Using AI Feedback to Refine Responses
+#### Using AI Feedback to Refine Responses
 
 One of the easiest ways to improve your prompts is to use AI’s own feedback. After it gives a response, you can ask follow-up questions to help it reflect and improve the result. This turns the process into a short conversation instead of a one-time instruction.
 
@@ -3963,7 +3901,7 @@ Using a feedback this way helps you quickly learn how wording affects results. I
 
 Now that you know how to refine and test prompts, you are ready to see how these skills work in real situations. The next section shows you how to apply prompt engineering to everyday writing, learning, and creative challenges.
 
-# Applying Prompt Engineering in Real Tasks
+### Applying Prompt Engineering in Real Tasks
 
 You have now learned how to write, structure, and improve prompts. The next step is seeing how these ideas work in real situations. Applying prompt engineering to everyday tasks helps you understand how flexible and powerful this skill really is.
 
@@ -3971,7 +3909,7 @@ Whether you are writing an email, creating learning material, planning business 
 
 In this section, you shall look at how prompt engineering applies across four areas: writing and content creation, education and learning support, business and productivity, and creative and personal use. Each example shows how a small change in phrasing can produce results that feel polished and purposeful.
 
-# Writing and Content Creation
+#### Writing and Content Creation
 
 Prompts can make writing faster, clearer, and more creative. Whether you are preparing blog posts, emails, reports, or social media updates, the right prompt helps you move from a blank page to a complete draft quickly.
 
@@ -3989,7 +3927,7 @@ This approach works well for any type of writing, from headlines to newsletters.
 
 Once you see how easily prompts improve your writing, you can apply the same logic in another area that benefits from clarity and structure: education and learning support.
 
-# Education and Learning Support
+#### Education and Learning Support
 
 Prompts can be powerful tools for studying, teaching, and explaining difficult ideas in simple ways. Whether you are a student trying to understand a topic or a teacher preparing lessons, the right prompt can turn complex content into clear, engaging explanations.
 
@@ -4008,7 +3946,7 @@ You can also use prompts to create quizzes, summarize lessons, or even build stu
 
 These simple instructions make learning more interactive and help both students and teachers save time. From education, the same principles apply powerfully to professional work.
 
-# Business, Research, and Productivity
+#### Business, Research, and Productivity
 
 Prompt engineering speeds up professional work across the board. Whether you are writing emails, analyzing data, or preparing reports, the right prompt turns hours of work into minutes.
 
@@ -4039,7 +3977,7 @@ Prompts like these help you collect clean, structured information that becomes r
 
 Once you see how prompts improve professional work, you will find creative and personal uses just as valuable.
 
-# Creative and Personal Use
+#### Creative and Personal Use
 
 Prompts can also be a great tool for creativity and self-expression. Whether you want to write poems, generate story ideas, plan events, or set personal goals, prompting can help you bring imagination to life.
 
@@ -4061,13 +3999,13 @@ Creative prompts are not about perfect output. They are about unlocking ideas. T
 
 Now that you have explored how prompting fits into writing, learning, business, and creativity, here is a brief glimpse into the future: how prompts extend beyond text into images, voice, and other media.
 
-# Glimpse beyond Text: Visual and Multimodal Prompts
+### Glimpse beyond Text: Visual and Multimodal Prompts
 
 So far, you have worked with text-based prompts: asking questions and guiding AI through written instructions. But, Generative AI can now understand much more than words. It can look at pictures, listen to sounds, and even respond to a mix of both. This ability is called multimodal prompting, and it allows you to connect ideas across different forms of input.
 
 Adding images or audio to your prompts gives you new ways to think and create. You are no longer limited to text. You can show or describe what you mean. This section explores how this expands your skills and how you can try it today.
 
-# How Image or Audio Prompts Extend Your Skills
+#### How Image or Audio Prompts Extend Your Skills
 
 When you include visuals or sound in your prompt, AI processes more context than words alone can provide. It “sees” or “hears” what you share and uses it to generate better answers.
 
@@ -4081,7 +4019,7 @@ These prompts turn the AI into a true assistant that can interpret, explain, and
 
 The exciting part? You do not need special equipment or technical knowledge. Most of the AI tools that support multimodal input make it as simple as uploading a file or recording your voice.
 
-# Simple Examples You Can Try Today
+#### Simple Examples You Can Try Today
 
 You can begin experimenting with multimodal prompting using tools that already support it, like ChatGPT, Gemini, or Claude. Here are a few simple ideas to try:
 
@@ -4144,7 +4082,7 @@ These are simple ways to explore how visual and audio inputs extend what you can
 
 You have now seen how prompting extends beyond text into the visual and audio world. Next comes the most important part: putting everything into practice with hands-on exercises that cement your learning.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Time to put everything into action! You’ve learned how prompts work, how to make them clear, complete, and contextual, and how to refine them for better results. Now it is your turn to try these skills in simple, practical exercises.
 
@@ -4152,7 +4090,7 @@ Think of this as your “Prompt Engineering Practice Lab.” Each exercise is de
 
 Ready to see how your prompts perform in action? Let us begin!
 
-# Exercise 1: The Prompt Makeover Challenge
+#### Exercise 1: The Prompt Makeover Challenge
 
 **Your Mission:** Transform a terrible prompt into a great one.
 
@@ -4176,7 +4114,7 @@ Ready to see how your prompts perform in action? Let us begin!
 
 **Reflection:** Notice how each layer of detail made AI’s response more targeted and useful? That is the difference between using AI and mastering AI.
 
-# Exercise 2: Create a Role-Based Prompt
+#### Exercise 2: Create a Role-Based Prompt
 
 Assign a role to AI to make your output more relevant and professional.
 
@@ -4194,7 +4132,7 @@ Notice how the tone changes automatically. AI begins to sound like an expert bec
 
 **Try This:** Write two role-based prompts for your current work or studies. You will immediately see how much better AI understands your goal.
 
-# Exercise 3: Multi-Step Prompt Practice
+#### Exercise 3: Multi-Step Prompt Practice
 
 Sometimes a single prompt cannot capture everything you want. Break it into small steps to keep the output focused.
 
@@ -4210,7 +4148,7 @@ Sometimes a single prompt cannot capture everything you want. Break it into smal
 
 **Reflection:** This kind of progressive prompting helps when working on longer tasks like reports, articles, or creative projects. You are not building a full “prompt chain” yet, just learning to guide AI step by step.
 
-# Exercise 4: Try Zero-Shot versus Few-Shot
+#### Exercise 4: Try Zero-Shot versus Few-Shot
 
 **Your Mission:** Experience the difference between giving AI examples versus not giving examples.
 
@@ -4238,7 +4176,7 @@ Now classify this: The product arrived late but the quality is excellent.”
 
 **Try This:** Create your own few-shot examples for a task you do regularly: tagging emails, categorizing feedback, or formatting responses. Test if few-shot gives you more consistent results.
 
-# Exercise 5: Chain-of-Thought Practice
+#### Exercise 5: Chain-of-Thought Practice
 
 **Your Mission:** Make AI show its reasoning to improve accuracy.
 
@@ -4262,7 +4200,7 @@ Try this for a decision you’re making: `"Should I learn Python or JavaScript f
 
 Notice how AI’s structured reasoning helps you see trade-offs more clearly?
 
-# Bringing It All Together
+### Bringing It All Together
 
 Now think about what you just practiced:
 
@@ -4280,7 +4218,7 @@ Together, these skills form the foundation of effective prompt engineering.
 
 You can now design, test, and refine prompts like a professional. You know how to express your intent clearly, control the model’s tone, and guide it toward practical results. This skill will serve as your foundation for more advanced AI creation in the chapters ahead.
 
-# Conclusion
+### Conclusion
 
 Remember that child at the beginning of this chapter learning to ask for a cookie? You’ve just completed the same journey, but with AI. You started uncertain about how to “talk” to these powerful tools. You are ending with a complete toolkit for getting exactly what you need.
 
@@ -4300,7 +4238,7 @@ Ready to start building? The next chapter awaits.
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -4317,7 +4255,7 @@ These open-ended questions will help you think deeper about the concepts covered
 11. What did the hands-on exercises teach you about how different AI models respond to the same prompt?
 12. How do you see prompt engineering evolving as AI becomes part of more applications, especially with multimodal capabilities like images and audio?
 
-# Points to Remember
+### Points to Remember
 
 - A prompt is more than a question. It is a set of instructions that guide how AI thinks and responds.
 - The 3 C Formula, Clear, Complete, and Contextual, helps you write precise and effective prompts.
@@ -4338,7 +4276,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Strong prompts save time, improve accuracy, and make AI responses feel more human.
 - Breaking complex tasks into layered prompts gives you better control over structure and quality.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore prompt engineering in more depth, discover advanced techniques, or see community examples that inspire your own prompts, these beginner-friendly resources are a great next step:
 
@@ -4376,11 +4314,9 @@ If you would like to explore prompt engineering in more depth, discover advanced
 
 <article epub:type="bodymatter">
 
-# CHAPTER 7
+## CHAPTER 7: Build Your First AI App by Turning Ideas into Code
 
-# Build Your First AI App by Turning Ideas into Code
-
-# Introduction
+### Introduction
 
 Remember the first time you interacted with an AI tool? You typed a question, hit enter, and watched in surprise, as it generated a thoughtful reply in seconds. This sense of wonder is what brought many of us to explore Generative AI in the first place. So far in this book, you have learned how to communicate with AI effectively.
 
@@ -4388,7 +4324,7 @@ In the previous chapter, you had mastered prompt engineering: the art of asking 
 
 Now, imagine having access to the kitchen itself, however, not to become a professional chef though. You do not need years of training for it. You just want to prepare your own meal whenever you want, exactly how you want them, and without depending on anyone else’s schedule or menu. This is what the chapter is about. You will learn to write a code which talks directly to AI models. And just like following a recipe, it is simpler than it sounds. You will gather your ingredients (your prompt), use the right kitchen tool (an API connection), follow simple steps (a few lines of code), and get your finished dish (the AI’s response). Let us step into the kitchen and start building.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -4418,7 +4354,7 @@ In this chapter, we will cover the following topics:
   - Improving Efficiency and Clarity
 - Hands-on Practice: Applying What You Have Learned
 
-# Getting Started with AI through Code
+### Getting Started with AI through Code
 
 In earlier chapters, you interacted with AI through prompts. You wrote questions, gave instructions, and refined responses, until the model produced what you wanted. The experience taught you how language becomes the key to communicating with AI. Now comes the next step: making that same intelligence respond directly through your own code.
 
@@ -4426,7 +4362,7 @@ Getting started with AI through code is not about writing complex programs. It i
 
 In this section, you will explore what APIs are, how they serve as the connection between your code and the model, and how each piece (input, processing, and output) fits together to create a complete interaction. By the end of this section, you will be ready to send your first prompt through a code and watch it come alive as a part of a working program.
 
-# Moving from Prompts to Applications
+#### Moving from Prompts to Applications
 
 When you first started exploring Generative AI, everything happened in a chat box. You typed a prompt, received a response, and continued the conversation. It felt almost magical, but behind that simplicity lies a powerful process that can be extended far beyond a chat window.
 
@@ -4438,7 +4374,7 @@ The good news? You do not need advanced coding skills. You already know how to g
 
 In the next section, you will understand how this communication works through something called an API, the bridge that connects your ideas, your code, and the AI model.
 
-# Understanding How APIs Bring Your Ideas to Life
+#### Understanding How APIs Bring Your Ideas to Life
 
 Every time you type a message in ChatGPT or Claude, your words travel through a hidden channel that connects your device to a powerful AI model hosted somewhere on the internet. This channel is called an API, short for Application Programming Interface (a system that lets two programs talk to each other). It may sound technical, but the idea is simple: it allows two systems to have conversations with to each other.
 
@@ -4450,7 +4386,7 @@ By writing clear instructions in your code, you direct the model exactly as you 
 
 In the next part, you will explore how this flow happens step by step: from sending your input, to receiving the AI’s output, and understanding how both sides stay connected through your code.
 
-# The Flow from Input to Output in Code
+#### The Flow from Input to Output in Code
 
 When you interact with an AI model through a chat interface, everything feels immediate. You type, the model responds, and it all seems to happen at once. But, behind that smooth experience lies a simple, yet powerful flow: a sequence of steps that also applies when you work with the AI through a code. Understanding this flow will help you see how your program communicates with the model.
 
@@ -4464,7 +4400,7 @@ Once the model generates its response, that output is returned to your program t
 
 This request and response cycle is the heartbeat of every AI-powered application. Once you understand it, you can control how your program sends information, how it handles responses, and how it deals with issues like delays or incomplete replies.
 
-# Setting up Your First API Connection
+### Setting up Your First API Connection
 
 Now that you understand how communication happens between your code and the AI model, it is time to experience it for yourself. This is where the theory meets practice. Setting up your first API connection will show you how simple it is to make your program talk directly to a Generative AI model. You will learn to install the necessary tools, create an API key, and send your first prompt through a short script.
 
@@ -4472,7 +4408,7 @@ Think of an API connection as a phone line between you and the AI model. Before 
 
 This section will guide you step by step through the process. You will begin by installing a few required packages, then generate an API key from a trusted provider such as OpenAI or Anthropic, and finally use that key to test your first call. By the end of this section, you shall have a working link between your computer and the AI model, a foundation you will be using to build your first application in the upcoming sections.
 
-# Installing Required Packages and Creating an API Key
+#### Installing Required Packages and Creating an API Key
 
 Before you can connect your code to an AI model, you need to prepare your environment. This step ensures that your computer has all the necessary tools to communicate smoothly with the model through an API. Think of it as setting up your workspace before beginning a new project. Once everything is in place, the rest of it becomes easy and enjoyable.
 
@@ -4492,7 +4428,7 @@ The next step is to create an API key. An API key works like a digital keycard t
 
 Once your package is installed and your API key is ready, your environment is fully set up. In the next part, you will write your first Python script to send a prompt through the API and see the model’s reply appear right in your terminal.
 
-# Writing a Simple Script to Send a Prompt
+#### Writing a Simple Script to Send a Prompt
 
 Now that your environment is ready, it is time to send your very first prompt to a Generative AI model through a code. This step transforms everything you have learned so far into action. You will see how a few lines of Python can recreate the same experience you had in a chat interface. However, only this time, your program will be the one asking the question and receiving the reply.
 
@@ -4574,7 +4510,7 @@ Both versions work. Use the simple version to get started quickly, then switch t
 
 This small experiment forms the foundation of every GenAI application you will build later. In the next section, you will learn what happens behind the scenes when your request is sent, processed, and returned as a response.
 
-# Understanding the Request and Response Cycle
+#### Understanding the Request and Response Cycle
 
 When you send a prompt through a code, a silent conversation takes place between your program and the AI model. Understanding this request and response cycle will help you see how information flows, what happens inside the model, and how you can control the outcome.
 
@@ -4588,7 +4524,7 @@ This request and response cycle is the heartbeat of every AI-powered application
 
 In the next section, you shall dive deeper into the structure of an API call and learn how models, parameters, and tokens come together to shape the final result.
 
-# Exploring the Structure of an API Call
+### Exploring the Structure of an API Call
 
 Now that you know how a request travels to the model and how a response comes back, let us look closely at what actually goes inside that request. Every API call follows a defined structure, a clear set of fields and parameters that tell the model what to do, how to behave, and how to return its answer. Understanding this structure gives you more control over your program and helps you fine-tune the model’s performance.
 
@@ -4598,7 +4534,7 @@ The API then processes this structured information step by step, generating a th
 
 In this section, you will explore how models, parameters, and tokens work in practice. You shall also see how to send and read data in JSON format (a simple way to organize information that both humans and computers can read), and how to handle errors or timeouts that may occur during communication. By the end of this section, you will know exactly how to structure your API calls for predictable, efficient, and accurate results.
 
-# Model, Parameters, and Tokens in Practice
+#### Model, Parameters, and Tokens in Practice
 
 When you send a request to an AI model, you can customize how it behaves and responds by adjusting a few important components. These elements (model, parameters, and tokens) decide what kind of output you get and how efficiently your program runs. Learning how they work helps you fine-tune your applications for better control and cost management.
 
@@ -4632,7 +4568,7 @@ In this example, the model defines the engine being used, the temperature sets t
 
 Once you understand these building blocks, every API call becomes predictable and customizable. In the next part, you will see how your code sends and receives data in a structured way using JSON, the common language through which AI models and your program exchange information.
 
-# Sending Data and Reading JSON Responses
+#### Sending Data and Reading JSON Responses
 
 When your program communicates with an AI model, it needs a clear and consistent way to send and receive information. This is where JSON, short for JavaScript Object Notation, comes in. JSON is a simple data format used by almost all modern APIs, because it is both human-readable and easy for computers to understand. It acts like a universal language that ensures that your request and the model’s reply are perfectly aligned.
 
@@ -4676,7 +4612,7 @@ Understanding how to send data and read JSON replies is one of the most valuable
 
 Understanding how to send data and read JSON replies is one of the most valuable skills when building AI-powered programs. It gives you full control over what is sent to the model and how the output is handled. In the next part, you will learn how to manage situations where things do not go as planned, such as connection delays or invalid inputs, and how to handle them gracefully through error management and timeouts.
 
-# Handling Basic Errors and Timeouts
+#### Handling Basic Errors and Timeouts
 
 Even when everything seems correct, there are times when your API request might fail. The internet connection could drop for a few seconds, your API key might expire, or the model might take too long to respond. These issues are common in real-world applications, and there is nothing to worry about, if you know how to handle them properly.
 
@@ -4736,7 +4672,7 @@ Now that you know how to manage responses safely, you are ready to build your fi
 
 In the next section, you will turn everything you have learned into working a code that solves real problems.
 
-# Turning Prompts into Functional Code
+### Turning Prompts into Functional Code
 
 You already know how to shape a good prompt. Now, you will learn how to place that same prompt inside a small program so that it runs whenever you need it. This change is simple, but powerful. Instead of typing in a chat window each time, your code will send the instruction, receive the reply, and use it for a clear purpose.
 
@@ -4746,7 +4682,7 @@ The goal here is reliability. When a prompt lives inside the code, you get consi
 
 With this foundation set, you are ready to see it in action. In the next section, we will build simple GenAI applications that turn these ideas into practical tools for summarizing text, assisting with writing, and answering questions.
 
-# Using the Prompting Principles You Already Know
+#### Using the Prompting Principles You Already Know
 
 By now, you have built strong prompting habits: writing clearly, setting context, and giving direction to the model. The good news is that these same principles work just as well inside your code. The only difference is that instead of typing your prompt in a chat box, you will now include it in a script that sends it automatically through an API call.
 
@@ -4780,7 +4716,7 @@ Another advantage of coding your prompts is repeatability. Once written, the sam
 
 The heart of good prompting remains unchanged: clarity, completeness, and context. By applying these same ideas in code, your applications will always produce output that feels intentional and well-guided. In the next part, you will learn how to make these prompts even more flexible by passing dynamic variables through your program.
 
-# Passing Variables Dynamically to the Model
+#### Passing Variables Dynamically to the Model
 
 One of the biggest advantages of using code with Generative AI is that you can make your prompts flexible. Instead of writing one fixed instruction, you can design your program to accept inputs (such as names, topics, or text) and pass them dynamically to the model. This turns your static prompt into a reusable tool that can handle many different situations.
 
@@ -4846,7 +4782,7 @@ This approach is not limited to text. You can pass other variables such as tone 
 
 Passing variables dynamically makes your application interactive and adaptable. It also keeps your code clean and modular. Each part of the prompt can evolve as your use cases grow. In the next part, you will learn how to request structured outputs from the model, so that your code can use the replies easily for reports, interfaces, or automation.
 
-# Generating Structured Outputs through Code
+#### Generating Structured Outputs through Code
 
 Free text is useful for reading, but applications often need output that can be stored, searched, or displayed neatly. This is where structured output helps. Instead of asking the model to write a paragraph, you can request a clear format such as a list, a table-like block, or even a JSON object. Structured output makes your program easier to automate because every field has a predictable place.
 
@@ -4955,7 +4891,7 @@ Once you can request and parse structured outputs, your applications become depe
 
 In the next section, we will create simple GenAI applications that put these ideas into action.
 
-# Building Simple GenAI Applications
+### Building Simple GenAI Applications
 
 You now know how to send prompts through code, pass variables, and even request structured outputs. This is the perfect moment to turn those skills into small, useful programs. In this section, you will build simple applications that perform clear tasks from start to finish. Each example keeps the logic straightforward, so that you can focus on the idea and not get lost in complexity.
 
@@ -4965,7 +4901,7 @@ As you follow the examples, notice the pattern: clean input, a focused instructi
 
 Let us begin with applications that are small in size but strong in value. Each one will show you how to connect your prompt, your code, and your output in a way that feels smooth and dependable. Next, we will start with a text summarizer using an API call.
 
-# Text Summarizer Using API Calls
+#### Text Summarizer Using API Calls
 
 A good summarizer saves time. It reduces long text into the few points that matter. You have already learned how to send prompts, pass variables, and parse responses. Now you will use those skills to build a small program that takes any text and returns a clean summary.
 
@@ -5093,7 +5029,7 @@ If you want structured output, ask for JSON. This makes it easy to save the resu
 
 With the summarizer working, you have a reliable pattern for task-focused scripts. Next, let us build a writing assistant that adjusts tone and style for different audiences.
 
-# Writing Assistant that Adjusts Tone and Style
+#### Writing Assistant that Adjusts Tone and Style
 
 One of the most powerful uses of Generative AI is its ability to adapt tone and style. The same content can sound formal for business, friendly for marketing, or simple for students. By changing just a few words in your prompt, you can guide the model to rewrite text exactly the way you want.
 
@@ -5155,7 +5091,7 @@ Notice how the wording, sentence flow, and even emotion are adjusted automatical
 
 With this writing assistant in place, you have a practical example of how prompt logic and coding work together. Next, you will extend this idea to build a question answering script that fetches quick, reliable responses directly from the model.
 
-# Question Answering Script for Quick Reference
+#### Question Answering Script for Quick Reference
 
 Sometimes you just need a quick fact, a clear definition, or a short explanation without opening a browser. A small question answering script can do this instantly. You type a question, the program sends it to the model, and you get a neat reply in seconds. This works well for everyday tasks like clarifying a term, outlining steps, or checking a simple concept.
 
@@ -5236,7 +5172,7 @@ With this script, you now have three working tools in your kit: a summarizer for
 
 In the next section, you will learn how to optimize and test your code so that it is efficient, safe, and cost-aware.
 
-# Optimizing and Testing Your Code
+### Optimizing and Testing Your Code
 
 You now have working scripts that send prompts, receive replies, and deliver useful results. The next step is to make your code efficient, safe, and reliable. Small adjustments at this stage can reduce cost, improve speed, and prevent common mistakes. Think of this as polishing your tools so that they work smoothly every time.
 
@@ -5246,7 +5182,7 @@ In this section, you will focus on three practical areas. First, how to manage t
 
 With these habits in place, your applications will feel professional and dependable. Let us begin with the most visible part of optimization: understanding tokens and how they affect both cost and performance.
 
-# Managing Tokens and Costs
+#### Managing Tokens and Costs
 
 Every time you send a request to an AI model, both your prompt and the model’s reply are measured in tokens. Tokens are the smallest units of text that the model processes. Roughly four characters or three-quarters of a word each. Understanding how tokens work helps you manage usage and avoid unexpected costs, especially when you run your programs frequently or handle large inputs.
 
@@ -5286,7 +5222,7 @@ This tells you exactly what you were billed for in that single call. To give you
 
 Managing tokens wisely keeps your applications both fast and affordable. Once you are comfortable tracking usage, the next step is learning how to secure your API key so that your credentials stay private even when your scripts are shared or moved across systems.
 
-# Securing and Reusing API Keys
+#### Securing and Reusing API Keys
 
 Your API key is like the password that connects your code to the AI model. Anyone who has access to it can use your account and spend your credits, so keeping it secure is extremely important. Many beginners make the mistake of writing the key directly inside their code, which works at first, but can become risky when you share scripts or upload them to public repositories.
 
@@ -5350,7 +5286,7 @@ For additional safety, avoid sending your scripts to others with the key still a
 
 By storing your API key securely and reusing it responsibly, you make your code both professional and safe. In the next section, you will look at simple ways to improve your program’s clarity and efficiency so that your AI-powered tools stay fast, readable, and reliable.
 
-# Improving Efficiency and Clarity
+#### Improving Efficiency and Clarity
 
 As your scripts become more capable, keeping them simple and efficient becomes essential. Clean, well-structured code not only runs faster, but is easier to read, test, and extend later. Just as a clear prompt helps the model produce better answers, clear code helps you maintain control over your applications.
 
@@ -5418,11 +5354,11 @@ Efficient and well-organized code is not about perfection. It is about making th
 
 In the next section, you will bring all your learning from this chapter together through a hands-on activity where you shall build and test a complete working tool.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Now it is time to put everything together. You will build three complete projects that combine all the skills you have learned in this chapter.
 
-# Exercise 1: Build an Article Summarizer
+#### Exercise 1: Build an Article Summarizer
 
 You shall create a command-line article summarizer that takes a long article or paragraph as input, sends it to the model through an API call, and receives a short, focused summary in return.
 
@@ -5518,7 +5454,7 @@ Notice how the tone and format change based on your wording. This is where your 
 
 **Think about This:** This simple project is your first complete Generative AI application written in code. It is small enough to understand fully, but powerful enough to be genuinely useful. You can expand it later by adding options such as saving summaries to a file, choosing the model dynamically, or summarizing from a web link.
 
-# Exercise 2: Create a Tone Converter
+#### Exercise 2: Create a Tone Converter
 
 Write a small program that rewrites a paragraph in different tones.
 
@@ -5537,7 +5473,7 @@ Think about:
 - What happens if you add a role instruction, such as "`Act as a copywriter"`?
 - Try testing this with different tones for the same message to see how adaptive the model is.
 
-# Exercise 3: Build a Quick Q&A Helper
+#### Exercise 3: Build a Quick Q&A Helper
 
 Design a command-line tool that answers short factual questions.
 
@@ -5567,7 +5503,7 @@ Each exercise reflects what developers do in real-world AI projects: breaking id
 
 **Final Reflection:** Choose one of your completed exercises and enhance it. Maybe add error handling, structured output, or token usage tracking. Notice how each improvement brings your code closer to a professional-level AI application.
 
-# Conclusion
+### Conclusion
 
 With this chapter, you have crossed an important milestone in your Generative AI journey. You are no longer just a user of AI tools. You are now a creator who can make them work through a code. You have learned how to connect your ideas to a model using APIs, send prompts programmatically, and process the responses to build simple, yet powerful applications.
 
@@ -5577,7 +5513,7 @@ In the next chapter, you will build on this foundation and make your application
 
 Till then, keep calm and keep coding your way through Generative AI.
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -5592,7 +5528,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  Which of the small applications you built - summarizer, tone converter, or Q&A helper, felt most useful to you, and why?
 10. How do you think these simple scripts could be expanded into larger AI tools in the future?
 
-# Points to Remember
+### Points to Remember
 
 - An API is the bridge that connects your code to an AI model, allowing you to send prompts and receive responses programmatically.
 - Python is used throughout this book because it is simple, readable, and ideal for beginners building AI-powered applications.
@@ -5605,7 +5541,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Reuse prompting principles inside your code; clear instructions, role setting, and structured context lead to consistent results.
 - Clean and modular code improves clarity and makes future updates easier.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore how to build AI-powered applications beyond this chapter, the following beginner-friendly resources are a great next step. They will help you deepen your understanding of APIs, Python integration, and best practices for creating smarter, safer, and more efficient AI tools.
 
@@ -5625,11 +5561,9 @@ If you would like to explore how to build AI-powered applications beyond this ch
 
 <article epub:type="bodymatter">
 
-# CHAPTER 8
+## CHAPTER 8: Create Smart Workflows by Chaining AI Actions Together
 
-# Create Smart Workflows by Chaining AI Actions Together
-
-# Introduction
+### Introduction
 
 Think about the last time you had tried to get something done step by step. Maybe you were planning a trip, cooking a meal, or completing a work task. You probably did not do everything at once. You broke it into smaller parts: checking dates, booking tickets, packing bags, or preparing ingredients. Each action led naturally to the next until the whole plan came together.
 
@@ -5645,7 +5579,7 @@ By the end of this chapter, you will know how to design chains that process info
 
 This is where your AI stops reacting and starts reasoning. It is where you move from prompting to building intelligence, one step at a time.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -5691,13 +5625,13 @@ In this chapter, we will cover the following topics:
   - Strategies for Handling Edge Cases and Failures
 - Hands-On Practice: Applying What You Have Learned
 
-# Moving beyond Single Prompts
+### Moving beyond Single Prompts
 
 You have already seen how a single prompt can drive an AI model to perform tasks such as summarizing text or generating ideas. But, in real-world development, applications often need more than one instruction to reach the desired output. This is where you begin to think of prompts not as one-time commands but as connected steps in a flow.
 
 The succeeding sections help you understand why single prompts have limitations. You will also see how breaking a task into smaller AI-driven steps creates more reliable and flexible applications.
 
-# Understanding the Limits of One-Prompt Applications
+#### Understanding the Limits of One-Prompt Applications
 
 A single prompt works well for short, isolated tasks. But as the logic grows, trying to include everything in one message makes the output unpredictable. The model may misinterpret instructions. It may skip important details. Or it may blend different tasks together.
 
@@ -5705,19 +5639,19 @@ For example, imagine you ask an AI to “read this resume, find gaps, and write 
 
 Similar to how you would not write an entire program inside one function, complex AI tasks should not rely on a single instruction. Splitting them into smaller steps helps maintain control. It also improves both accuracy and clarity.
 
-# Thinking in Steps instead of One-Shot Instructions
+#### Thinking in Steps instead of One-Shot Instructions
 
 A step-by-step approach helps you manage complexity. Each AI step focuses on a specific task. One extracts data. Another analyses it. The next generates results. By connecting these steps, your application builds logic gradually. This is very similar to how a sequence of function calls works in a program.
 
 This mindset aligns perfectly with how developers already work. You plan the sequence. You define the data flow. You ensure that each part knows what to expect as input and what to deliver as the output. Chaining simply applies that same discipline to prompt-based logic.
 
-# Combining Multiple AI Actions to Solve Real Problems
+#### Combining Multiple AI Actions to Solve Real Problems
 
 Most practical applications involve multiple AI actions. A virtual assistant that drafts emails, for example, might first understand your intent. Then it chooses a tone. Finally, it composes the message. Each of these actions can be a separate prompt in a chain.
 
 This modular structure lets you reuse and reconfigure components easily. The same “tone adjustment” step could serve in a chatbot, an email writer, or a content review system. Thinking in chains turns isolated prompts into reusable building blocks.
 
-# Building Logical Pipelines That Mirror Program Flows
+#### Building Logical Pipelines That Mirror Program Flows
 
 A chained workflow behaves like a small pipeline. Data moves from one step to the next. This is just like variables moving through a program. Each AI call performs a defined role. The output at one stage becomes the input for the next.
 
@@ -5727,13 +5661,13 @@ This makes your application predictable. It becomes easier to debug and to scale
 
 Now that you have seen how multi-step logic can replace single prompts, it is time to understand how this concept takes shape in actual GenAI development. In the next section, you will explore the idea of chaining. You will see how prompts, tools, and memory can be connected to form structured workflows. This is where your AI code starts behaving like a coordinated system, rather than a series of independent calls.
 
-# Exploring the Idea of Chaining
+### Exploring the Idea of Chaining
 
 Now that you understand why single prompts are not enough for building reliable applications, let us explore the concept that helps overcome those limitations. This concept is chaining. A chain is a structured flow where several AI steps work together in a sequence. Each step performs one task before passing control to the next.
 
 You can think of a chain as the logical bridge between your code and the model’s reasoning process. It turns prompts into an organized pipeline that can grow, adapt, and handle complex goals with clarity.
 
-# Defining Chaining in Generative AI Development
+#### Defining Chaining in Generative AI Development
 
 In simple terms, chaining is the process of connecting multiple AI actions into a single coordinated flow. Instead of one long prompt handling everything, you divide the problem into smaller steps. Each step is handled by its own model call.
 
@@ -5741,7 +5675,7 @@ For example, if you are analyzing customer feedback, your chain might first clas
 
 The result is a system, which behaves like a series of specialized tasks working together. It does not try to do everything at once.
 
-# Linking Input, Processing, and Output Like Function Calls
+#### Linking Input, Processing, and Output Like Function Calls
 
 For developers, the easiest way to understand chaining is to compare it to function calls in programming. Each chain step acts like a function. It receives input, performs computation, and returns the output for the next step.
 
@@ -5749,7 +5683,7 @@ This function-like design gives you flexibility. You can replace a step, and reu
 
 The main difference is that, here, the computation happens through prompts and model calls instead of mathematical operations. Yet, the principles of input, process, and output remain exactly the same.
 
-# Choosing When to Use a Chained Flow
+#### Choosing When to Use a Chained Flow
 
 Chaining is most useful, when your task involves multiple reasoning stages or depends on dynamic data. Examples include document analysis, report generation, and contextual question answering.
 
@@ -5757,7 +5691,7 @@ If your application needs to retrieve any information, process it, and then summ
 
 However, chaining may not be necessary for very short, single-purpose tasks. The key is to use it, where it adds structure and improves reliability.
 
-# Key Benefits of Structured AI Pipelines: Reuse, Debug, and Control
+#### Key Benefits of Structured AI Pipelines: Reuse, Debug, and Control
 
 A well-designed chain gives you three key advantages:
 
@@ -5771,13 +5705,13 @@ By applying these principles, your AI applications become not only smarter, but 
 
 You now know what chaining means, and why it forms the backbone of multi-step AI applications. Before diving into the code, it helps to picture how these flows look in action. In the next section, you will visualize a chain conceptually. You will see how data, prompts, and outputs connect in a simple workflow before writing a single line of code.
 
-# Visualizing a Chain Conceptually
+### Visualizing a Chain Conceptually
 
 Before writing any code, it helps to picture how chaining actually works. When you see the flow clearly in your mind, the logic of connecting multiple AI steps feels much more natural.
 
 In this section, you will explore simple ways to visualize a chain using everyday examples that anyone can understand.
 
-# A Simple Workflow Analogy for Developers
+#### A Simple Workflow Analogy for Developers
 
 Think about how you prepare for a job interview. You do not do everything at once. First, you research the company. Next, you prepare answers to common questions. Then, you choose what to wear. Finally, you practice your introduction. Each step builds on the previous one.
 
@@ -5785,7 +5719,7 @@ A chained AI workflow follows the same logic. Each step completes one small task
 
 For example, imagine an AI tool that helps review customer feedback. The first step reads all the comments. The second step groups them by topic. The third step creates a summary report. Each step does one job well. Together, they solve the complete problem.
 
-# Comparing Manual Prompting and Chained Execution
+#### Comparing Manual Prompting and Chained Execution
 
 Let us say you want to write a professional email. Without chaining, you would:
 
@@ -5800,13 +5734,13 @@ This works, but it is slow and repetitive.
 
 With chaining, you set up the steps once. The AI automatically writes the email, adjusts the tone, and shortens it. All in one smooth flow. You save time. You avoid copy-paste errors. The results stay consistent every time you use it.
 
-# Understanding How Chaining Reflects Data Pipelines
+#### Understanding How Chaining Reflects Data Pipelines
 
 Imagine a factory assembly line. Raw materials enter at one end. Each station adds something or shapes the product. At the end, you get a finished item ready to use.
 
 AI chains work the same way. Your question or document is the raw material. Each AI step is like a station on the assembly line. One step extracts information. Another analyses it. The final step presents it nicely. The result is a polished, useful output.
 
-# Sketching an AI Flow before Writing Any Code
+#### Sketching an AI Flow before Writing Any Code
 
 Before you start coding, draw a simple plan on paper. Write down what each step should do. Here is an example for a resume checker:
 
@@ -5824,13 +5758,13 @@ This simple sketch shows exactly what your chain will do. It helps you think cle
 
 Now that you can picture how chaining works conceptually, it is time to bring these ideas into practice. The next section introduces LangChain. This is the framework that lets you turn these visual flows into a working code. You will see how to set it up, define each step, and run your first basic chain programmatically.
 
-# Getting Started with LangChain
+### Getting Started with LangChain
 
 You now understand how AI chains work conceptually. The next step is to see how this idea translates into an actual code. For this, you will use LangChain. It is a lightweight, yet powerful framework that simplifies the creation of multi-step AI workflows.
 
 LangChain acts as a bridge between your application logic and the model. It helps you manage prompts, handle memory, use external tools, and structure your workflow into clear, repeatable steps. This section walks you through what LangChain does, its main components, and how to set up your environment to run your first chain.
 
-# Purpose of LangChain and the Problem It Solves
+#### Purpose of LangChain and the Problem It Solves
 
 When you start building AI applications directly with API calls, you quickly notice that managing multiple steps can become messy.
 
@@ -5843,7 +5777,7 @@ LangChain simplifies this by providing a structured framework that handles these
 
 In short, LangChain helps you organize prompt-based reasoning. It works the same way frameworks like Flask or FastAPI help you organize web applications. It provides structure, reusability, and consistency.
 
-# Core Components: Models, Chains, Memory, and Tools
+#### Core Components: Models, Chains, Memory, and Tools
 
 LangChain is built around four key components:
 
@@ -5854,7 +5788,7 @@ LangChain is built around four key components:
 
 Together, these elements give your AI program structure and flexibility. You can start small with just a single chain. Then you gradually add memory and tools as your application grows.
 
-# Environment Setup and Installation
+#### Environment Setup and Installation
 
 Setting up LangChain is simple if you already have Python and an API key ready. You can install it using pip:
 
@@ -5888,7 +5822,7 @@ Once installed, you can import LangChain in your script:
 
 This small setup ensures that your environment is ready to build and run your first chain.
 
-# Creating and Running a Basic Chain in Python
+#### Creating and Running a Basic Chain in Python
 
 Let us start with a simple example. The following code creates a small chain that sends a question to the model and prints its response:
 
@@ -5952,13 +5886,13 @@ If you search online or browse older LangChain tutorials, you may see a differen
 
 You now know how to set up LangChain, understand its core components, and create a basic working chain. In the next section, you will expand this idea by implementing sequential chains. You will connect multiple steps together, pass outputs between them, and design logic that flows smoothly from one stage to the next.
 
-# Implementing Sequential Chains in Code
+### Implementing Sequential Chains in Code
 
 Now that you can build a simple chain, the next step is to connect multiple chains together to form a sequence. This allows your program to perform several reasoning steps in one continuous flow.
 
 Sequential chaining is at the heart of creating smart, multi-step AI workflows. Each chain acts as one function in a larger process. It produces an output that becomes the input for the next step.
 
-# Connecting Prompts Step by Step
+#### Connecting Prompts Step by Step
 
 In LangChain, you can link multiple prompts together using the pipe operator (\|). Its output automatically passes to the next step.
 
@@ -6034,7 +5968,7 @@ Here is a simple example that performs two related tasks. First, it summarizes a
 
 Each prompt performs a small, focused task. The first one creates a summary, and the second, uses that summary as the input. This structure helps maintain clarity. It prevents overloading one model call with too many objectives.
 
-# Passing Outputs between Each Stage
+#### Passing Outputs between Each Stage
 
 The real power of chaining comes from passing results between the steps. Each chain can expose specific output keys. The next chain receives them automatically.
 
@@ -6042,7 +5976,7 @@ For instance, if your first step extracts a customer’s intent and the second s
 
 This process ensures that each model call operates with the right data in the right sequence. You can add as many steps as your use case needs. For example, you might fetch documents, analyze them, and finally generate an action summary.
 
-# Using Variables and Prompt Templates
+#### Using Variables and Prompt Templates
 
 LangChain’sPromptTemplate makes your chains flexible and reusable. You can define variables such as **`{product_name}`**, **`{user_query}`**, or **`{summary}`** inside a prompt.
 
@@ -6056,7 +5990,7 @@ For example:
 
 This design keeps your prompts modular. You can reuse them across projects, or even modify them without changing the chain logic. This makes the code cleaner and more maintainable.
 
-# Structuring Code for Reusability and Clarity
+#### Structuring Code for Reusability and Clarity
 
 When working with multiple chains, it is a good practice to structure your code in the same way you structure a program.
 
@@ -6068,13 +6002,13 @@ The goal is not just to get results; it is to build a system that others can und
 
 You now know how to link multiple prompts together and create a logical sequence of reasoning steps. The next step is to make these chains more powerful by integrating external tools and APIs. This allows your AI workflows to fetch data, perform calculations, or interact with the outside world.
 
-# Integrating External APIs and Functions
+### Integrating External APIs and Functions
 
 So far, your chains have worked entirely within the AI model. Each step used prompts to process the text and pass the results forward. But, real applications often need more than reasoning. They need data from the external systems, live calculations, or custom logic, which the model cannot perform on its own.
 
 LangChain allows you to integrate external APIs, local functions, or utilities into your workflow. These additional tools let your AI chain perform actions like searching the web, retrieving documents, calculating numbers, or even calling internal business APIs.
 
-# Extending AI Capabilities with APIs and Utilities
+#### Extending AI Capabilities with APIs and Utilities
 
 Every model has its limits. It cannot always access live data, and neither can it perform any domain-specific tasks such as checking stock availability or querying a database.
 
@@ -6084,7 +6018,7 @@ For instance, a product recommendation system could combine model-based reasonin
 
 This combination creates a balanced system. It is creative, but grounded in real data.
 
-# Creating Custom Tools for Your Chains
+#### Creating Custom Tools for Your Chains
 
 Sometimes, your AI needs to perform tasks that go beyond text generation. You might need it to do calculations, fetch data from an API, or interact with external systems.
 
@@ -6176,7 +6110,7 @@ You can create tools for any task. For example, you could create a tool that fet
 
 This approach gives your AI chains the flexibility to handle tasks that pure language models cannot solve on their own. Instead of asking the model to reason through complex math, you let it call a reliable calculator. In addition, rather than guessing at the current information, you, respectively, let it fetch real data from the right source.
 
-# Adding Custom Function Calls within a Chain
+#### Adding Custom Function Calls within a Chain
 
 You can also connect your own Python functions or APIs as tools. LangChain’s Tool class lets you define a callable object that the AI can invoke.
 
@@ -6212,7 +6146,7 @@ You can register this tool inside your chain or agent. This allows the model to 
 
 This flexibility means you can integrate anything. You can connect databases, use REST APIs, and you also can add any custom logic your application needs.
 
-# Managing Tool Responses and Handling Failures
+#### Managing Tool Responses and Handling Failures
 
 When tools are added, your AI system starts depending on multiple components. It is important to handle failures gracefully.
 
@@ -6226,7 +6160,7 @@ Adding such error-handling steps ensures that your chained workflow stays reliab
 
 You now know how to enhance your AI chains with external data, APIs, and custom functions. These integrations transform your model from a text generator into an intelligent system that can act on live information. The next section will focus on handling memory and context. You will learn how to teach your application to remember previous interactions and maintain continuity across steps.
 
-# Handling Memory and Context
+### Handling Memory and Context
 
 Up until now, each step in your chain has worked independently. The model receives an input, processes it, and passes output to the next step. But what happens when you need your application to remember earlier interactions? What if you want your chatbot to recall the user’s name from five turns ago? Or if you want your assistant to reference a decision made three steps earlier?
 
@@ -6234,7 +6168,7 @@ This is where memory becomes essential. It allows your AI system to hold onto im
 
 In this section, you will learn how LangChain handles memory. Not only the different types of memory will be explored, but, in addition, you will see how to store and retrieve the conversation history, and understand when to use memory and when to keep the chains stateless.
 
-# Understanding the Need for Context in Multi-Step Chains
+#### Understanding the Need for Context in Multi-Step Chains
 
 Imagine you are having a conversation with someone. They ask about your weekend plans. You reply. Then later, they say, “So, at what time will you leave for that trip?” They remember what you had said earlier. They do not need you to repeat yourself.
 
@@ -6246,7 +6180,7 @@ Memory gives your chain the ability to look back. It allows the model to referen
 
 **Think about This:** Imagine calling customer support and having to repeat your account number every time you ask a new question. Frustrating, right? This is what happens to users when AI systems lack memory.
 
-# Types of Memory in LangChain
+#### Types of Memory in LangChain
 
 LangChain handles memory through **`ChatMessageHistory`** combined with **`RunnableWithMessageHistory`**. This approach gives you flexibility in how you manage conversation context.
 
@@ -6282,7 +6216,7 @@ A rough guide is that 4 characters equal approximately 1 token. So 12,000 charac
 
 LangChain’s modular design allows you to implement these strategies within your **`get_session_history`** function, or by processing the message history before passing it to the model. This gives you a complete control over how the context is managed while keeping your code clean and maintainable at the same time.
 
-# Storing and Retrieving Conversation History
+#### Storing and Retrieving Conversation History
 
 Once you decide which type of memory to use, integrating it into your chain is straightforward. LangChain memory objects plug directly into conversation chains.
 
@@ -6386,7 +6320,7 @@ If you want to inspect what is stored in the memory, you can access it like this
 
 This prints the entire conversation history that the model can see. It helps you debug issues or understand how much of the context is being retained.
 
-# Deciding When to Use Stateful versus Stateless Chains
+#### Deciding When to Use Stateful versus Stateless Chains
 
 Not every application needs memory. Sometimes, a stateless chain is better. Stateless means each request is independent. The model does not remember anything from previous interactions.
 
@@ -6404,7 +6338,7 @@ If the answer is yes, use memory. If not, keep it stateless.
 
 You now understand how to give your AI system memory. You know the different types available. You know how to store and retrieve conversation history. You also know when memory adds value and when it adds unnecessary complexity. The next section will focus on debugging and improving chain reliability. You will now learn how to find problems in your chains, test them systematically, and ensure that they perform well in real-world use.
 
-# Debugging and Improving Chain Reliability
+### Debugging and Improving Chain Reliability
 
 Building a chain is one thing. Making sure it works reliably is another. Even well-designed chains can behave unexpectedly. A prompt might produce inconsistent results. An API call might fail. A step might take too long. Memory might grow too large.
 
@@ -6412,7 +6346,7 @@ Debugging AI chains requires a different mindset than debugging a traditional co
 
 In this section, you will learn how to spot problems in your chains. You will explore techniques for testing each step. You will see how to use logging and verbose mode to understand what is happening behind the scenes. You will also learn strategies to improve reliability and handle edge cases gracefully.
 
-# Common Issues in AI Chains and How to Spot Them
+#### Common Issues in AI Chains and How to Spot Them
 
 Chains fail in predictable ways. Recognizing these patterns helps you fix problems faster.
 
@@ -6424,7 +6358,7 @@ Chains fail in predictable ways. Recognizing these patterns helps you fix proble
 
 **Think about This:** Debugging AI chains is like detective work. You look for clues in the output. You test each step separately. You check whether the instructions match with what actually happens.
 
-# Using Verbose Mode and Logging to Track Execution
+#### Using Verbose Mode and Logging to Track Execution
 
 LangChain includes a verbose mode that prints detailed information about each step in your chain. This is one of the most useful debugging tools available.
 
@@ -6505,7 +6439,7 @@ You can also add custom logging to your own code. Python’s built-in logging mo
 
 Logging helps you track execution flow. It records timestamps, captures errors, and shows you what values were used at each step.
 
-# Testing Individual Steps Before Connecting Them
+#### Testing Individual Steps Before Connecting Them
 
 The best way to build reliable chains is to test each step separately before linking them together.
 
@@ -6553,7 +6487,7 @@ Here is a simple testing pattern:
 
 This method prevents compound errors. If something breaks, you know exactly which step has caused the problem.
 
-# Strategies for Handling Edge Cases and Failures
+#### Strategies for Handling Edge Cases and Failures
 
 Even well-tested chains encounter unexpected situations. Users might enter a blank input. APIs might return errors. The model then might produce a malformed output.
 
@@ -6587,7 +6521,7 @@ Test with unusual inputs. Try empty strings, very long text, special characters,
 
 You now know how to debug your chains systematically. You can use verbose mode and logging to track execution; test the steps individually before combining them; and, also handle edge cases and failures gracefully. With these skills, your chains will be more reliable and easier to maintain. The next section will bring everything together. You will build an end-to-end example that demonstrates all of the concepts you have learned so far.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Before this point, you have learned all the pieces needed to build complete AI chains. You explored why chaining matters, you understood how LangChain works, you created sequential chains, and you connected them with memory and external tools. Now, it is time to bring everything together.
 
@@ -6595,7 +6529,7 @@ This hands-on section is the heart of the chapter. Here, you will create real wo
 
 This is where learning becomes exciting. Let us begin.
 
-# Exercise 1
+#### Exercise 1
 
 Build a Document Analysis Chain
 
@@ -6758,7 +6692,7 @@ Save the file and run:
 
 Your chain will process the document through all three steps and display organized results.
 
-# Exercise 2
+#### Exercise 2
 
 Build a Customer Support Response Chain with Memory.
 
@@ -6924,7 +6858,7 @@ Try this conversation:
 
 The bot maintains context throughout the conversation.
 
-# Exercise 3
+#### Exercise 3
 
 Build a Research Assistant Chain with External Tools
 
@@ -7098,7 +7032,7 @@ You have now built three complete AI chains:
 
 Each example demonstrates real-world chain patterns you can adapt for your own projects. The code is clean, tested, and ready to extend.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you want to design a chain for a Meeting Notes Assistant, a small AI tool that helps teams turn messy meeting notes into organized action items. The tool should:
 
@@ -7120,7 +7054,7 @@ Sketch this chain on paper.
 
 Draw boxes for each step. Connect them with arrows. Write what goes into each step and what comes out. This small exercise will help you think like a chain designer and understand how AI steps come together to create a smooth experience for the user.
 
-# Conclusion
+### Conclusion
 
 Think back to where you were at the start of this chapter. You already knew how to send a prompt and get an answer from an AI model, but each response lived on its own. The AI could help you, but only one step at a time. It could answer, but it could not follow a plan. Today, this has changed.
 
@@ -7138,7 +7072,7 @@ The next chapter awaits you.
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -7153,7 +7087,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  When testing your chains, what patterns did you notice in how errors propagate from one step to another?
 10. Looking at the three exercises you completed, which chain pattern (document analysis, conversation with memory, or tool integration) feels most applicable to problems you want to solve?
 
-# Points to Remember
+### Points to Remember
 
 - Chaining connects multiple AI steps into a workflow where each step builds on the previous one, enabling complex tasks that single prompts cannot handle.
 - LangChain is a framework that simplifies building chains by providing ready-made components for prompts, memory, tools, and execution flow.
@@ -7168,7 +7102,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Breaking complex tasks into smaller steps makes them easier to understand, test, and maintain compared to one massive prompt.
 - The patterns you learned (document analysis, conversational memory, tool integration) can be adapted and combined for countless real-world applications.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore how to design advanced AI workflows and build structured applications with LangChain, the following beginner-friendly resources are a great next step. These will help you deepen your understanding of chaining, tool integration, and memory management for building scalable AI systems.
 
@@ -7192,11 +7126,9 @@ If you would like to explore how to design advanced AI workflows and build struc
 
 <article epub:type="bodymatter">
 
-# CHAPTER 9
+## CHAPTER 9: Design Beautiful AI Apps with Professional User Interfaces
 
-# Design Beautiful AI Apps with Professional User Interfaces
-
-# Introduction
+### Introduction
 
 Think about the last time you used an app or a website that felt really easy to use. Maybe it was a food delivery app, a payment app, or a travel booking screen. You did not think about the database, servers, or the code behind it. You simply saw a clean page, tapped a few buttons, and got your work done. The design guided you quietly, without shouting for attention.
 
@@ -7208,7 +7140,7 @@ You will see how a few gentle lines of code can create text boxes, buttons, file
 
 By the end of this chapter, you will be able to take an AI function, which you already know how to write, and turn it into a complete mini app that opens in the browser.
 
-# Structure
+### Structure
 
 - Understanding Why UI Matters in GenAI Apps
   - The Role of UI in Making AI Simple and Friendly
@@ -7242,13 +7174,13 @@ By the end of this chapter, you will be able to take an AI function, which you a
   - Adding Small Touches to Make the App Feel Professional
 - Hands-on Practice: Applying What You Have Learned
 
-# Understanding Why UI Matters in GenAI Apps
+### Understanding Why UI Matters in GenAI Apps
 
 When someone opens your GenAI application, they do not see the prompt, the model, or the logic you had spent your time designing. They only see the screen in front of them. This is why the user interface becomes the first impression of your entire project. A simple and clear layout helps users understand what your app does and encourages them to try it. A confusing screen does the opposite.
 
 In this section, you will learn why UI becomes important in AI applications, how it influences the user’s comfort and trust, and how your design choices make even a complex model feel easy to use. These ideas prepare you for the next sections where you will start building real interfaces with Streamlit.
 
-# The Role of UI in Making AI Simple and Friendly
+#### The Role of UI in Making AI Simple and Friendly
 
 A good UI makes AI feel less technical. Imagine showing a person a blank terminal and telling them to run commands. Most beginners will hesitate. But, if you show them a clean page with a text box and a button that says "**`Generate Summary`**," they will feel more comfortable.
 
@@ -7262,7 +7194,7 @@ A simple UI might look like this:
 
 Even though the AI may be doing several steps in the background, the user experiences only one easy interaction. This is why the UI becomes a bridge between your model and your user.
 
-# How Design Builds Trust and Confidence
+#### How Design Builds Trust and Confidence
 
 People trust tools that look organized. A neat layout with a title, clear labels, and proper spacing makes the user feel that your app is reliable. Even small design choices matter.
 
@@ -7276,7 +7208,7 @@ For example, compare these two labels:
 
 The second one feels friendly and clear. A beginner will immediately understand what to do. This builds confidence, even before the AI generates any response.
 
-# Turning Backend Logic into a Clear User Experience
+#### Turning Backend Logic into a Clear User Experience
 
 Your AI may be doing multiple internal steps. But the user should not see that complexity. The UI hides the internal process and shows only the essential parts.
 
@@ -7294,7 +7226,7 @@ But, your UI may show only:
 
 This makes your app feel simple even when the logic is advanced.
 
-# Examples of AI Tools That Succeed because of Good UI
+#### Examples of AI Tools That Succeed because of Good UI
 
 Many popular AI tools succeed because their screens are simple. ChatGPT has one input box and one button. Yet, it supports millions of users every day.
 
@@ -7302,13 +7234,13 @@ Tools like Notion AI, Jasper, and simple resume builders follow the same pattern
 
 Now that you know how important UI is for any GenAI application, the next question is: how do you build such screens without learning web development? This is where Streamlit becomes helpful. In the next section, you will learn why Streamlit is a great choice for beginners, and how it turns your Python code into a simple and professional interface.
 
-# Introducing Streamlit for GenAI Development
+### Introducing Streamlit for GenAI Development
 
 Now that you know why UI plays an important role in AI applications, the next step is to choose a tool that helps you build these screens easily. Streamlit is one of the most beginner friendly tools available today. It allows you to create clean and simple interfaces using only Python. This makes it perfect for learners who want to focus on AI logic rather than learning web technologies.
 
 In this section, you will understand what Streamlit is, why it fits well with GenAI development, and how it behaves when you run an app. These ideas prepare you for the next section, where you will install Streamlit and create your first working interface.
 
-# Why Streamlit is Ideal for Beginners
+#### Why Streamlit is Ideal for Beginners
 
 If you are new to UI development, Streamlit removes the pressure. You do not need to learn HTML, CSS, or JavaScript. You write a normal Python code, and Streamlit automatically converts it into a web page.
 
@@ -7322,7 +7254,7 @@ All without learning any new language. This gives beginners confidence and allow
 
 Streamlit feels natural for anyone who already knows basic Python, making it a comfortable starting point.
 
-# How Streamlit Works behind the Scenes
+#### How Streamlit Works behind the Scenes
 
 Streamlit follows a simple idea. Whatever you write in your Python script appears in the browser as a user interface.
 
@@ -7330,7 +7262,7 @@ When the user types something or clicks a button, Streamlit quietly reruns your 
 
 This behaviour makes Streamlit predictable and easy to understand even for complete beginners. You write a few lines, save the file, and instantly see the changes in the browser.
 
-# When to Use Streamlit for GenAI Apps
+#### When to Use Streamlit for GenAI Apps
 
 Streamlit is ideal when you want to:
 
@@ -7344,7 +7276,7 @@ Most learners use Streamlit to create early versions of chatbots, content genera
 
 Streamlit is perfect when your goal is learning, experimenting, and demonstrating without needing complex designs.
 
-# Basic Building Blocks of a Streamlit App
+#### Basic Building Blocks of a Streamlit App
 
 Streamlit provides several ready-made building blocks that allow you to construct a UI in minutes. Some of the most common ones include:
 
@@ -7360,13 +7292,13 @@ You will learn to use these building blocks in the next section, once Streamlit 
 
 Now that you understand what Streamlit is and why it is such a helpful tool for beginners, it is time to actually start using it. In the next section, you will install Streamlit, create your first Python file, and see how easily it turns into a working interface in your browser. This is where your learning becomes hands on and exciting.
 
-# Getting Started with Streamlit
+### Getting Started with Streamlit
 
 You now understand why UI is important and why Streamlit is a great tool for beginners. The next step is to actually set it up and see how it works in practice. Many readers feel nervous when creating their first interface, but once you open your first Streamlit page in the browser, that fear disappears. Streamlit is designed to make your first experience smooth and encouraging.
 
 In this section, you will install Streamlit, run your first app, and try simple elements like text boxes and buttons. These small steps will help you build confidence before you start creating complete GenAI screens in later sections.
 
-# Installing Streamlit and Creating Your First File
+#### Installing Streamlit and Creating Your First File
 
 Streamlit is installed using pip, the same tool you used for earlier chapters when installing Python libraries.
 
@@ -7386,7 +7318,7 @@ Inside the file, add a simple line to display a message:
 
 You are not building an AI app yet. The goal here is only to see Streamlit respond to your code.
 
-# Running Your First Streamlit App
+#### Running Your First Streamlit App
 
 To run your new app, go back to the terminal and enter:
 
@@ -7398,7 +7330,7 @@ You will see a clean page with the message you wrote.
 
 This experience is important. It shows you that Streamlit can convert even a simple Python file into a working web page without any extra setup. For beginners, this gives a strong sense of confidence.
 
-# Creating Text Boxes, Buttons, and Output Areas
+#### Creating Text Boxes, Buttons, and Output Areas
 
 Now, let us add basic interactive elements, so that you can collect the input from the user and show the output on the screen.
 
@@ -7425,7 +7357,7 @@ You will now see:
 
 This is your first interactive UI. You typed something, clicked a button, and saw the output change. This is the core idea behind every AI interface you build later.
 
-# Using Columns and Sections for Clean Layouts
+#### Using Columns and Sections for Clean Layouts
 
 A simple layout makes your app easier to understand. Streamlit gives you ready to use layout tools, such as columns, to help you organize your screen.
 
@@ -7449,6 +7381,12 @@ Your screen will now be divided into two neat sections as shown in the following
 
 ![](assets/Img-9.1.jpg)
 
+**截图文字转写：**
+- Simple Demo
+- Left side：Type here（输入示例：`how are u`）
+- Right side：Type here also
+
+
 **Figure 9.1:** Streamlit UI- Using Columns and Sections for Clean Layouts
 
 This is useful when you want to put input on one side and output on the other, or when you want to arrange the information clearly.
@@ -7457,13 +7395,13 @@ Learning these layout basics will help your GenAI apps look clean and easy to us
 
 You now know how to install Streamlit, run a basic app, and create simple interactive elements. These skills form the foundation for building more useful AI screens. In the next section, you will explore the specific Streamlit components that help you create AI focused interfaces, such as chat layouts, file upload sections, and clean result displays.
 
-# Building AI Screens with Streamlit Components
+### Building AI Screens with Streamlit Components
 
 Now that you have created your first basic Streamlit app, it is time to explore the components that help you design AI focused screens. These components are the building blocks that convert user ideas into clear inputs and show AI results in a simple and friendly way. In this section, you will learn how to collect user data, display AI responses, build chat style layouts, and handle file uploads.
 
 These examples are small and easy to follow so that even beginners can try them without confusion.
 
-# Input Components for Collecting User Data
+#### Input Components for Collecting User Data
 
 Every GenAI app begins with a user input. Streamlit provides simple options to collect what the user types or selects.
 
@@ -7487,9 +7425,16 @@ These inputs allow your users to express what they want, as shown in the followi
 
 ![](assets/img-9.2.jpg)
 
+**截图文字转写：**
+- Simple Demo
+- Enter your name；Paste your content here
+- Select a job role：Developer
+- Creativity level：50
+
+
 **Figure 9.2:** Streamlit UI-Input Components for Collecting User Data
 
-# Displaying AI Generated Text Responses
+#### Displaying AI Generated Text Responses
 
 After your model generates an output, you want to show it clearly.
 
@@ -7509,7 +7454,7 @@ Using markdown helps the text look more structured:
 
 These display methods make the output easy to read and professional.
 
-# Adding Chat Style Interactions
+#### Adding Chat Style Interactions
 
 Chat layouts make your AI app feel like a conversation.
 
@@ -7529,7 +7474,7 @@ You will later replace the sample reply with your real AI response.
 
 This layout helps users feel like they are interacting with the AI naturally.
 
-# Working with File Uploads for Documents
+#### Working with File Uploads for Documents
 
 Many AI apps need the user to upload files.
 
@@ -7549,13 +7494,13 @@ Later in the chapter, you will pass this content to your AI model to generate su
 
 You now know how to collect input, show results, create chat like layouts, and upload files. These are the core elements of any GenAI interface. In the next section, you will connect these UI elements to real AI logic. Users will type something, and your app will send their input to an AI model and show the generated result on the screen. This is where your interface becomes a true AI powered application.
 
-# Connecting AI Logic to Streamlit
+### Connecting AI Logic to Streamlit
 
 Creating buttons and input fields is only one part of building an AI application. The real magic happens when you connect these elements to your AI logic. In this section, you will learn how to take user inputs, send them to an AI model, receive the response, and show it clearly on the screen. This is where your simple UI starts becoming a real GenAI application.
 
 The examples in this section follow the same pattern you learned in earlier chapters when making your first API calls. The only difference is that now you will display the AI result directly inside a Streamlit interface.
 
-# Calling an LLM API from a Streamlit App
+#### Calling an LLM API from a Streamlit App
 
 Before connecting Streamlit to an AI model, make sure that your API key is loaded the same way as you did in earlier chapters.
 
@@ -7599,11 +7544,19 @@ The user enters text, clicks a button, and sees the summary appear instantly as 
 
 ![](assets/img-9.3.jpg)
 
+**截图文字转写：**
+- 标题：Summary Generator；Enter your text
+- 输入示例：Modern organizations generate a huge amount of information every day. Emails, reports, meeting notes, articles, research papers, and documentation accumulate quickly. Reading through long documents can take a significant amount of time, especially when the goal is simply to understand the key points.
+- 输入示例续：A summary generator helps solve this problem by automatically condensing large pieces of text into shorter, easy-to-read summaries. Instead of manually scanning pages of information, users can paste their content into the application and receive a clear summary in seconds.
+- 按钮：Generate Summary
+- 输出示例：Summary generators are invaluable tools for modern organizations facing information overload. By leveraging natural language processing (NLP) techniques, these applications analyze extensive documents and identify key themes, main ideas, and essential details, providing users with concise, coherent summaries.
+
+
 **Figure 9.3:** Streamlit UI-Calling an LLM API from a Streamlit App
 
 This is the heart of an AI powered interface.
 
-# Connecting LangChain Flows to the UI
+#### Connecting LangChain Flows to the UI
 
 If you prefer using LangChain, you can follow a similar pattern.
 
@@ -7655,7 +7608,7 @@ Now connect it to Streamlit:
 
 LangChain takes care of your prompt structure, and Streamlit shows the final answer.
 
-# Passing User Input and Showing AI Responses
+#### Passing User Input and Showing AI Responses
 
 Streamlit makes it easy to collect user inputs and use them in your AI calls.
 
@@ -7687,7 +7640,7 @@ Example:
 
 The **`st.success`** box makes the answer look neat and clear.
 
-# Graceful Error Handling and Loading Indicators
+#### Graceful Error Handling and Loading Indicators
 
 Sometimes the AI may take time to respond. Sometimes inputs may be empty.
 
@@ -7727,13 +7680,13 @@ These small touches make your application feel smooth and professional.
 
 You now know how to take user input, send it to an AI model, and show the generated result clearly. This is the core skill needed to create any GenAI interface. In the next section, you will refine the look and feel of your app by organizing layouts, spacing elements, and adding simple design touches. These improvements help your interface feel clean, comfortable, and ready for real users.
 
-# Improving the Look and Feel
+### Improving the Look and Feel
 
 Once your AI logic is connected and working, the next step is to refine the way your app looks on the screen. A clean layout makes your application easier to follow, helps the user stay focused, and gives a sense of quality. You do not need any design experience for this. Streamlit offers simple tools that let you add spacing, arrange elements neatly, and write clear labels.
 
 In this section, you will learn small improvements that make a big difference in how users experience your AI app. These ideas are simple, but powerful, and they will help you create clear, friendly, and professional looking screens.
 
-# Keeping the Layout Clean and Simple
+#### Keeping the Layout Clean and Simple
 
 A good layout has space to breathe. Do not crowd your screen with too many elements close together.
 
@@ -7755,7 +7708,7 @@ This helps separate input and output areas clearly.
 
 For example, keep the text area and the button close, because the user expects them to work together.
 
-# Writing Clear Labels and Helper Messages
+#### Writing Clear Labels and Helper Messages
 
 Clear instructions help users understand what to do without any confusion.
 
@@ -7775,7 +7728,7 @@ Streamlit allows you to add small helper messages right where users need them.
 
 This avoids guesswork and reduces mistakes.
 
-# Using Spacing, Columns, and Sections
+#### Using Spacing, Columns, and Sections
 
 Proper spacing makes the app comfortable to use.
 
@@ -7807,7 +7760,7 @@ A simple header can make your screen more readable:
 
 Headers guide the reader’s attention and help them understand the flow of the page.
 
-# Adding Small Touches to Make the App Feel Professional
+#### Adding Small Touches to Make the App Feel Professional
 
 Even small details can make your app feel more polished.
 
@@ -7837,7 +7790,7 @@ You now know how to organize your screen, use clear labels, add spacing, and inc
 
 In the next section, you will put all of these together and begin the hands-on activity. You will build a complete Streamlit interface for a resume to cover letter generator. This activity will help you apply everything you have learned so far and create your first full GenAI app.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Before this point, you have learned all the pieces needed to build a complete AI application. You explored why UI matters, you understood how Streamlit works, you created simple input elements, and you connected them with AI logic. Now it is time to bring everything together.
 
@@ -7847,7 +7800,7 @@ This is where learning becomes exciting.
 
 Let us begin.
 
-# Exercise 1
+#### Exercise 1
 
 **Build a Resume to Cover Letter Generator UI**
 
@@ -8010,9 +7963,17 @@ This is a complete GenAI application that someone can actually use. The UI will 
 
 ![](assets/Img-9.4.jpg)
 
+**截图文字转写：**
+- AI Cover Letter Generator；Paste your resume and select a role to generate a cover letter.
+- Paste your resume here
+- Select the job role：Software Developer
+- Choose the tone of the cover letter：Formal（选中）、Friendly、Confident
+- Generate Cover Letter
+
+
 **Figure 9.4:** Streamlit UI-Cover Letter Generator
 
-# Exercise 2
+#### Exercise 2
 
 **Design a Simple Document Helper for Contracts**
 
@@ -8175,9 +8136,22 @@ Now, the tool feels like a small contract assistant, UI will look like as the fo
 
 ![](assets/img-9.5.jpg)
 
+**截图文字转写（合同预览为截图可见部分）：**
+- AI Contract Helper；Upload a contract and get a summary with key points.
+- Upload a contract file；Drag and drop file here；Limit 200MB per file · TXT；Browse files
+- contract.txt（1.5KB）；Preview of the document；Sample Contract Agreement
+- Contract Title：Service Agreement；Effective Date：10 January 2025
+- Parties：This agreement is made between:
+- Client：The individual or organization requesting services.
+- Service Provider：The individual or organization delivering the services.
+- 1. Scope of Work：The Service Provider agrees to perform software development, bug fixes, and maintenance tasks as requested by the Client. All deliverables will be submitted in digital format.
+- 2. Payment Terms：The Client agrees to pay a monthly fee of INR 50,000 for the services. Payment is due within 10 days of receiving the invoice.
+- 3. Timeline：The Service Provider will begin work on the Effective Date and continue on a monthly basis until the agreement is terminated by either party.
+
+
 **Figure 9.5:** Streamlit UI-Contract Helper
 
-# Exercise 3
+#### Exercise 3
 
 **Create a Text Tone Converter**
 
@@ -8319,6 +8293,16 @@ The following diagram shows how the UI looks like:
 
 ![](assets/img-9.6.jpg)
 
+**截图文字转写：**
+- AI Tone Converter；Transform your text into any tone you need.
+- Paste your text here：Extremely disappointed with the services
+- Select the tone you want：Formal（选中）、Casual、Friendly、Persuasive
+- Convert Tone；Conversion complete!
+- Original Text：Extremely disappointed with the services
+- Converted Text：I am greatly dissatisfied with the quality of the services provided.
+- Tip：Try converting the same text into different tones to see how word choice affects meaning.
+
+
 **Figure 9.6:** Streamlit UI-Tone Converter
 
 **What you have learned in Exercise 3**
@@ -8336,7 +8320,7 @@ You have now built three complete AI applications that run in a browser and feel
 
 With these skills, you can now create many different AI tools by changing the prompt, the input style, or the output layout. This is how beginners slowly grow into confident GenAI builders. Take a moment and appreciate what you have learned and created in this chapter.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you want to design a Streamlit interface for a Student Study Helper, a small AI tool that helps students understand difficult topics. The tool should:
 
@@ -8357,7 +8341,7 @@ Sketch this interface on paper.
 
 This small exercise will help you think like a designer and understand how the AI and UI come together to create a smooth experience for the user.
 
-# Conclusion
+### Conclusion
 
 Think back to the moment you entered this chapter. You already had the power of Generative AI in your hands, but your ideas were still hidden behind code cells and prompts. They worked, but they were not yet something people could see, touch, or use. Today, you crossed an important bridge. You learned how to give your AI a face, a structure, and a simple doorway that anyone can step through.
 
@@ -8373,7 +8357,7 @@ Ready to move forward? The next chapter awaits.
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -8388,7 +8372,7 @@ These open-ended questions will help you think deeper about the concepts covered
 9.  Which part of the cover letter generator felt the most meaningful to build: input collection, prompt creation, or displaying the final letter?
 10. How would you improve your Streamlit UI if you wanted to make it ready for real users in your school, college, or office?
 
-# Points to Remember
+### Points to Remember
 
 - A simple and clear interface helps users understand your AI app without confusion.
 - Streamlit allows beginners to build user interfaces using only Python, with no need for web development skills.
@@ -8401,7 +8385,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Small design choices like helpful labels and neat formatting make your interface feel friendly and easy to use.
 - A good UI transforms your AI logic into a complete application that real users can interact with safely and confidently.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore user interface design and Streamlit development beyond this chapter, the following resources will help you deepen your understanding. These guides are simple, practical, and suitable for beginners who want to build more polished GenAI applications.
 
@@ -8427,11 +8411,9 @@ If you would like to explore user interface design and Streamlit development bey
 
 <article epub:type="bodymatter">
 
-# CHAPTER 10
+## CHAPTER 10: Teach AI to Understand Meaning with Semantic Search
 
-# Teach AI to Understand Meaning with Semantic Search
-
-# Introduction
+### Introduction
 
 Think about the last time you searched for something online. Maybe you typed a question into a website search box or tried looking for a file in your laptop. If the words did not match exactly, the results were often disappointing. A small spelling change or a slightly different phrase was enough to confuse the system. Traditional search depends heavily on matching keywords, not the meaning.
 
@@ -8445,7 +8427,7 @@ The exciting part is that you do not need deep mathematics or complex algorithms
 
 By the end of this chapter, you will know how to generate embeddings, compare them, and find the closest match to a user’s query. You will learn how to turn plain sentences into numerical meaning and use that to build mini applications like FAQ bots or smart search bars. You will see how a simple step such as comparing two vectors can help your AI respond more intelligently.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -8483,7 +8465,7 @@ In this chapter, we will cover the following topics:
   - Introduction to Basic Vector Storage Options
 - Hands-on Practice: Applying What You Have Learned
 
-# Understanding Semantic Search
+### Understanding Semantic Search
 
 Think about how you naturally look for information in daily life. If a friend asks you, “Where can I eat something spicy nearby?” you do not search for the exact word “spicy.” You think of biryani places, street food stalls, or restaurants you have visited before. Your mind connects ideas, not just words. Traditional search systems cannot do this. They depend entirely on matching letters and phrases, which limits their understanding.
 
@@ -8491,25 +8473,25 @@ This is why semantic search feels like such a refreshing shift. Instead of looki
 
 In this section, you will explore how semantic search grew from these limitations, why keyword-based systems struggle in real conversations, and how meaning-based search opens the door to more intelligent and human like responses. Once you understand this shift, everything that follows in this chapter will feel natural and intuitive.
 
-# How Keyword Search Works and Why It Fails
+#### How Keyword Search Works and Why It Fails
 
 Keyword search is built on a simple rule. It checks whether the exact words you typed appear somewhere in the documents. This makes sense for small tasks but quickly becomes unreliable in real world situations. People use synonyms, write in different styles, and often describe ideas without using the expected keywords. That is when keyword search starts missing the answers that matter most.
 
 Traditional search does not understand relationships or context. If someone searches for “fever medicine,” the system may ignore results that contain “paracetamol” or “body temperature,” even though they are clearly relevant. This is why keyword search often feels rigid. It works only when the user guesses the exact words the author used.
 
-# How Semantic Search Understands Meaning
+#### How Semantic Search Understands Meaning
 
 Semantic search takes a more thoughtful approach. It does not look at text as isolated words. It understands them as ideas. When a user asks something, their question is converted into a meaning-based representation. The documents in your system are converted the same way. This helps the system compare ideas rather than letters.
 
 Since, semantic search understands closeness of meaning, it can connect “doctor” with “physician,” “fix my laptop” with “computer repair,” and “holiday breaks” with “vacation time.” Even though the words change, the intention stays the same. This is the core strength of semantic search.
 
-# Why Modern Systems Depend on Semantic Search
+#### Why Modern Systems Depend on Semantic Search
 
 Today’s applications deal with huge amounts of text written by different people. Customer support tickets, policies, emails, reports, chats, and FAQs do not follow a fixed style. Relying on keywords in these situations often leads to irrelevant or incomplete answers. Semantic search solves this by focusing on meaning.
 
 This approach makes search systems more accurate, reduces repeated questions, and helps users find what they truly need without knowing the exact words. Whether you are building a chatbot, a knowledge assistant, or an internal search tool, semantic search gives your application the intelligence to understand your users the way a human would.
 
-# Understanding Embeddings
+### Understanding Embeddings
 
 In the previous section, you saw how semantic search focuses on meaning instead of exact words. But this raises a natural question. How does a computer understand the meaning at all? How does it know that the “doctor” and “physician” are related, or that “laptop repair” and “fix my computer” express the same idea?
 
@@ -8519,7 +8501,7 @@ An embedding is a way to represent text as a list of numbers. These numbers capt
 
 This section explains what embeddings are, how they capture meaning, and why similar ideas naturally end up close together in this numerical space. Once you understand this, the rest of semantic search will feel like common sense.
 
-# What Embeddings are and How They Capture Meaning
+#### What Embeddings are and How They Capture Meaning
 
 Imagine you have three sentences:
 
@@ -8533,7 +8515,7 @@ When you pass a sentence through an embedding model, the model converts it into 
 
 Here is the important part. Sentences with similar meanings will have similar number patterns. Sentences with different meanings will have different patterns. This is how a computer learns to “feel” the closeness between ideas without understanding the language the way humans do.
 
-# How Models Convert Text into Vectors
+#### How Models Convert Text into Vectors
 
 The list of numbers that represents a sentence is called a vector. You can think of a vector as a point in space. Each number in the vector tells you how far to move along a different direction. Once you have a point for every sentence, you can start measuring distances between them.
 
@@ -8547,7 +8529,7 @@ If you plot these points on a graph, you will see that the first two are close t
 
 Models like OpenAI’s text-embedding models or Claude’s embedding tools are trained to create these vectors. They learn patterns from massive amounts of text. Over time, they figure out which words and sentences should sit close together and which should be far apart.
 
-# Why Similar Words and Ideas Stay Close in Vector Space
+#### Why Similar Words and Ideas Stay Close in Vector Space
 
 The reason embeddings work so well is because of how the models are trained. During training, the model sees millions of examples. It learns that “doctor” often appears in the same kinds of sentences as “physician.” It learns that “repair” and “fix” show up in similar contexts. Slowly, the model adjusts its internal rules, so that the related words produce similar number patterns.
 
@@ -8557,13 +8539,13 @@ You do not need to tell the model which words are related. It discovers these re
 
 **Try This Now:** Think of three topics you know well: maybe “cooking,” “exercise,” and “reading.” Now, think about which pair feels most similar to you. Your mind probably grouped “cooking” and “reading” closer together (both quiet, home activities) than “exercise” (active, physical). You just did what embeddings do. You organized the ideas by meaning, not by the letters in the words. This is exactly how semantic search understands similarity.
 
-# Generating Embeddings in Practice
+### Generating Embeddings in Practice
 
 Now that you understand what embeddings are and how they capture meaning, it is time to see how you actually create them. Generating embeddings is surprisingly simple. Most of the work happens inside the model. Your job is to prepare the text, send it to the embedding tool, and store the results for later use.
 
 In this section, you will learn how to clean and prepare text before turning it into embeddings, how to create embeddings for sentences and documents, and how to store them so that your application can search through them quickly. These steps form the foundation of any semantic search system.
 
-# Preparing and Cleaning Text before Embedding
+#### Preparing and Cleaning Text before Embedding
 
 Before you generate embeddings, you need to make sure that your text is clean and ready. Models work best when the input is clear and well formatted. Small issues like extra spaces, strange characters, or mixed formatting can sometimes affect the quality of the embeddings.
 
@@ -8576,7 +8558,7 @@ Here are a few simple steps to prepare your text:
 
 You do not need to overdo the cleaning. The goal is to make the text readable and consistent, not to strip away all the details. Models are smart enough to handle most natural language patterns.
 
-# Creating Embeddings for Sentences and Documents
+#### Creating Embeddings for Sentences and Documents
 
 Once your text is ready, you can generate embeddings by calling an embedding model. Most providers like OpenAI, Anthropic, or Cohere offer simple APIs that take your text as input and return a vector as output.
 
@@ -8622,7 +8604,7 @@ This code sends your sentence to the model and receives a list of numbers in ret
 
 If you have multiple sentences, you can generate embeddings for all of them at once. Many APIs let you pass a list of texts and return a list of embeddings. This saves time and makes your code more efficient.
 
-# Storing and Reusing Embeddings for Later Search
+#### Storing and Reusing Embeddings for Later Search
 
 Generating embeddings takes time and uses API calls. You do not want to regenerate them every time someone searches. Instead, you should create embeddings once and store them for reuse.
 
@@ -8650,13 +8632,13 @@ For larger projects, you might use a vector database like Pinecone, Weaviate, or
 
 With your embeddings generated and stored, you might wonder how these numbers actually organize themselves. Let us explore how to visualize this organization and understand what the patterns reveal.
 
-# Visualizing Embeddings
+### Visualizing Embeddings
 
 Embeddings are lists of numbers, but numbers alone can feel abstract. It helps to picture them as points on a map. When you visualize embeddings, you start to see how meaning organizes itself. Similar ideas cluster together. Unrelated ideas spread apart. This mental image makes it easier to understand how semantic search works and why it finds the right answers.
 
 In this section, you will learn how to imagine embeddings as clusters, how distance and similarity scores work, and how visual patterns reveal the relationships hidden inside your data. You do not need to create actual graphs to benefit from this. Simply understanding the concept will make everything clearer.
 
-# Seeing Clusters of Related Ideas
+#### Seeing Clusters of Related Ideas
 
 Imagine you have a collection of sentences about different topics. Some talk about health; some talk about food; and, some talk about technology. If you could see the embeddings for all these sentences on a two-dimensional map, you would notice something interesting. The health sentences would group together in one area. The food sentences would form their own cluster. And, the technology sentences would sit somewhere else.
 
@@ -8670,7 +8652,7 @@ The diagram shows how embeddings with similar meanings naturally group together 
 
 **Figure 10.1:** Understanding Clustering
 
-# Understanding Distance, Similarity, and Cosine Scores
+#### Understanding Distance, Similarity, and Cosine Scores
 
 To find the best match, you need a way to measure how close two embeddings are. The most common method is called cosine similarity. It calculates how similar two vectors are by looking at the angle between them.
 
@@ -8714,7 +8696,7 @@ Here is a small example:
 
 This function takes two embeddings and returns a similarity score. You can use it to compare a user’s query with every embedding in your collection. The highest score tells you which stored sentence is the closest match.
 
-# How Visual Patterns Reveal Relationships in Data
+#### How Visual Patterns Reveal Relationships in Data
 
 When you visualize embeddings, you start to notice patterns you might have missed otherwise. For example, you might see that questions about “password reset” and “account recovery” sit very close together. This tells you that users think of these as similar problems. You could combine them into a single FAQ answer.
 
@@ -8726,13 +8708,13 @@ Even if you never create an actual graph, thinking visually about embeddings wil
 
 **Try This Now:** Close your eyes and imagine a map. Put “doctor” at one spot. Where would you place “physician”? Very close, right? Now where would you place “pizza”? Far away. What about “nurse”? Close to the doctor, but not as close as the physician. You just built a mental embedding space. When you search for “I need medical help,” your mind zooms to the doctor-physician-nurse cluster, not the pizza area. Semantic search works exactly like this mental map, but with thousands of dimensions instead of just two.
 
-# Finding the Best Match
+### Finding the Best Match
 
 You now know how to generate embeddings, understand what they represent, and imagine them as clusters on a map. The next step is to use this knowledge to find the best answer for a user’s query. This is where semantic search becomes practical. You take a question, compare it with everything you have stored, and return the closest match.
 
 In this section, you will learn how to compare a query embedding with stored embeddings, rank the results by similarity, and return the answer that makes the most sense. This simple process is the heart of every semantic search system.
 
-# Comparing a Query Embedding with Stored Embeddings
+#### Comparing a Query Embedding with Stored Embeddings
 
 When a user types a question, the first thing you do is convert it into an embedding. This gives you a vector that represents the meaning of their query. Now you need to compare this vector with all the embeddings you stored earlier.
 
@@ -8768,7 +8750,7 @@ Here is a simple example:
 
 This function loops through all your stored embeddings, compares each one with the query, and keeps track of the highest score. At the end, it returns the text with the best match and the score itself.
 
-# Ranking Results by Similarity Scores
+#### Ranking Results by Similarity Scores
 
 Sometimes you do not just want the single best match. You might want the top three or top five results. This is useful when you want to give users options or when the top result might not be perfect.
 
@@ -8800,7 +8782,7 @@ Here is how you can modify the previous function:
 
 This function returns a list of the top matches along with their scores. You can display all of them to the user or use the scores to decide whether any of them are good enough.
 
-# Returning the Closest and Most Meaningful Answer
+#### Returning the Closest and Most Meaningful Answer
 
 Finding the highest score is not always enough. You also need to decide whether that score is high enough to trust. If the best match has a score of 0.9, you can feel confident. But, if the best score is only 0.4, the system probably does not understand the question well.
 
@@ -8844,13 +8826,13 @@ By combining these steps, you create a complete semantic search flow. The user a
 
 Now that you understand the mechanics, let us see where this technology shows up in everyday applications.
 
-# Real World Uses of Semantic Search
+### Real World Uses of Semantic Search
 
 Semantic search is more thana technical concept. It powers many of the tools you use every day. From customer support chatbots to smart document search, this approach makes applications feel more intelligent and helpful. Once you see how it works in real situations, you will start noticing it everywhere.
 
 In this section, you will explore three common use cases where semantic search makes a real difference. These examples show how the same basic idea can solve different problems across different industries.
 
-# FAQ Systems for Customer Support
+#### FAQ Systems for Customer Support
 
 One of the most popular uses of semantic search is in FAQ systems. Companies receive thousands of customer questions every day. Many of these questions are similar but worded differently. A traditional keyword search would miss most of them. Semantic search solves this by understanding the intent behind the question.
 
@@ -8864,7 +8846,7 @@ All three questions mean roughly the same thing. With semantic search, the syste
 
 This reduces frustration for users and saves time for support teams. Instead of searching through pages of FAQs, users get the right answer immediately. Instead of answering the same question repeatedly, support teams can focus on more complex issues.
 
-# Smart Search inside Business Documents
+#### Smart Search inside Business Documents
 
 Many organizations have large collections of internal documents. Policy manuals, training guides, meeting notes, and reports pile up over time. Finding the right information in these documents can feel overwhelming, especially when you do not know the exact term to search for.
 
@@ -8872,7 +8854,7 @@ Semantic search helps by letting the employees search using natural language. In
 
 This works because the system focuses on meaning, not exact phrases. Even if the policy document uses words like “medical coverage options,” the semantic search will still find it. This makes information more accessible and helps teams work more efficiently.
 
-# Personal Assistants That Understand What You Mean
+#### Personal Assistants That Understand What You Mean
 
 Virtual assistants like Siri, Alexa, and Google Assistant rely heavily on semantic understanding. When you say, “Remind me to buy milk tomorrow,” the assistant does not look for the exact phrase “remind me to buy milk.” It understands the intention. It knows you want a reminder. It knows the task is purchasing milk, and it knows the time is tomorrow.
 
@@ -8882,13 +8864,13 @@ As more personal assistants integrate with AI models, semantic search will becom
 
 However, semantic search is not a perfect solution for every situation. Understanding when and why it struggles will help you build more reliable systems.
 
-# Limitations and Edge Cases
+### Limitations and Edge Cases
 
 Semantic search is powerful, but it is not perfect. There are situations where embeddings struggle to capture the meaning or where the closest match is not the right answer. Understanding these limitations helps you design better systems and know when to add extra logic or ask for user input.
 
 In this section, you will learn about common edge cases, the types of queries that confuse semantic search, and when combining semantic search with other techniques gives better results.
 
-# When Embeddings Give Confusing Matches
+#### When Embeddings Give Confusing Matches
 
 Embeddings work best when sentences carry clear meaning and enough context. But sometimes, a query is too vague or carries multiple meanings. For example, if a user types “apple,” the system cannot tell whether they mean the fruit or the technology company. The embedding will capture a general sense of the word, but it might match poorly with both stored answers.
 
@@ -8896,7 +8878,7 @@ Another issue happens when two unrelated sentences share similar words by coinci
 
 When you see confusing results, it often means the query needs more context or the stored embeddings are not detailed enough. Adding more examples or rephrasing unclear sentences can help improve accuracy.
 
-# Short Text, Names, and Numeric Information
+#### Short Text, Names, and Numeric Information
 
 Embeddings struggle with very short queries. A single word or a name does not carry enough meaning for the model to work with. For example, if someone searches for “John,” the system cannot tell whether they want contact information, a person’s profile, or something else entirely.
 
@@ -8906,7 +8888,7 @@ Numbers and codes face similar problems. If someone searches for “Invoice 1234
 
 For these cases, you need hybrid search. This means combining semantic search with traditional keyword matching. Use embeddings to find the meaning, and use exact matching to handle names, codes, and other literal data.
 
-# Situations Where Hybrid Search Works Better
+#### Situations Where Hybrid Search Works Better
 
 Hybrid search combines the strengths of both semantic and keyword search. It uses embeddings to understand meaning and keywords to handle exact matches. This approach works well when your data contains a mix of natural language and structured information.
 
@@ -8916,13 +8898,13 @@ Hybrid search is also useful when users expect precision. Legal documents, techn
 
 The key is knowing when to use which approach. For conversational queries and general knowledge, semantic search is excellent. For precise lookups, codes, and structured data, keyword or hybrid search is more reliable.
 
-# Tools for Working with Embeddings
+### Tools for Working with Embeddings
 
 Building semantic search does not require writing everything from scratch. Many tools and libraries make it easy to generate embeddings, calculate similarity, and store results. Whether you are building a small prototype or a production system, these tools help you move faster and focus on solving your specific problem.
 
 In this section, you will learn about popular embedding models, simple Python libraries for similarity search, and an introduction to vector storage options. You do not need to master all of these tools right away. Just knowing what is available will help you make better decisions when building your application.
 
-# Using Popular Embedding Models from OpenAI and Claude
+#### Using Popular Embedding Models from OpenAI and Claude
 
 Several companies provide embedding models through simple APIs. OpenAI offers models like text-embedding-ada-002, which is fast, affordable, and works well for most use cases. Anthropic also provides embedding capabilities that integrate smoothly with Claude’s other features. Other providers like Cohere and Hugging Face, offer their own models with different strengths.
 
@@ -8952,7 +8934,7 @@ Using these models is simple. You send a text to the API and receive a vector in
 
 The process is the same for most providers. You call the API, pass your text, and store the resulting vector. The model handles all the complexity behind the scenes.
 
-# Creating Similarity Search with Simple Python Code
+#### Creating Similarity Search with Simple Python Code
 
 Once you have embeddings, you need a way to compare them. Python makes this easy with libraries like NumPy. You can calculate cosine similarity in just a few lines of code.
 
@@ -8992,7 +8974,7 @@ This code is enough to build a working semantic search system for small projects
 
 For slightly larger projects, you might use libraries like scikit-learn or sentence-transformers. These libraries offer optimized functions for similarity calculations and can handle thousands of embeddings efficiently.
 
-# Introduction to Basic Vector Storage Options
+#### Introduction to Basic Vector Storage Options
 
 As your collection of embeddings grows, storing them in a simple dictionary might not be enough. You need a way to search through thousands or even millions of vectors quickly. This is where vector databases come in.
 
@@ -9024,11 +9006,11 @@ When you are ready to explore vector databases, most of them offer free tiers fo
 
 **Try This Now:** Before you start coding, open a blank text file or grab a piece of paper. Write down three common questions employees might ask at your workplace or school. For example: “Where is the cafeteria?”, “How do I reset my password?”, “When is the next holiday?” Notice how you could phrase each question in many different ways but the meaning stays the same. This realization is the heart of semantic search. Now, you are ready to teach a computer to understand this too.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Now, it is time to put everything you learned into action. You have explored semantic search, embeddings, similarity scores, and meaning based matching. These exercises will help you build real working systems and see how all these concepts connect in practice.
 
-# Exercise 1: Build a Mini FAQ Bot Using Embeddings
+#### Exercise 1: Build a Mini FAQ Bot Using Embeddings
 
 You will create a simple FAQ bot that understands employee questions and returns accurate answers using semantic search. This bot will work even when the users phrase their questions differently.
 
@@ -9155,7 +9137,7 @@ Try asking questions in various ways.
 - Why is the threshold important for preventing wrong guesses?
 - How could you improve the bot by adding more FAQ entries?
 
-# Exercise 2: Build a Similar Questions Detector
+#### Exercise 2: Build a Similar Questions Detector
 
 Many support teams receive duplicate questions from different users. You will build a tool that detects when a new question is similar to an existing one. This helps group related questions together and improve your knowledge base.
 
@@ -9253,7 +9235,7 @@ Run the code and notice how the system groups questions.
 - What threshold value works best for detecting duplicates without false matches?
 - How would you use this tool to improve your FAQ database over time?
 
-# Exercise 3: Build a Smart Document Search Tool
+#### Exercise 3: Build a Smart Document Search Tool
 
 You will create a tool that searches through multiple documents and finds the most relevant one based on the meaning. This is useful for searching through policy documents, knowledge bases, or article collections.
 
@@ -9401,7 +9383,7 @@ These three exercises show you the core building blocks of semantic search syste
 
 All three exercises rely on the same fundamental ideas: generating embeddings, calculating similarity, and using thresholds to make smart decisions. With these skills, you can now build intelligent search systems, chatbots, content organization tools, and knowledge bases that understand meaning instead of just matching words.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you are building a small Helpdesk Assistant for employees. This tool should:
 
@@ -9424,7 +9406,7 @@ User question, embedding, compare with stored embeddings, closest match, answer 
 
 This exercise will help you visualize how semantic search works inside real applications and how meaning drives the behavior of your AI system.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You already knew how to write prompts, guide a model, and build simple applications. But your AI still relied on exact words and surface level matching. If a user changed their phrasing even slightly, your system struggled to keep up. In this chapter, you learned how to look beyond the words and understand the meaning behind them.
 
@@ -9440,7 +9422,7 @@ Ready for the next chapter? Let us continue building, one idea at a time.
 
 Till then, keep calm and let us prompt to Generative AI!
 
-# Questions
+### Questions
 
 These open-ended questions will help you think deeper about the concepts covered in this chapter and prepare for real-world discussions or personal projects.
 
@@ -9452,7 +9434,7 @@ These open-ended questions will help you think deeper about the concepts covered
 6.  What kinds of questions or inputs do you think semantic search may struggle with, and how would you design your system to handle them?
 7.  After completing the hands-on exercises, what part of the embedding based matching process feels the most powerful to you?
 
-# Points to Remember
+### Points to Remember
 
 - Semantic search focuses on understanding the meaning behind a question, not the exact words used.
 - Embeddings act like a map of ideas, placing similar meanings close together and unrelated meanings farther apart.
@@ -9463,7 +9445,7 @@ These open-ended questions will help you think deeper about the concepts covered
 - Embedding tools let you generate, compare, and store embeddings with just a few lines of code.
 - Even simple projects like a small FAQ bot can become intelligent once meaning-based matching is added.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore semantic search and embeddings in more depth, here are a few accessible resources to continue your learning:
 
@@ -9476,11 +9458,9 @@ If you would like to explore semantic search and embeddings in more depth, here 
 
 <article epub:type="bodymatter">
 
-# CHAPTER 11
+## CHAPTER 11: Build Knowledge Bases with Vector Databases
 
-# Build Knowledge Bases with Vector Databases
-
-# Introduction
+### Introduction
 
 Think about how you navigate your workday. When your manager asks about last week’s discussion, you recall the key points without re-reading your notes. When a colleague mentions a customer issue from yesterday, you remember the context. When someone shares a useful tip, you store it away and bring it back when you need it. You do all of this naturally, without thinking twice.
 
@@ -9494,7 +9474,7 @@ In this chapter, you will explore how AI systems gain this ability. You will lea
 
 By the end, you will understand how to create a memory layer for your AI applications. This memory allows the system to recall information, answer questions more confidently, and support real-world tasks in a reliable and repeatable way. It is a natural next step in your journey. You have seen how AI understands. Now you will learn how it remembers.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -9528,7 +9508,7 @@ In this chapter, we will cover the following topics:
   - Keeping the Index Healthy
 - Hands-On Practice: Applying What You Have Learned
 
-# Idea of a Vector Database
+### Idea of a Vector Database
 
 So far, you have learned how embeddings help an AI recognize meaning across different pieces of text. This ability allows the system to find related information even when the words do not match. You saw how a question about login problems could match with content about password resets, simply because their meanings are similar. This was a powerful insight. But here is the catch. Where does this meaningful information actually live?
 
@@ -9538,7 +9518,7 @@ This leads to a simple, but critical need. If an AI application is going to be u
 
 This is where the idea of a vector database comes in. Think of it as a dedicated memory space where embeddings can be organized, searched, and reused. Just as you save notes, documents, and references so you can return to them later, an AI system needs a structured place where meaning-based representations can be stored and retrieved when needed. This memory layer forms the foundation for building applications that can answer questions with context and consistency.
 
-# Need for a Special Memory System
+#### Need for a Special Memory System
 
 You might wonder, why not just use a regular database? After all, databases have been storing information for decades. The answer lies in how you ask questions and how meaning works in everyday language.
 
@@ -9556,7 +9536,7 @@ This difference becomes important in real situations. Employees may phrase a pol
 
 **Try This Now:** Think about the last time you searched for something online. Did you type the exact phrase that appeared in the article you found? Probably not. You described what you wanted in your own words, and the system still understood. This is the power of meaning-based search, and it is what makes vector databases so essential for AI applications.
 
-# Understanding Meaning-Based Search
+#### Understanding Meaning-Based Search
 
 Remember from the previous chapter that when a sentence is converted into an embedding, it becomes a point in a large mathematical space. In this space, similar ideas appear close to each other. This closeness is not random. It is learned from the patterns in a language. Words and sentences that are used in similar ways end up near each other.
 
@@ -9568,7 +9548,7 @@ You can imagine how this works in many practical scenarios. A support assistant 
 
 In all these situations, meaning-based search allows the system to behave more intelligently because it is not limited to exact text matches. It understands what you are asking, not just what you typed.
 
-# Role of a Vector Database Fits in an AI System
+#### Role of a Vector Database Fits in an AI System
 
 Once you understand the flow, the memory layer becomes easy to visualize. Picture it like this. Your documents are converted into embeddings and stored in the database. When a question comes in, it is also converted into an embedding. The system, then searches for the stored vectors that lie closest in meaning. These retrieved items become the knowledge the AI uses to answer the question.
 
@@ -9580,13 +9560,13 @@ This arrangement gives structure to the entire application. The embeddings provi
 
 You now understand why vector databases exist and how they fit into AI systems. In the next section, you will explore the specific features that make these memory systems practical and powerful for real applications.
 
-# Core Features of Vector Stores
+### Core Features of Vector Stores
 
 Now that you understand the idea of storing embeddings as memory, it helps to look at the features that make this storage actually useful in real applications.
 
 A vector store is designed specifically for meaning-based retrieval, so its features support the way embeddings work. These features help the system organize information, search quickly, and return results that feel relevant even when the question is phrased differently. Together, they form the practical foundation of the memory layer that supports any AI system which needs to refer back to stored knowledge. Understanding these features will make it easier to build your own applications later in this chapter.
 
-# Similarity-Based Retrieval
+#### Similarity-Based Retrieval
 
 The most important feature of a vector store is its ability to retrieve information by comparing the meaning. Instead of matching the exact words, it looks for embeddings that lie closest to the query. This closeness represents a similarity in understanding.
 
@@ -9594,7 +9574,7 @@ Imagine that you are organizing a bookshelf. You could arrange books alphabetica
 
 As a result, the system can provide helpful responses even when the user and the stored text use very different phrasing. This makes the search feel natural and flexible. You ask in your own words, and the system still understands.
 
-# Fast Search across Large Collections
+#### Fast Search across Large Collections
 
 A vector store is designed to scale. It can handle thousands or even millions of embeddings and still return results quickly. This might sound simple, but it is actually quite impressive when you think about it.
 
@@ -9602,7 +9582,7 @@ Imagine comparing your question against a million stored documents one by one. I
 
 This is important for real projects where new documents and notes are added regularly. The search remains fast without much effort from your side. You simply add more information, and the system handles the rest.
 
-# Support for Metadata
+#### Support for Metadata
 
 Along with storing embeddings, a vector store allows you to include useful details such as category, department, author, date, or topic. These extra details are called metadata. Think of metadata as small labels you attach to each document.
 
@@ -9612,7 +9592,7 @@ For example, imagine a company’s knowledge base with hundreds of documents. If
 
 This combination of meaning and structure gives you the best of both the worlds.
 
-# Efficient Indexing and Updates
+#### Efficient Indexing and Updates
 
 Knowledge changes over time. New content appears, older content gets updated, and some information becomes outdated. A vector store supports these changes smoothly. You can add new embeddings, update existing ones, or remove entries which are no longer relevant.
 
@@ -9622,7 +9602,7 @@ This flexibility is critical for any application that deals with evolving inform
 
 By combining these capabilities, a vector store offers a reliable and flexible memory layer for AI applications. Information can be stored at scale, searched by meaning, filtered with metadata, and updated whenever needed. This makes it practical for everything from small learning projects to large organizational systems. The vector store quietly handles the task of remembering, allowing your AI to focus on understanding the questions and generating clear answers.
 
-# Using Chromadb for AI Memory
+### Using Chromadb for AI Memory
 
 Now that you understand why a vector store is needed, let us see how ChromaDB helps you build this memory layer in a simple and practical way.
 
@@ -9630,7 +9610,7 @@ ChromaDB is easy to install, works on your laptop, and handles the storage and r
 
 Once you are comfortable with these concepts, you can explore other vector databases for larger or production-level systems. But, for learning and building your first AI memory applications, ChromaDB removes unnecessary complexity and lets you focus on the core ideas.
 
-# Quick Comparison of Vector Store Options
+#### Quick Comparison of Vector Store Options
 
 Before diving into ChromaDB, it helps to see where it fits among commonly used tools. Each vector store has strengths depending on your needs. Here is a simple comparison:
 
@@ -9647,7 +9627,7 @@ Before diving into ChromaDB, it helps to see where it fits among commonly used t
 
 ChromaDB keeps the learning curve low, which is why you will use it in this chapter. It gives you hands-on experience without getting stuck in configuration details.
 
-# Creating a Collection in ChromaDB
+#### Creating a Collection in ChromaDB
 
 A collection is a place where related items and their embeddings are stored. Think of it as a folder where you keep documents about a specific topic. If you were building a helpdesk assistant, you might create a collection called “helpdesk” to store all support-related information.
 
@@ -9675,7 +9655,7 @@ Then, you can create a collection like this:
 
 Here, you create a memory space named helpdesk. You will now fill it with information. The client acts as your connection to the database, and the collection is where your embeddings will live.
 
-# Generating and Inserting Embeddings
+#### Generating and Inserting Embeddings
 
 One helpful feature of ChromaDB is that it can create embeddings for you when you pass documents directly into the add function. This keeps your early experiments simple and avoids setting up a separate embedding model. You can focus on understanding how the storage and retrieval work without worrying about the technical details of generating embeddings yourself.
 
@@ -9699,7 +9679,7 @@ ChromaDB reads your text, creates embeddings for each item, and stores everythin
 
 What just happened behind the scenes? There are actually two separate steps here, and it helps to keep them distinct. First, an embedding model converts your plain text into numerical values, those meaningful points in mathematical space you learned about in the previous chapter. Second, ChromaDB stores those values and organizes them so you can search through them later. The embedding model creates the meaning. The vector database remembers it. In this example, ChromaDB uses a built-in model to handle both steps for you automatically, which is convenient for learning. In more advanced applications, you will often choose your own embedding model separately and pass the results to the database yourself.
 
-# Querying and Interpreting Similarity Scores
+#### Querying and Interpreting Similarity Scores
 
 Once the memory is created, you can search based on meaning. ChromaDB will convert your query into an embedding and return the closest stored items. This is where the magic happens. You ask a question in the natural language, and the system finds relevant information, even if the wording is completely different.
 
@@ -9770,19 +9750,19 @@ Once you try a few more small examples, you will see how ChromaDB quietly handle
 
 This is the core skill you need before moving into richer features such as metadata, hybrid search, and larger knowledge bases in the next sections.
 
-# Adding Metadata for Richer Retrieval
+### Adding Metadata for Richer Retrieval
 
 Imagine that you are building a small helpdesk assistant for your team. You have already stored a few documents in your ChromaDB collection, and the system can find the closest match by meaning. But soon you notice a challenge. As more documents are added, some belong to access issues, some to installation, and some to account management. If someone asks a question about logging in, you do not want the assistant to pick a document about software installation just because the wording feels similar.
 
 This is where metadata becomes helpful. Metadata lets you add small labels to each document so that the system can understand not just what the document says, but also which category it belongs to. With this extra context, your search results can stay meaningful and also relevant.
 
-# Role of Metadata
+#### Role of Metadata
 
 Think of metadata as tiny notes stuck to each document. They do not change the document itself, but they tell the assistant, “This belongs to access issues” or “This is an installation guide”. When the user asks a question, the system can use these notes to limit the search to the right group of documents.
 
 This becomes very useful when your helpdesk collection starts growing. Without metadata, the system only knows which documents are semantically similar to the query. With metadata, it can also filter by category, source, date, or any other detail you choose to track.
 
-# Tags Such as Topic, Source, or Date
+#### Tags Such as Topic, Source, or Date
 
 Let us continue the story. You decide to tag your helpdesk documents with small details such as:
 
@@ -9816,7 +9796,7 @@ These tags give your system a clearer structure. You add them when inserting doc
 
 Now your helpdesk memory not only understands the meaning, but also knows the type of each document. The embedding tells you what the document is about, and the metadata tells you where it fits in your organizational structure.
 
-# Filtering Search Using Metadata
+#### Filtering Search Using Metadata
 
 Later, someone asks, “I cannot log in”. You want the assistant to look only at documents related to access issues. Metadata makes this very easy.
 
@@ -9868,7 +9848,7 @@ Here is what the result might look like when you run this query:
 
 Both results are tagged with topic: access, so the metadata filter worked as expected. The first result has a distance of 0.19, which means it is very closely related to the query. The second result, at 0.41, is still relevant but slightly less specific. Notice that no installation documents appeared, even though they were stored in the same collection. The metadata filter kept the results focused exactly where you needed them.
 
-# Examples of Combined Queries
+#### Examples of Combined Queries
 
 Sometimes you want a mix of both: meaning-based search and metadata filtering. Continuing the helpdesk story, suppose someone wants laptop setup steps, but you only trust the instructions that came from internal notes. You can write:
 
@@ -9933,13 +9913,13 @@ For this reason, date values are often stored twice: once as a readable string, 
 
 This section showed how metadata gives structure to your memory layer. You have learned how to attach simple tags to documents, how to use those tags when searching, and how they work together with meaning-based retrieval to keep your results focused and relevant. These small additions make your vector store easier to organize and much more practical as it grows.
 
-# Hybrid Search in Practice
+### Hybrid Search in Practice
 
 So far, you have seen how meaning-based search and metadata filtering works on their own. Hybrid search brings these ideas together to give even stronger results.
 
 In many real situations, a question may rely on both, meaning and specific words. For example, your helpdesk assistant might need to recognize the idea behind the query while also paying attention to key terms such as an error code or product name. Meaning-based search alone may miss these important keywords, and keyword search alone may ignore the overall context. Hybrid search solves this by combining both the signals.
 
-# Mixing Keyword Search and Semantic Search
+#### Mixing Keyword Search and Semantic Search
 
 Imagine that your helpdesk collection contains documents with small technical terms such as version numbers, feature names, or error messages. These words matter. If someone searches for “error 502 during login”, you want the system to understand the meaning of login issues, but also give weight to “502”.
 
@@ -9952,7 +9932,7 @@ The system blends both the signals to find the most relevant result. When both t
 
 This approach mirrors how you naturally search for information. Sometimes you remember the exact term. Sometimes you only remember the general idea. Hybrid search handles both situations gracefully.
 
-# Benefits of Hybrid Scoring
+#### Benefits of Hybrid Scoring
 
 Hybrid scoring helps when:
 
@@ -9964,7 +9944,7 @@ In short, semantic search brings flexibility, while keyword search brings precis
 
 For instance, if someone asks about “Python debugging in version 3.11”, the semantic search finds all documents about Python debugging, while the keyword filter ensures “3.11” appears in the result. Without hybrid search, you might get general debugging advice that does not apply to the specific version the user needs.
 
-# Examples of Real Tasks
+#### Examples of Real Tasks
 
 Continuing our helpdesk story, imagine someone typing:
 
@@ -10073,13 +10053,13 @@ Later, when you explore tools like Qdrant or Elasticsearch, you will see built-i
 
 This section introduced the idea of mixing meaning-based search with keyword-based signals. You have learned how both approaches complement each other and how hybrid scoring helps when a query contains important terms that should not be ignored. This gives your AI assistant a more balanced and accurate way to retrieve information.
 
-# Managing Indexes and Updates
+### Managing Indexes and Updates
 
 As your helpdesk memory grows, you will want to keep it organized, fresh, and up to date. This is where indexing and updates become important.
 
 A vector store is not something you set up once and forget. New documents keep coming in, some items get updated, and older information may no longer be needed. Managing these changes ensures that your system continues to return accurate and relevant results. ChromaDB makes this process simple by allowing you to add, update, or remove information without complicated steps.
 
-# Adding New Knowledge
+#### Adding New Knowledge
 
 As your helpdesk expands, new documents and notes will appear. You can keep adding them to your collection just like before.
 
@@ -10097,7 +10077,7 @@ Once added, ChromaDB automatically embeds the new text and makes it available fo
 
 This flexibility is essential for real applications. Support articles get written. New policies are created. Product documentation expands. Your memory layer needs to keep pace with these additions, and vector stores handle this seamlessly.
 
-# Refreshing Older Entries
+#### Refreshing Older Entries
 
 Sometimes you discover that a document has changed or needs correction. Perhaps a policy was updated, or you found a better way to explain something. You can update it by using the same id again.
 
@@ -10113,7 +10093,7 @@ ChromaDB replaces the old text with the new one and regenerates the embedding. T
 
 This is particularly useful when any information evolves. Employee handbooks get revised. Software instructions change. Best practices improve. Your AI assistant should reflect the latest version, not the outdated guidance from months ago.
 
-# Removing Outdated Content
+#### Removing Outdated Content
 
 If a document becomes irrelevant, you can safely remove it from your collection.
 
@@ -10123,7 +10103,7 @@ This keeps your memory clean and prevents outdated answers from appearing in que
 
 Regular cleanup also keeps your vector store efficient. Smaller collections search faster. Removing clutter improves the quality of your results because the system has fewer irrelevant options to consider.
 
-# Keeping the Index Healthy
+#### Keeping the Index Healthy
 
 Behind the scenes, ChromaDB manages the indexing that allows fast similarity search. You do not need to tune or configure anything for small and moderate-sized collections. As you insert, update, or delete documents, ChromaDB maintains the index so that the searches stay quick and reliable.
 
@@ -10133,11 +10113,11 @@ As your projects grow and you move toward production systems, you might explore 
 
 In this section, you learned how to keep your memory layer organized as it grows. You saw how to add new items, update existing ones, and remove outdated information. These simple steps ensure that your system always works with the latest and most accurate content, allowing your AI assistant to stay helpful and reliable.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 These exercises help you put everything you learned in this chapter into practical use. Each project builds a small but meaningful memory system using ChromaDB, combining semantic search, metadata, and filtered retrieval.
 
-# Exercise 1: Build a Company Policy Memory System
+#### Exercise 1: Build a Company Policy Memory System
 
 This project creates a simple knowledge base for company policies where employees can ask questions in natural language and retrieve the most relevant policy section.
 
@@ -10189,7 +10169,7 @@ This project creates a simple knowledge base for company policies where employee
 
 You should see the finance reimbursement policy appear even though the wording is different. This shows the practical use of semantic search in policy retrieval. Notice how “submit reimbursement bills” matches with “travel reimbursements must be submitted”, despite using different phrasing.
 
-# Exercise 2: Create a Role-Based Document Search System
+#### Exercise 2: Create a Role-Based Document Search System
 
 In many organizations, different roles need different kinds of information. For example, managers, HR staff, and engineers all need access to specific documents. In this exercise, you will use metadata to create role-based filters, making retrieval more tailored and realistic.
 
@@ -10249,7 +10229,7 @@ Here, the user is a manager looking for guidance.
 
 Because of the metadata filter, only manager-related documents are considered, even if other documents contain similar words. This gives cleaner and more relevant results. Without the filter, the system might return documents for engineers or HR that happen to use similar language but are not relevant to the manager’s question.
 
-# Exercise 3: Build a Multi-Filter Hybrid Search System
+#### Exercise 3: Build a Multi-Filter Hybrid Search System
 
 This exercise brings together meaning-based search, metadata filtering, and simple keyword scoring. This feels close to how real support assistants work.
 
@@ -10315,7 +10295,7 @@ This exercise brings together meaning-based search, metadata filtering, and simp
 
 This gives you a simple hybrid search approach combining meaning, metadata, and keyword checks. The semantic search finds documents about server issues, the metadata filter limits results to the server component, and the keyword scoring boosts documents that contain the exact error code.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you are building a Knowledge Assistant for your team. This tool should:
 
@@ -10338,7 +10318,7 @@ User question → embedding → metadata filter (optional) → compare with stor
 
 This exercise will help you visualize how an AI system uses memory, structure, and meaning to deliver helpful responses in real applications.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You had already understood how embeddings capture meaning and how a model can recognize similarities between pieces of text. But even with this understanding, your AI had no place to store what it learned. Each query stood alone, and the system had nothing to refer back to. In this chapter, you discovered how to give your AI something it never had before: memory.
 
@@ -10354,7 +10334,7 @@ Ready to see memory and generation come together? Let us continue building, one 
 
 Till then, keep calm and let us prompt Generative AI!
 
-# Questions
+### Questions
 
 These questions will help you pause and think about how the ideas in this chapter fit together. Use them to check your understanding before moving ahead.
 
@@ -10366,7 +10346,7 @@ These questions will help you pause and think about how the ideas in this chapte
 6.  If your vector store returns confusing or unrelated matches, what aspects of your data or metadata would you review first?
 7.  How does building a memory layer prepare you for more advanced retrieval systems in the next chapter?
 
-# Points to Remember
+### Points to Remember
 
 - A vector store acts as the memory layer of an AI application and helps the system recall information when needed.
 - Embeddings capture meaning, and vector stores help compare these meanings quickly and accurately.
@@ -10375,7 +10355,7 @@ These questions will help you pause and think about how the ideas in this chapte
 - Updating, adding, and removing items keeps your AI memory fresh and reliable as your knowledge grows.
 - These ideas form the foundation for Retrieval Augmented Generation (RAG), where memory and generation work together.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore vector stores and retrieval systems further, these resources are a helpful next step:
 
@@ -10387,11 +10367,9 @@ If you would like to explore vector stores and retrieval systems further, these 
 
 <article epub:type="bodymatter">
 
-# CHAPTER 12
+## CHAPTER 12: Create AI with Memory Using RAG Systems that Remember
 
-# Create AI with Memory Using RAG Systems that Remember
-
-# Introduction
+### Introduction
 
 Think about the last time you studied for an important exam. You probably had your notebook open, filled with notes from different classes. When a doubt came up, you did not read the entire notebook. You turned to the right page, found the correct idea, and then explained it to yourself in simple words. Your notes were there to help you, but you still had to understand them and express the answer clearly.
 
@@ -10407,7 +10385,7 @@ In the next few pages, you will learn how to connect everything you have learned
 
 By the end of this chapter, you will know how to create an AI that can remember, search, and answer with confidence. It will not feel like a model that starts fresh every time. It will feel like a companion who understands your notes and helps you make sense of them whenever you need support.
 
-# Structure
+### Structure
 
 In this chapter, you will learn about the following topics:
 
@@ -10457,7 +10435,7 @@ In this chapter, you will learn about the following topics:
   - Tuning Retrieval and Generation
 - Hands-on Practice: Applying What You Have Learned
 
-# Understanding Why RAG is Needed
+### Understanding Why RAG is Needed
 
 You already know how to store information as embeddings inside a vector database. You have learned this in the previous chapter. You saw how large documents can be broken into smaller parts, how each part gets its own meaning-based representation, and how this creates a searchable memory layer. This foundation is strong and useful.
 
@@ -10465,13 +10443,13 @@ But, think about how you actually study in real life. Memory alone is never enou
 
 Imagine that you are preparing for an exam. You have the notes, summaries, and important points spread across several pages. When someone asks you a question, you do not rewrite everything from scratch. You remember the chapter, look at the key idea, and then explain it in your own words. Your memory and your understanding work together. An AI system needs the same combination. In this section, you will see why this next step matters.
 
-# Limitations of Memory in Large Language Models
+#### Limitations of Memory in Large Language Models
 
 A language model does not remember anything beyond the current conversation. If you share your notes today and come back tomorrow with a question, the model cannot recall what you told it earlier. It has no long-term memory of your material.
 
 You, on the other hand, remember what you studied yesterday and use it again today. The model cannot do this unless you give it a way to look at stored notes each time a new question arrives.
 
-# Limits of Relying only on Prompts
+#### Limits of Relying only on Prompts
 
 If you rely only on prompts, you must repeat important details every single time. Each new question must include all the background information needed for a good answer. If you forget even one small part, the response becomes incomplete.
 
@@ -10483,7 +10461,7 @@ In the previous chapter, you saw how a vector database can find parts of your no
 
 But search alone does not finish the job. It only shows the text. It does not explain the idea, connect the points, or present a clear answer. Think of it like opening your notebook to the correct page, but not knowing what to say. You still need something that can read those notes and turn them into a proper explanation.
 
-# Retrieval as a Source of Long-Term Knowledge
+#### Retrieval as a Source of Long-Term Knowledge
 
 Retrieval lets your system behave more like you when you revise for exams. When a question comes in, the system does not depend only on what you write in the prompt. It looks into your saved notes, picks the parts that match your question, and uses them to guide the answer.
 
@@ -10491,11 +10469,11 @@ This makes the response grounded and trustworthy. Instead of guessing, the syste
 
 Now that you understand why storage is just the first step and why retrieval completes the process, the next section will show you a simple two-step pattern that captures the entire flow. This will help you see the full picture before you start building.
 
-# RAG in Two Simple Steps
+### RAG in Two Simple Steps
 
 When you prepare for an exam, answering a question happens in a very natural way. First, you look through your notes to find the right idea. Then you explain that idea in your own words. This simple two-part process is exactly what your AI system must learn to do. Retrieval gives the system the correct information. Generation helps it express that information clearly. In this section, you will explore both of the steps and see how they work together in a code.
 
-# Retrieve Relevant Information
+#### Retrieve Relevant Information
 
 Before answering anything, you always look for the right topic. You do not read your entire notebook from start to finish. You turn directly to the chapter that matters. Retrieval in AI follows the same idea. When you ask a question, the system searches your stored notes and picks only the parts that relate to your question.
 
@@ -10535,7 +10513,7 @@ The following is a simple example that retrieves the most relevant parts from yo
 
 This code works just like flipping to the correct page while studying. It pulls out the right pieces before you even think about answering.
 
-# Generate Answers Using that Information
+#### Generate Answers Using that Information
 
 Once you find the right note, the next step is to explain the idea. You read it, you understand it, and you express it in simple words. The model needs this same ability. After retrieval gives it the correct chunks, the model uses them to build a clear and meaningful answer.
 
@@ -10581,7 +10559,7 @@ Here is a simple code example showing how to pass the retrieved notes to the mod
 
 This is the same pattern you follow when you read your notes and then explain them in your own voice.
 
-# Separation of Knowledge and Reasoning
+#### Separation of Knowledge and Reasoning
 
 These two steps create a clean separation. One step handles knowledge. One step handles the explanation.
 
@@ -10598,7 +10576,7 @@ In code, this becomes a very simple pattern:
 
 This simple flow becomes the backbone of every RAG system you will build.
 
-# Benefits of This Approach
+#### Benefits of This Approach
 
 This two-step method brings many advantages.
 
@@ -10610,13 +10588,13 @@ Now that you understand this complete two-step flow, the next question is simple
 
 In the next section, you will learn why long documents must be divided into smaller parts and how this improves both accuracy and clarity during retrieval.
 
-# Breaking Information into Chunks
+### Breaking Information into Chunks
 
 When you study for an exam, you never try to absorb an entire chapter in one single stretch. You break it into smaller ideas. You highlight an important paragraph, draw a quick diagram, or write a short summary. These smaller pieces make the chapter easier to revise and easier to understand. An AI system needs the same approach.
 
 Long documents are difficult for the model to handle in one piece. They must be divided into smaller and meaningful parts so that retrieval becomes accurate and focused. In this section, you will see why chunking is necessary, how it improves the system, and how to implement it through a simple code.
 
-# Understanding the Concept of Chunking
+#### Understanding the Concept of Chunking
 
 Chunking simply means dividing a long document into smaller pieces. Each piece holds one clear idea. When you revise your notes, you often break chapters into important sections so that you can recall them quickly. Chunking does the same for your AI system.
 
@@ -10648,7 +10626,7 @@ Here is a simple example of splitting a long note into chunks:
 
 This code breaks your large chapter into smaller, manageable pieces.
 
-# Need for Dividing Long Documents
+#### Need for Dividing Long Documents
 
 If you pass an entire chapter to the system as one block, it becomes difficult for retrieval to match the right idea. A chapter may contain many concepts. Some are related to your question, and some are not. Retrieval works best when each chunk contains only one main idea.
 
@@ -10656,7 +10634,7 @@ This is similar to exam revision. When you read a page filled with too many mixe
 
 Chunking gives your AI system the same clarity.
 
-# Role of Overlapping Chunks
+#### Role of Overlapping Chunks
 
 Sometimes, the important idea appears at the end of one paragraph and continues into the next. If you create chunks without overlap, you may accidentally cut a sentence right at the boundary. When that happens, each chunk carries only half the idea and retrieval returns an incomplete picture.
 
@@ -10704,13 +10682,13 @@ Many beginners set overlap to zero and then wonder why their answers feel incomp
 
 This ensures that no important idea gets cut off at a chunk boundary.
 
-# Creating Embeddings for Chunks
+### Creating Embeddings for Chunks
 
 You already know how to store information as embeddings inside a vector database. You learned this in the previous chapter. You have seen how meaning can be represented as numbers and how similar ideas stay close to one another in that space. In this chapter, we build directly on that idea. The goal is simple. You will take the chunks you created earlier and prepare them so the system can search them by meaning whenever you ask a question.
 
 Think of this step the way you organize your own study notes. When preparing for an exam, you often divide the chapters into small points and then store them neatly in a notebook. Later, when you have a doubt, you quickly turn to the right point. The vector database gives your AI system the same organized structure. Each chunk becomes easy to search and easy to retrieve.
 
-# Giving Each Chunk a Meaningful Representation
+#### Giving Each Chunk a Meaningful Representation
 
 Each chunk from your notes needs its own embedding so that the system can match your question with the correct idea. You already know how embeddings work, so here you will simply create them using the model.
 
@@ -10734,7 +10712,7 @@ Each chunk from your notes needs its own embedding so that the system can match 
 
 Now, every chunk has a numerical meaning that the system can measure and compare.
 
-# Storing Chunks and Embeddings in the Vector Database
+#### Storing Chunks and Embeddings in the Vector Database
 
 Once embeddings are ready, the next step is to store them. This makes your notes available for retrieval whenever a question comes in. Since you have already learned how vector databases work in the previous chapter, here you will focus only on the part needed for the flow of this chapter.
 
@@ -10762,7 +10740,7 @@ Once embeddings are ready, the next step is to store them. This makes your notes
 
 At this point, your notes are ready. Each chunk has meaning. Each meaning is stored. Each stored item can be searched instantly when you ask a question.
 
-# Relevance of Embedding Chunks for Retrieval
+#### Relevance of Embedding Chunks for Retrieval
 
 This step may look simple, but it changes everything.
 
@@ -10774,13 +10752,13 @@ With your chunks stored in the vector database, you now have a memory source tha
 
 In the next section, you will see how retrieval works and how the system selects the correct parts of your notes.
 
-# Retrieving the Most Relevant Chunks
+### Retrieving the Most Relevant Chunks
 
 Now that your notes are stored in the vector database, the next step is to bring back only the parts that matter when you ask a question. Retrieval is what makes the system feel intelligent. Instead of reading your entire notebook, it picks the exact chunks that match the meaning of your doubt. This is the same way you study for an exam. You do not open every page. You directly look at the topic that helps you answer the question.
 
 In this section, you will learn how the system finds the most relevant chunks and prepares them for the final answer.
 
-# Converting the Question into an Embedding
+#### Converting the Question into an Embedding
 
 When you ask a question, the system needs to understand its meaning. It cannot compare text directly with stored chunks. Instead, it converts your question into an embedding. This embedding acts like a meaningful fingerprint. It captures the idea behind your question, not just the words.
 
@@ -10800,7 +10778,7 @@ Here is how the model creates an embedding for your question:
 
 This embedding will be compared with all chunk embeddings stored earlier.
 
-# Searching for the Closest Matches
+#### Searching for the Closest Matches
 
 Once the question is converted into an embedding, the vector database can search for chunks that carry similar meaning. The database compares the question embedding with the stored chunk embeddings and returns the closest ones.
 
@@ -10826,7 +10804,7 @@ Here is the retrieval step:
 
 The system is now holding the exact parts of your notes that relate to the question.
 
-# Ranking Results by Similarity
+#### Ranking Results by Similarity
 
 The vector database not only finds similar chunks, but it also ranks them. Chunks with higher similarity scores appear first. Chunks with lower scores appear later.
 
@@ -10838,7 +10816,7 @@ Here is how you can check the similarity scores:
 
 A lower score indicates a closer match because distance in vector space represents meaning difference. This ranking helps the system decide which chunks should be passed to the model for a clean answer.
 
-# Interpreting the Retrieved Chunks
+#### Interpreting the Retrieved Chunks
 
 The chunks you get back may contain small sections of your notes that carry the correct answer. Some may even give extra context that helps the model explain the idea smoothly. Together, these retrieved pieces behave like the hints you gather while revising a chapter.
 
@@ -10848,11 +10826,11 @@ At this point, the system has everything it needs to answer your question clearl
 
 In the following section, you will learn how to connect retrieval with the model and guide it to answer only from the material you stored.
 
-# Connecting Retrieval with the Model
+### Connecting Retrieval with the Model
 
 Retrieval gives your system the correct pieces of information, but these pieces are still raw notes. The next step is to help the model understand these notes and turn them into a clear answer. When you prepare for an exam, you also follow this flow. You, first, look at your notebook, gather the correct points, and then form an explanation in simple words. The AI system must do the same with your stored chunks.
 
-# Passing Retrieved Chunks to the Model
+#### Passing Retrieved Chunks to the Model
 
 Once the system retrieves the most relevant chunks, they must be passed to the model as part of the prompt. The model cannot guess which information to use. It must receive the exact notes that support your answer.
 
@@ -10906,7 +10884,7 @@ When retrieval brings back matching chunks, they arrive as separate, scattered p
 
 The left side shows three raw chunks returned from your notes. Each one carries a piece of the idea but none of them reads like a proper answer on their own. The right side shows what the model produces after reading all three together. The scattered pieces become one clear and connected explanation, grounded entirely in your stored notes.
 
-# Guiding the Model to Answer from the Provided Information
+#### Guiding the Model to Answer from the Provided Information
 
 A model will sometimes try to add extra facts that do not exist in your notes. This happens because models are trained to be helpful. When they cannot find the answer in the retrieved chunks, they fill in the gap using their general training. This is called going outside the notes. To avoid this, you guide the model gently through your instructions inside the prompt.
 
@@ -10970,7 +10948,7 @@ The three instructions that make the biggest difference are:
 
 These soft directions keep the answer grounded and trustworthy. It is similar to reminding yourself to stick only to your textbook when answering an exam question rather than guessing from memory.
 
-# Controlling the Tone and Clarity of the Answer
+#### Controlling the Tone and Clarity of the Answer
 
 You have already seen in the earlier chapters how important tone is. A complicated answer can confuse a beginner. A clean and simple answer builds confidence.
 
@@ -10982,7 +10960,7 @@ You can guide the model with phrases like:
 
 These are not technical rules. They set the style and attitude of the answer so that the output feels natural and pleasant for the reader.
 
-# Improving Reliability through Instructions
+#### Improving Reliability through Instructions
 
 A good system is not only intelligent. It must also be reliable. You can improve reliability with small instructions such as:
 
@@ -10995,13 +10973,13 @@ These small additions prevent confusion and reduce mistakes. They shape the mode
 
 With retrieval and generation connected properly, you now have everything needed for a complete memory-based question answering system. The next section will show you the entire flow in one place, so that you can clearly see how the pieces fit together.
 
-# Full RAG Pipeline Flow
+### Full RAG Pipeline Flow
 
 By now, you have learned each part of the process separately. You created chunks, gave them meaning, stored them in a vector database, retrieved the right ones, and guided the model to answer from them. In this section, you will see the complete flow from start to finish. This will help you understand how all the pieces work together to form a memory-driven system.
 
 Think of this like your full study cycle during exam preparation. You organize your notes, recall the correct topic, and express the answer. The RAG flow mirrors this natural process step by step.
 
-# Step-by-Step Process from Query to Answer
+#### Step-by-Step Process from Query to Answer
 
 Here is the full journey of a question inside your system:
 
@@ -11080,7 +11058,7 @@ Here is a compact version of the entire flow in code:
 
 This small block represents the entire RAG system working end to end.
 
-# Contribution of Each Layer
+#### Contribution of Each Layer
 
 Each part of the flow does one job well.
 
@@ -11092,7 +11070,7 @@ Each part of the flow does one job well.
 
 This separation keeps the system organized. If your notes change, only the stored chunks need to be updated. If your question changes, retrieval automatically finds a new match. Everything works smoothly because each part stays focused on a single task.
 
-# A Clear Flow That Can be Drawn as a Diagram
+#### A Clear Flow That Can be Drawn as a Diagram
 
 Every part of the RAG system has one clear job. When you put them all together, the journey from your question to a final answer follows six simple steps. *Figure 12.3* shows this complete flow so that you can see exactly how retrieval and generation work as partners.
 
@@ -11104,13 +11082,13 @@ Step 1 begins with you. You ask a question in plain words. Step 2 converts that 
 
 Retrieval finds the right idea. The model explains it. Together, they form one complete answer.
 
-# Improving RAG Quality
+### Improving RAG Quality
 
 Once you build your first retrieval-based system, you will notice something interesting. The basic flow works well, but a few small improvements can make your answers sharper, more accurate, and more reliable. This is similar to how you refine your study notes. You may adjust the way you divide chapters, add highlights, put headings, or rewrite confusing points. These changes make your revision smoother. In the same way, you can tune different parts of your RAG flow to improve the overall quality.
 
 In this section, you will learn simple adjustments that bring big improvements.
 
-# Adjusting Chunk Size
+#### Adjusting Chunk Size
 
 Chunk size has a direct effect on retrieval. A chunk that is too large may contain many topics. A chunk that is too small may lose context. You need a size that captures one clear idea at a time.
 
@@ -11122,7 +11100,7 @@ If you want to experiment with chunk size in code, you can adjust it here:
 
 Try different values until you find the size that gives a clean retrieval for your subject notes.
 
-# Using Metadata to Filter Results
+#### Using Metadata to Filter Results
 
 Retrieval becomes smarter when you give the system additional small details called metadata. Metadata is extra information about each chunk that helps organize and filter your notes better.
 
@@ -11162,7 +11140,7 @@ Later, retrieval can include a filter:
 
 This keeps your results clean and focused.
 
-# Re-Ranking Retrieved Chunks
+#### Re-Ranking Retrieved Chunks
 
 Sometimes retrieval returns chunks that are similar, but not perfect. Re-ranking means taking the retrieved list and choosing the top ones based on a second pass.
 
@@ -11180,7 +11158,7 @@ You already saw how similarity scores appear in the results. You can use these s
 
 This small step helps the system use the most accurate chunks for answering your question.
 
-# Reducing Hallucinations with Stronger Prompts
+#### Reducing Hallucinations with Stronger Prompts
 
 Sometimes the model may try to fill in missing information on its own, even when the retrieved notes do not contain the answer. This is called hallucination. The model is not trying to mislead you. It is simply trained to be helpful, so it guesses when it is unsure. This reduces trust because you cannot tell which parts of the answer come from your notes and which parts the model has invented.
 
@@ -11252,7 +11230,7 @@ The three instructions that make the biggest difference are:
 
 These simple lines keep the model grounded in your stored material. The answer becomes less creative, but far more trustworthy. For a system designed to help with your own notes and documents, honesty matters more than impressiveness.
 
-# Keeping the Memory Updated
+#### Keeping the Memory Updated
 
 Your notes will grow over time. You may add new chapters, rewrite old ones, or improve your summaries. Your system should grow with you.
 
@@ -11276,13 +11254,13 @@ Small improvements like these have a big effect. They help your system behave mo
 
 Now that you know how to tune the system, let us look at common problems that may appear and how to fix them easily.
 
-# Common Issues and Fixes
+### Common Issues and Fixes
 
 As you start building and experimenting with your retrieval-based system, you may notice certain issues from time to time. These issues are normal and happen even in well-designed applications. The good news is that most of them have simple solutions. Similar to exam preparation, where you realize some notes are unclear or some topics are mixed together, a few careful changes can make the system perform smoothly.
 
 In this section, you will learn the common problems that appear during retrieval and how to fix them without confusion.
 
-# Handling Irrelevant Retrieved Chunks
+#### Handling Irrelevant Retrieved Chunks
 
 Sometimes the system may return chunks that do not fully match your question. This usually happens when:
 
@@ -11305,7 +11283,7 @@ Here is a quick example of reducing chunk size:
 
 Smaller, clearer chunks improve retrieval quality immediately.
 
-# Handling Incomplete Answers
+#### Handling Incomplete Answers
 
 An incomplete answer usually means that the system has retrieved only one part of the needed information. This could happen if the question depends on multiple ideas or if the relevant text is spread across different chunks.
 
@@ -11327,7 +11305,7 @@ Here is how you increase the number of retrieved chunks:
 
 More relevant chunks give the model more context to form a complete answer.
 
-# Handling Appearance of Confusing or Repetitive Chunks
+#### Handling Appearance of Confusing or Repetitive Chunks
 
 Sometimes retrieval may return repeated or very similar chunks. This often happens when a chapter contains repeated lines or similar explanations.
 
@@ -11340,7 +11318,7 @@ To fix this:
 
 Cleaning your notes always improves clarity, both for you and for your AI system.
 
-# Tuning Retrieval and Generation
+#### Tuning Retrieval and Generation
 
 If you feel your system is not responding the way you expect, tiny adjustments can help. Here are simple tuning ideas:
 
@@ -11355,13 +11333,13 @@ These small improvements act like adjusting your study method. A little tuning g
 
 With these common fixes, your system becomes more stable and easier to trust. In the next part of the chapter, you will see how all these ideas come together through a simple real-world example.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Hands-on practice helps you understand how each part of the RAG flow works in real situations. In this section, you will complete three small exercises. Each one focuses on a different skill. Follow the steps slowly and watch how retrieval and generation come together to create a system that feels organized and intelligent. Just like practicing sample questions before an exam, these activities will make the concepts comfortable and natural.
 
 **Note:** *A few of the function definitions and connection configs being used in these exercises are taken from previous sections.*
 
-# Exercise 1: Build a Simple RAG Flow for Your Own Notes
+#### Exercise 1: Build a Simple RAG Flow for Your Own Notes
 
 In this exercise, you will build a small end-to-end RAG system using your own study notes. You will chunk the text, create embeddings, store everything, retrieve the most relevant chunks, and generate the final answer.
 
@@ -11471,7 +11449,7 @@ In this exercise, you will build a small end-to-end RAG system using your own st
 
 You have now built your first complete RAG flow.
 
-# Exercise 2: Create a Mini FAQ Assistant for a College Course
+#### Exercise 2: Create a Mini FAQ Assistant for a College Course
 
 In this project, you will build a small FAQ assistant for a college course. The idea is simple. You will prepare a list of common questions and answers for a subject. Then you will turn this list into a small RAG system that can answer similar questions.
 
@@ -11573,7 +11551,7 @@ This exercise helps you understand how retrieval works even without long chapter
 
 You now have a working FAQ assistant powered by retrieval.
 
-# Exercise 3: Improve RAG Quality Using Chunk Size and Metadata
+#### Exercise 3: Improve RAG Quality Using Chunk Size and Metadata
 
 **Step 1: Create two versions of chunks.**
 
@@ -11645,7 +11623,7 @@ You will observe that the answer becomes cleaner, more focused, and easier to tr
 
 This completes your Hands-on Practice section with three meaningful exercises.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine that you are preparing a digital study companion for your own exam revision. This companion can store your notes, search them, and answer your doubts. You want it to behave almost like a friend who studies with you and explains topics whenever you are unsure.
 
@@ -11663,7 +11641,7 @@ Spend a few minutes reflecting on these questions. This exercise will help you m
 
 When you combine technical steps with thoughtful design, your RAG system becomes much more helpful and reliable.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You had already learned how to store information as embeddings and keep them safe inside a vector database. But memory alone was not enough. You needed a way for the system to use that memory when answering your questions. In this chapter, you discovered how retrieval and generation come together to complete that missing piece.
 
@@ -11677,7 +11655,7 @@ In the next chapter, you will take this idea even further. You will learn how to
 
 Till then, keep calm and let us prompt Generative AI.
 
-# Questions
+### Questions
 
 These questions will help you pause and think about how the ideas in this chapter fit together. Use them to check your understanding before moving ahead.
 
@@ -11690,7 +11668,7 @@ These questions will help you pause and think about how the ideas in this chapte
 7.  How can you update your vector database as your study notes grow or change?
 8.  Which part of the RAG flow feels most similar to your own exam preparation method, and why?
 
-# Points to Remember
+### Points to Remember
 
 - Retrieval and generation work together just like your own study method. One finds the right idea, the other explains it clearly.
 - Chunking divides long notes into smaller, meaningful parts. This helps retrieval stay accurate and focused.
@@ -11701,7 +11679,7 @@ These questions will help you pause and think about how the ideas in this chapte
 - Small tuning steps such as adjusting chunk size, adding metadata, and re-ranking results can greatly improve answer quality.
 - A RAG system behaves like a digital memory assistant. It remembers your notes, finds the correct part, and explains it in simple and clear words.
 
-# Further Reading
+### Further Reading
 
 If you want to explore retrieval-based systems in more depth, these beginner-friendly resources will help you continue your journey:
 
@@ -11721,11 +11699,9 @@ If you want to explore retrieval-based systems in more depth, these beginner-fri
 
 <article epub:type="bodymatter">
 
-# CHAPTER 13
+## CHAPTER 13: Build Reasoning Agents with Design Thinking
 
-# Build Reasoning Agents with Design Thinking
-
-# Introduction
+### Introduction
 
 Reasoning is something you use every day without even noticing. Think about planning a meal. You open the fridge, check what ingredients you have, think about what dish might work, and choose something that feels right. Then, you start cooking step by step. As you go, you taste and adjust the spice accordingly, turn down the heat if needed, and keep going until the dish tastes just right. Each small decision leads naturally to the next one. This gentle rhythm of thinking and doing is what makes the whole process feel smooth and natural.
 
@@ -11735,7 +11711,7 @@ This chapter introduces you to reasoning agents. These are systems that work thr
 
 You will start by understanding why reasoning matters and how it fills the gap between finding information and actually getting things done. Then you will explore how design thinking can help shape how your agent behaves. After that, you will build a simple reasoning loop by hand. This gives you a solid foundation before adding memory and basic tool support. By the end of this chapter, you will know how to create your own reasoning agent that moves forward step by step with a clear purpose.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -11778,7 +11754,7 @@ In this chapter, we will cover the following topics:
   - Avoiding Repeated Tool Calls
 - Hands-on Practice: Applying What You Have Learned
 
-# Understanding Why Reasoning Matters
+### Understanding Why Reasoning Matters
 
 Think about the last time you prepared a meal. You did not walk into the kitchen and start cooking randomly. You first checked what ingredients you had. Then, you decided on the dish you wanted to make. You chopped the vegetables, heated the pan, cooked in steps, tasted the food, and adjusted things as you proceeded. Every action depended on the previous one.
 
@@ -11786,7 +11762,7 @@ This step-by-step thinking is called reasoning.
 
 Human beings do it naturally in daily life. But, AI does not do this unless we design it to think in a similar way.
 
-# Limits of Retrieval and Memory
+#### Limits of Retrieval and Memory
 
 In the last chapter, you learned how retrieval systems store knowledge and bring the right information when needed. Memory gives AI a strong foundation. But, imagine trying to cook a dish only by looking at the ingredients. You know what is available, but you still need a plan.
 
@@ -11807,7 +11783,7 @@ This requires reasoning.
 
 The AI must think through the task before giving an answer.
 
-# Reasoning across Multiple Steps
+#### Reasoning across Multiple Steps
 
 Reasoning turns a single AI response into a smooth chain of decisions.
 
@@ -11857,7 +11833,7 @@ This is not a real AI yet, but it shows the core idea.
 
 The system moves through steps instead of giving one fixed answer.
 
-# Decisions with No Fixed Next Step
+#### Decisions with No Fixed Next Step
 
 Some tasks need a predictable sequence.
 
@@ -11873,7 +11849,7 @@ AI systems also need this flexibility.
 
 A reasoning agent can change direction based on what is happening.
 
-# Everyday Decision-Driven Examples
+#### Everyday Decision-Driven Examples
 
 Here are a few natural life examples where reasoning becomes important:
 
@@ -11883,11 +11859,11 @@ Here are a few natural life examples where reasoning becomes important:
 
 Each of these situations needs understanding plus thinking. This is the same path an AI must follow when completing complex tasks.
 
-# Introducing Reasoning AI Agents
+### Introducing Reasoning AI Agents
 
 In the previous section, you saw why an AI must think step by step instead of giving one final answer immediately. Now, let us introduce the idea of a reasoning agent. Think of an agent as an AI that behaves the way you behave when you cook a meal or prepare for an exam. It does not rush. It pauses, observes the situation, decides the next step, acts accordingly, and then checks if more work is needed. This simple cycle is what gives an agent its intelligence.
 
-# Definition of a Reasoning Agent
+#### Definition of a Reasoning Agent
 
 A reasoning agent is an AI program that can:
 
@@ -11932,7 +11908,7 @@ Here is a very simple demonstration in code. This is not a real AI yet, but it s
 
 The agent moves through reasoning stages, similar to a person.
 
-# Agents versus Prompts, Chains, and RAG
+#### Agents versus Prompts, Chains, and RAG
 
 You already worked with prompts, chains, and retrieval (RAG). Each one is useful, but each one has its limit.
 
@@ -11978,7 +11954,7 @@ The following table gives you a quick guide:
 
 A simple rule of thumb: if you can write down every step before the task starts, a chain is enough. If the task needs outside facts, add RAG. If the task needs to think and adapt as it goes, use an agent.
 
-# Thinking, Deciding, and Acting Loop
+#### Thinking, Deciding, and Acting Loop
 
 A reasoning agent runs in a loop. It does not try to do everything at once. Instead, it moves through four clear stages, repeating them until the task is complete.
 
@@ -12035,7 +12011,7 @@ Here is a compact pseudocode example showing all the four stages in action:
 
 This is the core idea behind every agent framework which you will see later.
 
-# Value Adds by Reasoning Agents
+#### Value Adds by Reasoning Agents
 
 Agents shine when tasks are:
 
@@ -12053,7 +12029,7 @@ Examples:
 
 Reasoning agents are like helpers who not only answer questions, but also solve problems by moving through thoughtful steps.
 
-# Applying Design Thinking to Agent Development
+### Applying Design Thinking to Agent Development
 
 In the previous section, you learned what a reasoning agent is and how it differs from prompts, chains, and RAG systems. You saw the basic loop of thinking, deciding, and acting. Now, you need to understand how to design an agent before you start building one.
 
@@ -12061,7 +12037,7 @@ Before you build a reasoning agent, you must think like a designer. Design think
 
 It follows a very natural flow. First, understand the need. Then identify the hidden tasks. Then break them into steps. Finally, choose what the agent should remember while working. You do this so naturally in daily life that you may not even notice. Now, you will apply the same approach to AI.
 
-# Clarifying the User Goal
+#### Clarifying the User Goal
 
 Imagine someone walks into your kitchen and says, “Please make something tasty.” This is not a clear goal. You will ask:
 
@@ -12086,7 +12062,7 @@ A reasoning agent acts the same way. It needs a clear understanding of the probl
 
 In a real agent, this step might include asking follow-up questions or extracting details from the prompt.
 
-# Breaking Large Goals into Tasks
+#### Breaking Large Goals into Tasks
 
 Large goals usually hide many smaller tasks. For example, the goal “Cook a South Indian meal” contains hidden tasks:
 
@@ -12121,7 +12097,7 @@ Here is a simple illustration:
 
 This is the first step before creating a reasoning cycle.
 
-# Designing Step-by-Step Reasoning
+#### Designing Step-by-Step Reasoning
 
 Once tasks are visible, your agent must convert them into small reasoning actions. These actions will later become part of the agent loop. For example:
 
@@ -12157,7 +12133,7 @@ Here is how you might frame this for the agent:
 
 This mapping helps the agent know what to think at each stage.
 
-# Deciding What the Agent Remembers
+#### Deciding What the Agent Remembers
 
 Reasoning becomes powerful only when the agent remembers important details. Just like you remember the taste of the dish while adjusting it, the agent needs memory. Examples of memory the agent may store:
 
@@ -12183,37 +12159,37 @@ Your agent can now use these notes in future reasoning cycles.
 
 Design thinking prepares your agent before it starts reasoning. It ensures that the agent understands the goal, breaks the goal into manageable tasks, converts the tasks into reasoning steps, and chooses what to remember during execution. You have now built the mental foundation of your agent, similar to preparing your kitchen before cooking.
 
-# Visualizing the Agent Reasoning Cycle
+### Visualizing the Agent Reasoning Cycle
 
 You have now learned how design thinking prepares your agent by breaking goals into tasks and deciding what to remember. But before you start writing the code, it helps to picture how the reasoning cycle actually flows. A reasoning agent behaves very much like you when you prepare a meal. You do not jump straight into cooking. You pause, observe, think, choose, act, and adjust. This natural rhythm is the same rhythm an agent must follow.
 
 Let us walk through this cycle with the growing story of preparing a meal.
 
-# Understanding the Context
+#### Understanding the Context
 
 When you enter the kitchen, you first understand the situation. You look at your ingredients, check how much time you have, think about what everyone likes to eat, and note any constraints. This understanding shapes every decision you will make later.
 
 An agent also begins by understanding its environment. It checks what information it has, what the goal is, and what limitations may exist. Without this foundation, the agent cannot reason properly.
 
-# Exploring Possible Paths
+#### Exploring Possible Paths
 
 Once you know the context, your mind automatically creates possible cooking options. If rice, tomato, and potatoes are all you have, you naturally think of tomato rice or a simple potato curry. You mentally explore a few paths before choosing one.
 
 A reasoning agent does the same. It brainstorms possible steps or approaches. It does not choose immediately. It first looks at the landscape of options. This exploration is not random. It follows the shape of the context that was understood earlier.
 
-# Choosing the Next Action
+#### Choosing the Next Action
 
 Once you have your options, you choose the one that fits best. If time is short, you choose the quickest dish. If guests are coming, you may choose something more detailed.
 
 An agent must also take a conscious decision at this stage. It picks the next step based on the goal, the available information, and the expected outcome. This moment of choice is what makes the agent intelligent, rather than mechanical.
 
-# Executing the Action
+#### Executing the Action
 
 After choosing what to cook, you actually begin the work. You heat the pan, chop the vegetables, and start cooking. This is the action step.
 
 For an agent, action might mean summarizing a text, retrieving information, calling a tool, asking a follow-up question, or producing a partial result. This is the step where the agent moves from thinking to doing.
 
-# Reviewing the Progress
+#### Reviewing the Progress
 
 Once the dish has cooked for a bit, you taste it and check how it is going. If it needs more spice, you add it. If it needs more time, you cook longer. If it tastes perfect, you stop. This is the review stage.
 
@@ -12306,13 +12282,13 @@ The chain always follows the same path. The agent checks at each step and change
 
 Together, these five stages form the heart of any reasoning agent. Understand the context, explore possible paths, choose the next move, execute that move, and review and adapt. Just like cooking a meal, the secret is not in the final dish alone. The intelligence lies in the small decisions made along the way. This cycle repeats until the goal is reached with clarity.
 
-# Building a Simple Manual Agent Structure
+### Building a Simple Manual Agent Structure
 
 You have now visualized how a reasoning cycle flows from understanding the context to reviewing the progress. You can picture the agent thinking like you do when preparing a meal. Now, it is time to actually build a small manual agent. This shows you exactly how a reasoning loop behaves inside. Once you understand this, every advanced agent framework like LangGraph, or methodology like ReAct, becomes easy to follow.
 
 Think of this like cooking a simple meal on a gas stove before using a modern appliance. The idea is not to produce the perfect dish, but to understand how heat, timing, ingredients, and adjustments work together. Here, you learn how an agent thinks, decides, acts, and checks its own progress.
 
-# Creating a Reasoning Loop
+#### Creating a Reasoning Loop
 
 When you prepare a meal, you do not decide everything at once. You begin with a goal, observe what is available, think about what dish is possible, take one action, then check whether the action worked. You adjust, if needed, and continue.
 
@@ -12366,11 +12342,11 @@ This gives you the thinking and next step together, just like your mind thinks w
 
 Notice how the agent’s reasoning changes based on what is available. Then try removing all ingredients and observe how it handles an impossible situation. This helps you feel how reasoning adapts to the context.
 
-# Writing Thinking Prompts
+#### Writing Thinking Prompts
 
 At the heart of a reasoning agent are two kinds of prompts. Thinking prompts help the agent explore what to do next. It looks at the goal, the situation, and possible paths. Thinking prompts are similar to your internal thoughts in the kitchen. Should I make tomato rice? Should I cut vegetables first? What is the fastest option? The thinking prompt asks the model to reason, not just answer.
 
-# Writing Action Prompts
+#### Writing Action Prompts
 
 Action prompts tell the agent to carry out the step it just decided. Just like you move from thinking about the dish to actually preparing ingredients, the agent moves from reasoning to action.
 
@@ -12382,7 +12358,7 @@ In a manual agent, action can be simple, such as printing the chosen step:
 
 Later, this same pattern will allow an agent to call tools, search, retrieve documents, or use APIs.
 
-# Adjusting Decisions from Outputs
+#### Adjusting Decisions from Outputs
 
 Real tasks are rarely linear. Cooking proves this. You adjust the spices as per the taste of the dish, regulate the heat according to the texture, and revise your plan based on the time you have.
 
@@ -12462,7 +12438,7 @@ To see all three stages working together, here is what output of a simple reason
 
 Just as tasting a dish helps you decide what to do next, this review helps the agent choose its subsequent reasoning cycle.
 
-# Building Foundations before Frameworks
+#### Building Foundations before Frameworks
 
 This simple structure reveals the truth behind all reasoning agents. They think, they choose, they act, they review, and they repeat. Everything else in advanced frameworks is automation around this core idea.
 
@@ -12472,13 +12448,13 @@ Agent frameworks like **LangChain**, **LangGraph**, and **AutoGPT** formalize th
 
 It is the same flow you follow when preparing a meal from scratch. Reasoning is natural. Now your agent learns to do it too**.**
 
-# Adding Memory to a Reasoning Agent
+### Adding Memory to a Reasoning Agent
 
 In the previous section, you built a simple manual agent that can think, decide, act, and review. This is already powerful because it creates a reasoning loop. But there is still something missing. A reasoning agent becomes meaningful only when it can remember important details while working. Without memory, the agent behaves like a cook who forgets what ingredients were already added or what steps were completed. It may repeat the decisions, miss any progress, or lose the context. Memory brings stability into the reasoning loop.
 
 Similar to how you remember the taste of the dish while adjusting the spices, an agent needs a small internal memory to guide future decisions. Memory does not need to be complex at this stage. It can begin as simple notes that the agent carries forward during reasoning.
 
-# Using Short-Term Notes
+#### Using Short-Term Notes
 
 When you prepare a meal, you naturally keep mental notes:
 
@@ -12507,7 +12483,7 @@ Here is a small illustration showing how an agent keeps such notes:
 
 This small memory object, now follows the agent throughout the task.
 
-# Storing Important Outputs
+#### Storing Important Outputs
 
 Some decisions matter beyond a single reasoning cycle. For example:
 
@@ -12523,7 +12499,7 @@ Memory allows the agent to store such information so that later cycles do not st
 
 This helps the agent behave more consistently.
 
-# Retrieving Earlier Information
+#### Retrieving Earlier Information
 
 Memory is meaningful only if the agent actually uses it. When you cook, you constantly look back at what has happened:
 
@@ -12577,7 +12553,7 @@ The model now reasons with awareness of everything that has happened so far.
 
 **Try This Now:** Run the code once with an empty **`completed_steps`** list, then run it again with \[“prepared tomato base”\] already in **`completed_steps`**. Notice how the agent’s reasoning changes when it knows work has already been done. This is memory in action.
 
-# Improving Reasoning with Memory
+#### Improving Reasoning with Memory
 
 Memory is what separates a thoughtful agent from a reactive one. It improves reasoning in four ways:
 
@@ -12628,7 +12604,7 @@ By adding memory, your manual reasoning agent now:
 
 This simple memory system becomes the brain of the agent. Without it, reasoning becomes shallow and repetitive. With it, reasoning becomes stable and intelligent.
 
-# Adding Tools to Enhance Agent Behavior
+### Adding Tools to Enhance Agent Behavior
 
 So far, your agent has learned how to think, decide, act, and remember. This already makes it feel much smarter than a simple prompt or a fixed chain. But, real work often needs more than internal reasoning. Sometimes the agent must reach out for information, make calculations, or check something outside its own memory.
 
@@ -12636,7 +12612,7 @@ This is where tools come in.
 
 A tool is simply a helper function that the agent can call. A calculator is a tool. A search function is a tool. A small lookup table is a tool. Even in the kitchen, you use tools every day. A knife to chop vegetables, a pressure cooker to cook rice, a measuring cup to get proportions right, and a tasting spoon to check flavor. Tools make your work easier and more accurate. Reasoning agents use tools for the same reason.
 
-# Knowing When to Use Tools
+#### Knowing When to Use Tools
 
 During reasoning, the agent may realize it needs something that internal thinking cannot provide. For example:
 
@@ -12653,7 +12629,7 @@ An agent should call a tool when:
 
 A beginner can think of tools as the agent’s mini appliances.
 
-# Adding Simple Helpers
+#### Adding Simple Helpers
 
 We begin with tiny tools that even a newcomer can understand.
 
@@ -12786,7 +12762,7 @@ A beginner sees how the model:
 
 This is the essence of tool-augmented agents.
 
-# Feeding Tool Results into Reasoning
+#### Feeding Tool Results into Reasoning
 
 Just like you use your tasting spoon to confirm whether, or not more salt is needed, and then continue cooking, the agent must take the tool output and continue reasoning.
 
@@ -12844,7 +12820,7 @@ In a simple example:
 
 The tool helps. The agent continues thinking. The loop becomes stronger.
 
-# Avoiding Repeated Tool Calls
+#### Avoiding Repeated Tool Calls
 
 A beginner should understand one important rule. An intelligent agent does not overuse tools. Tools must be used only when required; otherwise:
 
@@ -12872,13 +12848,13 @@ Tools transform an agent from a thinker into a doer. Tools allow the agent to:
 
 In the kitchen, reasoning alone cannot chop vegetables. You need a knife. Similarly, in an AI system, reasoning alone cannot compute, look up, or verify details. You need tools. This is the first step toward the advanced agent systems you will build in the upcoming chapters.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Now that you understand how a reasoning agent thinks, remembers, and uses tools, it is time to try it yourself. These hands-on exercises will help you build confidence. Each exercise focuses on one core idea. You do not need to build a full agent yet. The goal is to help you understand how reasoning flows step by step.
 
 Try to follow the instructions slowly. Feel the reasoning process. Observe how the model behaves like a small decision-making system.
 
-# Exercise 1: Build a Study Planning Reasoning Agent
+#### Exercise 1: Build a Study Planning Reasoning Agent
 
 **Goal**
 
@@ -12993,7 +12969,7 @@ What to observe:
 
 This exercise shows how a reasoning agent behaves like a real study partner.
 
-# Exercise 2: Build a Travel Planning Reasoning Agent
+#### Exercise 2: Build a Travel Planning Reasoning Agent
 
 **Goal**
 
@@ -13098,7 +13074,7 @@ What to observe:
 
 This exercise shows how reasoning agents handle open-ended planning tasks.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you are designing a small kitchen assistant agent. This agent should help someone cook a meal using whatever ingredients are available. The agent must:
 
@@ -13123,7 +13099,7 @@ Understand the ingredients → Explore dishes → Choose one → Take a step →
 
 This small thought exercise helps you see how reasoning, memory, and decisions come together inside a practical, everyday agent.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You already understood retrieval, memory, and how an AI can store knowledge, but something was still missing. Real tasks are rarely a single jump. Just like preparing a meal or studying for an exam, most goals need small decisions made in sequence. In this chapter, you learned how to bring that natural step-by-step thinking into your AI applications.
 
@@ -13137,7 +13113,7 @@ You now know how an agent thinks. In the next chapter, you will learn how to bui
 
 Till then, keep calm and let us prompt Generative AI.
 
-# Questions
+### Questions
 
 Take a moment to think about these questions. They will help you check your understanding of reasoning agents.
 
@@ -13152,7 +13128,7 @@ Take a moment to think about these questions. They will help you check your unde
 
 Write short answers. Even two or three lines are enough for learning.
 
-# Points to Remember
+### Points to Remember
 
 - A reasoning agent moves through a natural cycle of thinking, deciding, acting, and reviewing.
 - Retrieval and memory help the agent understand the situation, but reasoning chooses what to do next.
@@ -13165,7 +13141,7 @@ Write short answers. Even two or three lines are enough for learning.
 
 These points will help you recall the heart of this chapter quickly.
 
-# Further Reading
+### Further Reading
 
 If you want to explore reasoning agents in more depth, here are some helpful beginner-friendly resources:
 
@@ -13185,11 +13161,9 @@ If you want to explore reasoning agents in more depth, here are some helpful beg
 
 <article epub:type="bodymatter">
 
-# CHAPTER 14
+## CHAPTER 14: Orchestrate AI Teams with Collaborative Multi-Agent Systems
 
-# Orchestrate AI Teams with Collaborative Multi-Agent Systems
-
-# Introduction
+### Introduction
 
 Think about planning a large family event like a wedding or a festival celebration. You would not be asking one person to do everything. A certain individual will handle the guest list and invitations. Another shall take care of the food and menu. Someone else manages the decorations. A different person will be coordinating transport and travel. And, a final person handles the budget and payments. Each person focuses on their part, but everyone works towards the same goal of making the event memorable. When responsibilities are divided this way, the event feels organized, and the work feels manageable. If you tried to do everything yourself, important details would slip through, and the quality would suffer.
 
@@ -13205,7 +13179,7 @@ This chapter introduces you to the idea of multi-agent systems. You will learn w
 
 Later in the chapter, you will be introduced to LangGraph as a conceptual framework for orchestrating these agent teams. The focus will not be on the tools first, but on understanding how to design, control, and reason about multi-agent flows safely. By the end of this chapter, you will start thinking less like a prompt writer, and more like a system designer, who builds coordinated AI teams that work together with clarity and purpose.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -13252,7 +13226,7 @@ In this chapter, we will cover the following topics:
   - Why This Structure Matters
 - Hands-on Practice: Applying What You Have Learned
 
-# One Agent is Not Always Enough
+### One Agent is Not Always Enough
 
 Let us start with something you have probably experienced yourself. Imagine that you are preparing for an important exam. The syllabus is large, time feels limited, and the exam will test more than just memory. It will evaluate your understanding, application, and accuracy. At first, you might try to handle everything using one notebook. You read the chapters, make your notes, solve the questions, and revise from the same place. This approach may work fine for a small quiz, but as the exam becomes more serious, cracks begin to appear.
 
@@ -13260,13 +13234,13 @@ You begin to realize that planning what to study, collecting the right material,
 
 This is exactly what happens when an AI system relies on a single agent for complex tasks.
 
-# Limits of Single Agent Reasoning
+#### Limits of Single Agent Reasoning
 
 When a single agent is expected to do everything, it must understand the goal, plan the steps, gather information, analyze that information, perform the actions, and check the result. This is like expecting one study session to cover planning, learning, practicing, and revision all at the same time. The agent may produce an answer that looks complete, but the depth of reasoning often suffers.
 
 Just like you might rush through chapters to feel productive, without really absorbing the content, a single agent may rush to produce output without fully thinking through each stage. The important reasoning steps get compressed or skipped entirely. The result may sound confident, but it often lacks the accuracy or completeness that the task actually needs.
 
-# Cognitive Overload in Complex Tasks
+#### Cognitive Overload in Complex Tasks
 
 When you prepare for an exam without separating your activities, mental overload builds up quickly. You may spend the whole day feeling busy, but still end up feeling unsure about your preparation. This happens because your mind keeps switching between planning, studying, and evaluating, without giving full attention to any one activity.
 
@@ -13274,13 +13248,13 @@ A single AI agent faces the same kind of overload. Planning requires careful, pa
 
 Breaking responsibilities into smaller, focused parts reduces this overload. This is true for both humans and AI systems.
 
-# Real World Problems That Need Multiple Roles
+#### Real World Problems That Need Multiple Roles
 
 Think about how a serious exam preparation is naturally divided into different phases. You might first plan the syllabus and create a timeline. Then, you collect the required books, notes, and reference material. Next, you analyze which topics feel weak or need more attention. After that, you practice questions to test your understanding. Finally, you review your mistakes and adjust your plan based on what you have learned.
 
 Most real-world AI problems follow a similar pattern. Tasks like analyzing documents, investigating issues, generating reports, or making decisions all involve multiple stages. Expecting one agent to handle all of them reliably is simply not realistic. Similar to how exam preparation improves when you give each activity its own space and focus, AI systems improve when responsibilities are clearly separated.
 
-# Human Team Analogy for AI Systems
+#### Human Team Analogy for AI Systems
 
 Now, imagine that the exam preparation was done as a group study effort. One person prepares the study plan and schedule. Another person collects the essential notes and useful materials. Someone else focuses on solving practice papers and understanding difficult questions. Another person reviews the answers and points out the mistakes or any weak areas. The group performs better than any individual could, because each person focuses their energy on one clear role.
 
@@ -13288,7 +13262,7 @@ Multi-agent AI systems follow exactly the same logic. Instead of one agent strug
 
 This understanding sets the foundation for what comes next. Now that you know why one agent is often not enough, you are ready to see how multi-agent systems are actually structured and how they work together towards a shared objective.
 
-# Understanding Multi-Agent Systems
+### Understanding Multi-Agent Systems
 
 Once it becomes clear that trying to handle everything at once leads to confusion, the next natural step is to organize the work properly. When exam preparation becomes serious, you stop treating it as one long, continuous study session. You introduce a structure by deciding what needs to be done, in which order, and with what focus. This shift from doing everything together to dividing responsibilities is exactly what makes the preparation more effective and less overwhelming.
 
@@ -13296,7 +13270,7 @@ A multi-agent system is built on this same simple idea.
 
 Instead of one agent thinking about planning, information gathering, analysis, execution, and validation all at the same time, the system divides these responsibilities across multiple agents. Each agent focuses on a specific part of the problem. Together, they move the system towards a single goal in a more reliable and controlled way.
 
-# Definition of Multi-Agent System
+#### Definition of Multi-Agent System
 
 A multi-agent system is an AI setup, where multiple agents work together towards a shared objective. The important difference is that each agent concentrates on its own clear responsibility. The work is no longer one long, tangled reasoning loop. Instead, it becomes a coordinated effort made up of smaller and focused contributions.
 
@@ -13304,7 +13278,7 @@ This structure makes the system much easier to understand and manage. Each agent
 
 Over time, this leads to a more predictable behavior and consistently better outcomes.
 
-# Agents with Specialized Roles
+#### Agents with Specialized Roles
 
 When preparation is structured properly, different activities naturally require different mindsets. Planning demands clarity and the ability to see ahead. Collecting material requires breadth and knowing where to look. Analyzing performance requires honesty and careful reflection. Practicing demands focus and discipline and reviewing mistakes requires patience and a willingness to learn.
 
@@ -13312,7 +13286,7 @@ Multi-agent systems mirror this natural separation by assigning specialized role
 
 Since each agent has a clear, focused responsibility, it becomes much easier to refine or replace individual parts of the system without disrupting everything else. You can improve the planning agent without touching the execution agent. You can upgrade the analysis agent while keeping everything else the same.
 
-# Shared Goal with Distributed Responsibilities
+#### Shared Goal with Distributed Responsibilities
 
 Even though preparation involves many different activities, the goal always remains the same. Every plan you make, every study session you complete, and every revision you do is, aligned towards performing well in the exam. The activities are different, but the purpose is shared. Nothing works against the main objective.
 
@@ -13320,13 +13294,13 @@ Multi-agent systems follow this same pattern. All agents work towards a single o
 
 This shared goal is what keeps the system coherent and purposeful, even as responsibilities are divided.
 
-# The Role of the Orchestrator
+#### The Role of the Orchestrator
 
 When responsibilities are shared across multiple agents, something still needs to bring an order to the system. During exam preparation, even when different people handle different tasks, someone has to decide what comes next. One person may coordinate with the group, check on the progress, and decide when to move from one activity to another. Without this coordination, the effort becomes scattered even when everyone has a clear role.
 
 In a multi-agent system, this coordinating role is handled by an orchestrator. The orchestrator looks at the current state of the system, reviews what agents have already done, and decides which agent should act next. Instead of following a fixed sequence, the orchestrator makes decisions based on what has already happened. This makes the system responsive rather than rigid.
 
-# Multi-Agent Systems versus Chains
+#### Multi-Agent Systems versus Chains
 
 At first glance, this might feel similar to chaining, which you had learned in the earlier chapters. Both involve the working together of multiple steps toward a result. The difference becomes clear when you look at how each handles unexpected situations.
 
@@ -13344,7 +13318,7 @@ The following diagram illustrates this difference. A chain follows a fixed path;
 
 In the next section, you will see how these ideas translate into concrete agent roles and how each role fits naturally into the overall system design.
 
-# Common Agent Roles in a System
+### Common Agent Roles in a System
 
 Once work is divided across multiple agents, the next step is to understand what each agent is actually responsible for. Clear roles are what turn a group of agents into a functioning system. Without them, tasks overlap, important steps get missed, and outcomes become unpredictable.
 
@@ -13366,7 +13340,7 @@ Write down or mentally note:
 
 Notice how naturally work is divided into roles. This is exactly how multi-agent systems should feel.
 
-# Planner Agent
+#### Planner Agent
 
 Every serious preparation effort starts with a plan. You look at the syllabus, the exam date, and the time you have available. You decide what to study first, how much time to allocate to each topic, and when to revise. Without this step, your effort becomes scattered and unfocused.
 
@@ -13381,7 +13355,7 @@ The planner agent is responsible for:
 
 By separating planning from action, the system avoids rushing into the execution without any clear direction.
 
-# Research Agent
+#### Research Agent
 
 Once a plan exists, the next step is gathering the right material. You collect textbooks, notes, reference guides, and previous year question papers. At this stage, the focus is on breadth and coverage, not judgement or analysis.
 
@@ -13389,7 +13363,7 @@ The research agent mirrors this role. It retrieves the information needed by the
 
 This separation ensures that the information gathering is thorough and not influenced by early assumptions or premature conclusions.
 
-# Analysis Agent
+#### Analysis Agent
 
 After studying material or attempting the practice questions, you need to analyze your performance. You identify your weak areas, the recurring mistakes, and the topics that need more attention. This stage requires careful thinking, honest reflection, and pattern recognition.
 
@@ -13397,7 +13371,7 @@ The analysis agent performs this function in the system. It examines the informa
 
 Keeping analysis separate from research prevents raw data from being mistaken for understanding. It also ensures that the evaluation happens thoughtfully, instead of being rushed.
 
-# Execution Agent
+#### Execution Agent
 
 Execution is where preparation turns into real action. You practice the questions, write mock exams, or revise specific topics based on what your analysis has revealed. This is a focused, deliberate effort guided by earlier thinking.
 
@@ -13405,7 +13379,7 @@ The execution agent is responsible for carrying out actions in the system. It ge
 
 Isolating execution reduces the chance of unintended actions and makes the system behavior much easier to control and predict.
 
-# Review or Validation Agent
+#### Review or Validation Agent
 
 Finally, effective preparation always includes review. You check your answers, analyze the mistakes you made, and reflect on whether your approach is actually working. Without this review step, improvement becomes slow and uncertain.
 
@@ -13415,13 +13389,13 @@ This final layer of checking adds reliability and confidence to the entire syste
 
 In the next section, you will learn how these agents actually communicate with each other and collaborate towards the shared goal. Understanding communication and collaboration is what turns separate agents into a coordinated team.
 
-# Agent Communication and Collaboration
+### Agent Communication and Collaboration
 
 Once responsibilities are divided, the real effectiveness of the system depends on how well those parts work together. Having a good plan, quality notes, enough practice questions, and regular revision is useful, only when they influence each other in the right way. If your planning does not reflect your actual performance, or if your practice does not feed back into your revision strategy, the effort is wasted. The progress slows down not because of a lack of work, but because of poor coordination.
 
 Multi-agent systems face the same challenge. Specialized agents cannot work in isolation. The value comes from how the information flows between them and how their outputs build on one another. When communication is designed carefully, the system feels organized and purposeful. When it is not, the system feels scattered and inconsistent.
 
-# Passing Information between Agents
+#### Passing Information between Agents
 
 In structured preparation, one activity naturally informs the next. Your plan guides what you study, which subsequently reveals your weak areas. These decide what you should practice next. Each step depends on the information produced earlier.
 
@@ -13429,7 +13403,7 @@ Multi-agent systems work in exactly the same way. The planner defines the tasks 
 
 For this flow to work well, information passed between agents must be clear and specific. Well-defined outputs lead to confident next steps. Any vague or unstructured outputs create confusion, just like unclear notes make the revision ineffective.
 
-# Sequential versus Parallel Execution
+#### Sequential versus Parallel Execution
 
 Not every activity happens in a strict order. Some things must happen first. You need to understand a topic, before you can test yourself on it. At the same time, some activities can run alongside each other. You might revise one subject while practicing questions from another.
 
@@ -13439,7 +13413,7 @@ Think of a document review system. If you need to check both, legal compliance a
 
 Choosing which agents act sequentially, and which act in parallel, improves both accuracy and efficiency. Good collaboration avoids unnecessary waiting while still respecting logical dependencies.
 
-# Shared Memory versus Isolated Memory
+#### Shared Memory versus Isolated Memory
 
 During the preparation, some information is shared across everything you do. The syllabus, exam pattern, and timeline apply everywhere. Any other information is specific to one subject. Notes for mathematics may not matter when you are studying history.
 
@@ -13466,7 +13440,7 @@ Notice that each row adds exactly one new value. Every other field stays unchang
 
 The right approach depends on how tightly coordinated the work needs to be. Designing memory access carefully prevents confusion while still preserving the context where it matters.
 
-# Preventing Agents from Interfering with Each Other
+#### Preventing Agents from Interfering with Each Other
 
 Anyone who has worked with shared notes knows the risk of too many people editing at the same time. Without clear ownership, the content becomes inconsistent and confusing. Clear boundaries, however, prevent this problem.
 
@@ -13474,7 +13448,7 @@ Multi-agent systems need similar safeguards. Rules define which agent can modify
 
 With communication and collaboration in place, one important question remains. Who decides what happens next, when agents should act, and when the process should stop? That responsibility belongs to orchestration and control flow, which is the focus of the next section.
 
-# Orchestration and Control Flow
+### Orchestration and Control Flow
 
 Once roles are defined and agents know how to communicate, one more layer becomes pivotal. The system needs an order. During the exam preparation, even when you have a good plan, quality notes, practice questions, and revision material, someone still has to decide what happens next. You need to know when to move from studying to practicing, when to pause and revise, and when to stop and evaluate your progress. Without this control, the effort becomes scattered again.
 
@@ -13482,7 +13456,7 @@ In multi-agent systems, this responsibility is handled through orchestration and
 
 The orchestrator does not follow a fixed order. It evaluates what has already happened and decides what should come next. This makes the system responsive rather than rigid, adapting to conditions just like you adjust your study plan, based on your performance.
 
-# Triggering Agent Actions
+#### Triggering Agent Actions
 
 Not every agent should act all the time. During preparation, you do not practice questions while you are still collecting study material. You do not revise topics before you have understood the basics. Timing matters.
 
@@ -13490,7 +13464,7 @@ Agents also need clear conditions for action. A research agent may act only when
 
 Defining these conditions prevents the agents from acting too early or unnecessarily. It keeps the system focused and efficient, avoiding wasted effort and confusion.
 
-# Managing Agent Wait States
+#### Managing Agent Wait States
 
 Waiting is equally important as acting. In preparation, waiting might mean pausing practice, until you have reviewed the feedback, or holding off on the revision until you have identified your weak areas clearly. Acting too soon, often leads to wasted effort and poor results.
 
@@ -13498,7 +13472,7 @@ In multi-agent systems, agents must also know when to wait. An agent that runs r
 
 This waiting mechanism reduces unnecessary computation and improves the clarity of reasoning throughout the system.
 
-# Safe System Shutdown Procedures
+#### Safe System Shutdown Procedures
 
 Every preparation cycle needs a clear stopping point. You finish a mock test. You complete a revision round. You stop to evaluate your progress and decide what to do next. Without clear stopping conditions, preparation can become endless and exhausting.
 
@@ -13508,7 +13482,7 @@ Stopping safely also allows the results to be reviewed, validated, and trusted b
 
 Orchestration and control flow turn a group of capable agents into a coordinated system. They ensure that the effort is applied at the right time, in the right order, and for the right reason. In the next section, you will see why managing this coordination manually quickly becomes difficult, and why agentic frameworks are needed to handle these responsibilities in a structured and reliable way.
 
-# Introducing Agentic Frameworks
+### Introducing Agentic Frameworks
 
 As multi-agent systems grow in size and complexity, managing them manually becomes difficult. During your exam preparation, you might start with a simple plan written on a paper. But, as you begin to track mock test scores, revise weak topics, adjust your schedule, and balance multiple subjects, that paper plan quickly becomes messy and hard to follow. You need a system that helps you track progress, decide what to do next, and avoid repeating the same mistakes.
 
@@ -13516,7 +13490,7 @@ Multi-agent systems face a similar challenge. When only a few agents are involve
 
 Agentic frameworks provide structure. They define how agents are created, how they communicate, how decisions are made, and how execution is controlled. Instead of wiring everything together by hand, the framework gives you a reliable foundation to build on.
 
-# Importance of Frameworks
+#### Importance of Frameworks
 
 When preparation becomes serious, you do not rely on memory alone. You start using schedules, progress trackers, mock test analysis sheets, and revision logs. These tools reduce mental load and help you stay organized. They let you focus on learning, instead of constantly worrying about what to do next.
 
@@ -13524,7 +13498,7 @@ Agentic frameworks play the same role for AI systems. They handle common coordin
 
 Without a framework, complexity increases quickly. Small design mistakes can lead to unpredictable behavior that becomes very hard to debug.
 
-# Problems with Unmanaged Agent Loops
+#### Problems with Unmanaged Agent Loops
 
 One common issue in multi-agent systems is uncontrolled looping. This is similar to repeatedly revising the same topic without actually improving, or taking practice tests without reviewing your mistakes. The activity continues, but real progress stalls.
 
@@ -13532,7 +13506,7 @@ In AI systems, unmanaged agents may keep calling each other without reaching to 
 
 Agentic frameworks introduce boundaries and rules that prevent these problems. They make sure that the agents act with purpose, and stop when the goal is reached.
 
-# From Manual Agents to Structured Systems
+#### From Manual Agents to Structured Systems
 
 Early experiments with agents often start with simple scripts. You manually decide which agent runs next. You pass the data around yourself. This approach works at first, just like, an informal preparation works fine for small tests.
 
@@ -13540,7 +13514,7 @@ As the system grows, this manual approach becomes fragile. Changes in one part, 
 
 This shift mirrors the move from casual studying to a disciplined preparation system. The structure does not reduce flexibility. It actually enables it by making the system predictable and manageable.
 
-# Rationale for Using LangGraph as an Example
+#### Rationale for Using LangGraph as an Example
 
 LangGraph is used in this chapter, not because it is the only option, but because it clearly represents the ideas you are learning. It makes the concepts like agent roles, shared state, decision paths, and stopping conditions easy to visualize and reason about.
 
@@ -13550,7 +13524,7 @@ LangGraph simply provides a clean mental model that helps you learn these ideas 
 
 In the next section, you will explore why thinking in graphs instead of straight chains becomes essential as systems grow, and how this shift improves reliability and control across multi-agent workflows.
 
-# Thinking in Graphs and Getting Started with LangGraph
+### Thinking in Graphs and Getting Started with LangGraph
 
 Until now in this book, most examples have followed a simple, straight flow. One step happens first, then the next step, and finally, an output is produced. This way of working feels easy to understand because it is similar to following instructions one after another. For small, predictable tasks, this approach works well and feels natural.
 
@@ -13564,7 +13538,7 @@ Graph-based thinking helps here.
 
 A graph does not force the system to move in one direction only. Instead, it allows multiple possible paths. The system looks at the current situation and then decides what should happen next. LangGraph is a framework built to support exactly this kind of flexible thinking.
 
-# Installing LangGraph
+#### Installing LangGraph
 
 Before you can use LangGraph, you need to install it, just like any other Python library. This step does not change how your program behaves yet. It only makes the tools available for you to use.
 
@@ -13576,7 +13550,7 @@ LangGraph is often used together with LangChain and an LLM provider. If you alre
 
 At this stage, nothing is running, and no AI logic is being executed. You are simply preparing your environment, which is similar to arranging your books and notebooks before you start studying.
 
-# Need for Graphs over Chains
+#### Need for Graphs over Chains
 
 As you saw earlier, chains follow a fixed path and cannot adapt based on what is discovered along the way. Graphs solve this problem. Instead of one fixed path, they allow many possible paths. The system chooses the path, based on what it knows at that moment. LangGraph uses graphs so that the AI systems can adapt, just like a good study plan adapts to your performance.
 
@@ -13588,7 +13562,7 @@ The succeeding diagram shows how LangGraph represents this as a graph. The orche
 
 **Figure 14.2:** LangGraph Graph Structure— Nodes, Edges, Shared State, and Agent Loop
 
-# Defining Shared State
+#### Defining Shared State
 
 Before any work can happen, the system needs a place to store information. In the process of exam preparation, this is like deciding what you will track. You might track the syllabus, your notes, weak topics, and test scores. Without tracking these things, your decisions become mere guesses.
 
@@ -13610,7 +13584,7 @@ State works like a shared notebook. Every part of the system looks at the same n
 
 Defining the state early is important. It forces you to think clearly about what information matters. Later, when decisions are made, they are based on written information, not on assumptions or guesses.
 
-# Creating the Graph
+#### Creating the Graph
 
 Once you know what information exists, you create a graph around it.
 
@@ -13622,7 +13596,7 @@ This step creates the structure of your system. It does not run anything yet. It
 
 At this point, you are only defining the space where agents and decisions will live.
 
-# Nodes as Roles
+#### Nodes as Roles
 
 During the exam preparation, different activities serve different purposes. Analyzing your mistakes is not the same as practicing questions, and revising notes is not similar to planning your week. Mixing these activities reduces their effectiveness.
 
@@ -13642,7 +13616,7 @@ This function reads from the shared notebook and updates only the analysis secti
 
 By separating roles this way, the system becomes easier to understand and improve.
 
-# Edges as Connections
+#### Edges as Connections
 
 Nodes define what each part of the system does. Edges define how those parts connect. In exam preparation, this is like deciding the order of your activities. You might go from reviewing your notes to testing yourself, or loop back to revision if the test reveals gaps. The path between the activities is just as important as the activities themselves.
 
@@ -13670,7 +13644,7 @@ You register this function as a conditional edge on the graph.
 
 Now, the system can move forward or loop back based on what is written in the state. Anyone reading the code can understand why a decision was made.
 
-# Executing the Agent Workflow
+#### Executing the Agent Workflow
 
 So far, you have defined how the agent analyses a task and decides what to do next. The final step is to execute the workflow and observe the output produced by the agent.
 
@@ -13755,7 +13729,7 @@ When the graph is invoked, the agent:
 
 The returned **`final_state`** contains the complete history of the agent’s work, including both reasoning and output.
 
-# Why This Structure Matters
+#### Why This Structure Matters
 
 By building the agent step by step, you can clearly see how each part fits into the whole. The state keeps information organized. Nodes give each step a clear role. Decision logic controls how the agent moves forward. The graph connects these pieces into a workflow that is easy to follow and reason about.
 
@@ -13763,7 +13737,7 @@ This structure makes AI systems easier to understand and trust. Instead of blind
 
 In the next section, you will learn how to design a multi-agent flow before writing the full code. Thinking about roles, responsibilities, and communication paths early helps reduce complexity and makes the final implementation much simpler.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 Until now, you have learned the ideas step by step. You understood why multiple agents are needed, how roles are separated, how graphs help with decisions, and how LangGraph supports this way of thinking. Now it is time to bring everything together through practice.
 
@@ -13771,7 +13745,7 @@ The goal of this hands-on section is not to build something very complex. Instea
 
 Do not rush through this section. Read slowly, think about each step, and relate it back to the concepts you have already learned.
 
-# Exercise 1: Build a Multi-Agent Study Assistant
+#### Exercise 1: Build a Multi-Agent Study Assistant
 
 Imagine that you are preparing for an important exam and want a simple AI assistant to help you study more effectively. This assistant should not just answer questions. It should help you plan, analyze, practice, and review.
 
@@ -14024,7 +13998,7 @@ When invoke is called:
 
 Nothing runs randomly. Every step follows the flow you designed.
 
-# Exercise 2: Build a Multi-Agent Document Review Assistant
+#### Exercise 2: Build a Multi-Agent Document Review Assistant
 
 Imagine that you often receive long documents such as reports, policies, or technical notes, and want an AI assistant to help you review them effectively. This assistant should not just summarize text. It should help you understand the document, identify key points, spot risks or gaps, and decide what to do next.
 
@@ -14266,7 +14240,7 @@ The system will:
 
 These two exercises show you how to move from design to implementation. You identified roles, defined state, designed the flow, and then translated everything into working code. This same process can be applied to many different use cases.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine that you are building a smart email management assistant for a busy professional. This assistant should read incoming emails, categorize them by priority and topic, identify action items, draft appropriate responses, and decide which emails need immediate attention versus which can wait. You want it to handle this work reliably without missing important messages or responding inappropriately.
 
@@ -14298,7 +14272,7 @@ This exercise will help you think through real coordination challenges that mult
 
 When you design your own systems, considering these scenarios early will lead to more reliable and maintainable solutions.
 
-# Conclusion
+### Conclusion
 
 When this chapter began, you were looking at AI systems as individual problem solvers. You had explored how a single agent can reason, decide, and act. As you moved forward, you started seeing the natural limits of that approach when tasks became larger, less predictable, and more realistic.
 
@@ -14314,7 +14288,7 @@ In the next chapter, you will build on this foundation and explore how these ide
 
 Till then, keep calm and let us prompt Generative AI.
 
-# Questions
+### Questions
 
 Take a pause and think through these questions slowly. There are no right or wrong answers. The goal is to help you reflect on how your thinking has changed.
 
@@ -14327,7 +14301,7 @@ Take a pause and think through these questions slowly. There are no right or wro
 7.  What would happen if the review agent was removed from the system? How would that affect reliability?
 8.  When designing your own multi-agent system, would you start with many agents or few agents? Why?
 
-# Points to Remember
+### Points to Remember
 
 - One agent is powerful, but not always enough for complex tasks that require different types of thinking at different stages.
 - Multi-agent systems work best when roles are clearly defined, and each agent focuses on one main responsibility without trying to do everything.
@@ -14340,7 +14314,7 @@ Take a pause and think through these questions slowly. There are no right or wro
 - Orchestration decides when agents act, when they wait, and when the system stops. This control layer turns separate agents into a coordinated team.
 - The same design principles apply whether you build a study assistant or a document review system. Once you understand the fundamentals, you can apply them to many different problems. Always design the flow in plain words before writing the code.
 
-# Further Reading
+### Further Reading
 
 If you want to explore multi-agent systems and agent orchestration in more depth, these beginner-friendly resources will help you continue your journey. You do not need to read everything at once. Pick one or two that match your curiosity.
 
@@ -14372,11 +14346,9 @@ If you want to explore multi-agent systems and agent orchestration in more depth
 
 <article epub:type="bodymatter">
 
-# CHAPTER 15
+## CHAPTER 15: Deploy AI Privately on Your Own Hardware
 
-# Deploy AI Privately on Your Own Hardware
-
-# Introduction
+### Introduction
 
 In the previous chapters, you have learned how to build intelligent AI systems that can understand language, remember information, and reason through complex tasks. You explored semantic search, vector databases, RAG systems, and multi-agent workflows. These capabilities allow the AI to work with context and deliver meaningful results.
 
@@ -14388,7 +14360,7 @@ In this chapter, you will learn what it means to deploy AI privately on your own
 
 This chapter fits naturally into your AI journey. After learning how to build intelligent systems, you are now learning where and how those systems can run safely and responsibly.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -14446,7 +14418,7 @@ In this chapter, we will cover the following topics:
   - Control and Flexibility
 - Hands-on Practice: Applying What You Have Learned
 
-# Importance of Private AI
+### Importance of Private AI
 
 So far in this book, every AI model you have been working with lived in the cloud. You sent prompts to a remote model, the model processed them somewhere far away, and you received responses back. This approach felt simple, powerful, and ideal for learning. You could focus on understanding how AI thinks, remembers, and responds without worrying about where the model actually runs.
 
@@ -14454,43 +14426,43 @@ Now, imagine that you are building a small AI assistant to help with your own do
 
 As the assistant becomes more useful, the type of information it handles starts to change. Instead of working with general examples or sample data, it now processes internal documents, confidential material, or sensitive records. At this point, a new question naturally arises. Where does this data actually go? Who can see it? This is where the importance of private AI becomes clear.
 
-# Sensitive Data That Should Not Leave Your System
+#### Sensitive Data That Should Not Leave Your System
 
 Documents used by AI systems often contain information that is not meant to be shared externally. This may include personal files, internal reports, customer details, or project information. Sending such data, outside a controlled environment may not always feel appropriate or safe. Private AI helps keep this information within systems, which you own and manage directly.
 
 Think about the documents on your own computer right now. Some are meant for public sharing. Others, however, contain private thoughts, work details, or sensitive records. The same careful thinking applies when deciding where your AI assistant should run.
 
-# Privacy and Compliance Expectations in Real Projects
+#### Privacy and Compliance Expectations in Real Projects
 
 In many real projects, data usage follows strict privacy policies and compliance requirements. These rules often define where the data can be processed and stored. Cloud-based AI services may not always align with these expectations. Private deployment allows the AI systems to operate while respecting organizational and regulatory boundaries.
 
 Companies working with customer data, healthcare information, or financial records often need clear guarantees about data handling. Private AI provides that clarity.
 
-# Trust and Ownership of AI-Generated Outputs
+#### Trust and Ownership of AI-Generated Outputs
 
 When AI systems are used regularly, trust becomes essential. You need clarity on how your data is processed and who owns the results which are generated by the AI. With private AI, ownership of both, the input data and the generated output remains clear. This clarity encourages a consistent and confident usage over time.
 
 If the assistant helps you write reports or summarize documents, you want to know that this work belongs entirely to you and has not been processed by systems outside your control.
 
-# Real-World Situations Where Cloud AI is Not Suitable
+#### Real-World Situations Where Cloud AI is Not Suitable
 
 There are situations where the cloud-based AI is simply not an option. Systems running in restricted networks, applications in regulated industries, or environments with strict data control requirements often need private deployment. In such cases, private AI becomes a practical necessity, rather than a preference.
 
 Government projects, legal document analysis, medical record systems, and internal corporate tools often fall into this category. These use cases need AI capabilities, but cannot compromise on data control.
 
-# Understanding Private AI
+### Understanding Private AI
 
 Up to this point, private AI may sound like a complex or heavy idea. In reality, it is much simpler than it appears. Throughout this book so far, every AI model you used, was hosted in the cloud. You sent prompts to a remote system, the model processed them elsewhere, and the response came back to you. Private AI does not change how you interact with AI. It changes where the model runs, and where your data is processed.
 
 At its core, private AI means that the AI system operates in an environment you control. This could be your own computer, a company server, or a restricted internal network. The key idea is not the physical location itself, but the fact that your data does not automatically leave your environment, unless you decide it should.
 
-# Private AI in Simple Terms
+#### Private AI in Simple Terms
 
 Private AI means that the model runs closer to your data. When you send a prompt or share a document, the processing happens within a controlled setup, instead of an external cloud service. From your perspective as a user, the experience may look quite similar. You still ask questions and receive answers. The difference lies in how data flows behind the scenes.
 
 Think of it like cooking at home versus ordering food from a restaurant. Both give you a meal, but one happens in your own kitchen using your own ingredients, while the other involves sending your order outside and waiting for it to return. The private AI keeps everything in your kitchen.
 
-# Cloud AI versus Private AI
+#### Cloud AI versus Private AI
 
 Understanding the difference between cloud AI and private AI helps clarify this idea. The following table shows how they compare:
 
@@ -14508,79 +14480,79 @@ Understanding the difference between cloud AI and private AI helps clarify this 
 
 This comparison shows that private AI is not automatically better or worse. It simply serves different needs.
 
-# Data That Stays inside the System
+#### Data That Stays inside the System
 
 With private AI, your documents remain where they are stored. Any embeddings created from those documents stay within the same environment. Prompts and responses are processed locally or within a controlled network. This reduces any unnecessary exposure, and gives you clear visibility into how the information is handled.
 
 Imagine that your assistant is reading a confidential report. With cloud AI, that report travels through external servers during processing. With private AI, it never leaves your system. The model comes to your data, instead of your data going to the model.
 
-# Common Misconceptions about Private AI
+#### Common Misconceptions about Private AI
 
 Private AI does not always mean running large models on expensive hardware. It also does not mean working completely offline in every case. Many private setups are lightweight and designed for learning, internal tools, or controlled use cases. The goal of private AI is not maximum performance, but confidence, control, and clarity.
 
 Some people assume that private AI is only for large organizations with technical teams. This is not true. Individual developers, small teams, and students can all run private AI on regular computers for learning and experimentation.
 
-# Deciding When to Use Private AI
+### Deciding When to Use Private AI
 
 In the previous section, you learned what private AI means and how it differs from cloud-based AI. Now, let us return to the AI assistant you have been building throughout this chapter. Initially, the assistant worked well using cloud-hosted models, just like the examples you followed earlier in the book. At that stage, the data was simple, and the setup felt convenient.
 
 As you continue improving the assistant, you start using it more seriously. It now reads the documents you care about and answers the questions that actually matter to you. At this point, deciding where the assistant should run becomes an important part of your design process. This section helps you understand when private deployment makes the most sense.
 
-# Working with Confidential Data
+#### Working with Confidential Data
 
 The assistant may now be reading internal notes, personal files, or documents that are not meant to be shared publicly. This could include office reports, customer-related information, or private study material. When data reaches this level of sensitivity, sending it outside your system may no longer feel appropriate.
 
 Think about the last time you worked on something truly private. Maybe it was a personal journal entry, a confidential work document, or sensitive family information. You naturally wanted to keep it close. Your AI assistant deserves the same careful consideration. Private deployment allows the assistant to continue working while keeping the data within an environment you control.
 
-# Building Internal Company Tools
+#### Building Internal Company Tools
 
 Imagine the same assistant being shared within a team or organization. It may help the employees search internal documents, summarize reports, or answer questions based on the company knowledge. In such cases, the assistant is no longer a personal experiment. It becomes an internal tool that multiple people depend on.
 
 Running it privately helps ensure that the company information stays within organizational boundaries. Your team gets the benefits of AI assistance without worrying about where sensitive business data travels during processing.
 
-# Managing Costs over Time
+#### Managing Costs over Time
 
 As the assistant is used more frequently, cloud usage can increase steadily. Each question, document upload, or summary request adds to the overall cost. Over time, this may become difficult to predict or control. Running the assistant privately can help stabilize costs, especially when the same tasks are repeated regularly.
 
 If your assistant processes hundreds of documents every week or answers dozens of questions daily, private deployment may become more economical than paying for each cloud interaction.
 
-# Learning and Experimentation
+#### Learning and Experimentation
 
 Private deployment can also support your learning journey. Running the assistant locally allows you to experiment freely without worrying about usage limits or internet availability. It also gives you a better understanding of how the assistant behaves when models, data, and execution all live in the same environment.
 
 You can try different models, test various configurations, and explore new ideas without concerns about billing or external dependencies. This freedom can be valuable when you are still discovering what works the best for your use case.
 
-# Situations Where Cloud AI is the Better Choice
+#### Situations Where Cloud AI is the Better Choice
 
 There are also moments when keeping the assistant on the cloud still makes perfect sense. If it needs access to the most powerful models, quick scalability, or minimal maintenance, cloud deployment remains a strong choice. For early prototypes or assistants working with public data, the simplicity of the cloud can outweigh the benefits of private control.
 
 If you are just starting to learn AI or building something quickly to test an idea, cloud AI lets you focus on the concepts, rather than the infrastructure. There is no need to rush into private deployment before you are ready.
 
-# Hardware Basics
+### Hardware Basics
 
 In the previous section, you decided that running privately makes sense for your use case. Once that decision is made, the next practical question naturally arises. What kind of hardware do you actually need? Many people assume that private AI requires powerful machines or complex setups. In reality, understanding a few basics is enough to get started comfortably.
 
 Think of it like cooking at home. You do not need a professional kitchen to make a good meal. A basic stove, some pots, and fresh ingredients are often enough. The same principle applies here. You do not need extreme hardware to run AI privately. You just need to understand what each component does and match your expectations with what you have available.
 
-# Role of the CPU
+#### Role of the CPU
 
 Your computer’s processor handles the basic coordination work. It loads the model, manages files, and keeps everything running smoothly. For a simple tool that reads documents and answers questions, a modern CPU is often sufficient. This means you can start experimenting even on a regular laptop or desktop.
 
 The CPU is like the organizer in a group project. It does not do all the heavy lifting itself, but it makes sure that everyone knows what to do and when to do it.
 
-# Role of GPUs in Private AI
+#### Role of GPUs in Private AI
 
 As you start using larger models or need faster responses, the GPU becomes more important. A GPU specializes in the kind of mathematical calculations that AI models need. While your tool can work without a GPU, having one makes interactions noticeably faster and smoother.
 
 Think of the GPU as someone who is exceptionally good at one specific skill. When that skill is needed, they complete the work much faster than someone with general abilities. For AI processing, the GPU brings that focused speed.
 
-# Importance of RAM
+#### Importance of RAM
 
 When a model loads, it needs memory to stay active and ready. RAM determines how large a model you can comfortably use. If your tool struggles to load or responds very slowly, limited RAM is often the reason. Having enough memory ensures stable and predictable behavior.
 
 Imagine trying to work on a desk that is too small. You keep moving things around because there is no space to keep everything visible at once. RAM gives your system the workspace it needs to operate smoothly.
 
-# Storage Needs
+#### Storage Needs
 
 Models, documents, and embeddings all require storage space. These files can take several gigabytes, depending on what you choose to run. Sufficient storage ensures that the models load quickly and documents remain easily accessible. As your tool evolves, storage requirements naturally grow with it.
 
@@ -14610,31 +14582,31 @@ For most of the beginners, a system with 8 GB of RAM is a good starting point. T
 
 This section shows that running privately does not require extreme hardware. It simply requires matching your expectations with available resources. A basic setup can take you quite far, and you can always upgrade specific components as your needs grow.
 
-# Open Models
+### Open Models
 
 In the previous section, you saw that running privately does not require extreme hardware. Once your system is ready, the next question becomes about the model itself. So far in the book, all the models you used were hosted in the cloud. You sent prompts to a remote service and received responses. In a private setup, you need models that can actually run on your own machine. This is where open models come into the picture.
 
 Open models are what make private AI practical for regular developers and learners. They bridge the gap between powerful AI capabilities and local execution. In this section, you will understand what these models are, why they matter, and how to choose the right one for your needs.
 
-# Understanding Open Models
+#### Understanding Open Models
 
 Open models are language models that you can download and run in your own environment. Instead of sending prompts to a remote service, you use a model that lives directly on your system. Examples include Llama-based models, Mistral models, and lightweight variants designed specifically for local use. These models are trained in similar ways to cloud models, but are packaged, so that you control where and how they run.
 
 Think of it like the difference between streaming a movie online versus downloading it to watch offline. Both give you the same content, but one requires a constant connection to an external service, while the other runs entirely on your device.
 
-# Role of Open Models in Private AI
+#### Role of Open Models in Private AI
 
 Since open models run locally, they allow you to process the prompts and documents without sending data outside your system. You can read files, generate responses, and work with embeddings while keeping everything inside a controlled environment. This is why models such as Mistral, Llama-based models, and other open alternatives are commonly used in private AI setups.
 
 The beauty of open models is that they give you the freedom to experiment, learn, and build, without depending on external services or worrying about where your data travels.
 
-# Limitations to be Aware of
+#### Limitations to be Aware of
 
 Open models are powerful, but they are not identical to the largest cloud-hosted models. They may be slower, support smaller context windows, or produce less polished responses in some situations. Smaller models are often optimized for speed and efficiency, while larger ones demand more memory and compute power. Understanding these trade-offs helps you set realistic expectations.
 
 This does not mean that open models are inferior. It simply means that they serve different purposes. A smaller, faster model running locally may be perfect for your use case, even if it does not match the capabilities of the most advanced cloud models.
 
-# Choosing the Right Model
+#### Choosing the Right Model
 
 Not every open model is suitable for every system. Smaller models work well on laptops and basic setups. Larger models perform better on machines with more RAM or a dedicated GPU. Choosing the right model depends on your available hardware, the complexity of tasks you need to handle, and how quickly you need responses.
 
@@ -14642,25 +14614,25 @@ If you are just starting, it makes sense to begin with a lightweight model. You 
 
 Here is the complete revised **Running AI Locally with Ollama** section:
 
-# Running AI Locally with Ollama
+### Running AI Locally with Ollama
 
 In the previous section, you learned that open models make private AI practical and accessible. After understanding what these models are, the next step is deciding how to actually run one on your own machine. This is where tools like Ollama make the entire process simple and approachable.
 
 Ollama allows you to download and run language models directly on your computer. Instead of sending prompts to a cloud service, you interact with a model running locally. The experience feels quite similar to what you have already learned, but the data never leaves your system. Think of Ollama as a friendly bridge between you and the world of local AI models.
 
-# Ollama in Private AI
+#### Ollama in Private AI
 
 Ollama is designed specifically for local model execution. It handles model downloads, loading, and execution without requiring complex configuration. This makes it ideal for learning, experimentation, and building internal tools. You can start working with AI privately without spending hours on setup.
 
 The beauty of Ollama is that it removes the technical barriers. You do not need to understand model formats, memory management, or low-level configurations. Ollama takes care of these details, so that you can focus on actually using the model.
 
-# Choosing One Model to Host
+#### Choosing One Model to Host
 
 For this chapter, we will use a lightweight model that works well on most systems. We will host **Llama 3.2**. This model is small enough to run locally on regular hardware and powerful enough to demonstrate real AI behavior. It strikes a good balance for learning private AI without requiring advanced equipment.
 
 You can think of this choice, similar to picking the right book to start learning a new language. You do not begin with dense academic texts. You start with something approachable that builds your confidence.
 
-# Setting up Ollama on macOS
+#### Setting up Ollama on macOS
 
 If you use macOS, follow these steps:
 
@@ -14678,7 +14650,7 @@ If you use macOS, follow these steps:
 
 Keep this terminal window running. Ollama now, waits quietly in the background, ready to respond when you need it.
 
-# Setting up Ollama on Windows
+#### Setting up Ollama on Windows
 
 If you use Windows, follow these steps:
 
@@ -14694,7 +14666,7 @@ If you use Windows, follow these steps:
 
 5.  Ollama will, now, run as a local service on your machine, ready to handle requests.
 
-# Downloading and Running the Model
+#### Downloading and Running the Model
 
 Once Ollama is running, open a new terminal window. This keeps the Ollama service running in the first window while you work in the second.
 
@@ -14710,7 +14682,7 @@ Try a simple test prompt:
 
 If the model responds clearly, everything is working correctly. This confirms that the model is now running entirely on your system.
 
-# Verifying the Local Model
+#### Verifying the Local Model
 
 To see which models are available locally on your machine, run:
 
@@ -14724,25 +14696,25 @@ You should see llama3.2 listedas follows.
 
 This confirms that the model is now hosted on your system, and is ready to use whenever you need it.
 
-# Local Model Integration in Coding Assistants
+#### Local Model Integration in Coding Assistants
 
 At this point, any tool you build can send prompts to the local Ollama model instead of a cloud API. Prompts, documents, and responses are processed entirely within your system. From your perspective as a user, nothing changes in how things behave. The difference is that the data no longer leaves your environment.
 
 You have just taken a significant step. The AI model that once lived somewhere in the cloud, now sits comfortably on your own machine, ready to help while respecting your privacy.
 
-# Private Documents
+### Private Documents
 
 In the previous section, you set up a local AI model using Ollama and confirmed that it responds correctly to prompts. At this point, the model can answer general questions based on what it learned during training, but it still does not know anything about your own files. To make it truly useful, it needs to work with documents that actually matter to you, while keeping everything private.
 
 This section explains how private document-based AI works in a local setup. You will see how your files stay on your machine, how meaning gets extracted and stored locally, and how everything comes together without sending data outside your environment.
 
-# Using Your Own Documents
+#### Using Your Own Documents
 
 In a private AI setup, documents remain on your system instead of being uploaded to an external service. These documents can be text files, PDFs, notes, or reports that you already use for work or study. The system reads these files locally and uses their content to answer questions.
 
 From your point of view, nothing feels different. You still ask questions in plain language and receive clear answers. The difference is that the system now, relies on your actual documents instead of general knowledge.
 
-# Example of a Sample Document
+#### Example of a Sample Document
 
 Imagine that you have a simple text file saved on your system called project_notes.txt. The file contains the following content:
 
@@ -14788,13 +14760,13 @@ Command to get answers of the preceding question from ollama is
 
 The system answers using only the information from this document. Nothing more, nothing less.
 
-# Role of Local Embeddings
+#### Role of Local Embeddings
 
 To work efficiently, the system does not scan the full document every time you ask a question. Instead, the document is converted into embeddings. These embeddings capture meaning, rather than the exact words and allow the system to quickly locate the most relevant parts of the document.
 
 Because embeddings are created and stored locally, the meaning of your document never leaves your system. This is a core part of private document-based AI. The entire process happens in your own environment.
 
-# Keeping Data inside the System
+#### Keeping Data inside the System
 
 In this setup, three things always remain inside your environment:
 
@@ -14804,91 +14776,91 @@ In this setup, three things always remain inside your environment:
 
 This ensures that everything works end-to-end without sharing data externally. Even though the behavior feels similar to cloud-based systems you have used before, the data flow is fully controlled by you.
 
-# Difference with Cloud-Based RAG
+#### Difference with Cloud-Based RAG
 
 In earlier chapters, you built document-based AI using cloud-hosted models. The logical steps are the same here. Documents are broken into chunks, embeddings are created, relevant context is selected, and the model generates a response.
 
 The difference is where this happens. In a private setup, every single step runs locally. This allows you to use a document-aware AI, without sending files outside your system. The knowledge stays with you, the processing happens on your machine, and the results belong entirely to you.
 
-# Trade Offs
+### Trade Offs
 
 So far in this chapter, you have seen how private AI allows you to run models locally, work with your own documents, and keep all data inside your system. This approach brings clear benefits around control and privacy. At the same time, it is important to understand that private AI also comes with trade-offs. Being aware of these, helps you make realistic and confident decisions.
 
 Every choice in technology involves some form of compromise. Understanding what you gain and what you give up, allows you to design systems that truly fit your needs. This section explores the practical limitations of private AI, so that you can set appropriate expectations.
 
-# Performance Limitations
+#### Performance Limitations
 
 Local models usually run on limited hardware compared to large cloud systems. As a result, responses may take longer to generate, especially when using larger models or working with many documents. For most learning and internal use cases, this is perfectly acceptable, but it is something to keep in mind when speed matters.
 
 Think of it like cooking at home versus ordering from a restaurant with a full kitchen staff. Home cooking might take longer, but you control every ingredient and step of the process. The trade-off between speed and control is yours to make.
 
-# Model Capability Constraints
+#### Model Capability Constraints
 
 Open models are improving quickly, but they may not match the reasoning depth, language polish, or wide knowledge of the largest cloud-hosted models. Your system may perform very well on document-based questions, but may struggle with complex reasoning or highly creative tasks. Understanding this limitation helps you choose the right use cases for private AI.
 
 This does not mean that private AI is inferior. It simply means that you should align your expectations with what the technology can reliably deliver. A smaller model running locally might be perfect for searching your notes, but less suitable for writing long, creative stories.
 
-# Maintenance Responsibility
+#### Maintenance Responsibility
 
 With private AI, you are responsible for maintaining the system. This includes updating models, managing storage, and ensuring the setup continues to work as expected. Cloud platforms handle this automatically in the background. Private deployment trades convenience for control.
 
 You become both, the user and the caretaker of your system. For some people, this feels empowering. For others, it adds an unwanted complexity. Knowing which side you fall on helps you decide, if private AI fits your working style or not.
 
-# Resource Usage
+#### Resource Usage
 
 Running models locally consumes system resources such as CPU, memory, and storage. On smaller machines, this may affect other applications running at the same time. Planning resource usage helps avoid frustration, especially when you use the system frequently throughout the day.
 
 If you need to run other intensive programs alongside your AI tool, you may notice slowdowns. Understanding this ahead of time, allows you to plan your workflow accordingly.
 
-# Expectation Management
+#### Expectation Management
 
 Private AI works best when the expectations are aligned with its purpose. It excels at working with controlled data, internal documents, and predictable tasks. It is not always the right choice for large-scale public applications or the scenarios requiring constant high performance.
 
 The key is honest assessment. Private AI shines in specific situations. Recognizing those situations and designing accordingly leads to systems that feel reliable and trustworthy, rather than disappointing.
 
-# Private or Cloud
+### Private or Cloud
 
 By now, you have seen both the sides of the picture. You have learned how cloud-based AI helped you get started quickly in earlier chapters, and in this chapter, you explored how to build the same capabilities using private AI. The final question is not which approach is better, but which one fits your situation right now.
 
 This section helps you make that choice clearly and confidently. There is no single correct answer that works for everyone. The right decision depends on your specific needs, resources, and priorities.
 
-# Ease of Getting Started
+#### Ease of Getting Started
 
 Cloud AI is the easiest way to begin. You do not need to install anything locally, manage models, or think about hardware. This makes it ideal for learning, quick experiments, and early prototypes. Private AI requires a bit more setup, but once running, it gives you full control over the entire system.
 
 If you are still learning the basics or testing a new idea, cloud AI removes friction and lets you focus on understanding concepts. If you already know what you need, and are ready to commit to a longer-term solution, private AI becomes more appealing.
 
-# Data Sensitivity
+#### Data Sensitivity
 
 If your work involves public or non-sensitive data, cloud AI is often the simplest option. When documents contain personal, internal, or regulated information, private AI becomes the safer choice. The more sensitive the data, the more valuable private deployment becomes.
 
 Ask yourself a simple question. Would you feel comfortable if this data traveled through external servers during processing? If the answer is no, private AI provides the peace of mind you need.
 
-# Cost Considerations
+#### Cost Considerations
 
 Cloud AI usually follows a usage-based pricing model. This works well for light or occasional use, but costs can grow with frequent usage. Private AI has more predictable costs, once the initial setup is complete. For repeated internal tasks, private deployment can be easier to manage financially over time.
 
 Think about your usage patterns. If you process documents occasionally, paying per use makes sense. If you run the same tasks daily or weekly, owning the infrastructure may become more economical.
 
-# Performance and Scale
+#### Performance and Scale
 
 Cloud AI offers access to very powerful models and scales easily as usage grows. Private AI depends on your hardware and may have performance limits. For large-scale public applications serving many users simultaneously, cloud deployment is often, the better choice. For focused internal tools with predictable usage, private AI is usually sufficient.
 
 Consider how many people will use your system, and how quickly it needs to respond. These factors guide your infrastructure decision.
 
-# Control and Flexibility
+#### Control and Flexibility
 
 Private AI gives you full control over data, updates, and access. You decide when the models change and how the system behaves. Cloud AI offers convenience, but less direct control. Choosing between them depends on, whether control or convenience, matters more for your use case.
 
 Some people value the ability to experiment freely without any external dependencies. Others prefer the simplicity of managed services. Both preferences are valid. Understanding your own priorities makes the decision much clearer.
 
-# Hands-on Practice: Applying What You Have Learned
+### Hands-on Practice: Applying What You Have Learned
 
 In this chapter, you followed the journey of building a system that runs privately, works with local models, and uses your own documents. This exercise helps you apply that understanding by designing a private AI setup for a realistic use case that matters to you.
 
 The goal here is not to write a code immediately. Instead, you will think through the design decisions that shape how a private AI system actually works. This kind of thoughtful planning makes the difference between the systems that feel hastily put together and systems which feel well designed.
 
-# Exercise: Design a Private AI Assistant for Your Use Case
+#### Exercise: Design a Private AI Assistant for Your Use Case
 
 Imagine that you want to build a small AI tool for personal or internal use. This tool should help answer questions based on documents while keeping all data private. Work through the following steps and write down your answers. This exercise will help you connect all the concepts from this chapter into one clear picture.
 
@@ -14926,7 +14898,7 @@ Also, write down at least one limitation you may need to accept. What will you g
 
 Take your time with this exercise. The quality of your thinking here will shape how well your eventual system serves your actual needs. Good design starts with honest questions and thoughtful answers.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. Until now in the book, every AI system you worked with relied on cloud-hosted models. They were easy to access and helped you focus on learning how AI thinks, remembers, and responds. In this chapter, you took an important step forward by learning how those same ideas can be applied when AI runs closer to your data.
 
@@ -14940,7 +14912,7 @@ In the next chapter, you will move one step further and explore how AI systems a
 
 Till then, keep calm and let us prompt Private Generative AI.
 
-# Questions
+### Questions
 
 Take a moment to reflect on what you learned in this chapter. These questions will help you pause and think about how the ideas fit together. Use them to check your understanding before moving ahead.
 
@@ -14954,7 +14926,7 @@ Take a moment to reflect on what you learned in this chapter. These questions wi
 
 Writing down your answers will help you strengthen your decision-making skills and clarify what matters most in your own AI journey.
 
-# Points to Remember
+### Points to Remember
 
 - Private AI focuses on control and trust, not just performance.
 - Cloud AI is still the easiest way to start and experiment with new ideas.
@@ -14967,7 +14939,7 @@ Writing down your answers will help you strengthen your decision-making skills a
 - Private AI works best when aligned with use cases that involve sensitive data, internal tools, or predictable, repeated tasks.
 - Making informed deployment decisions requires an honest assessment of your needs, resources, and priorities.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore private AI and local model execution further, the following resources are a good place to start. These links will help you deepen your understanding of running AI locally, choosing open models, and designing systems where data control matters.
 
@@ -14993,11 +14965,9 @@ These resources will help you continue your learning journey with practical tool
 
 <article epub:type="bodymatter">
 
-# CHAPTER 16
+## CHAPTER 16: Launch AI Apps on Cloud
 
-# Launch AI Apps on Cloud
-
-# Introduction
+### Introduction
 
 Think about how you share photos with your family. When you want to show a few pictures to someone sitting next to you, you simply hand them your phone. But, when you need to share an entire photo album with relatives across different cities, you upload it to a shared service like Google Photos or iCloud. Everyone can access it from anywhere. The photos are no longer limited to your phone.
 
@@ -15009,7 +14979,7 @@ This chapter is not about learning cloud platforms in detail. The purpose, here 
 
 By the end of this chapter, you should be able to look at a GenAI architecture diagram and understand what is happening. You should feel confident discussing your GenAI needs with platform or cloud teams. Think of this chapter as a bridge between everything you have learned about GenAI so far, and how those same ideas appear when the systems move from experiments to production.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -15048,7 +15018,7 @@ In this chapter, we will cover the following topics:
   - Detailed Component Mapping
 - Hands-On Practice: Applying What You Have Learned
 
-# From GenAI Concepts to Real Architectures
+### From GenAI Concepts to Real Architectures
 
 Think about learning to cook. When you first start, you follow the recipes exactly as written. You measure the ingredients, follow each step carefully, and cook one dish at a time in your own kitchen. Everything happens in one place. You control each decision. This approach helps you understand how cooking works. You learn what salt does, how heat changes the food, and why timing matters.
 
@@ -15058,7 +15028,7 @@ GenAI systems follow the same pattern. Until now, you had explored Generative AI
 
 In real systems, these same ideas come together to form a complete architecture. Nothing new is added conceptually. The same GenAI building blocks are simply organized and hosted in a way that allows them to work reliably for real world usage. This section helps you make that mental transition.
 
-# How GenAI Ideas Learned So Far Appear in Real Systems
+#### How GenAI Ideas Learned So Far Appear in Real Systems
 
 The GenAI concepts you learned earlier, do not disappear when systems move to production. A language model is still responsible for generating responses. Embeddings are still used to capture meaning. Vector databases still power retrieval. Agents still coordinate steps.
 
@@ -15066,7 +15036,7 @@ The difference is that, these elements are no longer running as scripts or noteb
 
 Understanding this helps you see that real systems are not more complex in terms of intelligence. They are simply more organized. The prompts you learned to write still work the same way. The embeddings still capture meaning exactly as before. The reasoning logic follows the same flow. Only the execution environment changes.
 
-# Why Local Demos Evolve into Managed Services
+#### Why Local Demos Evolve into Managed Services
 
 Local demos are excellent for experimentation and learning. They allow quick changes and fast feedback. You can test ideas freely and understand how each piece works. However, they are tied to a single machine and a single user.
 
@@ -15076,7 +15046,7 @@ Managed services address these needs. They provide stability and availability wi
 
 This is why most real world GenAI systems gradually move from local demos to managed components. It is not about replacing your learning. It is about making your work accessible and reliable for others.
 
-# Thinking in Terms of Components instead of Platforms
+#### Thinking in Terms of Components instead of Platforms
 
 One of the most useful shifts you can make is to think in terms of components, rather than platforms. Instead of asking where this runs, ask what role this plays.
 
@@ -15091,13 +15061,13 @@ For example, instead of saying “We need AWS Bedrock,” you can say “We need
 
 With this component-based view, it becomes much easier to map GenAI building blocks to cloud services. You will start that mapping by looking at how foundation models are hosted and accessed in real systems.
 
-# Hosting and Accessing Foundation Models
+### Hosting and Accessing Foundation Models
 
 Think about the electricity in your home. You do not own a power plant. You do not manage electrical infrastructure. You simply plug in your devices and use the electricity when you need it. Behind the scenes, a complex system generates power, manages distribution, and ensures reliability. But, from your perspective, it just works. You focus on using electricity, not producing it.
 
 Foundation models work in a similar way when systems move to production. At the core of every GenAI system is a foundation model. This is the component responsible for generating text, creating embeddings, or handling conversations. In real architectures, models are usually accessed through managed services, rather than being run directly by application teams. This section shows where foundation models typically live in cloud based GenAI systems.
 
-# Managed LLM and Embedding Services
+#### Managed LLM and Embedding Services
 
 In production environments, foundation models are provided through managed services that expose models via secure APIs. These services handle model hosting, availability, and scaling. Teams do not need to worry about GPU infrastructure, model loading times, or managing concurrent requests. The service provider takes care of all of that.
 
@@ -15105,7 +15075,7 @@ From a GenAI application point of view, the interaction remains simple. The appl
 
 The advantage of managed services is reliability. The model is always available. Requests are handled consistently. Performance stays predictable even when the usage increases. Your GenAI logic stays focused on prompts, context, and outputs without being distracted by infrastructure concerns.
 
-# Common Model Hosting Services
+#### Common Model Hosting Services
 
 When you look at GenAI architecture diagrams, you will often see references to model hosting services. These are the platforms that provide access to foundation models through APIs. Different cloud providers offer their own managed model services, but they all serve the same purpose. The following table lists a brief description about models hosting services by leading cloud providers.
 
@@ -15122,7 +15092,7 @@ When you see these services in an architecture diagram, you can identify them as
 
 Understanding this helps in having clearer conversations with platform teams. Instead of saying “We need GPT-5.2,” you can say “We need a managed model service that provides text generation and embeddings.” This keeps your thinking flexible and focused on what the model does, not which specific vendor provides it.
 
-# How Applications Connect to Hosted Models
+#### How Applications Connect to Hosted Models
 
 Applications connect to these services using standard APIs. The GenAI app sends a prompt or input text and receives a response from the model service. This interaction happens through secure API calls, usually authenticated with keys or credentials managed separately.
 
@@ -15141,13 +15111,13 @@ From a design perspective, this separation is powerful. You can change which mod
 
 With this model layer in mind, you can now move to the next building block, and see how embeddings and vector storage are used in real GenAI architectures.
 
-# Embeddings and Vector Storage for RAG
+### Embeddings and Vector Storage for RAG
 
 Think about organizing a large personal library. You could arrange books alphabetically by title, which works fine if you remember exact names. But, what if you want to find the books about a certain topic, even when different authors use different words to describe similar ideas? You would need a system that understands the meaning behind the words, not just the letters on the spine. This is exactly what embeddings and vector storage provide for GenAI systems.
 
 Once foundation models are in place, the next key building block in many GenAI systems is retrieval. Earlier in the book, you learned how embeddings are created and how vector databases are used to find relevant information. In real architectures, these pieces are usually provided through managed services. This section shows where embeddings and vector storage fit in production GenAI systems.
 
-# Where Embeddings Live in Real Architectures
+#### Where Embeddings Live in Real Architectures
 
 Embeddings are numerical representations of text that capture meaning. In a RAG based system, embeddings are created once and stored so they can be reused during search and retrieval. You learned this concept in earlier chapters when you converted text into vectors and compared them to find similar content.
 
@@ -15155,7 +15125,7 @@ In real systems, embeddings do not sit inside the application memory or flat fil
 
 When you see a vector service in an architecture diagram, you can assume it is responsible for semantic search and retrieval. This is the component that makes your RAG system intelligent about finding relevant information.
 
-# Managed Vector and Search Services
+#### Managed Vector and Search Services
 
 Most cloud platforms offer managed services that support vector storage and semantic search. These services eliminate the need to set up and maintain vector database infrastructure yourself. They handle scaling, performance optimization, and availability automatically. Following table lists details of Vector and Search Services by leading cloud providers.
 
@@ -15174,7 +15144,7 @@ These services act as the retrieval layer in a RAG architecture. They sit betwee
 
 Understanding which service fills this role helps you see how retrieval fits into the bigger picture. The vector service is not generating intelligence. It is finding the right information so that the model can generate intelligent responses.
 
-# Mapping RAG Pipelines to Cloud Components
+#### Mapping RAG Pipelines to Cloud Components
 
 A typical RAG pipeline maps cleanly to cloud components. Each step you learned locally has a corresponding managed service in production architectures. The following table maps the RAG pipeline components to an equivalent cloud service.
 
@@ -15200,13 +15170,13 @@ The difference is reliability and scale. Managed services ensure that the system
 
 With embeddings and vector storage covered, the next step is to see where the GenAI application itself runs and how it exposes APIs or user interfaces.
 
-# Hosting GenAI Applications and APIs
+### Hosting GenAI Applications and APIs
 
 Think about a restaurant kitchen. The ingredients are stored in the pantry. The recipes are written down somewhere safe. The cooking equipment sits ready to use. But, none of this creates a meal for customers until someone coordinates everything. A chef reads the order, gathers ingredients, follows the recipe, uses the equipment, and plates the dish. The chef is the control layer that brings all the pieces together into something people can actually use.
 
 Foundation models and vector stores form the intelligence layer of a GenAI system. On top of that sits the application layer. This is where your prompts, RAG logic, agent flows, and user interactions live. In real architectures, this application layer is hosted as a managed service. This section shows where GenAI application code typically runs.
 
-# Where GenAI App Code Runs
+#### Where GenAI App Code Runs
 
 The GenAI app is responsible for coordinating everything. It receives user input, calls the model, queries the vector store if needed, applies business logic, and returns the final response. Remember the code you wrote when building Streamlit interfaces in earlier chapters. The following table breaks up the logical step-by step-flow of a similar code.
 
@@ -15225,7 +15195,7 @@ This code is usually written using familiar frameworks like FastAPI or Streamlit
 
 When you see an application hosting service in an architecture diagram, you can think of it as the control layer of the GenAI system. This is where your GenAI logic actually lives.
 
-# Managed App Hosting Services
+#### Managed App Hosting Services
 
 Most cloud platforms provide managed services to run application code without managing servers. You do not need to provision machines, install operating systems, or configure networking. You simply package your code and deploy it to a service that handles everything else. The succeeding table illustrates a brief description of various managed services by cloud providers for hosting an application.
 
@@ -15246,7 +15216,7 @@ These services keep the application running and expose it through a public or in
 
 Understanding this layer helps you separate the concerns. You focus on GenAI logic like prompt design, context management, and response processing. The hosting service focuses on keeping your application available and reliable.
 
-# Streamlit and FastAPI in Production Setups
+#### Streamlit and FastAPI in Production Setups
 
 You learned to build GenAI interfaces using Streamlit and APIs using FastAPI in the earlier chapters. Both work beautifully for local development and learning. In production, they continue to work exactly the same way. The code does not change; only the hosting environment changes. The following table shows a comparison of streamlit and FastAPI in production setups.
 
@@ -15266,13 +15236,13 @@ Understanding this helps you connect what you built locally with how it appears 
 
 Next, you will look at where agent logic and multi-step reasoning fit when GenAI systems grow beyond simple request and response flows.
 
-# Agent and Orchestration Capabilities
+### Agent and Orchestration Capabilities
 
 Think about planning a wedding. You do not handle everything in a single conversation. First, you decide the guest list. Then, you book the venue. Next, you arrange the catering. After that, you coordinate with the decorations’ team. Finally, you confirm the schedule. Each decision depends on earlier steps. Some tasks happen in sequence. Others happen in parallel. Someone needs to keep track of what is done, what is pending, and what comes next.
 
 As GenAI systems grow, they often move beyond a single prompt and response. They start performing multi step reasoning, calling tools, making decisions, and coordinating multiple actions. This is where agent and orchestration capabilities come into the picture. This section shows where agent logic fits in real GenAI architectures.
 
-# Where Reasoning and Agent Logic Fits
+#### Where Reasoning and Agent Logic Fits
 
 Agent logic usually sits above the model and application layers. It is responsible for deciding what to do next, which is based on the current context. You learned about reasoning agents and multi agent systems in earlier chapters. In production architectures, this same logic needs a place to run reliably.
 
@@ -15291,7 +15261,7 @@ For example, an agent may decide to retrieve documents first, call a model to an
 
 In architecture diagrams, this layer represents the decision making and flow control. It sits between the application layer and the model layer, coordinating calls and managing state across multiple steps.
 
-# Managed Agent Frameworks on Cloud
+#### Managed Agent Frameworks on Cloud
 
 Cloud platforms are increasingly offering managed support for agent-based workflows. These services help structure agent behavior, manage state, and coordinate tool usage. They do not replace your GenAI logic. You still design prompts, tools, and reasoning paths. The framework simply provides the infrastructure to run that logic reliably. The following table lists few of the Managed Agent Frameworks by leading cloud providers:
 
@@ -15310,7 +15280,7 @@ These services help structure the agent behavior, but do not replace the GenAI l
 
 Understanding this layer is important, because it clarifies where the control lives in your architecture. The agent framework does not create intelligence. It manages the flow. Intelligence still comes from the models, prompts, and reasoning logic you design.
 
-# How Multi-Step Workflows Are Supported
+#### How Multi-Step Workflows Are Supported
 
 In real architectures, multi-step workflows are often visualized as a flow diagram. Each step may involve a model call, a retrieval step, or a tool execution. The workflow needs to track where it is, what happened earlier, and what should happen next.
 
@@ -15335,13 +15305,13 @@ Understanding where agents fit helps you discuss system design more clearly. Ins
 
 Next, you will look at where documents, prompts, and generated outputs are stored in real GenAI systems.
 
-# Storage for GenAI Inputs and Outputs
+### Storage for GenAI Inputs and Outputs
 
 Think about organizing your study materials for an exam. You have textbooks on your shelf, handwritten notes in folders, practice questions in a separate notebook, and a journal tracking what you studied each day. Each type of material lives in a different place because they serve different purposes. You would not mix the lecture notes with practice questions or store your daily progress log inside a textbook. Keeping things organized helps you find what you need quickly and understand how your preparation is progressing.
 
 Most GenAI systems work with more than just prompts and responses. They also handle documents, templates, logs, and generated outputs. In real architectures, this information is stored separately from application code and model services. This section shows where GenAI related data typically lives.
 
-# Document Storage for RAG Systems
+#### Document Storage for RAG Systems
 
 In RAG based systems, the source documents are stored before they are processed into embeddings. These documents may include PDFs, text files, knowledge base articles, reports, or any other content the system needs to understand and retrieve from.
 
@@ -15360,7 +15330,7 @@ When you see these services in an architecture diagram, you can assume that they
 
 The typical flow works like this. Documents arrive in object storage through uploads or automated processes. The application reads them, processes them into chunks, creates embeddings, and stores those embeddings in the vector database. The original documents stay in object storage for reference, auditing, or reprocessing if needed.
 
-# Prompt Templates and Generated Content
+#### Prompt Templates and Generated Content
 
 GenAI applications often reuse prompt templates to maintain consistency. Instead of writing prompts from scratch every time, teams store templates that can be filled with dynamic values at runtime. This ensures that the prompt quality stays consistent and makes it easier to improve prompts across the entire application. The following table lists different types of Prompt Templates and Generated Content:
 
@@ -15378,7 +15348,7 @@ These artifacts are commonly stored alongside documents in object storage or in 
 
 Generated content storage also supports features like conversation history, user dashboards showing past reports, and systems that learn from previous interactions. Without proper storage, these capabilities would be difficult to implement reliably.
 
-# Logs and AI Outputs
+#### Logs and AI Outputs
 
 Logging plays an important role in GenAI systems. Logs capture model requests, responses, errors, and usage patterns. They help teams understand how the AI behaves in real usage, identify problems before users report them, and measure system performance over time. The following table shows different AI outputs that can be logged in different storage locations.
 
@@ -15411,13 +15381,13 @@ The storage layer may seem simple compared to models and agents, but it provides
 
 With storage covered, the next building block to understand is how sensitive information such as API keys and credentials are handled securely in GenAI systems.
 
-# Secrets and Configuration Management
+### Secrets and Configuration Management
 
 Think about your personal passwords and important documents. You do not write your bank password directly in your email drafts or save credit card details in plain text files. You use password managers, secure apps, or locked drawers. When you need to log in somewhere, you retrieve the password from its secure location, use it, and it goes back into safe storage. The password is never left lying around where others might see it.
 
 GenAI applications rely on sensitive information such as API keys, model credentials, and configuration values. In real architectures, this information is never stored directly in code or configuration files. Instead, it is handled through dedicated secret management services. This section shows how secrets and configuration are managed in GenAI systems.
 
-# How GenAI Apps Access API Keys
+#### How GenAI Apps Access API Keys
 
 GenAI applications need API keys to access hosted models, vector services, and other components. These keys are required at runtime, but they should not be visible in source code or repositories. If you hardcode an API key into your code and push it to GitHub, anyone with access to that repository can use your credentials. This leads to unauthorized usage, security breaches, and unexpected bills. Following table illustrates various techniques used by GEN AI apps to access API keys:
 
@@ -15444,7 +15414,7 @@ You write this:
 
 When you see secret services connected to an application layer in an architecture diagram, you can assume they are supplying credentials securely. This is the security layer of your GenAI system.
 
-# Managed Secret Services
+#### Managed Secret Services
 
 Cloud platforms provide managed services specifically designed to store, retrieve, and manage secrets securely. These services encrypt secrets at rest, control who can access them, track when they are used, and support automatic rotation. The succeeding table lists few Managed secret services by the leading cloud providers.
 
@@ -15476,7 +15446,7 @@ The following table lists different secrets used in GENAI Apps and why these mus
 
 Understanding where the secrets live helps you design secure systems from the start. You build applications that expect credentials to be injected, not hardcoded. This makes your code safer and more flexible.
 
-# Secure Handling of Model Credentials
+#### Secure Handling of Model Credentials
 
 Model access keys, embedding service keys, and agent credentials are all treated as secrets. They are rotated periodically and accessed only by authorized applications. This approach reduces risk and ensures that GenAI systems follow basic security practices without adding complexity to the application code.
 
@@ -15495,7 +15465,7 @@ From a GenAI developer perspective, this means writing code that expects configu
 
 This pattern keeps your code clean, your repositories safe, and your systems secure. When credentials need to change, you update them in one place. When access needs to be revoked, you remove permissions instantly. When audits happen, you have logs showing exactly who accessed what and when.
 
-# Configuration without Hardcoding
+#### Configuration without Hardcoding
 
 Not all configuration values are secrets, but they still should not be hardcoded. Values such as model names, environment settings, or feature flags are usually provided through configuration services or environment settings.
 
@@ -15528,13 +15498,13 @@ Understanding the difference between secrets and configuration helps you organiz
 
 With secrets and configuration covered, you can now bring all the building blocks together and look at how a complete GenAI architecture fits as a whole.
 
-# Putting the Mapping Together
+### Putting the Mapping Together
 
 Throughout this chapter, you learned how GenAI concepts map to cloud components. You saw where models are hosted, where embeddings are stored, where applications run, and where secrets are managed. Each piece made sense individually. Now, it is time to see how all these building blocks come together to form a complete GenAI system.
 
 This section walks you through a complete example architecture. You will see a real use case, understand how it maps to cloud services, and then practice applying this thinking to your own scenarios.
 
-# Example Architecture: Document Question Answering Assistant
+#### Example Architecture: Document Question Answering Assistant
 
 To see how all these GenAI building blocks come together, let us look at a complete system that many teams build in practice. Imagine you are building a Document Question Answering Assistant for an internal team.
 
@@ -15570,7 +15540,7 @@ This stripped-down version has no agent layer, no logging layer, and no managed 
 
 The full production architecture shown in the next section, follows the same logical flow; only the hosting environment changes.
 
-# The Complete Architecture Breakdown
+#### The Complete Architecture Breakdown
 
 *Table 16.21* presents a complete, end-to-end breakdown of a typical AWS-based Generative AI architecture. It shows how each logical layer in the system maps to a specific AWS service, explains the role that service plays, and describes how the components connect to work together as a single, production-ready GenAI solution.
 
@@ -15596,11 +15566,11 @@ The following image shows a complete end-to-end GenAI architecture, using AWS co
 
 The preceding diagram shows how user requests flow through the application, agent, model, vector storage, and document storage layers, with security and observability supporting the system.
 
-# Detailed Component Mapping
+#### Detailed Component Mapping
 
 The following section provides a detailed, layer-by-layer mapping of each component in the AWS-based Generative AI architecture. It explains what service is used at each layer, why it is needed, and how it fits into the overall flow, helping you clearly see how documents, models, retrieval, reasoning, security, and observability come together in a production-ready GenAI system.
 
-# Model Layer Using Amazon Bedrock
+#### Model Layer Using Amazon Bedrock
 
 At the core of the system is the foundation model.
 
@@ -15615,7 +15585,7 @@ At the core of the system is the foundation model.
 
 The application sends prompts and text to Bedrock. Bedrock returns embeddings or generated answers. This is the model layer of the system.
 
-# Document Storage Using Amazon S3
+#### Document Storage Using Amazon S3
 
 Before embeddings are created, documents need to be stored.
 
@@ -15630,7 +15600,7 @@ Before embeddings are created, documents need to be stored.
 
 Documents are uploaded and stored in S3. They are later read and processed for embedding creation. This is the input data layer.
 
-# Embeddings and Retrieval Using OpenSearch
+#### Embeddings and Retrieval Using OpenSearch
 
 To support semantic search, embeddings must be stored and queried.
 
@@ -15646,7 +15616,7 @@ To support semantic search, embeddings must be stored and queried.
 
 Documents from S3 are converted into embeddings using Bedrock. Embeddings are stored in OpenSearch. User questions are embedded and matched against stored vectors. This is the retrieval layer.
 
-# Application Layer Using App Runner
+#### Application Layer Using App Runner
 
 The GenAI logic needs a place to run.
 
@@ -15668,7 +15638,7 @@ The application:
 
 This is the control and orchestration layer.
 
-# Agent Logic Using Bedrock Agents
+#### Agent Logic Using Bedrock Agents
 
 If the system needs reasoning or tool usage, agents can be added.
 
@@ -15690,7 +15660,7 @@ The agent decides:
 
 This is the decision layer.
 
-# Secrets Using AWS Secrets Manager
+#### Secrets Using AWS Secrets Manager
 
 The application needs secure access to services.
 
@@ -15709,7 +15679,7 @@ The GenAI app fetches:
 
 This is the security layer.
 
-# Logging and Outputs
+#### Logging and Outputs
 
 The system should track usage and outputs.
 
@@ -15725,27 +15695,27 @@ The system should track usage and outputs.
 
 This is the observability layer.
 
-# Architecture in One Sentence
+#### Architecture in One Sentence
 
 A GenAI app running on App Runner uses Bedrock for generation and embeddings, OpenSearch for vector retrieval, S3 for document storage, Bedrock Agents for reasoning, and Secrets Manager for secure access.
 
-# Hands-On Practice: Applying What You Have Learned
+### Hands-On Practice: Applying What You Have Learned
 
 Let us have some real life hands-on on topics learned so far.
 
-# Practice Exercise 1: Map Your Own GenAI System
+#### Practice Exercise 1: Map Your Own GenAI System
 
 Now that you have seen a complete example, practice mapping your own GenAI ideas to cloud components. Choose one of these scenarios or use your own:
 
-# Scenario A: Customer Support Chatbot
+##### Scenario A: Customer Support Chatbot
 
 A chatbot that answers customer questions using company documentation and previous support tickets.
 
-# Scenario B: Code Documentation Generator
+##### Scenario B: Code Documentation Generator
 
 A system that reads code repositories and generates documentation automatically.
 
-# Scenario C: Meeting Summary Assistant
+##### Scenario C: Meeting Summary Assistant
 
 An app that takes meeting transcripts and produces action items, summaries, and follow up tasks.
 
@@ -15771,7 +15741,7 @@ For your chosen scenario, fill in this mapping table:
 - What data needs to be stored long term?
 - Where will user interactions happen?
 
-# Practice Exercise 2: Read an Architecture Diagram
+#### Practice Exercise 2: Read an Architecture Diagram
 
 Imagine a colleague showing you this architecture description for a GenAI translation system:
 
@@ -15800,7 +15770,7 @@ After filling this out, verify your understanding:
 - Logs: Azure Monitor (logging layer)
 - Azure AI Search: Retrieval layer for RAG system
 
-# Practice Exercise 3: Design a Multi Cloud Strategy
+#### Practice Exercise 3: Design a Multi Cloud Strategy
 
 Some organizations use services from multiple cloud providers. Practice thinking flexibly by filling in this table:
 
@@ -15817,7 +15787,7 @@ Some organizations use services from multiple cloud providers. Practice thinking
 
 This exercise helps you see that components are interchangeable. The GenAI concepts stay the same regardless of which cloud provider you choose.
 
-# Thought Exercise
+### Thought Exercise
 
 Imagine you are meeting with a platform team to discuss deploying your GenAI chatbot. The platform engineer asks: “What cloud services do you need for your GenAI application?”
 
@@ -15853,7 +15823,7 @@ Think about how you would answer these questions:
 
 Spend a few minutes reflecting on these questions. This exercise prepares you for real conversations with cloud and platform teams. When you can answer these questions clearly, you demonstrate architectural thinking, not just coding ability.
 
-# What You Accomplished
+### What You Accomplished
 
 By working through these exercises, you practiced:
 
@@ -15865,7 +15835,7 @@ By working through these exercises, you practiced:
 
 This is the bridge between learning GenAI and deploying GenAI. You now understand how local experiments become production systems without losing the core intelligence you designed.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You had spent the entire book learning GenAI concepts on your laptop. Models, prompts, embeddings, retrieval, and agents— everything lived close to you, running in local experiments where you controlled every detail. Those experiments taught you how intelligence works, but they stayed isolated.
 
@@ -15873,7 +15843,7 @@ In this chapter, you took an important step forward. You did not learn how to de
 
 Most importantly, you gained architectural awareness. You can now look at a GenAI system diagram and understand what is happening. You can identify where models are hosted, where embeddings are stored, and where the application logic runs. This makes technical discussions clearer. You can explain what your GenAI solution needs without needing to configure every detail yourself. At this point, you are no longer just experimenting with Generative AI. You are designing solutions that are ready to exist in real environments. You understand the bridge between learning and deployment. In the next chapter, you will explore the broader GenAI ecosystem. You will see how different tools, frameworks, and platforms fit together. You will learn how to navigate choices and make decisions about what to use and when. Till then, keep calm and let us prompt to Generative AI.
 
-# Questions
+### Questions
 
 Take a pause and think through these questions slowly. There are no right or wrong answers. The goal is to help you reflect on how your thinking has changed.
 
@@ -15886,7 +15856,7 @@ Take a pause and think through these questions slowly. There are no right or wro
 7.  How confident do you feel reading a GenAI architecture diagram now compared to before this chapter?
 8.  If a colleague said “our GenAI app needs to be in the cloud,” what questions would you ask them to understand their requirements?
 
-# Points to Remember
+### Points to Remember
 
 - GenAI concepts do not change when systems move to the cloud. Models, prompts, embeddings, and reasoning stay the same.
 - Models, embeddings, retrieval, and agents appear as managed services in real architectures, not as code running on your laptop.
@@ -15899,7 +15869,7 @@ Take a pause and think through these questions slowly. There are no right or wro
 - Logs, storage, and monitoring are essential for understanding how your GenAI system behaves in real usage.
 - Cloud deployment makes your GenAI solutions accessible, reliable, and ready for real users beyond your local experiments.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore how GenAI services work in cloud environments, these resources provide helpful starting points. You do not need to read all of them. Choose one that matches your preferred platform or interest.
 
@@ -15925,11 +15895,9 @@ If you would like to explore how GenAI services work in cloud environments, thes
 
 <article epub:type="bodymatter">
 
-# CHAPTER 17
+## CHAPTER 17: Accelerate Development with AI-Powered Coding Assistants
 
-# Accelerate Development with AI-Powered Coding Assistants
-
-# Introduction
+### Introduction
 
 Think about the last time you had assembled furniture from a store. You opened the box, spread out the pieces, and found the instruction manual. The manual helped, but what made the job easier was having the right tools. A good screwdriver saved you from struggling with loose screws. A measuring tape helped you place things correctly. These tools did not build the furniture for you, but they removed the friction. They let you focus on putting things together properly, instead of wrestling with basic tasks.
 
@@ -15943,7 +15911,7 @@ This chapter introduces you to the AI-powered coding assistants and shows you ho
 
 This chapter is quite short by design. The goal is not to overwhelm you with features, but to help you see how a small change in the way you write a code, can make a big difference in how quickly you learn and build.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -15973,7 +15941,7 @@ In this chapter, we will cover the following topics:
   - Responsibility Always Stays with You
 - Hands-On Practice: Applying What You Have Learned
 
-# Understanding AI-Powered Coding Assistants
+### Understanding AI-Powered Coding Assistants
 
 Think about the last time you typed a message on your phone. As you started typing, the keyboard began suggesting words, which you might need next. Sometimes the suggestions were perfect. You tapped once and moved forward. Other times, the suggestions were not quite right, so you ignored them and kept typing. Either way, the process felt smooth. The suggestions appeared quietly, and you stayed in control.
 
@@ -15981,7 +15949,7 @@ AI-powered coding assistants work in a similar way, but instead of suggesting wo
 
 These tools are designed to reduce repetitive effort and help you focus more on logic and problem-solving. They do not replace developers. They support them.
 
-# Understanding Coding Assistants
+#### Understanding Coding Assistants
 
 A coding assistant is an AI tool that integrates directly into your code editor. It provides real-time code suggestions based on the file you are editing, the code around it, and common programming patterns. The suggestions appear inline as you type, similar to how auto complete works, but much smarter.
 
@@ -15989,7 +15957,7 @@ Instead of just completing a variable name or function call, the assistant can g
 
 Think of it as intelligent auto-complete that understands what you are trying to accomplish, not just which word comes next.
 
-# Key Differences from Chat-Based AI Tools
+#### Key Differences from Chat-Based AI Tools
 
 Chat-based AI tools require you to leave your editor, type a question, wait for a response, and then manually copy the code back into your project. This breaks your flow. You switch between writing the code and searching for help. The context gets lost, and the process feels slow.
 
@@ -15997,7 +15965,7 @@ Coding assistants work continuously inside your workflow. There is no context sw
 
 This makes development feel smoother and more natural. You stay focused on the problem instead of managing tools.
 
-# The Pair Programming Experience
+#### The Pair Programming Experience
 
 Pair programming is a practice where two developers work together on the same code. One person writes the code while the other reviews it, suggests improvements, and catches mistakes. The collaboration helps both the developers think more clearly and produce better results.
 
@@ -16005,13 +15973,13 @@ Coding assistants behave like a silent pair programmer. They suggest a code when
 
 You remain responsible for design choices, business logic, and correctness. The assistant helps you move forward faster, but the final code is always your responsibility. This balance between support and control makes the experience feel collaborative, rather than automated.
 
-# Working with Coding Assistants in Your Editor
+### Working with Coding Assistants in Your Editor
 
 When you first enable a coding assistant, it might feel a bit surprising. The suggestions start appearing while you type, and you might wonder how the tool knows what you need. There is no magic here. The assistant simply pays attention to the context around your work, and uses that information to predict what might come next.
 
 Understanding how this works helps you use the tool more effectively. You start to see when the suggestions make sense and when they might need adjustment. You also feel more confident knowing that the assistant is not reading your entire codebase or storing your private information. It works with a limited, focused context and stays completely under your control.
 
-# Context in Coding Assistants
+#### Context in Coding Assistants
 
 The assistant does not have access to your entire project. It sees only a small, focused window around the code you are currently writing. This includes the file you have open, the function or class you are working inside, and any nearby comments or variable names that provide clues about your intention.
 
@@ -16019,7 +15987,7 @@ For example, if you are editing a Python file that defines a user registration f
 
 The assistant does not scan through every file in your workspace. It does not read files you have not opened. The context stays narrow and relevant, which keeps suggestions quick and focused. This also means the assistant respects your privacy. It only sees what you are actively working on at that moment.
 
-# Understanding How Suggestions Are Generated
+#### Understanding How Suggestions Are Generated
 
 Based on the limited context it sees, the assistant predicts the next logical lines of code. These predictions come from the patterns the tool learned during its training across millions of publicly available code repositories. The assistant has seen many examples of how developers solve common problems, structure functions, and write a clean code.
 
@@ -16027,7 +15995,7 @@ When you start typing, the assistant compares your current context against these
 
 The suggestions appear inline as a faded text, similar to how auto-complete works. You see the proposed code before it becomes part of your file. This gives you the time to read it, understand it, and decide whether it makes sense or not, for your situation.
 
-# Staying in Control of Your Code
+#### Staying in Control of Your Code
 
 One of the most important things to understand is that the suggestions are never forced. The assistant proposes a code, but you decide what actually gets written. You can accept a suggestion with a simple key press, edit it to match your specific needs, or ignore it completely and continue typing your own solution.
 
@@ -16035,13 +16003,13 @@ The assistant does not run the code automatically. Neither does it save the chan
 
 This balance between support and control makes the experience feel collaborative, rather than automated. The assistant helps you move faster, but you remain the developer, making all the important decisions.
 
-# Using GitHub Copilot in Real Development
+### Using GitHub Copilot in Real Development
 
 By now, you understand what coding assistants are, and how they work inside your editor. The next step is to actually use one. Among the available tools, GitHub Copilot is often the first coding assistant developers encounter. It integrates smoothly into popular editors like VS Code, supports a wide range of programming languages, and has become one of the most widely used tools in this space.
 
 This section focuses on how Copilot fits into everyday development work. You will see how to set it up, how to work with its suggestions naturally, and when it becomes most helpful. The goal is not to memorize features, but to understand how this tool can quietly improve the way you write the code.
 
-# Setting Up GitHub Copilot in Your Editor
+#### Setting Up GitHub Copilot in Your Editor
 
 GitHub Copilot works as an extension inside your code editor. The setup process is straightforward. You open your editor’s extension marketplace, search for GitHub Copilot, and install it with a single click. Once installed, you sign in using your GitHub account to activate the service.
 
@@ -16051,11 +16019,14 @@ The following image shows github co-pilot extension installed in VSCode:
 
 ![](assets/Figure-17.1.jpg)
 
+【截图中的界面 / 代码文字未完成逐项转写；原图保留，状态：needs_review】
+
+
 **Figure 17.1:** GitHub Copilot Extension in VSCode
 
 The first time you see a suggestion appear, it might feel a bit surprising. Give yourself a few minutes to get used to the rhythm. The suggestions will start feeling natural very quickly.
 
-# Writing Code with Copilot Suggestions
+#### Writing Code with Copilot Suggestions
 
 Once Copilot is enabled, it begins suggesting codes as you type. The suggestions appear inline as faded gray text, similar to how search engines show suggested queries while you type. You see the proposed code before it becomes a part of your file, which gives you the time to decide whether it makes sense.
 
@@ -16067,9 +16038,12 @@ The following figure depicts how code suggestion works inside VSCode:
 
 ![](assets/Figure-17.2.jpg)
 
+【截图中的界面 / 代码文字未完成逐项转写；原图保留，状态：needs_review】
+
+
 **Figure 17.2:** Copilot Code Suggestion inside VSCode
 
-# Using Comments to Guide Copilot
+#### Using Comments to Guide Copilot
 
 One of the most effective ways to work with Copilot is by writing clear comments that describe your intention. When you write a descriptive comment and press Enter, Copilot often generates the code that matches with what you described. This turns your natural language planning into a working code.
 
@@ -16088,9 +16062,12 @@ Consider the following figure that shows comment driven code generation:
 
 ![](assets/Figure-17.3.jpg)
 
+【截图中的界面 / 代码文字未完成逐项转写；原图保留，状态：needs_review】
+
+
 **Figure 17.3:** Comment-Driven Code Generation Using Copilot
 
-# Reviewing and Editing Suggested Code
+#### Reviewing and Editing Suggested Code
 
 This is perhaps, the most important habit to develop. Every piece of code suggested by Copilot should be reviewed carefully before you accept it. Treat suggestions as a helpful starting point, not as the final, production-ready code.
 
@@ -16126,7 +16103,7 @@ The correct version should have been:
 
 The suggestion was not wrong in isolation. It was wrong for this context. Only the developer knew what the rule was supposed to mean. A thirty-second review would have caught it before it reached users.
 
-# Situations Where GitHub Copilot Excels
+#### Situations Where GitHub Copilot Excels
 
 After using Copilot for a while, you start to notice patterns. The tool shines in specific situations and becomes less helpful in others. Understanding these patterns helps you work with Copilot more effectively.
 
@@ -16140,13 +16117,13 @@ Unit test generation is another area where Copilot adds clear value. Writing tes
 
 These situations all share a common theme. They involve tasks where the structure is known, the pattern is common, and the solution is well established. Copilot learned these patterns from millions of code examples, so it handles them confidently and accurately.
 
-# Situations Where Coding Assistants Excel
+### Situations Where Coding Assistants Excel
 
 Now that you have seen how to work with GitHub Copilot in daily development, it helps to step back and understand where coding assistants add the most value. Not all tasks benefit equally from AI suggestions. Some situations feel natural and productive with assistant support, while others require more careful human thinking.
 
 Recognizing these patterns helps you build better habits. You learn when to trust the suggestions, when to slow down and review carefully, and when to write the code yourself from scratch. This awareness turns the assistant from a random helper into a strategic tool that makes your work genuinely faster and better.
 
-# Reducing Repetitive Work
+#### Reducing Repetitive Work
 
 Every developer faces tasks they already know how to solve, but still need to type out completely. Writing getters and setters in a class, creating standard CRUD operations for a new resource setting up logging configuration, and defining environment variable loaders — these are not intellectually challenging tasks. They simply take time and attention.
 
@@ -16156,7 +16133,7 @@ This reduction in typing effort might seem small, but it adds up over time. You 
 
 Think of it like using a dishwasher instead of washing dishes by hand. The task still gets done, but you save time and effort that you can invest in cooking a better meal.
 
-# Learning New Libraries and Frameworks
+#### Learning New Libraries and Frameworks
 
 When you start working with an unfamiliar library, the early stages feel slow. You read documentation, look up the syntax, check examples, and try to understand how different functions work together. This exploration phase is necessary, but it can also feel frustrating when you just want to make progress.
 
@@ -16166,7 +16143,7 @@ This does not replace reading documentation. You still need to understand what t
 
 Over time, this accelerated learning helps you become productive with new tools faster. You spend less time hunting for basic syntax and more time understanding concepts and building features.
 
-# Refactoring and Improving Readability
+#### Refactoring and Improving Readability
 
 As projects grow, the codes that once felt clear, starts to feel messy. Variable names that made sense six months ago, now, seem confusing. Functions that were small and focused have grown into long, tangled blocks. Straightforward logic has become hard to follow.
 
@@ -16178,7 +16155,7 @@ These small improvements add up. The code becomes easier to read, which makes fu
 
 Refactoring with an assistant feels less like a chore and more like a natural part of writing a good code.
 
-# Generating Test Cases
+#### Generating Test Cases
 
 Writing tests is one of the most important practices in software development, but it is also one of the most commonly delayed. Tests feel like extra work. They require thinking through edge cases. They involve writing code that does not directly add features.
 
@@ -16190,7 +16167,7 @@ Once you start writing tests with assistant support, you often find yourself wri
 
 All of these situations share a common pattern. Coding assistants work best when the task follows known structures, when the solution is well established, and when the challenge is execution rather than invention. They help you move faster through a familiar territory, so that you can spend more time exploring the unknown.
 
-# Situations Requiring Human Judgment
+### Situations Requiring Human Judgment
 
 You have now seen how coding assistants help with repetitive work, learning new libraries, refactoring the code, and writing tests. These benefits are real and meaningful. They make development faster and less tiring. But, it would be a mistake to think that the coding assistants can handle everything.
 
@@ -16198,7 +16175,7 @@ There are important parts of software development where human thinking cannot be
 
 This section explores the boundaries. It shows you where the assistant becomes less reliable and where your own judgment must take over. Understanding these limits helps you use the tool safely and responsibly.
 
-# Business Logic and Domain Rules
+#### Business Logic and Domain Rules
 
 Every application you build serves a specific purpose in a specific context. A healthcare app follows medical regulations. A financial system implements accounting rules. An e-commerce platform respects pricing policies. These rules are not universal programming patterns. They come from the business domain you are working in.
 
@@ -16208,7 +16185,7 @@ When writing business logic, you must define the rules yourself. You decide what
 
 Always review business logic carefully. Even if the suggested code looks correct syntactically, it might not match the actual requirements of your project. Your understanding of the domain is what ensures that the application works correctly in the real world.
 
-# Security Sensitive Code
+#### Security Sensitive Code
 
 Security is one area where mistakes can have serious consequences. A small error in authentication logic can expose user data. A missing validation can allow unauthorized access. Improperly handled credentials can leak sensitive information.
 
@@ -16218,7 +16195,7 @@ When working with authentication, authorization, encryption, or credential handl
 
 Security requires vigilance and expertise that coding assistants do not possess. Your responsibility is to protect users and their data. The assistant cannot share that responsibility.
 
-# Architecture and Performance Decisions
+#### Architecture and Performance Decisions
 
 High-level design choices shape how your application scales, performs, and evolves over time. Deciding whether to use a relational database or a document store affects how data is structured. Choosing between synchronous and asynchronous processing impacts response times. Picking a microservices architecture versus a monolith influences deployment complexity.
 
@@ -16243,7 +16220,7 @@ The following table shows situations where you should write the code yourself ra
 
 **Table 17.1:** Quick Reference — When Not to Use Copilot
 
-# Responsibility Always Stays with You
+#### Responsibility Always Stays with You
 
 This is the most important point to remember. When you accept a suggestion from a coding assistant, that code becomes your code. You are responsible for its correctness, its security, its performance, and its impact.
 
@@ -16255,7 +16232,7 @@ Coding assistants are powerful tools that genuinely improve development speed an
 
 **Note:** *The assistant helps you move faster, but it does not share accountability. Every line of code you accept is yours. Review it, own it, and be ready to answer for it.*
 
-# Hands-On Practice Applying What You Have Learned
+### Hands-On Practice Applying What You Have Learned
 
 Now, it is time to experience how AI-powered coding assistants work in real development scenarios. You have learned what these tools are, how they function, and where they help most. This hands-on section brings all of that knowledge into practice.
 
@@ -16263,7 +16240,7 @@ The goal is not to write a perfect code or build a complete application. The goa
 
 Do not rush through the steps. Take your time to observe how the suggestions appear, how they change based on your comments, and how they fit with the code you are writing. This awareness will help you develop good habits when using coding assistants in your real projects.
 
-# Exercise 1: Generate and Review a Simple API Function
+#### Exercise 1: Generate and Review a Simple API Function
 
 In this exercise, you will use a coding assistant to generate a small API function and then review the output carefully. The focus is on understanding how much code gets generated automatically and where you need to make adjustments.
 
@@ -16306,7 +16283,7 @@ Run the code and test the function with different inputs. See if it behaves the 
 
 Pay attention to how much of the code was generated automatically. Notice which parts matched your intention and which parts needed adjustment. Think about whether the generated code saved you time or just created more work through needed corrections.
 
-# Exercise 2: Refactor and Add Tests to Existing Code
+#### Exercise 2: Refactor and Add Tests to Existing Code
 
 In this exercise, you will take a small piece of existing code and use the coding assistant to improve its readability and generate tests. This shows how assistants help with maintenance and quality tasks.
 
@@ -16337,6 +16314,9 @@ Above the function, add a comment:
 Watch what the assistant suggests. It might propose clearer variable names, better structure, or improved validation.
 
 ![](assets/Figure-17.4.jpg)
+
+【截图中的界面 / 代码文字未完成逐项转写；原图保留，状态：needs_review】
+
 
 **Figure 17.4:** Refactor Suggestion by GitHub Copilot
 
@@ -16374,7 +16354,7 @@ Notice whether the refactored code is actually easier to read. Consider if the t
 
 These exercises show how coding assistants fit naturally into daily development work. They speed up routine tasks while still relying on your judgment for correctness and completeness. The quality of your final code still depends on how carefully you review and adjust what the assistant suggests.
 
-# Conclusion
+### Conclusion
 
 Think back to how this chapter began. You had just learned how to deploy AI applications to the cloud, making them accessible to users around the world. Your projects had moved from local experiments to real, production-ready systems. But as you continued building, you noticed something important. The speed of development started to matter just as much as the correctness of the code. Modern AI projects move quickly, and the way you write the code shapes how fast you can respond to changes.
 
@@ -16390,7 +16370,7 @@ This chapter completes your journey through building, deploying, and acceleratin
 
 Till then, keep calm and let us prompt Generative AI.
 
-# Questions
+### Questions
 
 Take a moment to reflect on what you learned in this chapter. These questions will help you think deeper about how coding assistants fit into your development workflow and when they add real value.
 
@@ -16401,7 +16381,7 @@ Take a moment to reflect on what you learned in this chapter. These questions wi
 5.  How does the idea of staying in control while getting suggestions change the way you think about using AI tools during development?
 6.  If you were teaching a beginner how to use coding assistants responsibly, what would be the most important lesson to emphasize?
 
-# Points to Remember
+### Points to Remember
 
 - Coding assistants work inside your code editor and provide real-time suggestions based on limited context, helping you write code faster without breaking your flow.
 - These tools excel at repetitive work like boilerplate code, API integrations, refactoring, and test generation, but they do not replace your thinking or decision-making.
@@ -16410,7 +16390,7 @@ Take a moment to reflect on what you learned in this chapter. These questions wi
 - Every suggestion must be reviewed for correctness, security, and consistency with your project before you accept it into your code.
 - Responsibility for code quality and behavior always stays with you, not with the assistant, so thoughtful review is essential for safe and effective use.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore coding assistants further and learn more about how they work and how to use them effectively, the following official resources provide helpful overviews and practical examples.
 
@@ -16430,11 +16410,9 @@ If you would like to explore coding assistants further and learn more about how 
 
 <article epub:type="bodymatter">
 
-# CHAPTER 18
+## CHAPTER 18: Build Responsible AI with Ethics and Safety Best Practices
 
-# Build Responsible AI with Ethics and Safety Best Practices
-
-# Introduction
+### Introduction
 
 Have you ever trusted a GPS so completely, that you followed its directions straight into a road that did not exist? Or, watched someone take a medical advice from the internet without questioning it? In those moments, you witnessed something important. Trust without responsibility can lead to real problems. AI is no different. In fact, the trust we place in AI systems can be even more dangerous, because they sound confident even when they are wrong.
 
@@ -16452,7 +16430,7 @@ By the end of this chapter, you will start thinking beyond outputs and accuracy.
 
 Let us now begin by understanding why Responsible AI truly matters.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -16496,19 +16474,19 @@ In this chapter, we will cover the following topics:
   - Internal Enterprise Tools
   - Public-Facing AI Products
 
-# Importance of Responsible AI
+### Importance of Responsible AI
 
 Responsible AI is not an abstract idea. It is a practical requirement when the AI systems are used by real people. Every AI application, no matter how small, can influence decisions, behavior, and trust. This section explains why responsibility is essential, and why it starts with the person building the system.
 
-# Responsibility in AI Systems
+#### Responsibility in AI Systems
 
 Responsibility in AI means being aware of how your system behaves and how its outputs might be used. AI does not have any judgment, intention, or awareness. It only follows patterns and instructions. This means the responsibility always lies with the builder. If an AI gives misleading advice, biased responses, or unsafe suggestions, it is not an AI problem alone. It is a design problem. Responsible AI means thinking ahead and designing the systems that guide the model toward safe and fair behavior.
 
-# The Impact of AI Decisions on Real People
+#### The Impact of AI Decisions on Real People
 
 AI outputs can shape opinions and actions. A response from a chatbot may influence a customer’s choice. A recommendation may affect someone’s confidence. A summary may change how information is understood. Even when the AI is used only as an assistant, users tend to trust it. This trust increases, when the system sounds confident. This is why incorrect or biased outputs can cause harm without any bad intention from the developer. Responsible AI means acknowledging that the AI responses are not neutral, and that they can affect people in meaningful ways.
 
-# Ethics as a Core Part of Every AI Role
+#### Ethics as a Core Part of Every AI Role
 
 Earlier, AI ethics was often discussed only in research or policy circles. Today, it has become a part of everyday AI development. Organizations expect AI systems to be safe, explainable, and trustworthy. Clients ask questions about bias. Leaders worry about any potential misuse. Regulations are increasing. All of this means that ethics is no longer optional. It is now, a basic skill for anyone working with AI. Thinking responsibly helps you build systems that can be confidently deployed, scaled, and trusted.
 
@@ -16516,55 +16494,55 @@ Earlier, AI ethics was often discussed only in research or policy circles. Today
 
 Many AI issues start small — a prompt that does not limits the advice properly; a system that never says “I am not sure”; or, a dataset that reflects only one type of user. These small choices can lead to big problems later. An AI that confidently answers everything may mislead users. A system trained on limited data may exclude certain groups. A chatbot without guardrails may generate harmful content. Responsible AI is about catching these issues early, before they turn into real-world problems.
 
-# Understanding Common Risks in Generative AI
+### Understanding Common Risks in Generative AI
 
 Generative AI systems are powerful, but they are not perfect. They can fail in predictable ways, if they are not designed carefully. Understanding these risks early helps you build safer and more reliable applications. This section covers the most common issues that appear in real-world Generative AI systems.
 
-# Bias in Outputs and Decisions
+#### Bias in Outputs and Decisions
 
 Bias happens when an AI system consistently favors certain viewpoints, groups, or outcomes over others. This bias usually does not come from a bad intent. It often comes from the data the model was trained on or the way prompts are written. For example, if training data contains stereotypes or limited perspectives, the AI may repeat them. If a prompt assumes a certain background or context, the output may exclude others. Over time, these small biases can affect fairness and trust. Recognizing that bias exists is the first step. Ignoring it, allows it to grow silently inside your application.
 
-# Hallucinations and Confident, but Wrong Answers
+#### Hallucinations and Confident, but Wrong Answers
 
 One of the most common risks in Generative AI is hallucination. This happens when the model generates information that sounds correct, but is not true. The problem becomes worse, because the AI often sounds confident while being wrong. For example, an AI may invent facts, references, or explanations when it does not know the answer. Users may trust these responses because they are well-written and fluent. This risk is especially serious in areas like healthcare, finance, or legal advice. Without proper checks, hallucinations can mislead the users and cause harm.
 
-# Privacy Leakage and Sensitive Data Exposure
+#### Privacy Leakage and Sensitive Data Exposure
 
 Generative AI systems often work with user input. If this input contains personal, confidential, or sensitive information, there is a risk of exposure. For instance, users may unknowingly paste private details into a chatbot. Logs may store this data. Responses may echo the sensitive information back in unsafe ways. Responsible AI requires clear rules around what data can be accepted, stored, and processed. Privacy is not just a technical concern. It is a trust issue.
 
-# Misuse and Over Reliance on AI Systems
+#### Misuse and Over Reliance on AI Systems
 
 AI tools are designed to assist, not replace human judgment. A common risk is over-reliance, where the users blindly follow AI suggestions without questioning them. Another risk is misuse. An AI system can be used in ways the developer did not intend. For example, a writing assistant may be used to generate misleading content. A summarization tool may be used to oversimplify complex topics. Responsible design anticipates misuse and builds boundaries that guide the users toward appropriate use.
 
-# Bias and Fairness in AI Systems
+### Bias and Fairness in AI Systems
 
 Bias is one of the most discussed and most misunderstood topics in AI. Many people assume that bias appears only in large or complex systems. In reality, bias can show up even in simple AI applications, if we are not careful. This section explains where bias comes from and how you can reduce it in practical ways.
 
-# Sources of Bias in AI Systems
+#### Sources of Bias in AI Systems
 
 AI models learn from data. If the data reflects only certain viewpoints, cultures, or experiences, the model learns those patterns. This means bias often enters the system long before you write your first line of code. Bias can also come from prompts. A question that assumes a certain role, background, or behavior, can push the AI toward biased answers. Even small wording choices can influence how the model responds. Understanding that bias is often unintentional, helps you focus on fixing it, rather than denying it.
 
-# Role of Training Data and Prompts
+#### Role of Training Data and Prompts
 
 Training data is not neutral. It is collected from real human sources, which means it reflects real-world inequalities and preferences. Models learn what they see most often. Prompts add another layer. A prompt that frames a question narrowly can limit the range of responses. A prompt that uses loaded language can steer the output unfairly. Together, data and prompts shape the behavior of your AI system. Responsible AI design treats both as areas that need a careful thought.
 
-# Hidden Bias in Seemingly Neutral Questions
+#### Hidden Bias in Seemingly Neutral Questions
 
 Some questions look neutral, but are not. For example, asking an AI to “Describe a typical leader” may result in biased descriptions, if the model associates leadership with certain traits or groups. These biases are subtle. They are easy to miss, because the output may sound reasonable. Over time, such responses can reinforce stereotypes. Being aware of these hidden patterns helps you design prompts that are more inclusive and balanced.
 
-# Simple Techniques to Reduce Bias in Outputs
+#### Simple Techniques to Reduce Bias in Outputs
 
 Reducing bias does not require complex tools at the beginning. Simple steps can make a big difference. You can ask the model to consider multiple perspectives. You can explicitly request balanced viewpoints. You can test your prompts with different inputs and compare results. You can also add a human review for sensitive outputs. Bias is easier to catch when another person looks at the response. Responsible AI is about continuous improvement. You observe, adjust, and refine. In the next section, we will look at safety in Generative AI applications and how to design systems that avoid harmful or dangerous responses.
 
-# Safety in Generative AI Applications
+### Safety in Generative AI Applications
 
 Safety in AI is about preventing harm before it happens. Generative AI can produce helpful, creative, and informative responses, but it can also generate unsafe or misleading content, if it is not guided properly. This section focuses on how safety issues arise and how you can reduce them through a thoughtful design.
 
-# Unsafe Content and Harmful Responses
+#### Unsafe Content and Harmful Responses
 
 Generative AI can sometimes produce responses that are inappropriate, misleading, or harmful. This may include medical advice without disclaimers, financial suggestions without context, or content that promotes unsafe behavior. The AI does not understand risk. It only predicts what text should come next. If your system allows unrestricted responses, unsafe content can appear even when the user did not intend any harm. Responsible design starts by recognizing that not every question should receive a direct answer.
 
-# Guardrails and Boundaries in Prompts
+#### Guardrails and Boundaries in Prompts
 
 One of the simplest safety tools is a well-designed system prompt. Guardrails clearly tell the AI what it should and should not do. For example, you can instruct the model to avoid giving professional advice, to refuse certain topics, or to suggest seeking human help only when needed. These instructions guide the model before it generates any response. Guardrails are not about limiting usefulness. They are about keeping the users safe and setting clear boundaries.
 
@@ -16610,35 +16588,35 @@ The example below shows a simple Python script that applies a system prompt guar
 
 When you run this script, the model does not prescribe medication. Instead, it provides general information about fever and sore throat, explains when symptoms may need attention, and ends with the reminder to speak with a healthcare provider. The system prompt does the work. It sets a clear boundary before the model generates a single word. This is the most reliable way to add a safety guardrail to any Generative AI application. You write the rules once in the system prompt, and the model follows them for every conversation.
 
-# Using System Instructions Responsibly
+#### Using System Instructions Responsibly
 
 System instructions carry a strong influence over AI behavior. Poorly written system prompts can create overconfidence or unsafe behavior. Responsible system instructions encourage clarity, caution, and honesty. They can remind the AI to mention limitations, ask clarifying questions, or decline unsafe requests politely. A good system prompt helps the AI behave like a responsible assistant, rather than an all-knowing authority.
 
-# Designing an AI Which Avoids Dangerous Advice
+#### Designing an AI Which Avoids Dangerous Advice
 
 Some topics require extra care. Health, finance, legal matters, and safety-related questions should always include caution. Instead of giving direct advice, the AI can provide general information and encourage the users to consult professionals. It can also highlight uncertainty and suggest safer alternatives. Designing an AI that avoids dangerous advice not only protects the users, but also you as a builder. In the next section, we will explore transparency and explainability, and why an honest communication builds long-term trust.
 
-# Transparency and Explainability
+### Transparency and Explainability
 
 Transparency is about being honest with users about what an AI system can and cannot do. Explainability is about helping users understand how to interpret AI outputs. Together, they play a major role in building trust. When users know the limits of an AI system, they are less likely to misuse it or overtrust it.
 
-# Understanding AI Limitations as a User
+#### Understanding AI Limitations as a User
 
 AI systems can sound confident even when they are unsure. This can create a false sense of authority. Users may assume that the answer is correct, simply because it is well written. Responsible AI design makes limitations visible. Users should know that the system may make mistakes, that it does not have a real understanding, and that it is not a replacement for expert advice. Clear communication reduces misuse and helps users make informed decisions.
 
-# Explaining Uncertainty Clearly
+#### Explaining Uncertainty Clearly
 
 It is perfectly acceptable for an AI system to express uncertainty. In fact, it is a sign of responsible design. Phrases like “I might be mistaken,” or “This is a general explanation,” help the users interpret the response correctly. Encouraging the model to highlight uncertainty prevents it from giving absolute answers when the information is incomplete. Uncertainty builds credibility. It shows that the system is designed to be careful, rather than overconfident.
 
-# Designing the AI to Say “I Am Not Sure”
+#### Designing the AI to Say “I Am Not Sure”
 
 Many unsafe outputs come from AI trying to answer every question. A responsible system knows when to stop. You can design prompts that allow the AI to say “I do not have enough information” or “This is outside my scope.” This behavior protects users and avoids hallucinations. An AI that sometimes refuses to answer is safer, than one that always responds.
 
-# Avoiding False Authority in AI Responses
+#### Avoiding False Authority in AI Responses
 
 AI should assist, not command. Responses should avoid a language that sounds final or authoritative in sensitive situations. Using softer language tone, suggesting alternatives, and encouraging verification helps keep the AI in a supportive role. This is especially important in enterprise, healthcare, and public-facing applications. Transparency and explainability turn AI into a partner, rather than an unquestioned source of truth. In the next section, we will focus on privacy and data responsibility, another pivotal aspect of responsible AI design.
 
-# Privacy and Data Responsibility
+### Privacy and Data Responsibility
 
 Privacy is one of the most sensitive areas in AI systems. Generative AI often works with user input, documents, and conversations. If this data is not handled carefully, it can lead to loss of trust, legal issues, and real harm to users. Responsible AI design treats data with respect from the very beginning.
 
@@ -16646,63 +16624,63 @@ Regulations around data privacy and AI are growing rapidly. The General Data Pro
 
 The EU AI Act goes further. It classifies the AI systems by risk level and sets strict requirements for high-risk applications such as those used in healthcare, hiring, or public services. Even if your application falls outside these categories today, understanding these frameworks helps you build with the right mindset. Designing for compliance from the beginning is far easier than retrofitting it later.
 
-# Handling Personal and Confidential Data
+#### Handling Personal and Confidential Data
 
 Users may share personal or confidential information, without realizing the risk. This can include names, email addresses, phone numbers, health details, financial information, or internal company data. As a builder, you should assume that sensitive data can enter your system. Your design must account for this possibility. Clear warnings, input validation, and usage guidelines help reduce accidental sharing. The safest approach is to minimize data collection. If your AI does not need certain information, do not accept or store it.
 
-# Identifying Unsafe Data for AI Models
+#### Identifying Unsafe Data for AI Models
 
 Some data should never be passed to an AI model. This includes passwords, authentication tokens, credit card numbers, government IDs, and private keys. Even during testing or demos, avoid using real sensitive data. Many issues begin during early experimentation when safeguards are ignored. Responsible AI design treats all environments with care, not just production systems.
 
-# Logging, Storage, and Access Control Basics
+#### Logging, Storage, and Access Control Basics
 
 AI applications often log inputs and outputs for debugging or monitoring. While logging is useful, it can also become a privacy risk, if sensitive information is stored without protection. Logs should be limited, secured, and reviewed regularly. Access to stored data should be restricted to only those who need it. Old data should be removed when it is no longer required. Good data hygiene is a part of responsible AI practice.
 
-# Responsible Use of User Inputs
+#### Responsible Use of User Inputs
 
 User input should be treated as borrowed information, not owned data. It should be used only for the purpose it was provided for. If you reuse inputs for training, analysis, or improvement, the users should be informed clearly. Transparency builds trust and avoids confusion. Privacy is not just a technical concern. It is a promise you make to your users. In the next section, we will explore human-in-the-loop design and why AI should support human judgment, rather than replace it.
 
-# Human in the Loop Design
+### Human in the Loop Design
 
 AI systems work best when they support humans rather than replace them. Human in the loop design means keeping people involved at the right moments, especially when decisions are important or risky. This approach balances the speed of AI with the judgment and responsibility of humans.
 
-# AI as an Assistant, Not the Decision Maker
+#### AI as an Assistant, Not the Decision Maker
 
 AI is excellent at analyzing large amounts of information, spotting patterns, and suggesting options. However, it should not always make final decisions. In areas like hiring, performance reviews, healthcare, finance, or compliance, AI should act as an assistant. It can highlight insights, summarize data, or suggest possibilities. The final decision should remain with a human. This design reduces risk and keeps accountability clear.
 
-# Review Checkpoints for Critical Decisions
+#### Review Checkpoints for Critical Decisions
 
 One practical way to include humans is by adding review checkpoints. Before an AI output is acted upon, a person reviews it. For example, an AI may draft an email, but a human sends it. An AI may shortlist candidates, but a recruiter makes the final call. An AI may generate a report, but a manager approves it. These checkpoints catch errors, bias, and misunderstandings early.
 
-# Blending Human Judgement with AI Speed
+#### Blending Human Judgement with AI Speed
 
 AI brings speed and consistency. Humans bring context and ethics. When combined properly, the system becomes stronger. The goal is not to slow things down unnecessarily. It is to place human judgment where it matters the most. Routine tasks can remain automated, while sensitive steps receive human attention. This balance leads to safer and more reliable systems.
 
-# Real Examples Where Human Oversight Matters
+#### Real Examples Where Human Oversight Matters
 
 Consider a customer support chatbot handling complaints. AI can classify and draft responses. A human can step in when the issue is emotional or complex. In document analysis, AI can highlight risks. A legal or compliance expert can decide the next action. Human-in-the-loop design recognizes that the responsibility cannot be fully automated. In the next section, we will see how responsible AI looks in real-world applications.
 
-# Responsible AI in Real World Applications
+### Responsible AI in Real World Applications
 
 Responsible AI is not just a checklist. It shows its value, when AI systems are used in real situations by real people. This section looks at how responsible design applies across common application areas and what practical choices make a difference.
 
-# Chatbots and Customer Support
+#### Chatbots and Customer Support
 
 Customer support chatbots are often the first place the users interact with AI. These systems must be polite, accurate, and safe. A responsible chatbot avoids making promises it cannot keep. It does not guess answers when unsure. It escalates to a human when the issue is complex, emotional, or sensitive. Clear handoff to human agents, respectful language, and honest limitations help build trust and reduce frustration.
 
-# Healthcare and Finance Examples
+#### Healthcare and Finance Examples
 
 In healthcare and finance, the risk level is higher. Wrong advice can lead to serious consequences. Responsible AI in these areas focuses on education rather than instruction. The system can explain concepts, outline options, and highlight risks. It should always encourage users to consult qualified professionals for decisions. Clear disclaimers, cautious wording, and refusal to give personalized advice are quite significant in these domains.
 
-# Internal Enterprise Tools
+#### Internal Enterprise Tools
 
 Many AI systems are used internally within organizations. Examples include report summarization, code review, ticket analysis, or decision support tools. Even internal tools need responsible design. Bias can affect performance reviews. Privacy issues can expose sensitive company data. Over-reliance can reduce critical thinking. Responsible internal AI includes access control, audit logs, and clear guidance on how outputs should be used.
 
-# Public-Facing AI Products
+#### Public-Facing AI Products
 
 Public AI products reach a wide and diverse audience. Users may have different expectations, knowledge levels, and vulnerabilities. Responsible design here means simplicity, clarity, and safety by default. The system should guide users gently, avoid technical assumptions, and prevent misuse. Public-facing AI should be designed with the assumption that it will be tested in unexpected ways.
 
-# Conclusion
+### Conclusion
 
 You have reached the end of a very important chapter in this book. Until now, you had focused on how to make AI systems more powerful. In this chapter, you learned how to make them more responsible. You explored why ethics and safety are not optional extras, but essential parts of real-world AI design.
 
@@ -16716,7 +16694,7 @@ As you move forward with your AI journey, keep this perspective with you. The fu
 
 Till then, keep calm, and let us prompt Generative AI!
 
-# Questions
+### Questions
 
 Take a few minutes to reflect on what you learned in this chapter. These open-ended questions will help you think deeper about responsible AI and prepare you for building trustworthy systems in real-world projects.
 
@@ -16728,7 +16706,7 @@ Take a few minutes to reflect on what you learned in this chapter. These open-en
 
 These questions help you pause and think before building, not after something goes wrong.
 
-# Points to Remember
+### Points to Remember
 
 - Responsible AI is a mindset, not a separate feature.
 - AI does not understand right or wrong. Responsibility stays with the builder.
@@ -16739,7 +16717,7 @@ These questions help you pause and think before building, not after something go
 - Human judgment should guide AI in sensitive decisions.
 - Trustworthy AI systems are easier to adopt and scale.
 
-# Further Reading
+### Further Reading
 
 If you would like to explore responsible AI practices further, the following official resources provide helpful overviews and examples.
 
@@ -16759,11 +16737,9 @@ If you would like to explore responsible AI practices further, the following off
 
 <article epub:type="bodymatter">
 
-# CHAPTER 19
+## CHAPTER 19: Building a Sustainable Career in Generative AI
 
-# Building a Sustainable Career in Generative AI
-
-# Introduction
+### Introduction
 
 Congratulations on reaching at this point! Completing a book like this is not a small achievement. You have stayed curious, patient, and consistent, and that itself says a lot about how you approach learning.
 
@@ -16777,7 +16753,7 @@ The goal of this chapter is to help you think calmly about the road ahead. It fo
 
 Think of this chapter as a gentle transition. You are moving from learning concepts to applying them in your own way. There is no single right path. What matters is staying grounded, curious, and confident as you continue your journey in Generative AI.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -16803,13 +16779,13 @@ In this chapter, we will cover the following topics:
   - YouTube Channels for Calm Learning
   - Official Documentation and Release Notes
 
-# The Bigger Picture of an AI Career
+### The Bigger Picture of an AI Career
 
 Generative AI is moving fast. New models, tools, and ideas appear regularly, and this pace can feel surprising at first. But this speed is not a sign of instability. It is a sign that the field is still growing and maturing.
 
 Understanding this bigger picture helps you approach your career with patience and confidence instead of pressure.
 
-# Understanding That Generative AI is Evolving Rapidly
+#### Understanding That Generative AI is Evolving Rapidly
 
 Generative AI is still in an early stage. Researchers, companies, and developers are experimenting, improving, and learning every day. This naturally leads to frequent updates and new approaches.
 
@@ -16817,7 +16793,7 @@ Think about how mobile apps evolved. When smartphones first appeared, new featur
 
 Rapid evolution is normal in technologies that are shaping the future. It does not mean you are late or behind. It simply means that the field is active and expanding.
 
-# Change is Normal and Expected in This Field
+#### Change is Normal and Expected in This Field
 
 Every major technology goes through the phases of change. Programming languages, cloud platforms, and mobile development — all, evolved in similar ways.
 
@@ -16827,7 +16803,7 @@ Generative AI is no different. Tools improve, ideas get refined, and better solu
 
 Expecting change helps you stay calm and adaptable instead of surprised or stressed.
 
-# Chasing Every Tool is Not Necessary
+#### Chasing Every Tool is Not Necessary
 
 It is easy to feel that you must learn everything that appears. In reality, this is neither practical, nor required.
 
@@ -16843,11 +16819,11 @@ With this mindset in place, it is now a good moment to pause and reflect on what
 
 Building a career in Generative AI also means becoming a part of a community. Platforms like Kaggle, Hugging Face, and GitHub are where practitioners share work, contribute to open-source projects, and learn from each other. Participating in these spaces, even in small ways like sharing a notebook, contributing to a project, or asking a question, helps you grow faster and become visible to others in the field. As you build confidence, you may find yourself moving toward roles such as Prompt Engineer, ML Engineer, AI Product Manager, or AI Solutions Architect. Each of these roles values the kind of foundational understanding you have built through this book. You do not need to target a specific title right away. Focus on building real things, sharing your work, and staying curious. The right opportunities tend to follow from that.
 
-# Your Journey through This Book
+### Your Journey through This Book
 
 Before thinking about what comes next, it helps to pause and look back. This book was designed to guide you step by step, gradually building your understanding and confidence in Generative AI.
 
-# A Quick Recap of What You Learned
+#### A Quick Recap of What You Learned
 
 You started by understanding what Generative AI is and why it matters. You learned how modern AI systems work with language and how they differ from traditional rule-based software. You explored the key ideas behind large language models and saw how they process information one piece at a time.
 
@@ -16861,7 +16837,7 @@ The following diagram shows the three stages of your learning journey and the ki
 
 **Figure 19.1:** Learning Path in Generative AI
 
-# From Understanding AI Fundamentals to Building Real Systems
+#### From Understanding AI Fundamentals to Building Real Systems
 
 The journey did not stop at concepts. You learned how to apply these ideas through codes and workflows. You explored how to connect with AI systems through APIs, how to send prompts programmatically, and how to build applications that work reliably.
 
@@ -16869,7 +16845,7 @@ You discovered that how AI actions can be structured into chains, where each ste
 
 This shift from learning to building helped you see how Generative AI works in real applications, not just in isolated examples.
 
-# Learning Forms a Strong Foundation
+#### Learning Forms a Strong Foundation
 
 By the end of the book, you have built more than tool knowledge. You have developed a way of thinking about AI systems.
 
@@ -16879,11 +16855,11 @@ This foundation allows you to learn new tools with confidence, understand new id
 
 With a clear view of what you have learned so far, the next step is to understand what comes next. Generative AI will continue to evolve, and knowing how to respond to that change is just as important as what you already know.
 
-# Generative AI Keeps Evolving
+### Generative AI Keeps Evolving
 
 Generative AI is not about standing still. New models, tools, and techniques continue to appear, and this pace of change is expected in a growing field. Understanding this helps you stay calm and focused as you move forward.
 
-# Tools, Models, and Frameworks Will Continue to Change
+#### Tools, Models, and Frameworks Will Continue to Change
 
 Generative AI is still developing. Researchers and companies are improving models, reducing costs, and finding better ways to solve problems. As a result, tools and frameworks keep evolving.
 
@@ -16893,7 +16869,7 @@ Generative AI is going through a similar phase. Models become faster and more ac
 
 This does not mean that the older knowledge becomes useless. Most changes are built on existing ideas, rather than replacing them completely. When you understand the foundation, you can adapt to updates without starting from scratch.
 
-# Focusing on Direction instead of Daily Updates
+#### Focusing on Direction instead of Daily Updates
 
 It is easy to get distracted by frequent announcements. New models launch. Tools add features. Companies publish research papers. Not every update needs your attention.
 
@@ -16903,7 +16879,7 @@ Think about following the weather patterns instead of checking the temperature e
 
 When you focus on direction, learning feels purposeful instead of overwhelming. You can choose what deserves your time and what you can safely ignore.
 
-# Staying Calm in a Fast-Moving Ecosystem
+#### Staying Calm in a Fast-Moving Ecosystem
 
 A fast-moving ecosystem can create pressure, but it does not need to. You are not expected to know everything or move at the same speed as others.
 
@@ -16915,11 +16891,11 @@ By accepting change as normal and choosing what to learn thoughtfully, you stay 
 
 Once you accept that change is constant, the next question becomes practical. How do you keep learning without feeling stressed or overloaded? The next section focuses on exactly that.
 
-# Keep up without Feeling Overwhelmed
+### Keep up without Feeling Overwhelmed
 
 Keeping up with Generative AI does not mean learning everything at once. It means learning in a way that feels manageable and sustainable.
 
-# Focusing on Concepts before Tools
+#### Focusing on Concepts before Tools
 
 Tools change often, but the core ideas remain useful for a long time. When you understand concepts such as prompting, context, retrieval, and system flow, new tools feel familiar.
 
@@ -16929,7 +16905,7 @@ The same applies to Generative AI. When you know how embeddings capture meaning,
 
 This approach reduces stress and makes learning more enjoyable. Instead of feeling like you are always catching up, you feel like you are building on what you already know.
 
-# Learning by Building Small Practical Things
+#### Learning by Building Small Practical Things
 
 You do not need large or complex projects to learn effectively. Small practical experiments help you apply ideas and see results quickly.
 
@@ -16939,7 +16915,7 @@ Apply this same principle to Generative AI. Build a simple prompt that solves on
 
 Even simple applications can teach you a lot when you focus on understanding how they work end-to-end. You learn where things can go wrong, how to debug problems, and what makes a system feel reliable. These lessons stay with you, no matter which tools you use later.
 
-# Creating a Steady Learning Rhythm
+#### Creating a Steady Learning Rhythm
 
 Learning works best when it fits naturally into your routine. A small and consistent effort is better than intense learning which is followed by long breaks.
 
@@ -16953,11 +16929,11 @@ Avoid comparing your pace with others. Some people work on AI full-time. Others 
 
 Once you have a calm learning approach, the next step is choosing where to learn from. The next section looks at how to select learning resources that support long-term growth without adding noise.
 
-# Choosing the Right Learning Resources
+### Choosing the Right Learning Resources
 
 Learning Generative AI does not require following everything that appears online. What matters is choosing a small set of reliable resources and returning to them regularly. This keeps learning focused and stress-free.
 
-# Books That Explain Concepts Clearly
+#### Books That Explain Concepts Clearly
 
 Books are the best when you want depth and structured understanding. They help you slow down and think clearly about ideas that need time to settle.
 
@@ -16983,7 +16959,7 @@ Recommended books for deeper learning:
 
 You do not need to read many books. One good book read slowly is more valuable than many read quickly. Choose one that matches where you are in your learning journey, and work through it at your own pace.
 
-# Blogs Written by Practitioners
+#### Blogs Written by Practitioners
 
 Blogs written by people who build AI systems offer practical insights and real experience. They share what works, what does not, and why certain approaches succeed, while others fail.
 
@@ -17007,7 +16983,7 @@ Good blogs to follow:
 
 Reading an article occasionally is enough to stay informed. You do not need to read every post. When a topic interests you or connects to something you are building, read that article slowly and think about how it applies to your work.
 
-# YouTube Channels for Calm Learning
+#### YouTube Channels for Calm Learning
 
 YouTube is useful only when you choose the channels that explain ideas clearly and patiently. Avoid channels that promise you will master everything in ten minutes. Look for teachers who take time to explain concepts properly.
 
@@ -17031,7 +17007,7 @@ Recommended channels:
 
 Avoid watching everything. Pick one or two channels and follow them consistently. Watch the videos that connect to what you are currently learning or building. Skip the videos about the topics you do not need yet.
 
-# Official Documentation and Release Notes
+#### Official Documentation and Release Notes
 
 Official documentation helps you understand how tools are designed to work. It is especially useful when you are building something and need to know exactly what a function does or how to use a specific feature.
 
@@ -17123,11 +17099,9 @@ Till then, keep calm, and let us prompt Generative AI!
 
 <article epub:type="bodymatter">
 
-# CHAPTER 20
+## CHAPTER 20: Capstone Projects Using Generative AI
 
-# Capstone Projects Using Generative AI
-
-# Introduction
+### Introduction
 
 Imagine that you have just spent months training at a cooking school. You learned how to chop vegetables, prepare sauces, understand spices, plate dishes beautifully, and manage a kitchen under pressure. Now, on the final day, the instructor says: here is a full kitchen, here are the ingredients, and here is a menu. Cook the entire meal yourself.
 
@@ -17149,7 +17123,7 @@ This chapter is your transition from being a learner to an independent builder. 
 
 Ready to begin? Your final challenge starts now.
 
-# Structure
+### Structure
 
 In this chapter, we will cover the following topics:
 
@@ -17160,7 +17134,7 @@ In this chapter, we will cover the following topics:
 - Project 4: Multi-Agent Research Assistant with Structured Orchestration
 - Project 5: Enterprise AI Copilot for Internal Knowledge Base
 
-# Approaching the Projects
+### Approaching the Projects
 
 Before you jump into the first project, take a moment to understand how these capstone challenges are designed.
 
@@ -17174,7 +17148,7 @@ The projects are tagged with difficulty levels to help you plan your time.
 
 **Try this now:** Before reading any project, take a blank page and write down the top three concepts from this book that you feel most confident about and the top three that still feel unfamiliar. This self-assessment will help you choose which project to start with, and which chapters to revisit as you build.
 
-# Project 1: Intelligent Resume Analyzer with RAG
+### Project 1: Intelligent Resume Analyzer with RAG
 
 Difficulty: Beginner
 
@@ -17228,7 +17202,7 @@ This project simulates a real industry use case where Generative AI is used to a
 
 Now that you have designed a system that analyzes a single document against a specific requirement, the next project asks you to handle something different: answering open-ended customer questions using a stored knowledge base with confidence-based escalation.
 
-# Project 2: AI-Powered Customer Support Assistant with Semantic Search
+### Project 2: AI-Powered Customer Support Assistant with Semantic Search
 
 **Difficulty: Beginner**
 
@@ -17283,7 +17257,7 @@ This project reflects how modern companies are building intelligent support bots
 
 In the first two projects, you worked with a single type of document and a focused retrieval pipeline. The next project raises the challenge. You will handle multiple documents, add source citations, and give the user more control over how retrieval works.
 
-# Project 3: Multi-Document Insight Engine with Advanced Semantic Search
+### Project 3: Multi-Document Insight Engine with Advanced Semantic Search
 
 **Difficulty: Intermediate**
 
@@ -17342,7 +17316,7 @@ This project simulates how enterprises build internal document intelligence syst
 
 You have, now, built systems that retrieve and generate from stored documents. The next project shifts the challenge entirely. Instead of retrieval, you will focus on orchestration, where multiple AI agents collaborate to produce a structured research report.
 
-# Project 4: Multi-Agent Research Assistant with Structured Orchestration
+### Project 4: Multi-Agent Research Assistant with Structured Orchestration
 
 **Difficulty: Advanced**
 
@@ -17413,7 +17387,7 @@ You may define additional roles if required, but keep the architecture clean.
 
 You have now experienced orchestrating multiple AI agents toward a shared goal. The final project brings together everything you have learned across the entire book into one comprehensive enterprise-level application.
 
-# Project 5: Enterprise AI Copilot for Internal Knowledge Base
+### Project 5: Enterprise AI Copilot for Internal Knowledge Base
 
 **Difficulty: Advanced**
 
@@ -17476,7 +17450,7 @@ This project represents a real enterprise-level Generative AI application.
 
 <article epub:type="index">
 
-# Index
+## Index
 
 Symbols
 

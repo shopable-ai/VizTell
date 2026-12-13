@@ -2,8 +2,7 @@
 
 ![插图](assets/image_rsrcPEJ.jpg)
 
-MASTER CLAUDE CODE\
-IN 7 DAYS
+# MASTER CLAUDE CODE IN 7 DAYS
 
 From Beginner to AI-Powered Developer with Agentic Coding,\
 Prompt Engineering, Debugging, Testing, GitHub, Automation,\
@@ -21,7 +20,7 @@ Claude, Claude Code, GitHub, Git, VS Code, JavaScript, HTML, CSS, Node.js, and o
 
 The author and publisher are not responsible for errors, omissions, software changes, data loss, account issues, security incidents, or damages resulting from the use of the information in this book. You are responsible for reviewing code, protecting private information, testing projects, and following the rules of your school, workplace, platform, or organization.
 
-# Dedication
+## Dedication
 
 To every beginner who has ever looked at a blank code editor and wondered where to start.
 
@@ -29,103 +28,7 @@ This book is for you if you believe you can learn, build, improve, and grow one 
 
 You do not need to know everything before you begin. You only need a practical path, a patient mindset, and the discipline to keep reviewing what you build.
 
-Table of Content
-
-Dedication
-
-Preface
-
-Introduction
-
-Day 1
-
-Understanding Claude Code and Agentic
-
-Chapter 1: What Is Claude Code?
-
-Chapter 2: The Beginner's Mindset for Agentic Coding
-
-Chapter 3: Basic Developer Knowledge You Need First
-
-Day 2
-
-Setting Up Claude Code and Your Development Environment
-
-Chapter 4: Installing and Setting Up Claude Code
-
-Chapter 5: Learning the Claude Code Interface
-
-Chapter 6: Your First Coding Workflow with Claude Code
-
-Day 3
-
-Prompt Engineering for Claude Code
-
-Chapter 7: Prompt Engineering for Coding Beginners
-
-Chapter 8: Powerful Claude Code Prompt Templates
-
-Chapter 9: Project Instructions and CLAUDE.md
-
-Day 4
-
-Building Real Projects with Claude Code
-
-Chapter 10: Planning Your First Real App
-
-Chapter 11: Building a Task Manager App with Claude Code
-
-Chapter 12: Building a Simple Business Landing Page
-
-Day 5
-
-Debugging, Refactoring, and Testing
-
-Chapter 13: Debugging with Claude Code
-
-Chapter 15: Testing Your Code with Claude Code
-
-Day 6
-
-GitHub, Automation, Hooks, and Team Workflows
-
-Chapter 16: Using Git and GitHub with Claude Code
-
-Chapter 17: Claude Code and GitHub Automation
-
-Chapter 18: Automating Workflows with Hooks
-
-Chapter 19: Working with Subagents and Specialized AI Helpers
-
-Day 7
-
-Advanced Beginner Workflows and Capstone Projects
-
-Chapter 20: Connecting Claude Code to External Tools with MCP
-
-Chapter 21: Building a Full Beginner Project from Scratch
-
-Chapter 22: Capstone Project - AI-Powered Personal Productivity App
-
-Chapter 23: Becoming an AI-Powered Developer After 7 Days
-
-Conclusion
-
-A Quick Request from the Author
-
-Bonus Section
-
-Bonus 1: 100 Claude Code Prompts for Beginners
-
-Bonus 2: Claude Code Cheat Sheet
-
-Bonus 3: Real-World Project Ideas
-
-Bonus 4: Troubleshooting Guide
-
-Bonus 4: Troubleshooting Guide
-
-# Preface
+## Preface
 
 Software development is changing. For many years, beginners were told that the only way to become a developer was to memorize syntax first, struggle through errors alone, and slowly learn how real projects were organized after months of confusion. That path still teaches discipline, but it can also discourage people who have the curiosity to build but not yet the confidence to begin.
 
@@ -323,7 +226,7 @@ As you move into Chapter 1, keep the central rule in mind: use Claude Code as a 
 
 - Claude Code can help you build faster, but your judgment remains the most important part of the workflow.
 
-# Introduction
+## Introduction
 
 Software development is changing. For many years, beginners were told that the only way to build real software was to memorize syntax first, then slowly learn tools, then slowly learn how projects are organized, then eventually build something useful. That path still matters, but it is no longer the only way to begin. Claude Code gives you a new starting point: you can learn by building with an AI coding assistant that works inside your project, explains code, suggests plans, edits files with permission, runs checks, helps with errors, and supports real development workflows.
 
@@ -581,13 +484,13 @@ Key Takeaways
 
 • The best AI-powered developers keep human judgment, testing, and learning at the center of the workflow.
 
-# Day 1
+**Day 1**
 
-# Understanding Claude Code and Agentic
+**Understanding Claude Code and Agentic**
 
-# Chapter 1: What Is Claude Code?
+## Chapter 1: What Is Claude Code?
 
-## Chapter Overview
+### Chapter Overview
 
 Claude Code is one of the most important tools in the new generation of AI-assisted software development. It is not just a chatbot that gives coding suggestions. It is an agentic coding tool that can work inside a development environment, understand project files, help explain code, suggest changes, edit files, run commands, assist with debugging, write tests, and support real development workflows.
 
@@ -597,7 +500,7 @@ However, Claude Code is not magic. It does not remove the need to think. It does
 
 By the end of this chapter, you should understand Claude Code as a practical coding assistant that helps you build, debug, test, and improve projects while you remain the person in control.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective | What You Should Be Able to Do |
 |----|----|
@@ -609,7 +512,7 @@ By the end of this chapter, you should understand Claude Code as a practical cod
 | Recognize limitations | Explain what Claude Code cannot safely or reliably do without human review. |
 | Start safely | Prepare for a first simple Claude Code conversation inside a project. |
 
-## 1.1 Understanding Claude Code
+### 1.1 Understanding Claude Code
 
 Claude Code is an AI coding assistant designed to help with software development tasks. It allows a developer to work with Claude in a coding environment instead of only asking questions in a normal chat window. This means Claude Code can help with real project work, such as reading files, understanding project structure, suggesting changes, editing code, explaining errors, writing tests, and helping organize development tasks.
 
@@ -655,7 +558,7 @@ Claude Code helps beginners move from confusion to action. It turns coding from 
 | I do not know how to test my code. | Claude Code can suggest and write beginner-friendly tests. |
 | I am scared of breaking everything. | Claude Code can propose changes for review before applying them. |
 
-## 1.2 Claude AI vs. Claude Code
+### 1.2 Claude AI vs. Claude Code
 
 Claude AI and Claude Code are related, but they are not the same experience.
 
@@ -702,7 +605,7 @@ Figure 1.2 - Claude AI vs. Claude Code
 
 The best approach is not to choose one forever. A beginner can use both. Claude AI can help you learn concepts broadly. Claude Code can help you apply those concepts inside real projects.
 
-## 1.3 What Makes Claude Code Agentic
+### 1.3 What Makes Claude Code Agentic
 
 The word agentic means that the AI can do more than answer a single question. It can follow a goal, inspect context, decide steps, use tools, take actions with permission, observe results, and continue working toward a task.
 
@@ -751,7 +654,7 @@ Agentic coding is not about letting AI do everything. It is about giving AI a cl
 
 A beginner should never think, 'Claude Code will handle it all.' A better mindset is, 'Claude Code will help me understand, build, test, and improve while I remain responsible for the final decision.'
 
-## 1.4 How Claude Code Reads, Understands, and Edits Projects
+### 1.4 How Claude Code Reads, Understands, and Edits Projects
 
 A software project is usually made of many files and folders. Even a simple app may include HTML, CSS, JavaScript, package files, configuration files, documentation, test files, and images. Beginners often struggle because they do not know which file controls which part of the project.
 
@@ -841,7 +744,7 @@ Include:<br />
 
 This summary becomes part of your learning. You are not only receiving code. You are understanding the development process.
 
-## 1.5 What Claude Code Can Do for Beginners
+### 1.5 What Claude Code Can Do for Beginners
 
 Claude Code can support beginners in many practical ways. It can help you learn programming concepts, understand project files, build small apps, fix errors, improve design, write documentation, and test code.
 
@@ -862,7 +765,7 @@ Give me a simple development plan.</p></td>
 </tbody>
 </table>
 
-### Beginner Use Case 1: Understanding Code
+#### Beginner Use Case 1: Understanding Code
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -875,7 +778,7 @@ After the explanation, summarize the main idea of the file in five sentences.</p
 </tbody>
 </table>
 
-### Beginner Use Case 2: Building a Small Feature
+#### Beginner Use Case 2: Building a Small Feature
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -889,7 +792,7 @@ Do not edit until I approve your plan.</p></td>
 </tbody>
 </table>
 
-### Beginner Use Case 3: Debugging an Error
+#### Beginner Use Case 3: Debugging an Error
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -903,7 +806,7 @@ Do not change unrelated code.</p></td>
 </tbody>
 </table>
 
-### Beginner Use Case 4: Refactoring Messy Code
+#### Beginner Use Case 4: Refactoring Messy Code
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -917,7 +820,7 @@ Explain each change before applying it.</p></td>
 </tbody>
 </table>
 
-### Beginner Use Case 5: Writing Tests
+#### Beginner Use Case 5: Writing Tests
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -930,7 +833,7 @@ Use beginner-friendly language.</p></td>
 </tbody>
 </table>
 
-### Beginner Use Case 6: Creating Documentation
+#### Beginner Use Case 6: Creating Documentation
 
 <table class="class_sPC">
 <tbody class="class-0">
@@ -960,7 +863,7 @@ Include:<br />
 
 Claude Code is most useful when you use it as a teacher and assistant, not just as a code generator.
 
-## 1.6 What Claude Code Cannot Do
+### 1.6 What Claude Code Cannot Do
 
 Claude Code is powerful, but it has limits. Understanding these limits is one of the most important skills in agentic coding.
 
@@ -1008,11 +911,11 @@ Save only what you understand.</p></td>
 </tbody>
 </table>
 
-## 1.7 Common Myths About AI Coding
+### 1.7 Common Myths About AI Coding
 
 Many beginners have wrong ideas about AI coding tools. Some myths make people overtrust the AI. Other myths make people afraid to use it. A balanced view is better.
 
-### Myth 1: Claude Code means I do not need to learn programming.
+#### Myth 1: Claude Code means I do not need to learn programming.
 
 This is false. Claude Code can help you learn faster, but it cannot learn for you. If you do not understand basic ideas like files, functions, variables, errors, and testing, you will struggle to control the tool.
 
@@ -1025,7 +928,7 @@ This is false. Claude Code can help you learn faster, but it cannot learn for yo
 </tbody>
 </table>
 
-### Myth 2: AI-generated code is always correct.
+#### Myth 2: AI-generated code is always correct.
 
 This is false. AI-generated code can be useful, but it can also contain errors. Sometimes the code looks clean but does not handle edge cases. That is why testing and review matter.
 
@@ -1038,7 +941,7 @@ This is false. AI-generated code can be useful, but it can also contain errors. 
 </tbody>
 </table>
 
-### Myth 3: Only expert developers can use Claude Code.
+#### Myth 3: Only expert developers can use Claude Code.
 
 This is false. Beginners can use Claude Code, but they should use it differently from experts. A beginner should start with explanations, small edits, and guided projects.
 
@@ -1051,7 +954,7 @@ This is false. Beginners can use Claude Code, but they should use it differently
 </tbody>
 </table>
 
-### Myth 4: Claude Code can build any app from one prompt.
+#### Myth 4: Claude Code can build any app from one prompt.
 
 This is misleading. It may generate a starting point, but real software requires planning, testing, debugging, design decisions, and improvement.
 
@@ -1064,7 +967,7 @@ This is misleading. It may generate a starting point, but real software requires
 </tbody>
 </table>
 
-### Myth 5: If the app runs, the code is good.
+#### Myth 5: If the app runs, the code is good.
 
 This is false. An app can run and still have bad structure, security problems, poor performance, or hidden bugs.
 
@@ -1077,7 +980,7 @@ This is false. An app can run and still have bad structure, security problems, p
 </tbody>
 </table>
 
-### Myth 6: AI coding removes the need for debugging.
+#### Myth 6: AI coding removes the need for debugging.
 
 This is false. AI coding changes debugging, but it does not remove it. You will still see errors, but Claude Code can help explain them.
 
@@ -1090,7 +993,7 @@ This is false. AI coding changes debugging, but it does not remove it. You will 
 </tbody>
 </table>
 
-### Myth 7: Agentic coding is dangerous by default.
+#### Myth 7: Agentic coding is dangerous by default.
 
 This is incomplete. Agentic coding can be risky if used carelessly, but it can be helpful when used with boundaries, review, small steps, and approval gates.
 
@@ -1115,7 +1018,7 @@ This is incomplete. Agentic coding can be risky if used carelessly, but it can b
 
 Understanding these myths will help you use Claude Code with confidence instead of confusion.
 
-## 1.8 Practical Exercise: Your First Claude Code Conversation
+### 1.8 Practical Exercise: Your First Claude Code Conversation
 
 The goal of this exercise is not to build a full app yet. The goal is to start safely. You will practice asking Claude Code to explain a project and create a plan before making changes.
 
@@ -1130,7 +1033,7 @@ Start with a simple practice folder. If Claude Code is not installed yet, you ca
 | Terminal access         | Needed for command-based workflows.               |
 | Beginner mindset        | You are here to learn, not rush.                  |
 
-### Exercise Part 1: Create a Safe Practice Folder
+#### Exercise Part 1: Create a Safe Practice Folder
 
 Create a folder for practice. Name it something simple, such as:
 
@@ -1143,7 +1046,7 @@ Create a folder for practice. Name it something simple, such as:
 </tbody>
 </table>
 
-### Exercise Part 2: Start with Understanding
+#### Exercise Part 2: Start with Understanding
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -1159,7 +1062,7 @@ Give me a simple beginner workflow I can follow.</p></td>
 
 This prompt gives Claude Code your skill level, asks for safe usage, and clearly says not to edit files.
 
-### Exercise Part 3: Ask for a Project Plan
+#### Exercise Part 3: Ask for a Project Plan
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -1173,7 +1076,7 @@ Do not write the full code yet.</p></td>
 </tbody>
 </table>
 
-### Exercise Part 4: Ask for a First Small File
+#### Exercise Part 4: Ask for a First Small File
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -1186,7 +1089,7 @@ After creating it, explain every section of the file in beginner-friendly langua
 </tbody>
 </table>
 
-### Exercise Part 5: Ask for a Change Summary
+#### Exercise Part 5: Ask for a Change Summary
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -1214,7 +1117,7 @@ This is one of the most useful habits in the entire book. A change summary helps
 | Asked for a change summary                |           |
 | Reviewed the output before moving forward |           |
 
-### Reflection Questions
+#### Reflection Questions
 
 • What did Claude Code explain clearly?
 
@@ -1228,7 +1131,7 @@ This is one of the most useful habits in the entire book. A change summary helps
 
 These questions matter because agentic coding is not only about faster development. It is also about better learning.
 
-## 1.9 In Summary
+### 1.9 In Summary
 
 Claude Code is an agentic coding assistant that helps developers work with real software projects. It can explain files, inspect project structure, suggest plans, edit code with permission, help debug errors, write tests, and support practical development workflows.
 
@@ -1240,7 +1143,7 @@ The most important idea in this chapter is control. Claude Code can be powerful,
 
 Agentic coding does not remove the developer. It upgrades the developer's workflow. You remain the decision-maker, reviewer, tester, and learner.
 
-## Key Takeaways
+### Key Takeaways
 
 • Claude Code is an AI coding assistant designed to support real software development workflows.
 
@@ -1254,7 +1157,7 @@ Agentic coding does not remove the developer. It upgrades the developer's workfl
 
 • The safest beginner workflow is to ask for a plan first, approve small edits, run the project, and ask for a change summary.
 
-## Chapter 1 Review
+### Chapter 1 Review
 
 This chapter introduced Claude Code as a practical tool for beginner developers who want to learn by building. You learned that Claude Code is not just a chatbot and not just a code generator. It is an agentic coding assistant that can support real development tasks when used with clear instructions and careful review.
 
@@ -1271,7 +1174,7 @@ You also learned that Claude Code is powerful because it can work with project c
 | 1.7 | AI coding myths can lead to overtrust or fear. |
 | 1.8 | A safe first conversation starts with explanation, planning, and small steps. |
 
-## Practical Exercise
+### Practical Exercise
 
 Create a beginner Claude Code usage plan for yourself. Fill in the following template:
 
@@ -1300,7 +1203,7 @@ Create a beginner Claude Code usage plan for yourself. Fill in the following tem
 </tbody>
 </table>
 
-### Sample Answer
+#### Sample Answer
 
 <table class="class_s1XX">
 <tbody class="class-0">
@@ -1335,13 +1238,13 @@ Build one small feature each day and understand every change before moving forwa
 </tbody>
 </table>
 
-# Chapter 2: The Beginner's Mindset for Agentic Coding
+## Chapter 2: The Beginner's Mindset for Agentic Coding
 
 Chapter 1 introduced Claude Code as an agentic coding assistant that can help read a project, explain files, suggest plans, edit code with permission, and support real development workflows. Chapter 2 turns that understanding into a beginner mindset. Before you install tools, write prompts, or build projects, you need to know how to think when working with an AI coding agent.
 
 The purpose of this chapter is not to teach every programming concept. The purpose is to help you approach agentic coding with the right habits: start small, describe goals clearly, break ideas into tasks, ask for explanation, review plans, test output, and keep responsibility where it belongs.
 
-## Chapter Overview
+### Chapter Overview
 
 Many beginners believe they must become expert programmers before they can use AI coding tools. That belief is no longer accurate. Claude Code can help beginners learn through guided practice, but it works best when the beginner understands how to collaborate with it. The tool is powerful, but the mindset matters more than the tool.
 
@@ -1351,7 +1254,7 @@ A syntax-first beginner asks, 'What code should I type?' A task-first beginner a
 
 By the end of this chapter, you will know how to think like a beginner AI-powered developer. You will understand why you do not need to be an expert to start, how AI changes the learning process, how to break ideas into tasks, how to maintain a healthy human-AI relationship, and how to avoid common beginner mistakes.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective | What You Should Be Able to Do |
 |----|----|
@@ -1363,7 +1266,7 @@ By the end of this chapter, you will know how to think like a beginner AI-powere
 | Avoid mistakes | Identify common beginner errors when using AI coding tools. |
 | Practice planning | Turn one app idea into a structured task list with safe Claude Code prompts. |
 
-## 2.1 Why You Do Not Need to Be an Expert to Start
+### 2.1 Why You Do Not Need to Be an Expert to Start
 
 You do not need to be an expert programmer before you begin using Claude Code. You do need patience, curiosity, and the willingness to review what the AI suggests. The beginner does not have to know every syntax rule before starting, but the beginner must be willing to ask questions and learn from the answers.
 
@@ -1402,7 +1305,7 @@ A beginner does not need to know everything before starting. A beginner needs to
 </tbody>
 </table>
 
-## 2.2 How AI Changes the Way Beginners Learn to Code
+### 2.2 How AI Changes the Way Beginners Learn to Code
 
 AI changes beginner learning because it makes coding more interactive. Instead of reading an explanation and hoping it applies to your project, you can ask Claude Code to explain your actual files. Instead of guessing what an error means, you can ask Claude Code to interpret the error in the context of your project. Instead of copying a random solution from the internet, you can ask for a fix that matches your current code.
 
@@ -1437,7 +1340,7 @@ The danger is that a fast feedback loop can become fast dependency. If you use C
 
 The best beginner mindset is not, 'AI will code for me.' The best mindset is, 'AI will help me understand what I am building and help me make better progress.'
 
-## 2.3 Thinking in Tasks Instead of Just Syntax
+### 2.3 Thinking in Tasks Instead of Just Syntax
 
 Many beginners think coding is mainly about remembering syntax. Syntax is important, but software development is not only syntax. Software development is the process of turning goals into working behavior. A goal might be to create a login form, save a task, show a list, validate an email address, connect to an API, or display a dashboard.
 
@@ -1482,7 +1385,7 @@ Do not start with 'write the code.' Start with 'understand the task.' Good agent
 </tbody>
 </table>
 
-## 2.4 How to Break Big Ideas into Small Coding Requests
+### 2.4 How to Break Big Ideas into Small Coding Requests
 
 A big idea is exciting, but it can confuse both the beginner and the AI. If you ask Claude Code to build a complete application from one instruction, you may get a large output that is difficult to understand, difficult to test, and difficult to fix. Small requests produce better learning and safer code.
 
@@ -1525,7 +1428,7 @@ A beginner should avoid starting with login systems, payment systems, complex da
 | Make a full authentication system. | Explain what authentication would require before coding. |
 | Deploy everything to production. | Run the app locally and document the steps. |
 
-## 2.5 Understanding the Human-AI Developer Relationship
+### 2.5 Understanding the Human-AI Developer Relationship
 
 Claude Code is not your boss, and it is not your employee in the normal human sense. It is a tool that can reason, suggest, edit, and explain within the limits of the context you provide. The human-AI developer relationship works best when the human defines the goal and the AI assists with the path.
 
@@ -1569,7 +1472,7 @@ Claude Code can accelerate your work, but it should not own your judgment. The h
 </tbody>
 </table>
 
-## 2.6 Mistakes Beginners Make with AI Coding Tools
+### 2.6 Mistakes Beginners Make with AI Coding Tools
 
 AI coding tools can help beginners make progress quickly, but they can also amplify beginner mistakes. The most common mistakes come from vague instructions, oversized requests, blind trust, weak testing, and failure to ask for explanations.
 
@@ -1621,7 +1524,7 @@ When something fails, do not ask Claude Code to guess blindly. Provide the actio
 </tbody>
 </table>
 
-## 2.7 Practical Exercise: Turning an App Idea into Coding Tasks
+### 2.7 Practical Exercise: Turning an App Idea into Coding Tasks
 
 The goal of this exercise is to practice the beginner mindset for agentic coding. You will start with a big app idea and break it into small, safe coding requests. You do not need to write code in this exercise. The purpose is to learn how to think before coding begins.
 
@@ -1684,7 +1587,7 @@ Before editing files, explain:<br />
 </tbody>
 </table>
 
-### Beginner Planning Worksheet
+#### Beginner Planning Worksheet
 
 <table class="class_sKU">
 <tbody class="class-0">
@@ -1719,7 +1622,7 @@ Complete this worksheet before starting any real project in the next chapters. I
 
 When your first feature works, ask Claude Code to summarize what changed and what you learned. That summary becomes part of your developer notes.
 
-## 2.8 In Summary
+### 2.8 In Summary
 
 The beginner's mindset for agentic coding is built on confidence, control, and curiosity. You do not need to be an expert before starting with Claude Code, but you do need to work carefully. Claude Code can explain, plan, suggest, edit, debug, and summarize, but you must still guide the work and verify the result.
 
@@ -1731,7 +1634,7 @@ Large ideas should be broken into small coding requests. A complete app is too m
 
 Finally, remember the human-AI developer relationship. Claude Code assists, but you decide. Claude Code suggests, but you review. Claude Code can generate, but you test. The goal is not to become dependent on AI. The goal is to become an AI-powered developer who builds with better guidance and stronger habits.
 
-## Key Takeaways
+### Key Takeaways
 
 • You do not need to be an expert programmer before you start using Claude Code.
 
@@ -1747,7 +1650,7 @@ Finally, remember the human-AI developer relationship. Claude Code assists, but 
 
 • A safe beginner workflow is: plan, approve, edit small, test, summarize, and learn.
 
-## Chapter 2 Review
+### Chapter 2 Review
 
 This chapter prepared you to use Claude Code with the right mindset. You learned that beginners can start without expert-level programming knowledge, but they must use clear instructions, small tasks, and careful review. You also learned that AI can change the learning process by turning coding into a guided, interactive workflow.
 
@@ -1763,7 +1666,7 @@ The central lesson is simple: do not ask Claude Code to replace your thinking. A
 | 2.6 | Common mistakes can be avoided with clear prompts, small scope, and verification. |
 | 2.7 | A beginner can turn one app idea into a practical coding task plan before writing code. |
 
-## Practical Exercise
+### Practical Exercise
 
 Create your own task breakdown for an app idea. Choose one simple idea, then fill in the template below. Do not choose a large platform or a complex system. Choose something you can build step by step.
 
@@ -1810,11 +1713,11 @@ Create your own task breakdown for an app idea. Choose one simple idea, then fil
 | Did I define how to test the result?                    |        |
 | Did I define what Claude Code should not do yet?        |        |
 
-# Chapter 3: Basic Developer Knowledge You Need First
+## Chapter 3: Basic Developer Knowledge You Need First
 
 Chapter 1 introduced Claude Code as an AI coding partner. Chapter 2 showed the mindset beginners need for agentic coding. This chapter gives you the basic developer knowledge required before Claude Code starts creating, editing, and testing project files.
 
-## Chapter Overview
+### Chapter Overview
 
 Claude Code can help you build projects faster, but it works best when you understand the basic pieces of a software project. A beginner does not need to become an expert before starting. However, you should understand what files and folders are, what a code editor does, why the terminal matters, what command-line commands are used for, how programming languages fit together, how frontend, backend, and databases relate, and why Git and GitHub are important.
 
@@ -1822,7 +1725,7 @@ This chapter is the foundation layer for the rest of the book. Later, when you a
 
 Think of this chapter as a developer orientation. You are learning the names of the tools, the purpose of the files, and the flow of a basic project. Once those pieces make sense, Claude Code becomes much easier to control.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective | What You Should Be Able to Do |
 |----|----|
@@ -1835,7 +1738,7 @@ Think of this chapter as a developer orientation. You are learning the names of 
 | Understand Git and GitHub | Explain how version control and online repositories support safe development |
 | Set up a practice folder | Create a simple project folder that Claude Code can help inspect and improve |
 
-## 3.1 Understanding Files and Folders
+### 3.1 Understanding Files and Folders
 
 A software project is stored inside files and folders. A file contains information. A folder organizes files. This sounds simple, but it is one of the most important ideas in software development. When Claude Code works inside a project, it needs to understand where files live, how they connect, and which files should be changed for a particular task.
 
@@ -1882,7 +1785,7 @@ Before asking Claude Code to change a project, first ask it to explain the folde
 </tbody>
 </table>
 
-## 3.2 What a Code Editor Does
+### 3.2 What a Code Editor Does
 
 A code editor is the tool you use to open, read, write, and organize code files. It is different from a normal writing app because it is designed for programming. A good code editor can highlight syntax, show folders, detect errors, format code, open terminals, install extensions, and help you move around the project quickly.
 
@@ -1931,7 +1834,7 @@ Claude Code may create or modify files, but the code editor is where you inspect
 </tbody>
 </table>
 
-## 3.3 What the Terminal Is Used For
+### 3.3 What the Terminal Is Used For
 
 The terminal is a text-based control panel for your computer and your project. Instead of clicking buttons, you type commands. Developers use the terminal to open folders, create files, install packages, run apps, execute tests, check Git status, and read error messages.
 
@@ -1979,7 +1882,7 @@ Understand before running. If a command changes files, installs dependencies, de
 </tbody>
 </table>
 
-## 3.4 Basic Command-Line Concepts
+### 3.4 Basic Command-Line Concepts
 
 You do not need to memorize hundreds of commands before using Claude Code. You only need to understand a small set of command-line concepts. The most important concept is location. The terminal always has a current folder. Commands usually affect the current folder or files inside it. If you run a command in the wrong folder, it may fail or affect the wrong project.
 
@@ -2026,7 +1929,7 @@ Different operating systems may use slightly different commands. For example, ma
 
 A beginner should treat command-line learning as a gradual process. Learn the commands you actually use. Do not try to memorize every command in advance. When you see a new command, ask what it does, why it is needed, and what risk it carries.
 
-## 3.5 Understanding Programming Languages
+### 3.5 Understanding Programming Languages
 
 A programming language is a way to give instructions to a computer. Different languages are useful for different tasks. HTML describes the structure of a web page. CSS controls how the page looks. JavaScript adds behavior in the browser and can also run on servers through Node.js. Python is often used for automation, data work, scripting, web applications, and AI-related tasks.
 
@@ -2067,7 +1970,7 @@ Do not ask Claude Code to change a language you do not understand at all. First 
 </tbody>
 </table>
 
-## 3.6 Understanding Frontend, Backend, and Databases
+### 3.6 Understanding Frontend, Backend, and Databases
 
 Many software projects are made of layers. The frontend is the part the user sees and interacts with. The backend is the server-side logic that handles rules, security, data processing, and communication. The database stores information so the app can remember it later. An API is a structured way for the frontend and backend to communicate.
 
@@ -2113,7 +2016,7 @@ Beginner projects should grow in layers. Start with the smallest useful frontend
 </tbody>
 </table>
 
-## 3.7 What Git and GitHub Are Used For
+### 3.7 What Git and GitHub Are Used For
 
 Git is a version control tool. It helps track changes in your project over time. GitHub is an online platform that can host Git repositories, help with collaboration, and support workflows such as issues, branches, pull requests, and code reviews. Git and GitHub are related, but they are not the same thing.
 
@@ -2170,15 +2073,15 @@ Git protects your learning only when you use it deliberately. Commit small, revi
 </tbody>
 </table>
 
-## 3.8 Practical Exercise: Set Up a Simple Project Folder
+### 3.8 Practical Exercise: Set Up a Simple Project Folder
 
 The purpose of this exercise is to create a safe beginner project folder that you can use throughout the next chapters. You are not building a complex application yet. You are preparing a clean workspace that Claude Code can inspect, explain, and improve.
 
-### Exercise Goal
+#### Exercise Goal
 
 Create a simple project folder with a few beginner-friendly files, then practice asking Claude Code to explain the folder before making changes.
 
-### What You Will Create
+#### What You Will Create
 
 | Item                | Purpose                                  |
 |---------------------|------------------------------------------|
@@ -2190,7 +2093,7 @@ Create a simple project folder with a few beginner-friendly files, then practice
 | docs/notes.md       | Beginner notes and learning reminders    |
 | assets/             | Folder for images or other project files |
 
-### Step 1: Create the Main Folder
+#### Step 1: Create the Main Folder
 
 Create a folder named claude-code-basics. This will be your practice project. You can create it manually in your file explorer or through the terminal.
 
@@ -2205,7 +2108,7 @@ Before giving commands, explain what each command does.</p></td>
 </tbody>
 </table>
 
-### Step 2: Add Basic Files
+#### Step 2: Add Basic Files
 
 Inside the folder, create these files: index.html, styles.css, script.js, and README.md. Also create two folders named docs and assets. Inside docs, create notes.md. At this stage, the files can be mostly empty. The goal is to understand structure.
 
@@ -2226,7 +2129,7 @@ After creating them, explain what each one is for.</p></td>
 </tbody>
 </table>
 
-### Step 3: Ask Claude Code to Inspect the Folder
+#### Step 3: Ask Claude Code to Inspect the Folder
 
 Once the folder exists, ask Claude Code to explain it. Do not ask for a full app yet. Begin with understanding.
 
@@ -2242,7 +2145,7 @@ Do not edit anything until I approve the plan.</p></td>
 </tbody>
 </table>
 
-### Step 4: Add a Very Small Page
+#### Step 4: Add a Very Small Page
 
 After reviewing the plan, ask Claude Code to create a small HTML page and connect it to the CSS and JavaScript files. Keep the feature small enough that you can understand it.
 
@@ -2260,7 +2163,7 @@ After the edit, summarize every file changed and explain how to test the page in
 </tbody>
 </table>
 
-### Step 5: Review and Test
+#### Step 5: Review and Test
 
 Open the page in a browser. Click any button Claude Code added. Read the files inside your editor. Then ask for a change summary.
 
@@ -2279,7 +2182,7 @@ Include:<br />
 </tbody>
 </table>
 
-### Exercise Checklist
+#### Exercise Checklist
 
 | Step                                                     | Completed |
 |----------------------------------------------------------|-----------|
@@ -2292,7 +2195,7 @@ Include:<br />
 | Asked for a change summary                               |           |
 | Understood what changed before moving on                 |           |
 
-### Reflection Questions
+#### Reflection Questions
 
 \- Which file was easiest to understand?
 
@@ -2304,7 +2207,7 @@ Include:<br />
 
 \- What is the smallest improvement you want to make next?
 
-## 3.9 In Summary
+### 3.9 In Summary
 
 Claude Code becomes more useful when you understand the basic tools and structures of software development. You do not need to be an expert, but you should know what a project folder is, what files and folders do, how a code editor supports your work, why the terminal matters, and how basic commands help you run and inspect a project.
 
@@ -2316,7 +2219,7 @@ Finally, you learned that Git tracks project history and GitHub hosts repositori
 
 The main lesson is simple: learn enough developer vocabulary to stay in control. Claude Code can help you move faster, but these basics help you understand what it is doing.
 
-## Key Takeaways
+### Key Takeaways
 
 \- A project folder is the main workspace where files, folders, code, assets, and documentation live.
 
@@ -2334,7 +2237,7 @@ The main lesson is simple: learn enough developer vocabulary to stay in control.
 
 \- Beginners should ask Claude Code to explain, plan, and summarize before approving broad changes.
 
-## Chapter 3 Review
+### Chapter 3 Review
 
 This chapter gave you the practical developer foundation needed before moving deeper into Claude Code workflows. You learned the basic meaning of project structure, editors, terminals, commands, languages, application layers, Git, and GitHub.
 
@@ -2349,7 +2252,7 @@ This chapter gave you the practical developer foundation needed before moving de
 | 3.7 | Git tracks change history, while GitHub hosts and shares repositories |
 | 3.8 | A simple project folder gives Claude Code a safe practice environment |
 
-## Practical Exercise
+### Practical Exercise
 
 Use the following template to document your first basic developer setup. This becomes your personal reference before you move into installation and deeper Claude Code workflows.
 
@@ -2384,7 +2287,7 @@ Use the following template to document your first basic developer setup. This be
 </tbody>
 </table>
 
-### Sample Answer
+#### Sample Answer
 
 <table class="class_s3NC">
 <tbody class="class-0">
@@ -2428,15 +2331,15 @@ Please inspect this folder and explain every file before editing anything.</p></
 </tbody>
 </table>
 
-# Day 2
+**Day 2**
 
-# Setting Up Claude Code and Your Development Environment
+**Setting Up Claude Code and Your Development Environment**
 
-Chapter 4: Installing and Setting Up Claude Code
+## Chapter 4: Installing and Setting Up Claude Code
 
 Day 1 explained what Claude Code is, how agentic coding works, and what basic developer knowledge a beginner needs before starting. Day 2 moves from understanding into setup. In this chapter, you prepare the environment where Claude Code can actually help you inspect projects, ask questions, make small edits, and begin safe coding practice.
 
-## Chapter Overview
+### Chapter Overview
 
 Installing Claude Code is more than running one command. For a beginner, setup is the first real step into agentic coding. You need a working terminal, a supported account, the correct installer for your operating system, a project folder, and a clear understanding of what Claude Code is allowed to access.
 
@@ -2444,7 +2347,7 @@ This chapter walks you through the setup process in a beginner-friendly way. You
 
 The goal is not to turn you into a system administrator. The goal is to help you create a clean, safe, and repeatable setup so that every future chapter can focus on building real projects instead of fighting the environment.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective                   |
 |-----------------------------|
@@ -2460,7 +2363,7 @@ The goal is not to turn you into a system administrator. The goal is to help you
 
 Figure 4.1 - Claude Code Setup Path
 
-## 4.1 System Requirements
+### 4.1 System Requirements
 
 Before installing Claude Code, you should make sure your computer is ready for a terminal-based coding workflow. Claude Code can be used through several surfaces, but this book focuses on the terminal workflow because it gives beginners a clear view of what is happening inside the project.
 
@@ -2501,7 +2404,7 @@ Do not install developer tools inside a random folder and do not launch Claude C
 </tbody>
 </table>
 
-## 4.2 Creating or Accessing Your Claude Account
+### 4.2 Creating or Accessing Your Claude Account
 
 Claude Code requires authentication. This means Claude Code needs to know which account, team, Console workspace, or cloud provider configuration you are using before it can run sessions.
 
@@ -2552,7 +2455,7 @@ Never paste passwords, OAuth tokens, API keys, organization secrets, or cloud cr
 </tbody>
 </table>
 
-## 4.3 Installing Claude Code
+### 4.3 Installing Claude Code
 
 Claude Code installation depends on your operating system and preferred package manager. The official quickstart currently presents native install as the recommended option, with Homebrew and WinGet also listed as supported installation paths. The exact commands may change over time, so a publisher-ready book should always tell readers to verify the latest official documentation before installing.
 
@@ -2637,7 +2540,7 @@ Copy installation commands exactly, but copy them from the current official docu
 </tbody>
 </table>
 
-## 4.4 Opening Claude Code from the Terminal
+### 4.4 Opening Claude Code from the Terminal
 
 After installation, the main command you need is simple: claude. You run this command from your terminal. On first use, Claude Code may open a browser window for login. After login, you can start sessions inside your project folders.
 
@@ -2703,7 +2606,7 @@ Please inspect this project folder and explain:<br />
 </tbody>
 </table>
 
-## 4.5 Connecting Claude Code to Your Project Folder
+### 4.5 Connecting Claude Code to Your Project Folder
 
 Connecting Claude Code to your project is not a special button. It happens through the folder where you launch it. If you open the terminal in a folder called my-task-app and run claude there, Claude Code treats that folder as the current project context.
 
@@ -2759,7 +2662,7 @@ A clean project folder is a safety boundary. The clearer the folder, the easier 
 </tbody>
 </table>
 
-## 4.6 Understanding Permissions and Safe Access
+### 4.6 Understanding Permissions and Safe Access
 
 Claude Code is agentic, which means it can do more than answer questions. It can inspect files, suggest edits, run commands, and help complete development tasks. Because of that power, permissions are one of the most important setup topics for beginners.
 
@@ -2811,7 +2714,7 @@ Never approve a command just because Claude Code suggested it. Read the command,
 </tbody>
 </table>
 
-## 4.7 Fixing Common Installation Problems
+### 4.7 Fixing Common Installation Problems
 
 Installation problems are normal. They do not mean you are bad at coding. They usually mean one of four things: the command was run in the wrong shell, the tool was not added to PATH, authentication did not complete correctly, or the environment is missing something Claude Code expects.
 
@@ -2881,17 +2784,17 @@ The exact error message matters. Copy the real message instead of saying “it i
 </tbody>
 </table>
 
-## 4.8 Practical Exercise: Install and Launch Claude Code
+### 4.8 Practical Exercise: Install and Launch Claude Code
 
 The goal of this exercise is to complete a safe first launch. You will confirm your setup, choose the right installation command, log in, create a practice folder, launch Claude Code from that folder, and ask your first project-context question.
 
 Do not rush this exercise. A clean setup now will make the rest of the book easier.
 
-### Exercise Goal
+#### Exercise Goal
 
 Install Claude Code using the official setup path for your operating system and launch it inside a simple practice project folder.
 
-### Part 1: Prepare Your Environment
+#### Part 1: Prepare Your Environment
 
 <table class="class_s3WJ">
 <tbody class="class-0">
@@ -2909,7 +2812,7 @@ Install Claude Code using the official setup path for your operating system and 
 </tbody>
 </table>
 
-### Part 2: Install Claude Code
+#### Part 2: Install Claude Code
 
 Use the official command for your operating system. If your book copy is being read months after publication, verify the current official docs before running installation commands.
 
@@ -2929,7 +2832,7 @@ curl -fsSL https://claude.ai/install.cmd -o install.cmd &amp;&amp; install.cmd &
 </tbody>
 </table>
 
-### Part 3: Create a Practice Folder
+#### Part 3: Create a Practice Folder
 
 <table class="class_s3WJ">
 <tbody class="class-0">
@@ -2941,7 +2844,7 @@ cd claude-code-practice<br />
 </tbody>
 </table>
 
-### Part 4: Launch Claude Code
+#### Part 4: Launch Claude Code
 
 <table class="class_s3WJ">
 <tbody class="class-0">
@@ -2954,7 +2857,7 @@ cd claude-code-practice<br />
 
 Complete the login flow if prompted. If a browser opens, sign in. If you are given a URL or code, follow the terminal instructions carefully.
 
-### Part 5: Ask a Safe First Question
+#### Part 5: Ask a Safe First Question
 
 First Safe Prompt
 
@@ -2970,7 +2873,7 @@ First show me a safe beginner workflow for using Claude Code in this practice pr
 </tbody>
 </table>
 
-### Part 6: Verify Your Setup
+#### Part 6: Verify Your Setup
 
 | Verification Step                                       |
 |---------------------------------------------------------|
@@ -2982,7 +2885,7 @@ First show me a safe beginner workflow for using Claude Code in this practice pr
 | I did not approve file edits before understanding them. |
 | I know how to exit the session.                         |
 
-### Reflection Questions
+#### Reflection Questions
 
 Which operating system and terminal did you use?
 
@@ -2996,7 +2899,7 @@ What did Claude Code say it could do in that folder?
 
 What permission rule will you follow before allowing edits?
 
-## 4.9 In Summary
+### 4.9 In Summary
 
 Installing and setting up Claude Code is the foundation for everything else in this book. You learned that setup involves more than running a command. It includes checking your system, preparing a terminal, using the correct installation path, authenticating with the right account, launching Claude Code from the correct project folder, and understanding permission boundaries.
 
@@ -3006,7 +2909,7 @@ You also learned that installation problems are normal. Instead of panicking, id
 
 In the next chapter, you will learn the Claude Code interface and workflow in more detail. Now that the tool is installed and launched, you are ready to start using it inside real beginner projects.
 
-## Key Takeaways
+### Key Takeaways
 
 - Claude Code setup requires a terminal or command prompt, a project folder, internet access, and a supported account.
 
@@ -3022,7 +2925,7 @@ In the next chapter, you will learn the Claude Code interface and workflow in mo
 
 - Use /doctor or claude doctor when troubleshooting setup and configuration issues.
 
-## Chapter 4 Review
+### Chapter 4 Review
 
 This chapter moved Day 2 from theory into setup. You prepared for Claude Code, learned the official installation paths, connected account access, launched from the terminal, connected Claude Code to a project folder, and studied permission safety. The strongest setup is not the fastest setup. It is the setup you can understand, repeat, and troubleshoot.
 
@@ -3037,7 +2940,7 @@ This chapter moved Day 2 from theory into setup. You prepared for Claude Code, l
 | 4.7     |
 | 4.8     |
 
-## Practical Setup Worksheet
+### Practical Setup Worksheet
 
 <table class="class_s4EE">
 <tbody class="class-0">
@@ -3068,13 +2971,13 @@ This chapter moved Day 2 from theory into setup. You prepared for Claude Code, l
 </tbody>
 </table>
 
-# Chapter 5: Learning the Claude Code Interface
+## Chapter 5: Learning the Claude Code Interface
 
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
-## Chapter 4 prepared the installation path: system readiness, account access, launching Claude Code, connecting it to a project folder, and handling permissions safely. Chapter 5 moves from setup into daily use. You will learn how to interact with Claude Code inside a project, ask better questions, let it inspect files responsibly, approve or reject suggested changes, run commands safely, and review work before accepting it.
+Chapter 4 prepared the installation path: system readiness, account access, launching Claude Code, connecting it to a project folder, and handling permissions safely. Chapter 5 moves from setup into daily use. You will learn how to interact with Claude Code inside a project, ask better questions, let it inspect files responsibly, approve or reject suggested changes, run commands safely, and review work before accepting it.
 
-## Chapter Overview
+### Chapter Overview
 
 A tool becomes useful only when you know how to operate it. Claude Code can live inside a terminal, connect to a project folder, read relevant files, propose edits, run commands when permitted, and help you move through a coding task. For a beginner, the interface is not just the screen you see. It is the workflow you follow: ask, inspect, plan, approve, verify, and review.
 
@@ -3082,7 +2985,7 @@ This chapter teaches the working rhythm of Claude Code. You will learn how to be
 
 The goal is to make you comfortable without making you careless. By the end of this chapter, you should know how to use the Claude Code interface as a guided development environment rather than a place where you blindly approve whatever the AI suggests.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective                    |
 |------------------------------|
@@ -3098,7 +3001,7 @@ The goal is to make you comfortable without making you careless. By the end of t
 
 Figure 5.1 - Claude Code Interface Workflow
 
-## 5.1 Understanding the Claude Code Workflow
+### 5.1 Understanding the Claude Code Workflow
 
 The Claude Code workflow is the repeatable path you follow when working inside a project. A beginner should not treat Claude Code as a place to throw random commands. It should be used as a structured assistant that helps you understand the project, plan a small change, make the change only after review, and verify the result.
 
@@ -3139,7 +3042,7 @@ Treat every Claude Code session as a controlled workflow. Start with understandi
 </tbody>
 </table>
 
-## 5.2 Asking Questions Inside a Project
+### 5.2 Asking Questions Inside a Project
 
 Asking questions inside a project is different from asking general programming questions. A general question asks for broad knowledge. A project-aware question asks Claude to use the actual project structure, files, dependencies, and existing patterns before answering.
 
@@ -3198,7 +3101,7 @@ Beginner Question Bank
 </tbody>
 </table>
 
-## 5.3 Letting Claude Read Your Project Files
+### 5.3 Letting Claude Read Your Project Files
 
 Claude Code becomes powerful when it can inspect the project instead of guessing. File reading helps Claude understand existing structure, naming patterns, dependencies, tests, documentation, and the relationship between files. But file reading should still be purposeful.
 
@@ -3241,7 +3144,7 @@ Do not keep sensitive secrets, passwords, production tokens, private keys, or co
 </tbody>
 </table>
 
-## 5.4 Approving or Rejecting Suggested Changes
+### 5.4 Approving or Rejecting Suggested Changes
 
 One of the most important parts of the Claude Code interface is the decision point where Claude proposes an edit or action and you decide whether to approve it. This is where the beginner becomes responsible. The AI can propose. You decide.
 
@@ -3301,7 +3204,7 @@ Approval is not a button you press because Claude sounds confident. Approval mea
 </tbody>
 </table>
 
-## 5.5 Running Commands Safely
+### 5.5 Running Commands Safely
 
 Claude Code can help run development commands when permitted. Commands are powerful because they can install packages, start servers, run tests, format code, search files, build projects, and inspect errors. Commands are also risky because some commands modify files, delete data, change dependencies, or affect your system.
 
@@ -3365,7 +3268,7 @@ If a command includes delete, remove, force, hard reset, recursive deletion, adm
 </tbody>
 </table>
 
-## 5.6 Reviewing Claude’s Work Before Accepting It
+### 5.6 Reviewing Claude’s Work Before Accepting It
 
 Review is the difference between using Claude Code as a professional assistant and using it as a risky shortcut. Every useful coding workflow should end with evidence. Evidence may include changed file names, a plain-English summary, a diff, test results, error output, screenshots, or a manual checklist.
 
@@ -3416,15 +3319,15 @@ Never accept work only because it looks long or impressive. Accept work because 
 </tbody>
 </table>
 
-## 5.7 Practical Exercise: Ask Claude to Explain a Project Folder
+### 5.7 Practical Exercise: Ask Claude to Explain a Project Folder
 
 This exercise helps you practice the safest first use of the Claude Code interface: asking for explanation without editing files. You will use Claude Code as a project guide, not a code generator.
 
-### Exercise Goal
+#### Exercise Goal
 
 Ask Claude Code to inspect a simple project folder and explain its structure, important files, run commands, and safe first steps without making any changes.
 
-### What You Need
+#### What You Need
 
 | Item                  |
 |-----------------------|
@@ -3434,7 +3337,7 @@ Ask Claude Code to inspect a simple project folder and explain its structure, im
 | Code editor           |
 | No sensitive secrets  |
 
-### Exercise Part 1: Open the Correct Folder
+#### Exercise Part 1: Open the Correct Folder
 
 Start From Your Project Folder
 
@@ -3455,7 +3358,7 @@ claude<br />
 </tbody>
 </table>
 
-### Exercise Part 2: Ask for Folder Explanation Only
+#### Exercise Part 2: Ask for Folder Explanation Only
 
 Project Explanation Prompt
 
@@ -3476,7 +3379,7 @@ Include:<br />
 </tbody>
 </table>
 
-### Exercise Part 3: Ask for a Beginner Learning Path
+#### Exercise Part 3: Ask for a Beginner Learning Path
 
 Learning Path Prompt
 
@@ -3495,7 +3398,7 @@ Do not edit any files.<br />
 </tbody>
 </table>
 
-### Exercise Part 4: Ask for Safe Next Steps
+#### Exercise Part 4: Ask for Safe Next Steps
 
 Safe Next Step Prompt
 
@@ -3514,7 +3417,7 @@ Do not edit files yet.<br />
 </tbody>
 </table>
 
-### Exercise Checklist
+#### Exercise Checklist
 
 | Step                                                          |
 |---------------------------------------------------------------|
@@ -3526,7 +3429,7 @@ Do not edit files yet.<br />
 | Asked for safe next improvements without approving edits.     |
 | Reviewed the explanation manually in your code editor.        |
 
-### Reflection Questions
+#### Reflection Questions
 
 1.  Which file did Claude identify as the best starting point?
 
@@ -3538,7 +3441,7 @@ Do not edit files yet.<br />
 
 5.  What question would you ask more clearly next time?
 
-## 5.8 In Summary
+### 5.8 In Summary
 
 Learning the Claude Code interface means learning a workflow, not memorizing a screen. The key pattern is simple: open the correct project folder, ask a clear question, let Claude inspect relevant files, review its plan, approve or reject changes carefully, run commands safely, and verify the result before accepting work.
 
@@ -3548,7 +3451,7 @@ Approving changes is a developer responsibility. You should understand what file
 
 Claude Code is most valuable when it helps you learn while building. The interface gives you access to project-aware explanations, file inspection, suggested edits, command support, and review summaries. Used carefully, it becomes a guided development environment for beginners. Used carelessly, it can create confusion quickly. The difference is your workflow.
 
-## Key Takeaways
+### Key Takeaways
 
 - Claude Code is best used through a controlled workflow: ask, inspect, plan, approve, verify, and summarize.
 
@@ -3562,7 +3465,7 @@ Claude Code is most valuable when it helps you learn while building. The interfa
 
 - Review changed files, summaries, tests, and remaining risks before accepting work.
 
-## Chapter 5 Review
+### Chapter 5 Review
 
 This chapter moved from installation into practical interface use. You learned how to start a session safely, ask questions inside a project, allow controlled file inspection, handle approval decisions, run commands carefully, and review outputs before keeping them.
 
@@ -3576,7 +3479,7 @@ This chapter moved from installation into practical interface use. You learned h
 | 5.6     |
 | 5.7     |
 
-## Practical Worksheet
+### Practical Worksheet
 
 Use this worksheet during your next Claude Code session.
 
@@ -3611,13 +3514,13 @@ Worksheet Template
 </tbody>
 </table>
 
-# Chapter 6: Your First Coding Workflow with Claude Code
+## Chapter 6: Your First Coding Workflow with Claude Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-## Chapter 4 helped you prepare the installation path, and Chapter 5 introduced the working interface: asking questions, letting Claude inspect files, approving changes, running commands safely, and reviewing output. Chapter 6 now turns that interface knowledge into your first complete coding workflow. You will create a small project, generate starter files, ask Claude to explain the code, run the project locally, fix first-time errors, and save your work at a clean checkpoint.
+Chapter 4 helped you prepare the installation path, and Chapter 5 introduced the working interface: asking questions, letting Claude inspect files, approving changes, running commands safely, and reviewing output. Chapter 6 now turns that interface knowledge into your first complete coding workflow. You will create a small project, generate starter files, ask Claude to explain the code, run the project locally, fix first-time errors, and save your work at a clean checkpoint.
 
-## Chapter Overview
+### Chapter Overview
 
 The first real coding workflow is where many beginners either gain confidence or become overwhelmed. The difference is not talent. The difference is process. If you ask Claude Code to build too much too quickly, you may receive files you do not understand. If you move step by step, you can turn the same tool into a practical teacher, assistant, and project partner.
 
@@ -3625,7 +3528,7 @@ This chapter shows you how to move from an empty project folder to a simple work
 
 Claude Code becomes powerful when it operates inside a clear workflow. You will not ask it to do everything at once. You will ask for small controlled steps and require explanations after each step. This approach protects beginners from blindly accepting code and helps them build real understanding while creating a working project.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective | What You Should Be Able to Do |
 |----|----|
@@ -3637,7 +3540,7 @@ Claude Code becomes powerful when it operates inside a clear workflow. You will 
 | Save progress | Use a simple save and Git checkpoint habit after a working step |
 | Complete a practical mini-project | Build a simple personal profile page using a controlled beginner workflow |
 
-## 6.1 Creating a New Project with Claude Code
+### 6.1 Creating a New Project with Claude Code
 
 A project begins with a folder. This may sound too simple, but clean folder habits are one of the first signs of a disciplined developer. Beginners often create files on the desktop, mix unrelated files together, or start coding without knowing where the project lives. Claude Code works best when it is connected to a clear project folder that contains only the files related to the task.
 
@@ -3702,7 +3605,7 @@ Start every beginner project with a folder, a goal, a simple technology choice, 
 </tbody>
 </table>
 
-## 6.2 Asking Claude to Generate Starter Files
+### 6.2 Asking Claude to Generate Starter Files
 
 Starter files are the first physical pieces of your project. For a simple personal profile page, you do not need many files. You need an HTML file for structure, a CSS file for design, and optionally a README file to describe the project. This is enough to practice the full workflow without creating unnecessary complexity.
 
@@ -3769,7 +3672,7 @@ If a file is not needed for the first beginner version, leave it out.</td>
 </tbody>
 </table>
 
-## 6.3 Asking Claude to Explain the Code It Creates
+### 6.3 Asking Claude to Explain the Code It Creates
 
 Generating code is only half of the workflow. Understanding the code is the real learning step. If Claude Code creates files and you immediately ask for more features, you may finish a project without knowing how it works. This is dangerous because you will not know what to fix when the page breaks.
 
@@ -3829,7 +3732,7 @@ Do not accept generated code as learning until you can explain its purpose. If y
 </tbody>
 </table>
 
-## 6.4 Running the Project Locally
+### 6.4 Running the Project Locally
 
 Running the project locally means opening or serving the project on your own machine so you can see what it does. For a simple HTML and CSS page, this can be as easy as opening index.html in a browser. For projects with JavaScript frameworks, backend servers, or package dependencies, you may need a local development command. In this first project, keep the running method simple.
 
@@ -3881,7 +3784,7 @@ Create a simple visual checklist for:<br />
 </tbody>
 </table>
 
-## 6.5 Finding and Fixing First-Time Errors
+### 6.5 Finding and Fixing First-Time Errors
 
 Errors are part of coding. Beginners often feel that an error means they did something wrong. In reality, errors are information. They tell you that the computer could not understand something, could not find something, or could not complete a step. Claude Code can help you turn error messages into explanations and fixes.
 
@@ -3944,7 +3847,7 @@ A good debugging request includes the expected result, the actual result, the ex
 </tbody>
 </table>
 
-## 6.6 Saving Your Work
+### 6.6 Saving Your Work
 
 Saving work is more than pressing Ctrl+S. In a development workflow, saving means creating a safe checkpoint you can return to. Beginners should build the habit of saving after each working step, especially before asking Claude Code to make another change.
 
@@ -4005,13 +3908,13 @@ Never keep making AI-assisted changes on top of an unreviewed project. Review, r
 </tbody>
 </table>
 
-## 6.7 Practical Project: Build a Simple Personal Profile Page
+### 6.7 Practical Project: Build a Simple Personal Profile Page
 
 This practical project brings the chapter workflow together. You will build a simple personal profile page with Claude Code. The purpose is not to create a perfect portfolio. The purpose is to practice a complete beginner workflow from idea to working local project.
 
 The project will include your name or chosen display name, a short introduction, a simple skills list, a project goals section, and a contact or social link placeholder. Keep the first version small. You can always improve it later in future chapters.
 
-### Project Requirements
+#### Project Requirements
 
 | Requirement | Description |
 |----|----|
@@ -4023,7 +3926,7 @@ The project will include your name or chosen display name, a short introduction,
 | Contact placeholder | A safe placeholder link or text should appear without exposing private information |
 | Basic styling | The page should be readable, centered, and comfortable on small screens |
 
-### Step 1: Ask Claude for a Plan
+#### Step 1: Ask Claude for a Plan
 
 Project prompt 1 - plan first
 
@@ -4038,7 +3941,7 @@ Do not create files yet.</td>
 </tbody>
 </table>
 
-### Step 2: Approve a Small File Structure
+#### Step 2: Approve a Small File Structure
 
 Project prompt 2 - generate starter files
 
@@ -4055,7 +3958,7 @@ After creating them, explain each file.</td>
 </tbody>
 </table>
 
-### Step 3: Example Starter HTML
+#### Step 3: Example Starter HTML
 
 Claude Code may create its own version. The following example shows the kind of simple code you are aiming for. Keep it readable.
 
@@ -4097,7 +4000,7 @@ Example starter index.html
 </tbody>
 </table>
 
-### Step 4: Example Starter CSS
+#### Step 4: Example Starter CSS
 
 Example starter styles.css
 
@@ -4131,7 +4034,7 @@ Example starter styles.css
 </tbody>
 </table>
 
-### Step 5: Ask for Explanation
+#### Step 5: Ask for Explanation
 
 Project prompt 3 - learn from the code
 
@@ -4145,7 +4048,7 @@ Tell me what I should change first as a safe practice edit.</td>
 </tbody>
 </table>
 
-### Step 6: Run and Review Locally
+#### Step 6: Run and Review Locally
 
 Project prompt 4 - local review checklist
 
@@ -4158,7 +4061,7 @@ I want to check it in my browser before making more changes.</td>
 </tbody>
 </table>
 
-### Step 7: Save the Working Version
+#### Step 7: Save the Working Version
 
 Project prompt 5 - change summary
 
@@ -4184,7 +4087,7 @@ Include:<br />
 | First fix handled | Any first issue was solved with a small safe change |
 | Work saved | Files are saved and optionally committed with Git |
 
-## 6.8 In Summary
+### 6.8 In Summary
 
 Your first Claude Code coding workflow should be small, controlled, and educational. The purpose is not to prove that AI can generate a finished project quickly. The purpose is to build confidence in a repeatable process: create a clean folder, ask for a plan, generate starter files, ask for explanations, run locally, fix first-time errors, and save a working checkpoint.
 
@@ -4192,7 +4095,7 @@ The personal profile page project gives beginners a simple but complete practice
 
 Claude Code is most valuable when you use it as a coding partner and teacher. Ask it to explain before moving forward. Ask it to keep changes small. Ask it to summarize what changed. Ask it to help you test. The more you understand the workflow, the less dependent you become on blind code generation.
 
-## Key Takeaways
+### Key Takeaways
 
 - A clean project folder gives Claude Code a safe and focused place to work.
 
@@ -4210,7 +4113,7 @@ Claude Code is most valuable when you use it as a coding partner and teacher. As
 
 - Save, summarize, and optionally commit your work after every stable step.
 
-## Chapter 6 Review
+### Chapter 6 Review
 
 This chapter transformed setup knowledge into your first complete coding workflow. You moved from an empty folder to a small personal profile page while practicing project planning, starter file generation, code explanation, local running, error fixing, and saving work. The central lesson was controlled progress. Beginners should not rush into large AI-generated projects. They should build confidence through small, reviewable steps.
 
@@ -4225,7 +4128,7 @@ This chapter transformed setup knowledge into your first complete coding workflo
 | 6.7 | The personal profile page is a complete beginner workflow in miniature |
 | 6.8 | The safest workflow is plan, build, explain, run, fix, save, and review |
 
-## Practical Exercise
+### Practical Exercise
 
 Complete the worksheet below before moving to Day 3. The goal is to prove that you can use Claude Code in a controlled beginner workflow.
 
@@ -4268,7 +4171,7 @@ Worksheet - first workflow record
 </tbody>
 </table>
 
-## Sample Exercise Answer
+### Sample Exercise Answer
 
 Sample worksheet answer
 
@@ -4304,17 +4207,17 @@ I understand how index.html connects to styles.css and how small CSS changes aff
 </tbody>
 </table>
 
-# Day 3
+**Day 3**
 
-# Prompt Engineering for Claude Code
+**Prompt Engineering for Claude Code**
 
-# Chapter 7: Prompt Engineering for Coding Beginners
+## Chapter 7: Prompt Engineering for Coding Beginners
 
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 Chapters 1 through 6 introduced Claude Code, the beginner mindset for agentic coding, basic developer knowledge, installation, the interface, and a first beginner coding workflow. You have already seen that Claude Code is most useful when it is guided through clear tasks, safe approvals, and practical verification. Chapter 7 begins Day 3 by focusing on the skill that controls the quality of almost every Claude Code session: prompt engineering.
 
-## Chapter Overview
+### Chapter Overview
 
 Prompt engineering for coding is the practice of giving Claude Code clear, useful, and bounded instructions so it can understand the task, inspect the right context, make a sensible plan, and produce code you can review. For beginners, this skill matters because Claude Code can only work well when it understands what you want, what files matter, what should not change, and how success should be checked.
 
@@ -4324,7 +4227,7 @@ This chapter teaches a beginner-friendly prompting system for Claude Code. You w
 
 The goal is not to memorize fancy prompt tricks. The goal is to learn how to communicate like a careful developer. A good Claude Code prompt gives direction, context, boundaries, and a way to verify the result.
 
-## Learning Objectives
+### Learning Objectives
 
 |                                      |
 |--------------------------------------|
@@ -4341,7 +4244,7 @@ The goal is not to memorize fancy prompt tricks. The goal is to learn how to com
 
 Figure 7.1 - Prompt Engineering for Claude Code
 
-## 7.1 What Prompt Engineering Means in Coding
+### 7.1 What Prompt Engineering Means in Coding
 
 Prompt engineering in coding means writing instructions that help Claude Code understand the software task clearly. It is not about tricking the AI. It is not about using complicated words. It is about giving Claude enough information to work safely and usefully inside a project.
 
@@ -4375,7 +4278,7 @@ Use simple language and give me a short summary at the end.</td>
 | Professional Rule |
 | In Claude Code, a prompt is not just a question. It is a work instruction. Write it clearly enough that another beginner could understand what should happen next. |
 
-## 7.2 Why Weak Prompts Produce Weak Code
+### 7.2 Why Weak Prompts Produce Weak Code
 
 Weak prompts produce weak code because they force Claude Code to guess. A coding project contains many possible files, many possible solutions, and many possible risks. When a prompt is vague, Claude may choose the wrong file, solve the wrong problem, change too much code, ignore your skill level, or produce an answer that looks impressive but does not match the project need.
 
@@ -4398,7 +4301,7 @@ Figure 7.2 - How Weak Prompts Become Weak Code
 | Workflow Rule |
 | When Claude Code gives a confusing result, do not only ask for another answer. First improve the prompt by adding context, scope, limits, and a verification step. |
 
-## 7.3 The Role-Task-Context-Output Prompt Formula
+### 7.3 The Role-Task-Context-Output Prompt Formula
 
 A beginner needs a simple formula for writing better prompts. One useful formula is Role-Task-Context-Output. This formula helps you remember the most important parts of a coding instruction.
 
@@ -4463,7 +4366,7 @@ Verification: tell me what I should click in the browser to confirm the problem.
 </tbody>
 </table>
 
-## 7.4 How to Give Claude Clear Instructions
+### 7.4 How to Give Claude Clear Instructions
 
 Clear instructions are specific, bounded, and reviewable. They tell Claude Code what outcome you want, what context matters, what actions are allowed, what actions are not allowed, and what kind of response you expect.
 
@@ -4519,7 +4422,7 @@ First return a table with:<br />
 | Professional Rule |
 | A clear Claude Code instruction should reduce guessing. If Claude must guess the goal, the file, the limit, or the success check, the prompt is not clear enough. |
 
-## 7.5 How to Ask for Explanations While Coding
+### 7.5 How to Ask for Explanations While Coding
 
 Beginners should use Claude Code as a teacher, not only as a code generator. If Claude writes code but you do not understand it, your project may move forward while your skill stays behind. The safest approach is to ask for explanations before, during, and after coding.
 
@@ -4592,7 +4495,7 @@ Include:<br />
 | After editing    |
 | After testing    |
 
-## 7.6 How to Ask Claude to Plan Before Coding
+### 7.6 How to Ask Claude to Plan Before Coding
 
 Planning before coding is one of the most important habits in agentic development. Claude Code can often move quickly from instruction to edit, but speed is not always safe. Beginners should slow the process down by asking Claude to inspect, plan, and wait for approval before making changes.
 
@@ -4634,7 +4537,7 @@ Wait for my approval before editing.</td>
 | Planning Rule |
 | Do not ask Claude Code to edit first when the task is unclear. Ask it to inspect, explain, plan, and wait. A visible plan is safer than invisible assumptions. |
 
-## 7.7 Prompt Mistakes That Cause Confusing Results
+### 7.7 Prompt Mistakes That Cause Confusing Results
 
 Confusing Claude Code results usually come from unclear task design, missing context, or missing boundaries. Beginners often make prompt mistakes because they are thinking about the desired final outcome, not the working steps needed to reach it.
 
@@ -4693,15 +4596,15 @@ Then explain why the new version is better.</td>
 | Professional Rule |
 | Do not judge a Claude Code session only by the first output. Judge it by the quality of the workflow: prompt, plan, edit, test, review, and learning. |
 
-## 7.8 Practical Exercise: Rewrite Weak Prompts into Strong Prompts
+### 7.8 Practical Exercise: Rewrite Weak Prompts into Strong Prompts
 
 The goal of this exercise is to practice turning weak coding prompts into clear Claude Code instructions. You do not need to run Claude Code yet. First, practice the thinking pattern.
 
-### Exercise Goal
+#### Exercise Goal
 
 Rewrite vague beginner prompts into strong prompts that include role, task, context, output format, limits, and verification.
 
-### Exercise Part 1: Study the Weak Prompt
+#### Exercise Part 1: Study the Weak Prompt
 
 |                              |
 |------------------------------|
@@ -4725,7 +4628,7 @@ Return a table with the improvement, file affected, reason, risk, and how I can 
 </tbody>
 </table>
 
-### Exercise Part 2: Rewrite More Weak Prompts
+#### Exercise Part 2: Rewrite More Weak Prompts
 
 |                                  |
 |----------------------------------|
@@ -4736,7 +4639,7 @@ Return a table with the improvement, file affected, reason, risk, and how I can 
 | Add tests.                       |
 | Upload this to GitHub.           |
 
-### Exercise Part 3: Use the Checklist
+#### Exercise Part 3: Use the Checklist
 
 |                                                          |
 |----------------------------------------------------------|
@@ -4749,7 +4652,7 @@ Return a table with the improvement, file affected, reason, risk, and how I can 
 | Did I include what Claude should not change?             |
 | Did I include a verification step?                       |
 
-## 7.9 In Summary
+### 7.9 In Summary
 
 Prompt engineering for Claude Code is the skill of giving clear, useful, and bounded instructions for coding work. It helps Claude understand the goal, inspect the right context, plan the next step, make safer edits, and produce outputs that beginners can review and learn from.
 
@@ -4759,7 +4662,7 @@ The Role-Task-Context-Output formula gives beginners a simple structure for writ
 
 The most important habit in this chapter is to ask Claude to plan before coding. Planning makes assumptions visible. It gives you a chance to approve, adjust, or reject the approach before files are changed. This is how beginners stay in control while still benefiting from agentic coding.
 
-## Key Takeaways
+### Key Takeaways
 
 • Prompt engineering in coding means giving Claude Code clear instructions, useful context, safe limits, and a desired output format.
 
@@ -4775,7 +4678,7 @@ The most important habit in this chapter is to ask Claude to plan before coding.
 
 • When results are confusing, improve the prompt instead of immediately accepting or rejecting the output.
 
-## Chapter 7 Review
+### Chapter 7 Review
 
 |         |
 |---------|
@@ -4789,7 +4692,7 @@ The most important habit in this chapter is to ask Claude to plan before coding.
 | 7.7     |
 | 7.8     |
 
-## Practical Exercise
+### Practical Exercise
 
 Create your personal Claude Code prompt template. The goal is to have one reusable structure you can apply whenever you ask Claude Code to help with a project.
 
@@ -4812,7 +4715,7 @@ Verification: [how I should test or review the result].</td>
 </tbody>
 </table>
 
-## Worksheet
+### Worksheet
 
 |                                                 |
 |-------------------------------------------------|
@@ -4825,7 +4728,7 @@ Verification: [how I should test or review the result].</td>
 | How I will verify the result:                   |
 | My improved reusable prompt:                    |
 
-# Chapter 8: Powerful Claude Code Prompt Templates
+## Chapter 8: Powerful Claude Code Prompt Templates
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -5515,7 +5418,7 @@ Choose one small project from earlier in the book. Use one template from this ch
 </tbody>
 </table>
 
-# Chapter 9: Project Instructions and CLAUDE.md
+## Chapter 9: Project Instructions and CLAUDE.md
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Chapter Overview
 
@@ -5953,11 +5856,11 @@ Practical Worksheet
 </tbody>
 </table>
 
-# Day 4
+**Day 4**
 
-# Building Real Projects with Claude Code
+**Building Real Projects with Claude Code**
 
-# Chapter 10: Planning Your First Real App
+## Chapter 10: Planning Your First Real App
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -6428,7 +6331,7 @@ Explain what you will create and how I can test it.</td>
 </tbody>
 </table>
 
-# Chapter 11: Building a Task Manager App with Claude Code
+## Chapter 11: Building a Task Manager App with Claude Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -7205,7 +7108,7 @@ Complete the worksheet below after building the app. The goal is to confirm that
 </tbody>
 </table>
 
-# Chapter 12: Building a Simple Business Landing Page
+## Chapter 12: Building a Simple Business Landing Page
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Chapter Overview
 
@@ -7816,11 +7719,11 @@ Complete this worksheet before moving to the next chapter. The goal is to make s
 </tbody>
 </table>
 
-# Day 5
+**Day 5**
 
-# Debugging, Refactoring, and Testing
+**Debugging, Refactoring, and Testing**
 
-# Chapter 13: Debugging with Claude Code
+## Chapter 13: Debugging with Claude Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -8391,7 +8294,7 @@ Do not make broad changes.</p></td>
 </tbody>
 </table>
 
-# Chapter 15: Testing Your Code with Claude Code
+## Chapter 15: Testing Your Code with Claude Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -8894,11 +8797,11 @@ Practical Worksheet
 </tbody>
 </table>
 
-# Day 6
+**Day 6**
 
-# GitHub, Automation, Hooks, and Team Workflows
+**GitHub, Automation, Hooks, and Team Workflows**
 
-# Chapter 16: Using Git and GitHub with Claude Code
+## Chapter 16: Using Git and GitHub with Claude Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -8929,7 +8832,7 @@ Learning Objectives
 
 Figure 16.1 - GitHub Workflow with Claude Code
 
-## 16.1 Understanding Git in Simple Terms
+### 16.1 Understanding Git in Simple Terms
 
 Git is a version control system. In beginner language, that means Git helps you save meaningful checkpoints in a project. Instead of copying a folder again and again with names like final, final2, final-real, and final-new, Git lets you record a clean history of what changed and when it changed.
 
@@ -9384,7 +9287,7 @@ Practical Worksheet
 </tbody>
 </table>
 
-# Chapter 17: Claude Code and GitHub Automation
+## Chapter 17: Claude Code and GitHub Automation
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -9868,7 +9771,7 @@ Practical Worksheet
 </tbody>
 </table>
 
-# Chapter 18: Automating Workflows with Hooks
+## Chapter 18: Automating Workflows with Hooks
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -10304,7 +10207,7 @@ Create a one-page hook design plan for your current beginner project. Keep the h
 </tbody>
 </table>
 
-# Chapter 19: Working with Subagents and Specialized AI Helpers
+## Chapter 19: Working with Subagents and Specialized AI Helpers
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -10813,11 +10716,11 @@ Create a one-page multi-agent workflow plan for a beginner project. Keep the pla
 </tbody>
 </table>
 
-# Day 7
+**Day 7**
 
-# Advanced Beginner Workflows and Capstone Projects
+**Advanced Beginner Workflows and Capstone Projects**
 
-# Chapter 20: Connecting Claude Code to External Tools with MCP
+## Chapter 20: Connecting Claude Code to External Tools with MCP
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -11189,7 +11092,7 @@ Create your first MCP workflow plan. You do not need to connect a real MCP serve
 </tbody>
 </table>
 
-# Chapter 21: Building a Full Beginner Project from Scratch
+## Chapter 21: Building a Full Beginner Project from Scratch
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -11639,7 +11542,7 @@ Do not write code until I approve the plan.</p></td>
 </tbody>
 </table>
 
-# Chapter 22: Capstone Project - AI-Powered Personal Productivity App
+## Chapter 22: Capstone Project - AI-Powered Personal Productivity App
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -12247,7 +12150,7 @@ Complete the following worksheet before moving to the next chapter. The goal is 
 </tbody>
 </table>
 
-# Chapter 23: Becoming an AI-Powered Developer After 7 Days
+## Chapter 23: Becoming an AI-Powered Developer After 7 Days
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -12255,7 +12158,7 @@ In the previous chapter, you completed the capstone project: an AI-powered perso
 
 This final chapter helps you turn that experience into a long-term developer path. The goal is not to pretend that seven days makes you an expert. The goal is to show that seven focused days can give you a real foundation: you can understand a project, ask Claude Code better questions, plan changes, build small features, debug errors, refactor messy code, test behavior, document your work, and share your projects.
 
-## Chapter Overview
+### Chapter Overview
 
 Becoming an AI-powered developer means learning how to combine human judgment with AI assistance. Claude Code can help you move faster, but speed alone is not the goal. A good developer also learns to understand, verify, organize, and improve. This chapter explains what you have learned across the seven-day journey and how to continue practicing without becoming careless or dependent on AI.
 
@@ -12276,7 +12179,7 @@ You will learn how to keep building after the book, how to create a personal pro
 
 Figure 23.1 - Seven-Day Claude Code Skill Map
 
-## 23.1 What You Have Learned
+### 23.1 What You Have Learned
 
 Over the past seven days, you moved through the full beginner path of agentic coding with Claude Code. You did not only learn prompts. You learned a workflow. A workflow is more valuable than a single answer because it gives you a repeatable way to handle new coding problems.
 
@@ -12309,7 +12212,7 @@ Based on the projects I have built, identify:<br />
 </tbody>
 </table>
 
-## 23.2 How to Keep Practicing
+### 23.2 How to Keep Practicing
 
 The best way to keep improving is to build small projects repeatedly. Do not wait until you feel fully ready. Beginners often delay because they believe they need to study every concept first. In practice, coding skill grows when you build, get stuck, debug, ask better questions, and repeat.
 
@@ -12340,7 +12243,7 @@ Do not overcomplicate the task.</td>
 | Professional Rule |
 | Practice should be small, repeated, and reviewed. A beginner improves faster by finishing many small tasks than by abandoning one oversized project. |
 
-## 23.3 Building Your Personal Project Portfolio
+### 23.3 Building Your Personal Project Portfolio
 
 A personal project portfolio is a collection of small projects that shows what you can build. It does not need to be perfect. It needs to be clear, honest, and organized. A beginner portfolio can include a profile page, a task manager, a business landing page, a notes app, a budget tracker, a study planner, or the productivity app from your capstone project.
 
@@ -12374,7 +12277,7 @@ Focus on README quality, file organization, naming, tests, and beginner-friendly
 </tbody>
 </table>
 
-## 23.4 Creating a Weekly Claude Code Learning Routine
+### 23.4 Creating a Weekly Claude Code Learning Routine
 
 A weekly learning routine keeps your progress alive after the excitement of finishing the book fades. The routine does not need to be complicated. In fact, the simpler it is, the more likely you are to follow it. A good beginner routine should include planning, building, debugging, refactoring, testing, documenting, and reviewing.
 
@@ -12397,7 +12300,7 @@ Figure 23.4 - Weekly Claude Code Learning Routine
 | Saturday  |
 | Sunday    |
 
-## 23.5 How to Avoid Depending Too Much on AI
+### 23.5 How to Avoid Depending Too Much on AI
 
 AI dependency happens when you accept generated work without understanding it. The danger is not that Claude Code helps you. The danger is that you stop thinking because Claude Code is available. A beginner should use AI to learn faster, not to avoid learning.
 
@@ -12435,7 +12338,7 @@ Include:<br />
 </tbody>
 </table>
 
-## 23.6 How to Verify Code Before Using It
+### 23.6 How to Verify Code Before Using It
 
 Verification is the bridge between AI-assisted coding and responsible software development. A code suggestion is not finished because Claude Code produced it. A code suggestion becomes useful after you review it, run it, test it, and understand it.
 
@@ -12458,7 +12361,7 @@ For larger projects, verification becomes more formal: automated tests, code rev
 | Professional Rule |
 | Never use code you do not understand for serious work. A working app can still contain hidden bugs, weak structure, or unsafe assumptions. |
 
-## 23.7 Your Next 30-Day Learning Plan
+### 23.7 Your Next 30-Day Learning Plan
 
 The next 30 days should turn the seven-day foundation into a stronger habit. You do not need to learn everything at once. You need a clear path that helps you build confidence step by step.
 
@@ -12493,7 +12396,7 @@ Keep the plan realistic and focused on building real projects.</td>
 </tbody>
 </table>
 
-## Practical Exercise: Build Your 30-Day Developer Growth Plan
+### Practical Exercise: Build Your 30-Day Developer Growth Plan
 
 In this exercise, you will create a simple plan for the next month. The purpose is to avoid finishing the book and stopping. You will decide what to build, how to practice, how to verify your work, and how to present your progress.
 
@@ -12523,7 +12426,7 @@ Create a realistic plan with weekly goals, practice tasks, review checkpoints, a
 | How I will document my progress       |
 | My 30-day portfolio target            |
 
-## Chapter 23 Review
+### Chapter 23 Review
 
 |         |
 |---------|
@@ -12536,7 +12439,7 @@ Create a realistic plan with weekly goals, practice tasks, review checkpoints, a
 | 23.6    |
 | 23.7    |
 
-## 23.8 In Summary
+### 23.8 In Summary
 
 You have reached the end of the seven-day Claude Code journey, but this is not the end of your development path. You now have the foundation to work like an AI-powered beginner developer. You can understand project folders, ask better coding questions, plan before editing, build small apps, debug errors, refactor messy code, add tests, use GitHub, create instructions with CLAUDE.md, understand hooks, work with subagents, and think about external tools through MCP.
 
@@ -12544,7 +12447,7 @@ The most important lesson is not that Claude Code can write code. The most impor
 
 After seven days, you should not claim to know everything. Instead, you should claim something more useful: you know how to keep learning by building. That is the real beginning of becoming an AI-powered developer.
 
-## Key Takeaways
+### Key Takeaways
 
 - Claude Code can help beginners move from idea to working project, but the developer remains responsible for understanding and review.
 
@@ -12572,15 +12475,15 @@ Based on the skills in this book, ask me 10 reflection questions that will help 
 </tbody>
 </table>
 
-# Conclusion
+## Conclusion
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_You have reached the end of Master Claude Code in 7 Days, but this is not the end of your work as an AI-powered developer. It is the point where the learning path turns into a personal building habit. Across this book, you moved from basic understanding to practical workflows: setup, prompting, project planning, building, debugging, refactoring, testing, GitHub, hooks, subagents, MCP, and capstone projects.
+You have reached the end of Master Claude Code in 7 Days, but this is not the end of your work as an AI-powered developer. It is the point where the learning path turns into a personal building habit. Across this book, you moved from basic understanding to practical workflows: setup, prompting, project planning, building, debugging, refactoring, testing, GitHub, hooks, subagents, MCP, and capstone projects.
 
 The main lesson is simple: Claude Code can help you move faster, but you must still think clearly, review carefully, and build responsibly. Agentic coding is not about giving up control. It is about working with a coding assistant that can inspect context, propose steps, edit files, run commands when allowed, and help you improve your project while you remain the final decision-maker.
 
 This conclusion brings the whole journey together. You will review what you learned, understand how agentic coding may continue to evolve, build a practical routine for real projects, and leave with a clear next step that turns this book into long-term progress.
 
-## Learning Objectives
+### Learning Objectives
 
 |                          |
 |--------------------------|
@@ -12596,7 +12499,7 @@ This conclusion brings the whole journey together. You will review what you lear
 
 Figure C.1 - From Beginner to AI-Powered Developer
 
-## From Beginner to AI-Powered Developer
+### From Beginner to AI-Powered Developer
 
 At the beginning of this book, Claude Code may have felt like a strange tool: part terminal assistant, part code explainer, part project helper, and part agentic workflow system. Now you should see it more clearly. Claude Code is not just a place to ask for code. It is a development partner that can help you understand a codebase, plan changes, edit files, run commands, debug errors, write tests, explain decisions, and support project delivery.
 
@@ -12632,7 +12535,7 @@ After my answers, create a simple improvement plan for the next 30 days.</td>
 | Professional Rule |
 | An AI-powered developer is not someone who lets AI do everything. An AI-powered developer knows how to guide the AI, review the work, test the result, and keep learning from each change. |
 
-## The Future of Agentic Coding
+### The Future of Agentic Coding
 
 Agentic coding is likely to become more common because software work is not only about typing code. Real development includes reading old files, understanding requirements, planning features, checking errors, updating documentation, writing tests, reviewing changes, and coordinating work through tools. Claude Code fits this future because it is designed around workflows, not just single answers.
 
@@ -12668,7 +12571,7 @@ For each skill, give me one small project task and one way to verify that I comp
 </tbody>
 </table>
 
-## How to Keep Building Real Projects
+### How to Keep Building Real Projects
 
 The biggest mistake you can make after finishing this book is to stop building. Reading gives you direction, but projects give you skill. You do not need to create a large application immediately. In fact, you should avoid starting with something too large. The best next step is to rebuild one of the projects from this book without copying everything directly. Use the same idea, but add your own small variation.
 
@@ -12705,7 +12608,7 @@ Create a small feature plan, a testing checklist, and a README outline.</td>
 </tbody>
 </table>
 
-## Final Advice for Using Claude Code Wisely
+### Final Advice for Using Claude Code Wisely
 
 Claude Code is powerful because it can help with real development work. That is also why you must use it carefully. A tool that can edit files, run commands, and interact with project context should never be treated like a simple toy. The better habit is to work in small steps, ask for explanations, inspect changes, and test before saving or sharing the result.
 
@@ -12733,7 +12636,7 @@ Figure C.4 - Wise Claude Code Use Gate
 | Professional Rule |
 | Never confuse speed with mastery. Mastery means you can explain the goal, inspect the change, test the result, and decide whether the code belongs in your project. |
 
-## Your Next Step
+### Your Next Step
 
 Your next step should be specific. Do not end this book with a vague promise to practice later. Choose one project today. Create a folder. Write the goal. Ask Claude Code for a plan. Build the first small feature. Run it. Break something. Fix it. Write a README. Push it to GitHub when it is ready. That is how the lessons become real.
 
@@ -12766,7 +12669,7 @@ Keep the plan realistic for a beginner.</td>
 </tbody>
 </table>
 
-## Final Practical Exercise
+### Final Practical Exercise
 
 Complete this exercise before closing the book. The goal is to create your personal AI-powered developer roadmap.
 
@@ -12803,7 +12706,7 @@ More importantly, you have learned the responsible mindset behind these skills. 
 
 The future belongs to builders who can combine curiosity, judgment, and practical workflows. You do not need to know everything before you start. You need to keep building, keep asking better questions, keep testing your work, and keep improving one project at a time. Your next project is where the real journey continues.
 
-## Key Takeaways
+### Key Takeaways
 
 • Claude Code helps you become faster, but your review and understanding make the work reliable.
 
@@ -12817,7 +12720,7 @@ The future belongs to builders who can combine curiosity, judgment, and practica
 
 • Your next 30 days should focus on rebuilding, extending, testing, refactoring, and publishing one practical project.
 
-# A Quick Request from the Author
+## A Quick Request from the Author
 
 Thank you for reading Master Claude Code in 7 Days.
 
@@ -12837,7 +12740,7 @@ Keep learning. Keep testing. Keep improving. And most importantly, keep building
 
 Bonus Section
 
-# Bonus 1: 100 Claude Code Prompts for Beginners
+## Bonus 1: 100 Claude Code Prompts for Beginners
 
 This bonus section gives you a reusable Claude Code prompt library for practical beginner development work. By this point in the book, you have learned how Claude Code can help you understand a project, plan changes, edit files, run commands, debug errors, refactor code, write tests, use GitHub, automate workflows, work with hooks, use subagents, connect tools through MCP, and complete beginner projects. The next step is to stop starting from an empty prompt every time.
 
@@ -12845,7 +12748,7 @@ A prompt library is a collection of tested instructions that you can reuse and a
 
 The prompts in this section are written for beginners. They use clear language, safe boundaries, and practical review steps. Many of them ask Claude Code to explain before editing, plan before changing files, and summarize after completing work. These habits protect you from over-trusting AI-generated code and help you keep learning while building.
 
-## Learning Objectives
+### Learning Objectives
 
 | Objective                 |
 |---------------------------|
@@ -12859,7 +12762,7 @@ The prompts in this section are written for beginners. They use clear language, 
 
 Figure B1.1 - Claude Code Prompt Library Map
 
-## How to Use These Prompts
+### How to Use These Prompts
 
 Every prompt in this bonus section is a starting point. Before using any prompt, replace bracketed placeholders such as \[project name\], \[file name\], \[error message\], \[feature\], and \[technology\] with your own details. When a prompt says not to edit files yet, keep that instruction unless you are ready to review and approve a change. When a prompt asks Claude Code to summarize its work, read that summary carefully before moving on.
 
@@ -12871,7 +12774,7 @@ Every prompt in this bonus section is a starting point. Before using any prompt,
 
 Figure B1.2 - Prompt Formula for Claude Code
 
-## Beginner Prompt Formula
+### Beginner Prompt Formula
 
 | Prompt Part |
 |-------------|
@@ -12886,7 +12789,7 @@ Figure B1.2 - Prompt Formula for Claude Code
 
 Figure B1.3 - Prompt Reuse and Improvement Loop
 
-## Prompts for Learning Code
+### Prompts for Learning Code
 
 Use these prompts when you want Claude Code to teach you what is happening inside a file, project, function, or error message.
 
@@ -12908,7 +12811,7 @@ Use these prompts when you want Claude Code to teach you what is happening insid
 | 14 | Explain terminology | List the confusing programming terms used in this file and explain each one in plain English. |
 | 15 | Create a learning checklist | Based on this project, create a checklist of the coding concepts I should learn next, ordered from easiest to hardest. |
 
-## Prompts for Building Projects
+### Prompts for Building Projects
 
 Use these prompts when you want Claude Code to help you plan and build small projects step by step.
 
@@ -12930,7 +12833,7 @@ Use these prompts when you want Claude Code to help you plan and build small pro
 | 29 | Make app usable | Review the app as if you are a first-time user. Suggest and implement one small usability improvement after explaining the plan. |
 | 30 | Prepare project for demo | Prepare this project for a simple demo. Create a checklist of what should work, what to click, and what to say while presenting it. |
 
-## Prompts for Debugging
+### Prompts for Debugging
 
 Use these prompts when something breaks and you need Claude Code to help you investigate carefully instead of guessing.
 
@@ -12952,7 +12855,7 @@ Use these prompts when something breaks and you need Claude Code to help you inv
 | 44 | Verify a fix | Review the fix for \[bug\]. Tell me whether it addresses the root cause, what risks remain, and what tests I should run. |
 | 45 | Explain debugging lesson | After fixing this bug, explain what caused it, how we found it, and what habit can prevent it in the future. |
 
-## Prompts for Refactoring
+### Prompts for Refactoring
 
 Use these prompts when the code works but needs to become cleaner, simpler, or easier to maintain.
 
@@ -12974,7 +12877,7 @@ Use these prompts when the code works but needs to become cleaner, simpler, or e
 | 59 | Improve comments | Review comments in \[file\]. Remove misleading comments, improve useful comments, and avoid commenting obvious code. |
 | 60 | Refactor learning summary | Explain the refactor as a lesson for a beginner. What was messy, what improved, and what principle should I remember? |
 
-## Prompts for Testing
+### Prompts for Testing
 
 Use these prompts when you want evidence that your project behaves correctly.
 
@@ -12996,7 +12899,7 @@ Use these prompts when you want evidence that your project behaves correctly.
 | 74 | Create testing checklist | Create a testing checklist for this project before I upload it to GitHub. |
 | 75 | Summarize test coverage | Summarize what is currently tested, what is not tested, and what should be tested next. |
 
-## Prompts for GitHub
+### Prompts for GitHub
 
 Use these prompts when you are preparing, explaining, committing, pushing, or sharing project changes.
 
@@ -13013,7 +12916,7 @@ Use these prompts when you are preparing, explaining, committing, pushing, or sh
 | 84 | Check secrets | Check the project for signs of secrets or sensitive information before uploading to GitHub. Explain what I should remove or protect. |
 | 85 | Portfolio description | Write a short portfolio description for this GitHub project. Make it honest, beginner-friendly, and focused on what I learned. |
 
-## Prompts for Automation
+### Prompts for Automation
 
 Use these prompts when you want Claude Code to help you reduce repetitive work while keeping safety gates in place.
 
@@ -13030,7 +12933,7 @@ Use these prompts when you want Claude Code to help you reduce repetitive work w
 | 94 | Automate README update | Help me create a repeatable workflow for updating the README after each feature is added. |
 | 95 | Create automation summary | After this automated workflow runs, summarize what happened, what changed, what passed, and what needs review. |
 
-## Prompts for Documentation
+### Prompts for Documentation
 
 Use these prompts when you want your project to be easier to understand, share, or continue later.
 
@@ -13042,7 +12945,7 @@ Use these prompts when you want your project to be easier to understand, share, 
 | 99 | Write learning notes | Create learning notes from this project explaining what I practiced, what errors I fixed, and what I should learn next. |
 | 100 | Create handover note | Write a handover note for another beginner developer who will open this project for the first time. |
 
-## Practical Exercise: Build Your Personal Prompt Library
+### Practical Exercise: Build Your Personal Prompt Library
 
 The goal of this exercise is to turn the 100 prompts into a personal working system. Do not try to memorize every prompt. Instead, choose the prompts that match the kind of projects you are actually building.
 
@@ -13104,7 +13007,7 @@ What I should verify next:</p></td>
 </tbody>
 </table>
 
-## Claude Code Prompt Library Checklist
+### Claude Code Prompt Library Checklist
 
 | Checklist Item                                                         |
 |------------------------------------------------------------------------|
@@ -13119,7 +13022,7 @@ What I should verify next:</p></td>
 | I avoided sharing secrets, passwords, keys, or private information.    |
 | I verified important code before using or publishing it.               |
 
-## Bonus Section Review
+### Bonus Section Review
 
 | Prompt Category   |
 |-------------------|
@@ -13132,7 +13035,7 @@ What I should verify next:</p></td>
 | Automation        |
 | Documentation     |
 
-## In Summary
+### In Summary
 
 A strong Claude Code prompt library helps you move from random prompting to repeatable development practice. Instead of asking vague questions, you can choose a tested prompt, adapt it to your project, and guide Claude Code toward a safer and more useful response.
 
@@ -13140,7 +13043,7 @@ The most important habit is not simply collecting prompts. The most important ha
 
 As you build more projects, your personal prompt library should grow. Keep the prompts that work. Rewrite the prompts that produce weak answers. Remove prompts that make Claude Code do too much at once. Over time, your prompt library becomes part of your development workflow and part of your learning system.
 
-## Key Takeaways
+### Key Takeaways
 
 • A prompt library gives you reusable starting points for common Claude Code tasks.
 
@@ -13154,9 +13057,9 @@ As you build more projects, your personal prompt library should grow. Keep the p
 
 • Prompting is not a replacement for testing, verification, and human judgment.
 
-# Bonus 2: Claude Code Cheat Sheet
+## Bonus 2: Claude Code Cheat Sheet
 
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 A cheat sheet is useful because Claude Code work often happens quickly. You may be inside a terminal, reading an error message, asking Claude to inspect files, approving or rejecting a proposed change, testing the result, and preparing a GitHub commit. Without a simple reference, beginners may forget the safest order of work.
 
@@ -13164,7 +13067,7 @@ This bonus section gives you a practical reference you can reuse while building 
 
 The most important habit is simple: do not let Claude Code move faster than your understanding. Use this cheat sheet to slow the work down just enough to review, test, and learn from each step.
 
-## Learning Objectives
+### Learning Objectives
 
 |  |  |
 |----|----|
@@ -13181,7 +13084,7 @@ The most important habit is simple: do not let Claude Code move faster than your
 
 Figure B2.1 - Claude Code Cheat Sheet Map
 
-## Common Commands
+### Common Commands
 
 Commands change over time, so always treat this table as a beginner reference, not a complete official manual. The safest habit is to run help or check the official documentation when a command affects files, credentials, project state, or automation.
 
@@ -13273,7 +13176,7 @@ Commands change over time, so always treat this table as a beginner reference, n
 
 Figure B2.2 - Safe Command Review Gate
 
-## Common Prompt Patterns
+### Common Prompt Patterns
 
 A prompt pattern is a reusable way of asking Claude Code for help. Good patterns give Claude a role, a task, context, limits, and an expected output. Beginners should save the patterns that work best and reuse them across projects.
 
@@ -13342,7 +13245,7 @@ Output: Give me files affected, steps, risks, and how to test the result.</td>
 </tbody>
 </table>
 
-## Debugging Checklist
+### Debugging Checklist
 
 Debugging means finding why something does not work, not simply guessing fixes. Use this checklist whenever an app crashes, a button fails, a page looks wrong, a test fails, or a package command produces an error.
 
@@ -13400,7 +13303,7 @@ Debugging means finding why something does not work, not simply guessing fixes. 
 </tbody>
 </table>
 
-## Testing Checklist
+### Testing Checklist
 
 Testing gives evidence that your code behaves the way you expect. It does not make your project perfect, but it reduces guessing. When Claude Code writes or changes code, ask it how the change should be tested before you accept the work.
 
@@ -13455,7 +13358,7 @@ Testing gives evidence that your code behaves the way you expect. It does not ma
 </tbody>
 </table>
 
-## GitHub Checklist
+### GitHub Checklist
 
 GitHub work should be slow and deliberate. The goal is not only to upload code. The goal is to upload code that you understand, can explain, and can recover from if something goes wrong.
 
@@ -13506,7 +13409,7 @@ Figure B2.3 - GitHub Upload Checklist Flow
 </tbody>
 </table>
 
-## Project Planning Checklist
+### Project Planning Checklist
 
 A beginner project becomes easier when you plan before coding. Planning does not need to be long. It should define the goal, features, files, data, user actions, tests, and finish line.
 
@@ -13571,7 +13474,7 @@ Do not write code yet.</td>
 </tbody>
 </table>
 
-## Safety Checklist
+### Safety Checklist
 
 Claude Code can speed up your workflow, but speed without review can create confusion. Use this safety checklist whenever Claude suggests edits, commands, package installations, GitHub changes, hooks, MCP connections, or automation.
 
@@ -13626,7 +13529,7 @@ Figure B2.4 - Claude Code Safety Checklist
 </tbody>
 </table>
 
-## Practical Exercise: Build Your Personal Claude Code Cheat Sheet
+### Practical Exercise: Build Your Personal Claude Code Cheat Sheet
 
 Use this exercise to turn the bonus section into a personal reference. Do not try to memorize every command or checklist immediately. Instead, choose the parts you will actually use this week.
 
@@ -13671,7 +13574,7 @@ Use this exercise to turn the bonus section into a personal reference. Do not tr
 </tbody>
 </table>
 
-## Quick Reference Tables
+### Quick Reference Tables
 
 |  |  |
 |----|----|
@@ -13684,20 +13587,20 @@ Use this exercise to turn the bonus section into a personal reference. Do not tr
 | I want to commit | Ask Claude to summarize changes and suggest commit messages. |
 | A command looks risky | Ask for purpose, risk, and safer alternative. |
 
-## Professional Rule
+### Professional Rule
 
 |  |
 |----|
 | Professional Rule |
 | A good Claude Code user does not memorize every command. A good Claude Code user follows a repeatable process: plan, inspect, edit small, test, review, commit, and document. |
 
-## In Summary
+### In Summary
 
 This cheat sheet gives you a practical reference for using Claude Code with more confidence. You reviewed common command patterns, prompt patterns, debugging checks, testing checks, GitHub checks, project planning checks, and safety habits. The goal is not to make you dependent on a checklist. The goal is to help you build a reliable workflow until the habits become natural.
 
 The most important idea is control. Claude Code can help you move quickly, but you should still decide what gets changed, what gets tested, what gets committed, and what gets uploaded. The more powerful your tools become, the more important your review habits become.
 
-## Key Takeaways
+### Key Takeaways
 
 - Claude Code commands help you start sessions, ask quick questions, continue work, and connect tools, but commands should be reviewed before use.
 
@@ -13713,9 +13616,9 @@ The most important idea is control. Claude Code can help you move quickly, but y
 
 - Safety is not a separate step; it belongs in every command, prompt, edit, test, and upload.
 
-# Bonus 3: Real-World Project Ideas
+## Bonus 3: Real-World Project Ideas
 
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 Projects are the point where Claude Code becomes practical. Reading about commands, prompts, debugging, and GitHub is useful, but your confidence grows when you build something real. A project gives you a goal, a folder, files, features, errors, tests, improvements, and a reason to use GitHub.
 
@@ -13723,7 +13626,7 @@ This bonus section gives you ten beginner-friendly project ideas that are realis
 
 Do not try to build all ten projects at once. Choose one project that solves a simple problem. Ask Claude Code to help you plan it. Build one feature at a time. Test each step. Save your progress with Git. Document the project clearly. That workflow matters more than the size of the app.
 
-## Learning Objectives
+### Learning Objectives
 
 |  |  |
 |----|----|
@@ -13739,7 +13642,7 @@ Do not try to build all ten projects at once. Choose one project that solves a s
 
 Figure B3.1 - Real-World Project Idea Map
 
-## How to Choose the Right First Project
+### How to Choose the Right First Project
 
 The best beginner project is not the most impressive idea. It is the project you can finish, understand, test, explain, and improve. A small finished app teaches more than a large abandoned idea.
 
@@ -13782,7 +13685,7 @@ Figure B3.2 - Project Selection Filter
 </tbody>
 </table>
 
-## The Build Pattern for Every Project
+### The Build Pattern for Every Project
 
 Every project in this bonus section can follow the same simple development path. You ask Claude Code to help you plan the project, create the folder structure, build the interface, add basic logic, test the result, improve the design, write documentation, and prepare the repository for GitHub.
 
@@ -13802,9 +13705,9 @@ Please help me create a beginner-friendly plan. Include the project goal, main f
 </tbody>
 </table>
 
-## Project Ideas and Build Notes
+### Project Ideas and Build Notes
 
-### Project 1: Portfolio Website
+#### Project 1: Portfolio Website
 
 Create a simple personal website that introduces you, shows your skills, lists projects, and provides contact information.
 
@@ -13839,7 +13742,7 @@ Create a simple personal website that introduces you, shows your skills, lists p
 </tbody>
 </table>
 
-### Project 2: Task Manager App
+#### Project 2: Task Manager App
 
 Build a small app that lets users add, complete, edit, delete, and save tasks in the browser.
 
@@ -13874,7 +13777,7 @@ Build a small app that lets users add, complete, edit, delete, and save tasks in
 </tbody>
 </table>
 
-### Project 3: Budget Tracker
+#### Project 3: Budget Tracker
 
 Create an app for recording income and expenses, calculating totals, and showing simple spending categories.
 
@@ -13909,7 +13812,7 @@ Create an app for recording income and expenses, calculating totals, and showing
 </tbody>
 </table>
 
-### Project 4: Student Study Planner
+#### Project 4: Student Study Planner
 
 Build a planner that helps students organize subjects, study sessions, tasks, and upcoming deadlines.
 
@@ -13944,7 +13847,7 @@ Build a planner that helps students organize subjects, study sessions, tasks, an
 </tbody>
 </table>
 
-### Project 5: Small Business Landing Page
+#### Project 5: Small Business Landing Page
 
 Create a one-page website for a small business, product, service, or personal brand.
 
@@ -13979,7 +13882,7 @@ Create a one-page website for a small business, product, service, or personal br
 </tbody>
 </table>
 
-### Project 6: Simple Blog App
+#### Project 6: Simple Blog App
 
 Build a small blog-style app that displays posts, categories, and a readable article layout.
 
@@ -14014,7 +13917,7 @@ Build a small blog-style app that displays posts, categories, and a readable art
 </tbody>
 </table>
 
-### Project 7: Habit Tracker
+#### Project 7: Habit Tracker
 
 Create an app that helps users track daily habits and see simple progress over time.
 
@@ -14049,7 +13952,7 @@ Create an app that helps users track daily habits and see simple progress over t
 </tbody>
 </table>
 
-### Project 8: Notes App
+#### Project 8: Notes App
 
 Build a simple note-taking app that lets users create, edit, search, and delete notes.
 
@@ -14084,7 +13987,7 @@ Build a simple note-taking app that lets users create, edit, search, and delete 
 </tbody>
 </table>
 
-### Project 9: Customer Feedback Form
+#### Project 9: Customer Feedback Form
 
 Create a form that collects user feedback, validates input, and displays a clean confirmation message.
 
@@ -14119,7 +14022,7 @@ Create a form that collects user feedback, validates input, and displays a clean
 </tbody>
 </table>
 
-### Project 10: Mini Dashboard
+#### Project 10: Mini Dashboard
 
 Build a small dashboard that displays cards, simple metrics, lists, and a basic chart-style visual.
 
@@ -14154,7 +14057,7 @@ Build a small dashboard that displays cards, simple metrics, lists, and a basic 
 </tbody>
 </table>
 
-## Turning Projects into a Portfolio
+### Turning Projects into a Portfolio
 
 A portfolio is not only a place to show finished work. It is evidence that you can plan a problem, build a solution, test it, improve it, and explain it clearly. Even a simple project can look professional when the repository is organized and the README explains what the app does.
 
@@ -14205,7 +14108,7 @@ Figure B3.4 - Project Portfolio Path
 </tbody>
 </table>
 
-## Practical Exercise: Choose and Plan Your Next Project
+### Practical Exercise: Choose and Plan Your Next Project
 
 Use this exercise to choose one project from the list and turn it into a buildable plan. The goal is not to start coding immediately. The goal is to train the professional habit of planning before building.
 
@@ -14253,7 +14156,7 @@ Use this exercise to choose one project from the list and turn it into a buildab
 </tbody>
 </table>
 
-## In Summary
+### In Summary
 
 Real-world projects help you turn Claude Code from a tool you read about into a workflow you can actually use. The ten project ideas in this bonus section are deliberately practical. They are small enough for beginners, but useful enough to become portfolio pieces when they are finished, tested, documented, and uploaded carefully.
 
@@ -14261,7 +14164,7 @@ The strongest beginner projects are simple, focused, and complete. A portfolio w
 
 The professional habit is to build in small steps: plan the goal, define features, create files, build the interface, add logic, test behavior, improve design, write documentation, and save progress with GitHub. Claude Code can help at every stage, but you remain responsible for understanding the project and verifying the result.
 
-## Key Takeaways
+### Key Takeaways
 
 - A finished small project is more valuable than an unfinished large idea.
 
@@ -14629,7 +14532,7 @@ Key Takeaways
 
 - Confusing code changes should be explained, tested, and documented before they are trusted.
 
-# Bonus 4: Troubleshooting Guide
+## Bonus 4: Troubleshooting Guide
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
