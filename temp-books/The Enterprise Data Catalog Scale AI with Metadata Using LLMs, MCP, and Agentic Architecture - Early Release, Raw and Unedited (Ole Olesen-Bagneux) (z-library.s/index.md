@@ -45,7 +45,7 @@
 
 **Interior Illustrator: Kate Dullea**
 
-## See [https://oreilly.com/catalog/errata.csp?isbn=9798341672949](https://oreilly.com/catalog/errata.csp?isbn=9798341672949) for release details.
+See [https://oreilly.com/catalog/errata.csp?isbn=9798341672949](https://oreilly.com/catalog/errata.csp?isbn=9798341672949) for release details.
 
 **The O’Reilly logo is a registered trademark of O’Reilly Media, Inc. e Enterprise Data Catalog, the cover image, and related trade dress are trademarks of O’Reilly Media, Inc.**
 
@@ -250,7 +250,7 @@ Figure P-1. e Economist nailed what AI did to search engines
 
 **This guiding principle has followed me throughout my career. I have cataloged furniture, weapons, human tissue, a lot of paper, and massive amounts of data. I know how to structure and operate a physical card catalog in a library. I know records and information management systems with both physical and digital storage. We both stored and cataloged data on premises, and then, later, in the cloud. Throughout everything**
 
-## I experienced, I saw that if you have a poorly organized data landscape, searching for the information you need will be a terrible experience. You will have to guess where
+I experienced, I saw that if you have a poorly organized data landscape, searching for the information you need will be a terrible experience. You will have to guess where
 
 **to search and what to query. If your data is logically and systematically organized, however, you will know exactly where to look and what to query. It will be a much better experience.**
 
@@ -266,7 +266,7 @@ Figure P-1. e Economist nailed what AI did to search engines
 
 **I went back to the idea of using the data catalog as an enterprise search engine. So, I asked myself, “What are people searching for? What would a data scientist be searching for? A data protection officer? A chief information security officer?”**
 
-## I decided to build demonstrations of the most vital data catalog features into small stories about specific stakeholders. Each slide deck had one central picture: a mini‐
+I decided to build demonstrations of the most vital data catalog features into small stories about specific stakeholders. Each slide deck had one central picture: a mini‐
 
 **malist search bar with the company’s logo above it. I would explain the information need of a specific stakeholder, show the search in the search bar, reveal the result, then close with how the results could be used. In this way, I showed simple searches, complex searches, how to browse back and forth in the lineage of data, up and down in domains, and relationally in the graph that depicted our company. It had the same content as my previous demonstrations, but this time, it was explained from a stakeholder point of view: a specific person who was searching for something specific. And that worked.**
 
@@ -330,7 +330,7 @@ Figure P-1. e Economist nailed what AI did to search engines
 
 Figure 1-1. High-level view of a data catalog
 
-## A data catalog is basically a database with metadata that has been extracted from data sources in the IT landscape of a given company. The data catalog also has a search
+A data catalog is basically a database with metadata that has been extracted from data sources in the IT landscape of a given company. The data catalog also has a search
 
 **engine and an AI assistant inside it that allows you to search the metadata collected from the data sources. A data catalog will almost always have a lot more features, but Figure 1-1 illustrates the necessary core components. And in this book, I argue that the search capability is the single most important feature of data catalogs.**
 
@@ -470,7 +470,7 @@ Figure 1-6. Using an AI assistant to search slack and the data catalog
 
 **Data Discovery**
 
-## A data catalog enables all employees to search all data in their company. Searching and actually finding data is called data discovery, and that’s what a data catalog is all about.
+A data catalog enables all employees to search all data in their company. Searching and actually finding data is called data discovery, and that’s what a data catalog is all about.
 
 **Nevertheless, data discovery is rarely thought of as searching for data, but often as searching in data, in databases, to find new insights about customers, products, etc.**
 
@@ -518,7 +518,7 @@ Figure 1-6. Using an AI assistant to search slack and the data catalog
 
 **The Data Discovery Team**
 
-## A data management job—including managing a data catalog—is not the job of one person alone. Rather, it is the work of an entire team to implement, maintain, and
+A data management job—including managing a data catalog—is not the job of one person alone. Rather, it is the work of an entire team to implement, maintain, and
 
 **promote the usage of the data catalog across your organization. Although you could call this your data catalog team, I encourage you to call this your data discovery team instead. This tells everyone not just what technology you use, but on what capability you deliver, which is data discovery.**
 
@@ -552,7 +552,7 @@ Figure 1-7. Example of a metamodel in a data catalog
 
 **• Data analytics**
 
-## The benefits of each way can be described as follows:
+The benefits of each way can be described as follows:
 
 **Data governance ensures that data is managed in accordance with regulations and standards. It also focuses on data quality aspects, ownership, etc. The advantage of placing the data discovery team in a data governance part of the company is that it leads to better data compliance and efficiency of the operational backbone. You will ensure that confidential and sensitive data is protected. Nevertheless, if such an approach is used, a data catalog should merely be considered an expense to ensure data governance, and not as the key component it is intended to be for data-driven innovation.**
 
@@ -586,13 +586,13 @@ Figure 1-7. Example of a metamodel in a data catalog
 
 **Domain owner**
 
-## A domain owner manages a specific collection of assets. The domain owner ultimately defines which assets belong in the domain and who should have the dif‐
+A domain owner manages a specific collection of assets. The domain owner ultimately defines which assets belong in the domain and who should have the dif‐
 
 **ferent roles in the domain.**
 
 **Domain steward**
 
-## A domain steward takes on more practical tasks such as conducting interviews with upcoming data source owners, managing the domain architecture, and pro‐
+A domain steward takes on more practical tasks such as conducting interviews with upcoming data source owners, managing the domain architecture, and pro‐
 
 **viding access to data.**
 
@@ -804,7 +804,7 @@ Figure 2-3. Domain architecture in a data catalog with domain-specic components
 
 ![](images/page_47_image_3.jpg)
 
-## I suggest you organize by capabilities if your data catalog is closely connected to the enterprise architecture activities, which rely on
+I suggest you organize by capabilities if your data catalog is closely connected to the enterprise architecture activities, which rely on
 
 **capability to manage the IT landscape. I suggest you use processes if your company already has a highly controlled process map.**
 
@@ -822,7 +822,7 @@ Figure 2-3. Domain architecture in a data catalog with domain-specic components
 
 Figure 2-4. Domain architecture based on processes
 
-## A capability domain is put together based on what things are done. Capabilities are performed by many different business units and are therefore present in many differ‐
+A capability domain is put together based on what things are done. Capabilities are performed by many different business units and are therefore present in many differ‐
 
 **ent business processes. Unlike processes, capabilities are expressed using nouns, also for activities performed, typically coined as Management or Analytics, Determination, and Prioritization.**
 
@@ -896,7 +896,7 @@ Figure 2-6. Generic and specic data source SLET
 
 **To properly organize the data in a domain, you need to think about how the metadata for each data was derived or added to the data catalog. The metadata for data can be derived from a data source, it can be added when the data is already in the data catalog, or both.**
 
-## On a more general level, data can have:
+On a more general level, data can have:
 
 **• Metadata derived from the data source**
 
@@ -964,7 +964,7 @@ Figure 2-7. Glossary types
 
 **The free glossary is a** [**folksonomy**](https://oreil.ly/eJfOp)**. Folksonomies are user-generated glossaries that organize data by the use of tags. If you use social media, you’ve probably seen posts relating to a certain topic marked with a hashtag. For example, #puppies for posts involving dogs, #ootd for posts about someone’s outfit of the day, or more seriously, #metoo for posts about sexual harassment. There are no formal rules in a folksonomy; everyone can create tags and use them as they want. However, don’t let its use on social media fool you into thinking they’re just for fun. In a data catalog, you can use a folksonomy to describe data in completely unique ways, and this will enable you to search for specific topics that a central team would not have thought of.**
 
-## A domain glossary is a taxonomy. Taxonomies have a hierarchy. They can be narrow/ broad or have facets of narrow/broad relationships of terms. It is a user-generated
+A domain glossary is a taxonomy. Taxonomies have a hierarchy. They can be narrow/ broad or have facets of narrow/broad relationships of terms. It is a user-generated
 
 **glossary that organizes data by the use of terms that are agreed upon and aligned on the domain level. Taxonomies are more controlled than folksonomies. Taxonomies are created by a small group of people within a domain and not the general public— or the entire group of employees in a company—and, subsequently, the taxonomy creates a more formal language. Tags are completely free associations; for example, #ootd in the folksonomy might be daily clothes in a taxonomy. This is because a group** **within a domain has decided a logical term to describe this specific element of clothing. Also, taxonomies tend to create hierarchies between terms, some being broader than others; for example, daily clothes is a narrower term than clothes but broader than daily clothes when it rains. Some taxonomies, especially in online shopping experiences, apply a faceted approach that enables the user to “build” a unique expression when organizing data and searching. Such facets could be colors: e.g., blue + garment, e.g., dress. This is certainly also applicable in data catalogs, and as you will see in** [**Chapter 3**](http://ch03.html#understand_search_conceptscomma_feature)**, a faceted approach can be of great benefit. Taxonomies are domain specific. They represent a domain’s formal description of itself in a glossary. The taxonomy alternative to the folksonomy is also very useful when searching the data catalog, as you will see in Chapters** [**3**](http://ch03.html#understand_search_conceptscomma_feature) **and** [**4**](http://ch04.html#apply_search_from_simple_to_advanced_pa)**.**
 
@@ -1166,7 +1166,7 @@ Figure 2-11. Methodology for content classication
 
 **Concepts**
 
-## In this section we cover:
+In this section we cover:
 
 **• searching in vs searching for data**
 
@@ -1226,7 +1226,7 @@ Figure 3-1. Searching in data
 
 **Reference databases lead the users to the source of information. … Source databases provide the answer with no need for the user to refer elsewhere.**<strong><sup>4</sup></strong>
 
-## A reference database is a concept, not a specific technology. In Figure 3-2, a reference database holding metadata is illustrated at the left. Once you have searched for data
+A reference database is a concept, not a specific technology. In Figure 3-2, a reference database holding metadata is illustrated at the left. Once you have searched for data
 
 **and found it, in a data catalog, you are referred to the database in question, and you can continue your search activities there, searching in data.**
 
@@ -1344,11 +1344,11 @@ Figure 3-3. e Spectrum of Search augmented by AI
 
 **AI visionary and technology entrepreneur Yann LeCun stated that in our era, our eyes have to unlearn to examine what looks like human expressions as human expressions. Instead, what they are seeing is something else, created by machines. With LeCun, I suggest that we think of this in terms of what is to come. We are the last humans with eyes like this. We are the last humans to remember this reality. Future generations will not understand us, but it is our responsibility to carry the legacy of** **what our reality felt like, to future generations. We have to tell them that we trusted our eyes in a way that is now forever gone.**
 
-## I am including Sune Selbæk-Reitz’ concept promptism here, alongside well established scientific concepts such as information need and serendipity. Why? Because
+I am including Sune Selbæk-Reitz’ concept promptism here, alongside well established scientific concepts such as information need and serendipity. Why? Because
 
 **promptism encapsulates the essence of the medium of our time, the replacement of search engines with the conversational machines, some call answer engines. We have to understand that the conversation that is now stimulating our intellectual curiosity with words from the web, is in fact not a conversation. It is something else, created by machines.**
 
-## The definition of promptism is:
+The definition of promptism is:
 
 **The uncritical belief that a well-phrased question to an AI will yield a reliable, objective answer; the habit of treating machine-generated responses as truth without examining their source, context, or intention. Often rooted in a misplaced trust in data neutrality and algorithmic authority. The quiet collapse of interpretation into convenience.**<strong><sup>8</sup></strong> **Accordingly, a new paradigm of search must take the reality that the concept of promptism addresses, seriously. Just like in the case of zemblanity, the negative consequences of our technological reality of conversational search are less explicit in an enterprise setting than on the open web. We may however still expect that conversational search is not pointing us towards truth, but the feeling of truth.**
 
@@ -1398,7 +1398,7 @@ Figure 3-5. Simple search for data analytics
 
 **In simple search, you can also perform queries of slightly higher complexity, adding more values by combining them with operators. You can, for example, search for sensitive assets in an HR domain (defined as capability in this case), writing the following query, also shown in Figure 3-7:**
 
-## Capability: HR AND ClassificationOfSensitivity: Sensitive
+Capability: HR AND ClassificationOfSensitivity: Sensitive
 
 **Also, data catalogs can have a special feature that enables simple search only in the glossaries. It’s accessed by the pile of books icon on the right side of the search bar. This search feature works just like simple search, except it only searches for glossary terms.**
 
@@ -1406,7 +1406,7 @@ Figure 3-5. Simple search for data analytics
 
 Figure 3-6. Searching for sensitive data from HR
 
-## Now, let’s look at how simple search actually works.
+Now, let’s look at how simple search actually works.
 
 **Simple search is programmed to help you behind the scenes. To work at maximum capacity, simple search is powered by a wide range of mathematical procedures. You will never discover how these procedures work as an end user, as it will be part of the intellectual property of the data catalog provider. Nevertheless, you would immediately discover the absence of those mathematical procedures. Without the things going on behind the scenes, simple search would give you nothing but a big mess of meaningless noise, with completely irrelevant search results regardless of what you were searching for. Many of your attempts to do simple search wouldn’t even result in hits if you, for example, misspelled a glossary term or couldn’t remember an old project name and guessed wrong—even if you came close.**
 
@@ -1538,7 +1538,7 @@ Figure 3-11. Conversational search, complex search made easy.
 
 **Remember. The current AI era is in its infancy. There is a long way to go, don’t expect this capability to have fully replaced complex search in your data catalog.**
 
-## Now, let’s look at the mechanics at play when we search.
+Now, let’s look at the mechanics at play when we search.
 
 **Mechanics: The Mathematics Behind Search By now, you know why you search in a data catalog, you know what you are searching for, and you know how to do it. The final section in this chapter is devoted to the mechanics of search. As you are about to discover, the mechanics of search will help you understand when to apply which kind of search for data. You need to take into account the mechanics of search when you are assessing what your information need is and how you should formulate or perform a search to meet that need. In this section we cover:**
 
@@ -2010,7 +2010,7 @@ Figure 4-11. Glossary browsing for paint
 
 **Lineage Browsing Sometimes, you might want to know where a given asset stems from (upstream), or where it has traveled to (downstream). Browsing upstream in lineage enables you to find out why a given data analytics report is broken. Lineage browsing also allows you to test what the consequences would be downstream of changes in a given asset upstream, if you were to make a change. You could also be browsing lineage to discover potential improvements to existing data processing flows or to discover unused assets in the environment (like a table with flows going in but no flows going out). Or you can search for lineage that has changed (or not changed) in time spans to identify old data pipelines.**
 
-## A DPO can also document how sensitive data is processed downstream. I show such examples of applied lineage search in Chapter 6.
+A DPO can also document how sensitive data is processed downstream. I show such examples of applied lineage search in Chapter 6.
 
 ![](images/page_114_image_2.jpg)
 
