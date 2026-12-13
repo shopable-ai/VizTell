@@ -400,3 +400,72 @@
 - 图片：所有原图与引用均保留；未完成的逐图 OCR / 分类明确登记为待复核。
 - 《An Illustrated Guide to AI Agents》：资源路径通过核验，但 Markdown 结构与逐图审查未通过，保持原文件不改，列入后续专项处理。
 - 本记录只证明上述增量范围的处理结果，不代表 `temp-books/` 全部书稿均已重新审计。
+
+## 2026-12-13 R3.1 全库复扫与第二轮实际修复
+
+### 当前盘点口径
+
+- 仓库：`shopable-ai/VizTell`；分支：`main`；范围：`temp-books/`。
+- 当前书籍目录：67 个。
+- 当前书稿 Markdown：70 份；另有本处理报告，因此目录内 Markdown 合计 71 份。
+- 当前图片资源文件：5,746 个。
+- 本轮按当前 Git Tree 重新枚举并对 70 份书稿 Markdown 做静态结构扫描；不使用旧进度名单、修改时间或历史提交代替当前内容检查。
+- 静态扫描覆盖标题数量、标题深度、目录候选、超长行、显式章节标记、Markdown 图片引用及相对路径映射。它是全库分诊，不等同于逐本逐图完成 R3.1 深度验收。
+
+### 本轮实际修改的 8 份书稿
+
+| 书稿 | 实际修改 | 读回结构 / 资源核验 |
+|---|---|---|
+| AI Security Engineering | 删除 8 条明确的出版制作 / 占位 HTML 注释；将 4 个 Tip / Note / Warning 误用标题改为正文提示标签 | H1/H2/H3/H4/H5：1/9/4/15/3；2 条图片引用保留 |
+| AI Agents with MCP | 将 107 个后接代码围栏的 Example 标题改为加粗代码示例说明，避免示例标题污染章节目录 | H1–H6：1/21/81/85/26/4；256 条图片引用保留 |
+| Agentic GraphRAG | 将 107 个后接代码围栏的 Example 标题改为加粗代码示例说明 | H1–H6：1/18/37/55/162/169；27 条图片引用保留 |
+| An Illustrated Guide to AI Agents | 将书名、Part I/II、Chapter 1–10、章内小节重新分层；修复图注、NOTE、代码行及完整句子误用标题的问题 | H1–H4：1/32/10/648；385 条图片引用全部保留 |
+| The Enterprise Data Catalog | 恢复书名 H1；修复重复书名、出版元数据及不可用章节目录项；将 21 个完整句子 / 引导句误用标题改回正文 | H1/H2：1/20；图片引用保留 |
+| 《解决问题的万能逻辑》 | 移除已由正文覆盖的顶部目录；恢复书名、部分、章节、编号小节及嵌套层级；清理 2 处重复部分页眉 | H1–H5：1/5/21/85/19；无图片引用 |
+| Designing Multi-Agent Systems | 依据原始目录与正文逐项匹配，删除顶部重复目录后恢复 165 个正文标题 | H1/H2/H3：1/19/146；54 条图片引用保留 |
+| 社会运行的四大核心逻辑 | 依据目录恢复 10 个章节和 60 个编号小节；拆分章节标题与相邻正文粘连，合并有原文依据的跨行标题片段 | H1/H2/H3：1/10/60；无图片引用 |
+
+**本轮图片处理边界：**上述书稿的图片引用和图片文件均未因标题修复而删除或改名。对图片的视觉分类、文字 OCR、图表关系核验尚未全部完成；不能据此宣称这些书稿已通过完整 R3.1 图片验收。
+
+### 全库静态扫描发现的待处理队列
+
+以下是当前内容中可直接观察到的高风险标题结构候选，必须逐本依据原文语义修复，不能简单把所有 H1 批量降为 H2：
+
+- `Prompting Generative AI for Intelligent Applications`：841 个 H1 候选。
+- `Untangling AI`：150 个 H1 候选。
+- `Spec-Driven AI Engineering`：80 个 H1 候选。
+- `CrewAI Practical Guide`：53 个 H1 候选。
+- `MASTER CLAUDE CODE IN 7 DAYS`：44 个 H1 候选。
+- `Generative AI with Python`：32 个 H1 候选。
+- `Principles of Building AI Agents`：29 个 H1 候选。
+- `The AI Engineers Handbook`：25 个 H1 候选。
+- `Building Multimodal Generative AI`：24 个 H1 候选。
+- `Claude Code for Product Managers`：21 个 H1 候选。
+- `Hermes Agent for Dummies`：19 个 H1 候选。
+- `Mastering LangChain and LangGraph`：16 个 H1 候选。
+- `Autonomous Minds`、`RAG with Python Cookbook`：各 15 个 H1 候选。
+- `The Power of Agentic AI`：14 个 H1 候选，同时有大量 H2 候选。
+- `Transformers and Large Language Models`：13 个 H1 候选。
+- `大模型应用开发`：11 个 H1 候选。
+- `赚钱思维`：10 个 H1 候选。
+- `Building Agentic AI Workflows`：8 个 H1 候选。
+- `Building AI Systems with Python`、`The Enterprise Data Catalog`、`《解决问题的万能逻辑》`、`社会运行的四大核心逻辑` 等曾存在 H1 缺失或标题结构缺失；其中本轮已修复的书稿见上表。
+
+这里的“H1 候选”是结构异常信号，不代表所有候选标题都应使用 H2；Part、Chapter、Section、前言和附录必须分别裁决。
+
+### 图片与扫描版书稿待复核
+
+- `解决问题的策略与技能`：当前 Markdown 无可识别章节标题，含约 310 条图片引用；需要取得并读取原图后再做 OCR 和结构恢复。
+- `深入浅出AI智能体`：当前 Markdown 缺少正文标题结构，含约 672 条图片引用；需要图片级核验，不能凭文件名推断内容。
+- `Mastering AI with Python`：当前 Markdown 主要由图片引用构成，约 227 条；需要原图 OCR 与正文位置核对。
+- `构建Agentic AI系统.md`：发现 3 个不能映射到仓库图片文件的占位引用（`image` × 2、`chart` × 1），标记 `needs_review`；未擅自删除或替换。
+- 对其余可解析的本地图片引用，静态路径扫描未发现其他悬空路径；这不代表图片实际可读、内容正确或 OCR 已通过。
+
+### 本轮状态与后续执行原则
+
+- 当前已对 70/70 份书稿 Markdown 完成一次静态结构分诊。
+- 本轮实际修改：8 份书稿；已读回验证标题结构与图片引用数量。
+- 完整 R3.1 最终通过：**仍为 0/70**。原因是尚未完成每本书的完整正文语义核对、广告残留审查、所有图片视觉分类 / OCR、表格和列表渲染验收。
+- 后续优先按“明确结构缺陷 → 有 TOC 可恢复的正文 → 图片密集 / 扫描版书稿 → 其余复核候选”分批推进。
+- 已修复的书稿不重复做无意义改写；后续只依据当前内容和新的证据继续修复。
+- 任何图片引用变化都必须对应逐图记录；任何无法确认的正文或图片都保留并标记 `needs_review`，不得为了报告显示完成而强行删除或猜测。
