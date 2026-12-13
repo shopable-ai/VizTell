@@ -2,7 +2,7 @@
 
 ![The cover of this book](assets/cover.png)
 
-# Praise for *AI Agents with MCP*
+## Praise for *AI Agents with MCP*
 
 > The guidance on evaluations and tool-list design is worth the price of admission. This is the book for anyone who wants to build MCP servers that hold up outside a demo.
 >
@@ -27,7 +27,6 @@ by Kyle Stratis
 
 Copyright © 2026 Stratis Data Labs, LLC. All rights reserved.
 
-<!--PUBLISHER-->
 
 Published by O’Reilly Media, Inc., 141 Stony Circle, Suite 195, Santa Rosa, CA 95401.
 
@@ -48,9 +47,8 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 
 - September 2026: First Edition
 
-<!--Add additional revdate spans below as needed.-->
 
-# Revision History for the First Edition
+## Revision History for the First Edition
 
 - 2026-09-16: First Release
 
@@ -58,8 +56,7 @@ See <http://oreilly.com/catalog/errata.csp?isbn=9798341639553> for release detai
 
 The O’Reilly logo is a registered trademark of O’Reilly Media, Inc. *AI Agents with MCP*, the cover image, and related trade dress are trademarks of O’Reilly Media, Inc.
 
-The views expressed in this work are those of the author and do not represent the publisher’s views. While the publisher and the author have used good faith efforts to ensure that the information and instructions contained in this work are accurate, the publisher and the author disclaim all responsibility for errors or omissions, including without limitation responsibility for damages resulting from the use of or reliance on this work. Use of the information and instructions contained in this work is at your own risk. If any code samples or other technology this work contains or describes is subject to open source licenses or the intellectual property rights of others, it is your responsibility to ensure that your use thereof complies with such licenses and/or rights. <!--PROD: Uncomment the following sentence if appropriate and add it to the 
-        above para:--> <!--This book is not intended as [legal/medical/financial; use the appropriate
+The views expressed in this work are those of the author and do not represent the publisher’s views. While the publisher and the author have used good faith efforts to ensure that the information and instructions contained in this work are accurate, the publisher and the author disclaim all responsibility for errors or omissions, including without limitation responsibility for damages resulting from the use of or reliance on this work. Use of the information and instructions contained in this work is at your own risk. If any code samples or other technology this work contains or describes is subject to open source licenses or the intellectual property rights of others, it is your responsibility to ensure that your use thereof complies with such licenses and/or rights.  <!--This book is not intended as [legal/medical/financial; use the appropriate
         reference] advice. Please consult a qualified professional if you 
         require [legal/medical/financial] advice.-->
 
@@ -67,7 +64,7 @@ The views expressed in this work are those of the author and do not represent th
 
 \[LSI\]
 
-# Preface
+## Preface
 
 This book aims to go deep into the Model Context Protocol (MCP), taking you beyond the available documentation and giving you a deep understanding of the MCP architecture, the features provided by the protocol and its software development kits (SDKs), and most importantly, how to use that understanding to build your own MCP servers and clients and augment your own generative AI workflows with them. By doing this, you can transform standard generative AI chatbots into fully fledged agents, which can act, plan, and use tools on their own, and even work together to accomplish complex tasks.
 
@@ -81,7 +78,7 @@ The goal of this book is twofold. The primary purpose is to get you comfortable 
 
 The secondary purpose of this book is to serve as a reference guide. The sections of the chapters that follow dealing with the architecture and Python implementation of the MCP include links to code, the protocol specification, and articles and projects that address or otherwise use the protocol. These will serve as starting points whenever you need to learn more about a concept addressed in the book or where that concept fits into the current (and fast-moving) state of the protocol. In addition, I hope that the mini-projects that you build throughout the book will be a gold-standard set of examples for you to apply to your own projects.
 
-# Conventions Used in This Book
+## Conventions Used in This Book
 
 The following typographical conventions are used in this book:
 
@@ -97,21 +94,21 @@ Shows commands or other text that should be typed literally by the user.
 *`Constant width italic`*  
 Shows text that should be replaced with user-supplied values or by values determined by context.
 
-###### Tip
+**Tip**
 
 This element signifies a tip or suggestion.
 
-###### Note
+**Note**
 
 This element signifies a general note.
 
-###### Warning
+**Warning**
 
 This element indicates a warning or caution.
 
-# Using Code Examples
+## Using Code Examples
 
-<!--PROD: Please reach out to author to find out if they will be uploading code examples to oreilly.com or their own site (e.g., GitHub). If there is no code download, delete this whole section. If there is, when you email digidist with the link, let them know what you filled in for title_title (should be as close to book title as possible, i.e., learning_python_2e). This info will determine where digidist loads the files.-->
+
 
 Supplemental material (code examples, exercises, etc.) is available for download at [*https://oreil.ly/ai_agents_mcp*](https://oreil.ly/ai_agents_mcp).
 
@@ -123,15 +120,15 @@ We appreciate, but generally do not require, attribution. An attribution usually
 
 If you feel your use of code examples falls outside fair use or the permission given above, feel free to contact us at [*permissions@oreilly.com*](mailto:permissions@oreilly.com).
 
-# O’Reilly Online Learning
+## O’Reilly Online Learning
 
-###### Note
+**Note**
 
 For more than 40 years, [O’Reilly Media](https://oreilly.com) has provided technology and business training, knowledge, and insight to help companies succeed.
 
 Our unique network of experts and innovators share their knowledge and expertise through books, articles, and our online learning platform. O’Reilly’s online learning platform gives you on-demand access to live training courses, in-depth learning paths, interactive coding environments, and a vast collection of text and video from O’Reilly and 200+ other publishers. For more information, visit [*https://oreilly.com*](https://oreilly.com).
 
-# How to Contact Us
+## How to Contact Us
 
 Please address comments and questions concerning this book to the publisher:
 
@@ -146,7 +143,6 @@ Please address comments and questions concerning this book to the publisher:
 
 We have a web page for this book, where we list errata and any additional information. You can access this page at *[*https://oreil.ly/ai-agents-mcp*](https://oreil.ly/ai-agents-mcp)*.
 
-<!--Don't forget to update the link above.-->
 
 For news and information about our books and courses, visit *[*https://oreilly.com*](https://oreilly.com)*.
 
@@ -154,7 +150,7 @@ Find us on LinkedIn: *[*https://linkedin.com/company/oreilly*](https://linkedin.
 
 Watch us on YouTube: *[*https://youtube.com/oreillymedia*](https://youtube.com/oreillymedia)*.
 
-# Acknowledgments
+## Acknowledgments
 
 Writing a book might be one of the hardest things I’ve undertaken in my life, so much so that I think I’m going to take a vow of silence for a while after this.
 
@@ -170,7 +166,7 @@ And a quick shoutout to Joe’s Practical Data Discord and the ed3d.net Discord.
 
 And, most of all, to you, the reader, without whom this book wouldn’t exist. Thanks for investing your time with me; I hope you know what you’re getting into.
 
-# Chapter 1. Agentic AI and MCP
+## Chapter 1. Agentic AI and MCP
 
 Toward the end of 2024, Anthropic released the Model Context Protocol (MCP) to great fanfare. Not only did Anthropic standardize a way to transform chatbots from simple talkers into agents that could act, but it released MCP concurrently with support from popular AI-powered IDEs as well as Anthropic’s Claude Desktop, driving speedy adoption. One of the major pieces of the MCP architecture, the MCP server, was made to be incredibly simple to spin up, but powerfully complex when advanced workflows were needed. This led to a rapid flood of user-created MCP servers, augmenting generative AI workflows and cementing the adoption of MCP as *the* standard for building AI agents.
 
@@ -182,11 +178,11 @@ Figure 1-1 shows the different evolutions on the path to the base-augmented LLM
 
 ![Diagram illustrating the evolution of interaction modes with language models: A) basic user-LLM interaction via web interface, B) RAG-enhanced LLM using vector databases for enriched input, and C) function calling with tool definitions and executable code environment.](assets/aiam_0101.png)
 
-###### Figure 1-1. The original state of commercial LLMs (A), an early RAG system (B), and function calling (C)
+*Figure 1-1. The original state of commercial LLMs (A), an early RAG system (B), and function calling (C)*
 
 This augmented LLM has become the standard conceptualization of an LLM since then, as these capabilities have gone beyond just a standard to becoming table stakes for every LLM provider in existence. This LLM allows us to build more complex workflows, and also has led us to development of the agent.
 
-# What Is an Agent, Anyway?
+### What Is an Agent, Anyway?
 
 But what exactly *is* an agent? If you search this on Google, you will find more definitions than you will find links. If you ask Claude or ChatGPT a few times in a row, you might even get different answers as well. Everyone seems to have an opinion on what is or isn’t an agent, but it is difficult to talk about agents without settling on a common definition.
 
@@ -196,7 +192,7 @@ The action and feedback gathering occurs in a loop. The LLM decides a course of 
 
 ![Diagram illustrating an action-feedback loop for a coding agent, showing interactions between a user, an LLM, and environments for tasks like reading code, writing tests, and receiving test results.](assets/aiam_0102.png)
 
-###### Figure 1-2. A hypothetical action-feedback loop for a coding agent
+*Figure 1-2. A hypothetical action-feedback loop for a coding agent*
 
 This diagram shows an example *action-feedback loop* (*AF loop*) for a coding agent. This loop comes from the *ReAct loop*, which is typically thought of as having three distinct steps, instead of the two implied by *action-feedback*:
 
@@ -213,7 +209,7 @@ In this example, the user initiates a task by asking the agent (nicely) to write
 
 The agent could then enter the third AF loop, where it runs the tests as its action. The environment for this loop is the test environment and tools to run the tests, and the feedback to the LLM would be the test results, test coverage, or anything else that would be helpful to the model to determine any further steps. After this loop, if the results are satisfactory, the loops can end. If not, the agent would probably choose to rerun AF loop 2 or perhaps take a different, more precise action, like fixing the failing tests, then run AF loop 3 again and continue until the results are satisfactory.
 
-###### Tip
+**Tip**
 
 It’s not enough to say that an LLM with a tool is an agent. An agent should use an augmented LLM with access to retrieval, tools, and memory, and should be able to call tools, provide feedback to the LLM, and run self-directed loops instead of immediately returning tool results to the user.
 
@@ -225,7 +221,7 @@ Figure 1-3 shows this prompt-chaining workflow in detail. The user asks the sof
 
 ![Diagram illustrating a prompt-chaining workflow for language detection and translation, showing sequential steps from user request to translation validation using LLM prompts.](assets/aiam_0103.png)
 
-###### Figure 1-3. A hypothetical prompt-chaining workflow for a language detection and translation agent
+*Figure 1-3. A hypothetical prompt-chaining workflow for a language detection and translation agent*
 
 The LLM then returns structured output that includes the detected language and the model’s confidence in its prediction. This structured output is sent again to the LLM, this time with the translation prompt. The translated code is sent a fourth time to the LLM with a validation prompt. The validated output is then returned to the user.
 
@@ -247,7 +243,7 @@ If the feedback doesn’t determine that the task is complete, the AF loop may r
 
 ![Diagram showing the process of a language detection and translation agent with user input, action-feedback loops for language detection and translation, and a decision-making stage for the LLM.](assets/aiam_0104.png)
 
-###### Figure 1-4. A language detection and translation agent
+*Figure 1-4. A language detection and translation agent*
 
 Using the same file translation task we’ve been discussing, the user sends the same prompt to the LLM, but the actions taken by the LLM couldn’t be more different: from the LLM’s perspective and from the agent developer’s perspective. From the LLM’s perspective, instead of working through a series of prewritten prompts, it uses the prompt to reason about the individual steps it needs to take before doing anything.
 
@@ -255,13 +251,13 @@ Then, it takes the first step, or action, using its environment, which includes 
 
 Contrast this with the prompt-chaining workflow, in which the LLM makes no decisions but is just given a set of prompts in a specified order. In this workflow, the developer has to develop the steps, prompts, and flow control up front, while giving the model agency allows the developer to offload nearly all this work to the LLM. The chief difference to remember is that agents are able to decide which tools to use and actions to take over one or more AF loops, while workflows use code paths to determine which tools to use and actions to take, and how to take those actions.
 
-# How Are Agents Used in Generative AI?
+### How Are Agents Used in Generative AI?
 
 As you saw in the preceding section, agents are deployed for complex tasks requiring planning, decision making, and tool use. Typically, a user won’t notice any obvious difference between interacting with an agent and interacting with non-agentic LLMs: there’s a chat box with a chatbot at the “other end” of it, the user asks it questions, and it answers. One key difference with agents, though, is that users can ask them to *do* something, and agents can take action and interact with their environment via tools. A user might experience this as nothing more than a more powerful chatbot, but agents can provide customized experiences to the user via their usage of tools, specialized prompts, data resources, memory, and the ability to coordinate and collaborate with other agents.
 
 Because agents are autonomous modifications of existing LLMs, using agents looks just like using an LLM: you give it text (a prompt), and you get a response back. But as agents, LLMs now can choose how they solve problems, interact with the outside world in order to do so (whether that’s in the form of files on the LLM’s machine or external services like Slack), retain memory of interactions with multiple users, and autonomously do research on the web, parallelizing research tasks that would be mostly sequential in a non-agentic or human system.
 
-# What Do Agents Enable in Generative AI?
+### What Do Agents Enable in Generative AI?
 
 Agents and the design patterns that are being invented and explored for them are enabling some of the most exciting new advances in generative AI. A single agent transforms an LLM with a static source of information (from its training data) into something that can access new information, take action on its environment via tools, act semiautonomously, and communicate with other agents. All this behavior comes from both the architecture of the agent (specifically, the AF loop discussed earlier in this chapter), and the abilities that are added on to an LLM in an agentic system: data retrieval, tools, and memory.
 
@@ -269,7 +265,7 @@ Before agents were widespread, it was most common to interact directly with an L
 
 Agents, however, allowed for something potentially even more powerful: the ability to act autonomously, call deterministic code using its own *judgment* and environmental feedback, coordinate with other agents, store short-term *memory* of the user’s chat history and other information, and, perhaps most importantly, communicate with the outside world via the web and specialized tools that use publicly available APIs. While most of these actions aren’t themselves requirements for a system to be considered an agent, the power of LLMs combined with an autonomous agent loop and these bolted-on model augmentations has led to some of the most exciting advances in generative AI yet, potentially reshaping the web itself.<sup>2</sup>
 
-# Examples and Use Cases for Agents
+### Examples and Use Cases for Agents
 
 To really explore how agents are used, what they allow us to do, and what kinds of tasks they excel at, it will be helpful to look at some use cases of agents, real-life examples of those use cases, and, where possible, their architectures. Agentic systems are being deployed seemingly everywhere, but a few use cases have really shined recently:
 
@@ -287,13 +283,13 @@ Many software applications and platforms, especially those that service enterpri
 
 These are just a few of the most popular use cases for agents, but agents’ inherent flexibility and autonomy make the possibilities for their use nearly endless. Interactive [art projects](https://oreil.ly/I8cRY), AI “personalities” built up over many interactions with people and other agents (like [Void](https://cameron.stream/void) on Bluesky), 3D modeling agents, agents “embodied” in physical objects, and agents that act as an all-in-one personal assistant are just a few less common but perhaps more interesting uses for agents.
 
-# The Model Context Protocol’s Role in Agentic AI
+### The Model Context Protocol’s Role in Agentic AI
 
 Before MCP, even though agentic AI was still fairly new, organizations that were building internal generative AI platforms and public frameworks like LangChain had to come up with different ways for users to implement tools and then give them to an LLM, with different LLMs requiring their own connector. This led to the *M × N problem*: for each of $`M`$ LLMs that needs to be supported, you need $`N`$ connectors for each tool, data source, etc. that you want to connect. If you support 3 models and 4 tools, you have to write 12 connectors that largely repeat themselves, increasing the opportunities for hard-to-diagnose bugs to pop up (Figure 1-5).
 
 ![Diagram illustrating the "MxN problem," showing how three models require twelve connectors to interface with four tools.](assets/aiam_0105.png)
 
-###### Figure 1-5. In this design, 3 models need access to 4 tools, resulting in 12 (4 × 3) connectors being needed, demonstrating the *M* × *N* problem
+*Figure 1-5. In this design, 3 models need access to 4 tools, resulting in 12 (4 × 3) connectors being needed, demonstrating the *M* × *N* problem*
 
 The Model Context Protocol, inspired by the Language Server Protocol (LSP), provides a common interface for connecting tools, prompts, and data resources to LLMs. In this way, for any number *M* of LLMs, you write *N* connectors, transforming the *M* × *N* problem into *M* + *N*. In our example with 3 models and 4 tools, this would mean we need only 7 connectors instead of 12, as depicted in Figure 1-6.
 
@@ -303,13 +299,13 @@ By creating a simple, standard interface for models to use tools, MCP servers re
 
 ![The M+N solution](assets/aiam_0106.png)
 
-###### Figure 1-6. With MCP sitting between models and the tools they connect to, each model and each tool needs only one connector to either an MCP client (models) or an MCP server (tools)
+*Figure 1-6. With MCP sitting between models and the tools they connect to, each model and each tool needs only one connector to either an MCP client (models) or an MCP server (tools)*
 
-###### Note
+**Note**
 
 The main components of MCP are the MCP server, the MCP client, and the MCP transport. The *server* provides tools, prompts, data resources, and more via a common interface. The *client* is the *connector* that interfaces between a host application and an MCP server. The *transport* is the underlying communication protocol that allows communication between the client and server. The next chapter covers the MCP architecture as a whole in greater detail.
 
-# Other Protocols in Agentic AI
+### Other Protocols in Agentic AI
 
 With the success of MCP, other groups have announced their own agentic protocols. While MCP focuses on standardizing how LLMs access and use tools, prompts, and data resources, other protocols focus on how agents communicate with each other. The most notable of these is Google’s [Agent2Agent protocol (A2A)](https://oreil.ly/KZnvk). When A2A was released, its creators made clear that it wasn’t a competitor to MCP but rather a complement to it, and agents that use MCP to access tools and data can still use A2A to communicate with other agents.
 
@@ -319,7 +315,7 @@ MCP, by contrast, connects agents to the traditional web via tools. Individual a
 
 These protocols are interesting and likely to become a part of an overall agentic protocol tech stack (much like the Internet Protocol tech stack) that includes MCP and, if we follow the path of the internet, several other purpose-built protocols. But these other protocols are not the focus of this book. You should explore them, however, and I challenge you to figure out how to incorporate them with MCP.
 
-# Summary
+### Summary
 
 AI agents are a type of AI software that can autonomously direct its actions, using tools that are available to it to affect its environment (a software project, a database system, whatever the agent is active inside of). Agents are used throughout generative AI, both to write code using generative AI and to improve generative AI models themselves. Agents can take many forms, including coding agents and customer service agents, and traditionally their tools were built into the agent software. This means that to support *M* models and *N* tools, agent developers had to write *M* × *N* connectors.
 
@@ -331,7 +327,7 @@ In Chapter 2, we will dig into the protocol itself: its history, the problems i
 
 <sup>2</sup> Yingxuan Yang et al., “Agentic Web: Weaving the Next Web with AI Agents,” arXiv preprint (2025), [*https://arxiv.org/abs/2507.21206v1*](https://arxiv.org/abs/2507.21206v1).
 
-# Chapter 2. An Introduction to the Model Context Protocol
+## Chapter 2. An Introduction to the Model Context Protocol
 
 To best understand MCP, it’s important to understand its history, what inspired its creation, what problems it solves for developers, and how it is designed. The growth of the protocol’s usage has been nothing short of explosive, and with the rapid development of the protocol itself, the official and unofficial SDKs, and the wider ecosystem, it’s easy to lose sight of why MCP was created in the first place and what problems it was designed to solve. Having a deep understanding of these details will help you better understand the design choices made in the protocol and how to best leverage the components that MCP provides.
 
@@ -339,7 +335,7 @@ First, we will get into a time machine and travel all the way back to 2024, when
 
 <aside class="pagebreak-before less_space" data-type="sidebar" epub:type="sidebar">
 
-# What’s in a Name?
+### What’s in a Name?
 
 By now, it’s probably easy to take MCP’s name for granted: Model Context Protocol. We know what MCP as a whole is, we know that *model* refers to LLMs and that *protocol* is what MCP is, but what about *context*? MCP is a protocol for providing context to an LLM.
 
@@ -349,11 +345,11 @@ This brings us to the practice of *context engineering*, which is concerned with
 
 </aside>
 
-# The Genesis of MCP
+### The Genesis of MCP
 
 MCP was born out of an internal project at Anthropic. David Soria Parra, a software engineer at Anthropic, was using Claude Desktop to assist him with his day-to-day work: writing developer tools. But he was frustrated by having to constantly copy and paste code between Claude Desktop and his code editor. If you were doing AI-assisted coding before the current wave of LLM-powered coding tools, you’ve probably experienced the same sort of frustration. He had also been working on an LSP project, which inspired him to take a similar approach to this problem.
 
-###### Note
+**Note**
 
 The [home page for the LSP specification](https://oreil.ly/TCboh) includes a list of programming language servers and SDKs.
 
@@ -365,7 +361,7 @@ This would reduce the *M* × *N* problem to an *M* + *N* problem (shown in Figur
 
 Soria Parra brought his idea to Justin Spahr-Summers, an engineer at Anthropic, and the two began setting the foundations for what would become MCP. Later that year, before MCP’s initial release, Anthropic had an internal hackathon. Several teams adopted MCP right away and begin using MCP to build all kinds of tools and other integrations to Claude Desktop. This rapid, organic adoption of MCP was, in hindsight, a sign of things to come only a month later, when MCP was first released to the public.
 
-###### Note
+**Note**
 
 Much of this story comes from an interview with Soria Parra and Spahr-Summers on *The Latent Space Podcast*, which you can find at [Latent Space](https://latent.space/p/mcp).
 
@@ -373,7 +369,7 @@ Before MCP was released, some vendors got early access and were able to build cl
 
 This ease of creation led to a near-immediate proliferation of MCP servers and tutorials on how to build servers. The ecosystem was born. This ease of use did lead to some issues, though, as some servers were built with little to no authentication or authorizations, others leaked sensitive information, and some just didn’t work as expected. This hasn’t stopped the community, though. As more developers gained more experience, they began forming communities like [r/mcp](https://reddit.com/r/mcp/) and [r/modelcontextprotocol](https://reddit.com/r/modelcontextprotocol) on Reddit, as well as a [community-run MCP Discord server](https://discord.gg/v5FsE4Baqq) to share their experiences and help each other out. They developed best practices and standards for development, and contributed to MCP documentation, protocol specifications, the SDKs, and more (like this book!).
 
-###### Note
+**Note**
 
 Given all these resources that have become available, what’s the point of this book? When I began building with MCP, there were plenty of tutorials of varying quality on building MCP servers. Most people were just integrating servers into applications that already had clients built in, like Cursor or Claude Desktop, but I wanted to build client support for MCP into an agent platform and framework I was working on. There were, surprisingly, very few resources (if any) on building clients. This inspired me to write this book, to help others understand both the MCP itself, deeply understand each of its components, and be able to wield the protocol via the Python SDK and fully participate and improve the larger MCP ecosystem and community.
 
@@ -381,35 +377,35 @@ The story of MCP’s beginnings is a bit entertaining, but it also provides impo
 
 MCP exists to be open, and to allow agents to discover tools, prompts, and data, and to decide when and how to use them. Specifically, MCP was designed to make it easier to write integrations for LLMs, allow for two-way communication between agents and servers, and allow teams to easily distribute their tools, prompts, and data sources to other teams and the public. In service of this spirit of openness, Anthropic [donated](https://oreil.ly/6J0Vz) MCP to the Linux Foundation’s Agentic AI Foundation to ensure that it remains a vendor- and service-neutral protocol that serves the entire agentic AI ecosystem.
 
-# The Problems MCP Addresses
+### The Problems MCP Addresses
 
 MCP wasn’t created just to prevent users from having to copy and paste code between Claude Desktop and their favorite code editor. Sure, that was the immediate problem that led to the creation of MCP, but MCP was built to solve other, more general problems. The copy-and-paste problem that Soria Parra faced and that inspired MCP’s creation was a part of a larger problem that MCP could solve: the need for integrations between Claude Desktop (and LLMs more generally) and other applications like IDEs.
 
 MCP addresses this problem by not only providing a common interface for discovering and using integrations, but also by making it extremely simple to build and distribute new integrations, largely because of the ability to separate integrations from application code. MCP servers don’t just send integrations to the LLM; they have to be able to receive information from LLMs to do things like executing the tool that the LLM chooses or providing lists of integrations to the host application and LLM.
 
-## Integrations
+#### Integrations
 
 One of the most exciting developments of agents and generative AI has been how they give other applications superpowers. You can ask your notes questions, you can ask your IDE to write a function for you, you can use an agent to organize your calendar or prune your files. However, these uses all require integrations between the application and the LLM that powers the agent. Historically, these integrations were built by the application’s developers and tightly coupled to the application’s codebase. This causes several downstream issues that this section explores in more detail, but one of the most important is that if an application wants to support multiple models, developers will have to write a connector for each integration for each model.
 
 This is the *M* × *N* problem that we discussed in Chapter 1, and that at some point makes building integrations untenable. MCP addresses this problem with the MCP server. The server provides a common interface for both discovering and using integrations such as tools, prompts, and data sources. Application developers using MCP no longer have to write custom connectors for each model and for each integration that they want to support. Instead, they can just connect to the server, get the lists of integrations the server provides, and then call the same function to use the integration (e.g., for tools in Python: `use_tool()` with the tool name and arguments passed as parameters to the function). This “universal connector” architecture is often described as a “USB-C” architecture for integrations, because the connector is the same for all integrations.
 
-###### Note
+**Note**
 
 In this chapter, we’ve talked about integrations and tools somewhat interchangeably. *Tools*, a type of LLM integration, are units of deterministic code (typically functions) that are called and executed by the LLM. *Integrations* are a more general term that includes tools but also anything else, such as data sources as prompt context, that can be integrated into an LLM request.
 
-## Distribution
+#### Distribution
 
 Previously, teams working with agents had to build their own tools and connectors. Because these were often bespoke and environment specific, they were not reusable and thus difficult to distribute among teams, let alone the public. With MCP, we can share tools, prompts, data resources, and more either indirectly via a code-sharing platform like GitHub or as a running server that models can connect to directly. Because MCP unifies the interface for discovering and using integrations, the integrations themselves can be decoupled from application code, and any agent consuming the integrations just needs to discover what is available and then use the appropriate integration.
 
 This unlocks a force-multiplier effect for teams and individuals. Anyone can make their datasets or tools AI ready by writing an MCP server and sharing it with the world. Teams within a large organization can either dedicate themselves to writing MCP servers and distributing them for use to other teams within the organization, or teams can collaborate on MCP servers and share them throughout the organization, standardizing tools, prompts, and data for the entire business.
 
-## Two-Way Communication
+#### Two-Way Communication
 
 Like many communication protocols, MCP is designed for two-way communication. MCP servers not only can send information to the host application and LLM, but also can receive information from them. This is necessary for autonomous communications protocols, because both parties often need to send each other data to do basic tasks like establishing a connection or requesting a list of available tools from a connected MCP server.
 
 Because MCP is a protocol, MCP itself just requires that communication between the client and server is bidirectional. The implementation is handled by transports, which are responsible for handling the underlying details of client/server communication, such as maintaining connections and passing messages over the established communication channel. MCP comes with two default transports: *Streamable HTTP*, which allows for connections to remote MCP servers; and standard input/output (*stdio*), which is used for local MCP servers. Users are able to implement their own transports as well, which can be plugged right into the existing MCP SDKs. You’ll learn more about transports and how to build them in Chapter 8.
 
-# Real-World Examples of MCP
+### Real-World Examples of MCP
 
 When deciding whether to use MCP (or any other open technology), it’s important to evaluate the community and ecosystem around the technology. For open source technologies, this can help you decide whether the technology is worth the time and effort to learn and use, has a strong community that can rapidly respond to bugs and build new features, and is stable enough to include in your production applications. Typically, you can get a feel for this by looking at the number of users, who is using it, how many people are contributing to development, and how the technology is being used in the wild.
 
@@ -419,7 +415,7 @@ While the generative AI field is as hot as it has ever been, the vibrant MCP eco
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# MCP or CLI or Skills?
+### MCP or CLI or Skills?
 
 If you’re reading this book, you’ve likely decided that MCP is worth learning. But since it’s been released, there have been reports of MCP’s death. These reports, thankfully for you and me, have been greatly exaggerated.
 
@@ -435,7 +431,7 @@ These are the seeds, planted by Anthropic and nourished by the community, that g
 
 It’s not just servers that show real-world uses of MCP. Client integrations bring MCP tools to specific host applications that have already implemented agentic workflows. This allows those agents to become even more powerful, giving them the gift of tool use. Many of these, like Cline, Cursor, GitHub Copilot, and Devin Desktop are IDEs or IDE plug-ins that allow augmenting the code assistant workflows used in these applications. Beyond editors, chat applications like Slack and BoltAI, the popular API testing client Postman, and desktop assistants like Witsy and 5ire all have MCP clients, allowing users to enhance their experiences with these applications by adding the capabilities provided by MCP servers.
 
-## A Developer’s MCP Use Case
+#### A Developer’s MCP Use Case
 
 Because MCP is geared toward the developers building with it, it probably makes sense that the most well-established tools and use cases serve developers. When MCP was released publicly, the popular AI-powered IDEs all added support for adding MCP servers to their respective agents. This has been a boon for developers, who can now add even more knowledge and abilities to the code assistants as long as their model of choice supports features like tool calling.
 
@@ -443,7 +439,7 @@ Let’s consider a Python developer who uses AWS heavily, especially the AWS CLI
 
 They could also include the [AWS documentation MCP server](https://oreil.ly/1x60J) to get more accurate answers to questions about AWS and the [AWS API MCP server](https://oreil.ly/TNd8O) to allow their agent to run AWS commands, given natural language prompts. Then, they could decide to add one of several LSP MCP servers to give their agent access to all the LSP features that their IDE also has access to, like code completions, and maybe even a memory MCP server to create a personality for their agent.
 
-###### Warning
+**Warning**
 
 Because of tool name collisions, overlapping definitions and use cases, and other factors, tool-choice accuracy (how often an agent picks the correct tool, given a prompt) can be negatively affected when there are a large number of tools. Before you add a dozen servers to your agent of choice, make sure you note or otherwise evaluate (using a tool like [Promptfoo](https://promptfoo.dev)) the tool-choice accuracy of your agent before and after adding servers.
 
@@ -451,29 +447,29 @@ It’s also worthwhile to develop an intuition for when tool calling begins to f
 
 The possibilities are pretty close to endless: if none of the hundreds of available MCP servers fit your specific need, this book will give you the tools to build your own and share it with the world. One of those tools is an understanding of the architecture of MCP, which at the highest level consists of three major components: the client, the server, and the transport. All three are introduced in the next section.
 
-## A Service Provider’s MCP Use Case
+#### A Service Provider’s MCP Use Case
 
 Consider a major software-as-a-service (SaaS) provider, like Stripe or Slack. They provide traditional APIs so that software can access and interact with their software, but now agents are becoming widespread. How do they support their users on the bleeding edge? A service provider would want to build an MCP server or a collection of servers to make their software accessible to agents in the form of tools, prompts, and resources.
 
 The tools provided by the MCP server would be analogous to the provider’s API, and would in fact be best distributed as a remote MCP server endpoint. This would allow the provider to use authorization schemes to ensure that users are accessing only the data and systems that they’re allowed to, throttle requests, scale their server, and more, while providing anyone with an MCP-compatible agent a new set of tools for their agent to use.
 
-###### Warning
+**Warning**
 
 Never directly wrap your traditional REST API with agent tools in an MCP server! REST API endpoints are designed to be small, composable, and sensible for humans to use. This is good design for traditional software development, but it is one of the most common antipatterns in agent development today. This is because the LLM at the heart of any agent gets the name and description of each tool loaded into its context window for every call. Too many tools can both confuse the model and blow through your token budget on every call to the model, so the ideal server provides fewer tools than a REST API does endpoints, but each tool encodes the full action you want the agent to be able to do.<sup>1,2</sup>
 
-## A Team Lead’s MCP Use Case
+#### A Team Lead’s MCP Use Case
 
 Now let’s imagine an engineering team lead. Their small team is relatively autonomous and doesn’t have a dedicated product manager to help manage its tickets. Management wants visibility into what the team is working on, but the engineers are so focused on their work with coding agents that they keep forgetting to write and update their tickets.
 
 The team lead has a great idea: the team’s ticketing system provider publishes a remote MCP server, allowing team members to distribute agentic access to their ticketing system to all their users via their existing logins. They helped their team members connect their coding agents to the remote MCP server, and now their agents update the appropriate tickets as work is being done on them.
 
-# The Architecture of MCP
+### The Architecture of MCP
 
 MCP follows a client/server architecture, in which a client application like an IDE or chat agent can connect to a local or remote server and exchange messages with it. While most are familiar with a simplified form of this architecture used by browsers to interact with websites, a look at the design of the LSP can provide a good introduction to the MCP architecture.
 
 We will start with a short discussion of the overall LSP and MCP architectures, comparing and contrasting the two. Then we will discuss the major components of MCP, what they do individually, and how they work together. These components are the MCP client (along with the host application it is a part of), the MCP server, and MCP transports. We will also talk about some development tools that have popped up to help with MCP development.
 
-## From LSP to MCP
+#### From LSP to MCP
 
 As noted at the beginning of the chapter, MCP was inspired by the LSP, which is ubiquitous in modern IDEs and code editors today. Before LSP, it was common to have language-specific IDEs partially because language support had to be built separately for each language an IDE was to support—another classic example of the *M* × *N* problem (described in Figure 1-5).
 
@@ -481,7 +477,7 @@ LSP solved this by enabling host applications to communicate with language serve
 
 ![Diagram illustrating the LSP architecture, showing interactions between an IDE, an LSP client, and a language server via requests, responses, and notifications.](assets/aiam_0201.png)
 
-###### Figure 2-1. The LSP architecture consists of a host application (the IDE) with a client and one or more language servers
+*Figure 2-1. The LSP architecture consists of a host application (the IDE) with a client and one or more language servers*
 
 If you are coming into this book with some existing knowledge of MCP, this architecture will look very familiar. Like LSP, MCP involves host applications, client software that manages connections to servers, servers that provide additional capabilities to the host application, and a JSON-RPC communication layer. The architectural influence of LSP is clear, but MCP does have significant differences. While LSP focuses on extending the capabilities of IDEs, MCP is more agnostic to the kind of host application that uses it.
 
@@ -489,7 +485,7 @@ The only requirement to using MCP is a soft one: the host application *should* b
 
 When a user adds a local server to a host application like Claude Desktop, they add a server definition that includes the command for starting the server as well as any start-time parameters the server may require. Messages are sent over a local transport layer, typically stdio. Remote servers, on the other hand, are defined by a URL and often support some form of authentication, like API keys or OAuth tokens, using remote transport layers like Streamable HTTP to pass JSON-RPC messages.
 
-###### Note
+**Note**
 
 The Streamable HTTP transport is the default transport layer for remote MCP servers and is supported out of the box by the official MCP SDKs. This allows MCP servers to run on their own process while accepting multiple outside connections. Communication is done with familiar HTTP methods (specifically, `POST`s and, prior to the 2026-07-28 specification, `GET`s), with an optional flag in the header that enables server-sent-events-style (SSE) streaming communication between the client and remote server. You can learn more about the transport [in the official documentation](https://oreil.ly/ykbNy) and transports in general in Chapter 8.
 
@@ -497,19 +493,19 @@ These remote servers can be hosted by a third party on their own web servers or 
 
 ![Diagram illustrating the MCP architecture, showing interactions and data flow between the Host Application, MCP Client, and MCP Server through requests, responses, and notifications.](assets/aiam_0202.png)
 
-###### Figure 2-2. The MCP architecture consists of a host application with a client and one or more MCP servers (only one client instance may connect to a single server)
+*Figure 2-2. The MCP architecture consists of a host application with a client and one or more MCP servers (only one client instance may connect to a single server)*
 
 Here, the MCP client is attached to the host application, and it acts as a nexus point between the host application (along with its LLM) and the MCP server. The host application can call the client, which can then send a request to the server and receive a response from it. Clients and servers can also send notifications to each other, which don’t require a response from the other party.
 
 In this book, we will go deep into each of the main pieces of the MCP architecture: the client in Chapters 3 and 4, the server in Chapters 5 through 7, and then finally, transports in Chapter 8. Throughout, we will build our own clients and servers so that you have experience in building and supporting every feature that MCP has to offer.
 
-## The Host Application and MCP Client
+#### The Host Application and MCP Client
 
 We will start with host applications and the MCP client. Of course, host applications aren’t technically part of the MCP architecture, but they are necessary to use MCP. Host applications are any applications that host an MCP client and use it to extend their capabilities by interacting with MCP servers. No restrictions limit what host applications can be; some common application types are IDEs, chatbot applications like Claude Desktop, frameworks for building agents, and AI-powered terminals like Warp AI.
 
 Clients are a part of the host application and are responsible for managing connections to MCP servers as well as routing requests from the LLM to the appropriate server and back to the LLM. A client instance maintains a one-to-one connection with a single server, relaying messages between the host application and server. Clients can determine which server features make it to the host application and LLM. Some might allow only a server’s tools to be used regardless of which of the MCP building blocks (tools, prompts, and resources) are available, while others may allow all of a server’s building blocks to be used.
 
-###### Note
+**Note**
 
 Some sources may refer to any applications that consume the context provided by MCP clients as *clients*, and in certain contexts, this is a valid usage. However, because this book is focused heavily on the code, we separate the client into two distinct concepts: the host application and the MCP client. The *host application* hosts the MCP client code and interacts with an LLM to provide functionality to its users. Outside of the interaction point with the LLM, the rest of the application code may be completely agnostic to the presence of an MCP client. The *MCP client*, then, is the specific code within the host application that connects to MCP servers and communicates with them.
 
@@ -519,13 +515,13 @@ Clients also provide a few features to servers, augmenting their functionality. 
 
 *Elicitations* are a relative newcomer to the MCP client feature set. Elicitations are similar in purpose to sampling: whereas sampling allows the server to make calls to the host application’s language model, elicitations allow the server to reach back into the host application via the client and request input from the user. This means that servers, when connected to clients that support the feature, can construct not only complex LLM-powered workflows, but also workflows that include human feedback, providing even more flexibility and out-of-the-box functionality to host applications as long as the application’s client and host application both support it. Why also the host application? Elicitations need some kind of UI to communicate requests for information to the user and retrieve that information from the user, which can’t be done by the MCP client alone.
 
-###### Tip
+**Tip**
 
 Both sampling and roots are in the process of being deprecated as of this writing. They will be supported through at least July 2027. However, no additional work will be done on them at either the specification level or the SDK level.
 
 The client exists to provide a connection between the host application and the MCP server. The client manages the connection itself, relays messages between the host’s language model and the server, and provides features that enable more complex workflows to be run by the server itself. The server is the other major component that you will encounter as an MCP developer. In fact, you will typically spend the most time working with servers, whether you are installing them for personal use, connecting them to your own agentic applications, or building them for others to use.
 
-## The MCP Server
+#### The MCP Server
 
 Servers are the most visible part of the MCP architecture. Like their predecessors in LSP, MCP servers are responsible for providing a wide range of capabilities to the host application that is connected to it. In LSP, these capabilities are typically language specific and include code completion, documentation tool tips, and other things along those lines. In MCP, however, servers don’t need to run local to the host application, and servers have a much broader range of capabilities they can augment the host application with. These capabilities typically fall into three categories: actions, data, and language model prompts. These represent tasks the host application can do, what it can do them with, and how to interact with the language model, respectively, and fit into the three major MCP server building blocks: tools, resources, and prompts. Table 2-1 shows which capability category each MCP building block fits into.
 
@@ -545,17 +541,17 @@ And, finally, *prompts* are the language model prompts that can be used by the h
 
 While not quite a building block in the same way that tools, resources, and prompts are, MCP servers also provide utilities that help with server development and debugging. In a strong nod to MCP’s inspiration in LSP, MCP servers can provide a *completions* capability, which provides autocompletion suggestions to users for prompts and resources. MCP servers may also implement logging capabilities, which allow clients to receive and filter structured logs from the server they’re connected to. The final server utility is pagination. If you’ve worked with web APIs (especially REST) or directly with databases before, you’ve most likely encountered pagination already. Pagination allows servers to return a subset of a response to the requesting client along with a token that represents the current position in the overall response data. This utility can help improve performance when dealing with large datasets both locally and remotely.
 
-###### Tip
+**Tip**
 
 Like sampling and roots, logging is also in the process of being deprecated as of this writing, but will also be supported through at least July 2027.
 
 Servers will be covered in greater detail beginning in Chapter 5, and you can expect to see more about the major building blocks and utilities, and how to build support for them there. The next major component of the MCP is the transport layer.
 
-## The MCP Transport
+#### The MCP Transport
 
 Transports in MCP implement the protocol’s communication layer. At the most basic level, they are responsible for sending and receiving messages between the client and server. As mentioned earlier, MCP SDKs come with two default transports: stdio for local connections and Streamable HTTP for remote connections. While these are the most commonly used transports, the protocol allows for the implementation of custom transports as well. These can support use cases for which the default transports are less well suited, as long as the underlying communication channel being used allows for bidirectional message passing.
 
-###### Note
+**Note**
 
 When you are building a client or a server, you are not limited to using a single transport. By supporting multiple transports, you are giving your users the flexibility to choose the best transport for their use case. Anthropic strongly recommends that the stdio transport should always be supported, and you can add support for the Streamable HTTP transport if you plan to deploy a remote server or have your application support adding remote servers.
 
@@ -563,7 +559,7 @@ The main functionality of transports, however, is to manage connections and hand
 
 As with any part of the protocol, you are able to build your own transports and can use them just as you would use the built-in ones. This is less common, but can be worth doing if you have unique needs, especially around performance and security. Transports should be thought of as a security boundary, and if you have security needs beyond what is provided by the built-in transports, building your own is a good option. You could also build your own if you are integrating MCP with an existing system that already is using a communication protocol or messaging system. You will learn more about the structure of transports and messages in Chapter 8.
 
-## The MCP Connection Lifecycle
+#### The MCP Connection Lifecycle
 
 Before moving on to the next chapters, let’s briefly cover the MCP connection lifecycle. Prior to the 2026-07-28 specification, this lifecycle governed how each of the MCP components handled creating, using, and closing a connection (which is underscored by the names of the major phases of the connection lifecycle):
 
@@ -580,7 +576,7 @@ Since the 2026-07-28 specification’s transition to a fully stateless connectio
 
 If you’re using the built-in transports for your client or server, the connection lifecycle is almost entirely managed for you, and this becomes less important. Instead, you can focus on connecting and disconnecting from the appropriate built-in session manager provided by the SDK in your language of choice. The protocol also enables authorization at the transport layer, and transport developers who want to include authorization are required to implement [OAuth 2.1](https://oauth.net/2.1) authorization support. We will cover implementing authorization for clients in Chapter 4 and for servers in Chapter 7.
 
-## Protocol Utilities and Other Developer Tools
+#### Protocol Utilities and Other Developer Tools
 
 > Developers, developers, developers, developers!
 >
@@ -594,7 +590,7 @@ While servers have their own specialized utilities, the base protocol also suppo
 
 Before the 2026-07-28 specification release, ping was available as a parameterless JSON-RPC message sent either by the client or the server to check whether the connection was still alive. With the move to fully stateless connections, this is no longer supported, although legacy servers and clients may still support it. And finally, progress reporting is also available at the protocol level and allows clients or servers to display an accurate progress bar back to the user that communicates the progress of any operation. You will learn more about all of these in Chapter 6.
 
-###### Note
+**Note**
 
 If you want to use task cancellation, pings, and progress reports, you’ll have to ensure that the client and server both support them. For legacy clients and servers, this is established automatically during the connection process, while for modern ones that support only stateless connections, mutual compatibility can be established by the client sending a `server/discover` message to the server and comparing against its own list.
 
@@ -602,11 +598,11 @@ For those of you building with MCP (hopefully, everyone reading this book!), sev
 
 ![The MCP Inspector UI](assets/aiam_0203.png)
 
-###### Figure 2-3. The MCP Inspector UI connected to an MCP server called secure-filesystem-server
+*Figure 2-3. The MCP Inspector UI connected to an MCP server called secure-filesystem-server*
 
 The MCP Inspector UI can give you deep visibility into the workings of an individual MCP server. Being able to inspect resources, prompts, tools, and roots, being able to run tools, send ping messages, and even run sampling and elicitation workflows allows you to manually test every possible aspect of an MCP server. You will learn more about MCP Inspector in Chapter 7.
 
-# Summary
+### Summary
 
 In this chapter, you were introduced (or maybe reintroduced!) to MCP. You learned about how frustrations with working on code with Claude via a chat interface along with a spark of inspiration from LSP led to the creation of MCP within Anthropic and then to its donation to the Linux Foundation’s Agentic AI Foundation. Then, you saw a sampling of the problems that MCP addresses: tool integration, distribution, and communication.
 
@@ -620,7 +616,7 @@ In the following chapters, you will get an inside look at how the major MCP comp
 
 <sup>3</sup> See the [entire chant](https://oreil.ly/wmYoM) from former Microsoft CEO Steve Ballmer at a Microsoft developer conference in 2000.
 
-# Chapter 3. Making an Intelligent Application Agentic with MCP Clients
+## Chapter 3. Making an Intelligent Application Agentic with MCP Clients
 
 When working with MCP, you will typically be working with (or building!) clients or servers. On some projects, you may be able to build both. To really understand the protocol and use it to its full potential on your projects, you will need to be conversant with all components of the MCP architecture.
 
@@ -632,11 +628,11 @@ There is one catch, though: a single client instance can talk to only a single s
 
 Then, you will see a very simple host application and the client that it hosts. We will go line by line to help you understand the structure of a client and how it provides functionality to the host application. Finally, you will learn about best practices when it comes to building a client into a host application, ensuring that your application remains secure, reliable, and responsive.
 
-# Introducing the Host Application
+### Introducing the Host Application
 
 Your application can be anything that hosts the client(s) that will manage connections to MCP servers, from a simple chatbot script that takes user input and sends it to an LLM for a response to a fully featured IDE like [Cursor](https://cursor.com) or [Devin Desktop](https://devin.ai/desktop). Thanks to the modularity of MCP, there are very few restrictions on what your host application does in order to support MCP. It needs only to communicate with an LLM and host one or more MCP clients. If you plan to use tools, the LLM your host application uses should also support tool calling.
 
-###### Note
+**Note**
 
 While we use the Claude family of models for our examples, one of the benefits of MCP is that you can connect to any model you want, as long as it supports tool calling. You may need to write additional code to handle any differences in the model’s API or how it returns results.
 
@@ -644,7 +640,7 @@ In Example 3-1, you will see a bare-bones host application. All it does in its 
 
 Here we have the beginnings of an MCP host: a very simple script that takes some user input and sends it to an LLM (in this case, Anthropic’s Claude Sonnet 5) and prints a response. Let’s go through it line by line.
 
-##### Example 3-1. A simple host application that takes user input and passes it to an LLM
+#### Example 3-1. A simple host application that takes user input and passes it to an LLM
 
 ```
 import os
@@ -703,13 +699,13 @@ Handle communication with the model. This is a pattern you’ll see over and ove
 ![7](assets/7.png)  
 Loop through the responses generated by the model, printing the text content of any messages received by the Anthropic client.
 
-###### Warning
+**Warning**
 
 Do not commit your *.env* files to version control, as this can expose your API keys to the public, leading to consequences like unauthorized use and high costs for pay-as-you-go API access. If you accidentally do this, immediately log in to your key provider and de-authorize the compromised key or keys.
 
 Next, let’s shift from the Anthropic model client to the MCP client that our application will host.
 
-# Designing Your First Client
+### Designing Your First Client
 
 When you’re building support for MCP into your applications, the client is one of the most important components that you will be building and working with. Clients handle communication between MCP servers and your application, providing the interface between the server, your application, and the LLM you’re using.
 
@@ -731,13 +727,13 @@ You can learn more about each of these in Chapter 5.
 
 In addition, clients can also support *roots* (recall from Chapter 2 that roots are in the process of being deprecated), which define boundaries (such as a specific filesystem location) within which connecting servers should operate. Roots are not strictly enforced, so it is up to the server to respect them and up to the client user to review potential servers before using them.
 
-###### Warning
+**Warning**
 
 Sampling and roots are deprecated as of the 2026-07-28 specification release. They will be available for a period of 12 months from that date and then will become candidates for deletion.
 
 As of this writing, two included transport mechanisms are supported by MCP: stdio and Streamable HTTP. This chapter covers how to support each official mechanism, and Chapter 8 delves into the transport layer itself, how official transport implementations work, and how to implement your own transport.
 
-###### Note
+**Note**
 
 Anthropic recently released a beta version of [MCP connector](https://oreil.ly/d7R0s), which promises to allow users to access remote MCP servers directly via the Anthropic SDK’s Messages API. While it seems like this could reduce the need for custom clients, as of this writing it supports only tools and remote MCP servers, which, as you will see in Chapter 7, could represent a security risk. It also ties the user to Anthropic models like Claude, which may not fit your particular use case.
 
@@ -757,7 +753,7 @@ Beyond these basic operations, implementing the following features is often help
 
 - Model agnosticism
 
-###### Note
+**Note**
 
 In this book, our design uses our own class to wrap the SDK’s `Client` class. You can directly use an instance of the `Client` class in your host application as a context manager, which allows your application to automatically clean up the `Client` instance and any resources it’s using when control exits the context manager’s block. Building a wrapper class as we do in this book, however, gives you additional flexibility in the way you use your client. You can process inputs to and outputs from the server before they touch your application, for example, and more easily maintain long-lived connections to stdio servers by manually controlling when your client connects to and disconnects from a server.
 
@@ -765,13 +761,13 @@ Figure 3-1 shows the layer hierarchy of our design, from the host application d
 
 ![Diagram illustrating the architecture of a host application with a wrapped client, showing layers from the host application to MCP Server interaction.](assets/aiam_0301.png)
 
-###### Figure 3-1. The structure of a host application with a wrapped client
+*Figure 3-1. The structure of a host application with a wrapped client*
 
 For the rest of this chapter, you will learn how to build each of these features and what they enable for your applications. Let’s start by sketching out an interface for a client class. If you are following along in the [GitHub repository](https://oreil.ly/ai_agents_mcp), the code for this section is in *client.py*, with all host application code in *agent.py*. We will continue with this structure throughout the rest of the chapter.
 
 Now, let’s build out the skeleton of the client that will be used by the host application to interact with MCP servers (Example 3-2). We will start with functions for connecting to and disconnecting from a server, as well as wrappers to help us get a list of tools that a given server makes available and to call those tools.
 
-##### Example 3-2. A code skeleton for an MCP client class
+#### Example 3-2. A code skeleton for an MCP client class
 
 ```
 ...
@@ -822,11 +818,11 @@ Another good name for your client could be `MCPServer`, as is done in the [offic
 
 Notice that this skeleton started with support for tools. Tools are one of the major MCP primitives and arguably the most popular use case for MCP. Tools can help give agents their agency, augment the knowledge of LLMs, and much more, so we’re starting with implementing tool support and will move on to show how to support all the resources an MCP server can provide.
 
-###### Note
+**Note**
 
 The three MCP primitives are *tools*, *prompts*, and *resources*.
 
-# Initializing the Client and Connecting to a Server
+### Initializing the Client and Connecting to a Server
 
 Before writing any code, let’s think about *how* we want to connect to a server. This means thinking about which transport we want to use. In MCP, a *transport* is an implementation of the protocol’s transport layer and manages the way messages are sent between the client and server.
 
@@ -836,7 +832,7 @@ The built-in Streamable HTTP transport, on the other hand, is best suited for ap
 
 When developing a platform or framework for building and deploying downstream products, it’s not necessarily desirable to also build an MCP server that requires your users to install and run it locally. When you host a remote server, you can control who can access it and any data and tools it provides, set up auth, and control its execution environment. Most enterprises that are experimenting with MCP (especially those already experienced with serving REST APIs to end users and developers), are doing so by providing remote servers over Streamable HTTP. If you wish to use those, you’ll want to build Streamable HTTP support into your client.
 
-###### Warning
+**Warning**
 
 Any transports, including Streamable HTTP, need to be properly secured to prevent security problems. This includes authenticating the connection and validating origin headers in order to prevent DNS rebinding attacks. Server-based security measures are covered in Chapter 7.
 
@@ -844,7 +840,7 @@ First, let’s look at the simplest case: connecting via stdio. In this section,
 
 After that, we will look at an example of a client supporting both methods and how to choose the appropriate one.
 
-## Connecting with stdio
+#### Connecting with stdio
 
 When you connect to an MCP server with stdio, the client will launch the server as a subprocess and then read messages from its standard input and send messages via its standard output. Luckily for us, the MCP [Python SDK](https://oreil.ly/0TlTA) includes all the structures we will need to construct our client and connect via stdio.
 
@@ -877,7 +873,7 @@ class MCPClient:
 
 In this constructor, you set up several important properties that will enable you to connect to and interact with an MCP server. The first, `name`, gives a human-readable name to the instantiated client. This is useful for logging, especially if you are maintaining connections to multiple servers, because it allows you to easily identify the specific origin of any emitted logs. This isn’t a requirement of the MCP spec or the SDK, but a better practice to follow.
 
-###### Tip
+**Tip**
 
 While this book uses the technique of wrapping the `Client` class in another class in order to provide us with more flexibility, you can also directly connect to a server within your application code when you use `Client` as a context manager, which will handle setup and teardown for you: `async with Client(url) as mcp_client:`.
 
@@ -931,7 +927,7 @@ Add the client to the exit stack and start the session.
 
 This may look complex, especially if you don’t have any experience with writing asynchronous Python. Let’s break down what the `connect()` method is doing here. The very first thing this method does is check the `_connected` property. This will prevent the user from trying to open an already-open connection. Then, we instantiate an `StdioServerParameters` object, passing in the properties we set in the constructor. The rest of the code creates the necessary processes and connections to run and use the MCP server. We do this via `_exit_stack`, which allows us to control when the teardown happens (in a regular context manager, this happens when the block is exited).
 
-###### Note
+**Note**
 
 `AsyncExitStack` allows you to manually nest asynchronous context managers without using the more common `async with` context manager syntax. This is an ideal choice because you can dynamically add more asynchronous context managers to the stack and can safely release all the resources on the stack in order with just one call. The latter feature is extremely useful because we can determine when to unwind the stack, rather than having to rely on the code leaving the scope of each context manager. This is done by calling the `enter_async_context()` function. Internally, the `Client` class uses the same mechanism.
 
@@ -965,7 +961,7 @@ class MCPClient:
 
 Here, we create the `disconnect()` method, which calls `self._exit_stack.aclose()` to close all server connections in order, then sets `self._connected` to `False` and `self._client` to `None`. With this, you can cleanly connect and disconnect to MCP servers via the stdio transport at will. While you can’t do anything with the servers just yet, you’ve completed the most complex part. Give yourself a pat on the back. Now we will do the same thing, but in support of the Streamable HTTP transport.
 
-## Connecting with Streamable HTTP
+#### Connecting with Streamable HTTP
 
 Streamable HTTP is the main transport designed for use with remote MCP servers. Originally, HTTP SSE was the standard for connecting to remote servers, but production issues made its continued support untenable. Those issues, and the architecture of both transports, are covered in Chapter 8.
 
@@ -1134,29 +1130,29 @@ if __name__ == "__main__":
 
 All that we did here was instantiate the client and then call `connect()` to open a connection to the server. Then, after the chat loop is exited, we call `disconnect()` to close the connection. How would you change this for a Streamable HTTP server?
 
-###### Note
+**Note**
 
 When instantiating the client, our command is `uv` instead of `python`. The `uv` command is useful here because it can be run from anywhere and makes managing virtual environments and dependencies simple. While you can change the command to `python` or `python3`, be sure to [check out `uv`](https://oreil.ly/IDuck).
 
 Now let’s look at how to make use of everything an MCP server can provide to the host application via the MCP client.
 
-# Interacting with MCP Server Capabilities
+### Interacting with MCP Server Capabilities
 
 MCP servers can provide a wide variety of capabilities, including the MCP primitives *tools*, *resources*, and *prompts*. As a client developer, you will interact with them via the instantiated `Client` object, and you’ll generally use the same two-step workflow for each of these: discovery and use. For each of these capabilities, discovery happens via a *`primitive`*`/list` request, which in the Python SDK is wrapped by the `list_`*`primitive`*`s()` methods. These calls will return a list of the available tools, resources, or prompts. Using the resulting capabilities requires a *`primitive`*`/`*`verb`* call, where the verb depends on the primitive being called. In the Python SDK, these calls are wrapped with methods of the form *`verb`*`_`*`primitive`*`()` such as `call_tool()` for `tool/call`.
 
-###### Note
+**Note**
 
 The protocol also allows notification messages to be sent by the server to the client, and then it is up to the receiver to handle the notifications as it wishes. For Streamable HTTP connections, these notifications will be sent like any other message as defined by the transport, but will be sent as a `JSONRPCNotification`, and implementation of the `JSONRPCMessage` class. The `Client` class in the Python SDK has a `listen()` function that allows MCP clients to consume those notifications.
 
 The Python MCP SDK wraps the various request JSON-RPC messages in methods that your client can call directly. However, calling them from your own client object methods is often a good idea so that you can add logging, retries, method parameters, and any other customizations to your calls to the server, or can process the data returned by a tool call before it reaches your application.
 
-## Error Handling and Disconnects
+#### Error Handling and Disconnects
 
 Failed calls to a server will raise an `MCPError`, which includes both the error code property `code` and the error message property `message` to help you understand the error. Some, like `-32000` (`CONNECTION_CLOSED`) and `-32001` (`REQUEST_TIMEOUT`), can be transient, so you can configure your own preferred retry strategy based on those.
 
 An unexpected disconnect from a local stdio server usually means the subprocess has crashed. You can set retries to handle this and create a new session. For a Streamable HTTP server, the process is a little different. And while Streamable HTTP is stateless and you could theoretically just send a new message (the `Client` caches negotiated versions), you could maintain a single code path for the two transports and just `disconnect()` then call `connect()`. The added benefit on the Streamable HTTP side is that the negotiated protocol version gets refreshed, preventing the rare case of a server upgrading while you are using it and then getting a protocol mismatch.
 
-## Tools
+#### Tools
 
 Tools are the most common resource MCP servers provide, and with good reason: agentic workflows often require tools to augment the abilities of a base LLM. Tools are simply a deterministic function that an LLM can decide to call if needed. Naturally, the function can do anything you can think of doing in code, from calculating numbers to building a Spotify playlist. MCP servers allow clients to discover and use these tools.
 
@@ -1221,7 +1217,7 @@ Tools can return embedded resources as part of their response, typically for ext
 
 One key point to keep in mind is that tool-use requests return lists of content, and in some cases, such as with an `EmbeddedResource` response being used as additional context, that should be expected and handled as such. In Example 3-11, you will wrap `call_tool()` and return string representations of each of the valid tool content response types.
 
-###### Warning
+**Warning**
 
 For some use cases, handling the response types in the client itself may not be desirable. When building a client, consider your user: will they want or need control over how to handle the various content types?
 
@@ -1326,7 +1322,7 @@ Figure 3-2 shows the sequence of events that result in a tool-use call and resp
 
 ![Diagram illustrating the sequence of a user query handled through a tool-calling workflow, demonstrating interaction between the user, host app, LLM API, MPC client, and server to calculate a math problem.](assets/aiam_0302.png)
 
-###### Figure 3-2. The user-to-user journey of a user query that requires tool use
+*Figure 3-2. The user-to-user journey of a user query that requires tool use*
 
 Now that we’ve updated our MCP client, we need to make sure our agent uses it. In Example 3-13, we are extending the agent script that we began in Example 3-9 to now include a tool-use loop within the main chat loop. Using another loop like this ensures that the model can call multiple tools before presenting a response to the user, enabling complex multitool workflows with dependencies.
 
@@ -1404,13 +1400,13 @@ Iterate through each tool use, calling our `use_tool()` function on each one and
 ![7](assets/7.png)  
 Assemble all the tool results into a single entry in the conversation history.
 
-###### Tip
+**Tip**
 
 The full code can be found in the *ch3* directory of [this book’s GitHub repo](https://oreil.ly/ai_agents_mcp).
 
 This code has a number of changes to handle getting and using any required tools. After the omitted connection and setup code that you’ve already seen in Example 3-9, we update the code by creating the user message to the model to pass in the list of tools to the `tools` parameter, as well as setting `tool_choice` to a dictionary with the key `"type"` set to `"auto"`. You don’t have to do this, since *`auto`* is the default setting and allows the model to decide which tool or tools to use to answer the user’s query. You can also set `type` to `"any"`, so the model will use any (but at least one) tool that is available to it, or add a tool name and type `"tool"` to force the model to use a specific tool, or `"none"` to prevent the model from using any available tools.
 
-###### Tip
+**Tip**
 
 You can use the `Client`s `listen()` function to listen for a `tools/list_changed` notification if you expect the tool list from any given server to change over time. Following our examples, from within your MCP client you could use something like `self._client.​list⁠en(​tools_list_changed=True)`.
 
@@ -1439,7 +1435,7 @@ else:
 
 In this section, you learned about MCP server-provided tools, how to discover them on a server, how to use them, and how to use them in the context of a chat application. In the next section, you will learn about using resources in your application just as you just did with tools.
 
-## Resources
+#### Resources
 
 As you learned in Chapter 2, MCP resources can play many roles, some of which have yet to be fully explored by the community members themselves, like as a cache to optimize prompt size. Basically, resources give a host application and the LLM it interacts with access to data served by the MCP server. This can be database records, images, text files, and more. Resources also have several actions you can take on them:
 
@@ -1455,7 +1451,7 @@ Accesses the file provided by the server, sending the data in text or blob forma
 `subscriptions/listen`  
 Tells the client to listen for changes. For resources, this can be either for the list of available resources or for changes in any resource in a provided list of resource URIs. Usage: `client.listen(resource_subscriptions=[resource_uri])`.
 
-###### Note
+**Note**
 
 See the [tupac project](https://oreil.ly/Y_ALe) by Tim Kellogg for a minimalist client implementation that utilizes MCP resources as a cache for efficient prompting.
 
@@ -1490,7 +1486,7 @@ class MCPClient:
 
 These two methods are almost identical to each other and to the `get_​available_​tools()` method. Again, each function checks for a connection before making any server requests, then calls the appropriate list method, checks for a result, and then returns it, including a warning if the result is empty. Like the `list_tools()` method, both of these list methods take an optional cursor parameter for paginating results. We will see this pattern again for prompts in the next section, so think about how you could expand the functionality of the list method wrappers and how you could also make the code more concise.
 
-###### Note
+**Note**
 
 Resources and resource templates have almost the exact same set of properties: `name`, `description`, `mime_type`, `size`, and `annotations`. Whereas resources have a `uri` property, resource templates have `uri_template`.
 
@@ -1599,7 +1595,7 @@ Return a list of extracted resource names.
 
 Here, we create the `Agent` class with the properties `mcp_client` for the injected MCP client, `anthropic_client` for the Anthropic client, and `available_resources` to hold any resources that we get from `get_available_resources()`, with the resource name as the key and the value as the `Resource` object. The next item is the `_select_resource()` private method. We use this to call an LLM to decide which resource, if any, to use to enrich the response to the user’s query. We do this by creating a dictionary of available resources, with the keys as the resource names and the values as their descriptions, then injecting that along with the user prompt into our own selection prompt and querying an LLM with that.
 
-###### Tip
+**Tip**
 
 You can handle loading resources into your model in numerous ways, which will heavily depend on your desired UX. You may use a file-picker UI, an LLM-based selector as in Example 3-17, a specialized system prompt with only URIs, resource templates, or even just load all resources directly in the user or system prompts. If you do load all resources up front, you can take advantage of [prompt caching](https://oreil.ly/vN02J) in most popular models. Refer to your model’s documentation for how to maximize cache hits, but typically for static data in the prompt (such as loaded resources), you give the static data a prefix and inject it at the beginning of every user prompt. Cache hits drastically reduce the token cost per prompt (by a factor of 10 for the Claude models), so they’re worth taking advantage of in your agents.
 
@@ -1765,17 +1761,17 @@ Refreshes the available resources and stores them in the `available_resources` d
 
 In the `run()` function, we update the welcome message to let the user know that a message with only the word `refresh` will refresh the resource list. The resource list is then filled with the results of the `refresh()` method. Then, once we’re prompted by the user, we get the LLM to select any resources pertinent to the user prompt with `_select_resources()`. Next, we call `_load_selected_resources()` to add any named resources to the list of `context_messages`. Context messages provide additional context to the LLM, and we bundle them with the user prompt in a list. This list of user prompt and selected resources is then sent to the LLM, and the model will be able to use the resource contents to answer the user’s prompt if needed.
 
-###### Note
+**Note**
 
 When doing things like adding context to a user prompt, you should not create a separate user message as you do with the user prompt. Instead, convert the user message to its full form: a nested dictionary with a `type` key and a `content` key, which holds a list of dictionaries, and add any context messages to that list.
 
 You can make several improvements to this example. To stretch your knowledge, try to implement support for listing and using resource templates along with normal resources. Then, try to support multiple context files instead of just one, either with regular text parsing or even another LLM call. You can do some more cleanup: currently, our application does one extra, potentially expensive LLM call for each user input to select the most relevant resources for the user’s query. How could you make this more efficient?
 
-###### Note
+**Note**
 
 As you might have picked up on, many of these improvements are typical software engineering best practices and not really specific to generative AI. While AI engineering is becoming a discipline unto itself, it is still software engineering at its core. Therefore, the practices and tools you have as a software engineer will also serve you well building for AI.
 
-## Prompts
+#### Prompts
 
 Prompts are the last of the three main primitives provided by MCP servers. These are designed to be controlled by the application user, who should be able to pick out which prompt or prompts they want to use, similar to the interface you saw in the host application example in the previous section. Each prompt definition has a unique identifier `name`, an optional human-readable `description`, and optional `arguments`, which is a list of dictionaries with a `name`, optional human-readable `description`, and an optional `required` Boolean indicating whether the argument is required. It is then up to the client implementation or host application using the prompt to inject values for each of the arguments. These are called *dynamic prompts*.
 
@@ -2004,7 +2000,7 @@ For this example, we’re supporting only text prompts. Multimodal models can be
 
 First we load the requested prompt and prompt the user to fill out any parameters for it. We then call `load_prompt()` with the prompt name and arguments to get a filled-out prompt. If the prompt is text, we create a message dict for it, passing in its role and the full content of the prompt. The method then returns the `conversation_​messages` list of dictionaries back to the caller.
 
-###### Warning
+**Warning**
 
 If your prompt role is `"assistant"`, some models, such as Claude, won’t be able to respond to an initial turn with that role. If you expect this situation, handle it appropriately by either discarding assistant message prompts or inserting the prompt with the `"assistant"` role after a `"user"` turn.
 
@@ -2069,21 +2065,21 @@ This is the normal query path, now nested under an `else` block.
 
 This example shows us exactly what we need to do to make these helper functions useful to someone using this agent. In the conversational loop, we get the initial message from the user, as before. However, we now check for a `prompts` input. If we get it, we display the prompts to the user and ask them to select one. We then call `_use_prompt()`, which will load the prompt from the server and then fill it in with the user’s arguments and load the results right into `conversation_messages`. The regular conversation flow happens in the `else` clause, and after that, which isn’t included in this example, is the tool loop with the LLM API call you’re all familiar with by now.
 
-# Summary
+### Summary
 
 Congratulations! You just built your first MCP client. First, you learned about the host application and built a simple CLI chatbot host application to test our code. Then, you learned about a design philosophy for building MCP clients that emphasizes wrapping native MCP server calls with your own within a client class, allowing you to easily do any pre- or postprocessing to the data you retrieve from a server.
 
 Then we looked at how to connect to an stdio server and initialize a connection to a Streamable HTTP server. You then went right through each of the MCP primitives: tools, resources, and prompts. For each of these, you wrote client functions to list and use the primitive, and then the corresponding application code to use those functions in your agent.
 
-# Chapter 4. MCP Clients: Advanced Use and Best Practices
+## Chapter 4. MCP Clients: Advanced Use and Best Practices
 
 In Chapter 3, you learned how to build a client that supported the server primitives: tools, resources, and prompts. You learned a standard architecture for building clients and how to manage stdio and Streamable HTTP connections. To round out your client-building knowledge, this chapter will show you how to provide the server with client-based capabilities, use OAuth to allow servers to authorize your client users, and build for various models and model providers. You will also learn how to discover servers with the MCP Registry, connect to multiple servers, manage your context window with context engineering, and follow best practices for building your client.
 
-# Providing MCP Client Capabilities
+### Providing MCP Client Capabilities
 
 This section introduces the use of callback functions to provide client capabilities to the connected MCP server. A client can provide a server with three major capabilities: *sampling*, where the server is able to request chat completions from the LLM the client is connected to via the client; *roots*, which indicate to servers what areas in the host application’s filesystem the server has access to; and *elicitations*, which allow the connected server to request information from the user.
 
-###### Warning
+**Warning**
 
 Roots, sampling, and logging are all in the process of being deprecated in the specification and in the official SDKs, as server-initiated requests are no longer in the specification. They are still covered here so that you can support older servers, but server developers are strongly encouraged not to build new servers with these features. As a client developer, you may continue to support these features for however long you’d like.
 
@@ -2111,7 +2107,7 @@ This supports *only* requests initiated by clients, however. Any request from th
 
 This pattern holds for all the following capabilities. However, as a client developer, you don’t have to worry about implementing the pattern because the `Client` class already does this for you behind the scenes.
 
-## Supporting Sampling
+#### Supporting Sampling
 
 Sampling is a client capability that allows the MCP server to use whichever LLM the client and its host application is connected to. This opens up agentic workflows from the MCP server, such as allowing nested tool choice and use, or for the server to ask the LLM a question and use that to choose or fill information into a prompt that it provides, or whatever else your imagination can come up with.
 
@@ -2144,7 +2140,7 @@ An optional list of strings that signify the end of a generation.
 
 The `CreateMessageResult` object that your callback will return is simpler: it includes the `role` of the message, its `content` (which can be `TextContent`, `ImageContent`, or `AudioContent`), a string `model` representing the model that was used to generate the response, and a `stopReason` that indicates why the generation stopped.
 
-###### Warning
+**Warning**
 
 Because of the risk of giving an external server access to the LLM that your application is using and that you are paying for, Anthropic and I strongly recommend that you implement some form of HITL approval process before a server is allowed to send a request to an LLM via your client and application.
 
@@ -2257,17 +2253,17 @@ if __name__ == "__main__":
 
 In *agent.py*, we add an `llm_client` parameter to the `MCPClient` constructor, since the client will need access to the LLM client to route messages between the LLM and the server. The handler, `_handle_sampling()`, constructs a message from any `SamplingMessages` sent by the MCP server to the client by extracting each message’s `content` and adding it to the `messages` list. This list is then sent to the LLM for a response via the `_llm_client`. The response is extracted and transformed into `TextContent` and sent back to the server in a `CreateMessageResult` object.
 
-###### Warning
+**Warning**
 
 This implementation is simplified and not safe for deployment in the real world. Your handler should request permission from the user before sending a server’s prompt to the application’s model.
 
 In the `connect()` method in *client.py*, we pass the sampling handler method into the `Client` constructor via `sampling_callback`. An MCP server can send many parameters to the client, all via the `CreateMessageRequestParams` object. This object holds all the parameters that you can expect to use for creating a sampling message—for example, `maxTokens` defines the upper bound of tokens to use in a generation, `system_prompt` defines a system prompt for the LLM call, and `model_preferences` tells the client which models are best for the server to use. Note that the client is not required to respect these preferences. To see all the parameters that a server is able to send you, visit the [`CreateMessageRequestParams` class definition](https://oreil.ly/Rn-Dy) in the `mcp-types` package on GitHub.
 
-## Supporting Roots
+#### Supporting Roots
 
 Roots are a more recent addition to MCP and are used by clients to indicate which files and directories can be accessed by a connected MCP server. Roots are usually configured by the user of the host application, as when providing a code assistant a project directory to work from. Because this list can potentially be changed by the user at any time, the client must be able to emit a `ListChanged` notification to the server to let it know that the list of roots has changed. When you support roots with the Python SDK, this is taken care of for you.
 
-###### Warning
+**Warning**
 
 Roots are not a security measure and should not be used as such. This is because servers can choose to not respect the boundaries set by roots, so your host application should have the final say about which files the server or LLM can access. Roots are best thought of and used as coordination mechanisms, as when you use a file picker to restrict the scope of your IDE to a specific project.
 
@@ -2275,7 +2271,7 @@ Beyond supporting `ListChanged` notifications, supporting roots requires that yo
 
 To support roots in your client by using the Python SDK, you will implement a callback function and pass it to the session constructor just as you did for logging and sampling, using the parameter `list_roots_callback`. The callback function has to fulfill the `ListRootsFnT` protocol, which takes a `context` parameter of type `RequestContext`, specifically a `Client` context, and returns either a `ListRootsResult` or an `ErrorData` object.
 
-###### Note
+**Note**
 
 *Protocol* is used a lot in this chapter. We are talking about two main protocols here: MCP itself, and then Python protocols. The latter are a special kind of class that defines the minimum structure for an object to be considered of that type. If a class holds the properties and implements the methods defined in the protocol, that class can be treated as if it were the protocol class. You can learn more about protocols at [Real Python](https://oreil.ly/c2BJI).
 
@@ -2409,7 +2405,7 @@ ch3 directory?
 
 The next and final client-provided capability is the ability to support elicitations, or human feedback.
 
-## Supporting Elicitations
+#### Supporting Elicitations
 
 Elicitations are a newer MCP feature that allows MCP servers to request additional information from users via the client. A common use for elicitations is to add a human to the agent loop to help it complete tasks that require user input, such as getting a clarification on a task or getting a user’s approval for a decision. They can also be used to get information from a user as it is needed, rather than forcing the user to provide everything up front in the initial prompt.
 
@@ -2537,11 +2533,11 @@ Then, we start an infinite loop to ask the user to accept, decline, or cancel th
 
 This is written to be as generic as possible. The main feature of MCP is to decouple agentic applications from the tools and resources they use, so the client should need no knowledge of the elicitation or schema that the server is requesting.
 
-# Authorizing to Remote Servers with OAuth
+### Authorizing to Remote Servers with OAuth
 
 Just as in the REST API world, many MCP servers use access control to decide who can connect to them and what they may access. To do this, MCP uses the OAuth 2.1 standard. OAuth is an open standard protocol for authorization that allows a user to grant a client application access to a resource without sharing their credentials. Practically speaking, this means that you can use your existing credentials via one identity provider, like Google, to authorize your access to another application, like Spotify or a remote MCP server. If you’ve used single sign-on (SSO) with a service like Google or Microsoft, the user flow should be familiar to you.
 
-###### Note
+**Note**
 
 This section covers the bare minimum of what you need to know to implement OAuth for your MCP client. If you want to learn more about OAuth, you can refer to the [OAuth 2.0 framework documentation](https://oauth.net/2), the in-progress [OAuth 2.1 specification](https://oauth.net/2.1), or the book [*Getting Started with OAuth 2.0*](https://learning.oreilly.com/library/view/getting-started-with/9781449317843) by Ryan Boyd (O’Reilly, 2012).
 
@@ -2553,7 +2549,7 @@ Figure 4-1, shows a simplified authorization flow between a client application,
 
 ![Diagram depicting the OAuth authorization flow, showing interactions between a client application, an authorization server, and a resource server for token exchange and validation.](assets/aiam_0401.png)
 
-###### Figure 4-1. The authorization flow between a client application, an AS, and an RS
+*Figure 4-1. The authorization flow between a client application, an AS, and an RS*
 
 The MCP equivalents in this architecture are probably obvious: the MCP client is the OAuth client, the MCP server is the RS, and the authorization server is separate from MCP. In Chapter 7, you’ll learn about the other side of the coin: setting up access control for your MCP server. On the client side, the first step is to register your client. The preferred path is by publishing a Client ID Metadata Document (CIMD), which is a JSON file that the client application hosts on its domain and identifies it. When your client application tries to communicate with a server that requires authorization, it will receive a 401, triggering client registration (fully handled by the SDK) and the full OAuth flow. We won’t dive into all the steps of an OAuth authorization here; besides it being off-topic, the SDK hides the entire process from you.
 
@@ -2565,13 +2561,13 @@ With the SDK, here are the main steps to follow:
 
 3.  Pass the `OAuthClientProvider` object into the `auth` parameter of the `httpx2.AsyncClient`.
 
-###### Note
+**Note**
 
 Even if your client supports CIMD, you should still build an `OAuthClientMetadata` object and pass that in to the `OAuthClientProvider`. Many servers don’t yet support CIMD registration, so the SDK’s authorization code will fall back to DCR and your `OAuthClientMetadata` object.
 
 That’s it. The full registration and authorization flow is handled behind the scenes for you by the SDK. First, let’s look at a metadata object in Example 4-5.
 
-##### Example 4-5. Authenticating with the SDK’s OAuth provider
+#### Example 4-5. Authenticating with the SDK’s OAuth provider
 
 ```
 # agent.py
@@ -2614,7 +2610,7 @@ A URL to a hosted CIMD. This is the preferred registration method for new client
 
 In this example, you complete steps 1 and 2 of the preceding list: you create `OAuthClientMetadata` in case a server doesn’t support CIMD, then you create an `OAuthClientProvider` with the server URL, `client_metadata_url` for CIMD registration, and `client_metadata` for traditional DCR. In the last line, we call `mcp_client.​con⁠nect()` with a new parameter: `auth`. That means it’s as good a time as any to see what we actually do with the `auth` parameter, and Example 4-6 shows just how the client uses it in `connect()`. Enterprises can skip this with an `IdentityAssertio⁠n​OAuth​Provider` to use identity provider–managed identities.
 
-##### Example 4-6. Extending `connect()` to accept any `httpx2` authentication scheme
+#### Example 4-6. Extending `connect()` to accept any `httpx2` authentication scheme
 
 ```
 # client.py
@@ -2659,7 +2655,7 @@ The `AsyncClient`’s `auth` parameter takes any implementation of `httpx2.Auth`
 
 This example shows an updated `MCPClient` that can now take advantage of OAuth and connect to access-controlled servers. The `connect()` function takes a new parameter, `auth`, and if it exists (or `headers` do), we manually set up the `AsyncClient` as you saw in Chapter 3, but now we also can pass `auth` to it. Once you connect and build the internal client, the whole OAuth process will kick off in the background, coming to the user’s attention only when the user registration/authorization page is presented to them.
 
-# Supporting Multiple Models
+### Supporting Multiple Models
 
 One of the major benefits of using MCP is that it gives you the freedom, as the application developer, to allow your users to use many models or the model of your choice. With MCP, you aren’t tied to a single model, despite the examples in this chapter working with an Anthropic model. The simplest way to support this would be to write a translation function in your client for each primitive-model family pair that turns MCP objects into the format expected by the model family in question.
 
@@ -2667,7 +2663,7 @@ You can improve on this basic design by creating a class for each primitive that
 
 This workflow, shown in Example 4-7, starts with a new file called *internal_tool.py* that implements the `InternalTool` class and adds as a member the `translate_to_openai()` method. This returns a dictionary with the keys `type`, `name`, `description`, and `parameters`. The `get_available_tools()` method in the client is updated to return a list of `InternalTool` objects instead of Anthropic API-formatted dictionaries. This now means that the host application can change the model that it is calling without any changes to the client itself, allowing further decoupling of the client and the host application.
 
-##### Example 4-7. Handling multiple LLMs by allowing the client to translate between them
+#### Example 4-7. Handling multiple LLMs by allowing the client to translate between them
 
 ```
 #internal_tool.py
@@ -2748,11 +2744,11 @@ from internal_tool import InternalTool
 
 In this example, we are working with all three files. First, *internal_tool.py* defines our application’s internal tool representation, which holds translation methods for each model family we want to support. Then, the client’s `get_available_tools()` method is updated to return a list of `InternalTool` objects, offloading the decision of which model to use back to the host application, where it belongs.
 
-###### Note
+**Note**
 
 In Example 4-7, we wrote a function to translate a `Tool` object from our internal representation to OpenAI’s function-calling format. OpenAI’s API also supports [directly calling remote MCP servers](https://oreil.ly/hIu8Y).
 
-# Discovering Servers with MCP Registry
+### Discovering Servers with MCP Registry
 
 In September 2025, MCP launched the [MCP Registry](https://oreil.ly/dFclo). This is a top-level, central registry for all MCP servers to help users discover servers more easily. Server developers can upload their servers and make them more discoverable, end users can find and interact with their servers, organizations can even build their own vetted subregistries based on the official registry’s data!
 
@@ -2760,7 +2756,7 @@ So where does that leave you, the client/host application developer? The biggest
 
 Example 4-8 introduces this concept, creating a `resolve_server()` function that uses the MCP Registry’s API schema to get a server’s information by its name. If it is a remote server, the function returns the server URL, while if it’s stdio server, the function checks its runtime and args, which map to `command` and `server_args` for `StdioServerParameters`.
 
-##### Example 4-8. Getting server connection settings from the MCP Registry, using only the server’s name
+#### Example 4-8. Getting server connection settings from the MCP Registry, using only the server’s name
 
 ```
 # agent.py
@@ -2835,13 +2831,13 @@ We unpack the settings into our `MCPClient` constructor, which uses keyword argu
 
 This is a simple example, and it doesn’t support some options for the sake of simplicity: it doesn’t have environment variable support for servers, doesn’t pin the server, and doesn’t handle `packageArguments`. In production, you will want to make sure to adhere to best practices like server version pinning and handling authorization securely and safely. In addition to autofilling connection parameters, you can likely see how you’d go about creating a server picker UI simply by using the MCP Registry API. You also get some level of trust here: even though the code isn’t necessarily vetted, the server names are in reverse-DNS notation, so you can be assured at least that the server publisher owns the URL, since using it requires setting a DNS record at the domain being used.
 
-# Using Multiple Servers
+### Using Multiple Servers
 
 All the examples so far have shown your client connecting to a single server. And while a single client instance can connect to only a single server, the Python SDK provides a `ClientSessionGroup` class to help manage multiple sessions concurrently within a client. It does this by connecting either to an existing `ClientSession` with `connect_with_session()` or to a new server by creating a new `ClientSession` with `connect_to_server()` and then loading all primitives/components (tools, resources, and prompts) offered by the connected server into object properties.
 
 Sessions are also stored in the `ClientSessionGroup` object, along with a mapping of each tool to the appropriate session. Sessions themselves can be accessed via the `sessions` property, while the MCP primitives can be accessed via the `prompts`, `resources`, and `tools` properties. Tools in a `SessionGroup` can still be called with `call_tool()`, just as you would call them in a single `ClientSession`. You are able to disconnect from individual servers with `disconnect_from_server()`, which will also remove any loaded server components. In Example 4-9, we will create a simple client that connects to servers via a `ClientSessionGroup`.
 
-##### Example 4-9. A client that connects to multiple servers via `ClientSessionGroup`
+#### Example 4-9. A client that connects to multiple servers via `ClientSessionGroup`
 
 ```
 # client.py
@@ -2937,7 +2933,7 @@ This is simpler from the client perspective, since the `ClientSessionGroup` hand
 
 To get the available tools, resources, and prompts, we have to slightly change the `get_available_*()` methods. These should follow the pattern shown for `get_available_resources()`, where we iterate over the `resources` dictionary in the `Client​Ses⁠sion​Group` and return the values as a list.
 
-###### Warning
+**Warning**
 
 Because primitives are treated as coming from a single server, you cannot have primitives with the same name in your `ClientSessionGroup`. The primitive names are stored in a dictionary, and so adding a primitive such as a tool with the same name as an existing one will result in an exception.
 
@@ -2949,11 +2945,11 @@ The `ClientSessionGroup` constructor also takes an optional hook in the paramete
 
 `ClientSessionGroup` intentionally does not support the modern handshakeless connection architecture, instead relying on the classic handshake from before the 2026-07-28 spec. All servers support the slower handshake connection, so this won’t affect compatibility with any servers.
 
-# Optimizing Your Tool List with Context Engineering
+### Optimizing Your Tool List with Context Engineering
 
 In agent development, the tools list that gets passed to a model is often one of the biggest drivers of token overuse. In Chapter 2, we introduced the concept of *context engineering*, which aims to optimize how we use the model’s context window. In this section, we will look at techniques to reduce the context footprint of the model tool list.
 
-## Tools, Assemble!
+#### Tools, Assemble!
 
 In the tool assembler pattern, we reassemble the tool list for every single chat loop. While this doesn’t necessarily save on tokens, it does make sure that your agent never has stale tool definitions. I can hear your objections now: “But surely that will cause too many requests to the server!”
 
@@ -3003,7 +2999,7 @@ In *client.py*, we can instantiate the `Client` object and add a `CacheConfig` t
 
 This example shows us how to do just that. Within the loop, right before every `messages.create()` call, we call `get_available_tools()` on the client and *then* call the LLM directly after. In the client code, you need to pass a `CacheConfig` to the `Client` constructor’s `cache` parameter, which has the parameter `default_ttl_ms` set to a relatively high number (in this example, 30,000 milliseconds, or 30 seconds). This will prevent your cache from being immediately invalidated after a call, which decreases the need for a round-trip MCP server call.
 
-## Tool Search
+#### Tool Search
 
 Unlike the tool assembler pattern, tool search does have the potential to make your queries more token efficient. With tool search, you give your model a tool that will search your tool list for a tool or tools, given a certain query, and inject only those tools that match the query into the LLM call, rather than the entire tool list. This can control your context window size to the point that the number of tools and resources you can feasibly connect to a host application is limited more by the quality of your search algorithm than by the size of your context window and budget. In our design, we keep the search tool in the same module as the `Agent` class rather than route it through an MCP server, as shown in Example 4-11.
 
@@ -3046,7 +3042,7 @@ class Agent:
 
 The first thing we build here is a constant: `SEARCH_TOOLS_DEFINITION` holds information about the `search_tools()` tool—namely, its `name`, `description`, and `input_schema`. Next, we add a `SYSTEM_PROMPT` constant that gives additional instruction to the model so that it can more effectively use the search tool. Below that, `search_tools()` is the tool: it does an extremely simple substring search of a list of tool definitions. Of course, you can always implement much more powerful search algorithms to get better results. Next, we need to hand this to the agent to use. Because a search will always need to happen before the tool call, be aware that your agent will make at least one and at most two tool calls per tool-use turn. This can be acceptable if it gives your host application/agent access to dozens or hundreds of needed tools that it otherwise wouldn’t be able to access, but the trade-off is worth acknowledging, especially for more complex search algorithms.
 
-###### Tip
+**Tip**
 
 While the highest impact use for this technique is for tools, using a search tool can also be used to selectively read resources into context only when needed.
 
@@ -3132,7 +3128,7 @@ Normally, you would use this technique if you have a lot of tools or resources t
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Code Execution/Code Mode
+### Code Execution/Code Mode
 
 Another context-saving pattern can be very useful if you have a sandboxed execution environment available to you. Cloudflare has built this into its platform as [Code Mode](https://oreil.ly/w09NX), which relies on a logically isolated execution sandbox (with no outbound network access) and, in its search-and-execute pattern, an OpenAPI document that defines the available tools as input/output stubs that get searched by a specialized tool (as we did in “Tool Search”). These API definitions are then passed as arguments to another tool, `execute`, to write the code against and then run in the sandbox. Anthropic reported a similar strategy that yielded a [98.7% reduction in token use](https://oreil.ly/p6KD3). Its strategy relies on a local filesystem of typed wrappers that a model can explore using CLI filesystem tools like `ls`, giving the additional benefit of progressive disclosure.
 
@@ -3142,11 +3138,11 @@ Given what we’ve built so far, the approach we would take would be to optional
 
 </aside>
 
-# Following Best Practices
+### Following Best Practices
 
 When it comes to MCP and agent development in general, some best practices aren’t yet fully established, some are established by the community, and some are general engineering best practices. An overview of all of these as they apply to clients will help you quickly build resilient, production-ready MCP clients for your own applications. These revolve around security, connection management, and user experience.
 
-## Security
+#### Security
 
 LLMs are powerful tools, but because of their broad generalizability, they have a broad attack surface. Interacting with third-party servers only adds to that. You can do a few things to mitigate security risks that come with using the MCP. For example, many servers require authentication. For stdio connections, this is best done by accessing credentials from the environment. For Streaming HTTP connections, your client should use a Python OAuth 2.1 client library to handle the authentication process. The client should initiate the authentication process after accessing the server, which will get the access token from the server to be able to access protected tools and resources.
 
@@ -3156,13 +3152,13 @@ Remember, even tool definitions and their results are untrusted input that gets 
 
 Like most client-side security vulnerabilities, this can be mitigated by keeping the human in the loop: display tool descriptions, names, and even schemas to the user and get their approval to add the tool. Anytime you detect a `listChanged` notification or manually refresh the list, re-obtain user consent. Another solid practice when it comes to tools is to namespace them to their server, preventing name shadowing attacks.
 
-###### Tip
+**Tip**
 
 Your MCP client’s security posture will also depend on what other systems your host application has access to, what data it uses, and what the application does. A local-only MCP server test application can take a much different security posture than a budgeting and banking suite with MCP support.
 
 You should also keep in mind that local servers mean arbitrary code execution in your user’s and/or application’s execution environment. Your client should, as much as possible, pin local server versions and rely on trusted MCP registries for locating servers.
 
-## Connection Management
+#### Connection Management
 
 Since the 2026-07-28 version of the MCP specification, connections have been stateless. Previously, MCP tried to make connections (specifically to remote servers) resumable, but the move to stateless connections simplifies how we make and handle connections and their failures: now there is nothing to resume. But because user tasks are often long-running, as a client developer you must be able to recover from instances when a server is unavailable. If your client loses a connection to a server, regardless of the transport, it must try to reconnect, refresh, and retry the last request.
 
@@ -3247,7 +3243,7 @@ Here, we have a simple watcher function that subscribes to all the events that a
 
 In the agent, we launch a long-running task with `create_task()`, and legitimately stop the task only when we are done with our chat loop, by calling `cancel()` within a `finally` block. This is much simpler than the stateful resume logic in earlier MCP specification versions: regardless of spec version or transport, we can always cheaply retry failed requests.
 
-## User Experience
+#### User Experience
 
 As a client developer, one of the best things you can do to ensure a positive experience for your users working with MCP is to implement pagination. This allows the entire system to feel snappy even when loading massive amounts of data by breaking it into chunks.
 
@@ -3259,7 +3255,7 @@ Another important aspect of user experience is responsiveness. This is notorious
 
 Error handling can also greatly affect UX. If a tool becomes unavailable, update the user as soon as possible and make it clear that it is no longer available in whatever UI your application uses.
 
-# Summary
+### Summary
 
 This chapter covered a lot of ground that can take your clients to the next level. You learned about the following:
 
@@ -3279,11 +3275,11 @@ This chapter covered a lot of ground that can take your clients to the next leve
 
 Now that we’ve explored the entire world of clients, it’s time to move on to MCP servers, which are covered in Chapters 5 through 7.
 
-# Chapter 5. Building MCP Servers: Providing Tools, Prompts, and Resources to Applications
+## Chapter 5. Building MCP Servers: Providing Tools, Prompts, and Resources to Applications
 
 On the other side of the MCP equation from the client is the server. In Chapter 3, the client examples all used a server that gave their host application the ability to do math. This server was prebuilt and was run locally. In this chapter, our examples will show the construction of this same server from scratch, including all the primitives and features that servers can provide to clients and their host applications.
 
-###### Note
+**Note**
 
 In Chapters 3 and 4, we talked about *host applications* from the perspective of the client. Now that we are building servers, we will take the point of view of the server, for whom clients and their host applications are inseparable. For these chapters, we will refer to them collectively as *client applications* or just *clients*.
 
@@ -3301,7 +3297,7 @@ Some of these, like logging, sampling, and roots, are deprecated in the 2026-07-
 
 As a server developer, you will also need to become comfortable with testing your server. You’ll learn about MCP Inspector, a tool to visualize and interact with your server and its tools. You’ll also learn about evaluations, tests used on traditional AI systems that we can repurpose for our own use.
 
-# Servers, What Are They Good For?
+### Servers, What Are They Good For?
 
 Servers are the most popular entry point for developers getting started with MCP. Popular tools such as Claude Desktop, Claude Code, Cursor, and more all have built-in support for adding servers to their applications, and the maintainers of the various MCP SDKs have focused very heavily on making server development as easy as possible for developers.
 
@@ -3315,7 +3311,7 @@ To internalize these better practices and design principles, it’s important to
 
 By using these primitives, you learned what they offer: tools offer programmed actions, resources offer structured data that can be used as context by the language model, and prompts offer interactive instructions for the client application’s language model. In the [MCP specification](https://oreil.ly/xKiQ-), each primitive is designed to be controlled by a different entity: tools by the model that calls them, resources by the application that decides how to use them, and prompts by the application user that triggers their use and provides their inputs.
 
-###### Note
+**Note**
 
 Nothing enforces one interaction model over the other for these primitives. Client developers can decide to manually call a tool, or shunt a prompt into the application’s system prompt without even notifying the user, or allow the user to interact directly with resources. This is out of your hands as a server developer, so design for the happy path interaction model.
 
@@ -3331,13 +3327,13 @@ Table 5-1. MCP server primitives, controllers, and descriptions {#server_primiti
 
 But the real magic of servers extends well beyond providing these capabilities: they solve the problem of distribution. Before MCP, our tools, data sources, and prompts were all tightly coupled to the intelligent application that used them, which made them difficult to share and reuse. If someone wanted their application’s LLM to have access to, for example, the Atlassian JIRA REST API, they would have to read the spec, authenticate to its endpoints, and manually write tools to interface with the API.
 
-###### Note
+**Note**
 
 To run the examples in this chapter, I highly recommend you install and use [MCP Inspector](https://oreil.ly/B3Yc0). This live server testing tool allows you to manually trigger all available server features, see the results, and watch the messages that are passed between client and server for each action. You can think of it as a fully featured MCP client with an interactive UI on top of it. You will learn more about MCP Inspector in Chapter 7.
 
 With MCP, someone at Atlassian who knows the API better can write an MCP server that provides this functionality to anyone who can connect to it. Now, application developers can focus on their application’s logic, letting MCP servers handle the rest. Server writers can distribute their servers either via code-sharing platforms like GitHub or as a running server that MCP clients can connect to remotely. When an MCP server can be written in a single file, it makes it much easier to share and reuse—​even more so when the server is deployed to a remote web server.
 
-# Connecting Servers to Applications via Transports
+### Connecting Servers to Applications via Transports
 
 > *Don’t cross the streams.*
 >
@@ -3349,13 +3345,13 @@ Two major transports are supported by MCP and its SDKs: stdio for local connecti
 
 ![Diagram illustrating the flow of a stdio connection between a client application and an MCP server, detailing subprocess interactions and message exchanges.](assets/aiam_0501.png)
 
-###### Figure 5-1. A sequence diagram of an stdio connection
+*Figure 5-1. A sequence diagram of an stdio connection*
 
 Streamable HTTP, on the other hand, is designed to support remote connections, such that the server and client do not need to be running on the same system. When implementing a server with this transport, you have to provide a single HTTP endpoint path `/mcp` (the MCP specification calls this the *MCP endpoint*) that supports only `POST` requests (`GET` and `POST` for pre-2026-07-28 specification versions).
 
 What makes Streamable HTTP streamable is that it also allows for optional SSE streaming of a request’s response. This allows, among other things, for a server to send progress updates and other notifications during the execution of a long-running task, and for a client to have multiple requests in flight at once on separate response streams.
 
-###### Note
+**Note**
 
 While Streamable HTTP is primarily intended for remote servers, it can also be used locally, which can help with debugging and testing. When using this transport locally, the specification recommends using `localhost` (`127.0.0.1`) over `0.0.0.0`.
 
@@ -3367,21 +3363,21 @@ When running a remote server, authorization is a must. The MCP specification pro
 
 ![Sequence diagram illustrating a Streamable HTTP connection between a client and server, showing the communication flow and response types for different POST requests.](assets/aiam_0502.png)
 
-###### Figure 5-2. A sequence diagram of a Streamable HTTP connection
+*Figure 5-2. A sequence diagram of a Streamable HTTP connection*
 
 Outside of security and authorization, most of the details of connection management are abstracted away by the MCP SDKs, similar to the client examples in Chapter 3. In the next section, we will introduce the two ways to build MCP servers with the Python SDK, and then drill into the details of how to use one of those techniques in your own projects.
 
-# Building Servers with the Python SDK
+### Building Servers with the Python SDK
 
 When MCP was first released with its various SDKs, there was only one way to build MCP servers. This is normally unsurprising: SDKs are typically opinionated about how you build with them, and this was no exception. However, not long after the release of MCP, FastMCP was released, which provided a much simplified way to build MCP servers in Python. It proved to be so popular that it was officially incorporated into the official MCP Python SDK. This led to a two-tier structure of MCP server development techniques: FastMCP for nearly all use cases, and the preexisting “low-level” API for those who need more control.
 
-###### Warning
+**Warning**
 
 Do not confuse FastMCP 1.0 with FastMCP 2.0+ (or FastAPI). FastMCP 1.0 focused on redesigning the MCP server development experience. FastMCP 2.0+ (an unofficial SDK/framework for MCP) implements MCP by using FastMCP’s own design. Since the v2 release of the MCP Python SDK, the `FastMCP` class has been renamed `MCPServer`.
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Antipattern Alert: Creating MCP Servers from REST APIs
+### Antipattern Alert: Creating MCP Servers from REST APIs
 
 One thing I’ve seen come up a lot in MCP communities and launched servers is the automated generation of MCP servers from existing REST APIs. This is a common antipattern, exacerbated by many products and tools that offer to do just that for organizations wanting to expose their APIs to agents. REST APIs are typically very granular, stateless, and polymorphic, while agents do best when a tool does a single, well-defined action with an equally well-defined shape of its inputs and outputs. When you need to call several REST API endpoints to accomplish a single activity, you run the dual risk of increasing the probability of tool-choice errors and exploding the costs of your users’ agent actions.
 
@@ -3395,7 +3391,7 @@ If you autogenerated a server from an API that would support this action, you’
 
 </aside>
 
-## High-Level Server Development with MCPServer
+#### High-Level Server Development with MCPServer
 
 `MCPServer` (formerly FastMCP), now the default way to build MCP servers with the Python SDK, provides much of the power of the SDK’s original design with a much simpler interface. It largely interacts with your server code via decorators, much like FastAPI, and natively supports features like server authentication. Most importantly, `MCPServer` supports all MCP primitives along with client-side abilities, like elicitations and sampling. It also allows you to manage the server’s lifecycle, so you can, for example, make a database connection when the `MCPServer` class is instantiated and close it when the server is stopped. Using the `MCPServer` functionality is much simpler than the original design; at the most basic level, you just need to instantiate the `MCPServer` object and pass it your server’s name (Example 5-1).
 
@@ -3420,7 +3416,7 @@ if __name__ == "__main__":
 
 In addition to direct execution, you can use MCP Inspector (see “Debugging During Development with MCP Inspector”) to run the server in development mode with `uv run mcp dev server.py` or install it to be run via Claude Desktop with `uv run mcp install server.py`. These techniques work only with `MCPServer` servers, not servers built with the low-level API, and require your project to have the MCP development tools installed. You can install them by running `uv add "mcp[cli]"` in your project.
 
-## Low-Level Server API
+#### Low-Level Server API
 
 The low-level API provides the full MCP, including all the features of the `MCPServer` API, but also gives you full control over handling client requests, the server lifespan, and tool calls. In `MCPServer`, you simply decorate Python functions with something like `@mcp.tool()` (you will see exactly how in “Using Server Primitives: Tools, Prompts, and Resources”), and when a client requests the list of tools from your server, `MCPServer` will do the work behind the scenes to build and return the list of tools. With the low-level API, however, you are able to implement your own responses for the `tool/list` request, giving you more control over what your server returns to the client when it makes a `tool/list` request.
 
@@ -3732,17 +3728,17 @@ Here, we’ve added a rudimentary logging capability to the server. We define th
 
 The `finally` block is used during server shutdown. Then, to the server initialization function, we add the `lifespan` parameter that takes the `lifespan()` function we defined. We can then directly read the context object, as it is a parameter to all our functions. To access the logs list from the context object, for instance, you’d read `cts.lifespan_context['logs']` and update it directly. Then we print the most recent entry to `stderr`. We are printing to `stderr` since, if you are using MCP Inspector to debug your servers, you can see these printed messages in the notifications pane.
 
-## Why MCPServer?
+#### Why MCPServer?
 
 While the high level of control given by the low-level API is undoubtedly cool, it has limited applicability, making it hard to justify trading away `MCPServer`’s simplicity. That is why, in this book, we focus on building servers with `MCPServer` rather than the low-level API. But beyond (and because of) `MCPServer`’s marriage of power and simplicity, it has quickly become the default way to build MCP servers with the Python SDK. Because of its ubiquity, all the rest of the text and examples in this chapter focus on the `MCPServer` API.
 
-# Using Server Primitives: Tools, Prompts, and Resources
+### Using Server Primitives: Tools, Prompts, and Resources
 
 When you develop an MCP server, the majority of your focus will likely be on implementing the primitives that your server will support. The MCP primitives are the main building blocks that an MCP server provides to connected client applications. These primitives are *tools*, which are functions that the application can choose to call; *prompts*, which you can provide to the application to better guide how it interacts with what the server provides; and *resources*, which are data that is provided by the server to the application. In this section, you will learn to serve each of these primitives from an example MCP server. In Chapter 3, you used a server to run with the client examples, and now you will see how that server was put together.
 
 First things first, though: how do you create and start an MCP server? In Example 5-8, you will see a server that does nothing but run and allow connections to be made to it.
 
-##### Example 5-8. A minimal stdio MCP server
+#### Example 5-8. A minimal stdio MCP server
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -3759,7 +3755,7 @@ This is just what you saw in “Why MCPServer?”. We create an instance of `MCP
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Command-Line Flags for Running MCP Inspector
+### Command-Line Flags for Running MCP Inspector
 
 When using MCP Inspector, you can use command-line flags to install additional dependencies or mount local code so that you can see your changes in real time in the Inspector UI. For example, to give your server access to the Pydantic library without installing it to your local development environment, you can run the following command:
 
@@ -3787,7 +3783,7 @@ if __name__ == "__main__":
 
 And this is all it takes to build a running MCP server. Of course, these examples don’t do anything besides just run, and in the next section we will change that by implementing a tool that can be called by an MCP client.
 
-## Serving Tools
+#### Serving Tools
 
 > *MCP is like The Matrix; you just jack in a server and all of a sudden you know kung fu!*
 >
@@ -3797,7 +3793,7 @@ Tools are the backbone of the MCP ecosystem. They are what truly augments the be
 
 In the Python SDK, a tool is merely a Python function that is decorated with the `@mcp.tool()` decorator. This allows `MCPServer` to automatically send the tool’s name and description to the client when it requests the list of tools from the server, which it would typically pass to the host application’s language model. With `MCPServer`, the tool’s input and output schemas are automatically inferred from the tool’s function signature and any type annotations that you provide, while the tool description is inferred from the docstring of the tool function.
 
-### Designing tools
+##### Designing tools
 
 Before getting to examples, it’s important to understand how to design a tool for effective use by the LLM. We already talked about the importance of using the `MCPServer` API so that the tool name, parameters, and description can all be detected by `MCPServer` to be put in the appropriate parts of the data model. But not only do tools need to be detected by `MCPServer`; they need to be understood by the LLM.
 
@@ -3805,7 +3801,7 @@ This means that tools should have distinct names that relate to the actions they
 
 With MCP, a namespace is typically displayed as an underscore-separated prefix to the tool’s name. A namespace can be especially handy if you are developing multiple similar tools with one key difference (such as a third-party API provider) between them. But even if you’re not, namespacing can help your users because a purpose-defined agent (as opposed to a general-purpose one) will likely use several somewhat similar tools and give the application’s model additional differentiators that will only help its tool-choice accuracy.
 
-###### Tip
+**Tip**
 
 In the MCP spec, list and read results may carry cache hints, like `ttlMs`, which tells clients how long they can reuse the results before rerequesting them, and `cacheScope`, which determines whether shared caches may store the data. The default values in the SDK are “immediately stale, don’t share.” If your tool list is generally stable, you can reduce client polling by passing `cache_hints={"tools/list": CacheHint(ttl_ms=60_000, scope="public")}` to the `MCPServer` constructor. Relatedly, the spec encourages returning the tools list in a deterministic order so that you can enable client and LLM prompt caching hits. In most cases, you won’t manually return your list of tools, prompts, or resources, but in case you do, it’s worth implementing your list handlers in this way.
 
@@ -3817,7 +3813,7 @@ In traditional software development, many product management strategies include 
 
 Beyond how you write individual tools, keep in mind that LLMs generally have soft limits on the number of tools they can handle choosing from before their tool-choice accuracy drops off. So while MCP client developers have options for handling an overload of tools, as a server developer you should aim to keep the tools you expose to a reasonable number (modern LLMs see tool-choice performance start dropping with just 12–20 tools active, depending on the size of the definitions, but expect this to change over time). Your users will likely use other servers as well, and they will appreciate having a few well-defined tools that they can reliably call in their applications.
 
-###### Note
+**Note**
 
 Client developers have more options than end users do to deal with too many available tools: client developers can filter the tool list they receive (at a cost of reduced flexibility), develop [multiagent systems](https://oreil.ly/cL_h0) with specialized subagents, use an MCP gateway, or have the model only receive a schema and write code against it on the fly. Some of these techniques are discussed in Chapter 9. Be sure to keep all your potential users in mind:
 
@@ -3845,7 +3841,7 @@ As mentioned, the `MCPServer` API automatically infers input and output schemas 
 
 While this covers nearly every kind of output you can return in Python, you can find the most up-to-date list in the [Python SDK’s *README*](https://oreil.ly/LcAzp). In addition to the structured output types, the `MCPServer` package provides `Image` and `Audio` types that you can use as tool outputs, which automatically construct and return native `ImageContent` and `AudioContent` response blocks to the client, without you or the client developer having to do any additional work. Example 5-9 shows tools that return a Pydantic model and an image.
 
-##### Example 5-9. Tools that return a Pydantic model and an image
+###### Example 5-9. Tools that return a Pydantic model and an image
 
 ```
 from io import BytesIO
@@ -3922,7 +3918,7 @@ Server developers do have important security responsibilities when it comes to t
 
 All these actions guard against abuse of your tools and safeguard sensitive data that your tools could access, and are highly dependent on what your tools actually do. Building effective safeguards also requires understanding how tools are used within the protocol, and the order of operations for model-client-server interactions when tools are provided and potentially used.
 
-### Understanding how tools are used
+##### Understanding how tools are used
 
 Generally, tools are used by the model when and how it decides to call them. This is a necessary component of agency as defined by Anthropic and discussed in Chapter 1. Tools aren’t limited to this interaction model, however: application developers are free to implement any interaction model that works for their application, such as an agentic workflow that calls tools in a more tightly controlled manner or a hybrid model with the LLM choosing some tools to use and the application handling other parts of the workflow. This choice, along with following the MCP specification’s guidelines on interacting with tools, is largely up to the application developer, while the server developer’s responsibilities lie in providing tool lists, the tools themselves, and depending on the deployment strategy, the execution environment for the tools.
 
@@ -3948,11 +3944,11 @@ If a modern client is listening via `listen()`, the server’s `SubscriptionBus`
 
 ![Diagram illustrating the communication flow and lifecycle of tool use between the model, client, and server, highlighting the processes of connecting, tool list updates, and tool execution.](assets/aiam_0503.png)
 
-###### Figure 5-3. The lifecycle of tool use, including when the tool list changes. Note that the tool-use lifecycle is the same regardless of transport
+*Figure 5-3. The lifecycle of tool use, including when the tool list changes. Note that the tool-use lifecycle is the same regardless of transport*
 
 To tie all this together, Example 5-10 implements a namespaced tool that returns structured output via a Pydantic model and sets a more human-readable name for the tool. The code also creates a simpler tool that returns unstructured output, forcing the server to always return unstructured output and adding a read-only hint to the tool’s annotations.
 
-##### Example 5-10. A full tool implementation using the features afforded by the `MCPServer` API, showing the models and helper function to support the tools only
+###### Example 5-10. A full tool implementation using the features afforded by the `MCPServer` API, showing the models and helper function to support the tools only
 
 ```
 from random import randint
@@ -4003,7 +3999,7 @@ This sets up two Pydantic models: `Course` and `ReportCard`. These will serve as
 
 Example 5-11 introduces two tools: one to generate a graded report card, and another to just calculate a GPA. This one takes advantage of some of the `mcp.tool()` decorator’s parameters: forcing a name different from the function name with `title`, using `annotations` to hint to clients that it’s read-only, and ensuring that we don’t return structured output by setting `structured_output` to `False`.
 
-##### Example 5-11. The rest of the server, showcasing the two tools we’ve built
+###### Example 5-11. The rest of the server, showcasing the two tools we’ve built
 
 ```
 ...
@@ -4064,7 +4060,7 @@ The second tool, `grader_calculate_gpa()`, is a simpler tool that uses a human-r
 
 The next primitive that we will cover is the prompt. Your server can serve prompts to the client application, and it can choose to use them. This allows you to distribute your own well-tested prompts to your users, which can improve tool-choice performance for them.
 
-### Handling tool errors
+##### Handling tool errors
 
 Handling tool errors from v2 of the Python SDK has been drastically simplified: just raise the appropriate error when it happens. But how do you know which error is appropriate? When should you use plain Python exceptions versus special MCP ones? Should you make your own? The answer hinges on one decision point (originally posed by the SDK’s [error-handling documentation](https://oreil.ly/gGT4U)): could a smarter model have avoided this? A different framing of this question might provide a more informative answer: given more information, could the current model fix this error?
 
@@ -4074,7 +4070,7 @@ If the error is not something the model can recover from, like a completely inva
 
 Example 5-12 shows an unrecoverable error raised as an `MCPError` alongside a recoverable error raised as a `ValueError`. Both have descriptive messages to help the model respond appropriately.
 
-##### Example 5-12. A tool demonstrating both error paths: a protocol error and a model-visible tool error
+###### Example 5-12. A tool demonstrating both error paths: a protocol error and a model-visible tool error
 
 ```
 from mcp import MCPError
@@ -4114,7 +4110,7 @@ The calling model can’t do anything about the grades being posted, even if it 
 ![2](assets/2.png)  
 A misspelled or hallucinated name is an error that the model can recover from or that a smarter model could handle correctly, so we raise a `ValueError` notifying the caller that the student doesn’t exist.
 
-## Serving Prompts
+#### Serving Prompts
 
 If you’ve worked with LLMs for any length of time, you’re at least somewhat familiar with prompts. Prompts are the instructions that the LLM uses to generate its response and typically take the form of strings that are sent to the LLM to guide its response. Most popular models have a system prompt and a user prompt.
 
@@ -4122,7 +4118,7 @@ The *system prompt* is persistent and guides the responses of the LLMs throughou
 
 The *user prompt* is usually generated by the user and is a direct query to the model, such as a simple question or a request to do a specific set of actions. It is not persistent, and is sent to the model only when the user submits their query. In addition, the *assistant prompt* takes the `role` of `"assistant"` and represents conversation turns by the LLM.
 
-###### Tip
+**Tip**
 
 System prompts are persistent, which means that they are sent to the model with every single user prompt and incur an input token cost. In designing system prompts, just as with user prompts, you should be mindful of the prompt’s token efficiency and cost.
 
@@ -4130,7 +4126,7 @@ In Python MCP servers, prompts are represented by functions that return either a
 
 The structure of prompt functions is such that their parameters are typically used to inject user-provided data from the application into the prompt. However, the parameters can be used for anything that makes sense to include in your prompt function, like numbers that need to be computed together in order to inject the correct value into the prompt. With MCP, application users or applications themselves that are using your server can decide how to use the prompts that you provide, so you may find your prompts being used in unexpected ways.
 
-### Designing prompts
+##### Designing prompts
 
 Remember prompt engineering? While the many pronouncements that it would be an entirely new discipline and profession were a bit premature, prompt engineering is still a valuable skill to have when working with LLMs. It almost goes without saying, then, that if you’re designing prompts to be distributed by your MCP server, you should have a solid grasp of prompt engineering. [*Prompt Engineering for Generative AI*](https://learning.oreilly.com/library/view/prompt-engineering-for/9781098153427/) by James Phoenix and Mike Taylor (O’Reilly, 2024) defines these Five Principles of Prompting:
 
@@ -4156,7 +4152,7 @@ This is the fourth principle: *evaluate quality*. You should always evaluate the
 
 The final principle is to *divide labor*. If you start noticing your prompt growing and attempting to do more, it may be time to split it into separate prompts. You can always set up deterministic prompt workflows, or run all the prompts through your server’s own LLM to choose one that would best fit a user’s query (this would have to come to your server via a tool), bypassing the typical user interaction model of MCP prompts. Other general rules of thumb for prompt design are to avoid saying what not to do (this can confuse the models), use precise descriptions such as “2 paragraphs of 3–5 sentences” instead of “fairly long,” for example, and use separators to separate the context and instruction portions of your prompt.
 
-###### Tip
+**Tip**
 
 Prompt engineering is a complex and nuanced topic, worthy of its own books, courses, and other educational materials. While this section covers the basics, you should also check out [*Prompt Engineering for Generative AI*](https://learning.oreilly.com/library/view/prompt-engineering-for/9781098153427/), noted previously, and [*Prompt Engineering for LLMs*](https://learning.oreilly.com/library/view/prompt-engineering-for/9781098156145/) by John Berryman and Albert Ziegler (O’Reilly, 2024) to become a prompt engineering expert.
 
@@ -4192,7 +4188,7 @@ Create a list of 3 main ideas from the following text:
 
 In this example, instead of using fences with a single meaning, we use more expressive XML tags to mark the instruction and text portions of the prompt. While this example is simple, you can imagine using multiple hierarchical XML tags to help better contextualize sections of the prompt, such as a document resource with a title, preamble, and body. You can even chain prompts, requesting that the response include tags; then your next prompt can refer to those tags for the next prompt in the chain.
 
-###### Tip
+**Tip**
 
 Different models have different preferred formats for prompting. You could use the prompt function (or even a resource function) to provide the optimal format, given knowledge of the model that the client’s host model is using. Since prompts are typically user-selectable, you could also simply instruct the user to select the format that works for them.
 
@@ -4200,7 +4196,7 @@ Since we are starting to look at actual prompts, it is time to start thinking ab
 
 Prompts are registered by decorating the prompt function with `@mcp.prompt()`. This decorator allows you to optionally specify the prompt’s name, title, and description, just as with the `@mcp.tool` decorator. In Example 5-13, you will see three prompt functions: one that returns a static string, one that returns an f-string with user input, and one that returns a `UserMessage` object with XML tags.
 
-##### Example 5-13. Three simple prompt functions depicting the different ways to return a prompt
+###### Example 5-13. Three simple prompt functions depicting the different ways to return a prompt
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -4240,7 +4236,7 @@ if __name__ == "__main__":
 
 The first prompt function, `simple_string_prompt()`, isn’t terribly interesting. It simply returns a static string that instructs the model to greet the user by saying “Hello.” The second one is slightly more complex. It takes a single argument, `username`, and returns a string that instructs the model to greet the user by name, according to the user input. The third one shows another way to return a prompt, and that’s by creating a `UserMessage` object and returning it. The string still has user input interpolated into it, but now uses XML tags to assist the model in understanding the prompt and encloses it in a `UserMessage` object.
 
-###### Note
+**Note**
 
 Notice that we use Python’s f-strings for building prompt templates from prompt function arguments. MCP and its SDKs don’t force you to use a particular templating language. This is fully controlled by the server: clients use prompt function arguments to know which parameters to collect, but the server does the injection into the prompt, so you can handle this however you want.
 
@@ -4248,7 +4244,7 @@ What if `simple_example_prompt()` returned a list of `UserMessage`s? This would 
 
 This is powerful because you can “preload” a conversation, which allows you to even more strongly guide the model’s response. The real power in this relies in leaving the assistant’s response partially filled in (a technique called *prefilling*), which allows you to exert more control over the model’s response to your prompt. On its own, prefilling the model’s response can be used to provide a structured output format or have the model maintain a role, depending on the user interaction model. In Example 5-14, the prompt function returns a multiturn prompt that prefills the assistant’s response with a list format.
 
-##### Example 5-14. A multiturn prompt that prefills the assistant’s response with a numbered list format
+###### Example 5-14. A multiturn prompt that prefills the assistant’s response with a numbered list format
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -4290,7 +4286,7 @@ You can also use prompts to control the model’s behavior in other ways. For ex
 
 In Example 5-15, the prompt function `request_tool_use()` takes the user’s request and appends an additional instruction to it, telling the model to use a specific tool and to add the result of that call to the end of its response to the user. The `force_tool_use()` prompt function forces tool use by directly calling the tool and prefilling the assistant’s response with the result.
 
-##### Example 5-15. A prompt function that requests tool use by appending an additional instruction to the user’s request
+###### Example 5-15. A prompt function that requests tool use by appending an additional instruction to the user’s request
 
 ```
 import random
@@ -4344,7 +4340,7 @@ Our tool, called `analyze_sentiment()`, returns a random sentiment rating to the
 
 This code is simple, but you can probably start to see how you can influence an application’s behavior with your prompts and combine them with tools. Resources, covered in the next section, can also be used within MCP prompts. Resources are data sources provided by your MCP server that have a URI specified by the server developer (you). You can use this URI in your prompts to ensure that the model uses the resource in some way, such as using it as a springboard for analysis or facts for a response. Example 5-16 shows how you can refer to resources in your prompts by using a resource URI.
 
-##### Example 5-16. A prompt function that uses a resource URI to refer to a resource in the prompt
+###### Example 5-16. A prompt function that uses a resource URI to refer to a resource in the prompt
 
 ```
 from pathlib import Path
@@ -4390,7 +4386,7 @@ if __name__ == "__main__":
 
 Here, the function `knowledge_base()` is designated as a resource with the `@mcp.resource()` decorator, and the argument to it sets its URI to `file://knowledge.txt`. The function opens the file and returns its contents as a string. You’ll learn more about resources in “Serving Resources”. The `knowledge_base_prompt()` function is the prompt function, which is marked with the `@mcp.prompt()` decorator. This function takes a `user_request` argument and builds a multiturn prompt that includes the user’s original request, an instruction to use the resource with its URI, and a `ResourceLink` `UserMessage` that points to the resource’s URI. This prompt function adds the text resource to the user’s request and instructs the model to use the resource to help answer the user.
 
-### Understanding how prompts are used
+##### Understanding how prompts are used
 
 These examples show how to serve prompts to client applications, and the magic of MCP means that as a server developer, you don’t necessarily have to worry about how users (applications) use your prompts. But just as with tools, and as you will see with resources, it is still important to understand the intended user interaction model for prompts, how applications will typically use them, and how the implemented protocol transfers prompts between the server and application.
 
@@ -4410,9 +4406,9 @@ The next and final MCP primitive is the *resource*. This section gave you a snea
 
 ![Sequence diagram illustrating the lifecycle of prompt use, showing interactions between the user, client, and server, including prompt selection, execution, and list updates.](assets/aiam_0504.png)
 
-###### Figure 5-4. The lifecycle of prompt use, including when the prompt list changes (note the similarities with the tool-use lifecycle)
+*Figure 5-4. The lifecycle of prompt use, including when the prompt list changes (note the similarities with the tool-use lifecycle)*
 
-## Serving Resources
+#### Serving Resources
 
 *Resources* are the final of the three MCP primitives. They provide read-only access to data sources that can then act as additional context for the client application’s language model. These data sources can be just about anything:
 
@@ -4434,7 +4430,7 @@ Resources can be used in a variety of ways, with more yet to be discovered by th
 
 First, let’s examine how to expose resources to the MCP clients that will connect to your server.
 
-### Exposing resources
+##### Exposing resources
 
 So you now know that a resource is a data source that provides context to a language model. But what does that look like in practice? In the MCP Python SDK, resources are exposed with Python functions decorated by `@mcp.resource()`. In this decorator, you can specify the following properties:
 
@@ -4456,7 +4452,7 @@ Optional. The MIME type of the resource to be returned, defaults to `text/plain`
 `icons`  
 Optional. A list of `Icon` objects that can be used by the client to display the resource.
 
-###### Note
+**Note**
 
 The `icons` parameter, which is undocumented in the Python SDK, is available for use with resources but not resource templates. An `Icon` object has a `src` URI or URL, an optional `mimeType`, and optional `sizes` string.
 
@@ -4464,7 +4460,7 @@ While URIs just have to conform to RFC 3986, the MCP specification defines some 
 
 The body of the prompt function should access, read, and return the contents of the resource. It is called whenever the client requests the resource, so it should be kept light and efficient. It should return either a string for text resource content or `bytes` for binary blobs, and anything else (like a dictionary) will be converted by the SDK to JSON. Example 5-17 shows a simple resource function that reads a file and returns its contents as a string.
 
-##### Example 5-17. A simple resource function that reads a file and returns its contents as a string
+###### Example 5-17. A simple resource function that reads a file and returns its contents as a string
 
 ```
 from pathlib import Path
@@ -4494,11 +4490,11 @@ Figure 5-5 shows the resource loaded into MCP Inspector, which you’ll learn m
 
 ![Screenshot of MCP Inspector displaying the loaded contents of the \`knowledge_base\` resource, including its URI and MIME type.](assets/aiam_0505.png)
 
-###### Figure 5-5. MCP Inspector with the `knowledge_base` resource listed in the left panel and loaded in the right
+*Figure 5-5. MCP Inspector with the `knowledge_base` resource listed in the left panel and loaded in the right*
 
 You are not limited to hardcoded URIs for resources. You can create *resource templates*, which are parametrized URIs that allow you to create a dynamic resource URI based on other information you might have. This is pretty similar to a parametrized `GET` endpoint in the REST API world. You can create a resource template the same way you create a resource function, but the URI must have variables enclosed in curly braces. In Example 5-18, a server provides a resource template, giving the client the power to choose whether it wants one file or the other.
 
-##### Example 5-18. A resource template that allows the client to choose between two files
+###### Example 5-18. A resource template that allows the client to choose between two files
 
 ```
 from pathlib import Path
@@ -4534,13 +4530,13 @@ The way this decorator works is that the server will take your resource function
 
 ![Screenshot of the MCP Inspector interface showing the resource_template loaded with a parameter of \`2.png\`, displaying its URI, mimeType, and encoded binary data.](assets/aiam_0506.png)
 
-###### Figure 5-6. MCP Inspector with the `resource_template` in the middle panel and loaded with a parameter value of `2.png` in the right panel
+*Figure 5-6. MCP Inspector with the `resource_template` in the middle panel and loaded with a parameter value of `2.png` in the right panel*
 
 Instead, loading the resource via the resource function is deferred until the client requests the resource, improving your server’s performance, especially if it’s serving large resources. You may also directly expose resources with the `MCPServer` API. To do this, you forgo the `mcp.resource()` decorator and instead directly create a `Resource` object with the desired properties, and then you call `add_resource()` on the `MCPServer` server instance to add it to the resource manager.
 
 `MCPServer` provides `Resource`-derived classes that can be used to directly create resources without using a decorated function. This approach can provide additional flexibility in how you enrich resources that you expose to the client. Example 5-19 demonstrates two ways to do this. The first is with a resource template function (you can do the same with a resource function), where we return a `FileResource` with the file’s path for later reading. The second is by creating a `FileResource` object directly in the main body of the server code and then manually adding it to the resource manager with `mcp.add_resource()`.
 
-##### Example 5-19. Creating `Resource` objects in resource template classes and as standalone objects
+###### Example 5-19. Creating `Resource` objects in resource template classes and as standalone objects
 
 ```
 from pathlib import Path
@@ -4577,7 +4573,7 @@ We modify the `resource_template()` function from Example 5-18 to return a `Fil
 
 This example also demonstrates how to create a `FileResource` object directly in the main body of the server code and then use `add_resource()` to add it to the `MCPServer` resource manager cache. Generally, you should use the `@mcp.resource()` decorator to create resources, but if you need something more specialized, a `Resource`-derived class could be a good fit.
 
-###### Tip
+**Tip**
 
 `MCPServer` provides several convenience classes for resources, including `FileResource`, `HttpResource`, `FunctionResource`, and more. You can find these `Resource`-derived classes in the `mcp.server.MCPServer.resources` module, or in the [Python SDK’s GitHub repository](https://oreil.ly/M_DSC).
 
@@ -4587,7 +4583,7 @@ If your UI uses icons, you may also pass them into the resource decorator via th
 
 In Examples 5-18 and 5-19, you saw two content types being returned: text and binary blobs. Text is what you’ll want to use for any kind of text-based resource, including, for example, configuration files, logfiles, and even JSON data. Binary blobs are typically used for images, audio files, PDFs, or anything that isn’t directly represented as text, and are returned as `bytes` objects. Anything that gets returned in a resource or resource template function that isn’t a string or `bytes` object will be converted to a JSON string and returned to the client.
 
-###### Warning
+**Warning**
 
 Be wary of antipatterns when developing resources. Resources should be lightweight and avoid doing any heavy calculations in their functions. Similarly, resource functions should not have any side effects, and they shouldn’t be used to trigger other actions or operations. These are all possible because resource access is mediated by Python functions, so they can technically be abused to do more than they’re designed to do. Resist that temptation, and keep your resource functions lightweight and focused on bringing the resource to the client.
 
@@ -4597,7 +4593,7 @@ A more general option works for URLs that are *unstable identifiers*: URLs that 
 
 Another strategy is *chunking via resource templates*. This is the protocol-native way to serve large files, and from v2 of the Python SDK, you can add query variables to a resource template using this form: `{scheme}://{filename}{?start,count}` where `start` and `count` have Python defaults if clients fail to provide them. You should also, as a default, return a `Resource` with the `size` parameter set so that clients can decide whether they really want to load the resource. URL indirection and resource template chunking are demonstrated in Example 5-20.
 
-##### Example 5-20. Serving large files by URL indirection and by chunking with a resource template
+###### Example 5-20. Serving large files by URL indirection and by chunking with a resource template
 
 ```
 from pathlib import Path
@@ -4645,7 +4641,7 @@ Under the hood, and directly in the low-level server, the protocol defines a few
 
 Similarly, a `resources/templates/list` request for listing resource templates works just like the `resources/list` request. Reading a resource is done with a `resources/read` request to the server, which includes a URI so that the server can return the proper resource. In the Python SDK, the resource function is called to retrieve the resource. Clients can also subscribe to individual resources and get notifications when the resource changes.
 
-### Understanding how resources are used
+##### Understanding how resources are used
 
 Resources can be used in a variety of ways, but the overarching theme is that they provide additional context to the client application’s language model in order to help it make better decisions and make more sense of its operating environment. This could be in the form of log analysis, where resource templates are used to select a subset of logs to provide to an analysis or helpdesk agent. Resources could also be in the form of coding documentation, where MCP servers like the AWS MCP servers and [Context7](https://oreil.ly/h0THr) provide up-to-date code documentation to the model, improving the quality of responses by coding assistants.
 
@@ -4665,13 +4661,13 @@ Modern clients can still subscribe to changes on your server, but a different wo
 
 You don’t need to write any subscription handlers, but you do need to announce when your lists have changed. You do this from within whatever is making the change via methods on the context object (e.g., `ctx.notify_tools_changed()` or `ctx.notify_resource_updated(`*`uri`*`)` for a specific resource’s update), which you’ll learn more about in Chapter 6.
 
-# Summary
+### Summary
 
 This chapter covered only the most basic uses of the three MCP primitives: tools, prompts, and resources. You learned about what servers are used for in the MCP ecosystem, the different ways your server can connect to clients, and the two APIs available within the MCP Python SDK to build your own servers: `MCPServer` and the low-level API. The remainder of the chapter covered the primitives; you learned how to best design and then use tools and prompts, and how to expose resources. We also covered the client and server interaction patterns for each primitive as well as both common and less common, but more creative uses of them. These can be used as inspiration for new use cases as you build your own MCP servers, or they may become indispensable tools in your toolbox as you build your own agents.
 
 In the next chapter, we will go deeper into the details of server development. We will talk about using server utilities like completions, logging, notifications, and pagination. Then we will also cover how to use client-provided resources if they’re available, such as elicitations for getting user input, sampling to allow the server to query the client application’s language model, and roots to mark where in the host filesystem the server can access.
 
-# Chapter 6. Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities
+## Chapter 6. Building MCP Servers: Advanced Use with Utilities and Integrating Client Capabilities
 
 If Chapter 5 set your foundation for building MCP servers that serve up the MCP primitives, this chapter will build the doors, walls, and roof of your servers. The first set of tools are the MCP server utilities. These tools are built into the MCP specification and into all the MCP SDKs that supercharge your MCP servers. They allow you to do things like provide autocompletion suggestions to your users, access a world of information about both the current session and the current request being made, send logs to the client, paginate your responses, and even get progress notifications from your MCP server to your users.
 
@@ -4679,7 +4675,7 @@ The next set are the client-provided resources. These are additional capabilitie
 
 Together, these utilities and resources will not only allow you to implement additional functionality in your MCP servers, but also allow you to build and serve far more complex tools, prompts, and resources than you could before.
 
-# Using Server Utilities
+### Using Server Utilities
 
 Server utilities are a part of the MCP specification and serve to make your life as an MCP server developer, as well as the lives of the client developers that use your server, easier. The major utilities are completions, the context object, logging, progress notifications, and pagination. Other utilities are also available to you as a server developer, like server icons and manual notifications. Completions provide autocompletion suggestions to users via the client, such as for filling out prompts and resource templates, among other things. Strictly speaking, the context object is not a server utility designed in the specification, but a convenience object provided by the Python MCP SDK. This object allows you to access information about the server instance, the current session, and the current request, and to perform actions like logging, sending progress reports, reading resources, and more.
 
@@ -4687,7 +4683,7 @@ Logging is a server utility, but prior to the 2026-07-28 specification, these lo
 
 All these utilities can further extend the functionality of your MCP server or make its operation and use more robust and reliable.
 
-## Completions
+#### Completions
 
 The first of the server utilities is *completions*, which are inspired by code completion in IDEs. Completions allow servers to provide autocompletion capabilities when clients request it of them, but are limited to suggestions for prompts and resource templates that are provided by the server. This means that if you provide a prompt or resource template, you can provide suggestions to fill in the prompt or the template, either from previous user inputs or with defaults that you set. In the former case, your completion handler function can receive previous arguments that were used by the user to fill in the prompt or resource template via a context object of type `CompletionContext`. The handler function is decorated with the `@mcp.completion()` decorator and takes the following arguments:
 
@@ -4820,13 +4816,13 @@ In Figure 6-1, you can see the completion message lifecycle. As a user types a 
 
 ![Diagram illustrating the completion message lifecycle, where user input prompts the client to send completion requests to the server, refining suggestions until a final selection is made.](assets/aiam_0601.png)
 
-###### Figure 6-1. In the completion message lifecycle, as the user fills in a prompt or resource-template argument, the client sends completion requests to the server, and each response narrows the suggestion list until the user selects a value
+*Figure 6-1. In the completion message lifecycle, as the user fills in a prompt or resource-template argument, the client sends completion requests to the server, and each response narrows the suggestion list until the user selects a value*
 
 If you choose to provide completions, you should consider a few best practices. You should consider rate limiting incoming completion requests if you anticipate heavy usage or deployment in a high-traffic environment. When implementing the matching logic in your completion handler, you should have some way of first showing the most relevant suggestions to the user, validating their input to prevent prompt injection and other attacks, and restricting access to potentially sensitive suggestions, such as credentials or API keys. These will help ensure a smooth user experience and prevent abuse of your server.
 
 Next, we will take a look at the context object, a utility object provided by the Python MCP SDK that allows you to access information about the server instance, the current session, and the current request.
 
-## Server Icons
+#### Server Icons
 
 The Python SDK allows you to provide icons for your server to the client application. If you provide icons, the client will be able to determine what to do with them, but you can expect them to be displayed in some way in the client application’s UI. To provide icons, you can build `Icon` objects in your server code and then pass a list of them to the `MCPServer` constructor via the `icons` parameter, which will make them available via the context object, covered in “The Context Object”. You can also bind icons to any MCP primitive that you serve by adding an `icons` parameter to the primitive’s decorator. In Example 6-2, the code creates multiple icons, adds them to the server instance, and binds them to a tool, a resource, and a prompt.
 
@@ -4874,7 +4870,7 @@ In this example, we first use `pathlib.Path` to construct the path to the icons 
 
 Within your server, you can also access your icons (and many other properties of the server) via the context object, which we will cover next.
 
-## The Context Object
+#### The Context Object
 
 The context object is a feature of the Python SDK that allows tool and resource handler functions in servers to access all kinds of contextual information. At the top level, you can access the IDs of the current request and the connected client (if available), as well as the `MCPServer` instance (if using the high-level server API), the session itself, and the request’s context. In later sections, we will visit top-level methods on the context object that enable features such as logging, tool progress reporting, and elicitations. Figure 6-2 maps out the hierarchy of the context object.
 
@@ -4882,7 +4878,7 @@ To access this object, you make a new argument for your tool or resource handler
 
 ![The hierarchy of the context object. The top level carries request identity and the notification and progress helpers, and beneath that sit the server instance (\`mcp_server\`), the per-request session proxy (\`ServerSession\`), and the request context (\`request_context\`).](assets/aiam_0602.png)
 
-###### Figure 6-2. In this hierarchy of the context object, the top level carries request identity and the notification and progress helpers; beneath it sit the server instance (mcp_server), the per-request session proxy (session), and the request context (request_context)
+*Figure 6-2. In this hierarchy of the context object, the top level carries request identity and the notification and progress helpers; beneath it sit the server instance (mcp_server), the per-request session proxy (session), and the request context (request_context)*
 
 In Example 6-3, you will see code that includes server instructions, its URL, and its icons and then uses them to return information about the server to the client.
 
@@ -4939,13 +4935,13 @@ The example hosts two tools. The first one is `get_server_information()`, which 
 
 The second object within the context object is `ServerSession`, which can be found in `ctx.session`. This object gives you more direct control over communication with the client. With the `ServerSession` object, you can do things like manually send a log message to the client, request sampling from the client application’s language model, and send notifications to the client informing it of progress on an operation, a resource changing, or a tool, prompt, or resource list being updated. The `ServerSession` object also includes the `client_params` property, which holds the client’s declared identity and capabilities.
 
-###### Warning
+**Warning**
 
 The `client_params` property can be set to `None` in v2 of the Python SDK because it is optionally provided by the client. If you just need the capabilities a client supports, you can always get those from the `client_capabilities` property on the `Context` object.
 
 Regardless of the connection type, `client_params` will be where your server reads the client’s identity. If you need only a client’s capabilities, you can always retrieve them from `ctx.client_capabilities`. In modern connections, the initialization handshake is gone, so the client sends this information with each request in the `_meta` field instead. Regardless of the connection type, `client_params` will be where your server reads that information. Right now, we will focus on the resource and list-update notification abilities, since you will see more detailed explanations of logging in your server, progress notifications, and sampling requests later in this chapter.
 
-###### Note
+**Note**
 
 Throughout the rest of this chapter, you will see the `ServerSession` object accessed via the `request_context` and directly as a property of the `Context` object. These are the same object, as the top-level `session` property simply returns `ctx.request_context.session`, so you can access it whichever way you prefer.
 
@@ -5005,11 +5001,11 @@ The request’s metadata is in a plain dictionary that can be accessed via `ctx.
 
 In addition to the contextual information we’ve discussed in this section, you can also use the context object to send logs to the client, which can then decide how to deal with them.
 
-## Logging
+#### Logging
 
 In the Python MCP SDK, logging is done via the `Context` object at the top level and has a similar interface to Python’s built-in logger. You can log `debug`, `info`, `warning`, and `error` levels, and they will be sent to the client as logging message notifications, a special subclass of the `Notification` class. The full complement of RFC 5424 logging levels like `notice` and `emergency` is available only via `ctx.log()`. Example 6-5 shows how to add legacy logging capabilities to a server.
 
-###### Warning
+**Warning**
 
 The 2026-07-28 version of the MCP specification deprecated the [protocol-level logging capability (SEP-2577)](https://oreil.ly/g_0qv). Everything in this section works on connections with clients running on earlier versions of the protocol, but on current versions will emit a warning (`MCPDeprecationWarning`) when you call these methods. New servers should not use in-protocol logging and instead log with Python’s `logging` module. `MCPServer` configures a `stderr` handler at whatever level you set `log_level` to in its constructor, so logged messages inside a tool will go to the right place without the need for MCP at all.
 
@@ -5051,7 +5047,7 @@ We don’t have to log at only one level, though; we can still write all the ava
 
 This example uses all the available logging levels so you can see how they are used. If you are using the MCP Inspector to debug your server, you will be able to see all these messages and their levels in the notifications pane, since log messages are treated as notifications within MCP. In the next section, we will cover another special case of notifications: progress notifications. You will also learn about how to manually send notifications to the client.
 
-## Progress Notifications
+#### Progress Notifications
 
 *Progress notifications* are a special type of notification that allows your server to send progress updates to the client. This can be useful for long-running tool or resource operations, so that your server can inform the client of its progress. The connected client can then display this progress to the user via the host application’s UI or take another action in response to the progress update.
 
@@ -5090,11 +5086,11 @@ if __name__ == "__main__":
 
 In this example, we create a `slow_operation()` tool that accepts a number of iterations as an argument and iterates through them, sleeping for 0.1 seconds at each iteration. We also configure a report frequency that is every 10% of the total progress if the number of steps is greater than 10, and otherwise every 25% of the total progress. Then the tool reports its progress back to the client via `report_progress()` on the context object. If you run this tool in the MCP Inspector, you will see the progress reported in the notifications pane.
 
-###### Note
+**Note**
 
 In this example, we set the `progress` parameter of the `report_​progress()` method to the current step and set the optional `total` parameter to the total number of steps. If you know the total length of the operation, set the `total` parameter to that value so that the notification is explicit that `progress` is the current progress of the operation out of the reported `total` value. However, nothing is stopping you from using the `progress` parameter alone and providing the calculated progress percentage to it, but it could be confusing for the client and negatively affect how it reports the progress to the user. Instead, it’s best to omit the `total` parameter only if you do not know the total length of the operation.
 
-## Manual Primitive Notifications
+#### Manual Primitive Notifications
 
 You can also use the `Context` object to send other notifications to the client. Since the 2026-07-28 version of the MCP specification, clients have to opt in to receiving notifications by sending a `subscriptions/listen` message to the server with the change types it wants to listen to, opening a long-lived stream for only those changes it cares about. The context object provides four top-level helper functions that publish to every stream that matches its change type:
 
@@ -5169,7 +5165,7 @@ In this example, we have two prompts: `hello_prompt()` and `calculate_operation(
 
 Under the hood, the server tracks its primitives in private manager objects that maintain dictionaries of loaded prompts, tools, and resources. The public methods like `remove_prompt()` are the supported ways to modify entries in those dictionaries at runtime. If the prompt doesn’t exist, the method will raise a `ValueError`. We catch that error, log it as an error, and then return without ending execution.
 
-## Pagination
+#### Pagination
 
 *Pagination* is a server utility that is defined in the MCP specification, allowing servers to return a subset of a large response for clients to process sequentially. This follows a familiar token-based pagination pattern, where the client requests something from the server, such as a list of tools or a large external resource, and the server responds with a subset (or *page*) of the data along with a token (or *cursor*) that represents the current position in the overall response data. The client can then make the same request again and include that cursor to get the next page of data, continuing this in a loop until all the data has been retrieved, which is communicated by the lack of a cursor in the response. As you decide to implement pagination, remember that only the following operations support pagination:
 
@@ -5187,7 +5183,7 @@ In addition, only list operations support pagination. This presents a problem fo
 
 The client should get their cursor and send it back to the server for the next batch of data, so the logic to process the cursor should reside in your server. For a fixed-length list of items, the simplest cursor is the index of the next item to return.
 
-###### Note
+**Note**
 
 Pagination is purely optional to implement and in most cases is not necessary. The [pagination documentation](https://oreil.ly/iiZU0) opens with “Most servers never need this.” It is typically not necessary until your server is returning hundreds or thousands of items, which is often an antipattern to begin with, especially if you are returning a large number of tools.
 
@@ -5294,25 +5290,25 @@ Every handler receives two arguments: a `ServerRequestContext` and its typed req
 
 We use list slicing to get the subset of resources to return based on the page indices, then generate the next cursor if the `end_index` is less than the total number of resources. The function returns a `ListResourcesResult` object with the resources and next cursor, if any. There is also a `read_resource()` handler that serves the individual resources, but it’s routine so I’ve left it to the book’s [GitHub repository](https://oreil.ly/ai_agents_mcp) rather than printing it here. The `run()` function is the entry point for the server and is essentially the same as in the low-level server examples in Chapter 5. Next, we will do a 180: from providing capabilities to the client, to using capabilities provided to our server from the client.
 
-# Using Client-Provided Capabilities
+### Using Client-Provided Capabilities
 
 Clients may provide any of several capabilities to MCP servers, providing a quasi-reversal of the typical client/server relationship. These capabilities provide the server with access to different entities: the user (via elicitations), the language model (via sampling), and filesystem boundaries (via roots). Additionally, clients may send your server a cancellation request, and we will tackle how to support those in this section as well. Because clients aren’t required to support these capabilities, your server still has to navigate how to handle clients that can’t provide what it needs.
 
 In this section, you’ll request all client-provided capabilities via the SDK’s *resolver* mechanism, which declares what your tool needs and allows the SDK to refuse a call with a protocol error if the connected client doesn’t provide the needed capability. Before diving into the specifics of each capability, we’ll look at how that detection works and what to do when a client is found lacking.
 
-## Detection of Client Capabilities
+#### Detection of Client Capabilities
 
 Every client has to declare its capabilities. For pre-2026-07-28 connections, this happens during the initialization handshake when a connection is first opened between a client and server. In stateless connections, every request comes with the client’s declared capabilities, stored in the `_meta` field of the request. No matter where these capabilities originated from, your server can always access this information in the context object—specifically, in `ctx.client_capabilities`, which holds a `Client​Capa⁠bilities` object with a property for each client capability (`sampling`, `elicitation`, and `roots`), as well as the `experimental` dictionary for capabilities that are not yet a part of the spec. A simple check for sampling would look like `if ctx.cli⁠ent_​capabilities` and `ctx.client_capabilities.sampling:` with your sampling logic nested underneath.
 
 In addition, a utility function on the context object `check_client_capability()` takes a `ClientCapabilities` object describing what your server needs and returns whether the client declared all of it. That being said, you’ll rarely need to use either one. That is thanks to resolvers: when you request a capability through them and the client hasn’t declared its support for it, the call fails with a `MISSING_REQUIRED_​CLIENT_​CAPABILITY` protocol error (code `-32021`) before making a request back to the client.
 
-###### Note
+**Note**
 
 As of the 2026-07-28 spec, only clients can initiate requests to servers, and not vice versa.
 
 When the client makes a request to the server that needs a client capability like an elicitation, but the client doesn’t support elicitations, it will see that the request was invalid with an `MCPError` rather than a tool failure, and it can decide what to do next. Of course, you can and should still do manual checks for when you want to try to recover from that situation on the server side. For example, a client makes a `tool/call` request to your server that has an optional elicitation within the tool. Because it’s optional, you’ll want to manually check whether the client supports elicitations with the context object and, if not, route around the elicitation request.
 
-## Elicitations
+#### Elicitations
 
 *Elicitations* are the first client-provided resource that we will cover. Elicitations allow your server to request structured information from the application user, like name, email address, or a form with several fields of varying types. This can be used for anything that requires structured user input, like mailing list sign-ups or online purchases, but you must not request sensitive information from users. When your server requests an elicitation (typically from within a tool call), the client presents some kind of interface to the user to gather their consent and the requested information, built from a schema your server provides.
 
@@ -5322,11 +5318,11 @@ The SDK hides all this from us developers, so our code stays the same no matter 
 
 ![Diagram illustrating the process flow between User, Client, Server (SDK), and Resolver with Tool during an elicitation request and response handling.](assets/aiam_0603.png)
 
-###### Figure 6-3. An elicitation on a 2026-07-28 connection: the resolver’s question is returned from the tool call; the client collects the user’s answer and retries the call, and the SDK validates the response and injects it before the tool body runs
+*Figure 6-3. An elicitation on a 2026-07-28 connection: the resolver’s question is returned from the tool call; the client collects the user’s answer and retries the call, and the SDK validates the response and injects it before the tool body runs*
 
 If the user declines or cancels the request, the client will return a response object with the `action` property set to `"decline"` or `"cancel"`, respectively. A decline response is sent when the user explicitly rejects the elicitation request, such as by clicking a Decline or Reject button, while a cancel response is sent when the user does something that cancels the conversation, like pressing the Escape key or closing a chat dialog window or modal. You should handle these cases appropriately in your server code, whether that means gracefully ending the tool call, using default values, offering the user alternative forms to fill out, or whatever else makes sense for your application and the user’s particular response.
 
-###### Warning
+**Warning**
 
 Elicitation form schemas are a powerful way to validate user input, but the specification intentionally allows for only a subset of primitive JSON types: strings, numbers, Booleans, and enums. These are all exposed as regular Pydantic fields. All types have `type`, `title`, `description`, and `default` properties. String types also have `minLength`, `maxLength`, `pattern`, and `format` properties; number types include `minimum` and `maximum`; and enum types have `enum` with a list of string values and `enumNames` with a list of corresponding names for the enum values. The SDK renders your Pydantic model to a JSON Schema and validates it at the call side, so a nested Pydantic mode, bare list, or even a union of primitives could raise a `TypeError`.
 
@@ -5440,7 +5436,7 @@ Here we are taking advantage of Python’s structural pattern matching. This cas
 
 The first thing we do is set up the form schema for the elicitation request. This is a Pydantic model that we called `SignupInfo` with just three fields: `name` and `email`, which are required strings (and `name` also has a minimum length of 1), and `age`, an optional integer with a valid range of 0 to 150. These fields define the constraints and form labels that the client will render to the user. The elicitation is in `request_signup_info()`, a *resolver* that returns an `Elicit` object instantiated with the elicitation itself and the `SignupInfo` schema. Returning the `Elicit` object is what makes this function a resolver.
 
-###### Note
+**Note**
 
 Resolvers generalize well beyond a single question. A tool can have several resolved parameters, each with its own resolver, and a resolver’s own parameters are filled just as a tool’s are: from the tool’s arguments by name, from the context object, or from another `Resolve()`, so resolvers can depend on other resolvers. The SDK analyzes this dependency graph when the tool is registered to ensure that each resolver runs at most one time per tool call no matter how many parameters use it, and cycles or parameters the SDK can’t classify fail with an `InvalidSignature` error at startup. Be sure to avoid having multiple `Resolve()` annotations on a single parameter. A parameter gets its value from exactly one function, and if that function needs multiple inputs, they belong to the resolver’s dependencies.
 
@@ -5452,11 +5448,11 @@ Before 2026, the server initiated the connection with `ctx.elicit_url()`, but no
 
 The next action your server can take is to request sampling from the client’s language model. This opens up a whole lot of possibilities for your server, since you will potentially have the client application’s language model at your disposal.
 
-## Sampling
+#### Sampling
 
 *Sampling* is the next client-provided resource that we will cover. Sampling allows your server to request chat completions from the client application’s language model, lending your server the capability to use the client application’s language model to augment the functionality of your tools. Use cases here can be as simple as querying the language model with a hardcoded prompt to answer a question (much like a prompt primitive masquerading as a tool), or as complex as using the language model to plan a workflow out of composable functions where the output of one function isn’t needed to determine the next one to call.
 
-###### Warning
+**Warning**
 
 The 2026-07-28 revision of the MCP specification deprecated the [sampling capability (SEP-2577)](https://oreil.ly/4SL6l).The resolver form shown in our examples works with clients on both sides of the revision, but new servers should integrate only directly with an LLM provider rather than borrowing the client’s model.
 
@@ -5464,7 +5460,7 @@ When your server requests sampling, the client should trigger an HITL review pro
 
 And, just as with elicitations, we will ask through a resolver so that the SDK can pick the route for us. A rejection is returned as a failed call with a protocol error that holds the client’s message, just like the missing-capability error from earlier in the chapter, and the host application decides what its model sees.
 
-###### Note
+**Note**
 
 We covered what the client side of this looked like in Chapter 4.
 
@@ -5472,11 +5468,11 @@ If the request is approved, the client will forward the request to the language 
 
 ![A sampling request routed through a resolver. The client is expected to give the user a human-in-the-loop review before (and optionally after) invoking its language model; the SDK injects the approved result into the tool as a CreateMessageResult.](assets/aiam_0604.png)
 
-###### Figure 6-4. A sampling request routed through a resolver. The client is expected to give the user an HITL review before (and optionally after) invoking its language model; the SDK injects the approved result into the tool as a `CreateMessageResult`.
+*Figure 6-4. A sampling request routed through a resolver. The client is expected to give the user an HITL review before (and optionally after) invoking its language model; the SDK injects the approved result into the tool as a `CreateMessageResult`.*
 
 When you create a sampling request, you can also provide preferences to the client. These come in two flavors: capability priorities and model hints. *Capability priorities* allow your server to tell the client how to prioritize cost, speed, and intelligence when selecting a model. Each of these takes a float value from 0 to 1, where 0 is the lowest priority and 1 is the highest. The client can use these values to determine which model to use for the request. *Model hints* also communicate model preferences to the client but are more specific to model families. Hints are communicated as an array of JSON objects where the key is `name` and the value is any string that identifies the model family, such as `"claude-4-5-sonnet"`, or `"claude-sonnet"`, or simply `"claude"`. In the Python SDK, these are represented by a list of `ModelHint` objects that have the single property `name`. Because hints are a list, you can provide more than one hint, and they can be different model families, or increasingly broad model groupings, as we just saw.
 
-###### Note
+**Note**
 
 Remember that these hints are just a suggestion to the client. The client is not required to respect them, and if it does, it is not required to call the exact model family that you suggest. In some cases, the client may attempt to map your hints to the closest model family that it supports, or even to a different model family altogether. This is out of your control as a server developer, so you should not rely on the hints being strictly followed.
 
@@ -5565,17 +5561,17 @@ The prompt is built inside the resolver `request_math_explanation()`, which take
 
 In the `explain_math()` tool, we annotate the `explanation` parameter with `Cre⁠ate​Mes⁠sageResult` (the sampling result type) and `Resolve(request_math_explanation)`, which tells the SDK to use our resolver, route the request to the client, and inject the model’s answer before the tool runs. Once the tool does run, sampling is complete, the tool branches on the content type, returning text directly or a Base64-encoded string for image or audio content.
 
-###### Warning
+**Warning**
 
 When you parametrize prompts, just as you might do with SQL, you will want to validate the input parameters to protect against prompt injection attacks and ensure that the input is of the expected type and form. Too strict validation can negatively affect the generalizability of your tool, so you should seek to strike a balance between security and flexibility.
 
 The last client capability we will cover before moving on to client utilities is roots.
 
-## Roots
+#### Roots
 
 *Roots* have been the source of some confusion in the MCP community, which is understandable: they have a strange name, unclear use cases, and few examples that give you an intuition for how to take advantage of them. And now they’re being deprecated. But roots can be a powerful capability. They allow clients to indicate which parts, if any, of the host application’s filesystem the server may access. Confusion arises, however, because the capability is *shaped* like a security boundary, when it is really a coordination mechanism, as servers aren’t required to respect the boundaries set by roots.
 
-###### Warning
+**Warning**
 
 The 2026-07-28 revision of the MCP specification deprecated the [roots capability (SEP-2577)](https://oreil.ly/1gbpl). The resolver form shown in our examples works with clients on both sides of the revision, but new servers should take paths as tool arguments, resource URIs, or server configuration instead of using roots. If you plan to serve pre-revision clients that provide roots, you will learn how to use them here.
 
@@ -5583,7 +5579,7 @@ Roots are useful for several reasons, though. Chief among these is that they pro
 
 When you are implementing a server that supports roots, your server should be able to handle situations where roots become unavailable, respect roots during server operations, and validate paths against provided roots. Fetching the roots list is a single request, `roots/list`, which you’ll make through a resolver just as in “Elicitations” and “Sampling”. The SDK asks the client for roots once per tool call and injects the result, so your server no longer needs to maintain a root cache as in earlier protocol versions.
 
-###### Warning
+**Warning**
 
 Roots are a coordination mechanism, *not a security boundary*. Nothing enforces them: a local server is a process running with your user account’s permissions, and a malicious or buggy one can read any file those permissions allow, regardless of whatever roots the client provided. The path check in Example 6-11 is the server volunteering to behave. The real boundaries are the decision to install a server in the first place and whatever sandboxing the host applies to the processes it spawns. Some common server security measures are covered in Chapter 7.
 
@@ -5653,19 +5649,19 @@ As in the other examples, we annotate the parameter we wish to fill with the exp
 
 First, notice how the roots arrive: `request_roots()` is a resolver that returns `ListRoots()`, maintaining the pattern of the other client capabilities, and the tool’s `roots` parameter gets the client’s answer to the SDK before the tool is even called. Our tool `count_files()` takes a `file_path` string input, the resolved roots, and the context object. We build a list of root URIs for convenient access, which are Pydantic `FileUrl` objects, so their filesystem paths are available through their `.path` attributes.
 
-###### Note
+**Note**
 
 To see more examples of file manipulation in an MCP server, the MCP repo has an example [filesystem server](https://oreil.ly/rOPmo) that you can use as a reference.
 
 We resolve the requested path of the `file_path` parameter first: `Path.resolve()` normalizes any `..` segments and follows symlinks, so the check after path resolution operates on the path’s true location. Then, for each root, we convert their URI into a filesystem path. `Root.uri` is a Pydantic `FileURL` that guarantees the `file://` scheme, but its `.path` attribute is a percent-encoded URL path, not an operating system path, so we pass it into `url2pathname()` to decode it and also handle Windows-style drive-letter paths. Then, `is_relative_to()` asks whether the path actually lives inside the root. Unlike a string prefix check, it can’t be fooled by a sibling directory that happens to share the prefix, the way `/home/kyle-evil` starts with `/home/kyle`.
 
-###### Warning
+**Warning**
 
 The Python MCP SDK doesn’t currently provide a way for servers to access remote files or directories on a client machine, so most servers that do file manipulation can do so only on the machines they are being run from.
 
 Next, you will learn about the final kind of request, one that isn’t quite a client-provided capability but is still sent mostly by clients.
 
-## Request Cancellation
+#### Request Cancellation
 
 *Request cancellation* allows your user to cancel long-running operations, like tool calls that are taking too long to complete. The way a cancellation reaches your server depends, again, on which side of the 2026-07-28 MCP specification revision you’re operating with. On pre-revision connections, cancellation is a type of notification, specifically `notifications/cancelled`, that the client sends with the request ID that it wasn’t to cancel. Post-revision, this is the only surviving client-to-server notification.
 
@@ -5740,7 +5736,7 @@ First, we create the notification handler `handle_cancelled_notification()`, whi
 
 Since cancellations arrive in the tool as raised exceptions, the whole loop is in a `try` block that catches `anyio.get_cancelled_exc_class()`, which is what gets raised when a task is cancelled. The `except` block just logs the cancellation and reraises the exception. This will trigger no matter how the job is cancelled, no matter which transport, and no matter which version of the protocol you’re on. We build the handler so that when we do get a notification, we can log extra information as a consequence of the notification.
 
-# Summary
+### Summary
 
 In this chapter, you learned about some of the advanced capabilities of MCP servers, specifically, server utilities and client-provided capabilities. You learned how to use server utilities like completions to provide autocompletion suggestions to your users; use the `Context` object to access information about the server instance, the current session, and the current request; notify clients of changes to primitives on the server; use pagination to return a subset of a large responses in pages to the client; and use progress notifications to send progress reports to the client.
 
@@ -5750,7 +5746,7 @@ In the next chapter, we will discuss practical considerations for creating and s
 
 <sup>1</sup> Arcade, which developed URL elicitation with Anthropic and the MCP community, describes the authorization problem it solves in [“MCP Grows Up: The Spec That Makes AI Agents Real”](https://oreil.ly/PbZXC).
 
-# Chapter 7. Testing, Securing, and Sharing Your MCP Server
+## Chapter 7. Testing, Securing, and Sharing Your MCP Server
 
 You’ve built your server. It provides tools, prompts, and resources to client applications. It supports a bevy of client-provided capabilities like sampling, elicitations, and roots, along with utilities to make your life and your users’ lives easier, like logging, notifications, and pagination. What’s next? Your work is not yet done. As with any other software project, you still need to test your server code, evaluate its performance, secure it, and finally share it with the world.
 
@@ -5758,7 +5754,7 @@ You’ve built your server. It provides tools, prompts, and resources to client 
 
 *Evaluations* are endemic to the world of machine learning. Outside of generative AI, evaluations happen in the context of model training. Within generative AI, evaluations involve anticipating user prompts and evaluating the results of those prompts against expected outcomes, including tool choice, tool execution and results, prompt results, guardrail performance, and more. Some of these evaluations are not relevant to MCP servers, but enough are that they are worth covering here.
 
-###### Note
+**Note**
 
 LLM evaluation is a complex discipline unto itself. This book will only touch on parts that are relevant to tool development and how they relate to MCP servers. Hamel Husain and Shreya Shankar teach a popular cohort-based course on LLM evaluation on the Maven platform and have written a book on the subject, [*Evals for AI Engineers*](https://learning.oreilly.com/library/view/evals-for-ai/9798341660717/) (O’Reilly, 2026).
 
@@ -5768,7 +5764,7 @@ This is a complex issue that is not yet fully solved, but we can drastically imp
 
 MCP servers can be shared in a variety of ways, from simply sharing the code with integration instructions on GitHub to deploying your server to a remote server and making it safely accessible to potentially millions of users. This chapter covers all these topics in detail in order to equip you with the knowledge to build production-ready MCP servers that are secure, performant, and easy to use.
 
-# Testing Your Server
+### Testing Your Server
 
 When writing your server, you will want to test it thoroughly. Well, if you’re like me, you won’t literally *want to*, but unfortunately it is necessary and will save you a lot of headaches in the long run. This section focuses on testing the correctness of the code you have written for your server, while the following section covers evaluating performance when interacting with models.
 
@@ -5776,7 +5772,7 @@ Here, the standard testing tools and techniques apply: unit testing for individu
 
 <aside class="less_space pagebreak-before" data-type="sidebar" epub:type="sidebar">
 
-# What Do I Actually Need to Test?
+### What Do I Actually Need to Test?
 
 A near-constant question in software development is “Do I even need to test this?” The answer depends heavily on your situation. Are you building a server for a fun side project? Then you probably don’t need (or want) 100% unit test coverage or a full suite of automated end-to-end tests. If you’re building a server to be used by large enterprises with strict compliance standards or are handling sensitive data or critical operations, on the other hand, then you probably want to err on the side of over-testing.
 
@@ -5784,7 +5780,7 @@ A big gap exists between these two extremes, and within that spectrum you may ch
 
 </aside>
 
-## Debugging During Development with MCP Inspector
+#### Debugging During Development with MCP Inspector
 
 When you are developing a server, MCP Inspector might be the tool you use the most. We used it extensively in Chapters 4 and 5 while building MCP servers to interact with the server and inspect tool calls, resources, prompts, notifications, logging, and much more. MCP Inspector is a powerful testing tool: it is a nearly fully featured MCP client that allows you to manually trigger your server’s functions and inspect the results. Since we discussed the practical aspects of MCP Inspector in Chapter 5, we won’t cover it in detail here. Instead, we will focus on using it to test your server’s behavior and ensure that it is working as expected.
 
@@ -5792,7 +5788,7 @@ Figure 7-1 shows the Inspector’s main menu and describes the navigation panel
 
 ![Screenshot of MCP Inspector's main menu showing the primitive and utility views across the top.](assets/aiam_0701.png)
 
-###### Figure 7-1. The main menu of MCP Inspector, with the primitive and utility views across the top
+*Figure 7-1. The main menu of MCP Inspector, with the primitive and utility views across the top*
 
 MCP Inspector is a powerful tool and excellent choice for first-line server testing and debugging. It is also easy to incorporate new changes to your server: just hit the connection switch in the Servers panel and the latest version of your server will be loaded and ready to test. In addition to working with the primitives, the Inspector allows you to view and accept or deny sampling requests during a tool call, displaying both the request object and the resulting model call.
 
@@ -5802,7 +5798,7 @@ When testing your server, you should review the MCP documentation for the sugges
 
 ![Screenshot of MCP Inspector interface displaying a sampling request, showing details for method configuration and model response.](assets/aiam_0702.png)
 
-###### Figure 7-2. MCP Inspector showing a sampling request in progress along with the request metadata
+*Figure 7-2. MCP Inspector showing a sampling request in progress along with the request metadata*
 
 While you are probably familiar with at least some techniques for manually testing the code you write, every subdiscipline has its own tools and techniques that can take some time to master. This is also true for developing MCP servers. To get familiar with the development and debugging workflow for MCP servers with MCP Inspector, we will build off of the debugging workflow suggested in the [MCP Inspector documentation](https://oreil.ly/va1eV) and create a step-by-step workflow for debugging and testing your server while you develop it. If we think about how we’ve developed our small example servers thus far, we can break the development and testing workflow roughly into the following steps:
 
@@ -5836,7 +5832,7 @@ Use the appropriate view for the server functionality you’re building, and ins
 
 Focus on ensuring that the happy path works as expected. Then, you can move on to testing edge cases, expected failure points, notifications, logs, and anything else that is appropriate for the type of server you’re building (see “What Do I Actually Need to Test?”). Then, for the next feature or behavior, repeat this full process. Once you’ve built and tested each feature, you can move on to testing your deployment process and the deployed server itself.
 
-###### Tip
+**Tip**
 
 In MCP Inspector, it’s not always obvious that the displayed JSON object is truncated in some way, especially when it comes to long strings. The MCP Inspector uses ellipses (…​) to indicate that a field value is truncated, but for truncated string values, the ellipsis will appear within the double quotes of the string, appearing as part of the string itself. If you see this, you can click in the general area of the ellipsis to display the full field value.
 
@@ -5844,19 +5840,19 @@ Using the development and testing workflow described, you can more rapidly itera
 
 ![Diagram showing the Inspector-driven development loop, illustrating a step-by-step process from building a skeleton server to testing individual functions and handling edge cases, culminating in deployment testing.](assets/aiam_0703.png)
 
-###### Figure 7-3. In the Inspector-driven development loop, build a connectable skeleton, then implement and test one function at a time—the happy path in the Inspector, then edge and failure cases
+*Figure 7-3. In the Inspector-driven development loop, build a connectable skeleton, then implement and test one function at a time—the happy path in the Inspector, then edge and failure cases*
 
 There is still more to cover, however. While specialized debugging and testing tools for MCP servers exist, like MCP Inspector, these are manual and time-consuming. We can automate some of this testing process by writing unit tests, which will focus on the logic in each function only, and automated integration tests, which will test the interactions between your server, its clients, and its external dependencies.
 
 <aside class="less_space pagebreak-before" data-type="sidebar" epub:type="sidebar">
 
-# Integration Testing with Claude Desktop
+### Integration Testing with Claude Desktop
 
 You can also do integration testing with Claude Desktop which, given its popularity, is a likely candidate for the client your users will use to interact with your server. This makes it a good tool for integration testing your server with a real-world MCP client and working model calls. Beyond its popularity, Claude Desktop works well as an integration testing tool because it’s a general-purpose chat application with minimal alterations to the system prompt, allowing you to test your server’s behavior with an actual application but little else between you and your server. Claude Desktop also writes detailed metadata logs of its chat sessions, including server connections, message passing, runtime errors, and more.
 
 </aside>
 
-## Testing Your MCP Server, Automated
+#### Testing Your MCP Server, Automated
 
 Automated testing usually involves writing tests in code that can be run automatically to verify the correctness of the server’s behavior. While there are many types of automated testing, the most common ones are unit and integration tests. Unit testing MCP servers isn’t much different from unit testing any other code. You’ll use the same tools (like pytest) and techniques (like mocking outside dependencies and creating test fixtures), use the same metrics (like test coverage), and cover both the code’s happy path and any potential failure cases. Mocking is important here, because servers often rely on many external dependencies, especially if they are sending requests to connected clients alongside the more common dependencies like databases and APIs.
 
@@ -5866,13 +5862,13 @@ You can also write more widely scoped automated tests with a simple MCP client t
 
 Arguably, the most important test is a kind of end-to-end test that is front and center in the world of machine learning and especially generative AI: *evaluations*. Evaluations are a way to assess the behavior of models, and for the MCP server developer, they provide insights into how your server is utilized by different models, the quality of your documentation and naming scheme for your primitives (especially your tools), and more.
 
-# Performing Evaluations
+### Performing Evaluations
 
 If you come from a machine learning background, you might be familiar with evaluations as a way to assess the performance of a trained model. If you don’t, when traditional machine learning models are trained, a portion of the total data is held back from the training process and then used after training to assess the model’s performance via metrics like accuracy, precision, recall, F1 score, and more. Often, these results are compared against other versions of the model or against a baseline model to decide whether the model should be deployed. This process allows you to iteratively improve the model’s performance over time. In generative AI, however, we aren’t typically training several versions of an LLM to compare against one another, but evaluations still have an important role to play.
 
 Instead of allowing us to iterate on the model itself to improve its performance, evaluations in generative AI allow us to iterate on our prompts (including tool names and descriptions) by allowing us to test them against a variety of models for accuracy, correctness, output formats, tool choice accuracy, cost, and more. You can even use an LLM to evaluate the output of your prompts against a rubric you develop or against predefined metrics like answer relevance or factuality. Whether you write your own evaluations or use a tool to create evaluation prompts and view the results, it is important to properly scope your evaluations.
 
-## Evaluations in the Context of MCP Servers
+#### Evaluations in the Context of MCP Servers
 
 Evaluations are typically used by developers of intelligent and agentic applications to assess their overall performance. As an MCP server developer, you have little control over how agent applications will use your server, so the utility of evaluations is somewhat limited and dependent on what your server provides to its users. Across all the features an MCP server can provide to client applications, a few key areas are worth running evaluations on to some degree: prompts, tool use, and sampling (for legacy servers still supporting it).
 
@@ -5882,7 +5878,7 @@ You can improve on this by creating a rubric for the response and using another 
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Evaluation Checklist
+### Evaluation Checklist
 
 Choosing which metrics to evaluate for your project can be overwhelming, especially as you’re still building it. Here is a checklist of what I consider to be essentials for MCP servers, depending on the primitives you provide:
 
@@ -5908,7 +5904,7 @@ You can also use evaluations to test your tools in a more end-to-end fashion. Yo
 
 Some evaluation tools, like [Promptfoo](https://promptfoo.dev), include built-in tests to ensure that valid tool calls are being made. As with prompts, you should also run your tests against several models to get a better idea of the cost-performance curve for your tools. These tests won’t be as precise as those on your prompts, but they can give you a good intuition for how your tools could perform in the real world while forcing you to think deeply about how users might use what your server provides. If your tools utilize sampling requests, you can also directly evaluate the sampling prompts, just as you would an MCP server prompt.
 
-## Evaluations in Practice
+#### Evaluations in Practice
 
 What would running evaluations on a server look like in practice? This will depend largely on two factors: what you’re evaluating and how much return on investment you’ll get from evaluations. If you’re building a small server for a side project, or one that is available only locally to the client that uses it, you may decide that evaluations are not worth the time and effort, and you wouldn’t be wrong, strictly speaking. Now, if you’re building a remotely accessed server that handles sensitive data or critical operations, investing time in building evaluations becomes a no-brainer. But still, as a server developer, evaluations are quite limited.
 
@@ -5916,7 +5912,7 @@ The simplest aspect to evaluate are your prompts, whether these are prompts that
 
 If you provide many prompts, however, this quickly becomes impractical. It also has limited utility for getting a more general sense of how any prompt performs per model. You will get slightly different responses from the same model with the same prompt, and a good evaluation tool will allow you to easily run your prompts against each model as many times as you’d like and provide summary statistics on the results. To do so, you’ll need an automated way to evaluate the correctness of the response, using any of the techniques described earlier.
 
-###### Note
+**Note**
 
 The act of exploring where your prompts fail and refining them to reduce failures is referred to as *error analysis*. Hamel Husain’s [“A Field Guide to Rapidly Improving AI Products”](https://oreil.ly/1oub4) is an in-depth guide on using error analysis for end-to-end AI products, but its principles can be applied to evaluating MCP server prompts as well.
 
@@ -5944,7 +5940,7 @@ Naturally, you will also need expected results to judge against. Once you have y
 
 If your API provides cost or token consumption metrics, you can also report on those. The potentially significant downside to this approach is that you will also have to write (and debug) these test conditions rather than having them built into your evaluation tool. Anthropic recommends this approach in a [blog post](https://oreil.ly/FUiLU). In Example 7-1, you’ll see a simple test script that loops through prompt-tool pairs, calls the model with each one, and detects whether the model calls the correct tool. The script then calculates a tool-call accuracy score based on the number of correct tool calls divided by the total number of prompts.
 
-###### Note
+**Note**
 
 This script is a partial example. For the full code, see the [book’s code repository](https://oreil.ly/ai_agents_mcp).
 
@@ -5997,17 +5993,17 @@ This can allow you to focus on writing evaluation tasks rather than directly bui
 
 While evaluations are useful for ensuring that your server tools and prompts work as expected, they alone can’t ensure your server’s security. You will have to take various defensive measures to keep your users safe and your server secure. We’ll dig into these measures and what they guard against in the next section.
 
-# Keeping Your Server Secure
+### Keeping Your Server Secure
 
 LLMs are powerful tools, but the ability to interact with them by using highly variable natural language prompts explodes the attack surface for the models themselves as well as any applications built on top of them, including agents. This means that there are nearly infinite ways to attack and exploit these systems, and so for many attacks, it’s not a matter of detecting all possible permutations of the attack, but designing your agentic applications, including your MCP servers, such that these attacks can’t be successful.
 
 To understand how to secure your servers, understanding common vulnerabilities and their potential mitigations is key. Once we have developed a basic intuition for these vulnerabilities, we will zoom out to more general security techniques and principles that you can apply to your servers to keep them secure and your users safe. If you’ve implemented secure multitenant systems previously, these points will be familiar to you, including OAuth, the principle of least privilege, HITL, observability, sandboxing, and more. Finally, we will wrap these up with a few conceptual frameworks that will guide you in designing and building secure MCP servers and, more generally, AI agents.
 
-## A Taxonomy of Vulnerabilities
+#### A Taxonomy of Vulnerabilities
 
 Let’s first take a rough inventory of common vulnerabilities and how we can address them. First, we’ll start with vulnerabilities that are not new to the software development work (such as SQL injection and command injections) but are still relevant to MCP server development. Then we will move on to vulnerabilities that have arisen because of the unique properties of LLMs and MCP. This list is not exhaustive and focuses only on vulnerabilities that can directly affect MCP servers. Still more vulnerabilities exist for agentic applications that use MCP, but we will cover those in Chapter 9.
 
-### Injection vulnerabilities
+##### Injection vulnerabilities
 
 Injection vulnerabilities include SQL injection, command injection, and prompt injection. In *SQL injection*, a user injects arbitrary SQL commands into a database query, which can lead to data exfiltration, exposure of sensitive data, data corruption, and even total system compromise. This vulnerability has been around for decades, with the first known written mention of the exploit published in [*Phrack Magazine* by Jeff Forristal in 1998](https://oreil.ly/nOt_p). SQL injection was originally exploited in web applications with unsecured forms that allowed users to input text that was used by the application’s backend in a SQL query. These queries used string interpolation to insert the user’s input into the query, and so malicious actors could include a `'` to break out of the string and then include any SQL command they wanted.
 
@@ -6015,7 +6011,7 @@ Injection vulnerabilities include SQL injection, command injection, and prompt i
 
 *Prompt injection* is a common attack vector for LLMs and agentic applications. Prompt injection borrows its name from SQL injection, but instead of injecting SQL commands into a valid database query, prompt injection allows a user to inject arbitrary text into a model’s system prompt. This can lead to a variety of outcomes, similar to those of SQL injection, including remote code execution, data exfiltration, and more. Prompt injection works because both ends of a tool call (on one end, the tool name, description, and parameters, and on the other, tool results) are loaded into the calling model’s context and have the potential to be used as a prompt by the model.
 
-###### Note
+**Note**
 
 Prompt injection is an often-muddied term. Here, we use *prompt injection* to refer to the ability of a user to override a model’s behavior by using a user prompt to override a model’s system prompt or other prompts in a prompt chain. This is separate from *jailbreaking* a model, which is sometimes incorrectly referred to as prompt injection and refers to bypassing a model’s built-in safety guardrails.
 
@@ -6045,15 +6041,15 @@ You can use several techniques to defend against these exploits:
 
 Ideally, you will combine both code-level defenses like input sanitization and allowlists with architectural defenses like sandboxing and defining file and table permissions for your tools.
 
-### Access control vulnerabilities
+##### Access control vulnerabilities
 
 Another common web security vulnerability that can affect your remote MCP server is a lack of access control. If your server is remotely accessible, it is most likely a multitenant system.Therefore, you will have to ensure that you have access control at the level of objects that your tools and server access such that user A can’t access objects that belong to user B, and vice versa. You may also need to maintain access control at the function or tool level, especially if your server provides segregated tool access like a paid tier or admin-scoped tools. Access control for remote servers is a complex topic, but much of it can be handled via declarative policies, role permissions, and access gateways.
 
-### DoS/DDoS vulnerabilities
+##### DoS/DDoS vulnerabilities
 
 *Denial-of-service* and *distributed-denial-of-service* (DoS/DDoS) attacks are another common vulnerability that can affect your remote server. These attacks occur when a malicious actor sends a large number of requests to your server, either from a single node (DoS) or from many, often compromised nodes (DDoS). These attacks can overwhelm your server’s resources, causing it to become unresponsive or even crash. These attacks can be prevented by implementing rate limiting, request throttling, and other techniques to head these attacks off at the pass.
 
-### Token pass-through
+##### Token pass-through
 
 *Token pass-through* is an attack vector (as opposed to an attack in and of itself). In this approach, an MCP server passes authorization tokens from MCP clients to third-party services that the server is providing access to without validating the token. Passing authorization tokens that weren’t issued by the server’s authorization server (AS) from clients to servers is expressly forbidden in the [MCP authorization specification](https://oreil.ly/eDYO5), but there isn’t any technical mechanism to prevent it.
 
@@ -6063,7 +6059,7 @@ More importantly, if a server passes tokens without any validation, attackers ca
 
 Ideally, your server will have its own tokens that it can use to access third-party services needed to do its job, which keeps strong responsibility boundaries between the client and server. If you absolutely must use client-provided authorization tokens, you should at least validate the token and its scope to prevent malicious actors from gaining inappropriate access to third-party services or user data.
 
-### Confused deputy
+##### Confused deputy
 
 The *confused deputy problem* is an attack vector that predates MCP and LLMs but is still relevant today. In this attack, a system with privileges is tricked by one with fewer privileges into performing actions on behalf of it while using the privileges of the more privileged system. Some common examples of these attacks include cross-site scripting (XSS) and cross-site request forgery (CSRF).
 
@@ -6073,7 +6069,7 @@ This allows an attacker to set up a malicious link to the user that hijacks the 
 
 ![Diagram illustrating the steps of the confused deputy attack, showing how an attacker can leverage a static client ID to bypass user consent and obtain authorization tokens, leading to unauthorized access to a third-party service.](assets/aiam_0704.png)
 
-###### Figure 7-4. A sequence diagram of the confused deputy problem
+*Figure 7-4. A sequence diagram of the confused deputy problem*
 
 Luckily, though, this can be mitigated with a few changes. The first is to remove the single static client ID and instead use per-user client IDs, triggering a consent flow for each user with your MCP server and securely storing the consent decisions and allowing your server to enforce user boundaries. Once approved (or if a lookup has determined that consent has already been granted), your server can proceed to use a static client ID for the third-party service. This means that your server must display a consent UI to the user that displays the requesting client’s name, the requested API scope or scopes, and the redirect URI where tokens will be sent. This page also needs to implement proper protections against CSRF and clickjacking attacks.
 
@@ -6081,19 +6077,19 @@ You also will need to validate redirect URIs in authorization requests against a
 
 If there is one theme in all of these vulnerabilities and mitigations, it is the importance of architectural approaches to security. While code-level mitigations are important and are an essential part of your toolkit when it comes to securing your server, they do have limitations and weaknesses, especially when it comes to LLMs where the attack surface spans the space of human language. Beyond targeted code-based mitigations, let’s look at some of the architectural and process-based approaches to security that can help you secure your server.
 
-## Architectural Approaches to Security
+#### Architectural Approaches to Security
 
 Many of the techniques and systems we will discuss here are likely to be familiar to you, either as a software developer or as a user of software. In this section, we will group them by layers, starting with the foundation of your infrastructure, then moving on to access control, and finally operational controls. While this isn’t a strict hierarchy, it is a useful way to think about how to layer security systems into your server.
 
 You also may be wondering whether these layers apply to your server at all. Does a local MCP server need OAuth? No, probably not, just like a remote server doesn’t need additional sandboxing. But a local server absolutely does need to be sandboxed to safeguard the host system from the potential damage that can be caused by a rogue tool call. As we dig into the techniques in each layer, you will see how they apply to your specific use case.
 
-### Layer 1: Infrastructure foundations
+##### Layer 1: Infrastructure foundations
 
 The first layer of security is really the foundation of your infrastructure. First, we will look at sandboxing, which we’ve discussed throughout this chapter but never really defined. *Sandboxing* is the process of isolating an application from the host system and other applications, preventing it from accessing or modifying the host system’s resources. This is critical for both local and remote MCP servers, although remote servers are essentially sandboxed by default when they’re deployed to a dedicated server. Local servers, on the other hand, are not.
 
 You can sandbox your server in numerous ways if it’s to be run locally, including using container systems like Docker or full virtual machines like VirtualBox to run your server in an isolated environment. While your users can set up your server in a container or virtual machine themselves, you can also provide them with a Dockerfile and instructions to build and run the server that way. All you need to do is create a file in the project root called *Dockerfile* that defines the container’s environment and dependencies. Example 7-2 is a minimal example that works with the local MCP servers we built in the previous chapters.
 
-##### Example 7-2. Minimal Dockerfile for a local MCP server
+###### Example 7-2. Minimal Dockerfile for a local MCP server
 
 ```
 FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim 
@@ -6121,7 +6117,7 @@ docker run -i my-mcp-server
 
 There are also a number of ways to set environment variables in a container if you wish to do so. Either you can set them in the Dockerfile via the `ENV` command, or users can set them when running the container with the `-e` flag. More commonly, for user-set environment variables, your user will set them in the `StdioServer​Parame⁠ters` object in their own client code where they will connect to the server. Continuing with the `my-mcp-server` example, an `StdioServer​Parame⁠ters` object would look like Example 7-3 on the client side.
 
-##### Example 7-3. `StdioServerParameters` object for connecting to a containerized MCP server
+###### Example 7-3. `StdioServerParameters` object for connecting to a containerized MCP server
 
 ```
 from mcp.client.stdio import StdioServerParameters
@@ -6143,7 +6139,7 @@ This server parameters object looks a bit different from the ones we’ve seen p
 
 You can also use the Streamable HTTP transport in your server, and even if the server is running locally to the user in a container, they can still connect to it with that transport. To run the server, the user would need to run the container with `docker run -p 8000:8000 my-mcp-server` and then connect to it with the client code in Example 7-4.
 
-##### Example 7-4. Client code for connecting to a local containerized MCP server with Streamable HTTP
+###### Example 7-4. Client code for connecting to a local containerized MCP server with Streamable HTTP
 
 ```
 from mcp.client.session import ClientSession
@@ -6162,7 +6158,7 @@ async def main():
 
 With this technique, the client will connect to the already running server, assuming it’s running on port 8000, using the `streamable_http_client` context manager. Your users can also use the client as a regular object, as shown in Chapter 3. In “Sharing Your Server”, you will learn more about how to build, containerize, and deploy your server.
 
-###### Note
+**Note**
 
 While it is best that you, the server developer, create the tools for your users to use your server in a container, many MCP servers do not include them out of the box. In such cases, Docker provides an [MCP Toolkit](https://oreil.ly/pgi_Z) that can containerize any MCP server and run any number of them inside a gateway that clients can access. Along with MCP Toolkit, Docker provides an MCP server catalog of vetted server images built and signed by Docker.
 
@@ -6170,7 +6166,7 @@ With this, you can ensure that your locally running MCP servers are sandboxed an
 
 Dedicated servers have other issues to consider, however. A single server process is likely serving many users (MCP clients), and so you need to implement some level of access control to ensure that each user has only the access they need to perform their tasks.
 
-### Layer 2: Access control
+##### Layer 2: Access control
 
 The next layer of security is access control. This layer defines how you limit who can access your server and resources and shape how they can access them, and at its core is the *principle of least privilege*. This states that any user or system should have the bare minimum of access necessary to do their authorized tasks. This is a fundamental security principle that should be applied to any system you build, as it reduces the venues of compromise from malware, malicious users, and other threats. All the tools we will discuss can help you implement this principle by helping you minimize access to your server and its resources. Because we are largely talking about limiting user access to our servers, this layer is particularly important for remote MCP servers.
 
@@ -6180,7 +6176,7 @@ Your server’s part of the bargain is checking those tokens, and in the MCP Pyt
 
 In Example 7-5, we will create a simple MCP RS with `TokenVerifier` and `AuthSet⁠tings` objects and then pass them into the instantiated MCP server.
 
-##### Example 7-5. An MCP RS implementation
+###### Example 7-5. An MCP RS implementation
 
 ```
 from mcp.server.auth.provider import AccessToken, TokenVerifier
@@ -6236,7 +6232,7 @@ So how do we apply this to MCP servers? One way is to use an *MCP gateway*. This
 
 Gateways are great for large-scale deployments with multiple servers or a cluster of servers, and can handle and centralize many of the security concerns of individual MCP servers for a cluster of servers. However, without the next layer, operational controls, you will have little visibility into what is happening on your servers and being proactive about security.
 
-### Layer 3: Operational controls
+##### Layer 3: Operational controls
 
 Operational controls are the final layer of this security model. Numerous tools and techniques can help you implement these controls, but this section focuses on some of the most impactful ones: observability, supply-chain management, and HITL monitoring.
 
@@ -6262,13 +6258,13 @@ Table 7-1. Security techniques and tools, by layer and deployment type {#securit
 
 This layer-based approach is one way to think about security for your server, but it isn’t the only one. Understanding security through the lenses of different frameworks and principles can help you design and build more secure MCP servers specifically and software generally.
 
-## Security Frameworks
+#### Security Frameworks
 
 As people have used LLMs, agents, and MCP more and more, a number of attacks, best practices, and frameworks have emerged to help the community understand how to safely channel the power of this new kind of software. In “Architectural Approaches to Security”, we introduced a layer-based approach to MCP server security and the tools and techniques that existed at each layer. In this section, we will discuss two more security frameworks that can help you design and build more secure MCP servers.
 
 The first is Simon Willison’s [Lethal Trifecta framework](https://oreil.ly/10dPK) for guarding against prompt injection, which defines specific capabilities of agent tools and agents themselves that increase the risk of private data exposure via malicious prompts.
 
-### The Lethal Trifecta
+##### The Lethal Trifecta
 
 The *Lethal Trifecta* is a group of three capabilities that, when used together, make it easy for an attacker to use a malicious prompt to access sensitive data or perform destructive actions.
 
@@ -6292,7 +6288,7 @@ Sometimes, however, that can’t be avoided. For example, in 2025 an attack on t
 
 The prompt instructed the agent to update the code with this private data (ability to communicate with third parties) on the repo, which it dutifully did, exposing the private projects to the world. An MCP server like GitHub’s can’t directly address the Lethal Trifecta: you’ll lose significant and desired functionality if you completely remove all the tools that belong to any one of the individual capabilities.
 
-###### Note
+**Note**
 
 The GitHub MCP server attack was an example of the Lethal Trifecta in action. You can see the [demonstration PR on GitHub](https://oreil.ly/72wVa) to get an understanding of what a malicious prompt can look like.
 
@@ -6304,13 +6300,13 @@ Docker also presents other mitigations that follow our layer framework. For exam
 
 This is because OAuth tokens can be scoped to a single repository, taking another approach to removing the “access to private data” capability, and the credentials can be revoked instantly if needed. OAuth also helps us at layer 3, because OAuth events can be logged and monitored to detect suspicious activity, fulfilling the observability aspect of the layer.
 
-### MCP Colors
+##### MCP Colors
 
 Inspired by the Lethal Trifecta is Tim Kellogg’s [MCP Colors framework](https://oreil.ly/oc6sk) for determining which tools can safely be used together in an agent. While you won’t use this framework directly when developing your server, the principles can help guide your decisions about how you build and design your tools to be used by agents. While it focuses even more on agent development and use than the Lethal Trifecta, its lessons and practices can be applied to individual MCP servers as well.
 
 The framework uses two colors: *red* for tools that handle untrusted content and *blue* for tools that do what Tim calls “critical actions.” Think of this label as a more general version of the data exfiltration capability in the Lethal Trifecta framework; it refers to actions that a tool may take that you have to be extra careful about because they could lead to data exfiltration, privilege escalation, or other harmful actions. These include actions that are normally innocuous but could be dangerous if used by a malicious agent to access private data, like emailing specific users or deleting calendar events.
 
-###### Note
+**Note**
 
 The absence of a color that corresponds to the “access to private data” capability is conspicuous. It isn’t included in this framework because all data is considered private by default. This simplifies the analysis the framework helps with while maintaining a highly defensive posture toward all data.
 
@@ -6320,11 +6316,11 @@ The true power of MCP Colors lies in this analysis practice. It forces you to th
 
 As the technology and use patterns evolve, these frameworks likely will as well. But they provide not only several ways to analyze your server’s security posture today, but also a foundation for thinking about MCP server security in a structured way that is evergreen.
 
-###### Tip
+**Tip**
 
 If you’re building for a regulated environment like banking, healthcare, or government, this chapter is just a foundation. For MCP-specific security guidance, start with the specification’s own [security best practices](https://oreil.ly/ixGTJ). For the broader agentic attack surface, the [OWASP GenAI Security Project](https://genai.owasp.org) (particularly its Agentic AI threat guide) and [MITRE ATLAS](https://atlas.mitre.org) are the emerging standard references. For governance and audit, your compliance team will map against the [NIST AI Risk Management Framework](https://oreil.ly/OnZnk) and ISO/IEC 42001, alongside whatever your industry’s regulator already requires of any system touching its data.
 
-# Sharing Your Server
+### Sharing Your Server
 
 Now that you’ve tested and secured your server, you’re ready to share it with the world. Here, we will briefly discuss some of the more common ways to deliver your server to your users. You have various options, whether you intend on your server being used locally or remotely. For local deployments, it’s typically enough to share your server code in a public repository with instructions on how to add it to *mcp.json*, Claude Desktop, Claude Code, and any other clients you want to specifically call out.
 
@@ -6338,7 +6334,7 @@ The flipside is that you may not be able to support the older clients’ feature
 
 Example 7-6 shows how a remote-only MCP server sets up the Streamable HTTP transport to accept incoming requests from remote clients.
 
-##### Example 7-6. Initial setup for remote deployments
+#### Example 7-6. Initial setup for remote deployments
 
 ```
 """
@@ -6368,7 +6364,7 @@ You can also use Asynchronous Server Gateway Interface (ASGI) frameworks like St
 
 If you have a single server you’re mounting, you can mount it as `"/"`, but if you want to support multiple servers, you’ll need to set individual paths for each one. Example 7-7 shows how to mount a single server with Starlette.
 
-##### Example 7-7. Mounting an MCP server in Starlette
+#### Example 7-7. Mounting an MCP server in Starlette
 
 ```
 """
@@ -6422,7 +6418,7 @@ In this example, we set up a function called `lifespan()` that manages the MCP s
 
 From there, you can go on to host your MCP server on your favorite cloud platform or server. Before deploying it, you should review your service provider’s instructions on hosting ASGI applications. Often you will need to containerize the server and build an image for it, then upload that image to a container registry like Docker Hub or AWS Elastic Container Registry (ECR) for deployment. Example 7-8 provides a simple Dockerfile for a remote Python MCP server using Starlette.
 
-##### Example 7-8. Dockerfile for a remote Python MCP server using Starlette
+#### Example 7-8. Dockerfile for a remote Python MCP server using Starlette
 
 ```
 FROM python:3.13-slim
@@ -6451,13 +6447,13 @@ To publish to the registry, your server will need to be registered and published
 
 Then, you will have to verify the ownership of your server package by including a string in the package *README* (which you can hide in a comment so that it doesn’t show up in the PyPI project description) of the form `mcp-name:` *`your_mcp_name`* where *`your_mcp_name`* is the name of your server as described in your *server.json* file. Next, use `mcp-publisher` to log in to the registry, which currently accepts login via GitHub OAuth with `mcp-publisher login github`. Once logged in, you will use `mcp-publisher publish` to actually publish your server to the registry and then verify it by calling the registry API’s search endpoint: *https://registry.model​con⁠text​protocol.io/v0.1/servers?search=`your_mcp_name`*.
 
-# Summary
+### Summary
 
 In this chapter, we discussed the back half of the MCP server development lifecycle: testing, securing, and sharing your server with the world. You learned how to test and debug your server with MCP Inspector along with other more traditional testing techniques like unit and integration tests. You learned which evaluations are relevant to MCP servers and how to run them, and then dove deep into MCP server security, where we talked about common vulnerabilities, techniques for mitigating them, and frameworks for approaching MCP server security architecturally.
 
 Finally, you learned about the myriad of ways to share your new, tested, and secure MCP server with the world, from GitHub and MCPBs for local stdio deployments to remote deployments using ASGI frameworks like Starlette and containerization software like Docker. Next, we will talk about the final piece of the MCP core: transports. We’ve talked about how to connect to them from your client applications in Chapter 3 and how to receive connections from them in your server in this chapter. We will dig into what they are and what they do so that you can better understand how clients and servers communicate with each other.
 
-# Chapter 8. Connecting Clients and Servers: MCP Transports
+## Chapter 8. Connecting Clients and Servers: MCP Transports
 
 The MCP’s transport layer is what links clients and servers together, enabling them to send and receive messages. Understanding the transport layer from the JSON-RPC level where it interacts directly with streaming data up through the SDK abstractions and managing real-life connections and custom transports is crucial to effectively debugging and securing your own MCP projects. This chapter explores the MCP transport layer in depth, covering the JSON-RPC foundations of the layer, the connection lifecycle from the transport’s perspective, and the transport types available in MCP by default as well as custom transports. Moving from the low-level design to the high-level implementation, we will dig into practical issues, like implementing your own custom transport, using security threat modeling and mitigation strategies, and debugging and testing your transports.
 
@@ -6467,25 +6463,25 @@ The shape of the messages is defined by the protocol, while the specific transpo
 
 ![Diagram illustrating the layers of abstraction in the MCP stack, detailing the flow of JSON-RPC messages from application to transport and network layers.](assets/aiam_0801.png)
 
-###### Figure 8-1. The layers of abstraction in the MCP stack
+*Figure 8-1. The layers of abstraction in the MCP stack*
 
-###### Note
+**Note**
 
 This chapter covers the transport and data layers of MCP, which is largely SDK agnostic. This means that you will see references to structures such as `ContentBlock`, `Request`, `Result`, and others. These PascalCased structures are TypeScript interfaces, not Python classes, and are defined this way in the [MCP schema](https://oreil.ly/vGaaO). Some of these, like `CallToolRequest` and `CallToolResult`, are associated with a specific method (in this case, `tools/call`) and so this text will sometimes refer to specific requests, results, etc. as, for example, `tools/call` *request* or `tools/call` *result*.
 
 MCP’s transports ferry JSON-RPC messages from client to server, and vice versa, and by doing so handle things like connection management, message serialization and deserialization, and error handling. The protocol itself is agnostic to the underlying transports being used, ensuring that clients and servers run the same no matter how they are connected, whether it’s via process pipes in stdio, HTTP requests in Streamable HTTP, or something else entirely. Each of these transports has its own strengths, weaknesses, and uses, but all must be able to interact with JSON-RPC messages.
 
-# The Foundation of MCP Transports: Messaging with JSON-RPC
+### The Foundation of MCP Transports: Messaging with JSON-RPC
 
 *JSON-RPC* is a lightweight *remote procedure call* protocol (a way for a program to execute code outside of its own process, typically over a network) that uses the JSON data format for its messages. It has just a few data types and commands, giving it an advantage especially when bandwidth is limited. This makes it a perfect fit for MCP, since every single interaction between client and server is sent as a JSON-RPC message, requiring a format that takes up as little bandwidth as possible and is easy to serialize and deserialize.
 
 These messages are MCP’s data layer: MCP implements a message exchange protocol based on JSON-RPC to pass protocol method calls, parameters, responses, errors, and other data between client and server via a transport. JSON defines the general structure of the message while the JSON-RPC specification defines the specific message structure, but the RPC part is important as well. JSON-RPC messages must be able to invoke actions on the receiver of the message. This is done with the data within the message itself, and is handled by a specific kind of message: the *request* message.
 
-###### Note
+**Note**
 
 While MCP implements the JSON-RPC protocol, there are a few notable deviations from the baseline specification. First is the requirement for the `id` field to be non-null in request messages. In the baseline JSON-RPC specification, this field is optional and can be null, while MCP requires it in request messages so that responses can be matched to requests. Another significant difference from the JSON-RPC specification is the support for *batching*, which allows a sender to send multiple messages in a single request. This is [supported in the JSON-RPC specification](https://oreil.ly/VJRiG), but support for it was removed in the MCP specification [version 2025-06-18](https://oreil.ly/7eGYB). If you are building a server, you should still consider supporting batching, unless it is already taken care of by your framework or SDK of choice.
 
-## Request Messages
+#### Request Messages
 
 The request message is used to initiate any action that requires a response from the receiver. It requires an ID to identify the request, which can be a string or an integer and cannot be reused by the sender for the lifetime of the connection. This ID can’t be null, a departure from the baseline JSON-RPC specification, because it is a core part of MCP’s concurrency model. Requests, like the other message types, also include a `jsonrpc` field set to `"2.0"`, indicating the version of the JSON-RPC protocol being implemented.
 
@@ -6493,7 +6489,7 @@ Requests also have a required `method` field, which takes a string representatio
 
 Finally, requests include an optional `params` field, which contains an object of parameters for the operation. A request message can look like Example 8-1, which requests the server to call a simplified version of the `calculate_gpa` tool from Example 5-11 in Chapter 5. In it, the `tools/call` method is called, and the `params` field contains the name of the tool to be called and another parameter `arguments`, which contains the names and values of each argument to the tool function itself.
 
-###### Warning
+**Warning**
 
 Parameters in request messages are *not* for the tool function’s arguments. It’s easy to mix them up, but the top-level `params` field is for parameters for the operation itself, such as `tools/call`.
 
@@ -6520,9 +6516,9 @@ In Figure 8-2, you can see the inheritance/extension pattern for `Request` obje
 
 ![Diagram showing the inheritance structure of a request in a Pydantic model, illustrating how \`CallToolRequest\` inherits from \`Request\` and utilizes \`CallToolRequestParams\`.](assets/aiam_0802.png)
 
-###### Figure 8-2. In this inheritance diagram for an example request, arrows point to child classes
+*Figure 8-2. In this inheritance diagram for an example request, arrows point to child classes*
 
-## Response Messages
+#### Response Messages
 
 Requests require responses, including the one in Example 8-1. Responses are sent by the receiver to the sender and contain the result of the operation or, alternatively, an error if the operation failed. Result responses contain the previously mentioned `jsonrpc` version field, a required `id` field used to match the response with the initiating request, and a `result` field containing an object representing the successful result of the operation. Example 8-2 shows a result response from the server to the client in Example 8-1.
 
@@ -6549,7 +6545,7 @@ The value of the `id` field in this response message matches the value of the `i
 
 In this successful result response, the `result` field contains an object with a `content` field, which contains a list of content blocks, and an `isError` Boolean field. The content block is a simple object that represents the result of the call, often a tool call as in this example. There are several types of content block, and this example shows a `TextContent` block. This object has at least a `type` field set to `"text"`, and a `text` field set to the string value of the text content.
 
-###### Note
+**Note**
 
 You can find the full listing of content block types in the [MCP specification](https://oreil.ly/5HSKo).
 
@@ -6583,13 +6579,13 @@ In the [MCP schema](https://oreil.ly/9Xhuq), this message is represented by the 
 
 These messages, *result responses*, are sent when the server completes the requested operation successfully. Unfortunately, if software exists, bugs exist; and if networks exist, network failures exist. Luckily, MCP provides another response type to handle errors: the error response.
 
-## Error Response Messages
+#### Error Response Messages
 
 Like result responses, *error responses* have a required `jsonrpc` field set to `"2.0"` and an `id` field whose value matches that of the corresponding request message. For error responses, the `id` field is required to match the corresponding request’s `id`. However, the field itself is optional to handle cases where the ID of the request is not known or could not be determined. Instead of a `result` field, error responses have an `error` field, which contains an object specified by the `Error` type in the MCP schema. This object consists of a `code` field, specifying the error code; a `message` field for a human-readable, short error description; and an optional `data` field for any additional information about the error that the sender might want to include.
 
 MCP uses standard JSON-RPC error codes, as well as allowing for custom error codes specific to implementations. As of version 2026-07-28, the implementation-specific range is `-32000` to `-32019`, inclusive, while codes from `-32020` through `-32099` are reserved for MCP-standard errors. Table 8-1 lists the standard JSON-RPC error codes, the implementation-specific error code defined in the protocol schema, implementation-specific error codes from the Python SDK, and their meanings.
 
-###### Note
+**Note**
 
 Earlier revisions defined a dedicated resource-not-found code (`-32002`); as of version 2026-07-28, servers report a missing resource with the standard `-32602` Invalid parameters code and include the resource’s URI in the data field.
 
@@ -6662,7 +6658,7 @@ Table 8-2. Handling errors at each layer of MCP {#error_type_table}
 
 The next message type we will look at is the notification message. These allow clients and servers to send one-way messages to each other, making clear when a response is not needed.
 
-## Notifications
+#### Notifications
 
 Not all communication between client and server requires a response. Sometimes one side of an MCP connection just needs to let the other side know something, without waiting for a response or acknowledgment. This is where *notification messages* come in. These are one-way messages that either the client or server can send, and the receiver must not send a response. Because they’re one-off messages, they cannot have an ID field. This also helps differentiate them structurally from request messages, which look the same but have an ID field.
 
@@ -6681,11 +6677,11 @@ The `params` field is optional and can contain any data that the server wants to
 
 Like the other message types, there are a number of specific notification types namespaced to the primitive they’re associated with, as you saw with the `method` field in Example 8-6. In addition, some specialized notifications are not tied to an MCP primitive. The major ones you should be aware of are progress notifications and cancellation notifications.
 
-### Progress notifications
+##### Progress notifications
 
 Progress notifications, which you encountered in “Progress Notifications”, are a special type of notification that allows a server or client to send its progress on a long-running task to the other party. These are typically expected to be sent in response to a request message that contains a `progressToken` in its metadata (itself in `params._meta` in the request). We can make a progress request simply by taking any request message, like the one from Example 8-1 and adding a `progressToken` key and value to the `_meta` object inside of the `params` object. Example 8-7 shows a tool-call request with a progress token.
 
-##### Example 8-7. A tool-call request with a progress token, and a responding progress notification
+###### Example 8-7. A tool-call request with a progress token, and a responding progress notification
 
 ```
 {
@@ -6705,13 +6701,13 @@ The `_meta` field is optional and can contain any data that the client wants to 
 
 The progress notification message itself takes the shape of a regular notification message, but what makes it a *progress* notification is the fields in its `params`: at least a `progress` field set to the current progress of the operation and a `progressToken` field set to the value of the `progressToken` from the request message.
 
-###### Note
+**Note**
 
 Progress notifications are completely optional. If you have a client or server that receives a request with a progress token, you do not have to respond to it if it isn’t applicable or you simply don’t want to.
 
 While there is no enforced range of values for the `progress` field at the protocol level, 0–100 is a common and reasonable range to use. The notification may also have values for `total` and `message`, optional fields that provide the top end of the progress range and a human-readable message about the current progress of the operation. Example 8-8 shows a progress notification message that includes all the optional fields as well as the required ones.
 
-##### Example 8-8. A progress notification message from the server to the client, indicating that the server’s progress on the tool call is at 50%
+###### Example 8-8. A progress notification message from the server to the client, indicating that the server’s progress on the tool call is at 50%
 
 ```
 {
@@ -6737,11 +6733,11 @@ The `total` field is an optional numeric field that indicates the highest value 
 
 When progress notifications are requested, the requester can expect one or more progress notifications to be sent until the operation completes. Because neither party knows the capabilities of the machine the other is running on, both parties should implement rate limiting to keep the rates within their own tolerances.
 
-### Cancellation notifications
+##### Cancellation notifications
 
 Cancellation notification messages are sent when the requestor of an operation wants the receiver to cancel it. This message is of the form of other notifications, but the `method` value is `notifications/cancelled`, and the `params` includes a `requestId` and an optional `reason` field. When the client or server working on the operation to be cancelled receives this notification, it should immediately stop any processing of the operation and free up resources. Because practical uses of these notifications are covered in Example 6-12, we will not cover them in detail here, but instead we will take a look at the structure of the underlying notification message. Example 8-9 shows a cancellation notification message from the client to the server.
 
-##### Example 8-9. A cancellation notification message from the client to the server
+###### Example 8-9. A cancellation notification message from the client to the server
 
 ```
 {
@@ -6756,17 +6752,17 @@ Cancellation notification messages are sent when the requestor of an operation w
 
 This looks like any other notification message except for the object in the `params` field. This includes a request ID for the request to be cancelled and an optional reason for the cancellation, which is typically a human-readable string. Rules exist for using cancellation notifications, though. On pre-2026-07-28 connections, where initialization requests still happen, you should never attempt to cancel the initialization request between client and server, as it can cause a session failure and potentially an irrecoverable state.
 
-###### Note
+**Note**
 
 Cancellation notifications are no longer used for Streamable HTTP connections between clients and servers using protocol versions 2026-07-28 and later, as client-initiated notifications are no longer supported. Instead, a client needs to abort the in-flight `POST` request, and the server will stop execution.
 
 Receivers of cancellation notifications should not attempt to cancel completed requests but should stop processing a matching request if it is still in progress and free up resources. And because these are just notifications, receivers also should not send a response to the requestor when they receive a cancellation notification.
 
-###### Warning
+**Warning**
 
 Cancellation notifications can be affected by race conditions, as they may not arrive to the receiver before the operation is completed and a result or error response message is sent back to the requestor. There aren’t specific guards against this, so it is up to both the client and server developers to handle these situations without help from the protocol. In practice, the requestor should be able to ignore a result that arrives for a request it already cancelled, and the receiver of the cancellation notification should not treat a cancellation for a just-completed request as an error.
 
-## Data Types
+#### Data Types
 
 Before moving on from JSON-RPC messages in MCP, we should take a look at the data types that can be stored in them. JSON-RPC messages in MCP can store both text and binary data, and while the vast majority of messages will hold text, because MCP servers can provide clients with access to binary data (typically via `Resource` operations), that must be supported too. This is mostly done by result response messages, which can return data content in the form of one of several content block types (along with text responses in the `TextContent` type, which you can see in the `content` field of the result response message in Example 8-2). Some of these include `AudioContent`, `ImageContent`, and `EmbeddedResource` types. For a full listing, see the MCP specification’s [schema page](https://oreil.ly/Ct6Rw).
 
@@ -6783,13 +6779,13 @@ The resource link contains a required `uri` field for loading the data from the 
 Data hiding  
 Resource links can keep the data hidden from the LLM’s context, saving precious tokens. The metadata in the resource link can still be used to provide context to the LLM so that it can reason about the data while using only a fraction of the tokens that would be required to include the actual data blob.
 
-###### Tip
+**Tip**
 
 Platform-specific limits may apply to the size of an individual message, as MCP does not specify any limits on a message’s size. However, these are largely undocumented and can vary greatly among platforms, so if you’re sending messages, a good rule of thumb is to keep them under 100 KB, using pagination for larger messages.
 
 Now that you’ve seen MCP’s data layer in the form of JSON-RPC messages, let’s begin looking at the message’s lifecycle, starting with the sessions objects, which make up the interface between transports and the clients and servers that connect via them.
 
-# The Session Objects
+### The Session Objects
 
 In the Python SDK, the interface between client and server code and the transport itself comprises the session objects. Once a connection is made according to the specific transport’s implementation, the session objects were responsible for passing messages to the transport layer for sending and receiving messages. The client and server have their own session objects, `ClientSession` and `ServerSession`, respectively.
 
@@ -6797,13 +6793,13 @@ Figure 8-3 shows the flow of messages from client to server for an exemplar too
 
 ![Diagram illustrating the flow of a tool call request from a client application through session and transport layers to the server, showing each processing step.](assets/aiam_0803.png)
 
-###### Figure 8-3. The flow of a tool-call request from the host application, through the session and transport layers, to the server
+*Figure 8-3. The flow of a tool-call request from the host application, through the session and transport layers, to the server*
 
 The host application calls the `ClientSession`’s `call_tool()`, which builds the request and hands it to the dispatcher. The dispatcher gives the request a request ID and registers a pending-response entry, and puts the serialized `JSONRPCRequest` onto the write stream. This is where the transport takes over: it dumps the message to JSON, frames it, and sends it over the wire. On the server side, the transport reader picks messages off the wire, deframes and validates them, and the server’s dispatcher routes each to its appropriate handler. For server-to-client messages, the flow reverses with minor differences at the transport level.
 
 This shows the entire flow, down to the transport, which you will learn more about in “Transports: Built-in and Custom”. For server-to-client messages, the flow is the reverse, with minor differences at the transport level.
 
-## Sending Messages
+#### Sending Messages
 
 Sending a message requires three general steps that must be taken regardless of transport:
 
@@ -6823,7 +6819,7 @@ The session also handles the different kinds of errors that can occur here by ra
 
 All of this occurs at the session layer and is independent of the transport being used. Once `_write_stream.send()` is called, the transport takes over, creating a single interface to any transport, which makes swapping transports easy for the developer. The `_write_stream` object is the *send end* of the in-memory channel between the client and the transport, and as you may recall from Chapter 3, that is passed into the `ClientSession` object when the client application instantiates it.
 
-## Receiving Messages
+#### Receiving Messages
 
 Receiving turns the sending flow on its head: the transport first reads bytes off the wire, deframes and validates them, and then places every message or exception on to the session’s read stream. Then, the dispatcher takes each item and routes it by message type. Let’s take a look at the dispatcher’s routing structure in Example 8-10 to see how it handles specific message types.
 
@@ -6945,7 +6941,7 @@ This may be the most involved of the dispatch paths, because with a request come
 
 Notifications take a lighter path than requests. The dispatcher checks for a cancellation notification first. Once the dispatcher receives a message that it detects is a `JSONRPCNotification`, it checks that the notification is a cancellation notification before checking against other notification types. If the notification is a cancellation notification, the dispatcher looks up the in-flight request by the ID in the notification’s parameters, signals that cancellation was requested, and cancels that request’s scope directly. Progress notifications have the progress token that the session embedded in the original request’s `_meta`; the dispatcher uses that token to look up and invoke the callback that the caller supplied with the request. Anything that hasn’t yet been consumed by an intercept hook is handed to the general notification handler as its own task so that a slow consumer never blocks the dispatch loop.
 
-## Handling Errors and Closing the Connection
+#### Handling Errors and Closing the Connection
 
 When the receive loop is done, the `finally` block is executed. This does cleanup: erroring out any pending messages in the read stream, closing the stream, then clearing the `_pending` dictionary (Example 8-12).
 
@@ -6973,7 +6969,7 @@ Clear any pending tasks to make this cleanup idempotent. The `run()` function in
 
 The dispatcher (`JSONRPCDispatcher`) is the workhorse of message reception. It handles parsing messages from the transport and dispatching them to the appropriate handlers, handling errors, and managing the connection to the message stream. This frees up the transport to focus entirely on sending messages over the wire, simplifying their implementation. In the following sections, we will look at how the available transports implement this message-passing behavior, their strengths and weaknesses, their wire-level message lifecycles, and the appropriate security postures to take with them. We will start with stdio, the ubiquitous transport that allows you to run MCP servers local to MCP clients and host applications.
 
-# Transports: Built-in and Custom
+### Transports: Built-in and Custom
 
 In MCP, the transport layer is responsible for carrying a bidirectional stream of JSON-RPC messages between the client and server. They determine how clients and servers communicate with each other, establish and manage the connection between clients and servers, and structure individual messages for delivery and receipt (*message framing*). The MCP specification defines two standard transports: stdio and Streamable HTTP. For historical and practical reasons, we will also briefly cover HTTP SSE, the precursor to Streamable HTTP, as many clients and servers still support it.
 
@@ -6991,7 +6987,7 @@ MCP also allows for custom transports to be implemented, which can be used to su
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Establishment or Initialization?
+### Establishment or Initialization?
 
 Two related processes occur in the MCP connection lifecycle: *establishing* the connection and *initializing* the connection. It’s important to understand that these happen at different times and at different layers of MCP.
 
@@ -7005,19 +7001,19 @@ Prior to this version, clients sent an initialization request with its capabilit
 
 Each SDK defines the transport contract somewhat differently. For example, the TypeScript SDK has an interface called `Transport` that is both object oriented and based on callbacks. An implemented transport will implement the methods of the interface (`start()`, `send()`, and `close()`) as well as the callbacks `onMessage()`, `onError()`, and `onClose()`. The Python SDK, on the other hand, requires a context manager that yields a pair of `anyio` memory streams: a read stream and a write stream. These are yielded back to the session manager and used to read and write messages between the client and server.
 
-## stdio
+#### stdio
 
 stdio is the default transport for MCP. It is simple to work with and, among other things, allows for developers to rapidly test and debug their MCP servers locally, whether with their own clients or a tool like the MCP Inspector. With the stdio transport, the server process is launched as a subprocess of the host application that the MCP client is a part of, and messages are received and sent via the standard input and output streams of the subprocess. Creating a connection with the stdio transport is straightforward: the transport code launches the server subprocess and confirms that `stdin` and `stdout` are open and readable/writable. As long as the subprocess is running and those streams exist, the connection is established and working.
 
 Message framing is simple for stdio as well: a newline is used to separate each JSON-RPC message from the others in the stream. This takes advantage of support for optimized line-delimited reads in many programming languages, allowing for efficient message buffering. This framing is also what enables concurrency in the stdio transport, since each message is processed independently but has an `id` field that allows the client to correlate messages by matching the values of their `id` fields.
 
-### Opening an stdio connection
+##### Opening an stdio connection
 
 Because connections are initiated by the client, it makes sense that the connection establishment code would be a part of the Python SDK’s client code. The Python SDK uses async context managers to manage connections, and that is the case for the stdio transport, just as it is for Streamable HTTP. This context manager is defined in the *\_\_init\_\_.py* file of the `client.stdio` package as `stdio_client()`.
 
 The first thing this function does is resolve the command and launch the subprocess; then it creates anyio memory streams for the read (`stdin`) and write (`stdout`) streams. The way this is done is a bit complex. The `anyio` function `cre⁠ate_​memory_​object_stream()` returns two objects. For the read stream, this is the `read_stream_writer` that the transport writes to and `read_stream`, which the `Cli⁠ent​Session` object reads from. For the write stream, these are `write_stream`, which is written to by the client’s session object, and `write_stream_reader`, which the transport can read from. Example 8-13 shows how these streams are set up in the `stdio_client()` context manager.
 
-##### Example 8-13. In the opening lines of the `stdio_client` context manager, we see the setup of the bidirectional read and write streams
+###### Example 8-13. In the opening lines of the `stdio_client` context manager, we see the setup of the bidirectional read and write streams
 
 ```
 @asynccontextmanager
@@ -7043,7 +7039,7 @@ async def stdio_client(
 
 The context manager function then spawns the server subprocess by calling `_get_​exe⁠cutable_​command()` to resolve the command that starts the server, such as `uv`, `python`, or `node`, as defined by the client in the `StdioServerParameters` object, and `_cre⁠ate_​platform_compatible_process()` creates the subprocess from it. Example 8-14 shows just how the launch command is loaded and the subprocess is started (opening the stdio connection) in `stdio_client()`.
 
-##### Example 8-14. Opening an stdio connection
+###### Example 8-14. Opening an stdio connection
 
 ```
 @asynccontextmanager
@@ -7070,13 +7066,13 @@ The `errlog` parameter is a file-like object that will be used to log errors fro
 
 The server subprocess is started with `_create_platform_compatible_process()`, which uses the `anyio` `open_process()` function to create the subprocess. The `stdio_client` function also defines two nested functions: `stdout_reader()` and `stdin_writer()`. These are covered in more detail in the following sections on sending and receiving messages.
 
-###### Note
+**Note**
 
 In Windows, launching the server subprocess is slightly more complicated because `open_process()` can fail when async subprocesses aren’t supported. In this case, `subprocess.Popen()` is used instead.
 
 The final stage of opening the connection is just past the definition of the `stdout_reader()` and `stdin_writer()` functions, as shown in Example 8-15.
 
-##### Example 8-15. The final stage of the `stdio_client` context manager
+###### Example 8-15. The final stage of the `stdio_client` context manager
 
 ```
 ...
@@ -7090,13 +7086,13 @@ The final stage of opening the connection is just past the definition of the `st
 
 In this snippet, a task group is created in a context manager, and the `stdout_reader()` and `stdin_writer()` functions are started in that task group. Then the `read_stream` and `write_stream` objects are yielded back to the caller, which is typically the client code, which then passes them into a `ClientSession` object. And thus, the stdio connection is open and ready for communication.
 
-###### Note
+**Note**
 
 In the dispatcher object we learned about earlier, the `_write_stream` object is populated by the yielded `write_stream` object from this context manager.
 
 The server side of the equation has an analogous context manager that connects the same way. It can be used for running the low-level server, and the code is largely the same as what has been shown here. Two key differences exist, however. First, the server doesn’t start a subprocess. This may be intuitive, since the server *is* the subprocess to be started, but it is still a departure from the client side. Second, and related to the first, the transport claims the process’s `stdin` and `stdout` file descriptors and wraps the results with `anyio.wrap_file()` to turn them into `anyio` streams. Claiming the file descriptors prevents the connection from being corrupted by the server’s own handlers, or by subprocesses it spawns, writing to `stdout` or reading from `stdin`. These two differences are demonstrated in Example 8-16.
 
-##### Example 8-16. The stdio server context manager wraps the server’s file descriptors into `anyio` streams
+###### Example 8-16. The stdio server context manager wraps the server’s file descriptors into `anyio` streams
 
 ```
 @asynccontextmanager
@@ -7125,11 +7121,11 @@ Claim the file descriptor before wrapping it. This returns a private handle to r
 
 Here, we see the process for wrapping the `stdin` and `stdout` buffers. Notice that `encoding` is set to `utf-8`, forcing a standard encoding for the streamed data. Now that the connection is established, the transport can begin transporting messages between the client and server.
 
-### Sending messages
+##### Sending messages
 
 Before a message can be sent, the sender must prepare it via their correct session object (see “The Session Objects”). Once the message is prepared by the appropriate `send_*` function, the session calls `send()` on the write stream. This is where the transport takes over. The `send()` function is called on the session’s `_write_stream` object with the message as a parameter. This blocks until the receive end of the stream is ready, thanks to the stream being instantiated with a capacity of 0. The receive end of the stream is found in the `stdin_writer()` nested function in the `stdio_client()` context manager. Let’s see what the receive end looks like (Example 8-17).
 
-##### Example 8-17. The `stdin_writer()` nested function in the `stdio_client()` context manager represents the receive end of the message-sending stream
+###### Example 8-17. The `stdin_writer()` nested function in the `stdio_client()` context manager represents the receive end of the message-sending stream
 
 ```
 async def stdin_writer():
@@ -7169,7 +7165,7 @@ On the server side (`stdio_server()`), sending messages is much simpler; see Exa
 
 The `stdio_server()` context manager is able to do this almost exactly like the `stdio_client()` one because it does not need to manage the connection to the server process (it *is* the server process). So once serialization and framing are complete, the message is sent by writing it to the server process’s `stdout` file descriptor and then flushing `stdout`. This must be done because of how Python’s I/O buffering works: without the explicit flush, the way Python does its I/O buffering can cause the stream to hold messages in memory, delaying delivery.
 
-##### Example 8-18. Sending messages from the server side
+###### Example 8-18. Sending messages from the server side
 
 ```
 @asynccontextmanager
@@ -7199,17 +7195,17 @@ Here, we see the server side of sending messages. We see the same calls to seria
 
 In summary, on the client side, messages are sent by the session object calling `send()` on its `_write_stream` abstraction, which for the stdio transport is a memory object stream instantiated during the opening of the connection. The messages sent to this stream are received by the `write_stream_reader` object which, as its name indicates, reads messages from the write stream. The messages it receives are read in a loop by the `stdin_writer()` task within `stdio_client()`, which serializes the messages to JSON, frames them with a newline separator, and writes them to `stdin`. For messages sent by the server, a similar pattern is followed, except that there isn’t a need for a session object to set up the initial message: the message is serialized, framed, and flushed to the subprocess’s `stdout` file descriptor.
 
-### Receiving messages
+##### Receiving messages
 
 Now that messages are being sent, how are they received by the transport layer? Recall from “Receiving Messages” that the session object first crafts the message into a valid JSON-RPC message object and then passes it on to the `write_stream` abstraction, after which the transport takes over (which you can see in the previous section), serializing and framing the messages before writing it to the appropriate file descriptor. For receiving a message, the order is reversed: the transport layer receives the message in chunks from the appropriate file descriptor (`stdout` for clients, `stdin` for servers), processes it, and then sends it to the `read_stream_writer`, which writes the individual message to the read stream. As for sending messages, the way messages are received is subtly different for each direction. Let’s look at how the server-to-client direction works first.
 
-#### Server-to-client message flow
+###### Server-to-client message flow
 
 When a server sends a message to a client, it simply writes the message to its `stdout` file descriptor. The client’s `stdio_client()` context manager has a `stdout_reader()` nested function that runs as an async task, just like its `stdin_writer()`.
 
 Example 8-19 shows the full code for the `stdout_reader()` nested function. The full client-side code for the stdio transport is available in the `client.stdio` module.
 
-##### Example 8-19. The `stdout_reader()` nested function in the `stdio_client()` context manager represents the receive end of the message-receiving stream from the server
+###### Example 8-19. The `stdout_reader()` nested function in the `stdio_client()` context manager represents the receive end of the message-receiving stream from the server
 
 ```
 async def stdout_reader():
@@ -7264,11 +7260,11 @@ Send the session message to the read stream with `read_stream_writer`.
 
 This function uses `TextReceiveStream` to read from the server’s `stdout` file descriptor, which sends chunks of data to the client. Because these chunks may not include a full message, the function creates a buffer that begins as an empty string. Then it iterates over each chunk in the stream, appending each to the buffer and splitting on newline characters, *deframing* the message. The buffer is then redefined as the last chunk of the deframed messages and used for the next iteration of the list. The complete deframed messages are then validated against the JSON-RPC message schema and wrapped in a `SessionMessage` object and sent to the `read_stream_writer` end of the read stream. The dispatcher’s receive loop picks up the message from the read stream and handles it depending on its type: request, response, or notification.
 
-#### Client-to-server message flow
+###### Client-to-server message flow
 
 When the client sends a message to the server, the process is similar but simplified. The client sends a message via `ClientSession` as described in “Sending Messages”, after which the transport takes over: the `stdin_writer()` task reads the message from the `write_stream_reader` end of the write stream, serializes and frames it, and writes it to the server’s `stdin` file descriptor. In the `server.stdio` module, the `stdio_server()` context manager has a `stdin_reader()` nested function that runs as an async task, just like its `stdout_writer()` and the stdio client’s `stdin_writer()` and `stdout_reader()` functions. Example 8-20 shows the full code for the `stdin_reader()` nested function.
 
-##### Example 8-20. The `stdin_reader()` nested function in the `stdio_server()` context manager represents the receive end of the message-receiving stream from the client
+###### Example 8-20. The `stdin_reader()` nested function in the `stdio_server()` context manager represents the receive end of the message-receiving stream from the client
 
 ```
 async def stdin_reader():
@@ -7300,11 +7296,11 @@ Send the session message to the read stream with `read_stream_writer`.
 
 This reads much like a simplified version of the client-side `stdout_reader()` function. The main difference is that instead of reading from the server process’s `stdout` file descriptor, it reads directly from its own `stdin`, and we do not need to do any manual buffering or deframing: messages come in to `stdin` already line-separated. All that is left to do is validate the message against the JSON-RPC message schema, wrap it in a `SessionMessage` object, and send it to the `read_stream_writer` end of the read stream. Once the message is sent, the dispatcher’s receive loop picks it up and processes it. Recall that the receive loop lives in the dispatcher, as you saw in Example 8-19.
 
-### Disconnecting
+##### Disconnecting
 
 Thanks to the features of context managers, handling the disconnection of the stdio transport (and any transport) is done in a `finally` block that is always run when the context manager is exited. On the client side, this occurs in `stdio_client()` in the `anyio.create_task_group` context manager, as you can see in Example 8-21.
 
-##### Example 8-21. Handling disconnecting with the stdio client
+###### Example 8-21. Handling disconnecting with the stdio client
 
 ```
 async with anyio.create_task_group() as tg:
@@ -7356,23 +7352,23 @@ Close the read and write streams of the client.
 
 This is the full code for the `stdio_client()` context manager’s disconnection logic, plus startup for additional context. When the context manager is closed, the `finally` block runs shutdown logic in a specified order. First, the server process’s `stdin` is closed if it is open, which signals for the server to exit on its own. Then, the process is given time to exit gracefully after `stdin` closes. If it does not exit in time, a `SIGTERM` is sent to force it to exit. Finally, the read and write streams of the client are closed.
 
-## Streamable HTTP
+#### Streamable HTTP
 
 For remote connections between clients and servers, whether across physical or virtual boundaries, Streamable HTTP is the officially distributed and documented remote transport for MCP. It is a single-endpoint, `POST`-only, stateless transport. Every message from the client is sent as its own HTTP `POST` request, and the server answers each `POST` with either a single JSON body or an SSE stream scoped to that one request. This is a choice the server makes per request rather than a mode it runs in. No state survives between requests, which is what makes Streamable HTTP servers straightforward to scale horizontally.
 
 Unlike the stdio transport, Streamable HTTP doesn’t need to manually frame messages: a single outbound message is encapsulated in a single `POST` request, so the request itself is the frame. Responses in JSON mode are framed the same way, while SSE responses use `httpx2`’s built-in SSE support to handle framing, with one message sent per SSE event. Earlier protocol versions defined a stateful version of this transport, complete with session IDs, a long-lived `GET` stream for server-initiated messages, and resumability. You will meet those later in this section as legacy behavior the SDK still supports, but they are gone from the protocol itself.
 
-###### Note
+**Note**
 
 The Python SDK code in this section can be found in *mcp.client.streamable_http.py* and *mcp.server.streamable_http.py*. The latter represents a single session’s transport, even though a server can support multiple sessions. This higher level of abstraction is handled by the `StreamableHTTPSessionManager` in *mcp.server.streamable_http_manager.py*, which handles the lifecycle of each client/server session.
 
 As in the stdio section, in this section we will go deep into the internals of how Streamable HTTP works, starting with how connections are opened by the transport, how message sending and retrieval work, as well as how connections are closed and what security considerations to be aware of. Throughout, you will develop an understanding of not only how the transport works under the hood, but the techniques it uses to frame messages and to handle concurrency and multiple sessions. You’ll also see how to potentially apply the designs of Streamable HTTP to designing your own transport if the need arises.
 
-### Opening a Streamable HTTP connection
+##### Opening a Streamable HTTP connection
 
 Opening a connection, as with all transports, begins on the client side. The majority of the code handling connections on the client side is located in the `stream​a⁠ble_​http_client()` context manager in the `mcp.client.streamable_http` module, as shown in Example 8-22. The opening lines of the context manager are similar to that of the stdio client context manager, which create the read and write stream pairs for the transport and instantiate the client object.
 
-##### Example 8-22. The opening lines of the `streamable_http_client()` context manager
+###### Example 8-22. The opening lines of the `streamable_http_client()` context manager
 
 ```
 @asynccontextmanager
@@ -7402,7 +7398,7 @@ The client signature is a necessary departure from the stdio client’s: it take
 
 Next, we see the familiar creation of the read stream and its writer, and the write stream and its reader. These are the memory object streams that will be yielded by this client to the `ClientSession` object. Then, if a preconfigured HTTP client is not provided, a default one is created with the recommended MCP timeouts via the `create_mcp_http_client()` function. The next part of the function sets up a `StreamableHTTPTransport` instance, which encapsulates mutable transport state like the session ID, as well as handlers for the processing requests and responses, reconnections, and more. We will visit the various functions in this class throughout this section. In Example 8-23, we see the instantiation of the transport class, then the familiar `create_task_group()` context manager used to start background tasks for the transport connection.
 
-##### Example 8-23. Instantiating the transport class, starting tasks and yielding the read and write streams
+###### Example 8-23. Instantiating the transport class, starting tasks and yielding the read and write streams
 
 ```
 transport = StreamableHTTPTransport(url) 
@@ -7470,13 +7466,13 @@ We begin the code from Example 8-23, which creates the read and write streams a
 
 ![Diagram illustrating the connection initiation process for the Streamable HTTP transport, showing step-by-step interaction between the MCP client, transport, server, and ephemeral tasks.](assets/aiam_0804.png)
 
-###### Figure 8-4. The connection initiation process for the Streamable HTTP transport
+*Figure 8-4. The connection initiation process for the Streamable HTTP transport*
 
 That’s the entire modern Streamable HTTP lifecycle, which sheds the handshake, the session, and any persistence between requests. State is now appropriately managed by the host application and client, if any is to be maintained, and is no longer a responsibility of the server or protocol. The `finally` block holds some backward compatibility: a `DELETE` is sent out at teardown only if a session ID is present. Prior to the 2026-07-28 revision, initiating a connection took many steps: an `initialize()` request, then an `InitializeResult` holding a session ID, and the `initialized` notification would trigger `start_get_stream()`, opening a long-lived `GET` stream for server-sent messages.
 
 The v2 SDK may still do this to maintain backward compatibility with older servers, since the high-level `Client` defaults its `mode` parameter to `"auto"` and starts a connection by checking `server/discover` and falling back to the original process only if that didn’t work.
 
-###### Note
+**Note**
 
 This will become clearer, but now is a good time to point out the distinction between the various streams mentioned here. The read and write streams are the familiar memory object streams that you first encountered in “The Session Objects”. These represent the bidirectional communication channel between the session object and the transport itself, preventing sessions and transports from being entangled and allowing users to drop in any transport they wish without having to change their client code. On legacy connections only, a challenger appears: a single long-lived `GET` stream used by the server to deliver unsolicited messages to the client.
 
@@ -7484,15 +7480,15 @@ This connection initiation starts a single long-lived task: the `post_writer` lo
 
 On the server side, nothing is initiated: remember that clients *always* initiate connections. With Streamable HTTP, the server’s transport is an ASGI application, allowing for high-performance asynchronous connections between the server and any number of clients. When the server is started, it creates a task group and yields, which allows for tasks to be spawned when it receives an HTTP request.
 
-### Sending messages
+##### Sending messages
 
 In the previous section, you learned about the client-side Streamable HTTP transport’s `post_writer` task, which handles sending messages from the client to the server. In this section, we will dive deeper into what this task looks like and how it works, building an intuition for how clients send messages to servers before moving to the server side of things and seeing how servers send messages back to clients, whether they’re responses to requests or one-way notifications.
 
-#### From the client
+###### From the client
 
 When a message is sent from the client to the server, frequently a request, the transport object’s `post_writer()` function is used. It’s the equivalent of the stdio client’s `stdin_writer()` function, in that it listens to the `write_stream_reader` for messages sent by the `ClientSession`, processes them, and sends them on their way to the server. Example 8-24 shows the full code for `post_writer()`, which can be found in `mcp.client.streamable_http​.Streama⁠ble​HTTPTransport`.
 
-##### Example 8-24. The `post_writer()` function in the `StreamableHTTPTransport` class, which listens to the write stream via the `write_stream_reader`
+###### Example 8-24. The `post_writer()` function in the `StreamableHTTPTransport` class, which listens to the write stream via the `write_stream_reader`
 
 ```
 async def post_writer(
@@ -7585,7 +7581,7 @@ The `post_writer()` function is a long-lived task that runs as a loop. This gene
 
 The `_handle_post_request()` function begins by setting up headers for the message, extracting the message from the `ctx` context object, and then opening a streaming HTTP response with a context manager. Doing this allows the underlying connection to remain open since a server may respond with either a complete JSON response or an SSE stream that stays open to send subsequent events. This allows the client to find out what kind of response it is getting from the server without blocking other connections, and then it can decide how to handle the response. Example 8-25 shows the beginning of the `_handle_post_request()` function, which sets up message headers and opens a `POST` stream.
 
-##### Example 8-25. Opening a streaming HTTP response for incoming request messages
+###### Example 8-25. Opening a streaming HTTP response for incoming request messages
 
 ```
 async def _handle_post_request(self, ctx: RequestContext) -> None:
@@ -7623,11 +7619,11 @@ Creating the context manager stream sends the `POST` request to the server.
 
 This is where things get a bit hairy, since we’re preparing an HTTP request to send an MCP request inside of. Outgoing messages from the client are always sent via a `POST` HTTP request using an ephemeral channel. This function adds MCP-specific headers like the session ID to the standard `httpx2` headers, extracts the incoming message from the context object, and then opens a streaming HTTP response channel for the response. After doing some error checks and handling, the response from the server is then handled based on the content type of the response (not shown in this snippet). The connection is closed when we leave the scope of the context manager.
 
-#### From the server
+###### From the server
 
 On the server side, message sending begins when the server session writes a message to the write stream, which is then picked up by the server-side transport code. Specifically, the message is picked up by the `message_router()` function defined in `StreamableHTTPServerTransport.connect()` as a long-running background task. This task listens to the write stream and routes messages to the appropriate open request stream based on the message’s session ID. For the majority of server-sent messages, the destination is `_handle_post_request()`: not only are direct request responses handled here, but also progress notifications and log messages associated with a particular request. With Streamable HTTP, there are two modes: JSON and SSE. In JSON mode, the response is simply sent in a JSON body, as shown in Example 8-26.
 
-##### Example 8-26. Sending a JSON response from the server
+###### Example 8-26. Sending a JSON response from the server
 
 ```
 if self.is_json_response_enabled:
@@ -7671,17 +7667,17 @@ If the stream closes without receiving any response, create an error response an
 
 This is a snippet from `_handle_post_request()` that handles building JSON responses in JSON mode. First, the `is_json_response_enabled` flag is checked to see whether JSON mode is enabled. If it is, the function enters a loop to listen to the request stream for response messages from the server session. When the code detects a response or error in the request stream, it breaks out of the loop and calls `_create_json_response()`, which sets up the response headers, adds the message to the response body, and then returns the created object.
 
-###### Note
+**Note**
 
 Messages sent by the server over Streamable HTTP are *always* HTTP responses to existing `POST` requests. Prior to the 2026-07-28 protocol revision, servers could send unsolicited messages on their own over a long-lived `GET` stream.
 
 Streaming, or SSE, mode is more complex. A server operating in this mode sets up two memory object streams: `sse_stream_writer` and `request_stream_reader`. Then it calls the asynchronous method `_run_sse_writer()`. Example 8-27 shows the basic outline for sending responses from `_handle_post_request()` in SSE mode: a priming event is sent for resumability, then for each message in the stream, an event data dictionary is created that holds the event type (`message`) and the data as a JSON object, as well as an optional ID. This is sent to the stream, but if the message is a response or error, the loop is broken out of, and the error is logged. After the stream is closed or errored, the writer is closed.
 
-###### Note
+**Note**
 
 This code still exists in the SDK, but it’s now a legacy path for connections on older protocol versions, as there is no session-based resumability in the new stateless protocol.
 
-##### Example 8-27. The `_run_sse_writer()` method in the `StreamableHTTPServer​Tran⁠s​port` class, which sends messages to the SSE stream
+###### Example 8-27. The `_run_sse_writer()` method in the `StreamableHTTPServer​Tran⁠s​port` class, which sends messages to the SSE stream
 
 ```
 async def _run_sse_writer(
@@ -7735,11 +7731,11 @@ When the stream is exhausted, the process errors out, or the stream for a specif
 
 Next, let’s look at how messages are received via the Streamable HTTP transport, again beginning with looking at the client and then the server.
 
-### Receiving messages
+##### Receiving messages
 
 When a client sends a message to a server, it does so by opening a `POST` request to the server’s endpoint. The server then responds with its message in the body of its response to the client. This response is received by the already-open `POST` stream that you saw in Example 8-25 and is parsed by specific handlers based on the content type of the response. In JSON mode, the response is parsed as a JSON object and handled by the `_handle_json_response()` function, while in SSE mode, the response body is wrapped in an `EventSource` and handled by `_handle_sse_response()`, which iterates over the events as they arrive. Example 8-28 shows how `_handle_post_request()` handles both JSON and SSE modes.
 
-##### Example 8-28. Handling a `POST` response from the server
+###### Example 8-28. Handling a `POST` response from the server
 
 ```
 async def _handle_post_request(self, ctx: RequestContext) -> None:
@@ -7805,7 +7801,7 @@ This snippet of `_handle_post_request()` shows the part of the code that handles
 
 If the incoming message’s root (the originating message) is a `JSONRPCRequest`, the `content-type` is checked and the appropriate handler is called. If the `content-type` is JSON, `_handle_json_response()` reads the response body as a JSON object, validates it, creates a `SessionMessage` object out of it, and sends it to the session’s read stream. Handling the SSE response is similar, but it iterates through an `httpx2.EventSource` object to read the response body as a stream of events in `_handle_sse_response()`. For each event, `_handle_sse_event()` is called, which writes the original ID to the event itself, creates a `SessionMessage` object from it, and sends it to the session’s read stream with the read stream writer to be processed by the session. Once the stream is exhausted, it is closed because the `POST` streams are ephemeral.
 
-###### Note
+**Note**
 
 This has been a long and dense chapter. Consider reviewing what happens at the level of the session objects in “The Session Objects”.
 
@@ -7815,7 +7811,7 @@ Earlier versions handled this differently. The client opened a dedicated long-li
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# Server-Sent Events
+### Server-Sent Events
 
 Before the introduction of Streamable HTTP, the go-to transport for remote MCP connections was HTTP server-sent events (SSE). SSE is a protocol that allows for a long-lived connection to be established between a client and a server, and for messages to be sent back and forth over that connection. However, as it began to be adopted, it became clear that SSE had fundamental problems that made it unsuitable for production use:
 
@@ -7832,11 +7828,11 @@ SSE was deprecated in favor of Streamable HTTP because of these problems with th
 
 </aside>
 
-### Disconnecting
+##### Disconnecting
 
 Because the Streamable HTTP transport is stateless, there is nothing to terminate: no subprocess as in stdio connections, and no long-lived session-scoped stream like Streamable HTTP had in older protocol versions because the *connection* is just a series of `POST`s. Disconnecting from the client side means just cancelling the active task group with `tg.cancel_scope.cancel()`. This aborts any in-flight `POST`s and then closes the memory stream endpoints with `aclose()`. On legacy connections, the client first calls `terminate_session()`, which sends a `DELETE` request so the server can clean up its session state; a modern server answers with a `405`, which the client ignores. On the server side, disconnection happens when the `connect()` context manager exits at server shutdown. With no session state to tear down, cleanup amounts to closing any open request streams and the memory stream endpoints.
 
-## The Transport Contract
+#### The Transport Contract
 
 The architecture of MCP allows for the implementation of custom transports, which can be used to support unique use cases that the standard transports do not cover. These cases could be based on performance (gRPC or WebSocket could allow for faster communication or larger file transfer), security compliance, or interactions with unique network topologies.
 
@@ -7856,17 +7852,17 @@ While the implementation details will vary greatly depending on the transport yo
 
 This is the generic pattern for any transport implementation, custom or otherwise. The official transports follow this pattern, and the Python SDK’s `ClientSession` and `ServerSession` classes are designed to work with any transport that fulfills this contract.
 
-## Transport-Level Security Considerations
+#### Transport-Level Security Considerations
 
 Each transport carries its own threat model, shaped by where the connection lives. With stdio, the client spawns the server as a subprocess, so the risks are local ones: a malicious or compromised server binary executes arbitrary code with the client’s privileges the moment it starts, and it inherits whatever the host process exposes, including environment variables, a common hiding place for API keys. The mitigations follow from that: install servers only from sources you trust and pin their versions, run them with the least privilege you can (sandboxed or containerized where possible), and pass secrets explicitly rather than handing over the full environment. Chapter 7 covers the practical side of vetting and configuring servers.
 
 Streamable HTTP moves the threat model onto the network. Anything between the client and server can read or alter plain-text traffic, so Transport Layer Security (TLS) is not optional in production, and because each request stands alone, every request must be authenticated; there is no session for trust to ride on. That statelessness also sunsets a whole class of attacks: with no session IDs, there is nothing to hijack or fixate, though a server that still accepts legacy connections keeps those risks and must generate unpredictable session IDs. Finally, a “local” server exposed over HTTP is still a network server: bind it to 127.0.0.1 rather than 0.0.0.0 and validate Origin headers, or a malicious web page can reach it through DNS rebinding.
 
-###### Tip
+**Tip**
 
 MCP has an excellent [Security Best Practices page](https://oreil.ly/FhqV_) covering attacks and mitigations at all levels.
 
-## The Right Transport for Your Use Case
+#### The Right Transport for Your Use Case
 
 You should consider several factors when picking the right transport for your use case. If you’re a client developer, you may want to support both stdio and Streamable HTTP transports, especially if your host application supports user-installed servers. If you are building servers, you have a few questions to answer to help guide your choice; see Table 8-3.
 
@@ -7920,11 +7916,11 @@ You should consider several factors when picking the right transport for your us
 
 These questions will help you guide your choice of transport and think through the trade-offs involved in each choice. Overall, the production versus development question is the most important. If you’re building anything for production, there is no other choice (besides potentially a custom transport) but Streamable HTTP.
 
-# Summary
+### Summary
 
 In sum, transports are a key part of the MCP architecture whose details are largely hidden from the developer. In this chapter, you saw more of these details than even many MCP maintainers do. We took a layered approach, starting with understanding the role messages play in MCP and their various types, such as request and response messages. We then moved on to session objects, which are collectively the core interaction layer between client and server code and the transport itself, abstracting away the details of how messages are sent and received over the wire by the transport. After that, we went into the next layer, examining transports themselves: stdio, Streamable HTTP, and a brief detour into SSE. We also made explicit the contract that a transport must fulfill to be compatible with the session objects to help you design your own transports. Finally, we touched on a decision-making framework for picking the right transport for your use case.
 
-# Chapter 9. Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP
+## Chapter 9. Wrapping Up: Tools to Help You Build, MCP Extensions, and Contributing to MCP
 
 What a ride. In this book, you’ve learned the following:
 
@@ -7940,13 +7936,13 @@ What a ride. In this book, you’ve learned the following:
 
 Now that you’ve learned all about the core of MCP, let’s wrap up by exploring some tools to help you build and effectively use MCP servers and clients. You’ll also learn about MCP extensions and how to contribute to the MCP community.
 
-# Tools to Help You Build
+### Tools to Help You Build
 
 With the explosion of MCP’s popularity, tools were created (and are being created) to help you better build and use MCP servers and clients. They tend to solve common problems that either are unaddressed by MCP itself, or make the experience of deploying and operating MCP-powered agents easier and more compliant for builders.
 
 While many third-party tools have been released, they’ve really coalesced around *governance* (how we deploy, maintain, authorize use of, and serve MCP servers) and *context management* (how we effectively use context to keep token usage low but response quality high). In this section, we will look at the landscape of these two broad areas while also digging into specific tools, like the MCP registry for improving server discovery, Code Mode for more efficient tool calling, alternative MCP frameworks for better developer experience, and testing tools.
 
-## MCP Registry
+#### MCP Registry
 
 The [MCP registry](https://oreil.ly/hpA4N) is the first attempt at providing a programmable, centralized repository of all MCP servers. Before the registry, you had to dig through the internet, and more often GitHub, to find MCP servers that could be used for a given task. Even though MCP is all about discoverability internally, it wasn’t initially built to enable discovery of entire servers. This became a problem as the community formed and began building exponentially increasing numbers of MCP servers: most had only a repo on GitHub, which can make it hard for humans and agents to sift through the noise for the perfect server.
 
@@ -7960,13 +7956,13 @@ The architecture of the MCP registry is shown in Figure 9-1.
 
 ![Diagram illustrating the MCP registry ecosystem, showing the flow of server information from developers to the official MCP registry and various interlinked subregistries, which connect to clients like Claude Code, VS Code, and custom clients.](assets/aiam_0901.png)
 
-###### Figure 9-1. The architecture of the MCP registry ecosystem, showing public and private subregistries and their connections to the official MCP registry and one another
+*Figure 9-1. The architecture of the MCP registry ecosystem, showing public and private subregistries and their connections to the official MCP registry and one another*
 
 At the top of this architecture is the official MCP registry. This is where MCP server developers submit their server’s metadata, including where the actual packaged code lives. Subregistries can pull data from the official MCP registry *and* from other subregistries, and even have their own server entries, such as for servers that are internal to an enterprise with its own MCP registry. Subregistries can curate the data they pull from the official registry, add additional metadata and annotations, and serve more specific communities. Downstream of that, users can pull from the official registry or any subregistry by using the same API with the tool of their choice.
 
 The basic server metadata that gets added to the official MCP registry is minimal, but flexible enough to allow subregistries to be creative with the way they annotate and display server information. The basic fields include the server’s name, description, title, the repository where the server’s code is hosted, as well as a list of packages that point to whatever package registry hosts the server, such as npm or PyPI. The full schema is available at the [MCP registry GitHub repository](https://oreil.ly/flhgQ). This specification includes a `_meta` field that can be used by both the publisher to provide server metadata and the registry provider to add registry-specific metadata for users of the registry. This is where a subregistry would store its specific data, such as user ratings for a server, allowing humans, traditional software, and agents to get all the data used by a given subregistry to enrich its server listings.
 
-## Governance
+#### Governance
 
 For enterprises, building an MCP server and hosting it somewhere really isn’t enough. Many organizations may want to deploy multiple servers behind a unified authentication experience, or a single API endpoint allowing for server proxying, or just have an easier time deploying agents at all. These features (and many more) are offered by the class of tools and platforms I’m calling *all-in-one governance tools*. These tools are as diverse as their users’ needs, but the common thread is that they provide a way for providers to secure, deploy, and host MCP servers. Some are truly all-in-one, like [MintMCP](https://mintmcp.com), [Arcade Cloud](https://arcade.dev), and [Prefect Horizon](https://prefect.io/horizon), providing deployment tooling, *MCP gateways* (a single, secure entrypoint to all MCP servers an organization provides), ready-to-use MCP subregistries, authentication, observability tooling, and often much of the same tooling for agents as well.
 
@@ -7980,15 +7976,15 @@ The main advantage of using MCP tunnels is closing off the inbound attack surfac
 
 ![Diagram comparing network security: a direct inbound connection exposing the MCP server to open ports versus using MCP Tunnels to shield the network with an outbound connection to an Anthropic edge proxy.](assets/aiam_0902.png)
 
-###### Figure 9-2. The security posture and attack surfaces with and without MCP tunnels
+*Figure 9-2. The security posture and attack surfaces with and without MCP tunnels*
 
-## Code Mode
+#### Code Mode
 
 To power its MCP portals, Cloudflare also developed [Code Mode](https://oreil.ly/SQF9S), inspired in part by Anthropic’s [code execution research](https://oreil.ly/Ct0pi). Code Mode was developed as a way for Cloudflare to reduce token use for its own agents while also increasing performance when its agents were overloaded with tools.
 
 With Code Mode, instead of loading the full tool schema from one or more MCP servers into the agent’s context window, Cloudflare’s agent SDK will convert the tool spec into a more compact TypeScript API. This is then sent to the LLM to write code against, depending on what the user requests, and that code is executed in an isolated sandbox. When a tool needs to be called, instead of the model requesting it and the client sending the `CallTool` message to the MCP server for each successive call, that is all done at once by the generated code in the sandbox, which will emit the proper JSON-RPC messages to the server. The sandbox acts as a second client, credentials and all, preventing any credentials from being exposed to the model.
 
-###### Note
+**Note**
 
 You might see a pattern here if you squint hard enough. Code Mode and code execution both try to shove as much deterministic code as possible into a single tool call. When we talked about tool design in Chapter 5, I recommended something similar: build tools that encode full behaviors rather than composable atoms of behavior. When we build in this way, we are also shoving as much deterministic code as possible into a single tool call. This reduces the number of tools used, the context used, and the amount of confusion your model will experience at its choice of tools to use.
 
@@ -7996,7 +7992,7 @@ Another form of this is available as well, in which the sandboxed code execution
 
 So why isn’t this used universally? There are a few reasons. First, Code Mode is not a universal win for every call. If you have only a small number of purpose-built tools that don’t require much, if any, training at all, you won’t see much of a win with Code Mode. Second, if you do need to chain tools intelligently, but the structure of that chain itself depends on the *meaning* of the output of previous tool calls, then Code Mode won’t be as helpful. This is because the output of each tool needs to go to the LLM rather than being consumed as input by the next tool, requiring a round trip to the model for each tool call, compounding error and slowing responses. This can also cause security risks, since untrusted tool output is being fed directly back into the model.
 
-## Alternative MCP Frameworks
+#### Alternative MCP Frameworks
 
 As you’ve now learned, the MCP SDKs are powerful but sometimes confusing. This has led to some organizations deciding to roll their own frameworks using the canonical SDKs to add their design philosophy and attempt to improve the developer experience. Early on, several alternative frameworks sprung up to address issues that some of the official SDKs had—like not fully implementing the MCP spec or slow development times. These have largely been addressed, and so many of these projects have been abandoned. Two major ones remain, however.
 
@@ -8004,7 +8000,7 @@ Prefect, the creators of Horizon, also created [FastMCP](https://oreil.ly/8FMLt)
 
 The other major alternative framework is Arcade’s [arcade-mcp](https://arcade.dev/mcp). This one focuses solely on building MCP servers rather than being an all-in-one framework like FastMCP or the Python SDK. However, arcade-mcp doesn’t just make building MCP servers and tools easier, but integrates with the Arcade Cloud platform for simplified deployment and authorization. As a bonus, it also includes a small evaluation library to help you test your server’s tool-calling accuracy against any LLM that you have access to. Once you’ve mastered the official SDK and are ready to deploy a production-ready server, both FastMCP and arcade-mcp can help you avoid many of the deployment headaches you might encounter.
 
-## Testing
+#### Testing
 
 If you’ve read through this book, you’re already familiar with some tools and techniques for testing, especially for servers. You used MCP Inspector heavily in Chapters 5 and 7, so this section won’t go deep into the weeds on how to use it. But let’s talk a little bit about what it is. MCP Inspector is a visual debugger for MCP servers. Under the hood, this means that it is a fully featured MCP client that powers a UI built to test and debug any MCP server that it can connect to. MCP Inspector supports every client and server feature in the MCP spec, allowing you to test any MCP server that you have access to. It works by connecting to your local server and providing a UI that can display the results of the various MCP messages, like `tools/list`, `tools/call`, `prompts/list`, etc.
 
@@ -8014,29 +8010,29 @@ MCPJam’s approach is a bit different: while it contains a standalone inspector
 
 ![Screenshot of MCPJam Playground UI displaying a trace of a tool request, showing interactions between the user, agent, and tool with corresponding latency times.](assets/aiam_0903.png)
 
-###### Figure 9-3. The MCPJam playground UI, showing a trace of a request that uses a tool call
+*Figure 9-3. The MCPJam playground UI, showing a trace of a request that uses a tool call*
 
 Of course, because of the built-in inspector interface, you can also trigger tools, prompts, and more manually. While this is a major help for debugging, the ability to compare performance across models side by side transforms it. MCPJam also contains an OAuth debugger that can test for conformance with OAuth as it is supported in different protocol versions and walk through all the OAuth steps with you.
 
 In addition to its UI, MCPJam also has a CLI tool that your agent of choice can use. This tool has the same features of the UI, just optimized for interaction with agents.
 
-# MCP Extensions
+### MCP Extensions
 
 MCP extensions began with the introduction of MCP Apps and MCP Auth Extensions in the 2025-11-25 MCP specification release, with a formalized framework for extensions arriving with the 2026-07-28 release candidate. *MCP extensions* are a way to extend the protocol with new features that are not part of the core protocol, but may still be useful to developers and are developed independently of the core protocol. These get a special identifier in the protocol of the form *`vendor ID`*`/`*`extension name`*, where the vendor ID is a string that identifies the vendor of the extension (and is strongly suggested to be a reverse domain name), and the extension name is a string that identifies the extension, such as `io.modelcontextprotocol/ui` for MCP Apps.
 
 MCP currently has four official extensions: MCP Apps, MCP OAuth Client Credentials and Enterprise-Managed Authorization (these two are grouped under the umbrella of MCP Auth Extensions), and MCP Tasks.
 
-## MCP Apps
+#### MCP Apps
 
 *MCP Apps* began as an independent project called MCP-UI, which was built to deliver UI components to clients over MCP. MCP-UI was integrated into MCP as an extension to the specification that helps server-based tools define their own UIs, allowing users to interact with the server in a more visual way than just the command line. MCP Apps combine the tool and resource primitives, with the tool description taking a new field, `_meta.ui.resourceUri`, that points to a resource that contains the UI itself. This is typically a bundle of HTML, CSS, and JavaScript that can be rendered in a web browser, but tools can also define external resources in the `_meta.ui.csp` field. MCP Apps were integrated as an extension to the protocol because they sit outside the scope of the core protocol and use a slightly modified JSON-RPC protocol for client/server communication.
 
 Because the extension is built on top of tools and resources, it uses existing MCP messages and capabilities, such as `tools/call` to interact with the server as well as new message types, prefixed with `ui/`. The actual apps run in a sandboxed iframe, preventing a rogue app from accessing host application or user data. MCP Apps have many use cases, like visualizing data exposed by an MCP server, displaying video via MCP resources, or building reports from locally available data. You can find more details in the full [MCP Apps documentation](https://oreil.ly/bgBAc).
 
-## MCP Auth Extensions
+#### MCP Auth Extensions
 
 MCP groups its authorization extension specifications in a single repository: [ext-auth](https://oreil.ly/hKPIC). Here, you can find governance rules for authorization extensions as a whole as well as the specifications for the existing extensions: OAuth Client Credentials and Enterprise-Managed Authorization. If you have a server that is doing typical interactive OAuth user authorization, you won’t need to use these extensions. Instead, they exist to cover less common authorization use cases, such as machine-to-machine auth (OAuth Client Credentials) or internal enterprise-wide auth (Enterprise-Managed Authorization).
 
-###### Warning
+**Warning**
 
 As of this writing, none of the major MCP clients support any of the auth extensions except for [Archestra](https://archestra.ai) which supports Enterprise-Managed Authorization.
 
@@ -8044,7 +8040,7 @@ Supporting OAuth Client Credentials is useful when you need to provide authoriza
 
 Enterprise-Managed Authorization, on the other hand, allows enterprises to use their preferred identity provider (such as Microsoft Entra ID, Okta, or Amazon Cognito) as a stand-in between MCP clients used by employees and MCP servers requiring authorization. This prevents client software users from having to authorize to each and every MCP server they happen to be using. This requires that the clients being used in the organization declare their support for the extension in the `extensions` field of the `capabilities` object, support SSO so that users can log in to their identity provider (and save the resulting identity assertion), be able to use the saved identity assertion to retrieve an ID-JAG token from the identity provider, allow organizations to set configurations for all users (overriding per-user settings), and of course, handle token scopes and scope errors gracefully.
 
-## MCP Tasks
+#### MCP Tasks
 
 [The MCP Tasks extension](https://oreil.ly/QMy21) supports asynchronous tool execution for MCP servers. Instead of a tool call blocking further execution, with MCP Tasks a server can choose to return a `CreateTaskResult` object with a `taskId` that the client can then use to poll the server for the task’s status. MCP Tasks exists because a stateless transport can’t hold a request open and block execution on the host application while a slow job runs, so the client can call a tool and (currently, only `tools/call`) immediately get the `CreateTaskResult` placeholder result with the task’s `taskId`. While the task is being worked on, the client can continue on with its other work while periodically polling the server by sending a `tasks/get` message with the task’s `taskId`. This will return a `GetTaskResult` object with the task’s status.
 
@@ -8069,17 +8065,17 @@ The task has completed unsuccessfully.
 `cancelled`  
 The task was cancelled by the client.
 
-###### Note
+**Note**
 
 As of this writing, the Python SDK does not support the Tasks extension, but it is part of the roadmap, so this overview remains at the protocol level.
 
 Because the task state lives on the server keyed by `taskId`, none of it depends on a single connection staying open. A client, as long as it stores its task IDs somewhere durable (to a database, an append-only log, to disk, etc.), won’t get its task interrupted if it reboots, crashes, moves to a new network, or otherwise has its connection to the wider internet disrupted, since there is no specific connection to maintain. When the client recovers, it can just continue right on polling for results.
 
-# Contributing to MCP
+### Contributing to MCP
 
 Contributing to MCP has become more straightforward over the years. First coming on the scene as an Anthropic side project in late 2024 with little governance guidance, MCP today is part of the Agentic AI Foundation and has a clear specification contribution pipeline and process. The main vehicle for proposing a change to the protocol is by submitting a *Specification Enhancement Proposal (SEP)* to the [MCP GitHub repository](https://oreil.ly/vGaaO) as a pull request. A good SEP is well researched, ideally has been discussed with related working groups in the [MCP Contributor Discord](https://oreil.ly/5N6Iz), addresses an issue that other MCP users also experience, and aligns with the [MCP design principles](https://oreil.ly/9L07O).
 
-###### Note
+**Note**
 
 Drafting an SEP for small changes, such as documentation changes or bug fixes is unnecessary. Instead, SEPs should address adding, changing, or removing existing protocol features; breaking changes to the protocol (e.g., the deprecation of sampling); or changes to governance-related items like contribution guidelines. SEPs are restricted to the protocol spec itself and aren’t used in any implementations like SDKs and extensions.
 
@@ -8107,7 +8103,7 @@ The initial round is informal, run by the sponsor, and takes place in the PR its
 
 Of course, this isn’t the only way to contribute to MCP. The official SDKs take issue reports and PRs like other Git-based open source projects, as does the official documentation. If you wish to contribute in any way to the MCP project, the [developer’s Discord](https://oreil.ly/5N6Iz) is an excellent place to start, and the [Working and Interest Groups page](https://oreil.ly/jtpax) can help you find areas of focus that line up with your interests.
 
-# What Comes Next For MCP?
+### What Comes Next For MCP?
 
 MCP is moving fast. Over the course of writing this book, I’ve seen three specification releases, numerous SDK updates, and at least one (as yet incomplete) major update to the Python SDK. Keeping up can be overwhelming, so knowing what is on the horizon can help you skate to where the puck is going.
 
@@ -8127,7 +8123,7 @@ SEPs relating to these areas can expect to get prioritized review, and accepted 
 
 And with that, our journey into MCP is complete yet also just starting. You have built a strong foundation in the protocol itself and especially its implementation in Python. You have more than everything you need to start writing your own clients, servers, and even transports. Not only that, you have gained some hard-won knowledge that will help you immensely should you choose to contribute to the protocol or the Python SDK. Now go forth and build!
 
-# Appendix. A Refresher on Decorators
+## Appendix. A Refresher on Decorators
 
 Decorators are a bit of syntactic sugar in Python that allow you to modify the behavior of a function without changing the code of the function itself. They work because functions are first-class objects in Python, which means, among other things, that you can pass functions as arguments to other functions. So when you decorate a function, the decorated function is passed as an argument to the decorator function, which then will call the decorated function at some point during the execution of the rest of its logic.
 
@@ -8139,7 +8135,7 @@ Since the v2 SDK update, the high-level server API’s tool decorator has only a
 
 Decorators are often difficult to wrap your head around. When writing my own, I frequently find myself referring to several tutorials to help refresh myself on the concept and write them appropriately. One of my favorite resources for this is [“Primer on Python Decorators”](https://realpython.com/primer-on-python-decorators) by Geir Arne Hjelle on [Real Python](https://realpython.com).
 
-# Index
+## Index
 
 ### A
 
@@ -9874,11 +9870,11 @@ Decorators are often difficult to wrap your head around. When writing my own, I 
 
 - Ziegler, Albert, Designing prompts
 
-# About the Author
+## About the Author
 
 **Kyle Stratis** is the founder and principal consultant of Stratis Data Labs, where he provides start-ups and large firms alike with his expertise in AI engineering, computer vision, data engineering, and machine learning platform engineering garnered over a decade as a software engineer. In addition to designing data architecture, building AI platforms and agents, and migrating analytics workflows to the cloud for his clients, he writes about Python, LLMs, and personal knowledge management at *https://kylestratis.com*.
 
-# Colophon
+## Colophon
 
 The animal on the cover of *AI Agents with MCP* is a cacomistle (*Bassariscus*), a relative of the raccoon also known as a ringtail. The name means “half-cat” or “half-puma” in Nahuatl, a native Mexican language. The cacomistle has six subspecies, which all inhabit tropical and subtropical forests of Central America and southwestern North America.
 
