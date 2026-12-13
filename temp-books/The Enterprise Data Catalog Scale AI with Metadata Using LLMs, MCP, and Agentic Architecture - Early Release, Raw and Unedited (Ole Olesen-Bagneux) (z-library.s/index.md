@@ -6,7 +6,7 @@
 
 **SECOND EDITION**
 
-**The Enterprise Data Catalog**
+# The Enterprise Data Catalog
 
 **Scale AI with Metadata Using LLMs, MCP, and Agentic Architecture**
 
@@ -16,8 +16,7 @@
 
 ![](images/page_4_equation_5.jpg)
 
-## The Enterprise Data Catalog
-
+**The Enterprise Data Catalog**
 **by Ole Olesen-Bagneux**
 
 **Copyright © 2027 O’Reilly Media, Inc. All rights reserved.**
@@ -125,20 +124,16 @@
 
 **Brief Table of Contents (Not Yet Final)**
 
-## Preface (available)
-
+- Preface (available)
 **Chapter 1: Introduction to Data Catalogs (available) Chapter 2: Organize Data: Design a Robust Architecture for Search (available) Chapter 3: Search Data: Concepts, Features, Mechanics, Patterns (available) Chapter 4: Search for Data Patterns (available)**
 
-## Chapter 5 Access and Observe Data (unavailable)
-
+- Chapter 5 Access and Observe Data (unavailable)
 **Chapter 6 Empower End Users and Engage Stakeholders (unavailable)**
 
-## Chapter 7 Data Domains (unavailable)
-
+- Chapter 7 Data Domains (unavailable)
 **Chapter 8 Data Architecture, Providers, and Consumers (unavailable)**
 
-## Chapter 9 Data Products and Data Contracts (unavailable)
-
+- Chapter 9 Data Products and Data Contracts (unavailable)
 **Chapter 10 Manage Data: Improve Lifecycle Management (unavailable) Chapter 11 e Data Catalog Is Now a Source in Itself (unavailable) Chapter 12 e LLM + KG Pattern (unavailable) Chapter 13 Standards and AI (unavailable)**
 
 **Preface**
