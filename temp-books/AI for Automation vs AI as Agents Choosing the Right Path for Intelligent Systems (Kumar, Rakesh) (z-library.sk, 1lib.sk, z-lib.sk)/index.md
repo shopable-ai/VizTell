@@ -4065,7 +4065,7 @@ Needs continuous updates and monitoring.
 
 ------------------------------------------------------------------------
 
-## Conclusion: When to Use Each Approach?
+### Conclusion: When to Use Each Approach?
 
 | Feature                | AI for Automation (Rules) | AI as an Agent (Learning) |
 |------------------------|---------------------------|---------------------------|
@@ -4218,7 +4218,7 @@ Needs constant updates to stay relevant.
 
 ------------------------------------------------------------------------
 
-## Conclusion: When to Use Each Approach?
+### Conclusion: When to Use Each Approach?
 
 | Feature | AI for Automation (Rules) | AI as an Agent (Learning) |
 |----|----|----|
@@ -4357,7 +4357,7 @@ Less interpretable than rule-based systems.
 
 ------------------------------------------------------------------------
 
-## Conclusion: When to Use Each Approach?
+### Conclusion: When to Use Each Approach?
 
 | Feature | AI for Automation (Rules) | AI as an Agent (Learning) |
 |----|----|----|
@@ -4466,7 +4466,7 @@ Slower than rule-based responses.
 
 ------------------------------------------------------------------------
 
-## Conclusion: When to Use Each Approach?
+### Conclusion: When to Use Each Approach?
 
 | Feature | AI for Automation (Rules) | AI as an Agent (Learning) |
 |----|----|----|
@@ -4625,7 +4625,7 @@ May produce incorrect predictions if trained on biased data.
 
 ------------------------------------------------------------------------
 
-## Conclusion: When to Use Each Approach?
+### Conclusion: When to Use Each Approach?
 
 | Feature          | AI for Automation (Rules) | AI as an Agent (Learning) |
 |------------------|---------------------------|---------------------------|
