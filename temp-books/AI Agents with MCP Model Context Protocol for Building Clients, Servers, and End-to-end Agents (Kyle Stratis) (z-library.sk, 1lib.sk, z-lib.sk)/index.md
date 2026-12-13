@@ -7828,7 +7828,7 @@ SSE was deprecated in favor of Streamable HTTP because of these problems with th
 
 </aside>
 
-##### Disconnecting
+#### Disconnecting
 
 Because the Streamable HTTP transport is stateless, there is nothing to terminate: no subprocess as in stdio connections, and no long-lived session-scoped stream like Streamable HTTP had in older protocol versions because the *connection* is just a series of `POST`s. Disconnecting from the client side means just cancelling the active task group with `tg.cancel_scope.cancel()`. This aborts any in-flight `POST`s and then closes the memory stream endpoints with `aclose()`. On legacy connections, the client first calls `terminate_session()`, which sends a `DELETE` request so the server can clean up its session state; a modern server answers with a `405`, which the client ignores. On the server side, disconnection happens when the `connect()` context manager exits at server shutdown. With no session state to tear down, cleanup amounts to closing any open request streams and the memory stream endpoints.
 
