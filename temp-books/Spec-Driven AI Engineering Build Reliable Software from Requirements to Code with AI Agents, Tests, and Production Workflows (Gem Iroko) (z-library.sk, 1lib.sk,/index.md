@@ -2,7 +2,7 @@
 
 ![插图](assets/image_rsrcR03.jpg)
 
-Spec-Driven AI Engineering
+# Spec-Driven AI Engineering
 
 Build Reliable Software from Requirements to Code with AI Agents, Tests, and Production Workflows
 
@@ -24,13 +24,13 @@ First Edition.\
 Publisher: Gem Iroko\
 Printed edition prepared for black-and-white paperback readability.
 
-# Dedication
+## Dedication
 
 To every builder who wants AI to make software engineering clearer, safer, and more reliable - not more chaotic.
 
 May this book help you turn vague ideas into well-specified systems, and may every project you build become easier to understand, test, review, deploy, and maintain.
 
-# Acknowledgments
+## Acknowledgments
 
 This book exists because software work is changing. Product managers are writing more technical requests. Developers are reviewing more AI-generated code. Teams are learning that speed without structure can create hidden risk. Spec-driven engineering is one practical answer to that challenge.
 
@@ -40,177 +40,7 @@ Special appreciation goes to every reader who approaches AI-assisted development
 
 Finally, thank you to the builders who are not satisfied with shallow prompting. This book is for you: the reader who wants to understand the system, control the workflow, and build software that can survive real use.
 
-Table of Contents
-
-Dedication
-
-Acknowledgments
-
-Preface
-
-How to Use This Book
-
-Who This Book Is For
-
-What You Will Build Throughout This Book
-
-Recommended Tools and Development Environment
-
-Suggested Project Workspace
-
-PART I
-
-Foundations of Spec-Driven AI Engineering
-
-Chapter 1
-
-Why Spec-Driven AI Engineering Matters
-
-Chapter 2
-
-From Ideas to Engineering Intent
-
-Chapter 3
-
-The Spec-Driven AI Engineering Lifecycle
-
-Chapter 4
-
-Setting Up the Spec-Driven AI Engineering Workspace
-
-Part II
-
-Requirements, Specifications, and System Design
-
-Chapter 5
-
-Writing Clear Software Requirements
-
-Chapter 6
-
-Building a Product Requirements Document
-
-Chapter 7
-
-Creating Technical Specifications
-
-Chapter 8
-
-Designing Software Architecture with AI Support
-
-Chapter 9
-
-Data Models, APIs, and Integration Specs
-
-Chapter 10
-
-Requirements Traceability from Spec to Code
-
-Part III
-
-AI Agents, Prompts, and Controlled Spec-to-Code Workflows
-
-Chapter 11
-
-Working with AI Coding Agents
-
-Chapter 12
-
-Context Engineering for AI Development
-
-Chapter 13
-
-Prompting from Specifications
-
-Chapter 14
-
-Turning Specifications into Engineering Tasks
-
-Chapter 15
-
-GitHub and Version Control for AI Agent Workflows
-
-Chapter 16
-
-Building the Spec-to-Code Pipeline
-
-Part IV
-
-Test-Driven and Quality-Driven AI Engineering
-
-Chapter 17
-
-Test Planning Before Code Generation
-
-Chapter 18
-
-Using AI to Generate and Improve Tests
-
-Chapter 19
-
-Debugging AI-Generated Software
-
-Chapter 20
-
-Code Review and Refactoring with AI Agents
-
-Part V
-
-Security, Reliability, and Production Workflows
-
-Chapter 21
-
-Security-First Spec-Driven Engineering
-
-Chapter 22
-
-Reliability and Error Handling
-
-Chapter 23
-
-Deployment Planning and DevOps Workflows
-
-Chapter 24
-
-Monitoring, Maintenance, and Spec Drift
-
-Part VI
-
-Real-World Spec-Driven AI Engineering Projects
-
-Chapter 25
-
-Project 1 - Building a Task Management App from Requirements to Tested Code
-
-Chapter 26
-
-Project 2 — Building an AI Customer Support System from Specs to Deployment
-
-Chapter 27
-
-Project 3 - Building a SaaS Analytics Dashboard with a Spec-First Workflow
-
-Chapter 28
-
-Capstone Project - Building a Production-Ready AI-Powered Web Application
-
-Part VII
-
-Scaling Spec-Driven AI Engineering
-
-Chapter 29
-
-Working with Product Managers, Developers, and AI Agents
-
-Chapter 30
-
-Building a Repeatable Spec-Driven AI Engineering System
-
-A Small Request from the Author
-
-Appendices
-
-# Preface
+## Preface
 
 AI coding agents can generate code quickly, but speed alone does not create reliable software. A fast agent can also create the wrong feature, miss a security rule, ignore an edge case, or produce code that looks correct until the first real user touches it.
 
@@ -238,7 +68,7 @@ You will learn how to control AI-assisted software development with clear artifa
 | Fix problems after users complain | Define logging, monitoring, and maintenance expectations early |
 | Let requirements live in chat history | Store requirements and specs in reusable project documents |
 
-# How to Use This Book
+## How to Use This Book
 
 Read this book as a practical workflow, not as a collection of separate theory chapters. Each part builds on the one before it. If you follow the sequence, you will move from planning to implementation to production in a controlled way.
 
@@ -262,7 +92,7 @@ Do not ask an AI agent to build a feature until you can explain the requirement,
 </thead>
 &#10;</table>
 
-# Who This Book Is For
+## Who This Book Is For
 
 This book is for you if you want to use AI coding agents without losing engineering discipline. You do not need to be an expert architect, but you should be willing to think before you generate code.
 
@@ -277,7 +107,7 @@ This book is for you if you want to use AI coding agents without losing engineer
 
 This book is not for someone who wants a magic prompt that replaces thinking. AI can accelerate implementation, but you still need judgment, structure, testing, and review.
 
-# What You Will Build Throughout This Book
+## What You Will Build Throughout This Book
 
 You will build more than code. You will build an engineering system. The chapters guide you through a chain of artifacts that make AI-generated work easier to control and improve.
 
@@ -295,7 +125,7 @@ Figure FM.1 - The book roadmap from idea to monitored production system.
 | Part VI - Real-World Projects | You complete three project workflows and a capstone using the same spec-first method. |
 | Part VII - Scaling the System | You adapt the method for teams, handoffs, quality metrics, and long-term repeatable use. |
 
-# Recommended Tools and Development Environment
+## Recommended Tools and Development Environment
 
 You can complete the book with a simple local setup. Use the tools you already know when possible. The workflow matters more than the brand of tool.
 
@@ -319,7 +149,7 @@ This book is designed to be self-contained. You may use GitHub or another hostin
 </thead>
 &#10;</table>
 
-# Suggested Project Workspace
+## Suggested Project Workspace
 
 A clean project workspace keeps your specifications, tasks, tests, and code connected. The folder names below are suggestions. You may rename them, but keep the separation clear.
 
@@ -363,13 +193,9 @@ Before code, write the spec. Before accepting code, run the tests. Before releas
 </thead>
 &#10;</table>
 
-# PART I
+## PART I: Foundations of Spec-Driven AI Engineering
 
-# Foundations of Spec-Driven AI Engineering
-
-# Chapter 1
-
-# Why Spec-Driven AI Engineering Matters
+### Chapter 1. Why Spec-Driven AI Engineering Matters
 
 Build reliable software by linking requirements, specifications, tasks, tests, code, review, and deployment.
 
@@ -394,7 +220,7 @@ You will not start with a large system. You will start with a simple idea and le
 </thead>
 &#10;</table>
 
-## 1.1 The Problem with Random AI Coding
+#### 1.1 The Problem with Random AI Coding
 
 Random AI coding happens when you ask an AI assistant or coding agent to build software before you clearly define what the software must do. The prompt may sound simple: "Build me a task management app" or "Create a login system." The problem is that those prompts hide too many decisions.
 
@@ -425,7 +251,7 @@ The goal of this book is not to slow you down with paperwork. The goal is to hel
 
 Figure 1.1 Random AI coding moves quickly but depends on hidden assumptions. Spec-driven AI engineering gives the AI a structured path to follow.
 
-## 1.2 Why "Vibe Coding" Breaks Down in Real Projects
+#### 1.2 Why "Vibe Coding" Breaks Down in Real Projects
 
 "Vibe coding" is a casual way of describing software work where you keep prompting the AI until the result feels right. This can be useful for experiments, prototypes, or learning. It becomes weak when the project must serve real users, handle real data, or survive future changes.
 
@@ -452,7 +278,7 @@ This does not mean you should never explore with AI. Exploration is valuable. Th
 </thead>
 &#10;</table>
 
-## 1.3 What Spec-Driven AI Engineering Means
+#### 1.3 What Spec-Driven AI Engineering Means
 
 Spec-Driven AI Engineering is a practical workflow for building software with AI support by using specifications as the source of direction. A specification does not need to be a huge document. It can be a focused, structured description of what must be built, how it should behave, how it will be tested, and what limits the AI must respect.
 
@@ -497,7 +323,7 @@ When the title is missing, the endpoint returns a validation error and no task i
 </thead>
 &#10;</table>
 
-## 1.4 From Prompting to Engineering Discipline
+#### 1.4 From Prompting to Engineering Discipline
 
 Prompting is useful, but prompting alone is not a software engineering process. A prompt is an instruction. Engineering discipline is the system that tells you what to instruct, when to instruct it, how to verify the result, and how to prevent uncontrolled changes.
 
@@ -522,7 +348,7 @@ Notice the difference. The weak prompt gives the AI a large open space. The spec
 </thead>
 &#10;</table>
 
-## 1.5 Why Requirements Must Come Before Code
+#### 1.5 Why Requirements Must Come Before Code
 
 Requirements come before code because they define the standard that the code must satisfy. Without requirements, you may still get working code, but you cannot know whether it is the right code.
 
@@ -553,7 +379,7 @@ Figure 1.2 A feature should be traceable from requirement to specification, task
 </thead>
 &#10;</table>
 
-## 1.6 How AI Agents Change Software Development
+#### 1.6 How AI Agents Change Software Development
 
 AI agents change software development because they can do more than answer questions. Depending on the tool you use, an agent may inspect files, propose changes, edit code, generate tests, run commands, explain failures, and suggest improvements. This makes the agent powerful, but it also increases the need for control.
 
@@ -575,7 +401,7 @@ Figure 1.3 AI agents are most useful when requirements, specs, tasks, and tests 
 
 This is why the book does not teach you to simply "ask better prompts." It teaches you to build a complete working system around the prompts. The prompt is only one part of the process.
 
-## 1.7 The New Role of the Developer in AI-Assisted Engineering
+#### 1.7 The New Role of the Developer in AI-Assisted Engineering
 
 AI does not remove your responsibility as a developer. It changes where your responsibility is most valuable. Instead of spending all your effort typing every line of code, you spend more effort defining the right problem, shaping the design, controlling the workflow, reviewing output, and protecting quality.
 
@@ -600,7 +426,7 @@ You still need technical judgment. In fact, AI makes judgment more important. Th
 </thead>
 &#10;</table>
 
-## 1.8 The Complete Spec-Driven AI Engineering Workflow
+#### 1.8 The Complete Spec-Driven AI Engineering Workflow
 
 The workflow used throughout this book is simple enough for beginners and structured enough for serious software work. You will use it repeatedly until it becomes natural.
 
@@ -660,7 +486,7 @@ Review checklist:<br />
 </thead>
 &#10;</table>
 
-## 1.9 What You Will Learn in This Book
+#### 1.9 What You Will Learn in This Book
 
 This book will guide you through the full journey from a rough idea to a production-ready software workflow. You will not be asked to depend on external companion files. The templates, prompts, examples, task cards, checklists, and project materials you need will be included directly in the book.
 
@@ -679,7 +505,7 @@ As you move through the book, keep one question in mind:
 </thead>
 &#10;</table>
 
-### Key Takeaways
+#### Key Takeaways
 
 - Random AI coding is fast, but it often hides assumptions that become bugs, rework, and confusion.
 - Spec-driven AI engineering gives the AI a clear target before it writes or changes code.
@@ -688,7 +514,7 @@ As you move through the book, keep one question in mind:
 - AI agents are powerful, but they need guardrails: specs, task cards, test plans, and human review.
 - Your role shifts from typing every line to directing, constraining, reviewing, and improving the work.
 
-### Review Questions
+#### Review Questions
 
 1.  Why does a vague prompt often produce weak software?
 2.  What is the difference between exploration and implementation?
@@ -697,7 +523,7 @@ As you move through the book, keep one question in mind:
 5.  How does traceability help you find missing or incomplete work?
 6.  What responsibilities remain with you even when an AI agent writes code?
 
-### Practical Exercises
+#### Practical Exercises
 
 Use these exercises to practice the core idea of the chapter. Keep your answers short and specific. The purpose is not to write a long document. The purpose is to make the next engineering step clear.
 
@@ -726,7 +552,7 @@ Use these exercises to practice the core idea of the chapter. Keep your answers 
 </thead>
 &#10;</table>
 
-### Chapter Checklist
+#### Chapter Checklist
 
 - You can explain why random AI coding creates risk.
 - You can describe the spec-driven workflow in the correct order.
@@ -735,13 +561,11 @@ Use these exercises to practice the core idea of the chapter. Keep your answers 
 - You can describe how an AI agent should be controlled with specs, tasks, and review.
 - You understand that every chapter in this book builds on the requirement-to-code chain.
 
-### In Summary
+#### In Summary
 
 Spec-Driven AI Engineering helps you move from unpredictable AI output to controlled software delivery. Instead of asking an AI agent to guess the product, you define requirements, specifications, tasks, and tests first. This chapter showed why vague prompts create hidden assumptions, why requirements must come before code, and why AI agents become safer when they work inside guardrails. In the next chapter, you will take the first practical step: turning a rough idea into clear engineering intent.
 
-# Chapter 2
-
-# From Ideas to Engineering Intent
+### Chapter 2. From Ideas to Engineering Intent
 
 Turn a rough idea into a clear build direction before you ask an AI agent to create software.
 
@@ -772,7 +596,7 @@ You will use this chapter every time you begin a new project. Before you write r
 
 Figure 2.1: A raw idea becomes useful only after you clarify the problem, users, goals, and constraints.
 
-## 2.1 Understanding the Raw Product Idea
+#### 2.1 Understanding the Raw Product Idea
 
 Every software project starts as a rough idea. The idea may come from a business owner, a customer complaint, a team meeting, your own observation, or a quick message such as, "I need an app that helps people manage tasks."
 
@@ -799,7 +623,7 @@ Ask me the smallest set of questions needed to identify the problem, users, goal
 </tbody>
 </table>
 
-## 2.2 Separating Vision from Implementation
+#### 2.2 Separating Vision from Implementation
 
 A common beginner mistake is to mix the product vision with implementation decisions too early. Vision explains what the software should achieve. Implementation explains how you might build it.
 
@@ -826,7 +650,7 @@ Figure 2.2: Keep the vision clear before you commit to implementation choices.
 </tbody>
 </table>
 
-## 2.3 Defining the Problem Clearly
+#### 2.3 Defining the Problem Clearly
 
 A weak project begins with a feature request. A strong project begins with a problem statement. A feature request says what someone thinks should be built. A problem statement explains why something needs to be built.
 
@@ -851,7 +675,7 @@ Use this structure: affected user, current difficulty, consequence, desired impr
 </tbody>
 </table>
 
-## 2.4 Identifying Users, Goals, and Constraints
+#### 2.4 Identifying Users, Goals, and Constraints
 
 After you define the problem, you need to identify three things: users, goals, and constraints. These three elements prevent the project from becoming too broad.
 
@@ -876,7 +700,7 @@ Do not describe users as "everyone." A system built for everyone usually satisfi
 </tbody>
 </table>
 
-## 2.5 Turning Business Needs into Software Direction
+#### 2.5 Turning Business Needs into Software Direction
 
 Business needs are usually written in human language: reduce delays, improve reporting, serve customers faster, avoid errors, save money, increase trust, or make work easier. Your job is to translate those needs into software direction.
 
@@ -902,7 +726,7 @@ Return: primary users, main capabilities, key data, quality expectations, and wh
 </tbody>
 </table>
 
-## 2.6 Avoiding Ambiguous Project Requests
+#### 2.6 Avoiding Ambiguous Project Requests
 
 Ambiguity is one of the biggest causes of poor AI-generated software. AI agents are very good at filling gaps. The problem is that they may fill those gaps differently from what you actually need.
 
@@ -926,7 +750,7 @@ When a request feels simple, test it by asking what could be interpreted in more
 </tbody>
 </table>
 
-## 2.7 Writing an Engineering Intent Document
+#### 2.7 Writing an Engineering Intent Document
 
 The Engineering Intent Document is the first formal artifact in your spec-driven workflow. It is shorter than a product requirements document and simpler than a technical specification. Its job is to capture the build direction before you expand it into detailed requirements.
 
@@ -963,7 +787,7 @@ Return a concise document with: problem statement, users, goals, core capabiliti
 </tbody>
 </table>
 
-## 2.8 Practical Example: Turning a Rough App Idea into a Clear Build Direction
+#### 2.8 Practical Example: Turning a Rough App Idea into a Clear Build Direction
 
 Now you will walk through the full process using a simple example. The rough idea is: "Build an app that helps small teams manage tasks."
 
@@ -1005,7 +829,7 @@ In the next chapter, this kind of intent becomes part of the full Spec-Driven AI
 </tbody>
 </table>
 
-## Key takeaways
+#### Key takeaways
 
 • A raw idea is not ready for engineering work until you clarify the problem, users, goals, constraints, and scope.
 
@@ -1017,7 +841,7 @@ In the next chapter, this kind of intent becomes part of the full Spec-Driven AI
 
 • The Engineering Intent Document is the bridge between a rough idea and formal requirements.
 
-## Chapter checklist
+#### Chapter checklist
 
 | Before you move to requirements, confirm that you have: | Done |
 |---------------------------------------------------------|------|
@@ -1029,7 +853,7 @@ In the next chapter, this kind of intent becomes part of the full Spec-Driven AI
 | Identified constraints and risks.                       | ☐    |
 | Defined simple success criteria.                        | ☐    |
 
-## Review questions
+#### Review questions
 
 1\. Why should you avoid prompting an AI agent directly from a raw idea?
 
@@ -1041,7 +865,7 @@ In the next chapter, this kind of intent becomes part of the full Spec-Driven AI
 
 5\. What is the purpose of an Engineering Intent Document?
 
-## Practical exercises
+#### Practical exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -1049,7 +873,7 @@ In the next chapter, this kind of intent becomes part of the full Spec-Driven AI
 | List users, goals, and constraints for a small inventory app. | A three-column table with at least two users, three goals, and three constraints. |
 | Write your own Engineering Intent Document for a project you want to build. | A concise one-page document using the template from this chapter. |
 
-## In Summary
+#### In Summary
 
 This chapter showed you how to turn a rough idea into engineering intent. You learned that a raw idea is useful but incomplete. It needs clarification before it can become requirements, specifications, tasks, tests, or code.
 
@@ -1057,9 +881,7 @@ You also learned how to separate vision from implementation, define the problem 
 
 In the next chapter, you will connect this intent to the full Spec-Driven AI Engineering lifecycle so you can see how each artifact leads to the next one.
 
-# Chapter 3
-
-# The Spec-Driven AI Engineering Lifecycle
+### Chapter 3. The Spec-Driven AI Engineering Lifecycle
 
 Move step by step from intent to requirements, specs, tasks, tests, code, deployment, and continuous improvement.
 
@@ -1090,7 +912,7 @@ You do not need to master every stage at once. You will learn the full path firs
 
 Figure 3.1: The lifecycle keeps your AI-assisted project moving through controlled stages instead of random coding sessions.
 
-## 3.1 The Role of Specifications in Modern Software
+#### 3.1 The Role of Specifications in Modern Software
 
 A specification is a written agreement about what the software should do, how it should behave, and what limits it must respect. In traditional development, specifications help people coordinate. In AI-assisted development, specifications do something even more important: they control what the AI is allowed to assume.
 
@@ -1114,7 +936,7 @@ A good specification gives you memory, control, and traceability. It remembers d
 </thead>
 &#10;</table>
 
-## 3.2 The Requirements Stage
+#### 3.2 The Requirements Stage
 
 The requirements stage answers the question: What must the system do? It is the first stage where your project becomes testable. You take the Engineering Intent Document and convert it into clear statements of expected behavior.
 
@@ -1143,7 +965,7 @@ Return functional requirements, non-functional requirements, business rules, per
 </thead>
 &#10;</table>
 
-## 3.3 The Product Specification Stage
+#### 3.3 The Product Specification Stage
 
 The product specification stage answers the question: How should the software work for the user? Requirements tell you what the system must do. The product specification explains the user experience, feature scope, workflows, and success conditions.
 
@@ -1169,7 +991,7 @@ Your product specification should describe user roles, user journeys, major scre
 </thead>
 &#10;</table>
 
-## 3.4 The Technical Design Stage
+#### 3.4 The Technical Design Stage
 
 The technical design stage answers the question: How should the system be built? This is where you translate product behavior into engineering structure.
 
@@ -1190,7 +1012,7 @@ This is also where AI can be useful as a reviewer. You can ask it to compare pos
 
 Figure 3.2: Each stage produces an artifact that supports the next stage and preserves traceability.
 
-## 3.5 The Task Planning Stage
+#### 3.5 The Task Planning Stage
 
 The task planning stage answers the question: What should be built first, second, and next? A technical specification may describe the system, but an AI agent still needs small, controlled work items.
 
@@ -1218,7 +1040,7 @@ Each task must include: task ID, goal, related requirement, expected output, acc
 </thead>
 &#10;</table>
 
-## 3.6 The Test Planning Stage
+#### 3.6 The Test Planning Stage
 
 The test planning stage answers the question: How will you prove the software works? This stage should happen before implementation because tests force you to clarify expected behavior.
 
@@ -1242,7 +1064,7 @@ When you plan tests before implementation, you give the AI agent a target. The a
 </thead>
 &#10;</table>
 
-## 3.7 The Implementation Stage
+#### 3.7 The Implementation Stage
 
 The implementation stage answers the question: How will the planned tasks become working software? This is the stage where coding finally happens.
 
@@ -1269,7 +1091,7 @@ Boundaries: Do not change unrelated files, do not add unrequested features, and 
 </thead>
 &#10;</table>
 
-## 3.8 The Review and Deployment Stage
+#### 3.8 The Review and Deployment Stage
 
 The review and deployment stage answers the question: Is the software safe and ready to run outside your development environment? Review comes before deployment because working code is not always correct code.
 
@@ -1285,7 +1107,7 @@ For a beginner, the most important idea is this: do not deploy simply because th
 | Were unrelated changes made? | The agent did not modify areas outside the task. |
 | Is deployment prepared? | Configuration, environment variables, data migration, logs, and rollback are considered. |
 
-## 3.9 The Maintenance and Improvement Stage
+#### 3.9 The Maintenance and Improvement Stage
 
 The maintenance and improvement stage answers the question: How will the system stay correct after it changes? Software does not stop evolving after deployment. Users find problems, business needs change, bugs appear, and new features become necessary.
 
@@ -1310,7 +1132,7 @@ To prevent spec drift, update the relevant requirement, product spec, technical 
 </thead>
 &#10;</table>
 
-## 3.10 How AI Agents Fit into Each Stage
+#### 3.10 How AI Agents Fit into Each Stage
 
 AI agents can help at every stage, but they should not control every stage. You remain responsible for direction, approval, and judgment. The agent can ask questions, draft documents, suggest tasks, generate tests, write code, explain errors, and review outputs against the spec.
 
@@ -1346,7 +1168,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 </thead>
 &#10;</table>
 
-## Lifecycle map you can reuse
+#### Lifecycle map you can reuse
 
 | Stage | Main question | Main artifact | Move forward when |
 |----|----|----|----|
@@ -1360,7 +1182,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 | Review/deployment | Is it ready to run? | Review and deployment checklist | Code matches the spec and deployment risks are handled. |
 | Maintenance | How will it stay correct? | Updated specs and maintenance notes | Changes are reflected in the right artifacts. |
 
-## Key takeaways
+#### Key takeaways
 
 \- The lifecycle gives you a controlled path from intent to working software.
 
@@ -1376,7 +1198,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 
 \- AI agents are assistants inside the lifecycle, not replacements for your engineering judgment.
 
-## Chapter checklist
+#### Chapter checklist
 
 | Before you move to the next chapter, confirm that you can:    | Done  |
 |---------------------------------------------------------------|-------|
@@ -1387,7 +1209,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 | Use a stage gate review before moving forward.                | \[ \] |
 | Explain how an AI agent should assist without taking control. | \[ \] |
 
-## Review questions
+#### Review questions
 
 1\. Why does spec-driven AI engineering use stages instead of jumping directly into code?
 
@@ -1399,7 +1221,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 
 5\. How should you use AI agents safely at each lifecycle stage?
 
-## Practical exercises
+#### Practical exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -1407,7 +1229,7 @@ Check whether this artifact is ready for the next stage. Identify missing inform
 | Take one requirement and trace it through the lifecycle. | A short chain showing requirement -\> task -\> test -\> implementation review. |
 | Write a stage gate prompt for the requirements stage. | A prompt that asks an AI agent to review requirements for clarity, testability, missing rules, and ambiguity. |
 
-## In Summary
+#### In Summary
 
 This chapter showed you the full Spec-Driven AI Engineering lifecycle. You saw how the Engineering Intent Document leads into requirements, product specifications, technical design, task planning, test planning, implementation, review, deployment, and maintenance.
 
@@ -1415,9 +1237,7 @@ The key lesson is that each stage should create something useful for the next st
 
 In the next chapter, you will set up the workspace that supports this lifecycle. You will organize project folders, specification files, task files, test files, and agent instruction files so everything stays contained inside your project.
 
-# Chapter 4
-
-# Setting Up the Spec-Driven AI Engineering Workspace
+### Chapter 4. Setting Up the Spec-Driven AI Engineering Workspace
 
 Create a clean local workspace where specs, tasks, tests, code, and agent instructions stay organized from the first day.
 
@@ -1449,7 +1269,7 @@ Everything in this chapter stays inside the book and inside your local project f
 
 Figure 4.1: A clean workspace separates specifications, tasks, tests, code, agent instructions, review notes, and operations files.
 
-## 4.1 Choosing Your AI Coding Assistant
+#### 4.1 Choosing Your AI Coding Assistant
 
 Your AI coding assistant is the tool that helps you draft specifications, create tasks, generate tests, write code, explain errors, and review changes. You do not need the most advanced tool to learn spec-driven AI engineering. You need a tool you can control.
 
@@ -1486,7 +1306,7 @@ Compare what type of AI assistant is appropriate for this stage and explain the 
 </thead>
 &#10;</table>
 
-## 4.2 Setting Up the Project Repository
+#### 4.2 Setting Up the Project Repository
 
 In this book, a project repository simply means your local project workspace: the folder where your documents, tasks, tests, code, and notes live together. It does not mean you must publish anything online.
 
@@ -1517,7 +1337,7 @@ Start every project with a local root folder. Give it a short name that describe
 </thead>
 &#10;</table>
 
-## 4.3 Creating a Clean Project Folder Structure
+#### 4.3 Creating a Clean Project Folder Structure
 
 A clean folder structure helps you answer one question quickly: Where does this kind of information belong? When every artifact has a home, the project becomes easier to review, easier to explain, and easier to give to an AI assistant as context.
 
@@ -1544,7 +1364,7 @@ The structure works because it mirrors the lifecycle from Chapter 3. Your docs f
 </thead>
 &#10;</table>
 
-## 4.4 Creating a /docs Folder for Specifications
+#### 4.4 Creating a /docs Folder for Specifications
 
 The /docs folder is the memory of your project. It keeps the documents that explain why the software exists, what it must do, how it should work, and how it should be built.
 
@@ -1576,7 +1396,7 @@ You can write these documents in plain text, Markdown, or a word processor. The 
 </thead>
 &#10;</table>
 
-## 4.5 Creating a /tasks Folder for Agent Work Items
+#### 4.5 Creating a /tasks Folder for Agent Work Items
 
 The /tasks folder holds the small work items that guide implementation. This folder is important because AI assistants perform better when you give them one focused task at a time.
 
@@ -1623,7 +1443,7 @@ When you keep tasks as separate files, you also create a useful history of what 
 </thead>
 &#10;</table>
 
-## 4.6 Creating a /tests Folder for Quality Control
+#### 4.6 Creating a /tests Folder for Quality Control
 
 The /tests folder holds the checks that prove the software behaves correctly. Even before you write code, you can use this folder to describe what must be tested.
 
@@ -1650,7 +1470,7 @@ Return acceptance tests, unit test ideas, integration test ideas, and failure te
 </thead>
 &#10;</table>
 
-## 4.7 Creating Agent Instruction Files
+#### 4.7 Creating Agent Instruction Files
 
 An agent instruction file tells your AI assistant how to behave inside the project. It is one of the most important files in a spec-driven workspace because it sets the rules before code generation starts.
 
@@ -1710,7 +1530,7 @@ Find vague rules, missing boundaries, missing test expectations, and anything th
 </thead>
 &#10;</table>
 
-## 4.8 Using Git to Track Specs, Code, and Changes
+#### 4.8 Using Git to Track Specs, Code, and Changes
 
 Git is a version control tool. You can use it locally on your own computer to track changes in specs, tasks, tests, code, and review notes. This book does not require GitHub or any external repository.
 
@@ -1746,7 +1566,7 @@ Figure 4.3: Local change tracking helps you keep specs, tasks, tests, code, and 
 </thead>
 &#10;</table>
 
-## 4.9 Recommended Workspace Template
+#### 4.9 Recommended Workspace Template
 
 You now have the pieces of a complete workspace. The template below is the starting point you can reuse for every project in this book.
 
@@ -1812,7 +1632,7 @@ Create a local workspace plan using docs, tasks, tests, src, review, agent, and 
 </thead>
 &#10;</table>
 
-## Key takeaways
+#### Key takeaways
 
 \- A clean workspace gives your AI assistant clean context.
 
@@ -1830,7 +1650,7 @@ Create a local workspace plan using docs, tasks, tests, src, review, agent, and 
 
 \- Local change tracking is enough for learning and for completing the projects inside this book.
 
-## Chapter checklist
+#### Chapter checklist
 
 | Before you move to the next chapter, confirm that you can: | Done |
 |----|----|
@@ -1842,7 +1662,7 @@ Create a local workspace plan using docs, tasks, tests, src, review, agent, and 
 | Create a simple change-log.md file for tracking decisions. | \[ \] |
 | Explain how local Git can track changes without using an external repository. | \[ \] |
 
-## Review questions
+#### Review questions
 
 1\. Why should specs, tasks, tests, and code be stored in separate places?
 
@@ -1854,7 +1674,7 @@ Create a local workspace plan using docs, tasks, tests, src, review, agent, and 
 
 5\. How can you track important changes even if you do not use Git?
 
-## Practical exercises
+#### Practical exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -1863,7 +1683,7 @@ Create a local workspace plan using docs, tasks, tests, src, review, agent, and 
 | Create TASK-001.md for a simple feature. | A task file with goal, related requirement, inputs, expected output, boundaries, and acceptance check. |
 | Create a test-plan.md checklist. | Acceptance, unit, integration, and failure test ideas for one feature. |
 
-## In Summary
+#### In Summary
 
 This chapter showed you how to set up the workspace that supports spec-driven AI engineering. You learned how to choose an assistant, create a local project root, separate folders by purpose, create specification files, write task files, plan tests, and define agent instructions.
 
@@ -1871,13 +1691,9 @@ The main lesson is simple: structure comes before assistance. If your workspace 
 
 In the next chapter, you will begin writing clear software requirements. The workspace you created here will give those requirements a proper home and connect them to the rest of the engineering workflow.
 
-# Part II
+## Part II: Requirements, Specifications, and System Design
 
-# Requirements, Specifications, and System Design
-
-# Chapter 5
-
-# Writing Clear Software Requirements
+### Chapter 5. Writing Clear Software Requirements
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1915,7 +1731,7 @@ This chapter keeps the process beginner-friendly. You will start with simple wor
 
 Figure 5.1: A useful requirement must be clear, testable, bounded, and traceable.
 
-## 5.1 What Makes a Requirement Useful
+#### 5.1 What Makes a Requirement Useful
 
 A requirement is not just a wish. It is a clear statement about what the software must do or how it must behave. If you cannot test it, limit it, or connect it to later work, it is not ready for AI-assisted development.
 
@@ -1940,7 +1756,7 @@ A useful requirement has four qualities. It is clear, so you can understand it w
 
 Figure 5.2: Clear software direction comes from several requirement types working together.
 
-## 5.2 Functional Requirements
+#### 5.2 Functional Requirements
 
 Functional requirements describe what the system must do. They are the feature-level behaviors you expect the software to provide. When you ask an AI agent to build a feature, functional requirements become the main source of direction.
 
@@ -1965,7 +1781,7 @@ REQ-F-001: A team member must be able to create a task with a title, description
 </tbody>
 </table>
 
-## 5.3 Non-Functional Requirements
+#### 5.3 Non-Functional Requirements
 
 Non-functional requirements describe how well the system must work. They do not usually describe a feature. Instead, they describe quality conditions such as speed, security, reliability, accessibility, usability, privacy, and maintainability.
 
@@ -1988,7 +1804,7 @@ Many beginner projects fail because non-functional requirements are ignored unti
 </tbody>
 </table>
 
-## 5.4 User Roles and Permissions
+#### 5.4 User Roles and Permissions
 
 User roles define who uses the system. Permissions define what each role can do. If you skip this step, the AI assistant may build features that expose data to the wrong users or allow actions that should be restricted.
 
@@ -2011,7 +1827,7 @@ REQ-R-002: A Viewer must be able to read assigned project information but must n
 </tbody>
 </table>
 
-## 5.5 Business Rules
+#### 5.5 Business Rules
 
 Business rules are decisions about how the organization or product should operate. They are not just technical choices. They describe policies the software must enforce.
 
@@ -2040,7 +1856,7 @@ For each rule, explain what user behavior it controls and what could go wrong if
 </tbody>
 </table>
 
-## 5.6 System Constraints
+#### 5.6 System Constraints
 
 A constraint is a fixed condition that limits the solution. Constraints may come from budget, deadlines, technology choices, compliance needs, device support, team skills, hosting limits, or integration requirements.
 
@@ -2063,7 +1879,7 @@ Constraints are important because AI agents often invent ideal solutions. Your j
 </tbody>
 </table>
 
-## 5.7 Acceptance Criteria
+#### 5.7 Acceptance Criteria
 
 Acceptance criteria describe how you will know a requirement has been met. They turn a requirement into something testable. Without acceptance criteria, you may think a feature is done while the AI assistant has only built part of it.
 
@@ -2096,7 +1912,7 @@ Then [safe behavior or error response].</p></td>
 
 Figure 5.3: A requirement becomes useful when it can lead to criteria, tasks, tests, and code.
 
-## 5.8 Common Requirement Mistakes
+#### 5.8 Common Requirement Mistakes
 
 Most requirement problems begin before code exists. If the requirement is vague, too large, untestable, or mixed with hidden assumptions, the AI assistant will fill the gaps. That is how random features, broken flows, and inconsistent behavior enter a project.
 
@@ -2117,7 +1933,7 @@ Most requirement problems begin before code exists. If the requirement is vague,
 </tbody>
 </table>
 
-## 5.9 Requirement Template for AI-Assisted Development
+#### 5.9 Requirement Template for AI-Assisted Development
 
 Use the following template whenever you need to define requirements for a feature. Keep it inside your /docs folder as requirements.md. The goal is not to create bureaucracy. The goal is to give yourself and the AI assistant a clear source of truth.
 
@@ -2167,7 +1983,7 @@ Then [expected result].<br />
 </tbody>
 </table>
 
-## Practical Example: Writing Requirements for a Task Management App
+#### Practical Example: Writing Requirements for a Task Management App
 
 Assume your engineering intent is simple: you want to build a small task management app for a consulting team. Do not begin with screens or code. Begin with requirements.
 
@@ -2200,7 +2016,7 @@ Assume your engineering intent is simple: you want to build a small task managem
 </tbody>
 </table>
 
-## A Simple Requirement Writing Workflow
+#### A Simple Requirement Writing Workflow
 
 1.    Start with the problem statement from your Engineering Intent Document.
 
@@ -2218,7 +2034,7 @@ Assume your engineering intent is simple: you want to build a small task managem
 
 8.    Review the document for ambiguity before moving to the product requirements document.
 
-## Requirement Quality Checklist
+#### Requirement Quality Checklist
 
 | Check | Question |
 |----|----|
@@ -2230,7 +2046,7 @@ Assume your engineering intent is simple: you want to build a small task managem
 | Traceable | Can it become a task, test, and code change later? |
 | No implementation leak | Does it avoid technical decisions that belong in the technical spec? |
 
-## Key Takeaways
+#### Key Takeaways
 
 - A requirement is useful when it is clear, testable, bounded, and traceable.
 - Functional requirements describe what the system must do.
@@ -2239,7 +2055,7 @@ Assume your engineering intent is simple: you want to build a small task managem
 - Business rules capture policy decisions that the software must enforce.
 - Acceptance criteria turn requirements into testable expectations.
 
-## Review Questions
+#### Review Questions
 
 1.    Why is “the app should be easy to use” not a strong requirement?
 
@@ -2251,7 +2067,7 @@ Assume your engineering intent is simple: you want to build a small task managem
 
 5.    How can a vague requirement cause an AI assistant to produce the wrong output?
 
-## Practical Exercises
+#### Practical Exercises
 
 - Rewrite this weak requirement: “Users should manage projects.” Make it specific, testable, and role-based.
 - Write three functional requirements for a simple appointment booking app.
@@ -2259,15 +2075,13 @@ Assume your engineering intent is simple: you want to build a small task managem
 - Create a small roles and permissions table with Admin, Staff, and Customer roles.
 - Choose one requirement and write two acceptance criteria using Given-When-Then format.
 
-## In Summary
+#### In Summary
 
 Clear requirements are the first real control point in spec-driven AI engineering. They protect your project from vague prompts, random AI output, hidden assumptions, and incomplete features. When you define what the software must do, how well it must work, who can use it, what rules it must follow, and how success will be tested, you give both yourself and the AI assistant a reliable path forward.
 
 In the next chapter, you will take these requirements and organize them into a Product Requirements Document. That document will connect the problem, users, goals, feature scope, out-of-scope decisions, and success measures into a clear product direction before technical design begins.
 
-# Chapter 6
-
-# Building a Product Requirements Document
+### Chapter 6. Building a Product Requirements Document
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2306,7 +2120,7 @@ A PRD helps you move from scattered requirements to a focused product direction.
 
 Figure 6.1: The PRD bridges clear requirements and later technical design.
 
-## 6.1 What a Product Requirements Document Does
+#### 6.1 What a Product Requirements Document Does
 
 A Product Requirements Document explains the product direction before you ask anyone, including an AI agent, to design or build the system. It gathers the product goal, target users, use cases, scope, user stories, flows, priorities, and success metrics in one place.
 
@@ -2334,7 +2148,7 @@ Think of the PRD as the product agreement. It says, “This is the problem. Thes
 
 Figure 6.2: A strong PRD combines goals, users, scope, stories, flows, priorities, and metrics.
 
-## 6.2 Product Goals and Success Metrics
+#### 6.2 Product Goals and Success Metrics
 
 A product goal describes the outcome you want the software to create. A success metric tells you how you will measure whether that outcome is happening. Without goals and metrics, you may build many features without knowing whether the product is actually useful.
 
@@ -2361,7 +2175,7 @@ A strong product goal is specific enough to guide decisions. It does not need to
 </thead>
 &#10;</table>
 
-## 6.3 User Personas and Use Cases
+#### 6.3 User Personas and Use Cases
 
 A persona is a simple description of a user type. It helps you remember that software is not built for an abstract crowd. It is built for people with goals, frustrations, limits, and responsibilities.
 
@@ -2392,7 +2206,7 @@ A use case describes what a user needs to accomplish with the product. Personas 
 </thead>
 &#10;</table>
 
-## 6.4 Feature Scope
+#### 6.4 Feature Scope
 
 Feature scope defines what you will build in the current version. Scope matters because every feature consumes time, attention, testing effort, and maintenance. If everything is included, the project becomes hard to finish.
 
@@ -2414,7 +2228,7 @@ A useful scope statement should describe the feature, the user it supports, and 
 </thead>
 &#10;</table>
 
-## 6.5 Out-of-Scope Features
+#### 6.5 Out-of-Scope Features
 
 Out-of-scope features are features you deliberately choose not to build in the current version. This section is not negative. It protects your project from becoming too large and helps an AI assistant avoid adding features you did not approve.
 
@@ -2427,7 +2241,7 @@ When a feature is out of scope, say whether it is excluded permanently, delayed 
 | Advanced reporting | Basic task status is enough for the first version. | Consider after users request specific reports. |
 | Multiple assignees per task | Single ownership is simpler for version 1. | Revisit after testing real team workflows. |
 
-## 6.6 User Stories
+#### 6.6 User Stories
 
 A user story describes a feature from the user’s point of view. It connects a user, a need, and a reason. User stories are useful because they prevent features from becoming disconnected technical tasks.
 
@@ -2454,7 +2268,7 @@ This story supports requirement [REQ-ID] and will later produce task [TASK-ID] a
 </thead>
 &#10;</table>
 
-## 6.7 User Flows
+#### 6.7 User Flows
 
 A user flow shows the steps a user takes to complete a goal. You do not need a complex design tool. For this book, a clear written flow is enough. The goal is to understand the path before screens and code are created.
 
@@ -2473,7 +2287,7 @@ A good flow includes the start point, the user action, the system response, the 
 
 Figure 6.3: A user story becomes stronger when it is linked to flow, scope, priority, and success.
 
-## 6.8 Prioritizing Features
+#### 6.8 Prioritizing Features
 
 Prioritization helps you decide what to build first. In a spec-driven workflow, this is especially important because AI can generate a lot of code quickly. Speed can become dangerous if you build low-value features before the core product works.
 
@@ -2495,7 +2309,7 @@ Use a simple priority model: Must-have, Should-have, Could-have, and Later. This
 </thead>
 &#10;</table>
 
-## 6.9 Product Requirements Document Template
+#### 6.9 Product Requirements Document Template
 
 Use the following PRD template inside your book workflow. You do not need an external file or online repository. Copy the structure into your own project document and fill it in step by step.
 
@@ -2574,7 +2388,7 @@ Later:<br />
 </thead>
 &#10;</table>
 
-## 6.10 Practical Example: Writing a PRD for a SaaS Application
+#### 6.10 Practical Example: Writing a PRD for a SaaS Application
 
 Now you will turn a rough SaaS idea into a compact PRD. The product is a small task management application for consulting teams. The goal is not to design every technical detail. The goal is to create a clear product direction that can later become a technical specification.
 
@@ -2608,7 +2422,7 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 </thead>
 &#10;</table>
 
-### A Simple PRD Writing Workflow
+##### A Simple PRD Writing Workflow
 
 1.    Start with the requirements document from Chapter 5.
 
@@ -2628,7 +2442,7 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 
 9.    Prioritize features before moving to the technical specification.
 
-### PRD Quality Checklist
+##### PRD Quality Checklist
 
 | Check | Question |
 |----|----|
@@ -2641,7 +2455,7 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 | User flows | Can you follow the user path from start to success or failure? |
 | Ready for technical spec | Can a technical designer use this PRD without guessing the product direction? |
 
-### Key Takeaways
+#### Key Takeaways
 
 - A PRD turns clear requirements into product direction before technical design begins.
 - A good PRD explains the problem, users, goals, scope, stories, flows, priorities, and success metrics.
@@ -2649,7 +2463,7 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 - User stories explain value from the user point of view, while user flows explain the path a user takes.
 - Feature prioritization helps you build the first useful version before adding extra complexity.
 
-### Review Questions
+#### Review Questions
 
 1.    What does a Product Requirements Document do in a spec-driven AI engineering workflow?
 
@@ -2661,7 +2475,7 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 
 5.    How does a user story differ from a user flow?
 
-### Practical Exercises
+#### Practical Exercises
 
 - Write a product goal for a simple appointment booking application.
 - Create three success metrics for the appointment booking application.
@@ -2669,15 +2483,13 @@ Now you will turn a rough SaaS idea into a compact PRD. The product is a small t
 - List five in-scope features and five out-of-scope features for version 1.
 - Write one user story and one user flow for booking an appointment.
 
-### In Summary
+#### In Summary
 
 A Product Requirements Document gives your project a clear product direction before design and coding begin. It helps you explain what you are building, who you are building it for, what value it should create, what belongs in the current version, and what should wait until later.
 
 In the next chapter, you will use this PRD to create a technical specification. That is where you will translate product direction into system structure, frontend behavior, backend responsibilities, database needs, API requirements, security expectations, and error-handling rules.
 
-# Chapter 7
-
-# Creating Technical Specifications
+### Chapter 7. Creating Technical Specifications
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2715,7 +2527,7 @@ A Technical Specification, or tech spec, turns product direction into build dire
 
 Figure 7.1: The technical specification bridges product direction and controlled implementation.
 
-## 7.1 What a Technical Specification Must Explain
+#### 7.1 What a Technical Specification Must Explain
 
 A Technical Specification explains how the system will be organized and how the main parts should behave. It is not a full code listing. It is a design document that prepares you to generate tasks, tests, and implementation work with much less confusion.
 
@@ -2740,7 +2552,7 @@ You should write the tech spec before asking an AI assistant to build a feature.
 </thead>
 &#10;</table>
 
-## 7.2 System Overview
+#### 7.2 System Overview
 
 The system overview is the starting point of your tech spec. It gives a simple technical description of the software without going too deep into implementation. You use it to state what the system is, who uses it, what it connects to, and where its boundaries are.
 
@@ -2789,7 +2601,7 @@ This system does not include [excluded areas].<br />
 </thead>
 &#10;</table>
 
-## 7.3 Architecture Overview
+#### 7.3 Architecture Overview
 
 The architecture overview explains how the system is divided into major parts. You do not need advanced architecture language to start. You only need to show the main pieces, their responsibilities, and how data moves between them.
 
@@ -2829,7 +2641,7 @@ Figure 7.2: The core areas covered by a practical technical specification.
 </thead>
 &#10;</table>
 
-## 7.4 Frontend Requirements
+#### 7.4 Frontend Requirements
 
 Frontend requirements describe what the user sees and how the interface should behave. You are not designing every pixel. You are defining the screens, forms, states, validations, and user interactions that must exist for the product to work.
 
@@ -2865,7 +2677,7 @@ Purpose: Allow a signed-in team member to create a new task.<br />
 </thead>
 &#10;</table>
 
-## 7.5 Backend Requirements
+#### 7.5 Backend Requirements
 
 Backend requirements describe the server-side behavior that supports the product. This includes business logic, permission checks, data validation, service operations, background work, and integrations with other systems.
 
@@ -2889,7 +2701,7 @@ The backend should not simply accept anything the frontend sends. It must enforc
 </thead>
 &#10;</table>
 
-## 7.6 Database Requirements
+#### 7.6 Database Requirements
 
 Database requirements describe the information the system must store, how that information is related, and what rules protect it from becoming inconsistent. You do not need a perfect schema at first, but you need a clear data model before implementation begins.
 
@@ -2928,7 +2740,7 @@ One user can be assigned many tasks.</p></th>
 </thead>
 &#10;</table>
 
-## 7.7 API Requirements
+#### 7.7 API Requirements
 
 API requirements define how the frontend, backend, and other parts of the system communicate. A clear API specification prevents inconsistent routes, unclear request bodies, mixed response formats, and weak error handling.
 
@@ -2967,7 +2779,7 @@ Error responses: 400, 401, 403, 404</p></th>
 </thead>
 &#10;</table>
 
-## 7.8 Security Requirements
+#### 7.8 Security Requirements
 
 Security requirements describe how the system protects users, data, permissions, secrets, and important actions. Security should not be added as an afterthought. You should define security expectations before implementation because AI-generated code may otherwise choose weak defaults.
 
@@ -2982,7 +2794,7 @@ For beginner projects, focus on the basics: authentication, authorization, input
 | Secrets | API keys and tokens must not appear in source files or examples. |
 | Safe errors | Error messages must not reveal stack traces or private data to users. |
 
-## 7.9 Performance Requirements
+#### 7.9 Performance Requirements
 
 Performance requirements define how fast or efficient the system should be under expected conditions. You do not need enterprise-level performance targets for every small project, but you should define practical expectations so the system is not designed blindly.
 
@@ -3003,7 +2815,7 @@ Good performance requirements are measurable. Avoid vague phrases such as “the
 </thead>
 &#10;</table>
 
-## 7.10 Error Handling Requirements
+#### 7.10 Error Handling Requirements
 
 Error handling requirements explain what should happen when something goes wrong. This includes invalid input, missing permission, network failure, database failure, unavailable services, duplicate actions, and unexpected server errors.
 
@@ -3022,7 +2834,7 @@ Figure 7.3: Technical decisions should lead to rules that can be implemented, re
 | External service failure | Retry if safe, otherwise show a temporary failure message. |
 | Unexpected server error | Return a general error message and log the details internally. |
 
-## 7.11 Technical Specification Template
+#### 7.11 Technical Specification Template
 
 Use the following template whenever you need to turn a PRD into build direction. You can copy it inside your own project document and fill it section by section. Keep the first version simple. A clear simple tech spec is better than a large document nobody can follow.
 
@@ -3044,7 +2856,7 @@ Use the following template whenever you need to turn a PRD into build direction.
 </thead>
 &#10;</table>
 
-## Practical Example: Technical Spec for a Task Creation Feature
+#### Practical Example: Technical Spec for a Task Creation Feature
 
 Here is a compact example that shows how one PRD feature becomes technical direction. Notice that it does not attempt to write all the code. It defines enough structure for the next stage: task planning, test planning, and implementation.
 
@@ -3089,7 +2901,7 @@ Here is a compact example that shows how one PRD feature becomes technical direc
 </thead>
 &#10;</table>
 
-## Chapter Checklist
+#### Chapter Checklist
 
 - You can explain the difference between a PRD and a Technical Specification.
 - You can write a simple system overview with boundaries and assumptions.
@@ -3098,14 +2910,14 @@ Here is a compact example that shows how one PRD feature becomes technical direc
 - You can document security, performance, and error-handling expectations before coding.
 - You can use the Technical Specification template as a complete in-book workflow tool.
 
-## Key Takeaways
+#### Key Takeaways
 
 - A Technical Specification turns product direction into build direction.
 - The tech spec reduces AI guessing by defining architecture, data, APIs, security, performance, and errors upfront.
 - You do not need complex language to write a useful tech spec. You need clear decisions.
 - Every important technical decision should later connect to a task and a test.
 
-## Review Questions
+#### Review Questions
 
 1.    What is the main difference between a PRD and a Technical Specification?
 
@@ -3117,7 +2929,7 @@ Here is a compact example that shows how one PRD feature becomes technical direc
 
 5.    How does a Technical Specification help control an AI coding assistant?
 
-## Practical Exercises
+#### Practical Exercises
 
 1.    Choose a small app idea and write a one-paragraph system overview for it.
 
@@ -3129,21 +2941,19 @@ Here is a compact example that shows how one PRD feature becomes technical direc
 
 5.    Write three security requirements and three error-handling requirements for the same app.
 
-## In Summary
+#### In Summary
 
 In this chapter, you moved from product direction to technical direction. You learned what a Technical Specification must explain, how to define the system overview, how to describe architecture, and how to document frontend, backend, database, API, security, performance, and error-handling requirements.
 
 You also received a complete Technical Specification template that you can use inside the book workflow. In the next chapter, you will go deeper into software architecture with AI support so you can compare design options, identify trade-offs, and make architecture decisions that are easier to explain, test, and maintain.
 
-# Chapter 8
-
-# Designing Software Architecture with AI Support
+### Chapter 8. Designing Software Architecture with AI Support
 
 In Chapter 7, you learned how a Technical Specification turns product decisions into build direction. This chapter takes the next step: you will learn how to shape the structure of the software before any code is generated.
 
 Architecture is not a decoration added after coding. It is the map that tells you where responsibilities belong, how parts communicate, what should stay separate, and what rules an AI assistant must follow when it creates code.
 
-## Learning Objectives
+#### Learning Objectives
 
 <table class="class_s186">
 <thead class="class-1">
@@ -3183,7 +2993,7 @@ Architecture is not a decoration added after coding. It is the map that tells yo
 
 Figure 8.1: Architecture turns intent into build direction.
 
-## 8.1 Why Architecture Should Not Be Left to Guesswork
+#### 8.1 Why Architecture Should Not Be Left to Guesswork
 
 When you ask an AI assistant to build without architecture guidance, it may still produce code that appears to work. The problem is that working code is not the same as well-organized software.
 
@@ -3198,7 +3008,7 @@ Architecture gives your project a shape before implementation begins. It helps y
 | Rules are scattered across the project. | Rules live in predictable modules or layers. |
 | Changes become risky because dependencies are unclear. | Changes are safer because boundaries are visible. |
 
-## 8.2 Choosing the Right Architecture Style
+#### 8.2 Choosing the Right Architecture Style
 
 The right architecture is not always the most advanced one. It is the one that matches your project size, team skill, expected growth, and operational capacity.
 
@@ -3239,7 +3049,7 @@ For a beginner, the safest question is not, “What architecture is popular?” 
 </tbody>
 </table>
 
-## 8.3 Monoliths, Modular Monoliths, and Microservices
+#### 8.3 Monoliths, Modular Monoliths, and Microservices
 
 A monolith is one deployable application. It can be a good starting point because it is simple to build, run, and understand. The risk is that it can become messy if you do not separate responsibilities inside it.
 
@@ -3257,7 +3067,7 @@ Figure 8.2: Monolith, modular monolith, and microservices compared for beginners
 | Modular monolith | Growing SaaS apps, dashboards, business systems. | You must define modules and respect their boundaries. |
 | Microservices | Large systems with independent teams and scaling needs. | Do not choose it only because it sounds advanced. |
 
-## 8.4 Designing Components and Boundaries
+#### 8.4 Designing Components and Boundaries
 
 A component is a meaningful part of the system with a clear responsibility. A boundary explains what that component owns and what it should not touch directly.
 
@@ -3300,7 +3110,7 @@ A beginner-friendly way to design boundaries is to use three questions: What doe
 </tbody>
 </table>
 
-## 8.5 Creating Architecture Diagrams
+#### 8.5 Creating Architecture Diagrams
 
 An architecture diagram does not need to be beautiful. It needs to be understandable. Your goal is to show the important parts of the system, how they communicate, and where responsibilities are separated.
 
@@ -3317,7 +3127,7 @@ For this book, diagrams are kept black-and-white friendly so they remain readabl
 
 Figure 8.3: A simple SaaS architecture with clear components and boundaries.
 
-## 8.6 Using AI to Explore Architecture Options
+#### 8.6 Using AI to Explore Architecture Options
 
 AI is useful during architecture work because it can quickly compare options, expose missing concerns, and suggest risks you may not have considered. However, you should not let AI make architecture decisions silently.
 
@@ -3356,7 +3166,7 @@ Your job is to guide the comparison. Give the AI your requirements, expected use
 </tbody>
 </table>
 
-## 8.7 Comparing Architecture Trade-Offs
+#### 8.7 Comparing Architecture Trade-Offs
 
 Every architecture decision has a cost. A simple design may be easier to build but harder to scale later. A distributed design may scale better but become harder to deploy and debug. Spec-driven AI engineering helps you make these choices deliberately.
 
@@ -3396,7 +3206,7 @@ A trade-off comparison should not only say which option is best. It should expla
 </tbody>
 </table>
 
-## 8.8 Writing Architecture Decision Records
+#### 8.8 Writing Architecture Decision Records
 
 An Architecture Decision Record, or ADR, is a short document that explains an important architecture decision. It does not need to be long. It needs to capture the context, the options considered, the decision made, and the consequences of that decision.
 
@@ -3411,7 +3221,7 @@ ADRs are valuable when you work with AI because they become durable instructions
 | Decision | The option you selected. |
 | Consequences | The benefits, costs, and responsibilities created by the decision. |
 
-### Architecture Decision Record Template
+##### Architecture Decision Record Template
 
 ADR-001: \[Decision Title\]\
 
@@ -3446,7 +3256,7 @@ Consequences:\
 </tbody>
 </table>
 
-## 8.9 Practical Example: Designing a SaaS Application Architecture
+#### 8.9 Practical Example: Designing a SaaS Application Architecture
 
 Now you will connect the chapter concepts into a small example. Imagine you are building a SaaS task management application for small teams. Users can create projects, assign tasks, invite team members, and view activity updates.
 
@@ -3460,7 +3270,7 @@ Now you will connect the chapter concepts into a small example. Imagine you are 
 | Performance | Paginate task lists and activity logs to avoid slow pages. |
 | Error handling | Return clear validation messages and log unexpected failures. |
 
-### Example ADR
+##### Example ADR
 
 ADR-001: Use a Modular Monolith for the SaaS Task App\
 
@@ -3486,7 +3296,7 @@ Consequences:\
 - The AI assistant must place business logic in domain modules, not inside UI components.\
  
 
-## Chapter Checklist
+#### Chapter Checklist
 
 | Check | Question |
 |----|----|
@@ -3498,7 +3308,7 @@ Consequences:\
 | \[ \] | Have you written at least one ADR for the main architecture decision? |
 | \[ \] | Have you created rules that an AI assistant can follow during implementation? |
 
-## Key Takeaways
+#### Key Takeaways
 
 - Architecture gives your software a clear shape before code is generated.
 - A modular monolith is often the best starting point for serious beginner projects.
@@ -3507,7 +3317,7 @@ Consequences:\
 - AI can compare architecture options, but you must make the final decision.
 - ADRs preserve the reason behind important architecture choices.
 
-## Review Questions
+#### Review Questions
 
 1.  Why is working code not always the same as well-architected software?
 2.  When might a monolith be a better choice than microservices?
@@ -3515,7 +3325,7 @@ Consequences:\
 4.  Why should you define component boundaries before using an AI coding assistant?
 5.  What should an Architecture Decision Record include?
 
-## Practical Exercises
+#### Practical Exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -3524,23 +3334,21 @@ Consequences:\
 | Exercise 3 | Write one ADR explaining your chosen architecture style. |
 | Exercise 4 | Create a simple text-based architecture diagram using boxes and arrows. |
 
-## In Summary
+#### In Summary
 
 Architecture is how you turn product and technical direction into an organized system. When you design architecture before implementation, you reduce confusion, guide your AI assistant more clearly, and make the project easier to test, change, and maintain.
 
 You do not need to over-engineer the first version. You need a structure that fits the project, protects important boundaries, and gives every part of the system a clear responsibility. In the next chapter, you will continue this design work by planning data models, APIs, and integration specifications.
 
-# Chapter 9
+### Chapter 9. Data Models, APIs, and Integration Specs
 
-# Data Models, APIs, and Integration Specs
-
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 In Chapter 8, you learned how architecture gives your system a clear structure. This chapter takes that structure deeper: you will learn how to design the data the system must store, the APIs that expose that data, and the integration rules that connect your system to outside services.
 
 Data and API design are where vague product ideas become concrete engineering contracts. If these contracts are unclear, an AI assistant may invent fields, create inconsistent endpoints, skip validation, or connect services in unsafe ways. Your goal is to remove guesswork before implementation begins.
 
-## Learning Objectives
+#### Learning Objectives
 
 <table class="class_s186">
 <thead class="class-1">
@@ -3580,7 +3388,7 @@ Data and API design are where vague product ideas become concrete engineering co
 
 Figure 9.1: Data and API design connects user needs to implementation and tests.
 
-## 9.1 Why Data Design Matters Early
+#### 9.1 Why Data Design Matters Early
 
 Data design matters early because most software features are built around information. A task app stores users, projects, tasks, comments, due dates, and permissions. A support system stores customers, tickets, messages, labels, and status changes.
 
@@ -3595,7 +3403,7 @@ Good data design gives every later step a foundation. Requirements tell you what
 | Validation is added only after bugs appear. | Validation rules are written before endpoints are built. |
 | API responses vary from feature to feature. | Every response follows a clear contract. |
 
-## 9.2 Entity Modeling
+#### 9.2 Entity Modeling
 
 An entity is something your system needs to remember. In a task management application, common entities include User, Project, Task, Comment, Team, and Notification.
 
@@ -3636,7 +3444,7 @@ Entity modeling is not the same as database coding. At this stage, you are ident
 
 Figure 9.2: A simple User, Project, and Task entity model.
 
-## 9.3 Database Schema Planning
+#### 9.3 Database Schema Planning
 
 A database schema turns your entity model into a storage plan. It defines tables, fields, data types, relationships, unique constraints, indexes, and deletion rules.
 
@@ -3682,7 +3490,7 @@ For a beginner, the safest schema is simple, explicit, and easy to test. Do not 
 </tbody>
 </table>
 
-## 9.4 API Endpoint Specification
+#### 9.4 API Endpoint Specification
 
 An API endpoint is a named way for another part of the system to ask for data or request an action. In a web application, the frontend may call an endpoint to create a task, list projects, update a status, or delete a comment.
 
@@ -3697,7 +3505,7 @@ An endpoint specification should make the behavior clear before code is written.
 | Success response | 201 Created with the new task object. |
 | Error responses | 400 validation error, 403 forbidden, 404 project not found. |
 
-## 9.5 Request and Response Contracts
+#### 9.5 Request and Response Contracts
 
 A contract defines the exact shape of data that enters and leaves an endpoint. Contracts are important because they let the frontend, backend, tests, and AI assistant agree on the same structure.
 
@@ -3707,7 +3515,7 @@ A request contract explains what the client must send. A response contract expla
 
 Figure 9.3: An API contract defines what enters, what is validated, and what returns.
 
-### Example Request Contract
+##### Example Request Contract
 
 The following request creates a task. Keep examples like this inside your technical specification so the AI assistant does not invent a different shape later.
 
@@ -3721,7 +3529,7 @@ Content-Type: application/json\
   "due_date": "2026-07-15"\
 }
 
-### Example Success Response Contract
+##### Example Success Response Contract
 
 201 Created\
 
@@ -3735,7 +3543,7 @@ Content-Type: application/json\
   "created_at": "2026-06-26T10:15:00Z"\
 }
 
-### Example Error Response Contract
+##### Example Error Response Contract
 
 400 Bad Request\
 
@@ -3747,7 +3555,7 @@ Content-Type: application/json\
   }\
 }
 
-## 9.6 Validation Rules
+#### 9.6 Validation Rules
 
 Validation rules protect the system from bad or incomplete data. They also make the API predictable. Without validation, invalid information can enter the database and create bugs that are hard to trace later.
 
@@ -3792,7 +3600,7 @@ Validation should happen before data is saved. It should check required fields, 
 </tbody>
 </table>
 
-## 9.7 External Service Integration
+#### 9.7 External Service Integration
 
 An integration connects your system to something outside it. Examples include payment services, email providers, calendar systems, identity providers, storage services, analytics tools, and AI model APIs.
 
@@ -3836,7 +3644,7 @@ You should specify integrations before implementation because outside services c
 </tbody>
 </table>
 
-## 9.8 Versioning and Compatibility
+#### 9.8 Versioning and Compatibility
 
 Versioning protects your API when the system changes. If other parts of the application depend on an endpoint, changing its response shape without warning can break existing features.
 
@@ -3883,11 +3691,11 @@ A simple beginner-friendly approach is to place a version in the API path, such 
 </tbody>
 </table>
 
-## 9.9 Practical Example: Designing a User, Project, and Task API
+#### 9.9 Practical Example: Designing a User, Project, and Task API
 
 Now you will combine the chapter into one practical example. Imagine you are building a task management application. Users can create projects, add tasks to projects, assign tasks to users, and update task status.
 
-### Step 1: Define the Entities
+##### Step 1: Define the Entities
 
 | Entity | Purpose | Key fields |
 |----|----|----|
@@ -3895,7 +3703,7 @@ Now you will combine the chapter into one practical example. Imagine you are bui
 | Project | Groups tasks around a goal. | id, owner_id, name, status, created_at |
 | Task | Represents work inside a project. | id, project_id, title, status, assignee_id, due_date |
 
-### Step 2: Draft the Database Schema
+##### Step 2: Draft the Database Schema
 
 users\
 - id: string, primary key\
@@ -3920,7 +3728,7 @@ tasks\
 - due_date: date, optional\
 - created_at: datetime, required
 
-### Step 3: Specify the Endpoints
+##### Step 3: Specify the Endpoints
 
 | Endpoint | Purpose | Main validation |
 |----|----|----|
@@ -3930,7 +3738,7 @@ tasks\
 | POST /api/v1/projects/{id}/tasks | Create a task in a project. | Title is required and assignee must belong to project. |
 | PATCH /api/v1/tasks/{id}/status | Update task status. | Status must be an allowed value. |
 
-### Step 4: Write the Contract Rules
+##### Step 4: Write the Contract Rules
 
 | Rule | Specification |
 |----|----|
@@ -3940,7 +3748,7 @@ tasks\
 | Validation timing | Validation happens before saving data. |
 | Audit trail | Important create and status-change events should be recorded. |
 
-### Technical Specification Template: Data, API, and Integration
+##### Technical Specification Template: Data, API, and Integration
 
 Use this template when you need to describe data and API behavior before implementation.
 
@@ -3987,7 +3795,7 @@ Data and API Specification Template\
 - Breaking-change policy:\
 - Compatibility notes:
 
-## Chapter Checklist
+#### Chapter Checklist
 
 | Check | Question |
 |----|----|
@@ -4000,7 +3808,7 @@ Data and API Specification Template\
 | \[ \] | Have you documented external integration behavior and failure handling? |
 | \[ \] | Have you considered versioning before changing API contracts? |
 
-## Key Takeaways
+#### Key Takeaways
 
 - Data design tells you what your software must remember and protect.
 - Entity modeling helps you define meaning before database implementation.
@@ -4010,7 +3818,7 @@ Data and API Specification Template\
 - Validation rules protect your system from bad data before it reaches the database.
 - Versioning helps you change APIs without breaking existing behavior.
 
-## Review Questions
+#### Review Questions
 
 1.  Why should you design data before asking AI to generate implementation code?
 2.  What is the difference between an entity model and a database schema?
@@ -4018,7 +3826,7 @@ Data and API Specification Template\
 4.  Why are request and response contracts important?
 5.  What makes an API change a breaking change?
 
-## Practical Exercises
+#### Practical Exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -4028,23 +3836,21 @@ Data and API Specification Template\
 | Exercise 4 | Write request, success response, and error response contracts for one endpoint. |
 | Exercise 5 | List validation rules and versioning risks for the endpoint you designed. |
 
-## In Summary
+#### In Summary
 
 Data models and API contracts turn your architecture into something the system can actually build. They tell you what must be stored, how information connects, how clients request changes, and how the system should respond.
 
 When you specify entities, schemas, endpoints, validation rules, integrations, and versioning before implementation, you give your AI assistant a clear path to follow. In the next chapter, you will learn how to connect these requirements, decisions, tasks, tests, and code through requirements traceability.
 
-# Chapter 10
+### Chapter 10. Requirements Traceability from Spec to Code
 
-# Requirements Traceability from Spec to Code
-
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 In the previous chapters, you learned how to move from product requirements to technical specifications, architecture decisions, data models, and API contracts. This chapter shows you how to connect those pieces so nothing gets lost. You will build a traceability chain that follows each requirement from its original statement to the design decision, task, test, and code that satisfies it.
 
 This matters because AI-generated software can look complete while quietly missing important behavior. Traceability gives you a simple way to check whether every important requirement has actually been designed, planned, tested, and implemented.
 
-## Learning Objectives
+#### Learning Objectives
 
 |  |  |
 |----|----|
@@ -4058,7 +3864,7 @@ This matters because AI-generated software can look complete while quietly missi
 
 Figure 10.1: A traceability chain connects requirements to the work that proves and implements them.
 
-## 10.1 What Requirements Traceability Means
+#### 10.1 What Requirements Traceability Means
 
 Requirements traceability means you can follow a requirement through the whole engineering process. You do not leave the requirement as a sentence in a document. You connect it to the design decision that supports it, the task that implements it, the test that verifies it, and the code location where it lives.
 
@@ -4083,7 +3889,7 @@ Think of traceability as a chain of evidence. When you say, “The system allows
 | Code reference    | Where is it implemented?            |
 | Review status     | Is the chain complete and approved? |
 
-## 10.2 Why Traceability Matters in AI-Generated Software
+#### 10.2 Why Traceability Matters in AI-Generated Software
 
 AI agents can generate large amounts of code quickly. That speed is useful, but it can also hide mistakes. An agent may implement a feature partly, misunderstand a rule, skip an edge case, or create a different solution from the one your specification required.
 
@@ -4106,7 +3912,7 @@ Traceability helps you slow the project down at the right points. You are not sl
 | The code passes basic tests but breaks a rule. | Check whether business rules appear in the test links. |
 | The implementation changes the architecture silently. | Check whether the code still follows the design decision. |
 
-## 10.3 Linking Requirements to Design Decisions
+#### 10.3 Linking Requirements to Design Decisions
 
 A requirement explains what the system must achieve. A design decision explains how you will support that requirement. Without this link, an AI agent may choose a convenient implementation that does not match your intended architecture.
 
@@ -4129,7 +3935,7 @@ The requirement says what must happen. The design decision tells the implementat
 </tbody>
 </table>
 
-## 10.4 Linking Design Decisions to Tasks
+#### 10.4 Linking Design Decisions to Tasks
 
 A task turns a design decision into a small piece of work. This is where you make the work agent-friendly. A good task should be narrow enough that an AI assistant can complete it without guessing across the whole project.
 
@@ -4142,7 +3948,7 @@ A task turns a design decision into a small piece of work. This is where you mak
 
 The better tasks are still short, but they are specific. They link back to the design decision and reduce the chance that the agent will invent behavior outside the spec.
 
-## 10.5 Linking Tasks to Tests
+#### 10.5 Linking Tasks to Tests
 
 Every task should have at least one test that proves it was completed correctly. This is one of the strongest habits in spec-driven AI engineering: you do not only ask the agent to build; you ask it to build something that can be checked.
 
@@ -4163,7 +3969,7 @@ Every task should have at least one test that proves it was completed correctly.
 </tbody>
 </table>
 
-## 10.6 Linking Tests to Code
+#### 10.6 Linking Tests to Code
 
 After the test exists, you link it to the code that makes the test pass. This does not need to be complicated. You can use file names, function names, module names, or short code references. The goal is to make the implementation easy to locate later.
 
@@ -4176,7 +3982,7 @@ Status: Passing\
 
 This link becomes useful during review. If a test fails, you know where to inspect first. If a requirement changes, you know which code area is affected.
 
-## 10.7 Creating a Requirements Traceability Matrix
+#### 10.7 Creating a Requirements Traceability Matrix
 
 A Requirements Traceability Matrix, often called an RTM, is a table that shows the complete chain. It does not need special software. You can create it as a normal table in your specification document. For a beginner, the best version is simple and readable.
 
@@ -4184,7 +3990,7 @@ A Requirements Traceability Matrix, often called an RTM, is a table that shows t
 
 Figure 10.2: A Requirements Traceability Matrix shows each requirement and the work connected to it.
 
-### Requirements Traceability Matrix Template
+##### Requirements Traceability Matrix Template
 
 |  |  |  |  |  |  |  |
 |----|----|----|----|----|----|----|
@@ -4205,7 +4011,7 @@ Keep the matrix close to the requirement document or technical specification. If
 </tbody>
 </table>
 
-## 10.8 Using Traceability to Find Missing Features
+#### 10.8 Using Traceability to Find Missing Features
 
 The matrix becomes a quality tool when you look for gaps. A gap is any missing link. You may find a requirement with no test, a task with no requirement, or code that does not connect back to any approved feature.
 
@@ -4222,17 +4028,17 @@ Figure 10.3: Blank links in the matrix help you find missing or unclear work bef
 | Test has no code link. | The implementation may be missing or hard to locate. | Add file/function reference after implementation. |
 | Code has no requirement. | The agent may have added unapproved behavior. | Remove it or document and approve it. |
 
-## 10.9 Practical Example: Tracking a Login Feature from Requirement to Code
+#### 10.9 Practical Example: Tracking a Login Feature from Requirement to Code
 
 Now you will trace a small login feature. The goal is not to build a full authentication system in this chapter. The goal is to see how one feature moves from requirement to code without losing meaning.
 
-### Step 1: Start with the requirement
+##### Step 1: Start with the requirement
 
 REQ-AUTH-001\
 A registered user must be able to sign in using an email address and password.\
  
 
-### Step 2: Link the design decision
+##### Step 2: Link the design decision
 
 DD-AUTH-001\
 Use server-side email/password authentication.\
@@ -4240,7 +4046,7 @@ Passwords must be stored as hashes.\
 A successful login returns a short-lived session token.\
  
 
-### Step 3: Create implementation tasks
+##### Step 3: Create implementation tasks
 
 |  |  |
 |----|----|
@@ -4250,7 +4056,7 @@ A successful login returns a short-lived session token.\
 | TASK-AUTH-003 | Verify the password hash and create a session token. |
 | TASK-AUTH-004 | Return a safe error message for invalid credentials. |
 
-### Step 4: Create tests before trusting the code
+##### Step 4: Create tests before trusting the code
 
 |  |  |  |
 |----|----|----|
@@ -4259,7 +4065,7 @@ A successful login returns a short-lived session token.\
 | TEST-AUTH-002 | Valid email and password. | Return 200 with session token. |
 | TEST-AUTH-003 | Wrong password. | Return 401 with generic error. |
 
-### Step 5: Link the code
+##### Step 5: Link the code
 
 \# auth/login.py\
 
@@ -4277,7 +4083,7 @@ token = create_session_token(user.id)\
 
 This code is intentionally small so you can focus on the traceability chain. In a production project, you would also include rate limiting, audit logging, session expiration, secure cookie settings, and stronger security review. Those additions should appear as separate requirements, tasks, and tests rather than hidden assumptions.
 
-### Step 6: Complete the traceability row
+##### Step 6: Complete the traceability row
 
 |  |  |  |  |  |  |
 |----|----|----|----|----|----|
@@ -4293,7 +4099,7 @@ This code is intentionally small so you can focus on the traceability chain. In 
 </tbody>
 </table>
 
-## Traceability Review Checklist
+#### Traceability Review Checklist
 
 • Every important requirement has a unique ID.
 
@@ -4309,7 +4115,7 @@ This code is intentionally small so you can focus on the traceability chain. In 
 
 • Any blank matrix cell has been reviewed before moving forward.
 
-## Key Takeaways
+#### Key Takeaways
 
 • Traceability turns requirements into a chain of evidence.
 
@@ -4321,7 +4127,7 @@ This code is intentionally small so you can focus on the traceability chain. In 
 
 • You should treat code with no requirement as suspicious until it is approved.
 
-## Review Questions
+#### Review Questions
 
 1\. In your own words, what does requirements traceability mean?
 
@@ -4333,7 +4139,7 @@ This code is intentionally small so you can focus on the traceability chain. In 
 
 5\. What should you do when you find code that does not link back to an approved requirement?
 
-## Practical Exercises
+#### Practical Exercises
 
 |  |  |
 |----|----|
@@ -4342,19 +4148,15 @@ This code is intentionally small so you can focus on the traceability chain. In 
 | 2\. Find missing links | Create a small traceability matrix with five rows. Leave two cells blank, then explain what risk each blank cell creates. |
 | 3\. Improve an AI prompt | Write a prompt that asks an AI assistant to generate implementation tasks only from approved requirements. |
 
-## In Summary
+#### In Summary
 
 Requirements traceability helps you keep control of the build. Instead of hoping that your AI agent understood the requirement, you create a visible chain from requirement to design decision, task, test, and code. This makes missing features easier to find, reviews easier to perform, and changes safer to manage.
 
 In the next chapter, you will move deeper into working with AI coding agents. You will learn what they can do, what they should not be trusted to do without guidance, and how to use your specifications as guardrails for agent-driven work.
 
-# Part III
+## Part III: AI Agents, Prompts, and Controlled Spec-to-Code Workflows
 
-# AI Agents, Prompts, and Controlled Spec-to-Code Workflows
-
-# Chapter 11
-
-# Working with AI Coding Agents
+### Chapter 11. Working with AI Coding Agents
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -4362,7 +4164,7 @@ In the previous chapter, you learned how traceability connects a requirement to 
 
 You will learn what an AI coding agent can do, where it can fail, how it reads context, and how to give it rules that keep its work aligned with your specifications. The goal is not to let the agent “take over.” The goal is to make the agent useful, narrow, reviewable, and safe.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters |
 |----|----|
@@ -4376,7 +4178,7 @@ You will learn what an AI coding agent can do, where it can fail, how it reads c
 
 Figure 11.1: A chat assistant helps you think and draft; a coding agent can change project files, so it needs stronger guardrails.
 
-## 11.1 What AI Coding Agents Can and Cannot Do
+#### 11.1 What AI Coding Agents Can and Cannot Do
 
 An AI coding agent is a software assistant that can work across a project, not just inside a single answer. Depending on the tool, it may read files, suggest edits, create code, update tests, run commands, and summarize what changed.
 
@@ -4399,7 +4201,7 @@ This sounds powerful, but you should treat the agent as a fast junior collaborat
 </thead>
 &#10;</table>
 
-## 11.2 Chat-Based Assistants vs Coding Agents
+#### 11.2 Chat-Based Assistants vs Coding Agents
 
 A chat-based assistant is best when you want explanation, planning, comparison, review, or help writing a document. A coding agent is best when you want controlled changes inside a project workspace.
 
@@ -4412,7 +4214,7 @@ You can use both, but you should not confuse their roles. First, use chat to thi
 | Implementation | You want pseudocode or an explanation before building. | You want code changes made in approved files. |
 | Review | You want an independent critique of a design or code snippet. | You want the agent to run checks and report mismatches. |
 
-## 11.3 How Agents Read Context
+#### 11.3 How Agents Read Context
 
 An agent does not understand your project the way you do. It builds a working picture from the context you provide: instructions, specifications, task files, existing code, tests, and review notes. If that context is incomplete, the agent fills gaps by guessing.
 
@@ -4431,7 +4233,7 @@ Figure 11.2: The agent context stack should move from stable project rules to th
 </thead>
 &#10;</table>
 
-## 11.4 Giving Agents the Right Instructions
+#### 11.4 Giving Agents the Right Instructions
 
 A weak instruction tells the agent what you want in broad language. A strong instruction tells the agent the task, the boundary, the source of truth, the expected output, and the review standard.
 
@@ -4450,7 +4252,7 @@ Completion check: \[How the work will be verified\]
 | Fix the dashboard. | Fix TASK-DASH-004: the project count should exclude archived projects. Update the service function and its unit test only. |
 | Improve the API. | Update the POST /projects contract to require name and ownerId. Do not change response fields. Add validation errors for missing fields. |
 
-## 11.5 Preventing Agents from Making Unapproved Changes
+#### 11.5 Preventing Agents from Making Unapproved Changes
 
 An agent may try to be helpful by changing more than you asked. That can create hidden risk. Your job is to reduce the agent’s freedom until the task is small enough to review clearly.
 
@@ -4469,7 +4271,7 @@ Figure 11.3: A controlled agent workflow keeps every change small, approved, tes
 | Tests required | Every behavior change should include or update a test. |
 | Review before next task | Do not move to the next task until you have checked the current result. |
 
-## 11.6 Using Specs as Guardrails
+#### 11.6 Using Specs as Guardrails
 
 A specification is a guardrail because it limits what the agent is allowed to build. Without a spec, the agent may choose its own behavior. With a spec, the agent must follow an approved source of truth.
 
@@ -4483,7 +4285,7 @@ When you assign a task, point the agent to the exact requirement, technical deci
 | API contract | Defines request fields, response fields, and error rules. |
 | Traceability matrix | Shows whether the task, test, and code are linked to the requirement. |
 
-## 11.7 Defining Agent Workflow Rules
+#### 11.7 Defining Agent Workflow Rules
 
 Workflow rules tell the agent how to behave before, during, and after implementation. These rules should be simple enough to reuse in every project.
 
@@ -4504,7 +4306,7 @@ For beginner-friendly control, use three stages: prepare, implement, and report.
 </thead>
 &#10;</table>
 
-## 11.8 Building an Agent Instruction File
+#### 11.8 Building an Agent Instruction File
 
 An agent instruction file is a reusable set of rules you keep inside the project workspace. It tells the agent how to behave every time it works on the project.
 
@@ -4544,7 +4346,7 @@ After the work, report: files changed, reason for each change, tests added or up
 | Testing rule | Connects implementation to quality control. |
 | Reporting rule | Makes review easier after the agent finishes. |
 
-## Practical Mini Workflow: Assigning One Safe Agent Task
+#### Practical Mini Workflow: Assigning One Safe Agent Task
 
 Use the following example when you want the agent to implement a small login validation rule from Chapter 10’s traceability example.
 
@@ -4557,7 +4359,7 @@ Completion check: tests pass and error responses match the API contract.
 
 Notice how this task does not say “build authentication.” It says exactly which part of authentication to work on. This is the difference between uncontrolled AI coding and spec-driven agent work.
 
-## Chapter Checklist
+#### Chapter Checklist
 
 | Before you let an agent work, confirm that... | Done |
 |----|----|
@@ -4569,14 +4371,14 @@ Notice how this task does not say “build authentication.” It says exactly wh
 | The expected tests or manual checks are clear. | \[ \] |
 | The agent must summarize changes, risks, and open questions. | \[ \] |
 
-## Key Takeaways
+#### Key Takeaways
 
 - AI coding agents are useful, but they need boundaries because they can make project-wide changes.
 - A chat assistant helps you think; a coding agent helps you apply controlled changes.
 - Context quality controls output quality. Give the agent the right specs, task, files, constraints, and review standard.
 - Specs act as guardrails by telling the agent what is approved and what is not approved.
 
-## Review Questions
+#### Review Questions
 
 1.  Why should you treat an AI coding agent differently from a chat-based assistant?
 2.  What five questions should good agent context answer?
@@ -4584,31 +4386,29 @@ Notice how this task does not say “build authentication.” It says exactly wh
 4.  How does a specification act as a guardrail?
 5.  What should an agent report after completing a task?
 
-## Practical Exercises
+#### Practical Exercises
 
-### Exercise 1: Rewrite a weak instruction
+##### Exercise 1: Rewrite a weak instruction
 
 Take this weak instruction: “Improve the project dashboard.” Rewrite it using task, source of truth, allowed files, do-not-change rules, expected output, and completion check.
 
-### Exercise 2: Create your first agent instruction file
+##### Exercise 2: Create your first agent instruction file
 
 Using the template in this chapter, create a local instruction file for a simple task management application. Keep it under one page.
 
-### Exercise 3: Build a safe task request
+##### Exercise 3: Build a safe task request
 
 Choose one requirement from Chapter 5 or Chapter 6 and write an agent task request that is narrow, testable, and reviewable.
 
-## In Summary
+#### In Summary
 
 AI coding agents can speed up implementation, but they must work inside a controlled process. You should not give an agent a vague request and hope it builds the right thing. You should give it a clear task, approved context, specific boundaries, and a review standard.
 
 In this chapter, you learned how agents differ from chat assistants, how agents read context, how to prevent unapproved changes, and how to write a reusable agent instruction file.
 
-# Chapter 12
+### Chapter 12. Context Engineering for AI Development
 
-# Context Engineering for AI Development
-
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 In Chapter 11, you learned that an AI coding agent is only useful when you control its instructions, permissions, and workflow. In this chapter, you go one level deeper: you learn how to control the context the agent receives. Context is the background information, project structure, requirements, technical decisions, and task details that guide the agent before it writes or changes code.
 
@@ -4616,7 +4416,7 @@ A beginner mistake is to give an agent everything at once or almost nothing at a
 
 By the end of this chapter, you will be able to build a compact project context pack that helps an AI agent produce focused, aligned, and reviewable work without depending on any external repository or companion files.
 
-## Learning Objectives
+#### Learning Objectives
 
 |  |  |
 |----|----|
@@ -4628,7 +4428,7 @@ By the end of this chapter, you will be able to build a compact project context 
 | Update context safely as the project changes. | You will prevent old assumptions from causing new defects. |
 | Build a complete project context pack. | You will have a reusable template you can apply in later chapters. |
 
-## 12.1 Why Context Controls AI Output Quality
+#### 12.1 Why Context Controls AI Output Quality
 
 When you ask an AI agent to build or change software, the agent does not automatically understand your whole project. It works from the information you provide, the files it can inspect, and the instructions you give it. That information becomes its working context.
 
@@ -4649,7 +4449,7 @@ For example, the instruction “build the login page” is weak by itself. The a
 
 Figure 12.1: The quality of the agent output depends on the quality of the context it receives.
 
-## 12.2 Giving the Agent the Right Project Background
+#### 12.2 Giving the Agent the Right Project Background
 
 Project background is the short explanation that tells the agent what the system is, who it is for, and what problem it solves. This should be short enough to read quickly but specific enough to guide decisions.
 
@@ -4663,7 +4463,7 @@ A useful project background usually answers five questions:
 
 Notice the last question. Context is not only about what the agent should do. It also defines what the agent should not touch. This protects existing decisions and keeps the project stable.
 
-### Weak Background vs Useful Background
+##### Weak Background vs Useful Background
 
 |  |  |
 |----|----|
@@ -4672,7 +4472,7 @@ Notice the last question. Context is not only about what the agent should do. It
 | Make it simple. | The first version must support only three roles: owner, manager, and member. Do not add billing, chat, or advanced analytics yet. |
 | Use normal coding style. | Use clear function names, small modules, server-side validation, simple error messages, and the existing folder structure shown below. |
 
-## 12.3 Supplying Requirements and Technical Specs
+#### 12.3 Supplying Requirements and Technical Specs
 
 The agent should not receive only a general idea. It should receive the specific requirement or technical decision related to the current work. You do not need to paste the entire book-sized project plan into every prompt. You need to supply the relevant slice.
 
@@ -4709,7 +4509,7 @@ Restriction: Do not change the database schema in this task.</td>
 </tbody>
 </table>
 
-## 12.4 Supplying File Structure and Coding Standards
+#### 12.4 Supplying File Structure and Coding Standards
 
 An AI agent can damage a project when it does not understand where files belong. It may create duplicate folders, place code in the wrong layer, or ignore the structure you already chose. A simple file map prevents this.
 
@@ -4747,7 +4547,7 @@ Coding standards tell the agent how to write work that matches your project. Kee
 | Errors | Return safe user-facing messages. Do not expose internal details. |
 | Tests | Add or update tests for every behavior change. |
 
-## 12.5 Keeping Context Small but Useful
+#### 12.5 Keeping Context Small but Useful
 
 Good context is not the same as maximum context. If you give the agent too much information, it may focus on the wrong part of the project, follow old instructions, or mix unrelated decisions together. Your job is to make the useful context easy to find.
 
@@ -4765,7 +4565,7 @@ Use the smallest context that still allows the agent to complete the task safely
 
 Figure 12.2: A useful context pack is layered, focused, and task-specific.
 
-## 12.6 Preventing Context Confusion
+#### 12.6 Preventing Context Confusion
 
 Context confusion happens when the agent receives mixed, stale, incomplete, or conflicting information. The agent may then follow the wrong instruction even when your current prompt seems clear.
 
@@ -4786,7 +4586,7 @@ For example, your earlier spec may say that tasks only have two statuses: open a
 
 To prevent confusion, use a simple rule: when a decision changes, update the context before you ask the agent for more work. Do not rely on the agent to guess which instruction is newer.
 
-## 12.7 Updating Agent Context as the Project Changes
+#### 12.7 Updating Agent Context as the Project Changes
 
 A project context pack is not permanent. It should change as your project changes. But you should update it carefully so it remains a trusted source of direction.
 
@@ -4796,7 +4596,7 @@ The safest method is to update context after review, not during uncontrolled gen
 
 Figure 12.3: Update the context only after you review what changed.
 
-### Context Update Checklist
+##### Context Update Checklist
 
 - Did the requirement change?
 - Did the technical decision change?
@@ -4805,13 +4605,13 @@ Figure 12.3: Update the context only after you review what changed.
 - Did an old rule become false?
 - Does the next task need a smaller context slice?
 
-## 12.8 Practical Example: Creating a Project Context Pack
+#### 12.8 Practical Example: Creating a Project Context Pack
 
 Now you will create a project context pack for a small SaaS application called ProjectBoard. The goal is not to include every detail. The goal is to give the agent enough context to work safely on one feature at a time.
 
 Assume you want the agent to implement the task creation API. Your context pack should include the project background, the current goal, the relevant requirements, the technical decisions, the file map, the coding standards, and the restrictions.
 
-### Project Context Pack Template
+##### Project Context Pack Template
 
 <table class="class_s7KH">
 <tbody class="class-0">
@@ -4862,7 +4662,7 @@ Before finishing, explain:<br />
 </tbody>
 </table>
 
-### Completed Example: ProjectBoard Task Creation API
+##### Completed Example: ProjectBoard Task Creation API
 
 <table class="class_s7KH">
 <tbody class="class-0">
@@ -4923,7 +4723,7 @@ Before finishing, explain what changed and show how the work maps to REQ-TASK-00
 </tbody>
 </table>
 
-## Chapter Checklist
+#### Chapter Checklist
 
 - You can explain why context controls AI output quality.
 - You can write a short project background for an AI agent.
@@ -4934,7 +4734,7 @@ Before finishing, explain what changed and show how the work maps to REQ-TASK-00
 - You can update a context pack as the project changes.
 - You can create a complete project context pack inside the book workflow.
 
-## Key Takeaways
+#### Key Takeaways
 
 - Context is the project knowledge an agent uses before it acts.
 - Prompting tells the agent what to do now; context tells the agent what world it is working in.
@@ -4942,7 +4742,7 @@ Before finishing, explain what changed and show how the work maps to REQ-TASK-00
 - A good context pack includes background, requirements, technical decisions, file map, standards, current task, and review rules.
 - Context should be updated after review so old assumptions do not damage new work.
 
-## Review Questions
+#### Review Questions
 
 1.  What is the difference between a prompt and context?
 2.  Why can too much context create weak AI output?
@@ -4951,7 +4751,7 @@ Before finishing, explain what changed and show how the work maps to REQ-TASK-00
 5.  What is context confusion?
 6.  When should you update the context pack?
 
-## Practical Exercises
+#### Practical Exercises
 
 Exercise 1: Write a project background: Choose a simple app idea and write a five-sentence background that explains what you are building, who will use it, and what the agent must avoid changing.
 
@@ -4959,15 +4759,13 @@ Exercise 2: Create a context slice: Pick one feature from your idea. Write the c
 
 Exercise 3: Build a mini context pack: Use the template in this chapter to create a one-page context pack for one task. Keep it focused and remove unrelated details.
 
-## In Summary
+#### In Summary
 
 Context engineering is how you control what an AI coding agent understands before it works. You learned that better output does not come from longer prompts alone. It comes from focused project background, relevant requirements, clear technical decisions, useful file maps, coding standards, restrictions, and review rules.
 
 You also learned how to keep context small but useful, how to prevent stale or conflicting instructions, and how to update the context pack as your project changes. In the next chapter, you will use this context foundation to write stronger prompts directly from specifications.
 
-# Chapter 13
-
-# Prompting from Specifications
+### Chapter 13. Prompting from Specifications
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_AI does not become reliable because you write longer prompts. It becomes more useful when your prompt is connected to clear specifications. In this chapter, you will learn how to turn requirements, product specs, technical specs, API contracts, and test plans into focused instructions that an AI coding agent can follow without guessing.
 
@@ -4975,7 +4773,7 @@ In Chapter 12, you learned how to prepare context for an AI agent. Now you will 
 
 This chapter keeps the workflow beginner friendly. You will start with weak prompts, improve them step by step, and then build reusable prompt templates that you can use inside your own project folder.
 
-## Learning Objectives
+#### Learning Objectives
 
 |  |  |
 |----|----|
@@ -4990,7 +4788,7 @@ This chapter keeps the workflow beginner friendly. You will start with weak prom
 
 Figure 13.1: The spec-driven prompt pipeline.
 
-## 13.1 Why Normal Prompts Produce Weak Code
+#### 13.1 Why Normal Prompts Produce Weak Code
 
 A normal prompt is usually written as a request. It may say, "Build a login page" or "Create a task API." That kind of prompt is easy to write, but it gives the AI agent too much room to guess.
 
@@ -5007,13 +4805,13 @@ When the agent guesses, it may choose the wrong fields, ignore security rules, c
 
 A weak prompt starts with the desired output. A strong prompt starts with the approved specification. This means you should first show the agent the requirement, feature scope, technical constraints, and expected result. Then you ask for a specific deliverable.
 
-### Weak prompt
+##### Weak prompt
 
 |                                   |
 |-----------------------------------|
 | Build a login feature for my app. |
 
-### Stronger spec-driven prompt
+##### Stronger spec-driven prompt
 
 <table class="class_sNR">
 <tbody class="class-0">
@@ -5028,7 +4826,7 @@ Return the endpoint code, the validation logic, and a short explanation of how t
 
 The second prompt is better because it controls scope, references the specification, sets boundaries, and defines the output format.
 
-## 13.2 How to Prompt with Requirements
+#### 13.2 How to Prompt with Requirements
 
 A requirement tells the agent what the system must do. When you prompt from requirements, your goal is to make sure the agent implements the required behavior and does not add unrelated behavior.
 
@@ -5085,7 +4883,7 @@ Use this simple structure: state the requirement, state the task, state the boun
 </tbody>
 </table>
 
-## 13.3 How to Prompt with Product Specs
+#### 13.3 How to Prompt with Product Specs
 
 A product specification explains why the feature exists, who uses it, what is in scope, and what is outside the current release. When you prompt from a product spec, you help the agent understand the user experience and the business goal behind the feature.
 
@@ -5128,7 +4926,7 @@ This matters because a feature can be technically correct but still wrong for th
 </tbody>
 </table>
 
-## 13.4 How to Prompt with Technical Specs
+#### 13.4 How to Prompt with Technical Specs
 
 A technical specification tells the agent how the software should be built. It includes architecture, frontend rules, backend rules, database decisions, security expectations, performance expectations, and error-handling behavior.
 
@@ -5168,7 +4966,7 @@ Figure 13.2: A complete prompt stack.
 </tbody>
 </table>
 
-## 13.5 How to Prompt with API Contracts
+#### 13.5 How to Prompt with API Contracts
 
 An API contract defines how one part of the system talks to another. It should describe the endpoint, method, request body, response body, status codes, validation rules, and error messages.
 
@@ -5235,7 +5033,7 @@ API contract prompts are useful because they reduce disagreement between fronten
 </tbody>
 </table>
 
-## 13.6 How to Prompt for Tests
+#### 13.6 How to Prompt for Tests
 
 Tests are where your specifications become measurable. If a requirement says "a user must receive a clear error when the password is wrong," then a test should prove that behavior.
 
@@ -5273,7 +5071,7 @@ Do not test behavior that is not listed.<br />
 </tbody>
 </table>
 
-### Mini example
+##### Mini example
 
 |  |  |  |  |  |
 |----|----|----|----|----|
@@ -5282,7 +5080,7 @@ Do not test behavior that is not listed.<br />
 | T-LOGIN-02 | Wrong password | Correct email, wrong password | Return authentication error | REQ-LOGIN-02 |
 | T-LOGIN-03 | Missing email | No email provided | Return validation error | REQ-LOGIN-03 |
 
-## 13.7 How to Prompt for Refactoring
+#### 13.7 How to Prompt for Refactoring
 
 Refactoring means improving the structure of existing code without changing its approved behavior. This is one of the places where AI agents can be helpful, but it is also risky. If the prompt is too broad, the agent may rewrite working code, remove edge cases, or change public behavior.
 
@@ -5323,11 +5121,11 @@ Figure 13.3: Safe refactoring from a specification.
 </tbody>
 </table>
 
-## 13.8 Prompt Templates for Spec-Driven AI Engineering
+#### 13.8 Prompt Templates for Spec-Driven AI Engineering
 
 You do not need to write every prompt from scratch. You can keep a small prompt library inside your book workflow or project folder. The goal is not to create fancy prompts. The goal is to create repeatable prompts that connect to specifications.
 
-### Template 1: Clarify before building
+##### Template 1: Clarify before building
 
 <table class="class_sNR">
 <tbody class="class-0">
@@ -5348,7 +5146,7 @@ Do not implement anything yet.<br />
 </tbody>
 </table>
 
-### Template 2: Generate implementation plan
+##### Template 2: Generate implementation plan
 
 <table class="class_sNR">
 <tbody class="class-0">
@@ -5368,7 +5166,7 @@ Do not write code yet.<br />
 </tbody>
 </table>
 
-### Template 3: Implement one task
+##### Template 3: Implement one task
 
 <table class="class_sNR">
 <tbody class="class-0">
@@ -5393,7 +5191,7 @@ Do not write code yet.<br />
 </tbody>
 </table>
 
-### Template 4: Review against the spec
+##### Template 4: Review against the spec
 
 <table class="class_sNR">
 <tbody class="class-0">
@@ -5416,7 +5214,7 @@ Do not rewrite the whole solution unless necessary.<br />
 </tbody>
 </table>
 
-## Practical Example: Prompting for the ProjectBoard Login Feature
+#### Practical Example: Prompting for the ProjectBoard Login Feature
 
 Now connect the full idea. Suppose you are building ProjectBoard, a small project management app used throughout this book. You already have a login requirement and an API contract. Your job is not to ask the agent to build "authentication" in general. Your job is to ask for one controlled piece of work.
 
@@ -5445,7 +5243,7 @@ Return the validation logic, endpoint logic, success response example, error res
 
 This prompt is controlled because it gives the agent the exact requirements, the exact API contract, the exact boundary, and the exact output format. You can review the result without guessing what the agent was trying to do.
 
-## Prompt Quality Checklist
+#### Prompt Quality Checklist
 
 ☐ Have you provided the approved requirement or specification?
 
@@ -5461,7 +5259,7 @@ This prompt is controlled because it gives the agent the exact requirements, the
 
 ☐ Have you connected the output back to requirement IDs or spec sections?
 
-## Key Takeaways
+#### Key Takeaways
 
 • A prompt is strongest when it is connected to a specification.
 
@@ -5477,7 +5275,7 @@ This prompt is controlled because it gives the agent the exact requirements, the
 
 • Refactoring prompts must protect existing behavior.
 
-## Review Questions
+#### Review Questions
 
 1\. Why does a normal prompt often produce weak or unpredictable code?
 
@@ -5489,29 +5287,27 @@ This prompt is controlled because it gives the agent the exact requirements, the
 
 5\. What makes a refactoring prompt safer?
 
-## Practical Exercises
+#### Practical Exercises
 
-### Exercise 1: Rewrite a weak prompt
+##### Exercise 1: Rewrite a weak prompt
 
 Take the prompt "Build a dashboard" and rewrite it using a product goal, scope boundary, and output format.
 
-### Exercise 2: Create a test prompt
+##### Exercise 2: Create a test prompt
 
 Write a prompt that turns three acceptance criteria into a table of test cases.
 
-### Exercise 3: Make a safe refactoring prompt
+##### Exercise 3: Make a safe refactoring prompt
 
 Write a prompt that asks an agent to simplify a function without changing request or response behavior.
 
-## In Summary
+#### In Summary
 
 In this chapter, you learned how to prompt from specifications instead of prompting from vague ideas. You saw how requirements, product specs, technical specs, API contracts, test expectations, and refactoring goals each require a slightly different prompt style. The main lesson is simple: your prompt should not carry the whole project in its words. Your specifications should carry the project, and your prompt should tell the AI agent exactly how to use them.
 
 In the next chapter, you will turn specifications into engineering tasks. That is where the work becomes smaller, safer, and easier for both you and the AI agent to complete step by step.
 
-# Chapter 14
-
-# Turning Specifications into Engineering Tasks
+### Chapter 14. Turning Specifications into Engineering Tasks
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -5519,7 +5315,7 @@ A specification explains what the software must do. A task explains what you or 
 
 In this chapter, you will learn how to turn a feature specification into small, testable, ordered engineering tasks. You will also learn how to define dependencies, set implementation priorities, prevent scope creep, and write task lists that are safe for AI-assisted development.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters |
 |----|----|
@@ -5534,7 +5330,7 @@ In this chapter, you will learn how to turn a feature specification into small, 
 
 Figure 14.1: A specification becomes useful when it is broken into small, ordered, testable engineering tasks.
 
-## 14.1 Why Task Breakdown Controls Project Quality
+#### 14.1 Why Task Breakdown Controls Project Quality
 
 Task breakdown is the point where your specification becomes executable. Before this stage, you know what the system should do. After this stage, you know what should be built first, what should be tested, and what should not be touched yet.
 
@@ -5542,7 +5338,7 @@ AI agents perform better when work is narrow. A broad instruction such as "build
 
 Good task breakdown improves quality because it gives you control over sequence, scope, testing, review, and rollback. If a task goes wrong, you can fix one small area instead of untangling a large uncontrolled change.
 
-## 14.2 Breaking Features into Engineering Tasks
+#### 14.2 Breaking Features into Engineering Tasks
 
 Start with one approved feature from your specification. Do not begin with the whole product. A feature is easier to manage when you split it into the pieces needed to make it real: data, rules, API behavior, interface behavior, tests, and review.
 
@@ -5558,7 +5354,7 @@ Use this question as your guide: "What is the smallest useful piece of work that
 | UI | Build login form | Screen or component | User can submit credentials |
 | Error handling | Map login errors | Error response rules | Wrong credentials return safe message |
 
-## 14.3 Creating Small, Testable Work Units
+#### 14.3 Creating Small, Testable Work Units
 
 A work unit is small when it has one clear outcome. It is testable when you can prove whether it works. It is ready for an AI agent when the instruction includes the source requirement, expected files, constraints, and done criteria.
 
@@ -5575,7 +5371,7 @@ A useful task should answer five questions: What should be changed? Why is it ne
 </tbody>
 </table>
 
-## 14.4 Defining Dependencies
+#### 14.4 Defining Dependencies
 
 A dependency is a task that must happen before another task can be completed correctly. If the database model is not defined, the API cannot be implemented safely. If the API contract is not approved, the frontend may call the wrong endpoint.
 
@@ -5587,7 +5383,7 @@ When you are unsure whether one task depends on another, ask: "Can this task be 
 
 Figure 14.2: A dependency map helps you build tasks in the right order instead of asking the agent to complete everything at once.
 
-## 14.5 Prioritizing Implementation Order
+#### 14.5 Prioritizing Implementation Order
 
 After you define dependencies, you need a practical build order. Priority is not only about what is exciting. It is about what unlocks the rest of the work. Foundation tasks usually come first: data models, contracts, validation rules, and security rules.
 
@@ -5602,7 +5398,7 @@ When using an AI agent, start with P0 and P1 tasks. Do not give it P2 or P3 work
 | P2 | Useful improvement after core behavior works | Remember-me option, better loading state |
 | P3 | Future or polish item | Animation, theme variation, optional shortcut |
 
-## 14.6 Creating Agent-Friendly Task Lists
+#### 14.6 Creating Agent-Friendly Task Lists
 
 An agent-friendly task list is not a normal to-do list. It gives the agent instructions in a format that reduces guessing. Each task should include an ID, source spec, goal, files likely to change, constraints, steps, done criteria, and review notes.
 
@@ -5623,7 +5419,7 @@ The best task list is boring, specific, and controlled. It may not look exciting
 </tbody>
 </table>
 
-## 14.7 Preventing Scope Creep
+#### 14.7 Preventing Scope Creep
 
 Scope creep happens when new features enter the work without being approved in the specification. With AI agents, scope creep can happen quickly because the agent may "helpfully" add extra fields, extra screens, or extra logic that was never requested.
 
@@ -5635,7 +5431,7 @@ This rule keeps your project honest: no new code without a matching approved rea
 
 Figure 14.3: New ideas should pass through the specification before they become implementation tasks.
 
-## Task Planning Template for Spec-Driven AI Engineering
+#### Task Planning Template for Spec-Driven AI Engineering
 
 Use this template whenever you turn a specification into implementation work. You can copy it directly into your project notes, your agent instruction file, or your task document.
 
@@ -5663,13 +5459,13 @@ Out of scope:<br />
 </tbody>
 </table>
 
-## 14.8 Practical Example: Turning a Feature Spec into a Developer Task Plan
+#### 14.8 Practical Example: Turning a Feature Spec into a Developer Task Plan
 
 Now you will turn a simple login feature specification into a task plan. This example continues the same beginner-friendly chain used across the book: requirement, specification, task, test, code, and review.
 
 Assume the approved requirement is: "A registered user must be able to log in using an email address and password. The system must reject invalid credentials with a safe error message and must not reveal whether the email address exists."
 
-### Login Feature Task Plan
+##### Login Feature Task Plan
 
 <table class="class_s186">
 <thead class="class-1">
@@ -5750,7 +5546,7 @@ Assume the approved requirement is: "A registered user must be able to log in us
 </tbody>
 </table>
 
-## Task Breakdown Checklist
+#### Task Breakdown Checklist
 
 \[ \] Each task has one clear outcome.
 
@@ -5768,7 +5564,7 @@ Assume the approved requirement is: "A registered user must be able to log in us
 
 \[ \] Tests are planned before or alongside implementation.
 
-## Key Takeaways
+#### Key Takeaways
 
 • A specification becomes useful when you convert it into small, ordered, testable tasks.
 
@@ -5780,7 +5576,7 @@ Assume the approved requirement is: "A registered user must be able to log in us
 
 • Scope creep is prevented by linking every task back to an approved spec entry.
 
-## Review Questions
+#### Review Questions
 
 1\. Why is "build the login system" too broad as an AI agent task?
 
@@ -5792,7 +5588,7 @@ Assume the approved requirement is: "A registered user must be able to log in us
 
 5\. Why should every task include an out-of-scope section?
 
-## Practical Exercises
+#### Practical Exercises
 
 1\. Choose one feature from your own idea and split it into at least five engineering tasks.
 
@@ -5802,7 +5598,7 @@ Assume the approved requirement is: "A registered user must be able to log in us
 
 4\. Add an out-of-scope section to each task to prevent the agent from building extra features.
 
-## In Summary
+#### In Summary
 
 In this chapter, you learned how to turn specifications into engineering tasks that are small, testable, ordered, and safe for AI-assisted development. You saw why task breakdown controls project quality and why a vague task can lead to uncontrolled AI output.
 
@@ -5810,9 +5606,7 @@ You also learned how to define dependencies, prioritize implementation work, cre
 
 In the next chapter, you will build on this task discipline by learning how to manage code changes and version control in a controlled spec-driven workflow.
 
-# Chapter 15
-
-GitHub and Version Control for AI Agent Workflows
+### Chapter 15. GitHub and Version Control for AI Agent Workflows
 
 AI coding agents can change files quickly. That speed is useful only when you can see what changed, connect each change to a requirement, review the result, and safely return to a previous state when something goes wrong. This chapter teaches you how to use version control discipline to keep AI-generated work organized and reviewable.
 
@@ -5827,7 +5621,7 @@ AI coding agents can change files quickly. That speed is useful only when you ca
 
 In the last chapter, you learned how to turn a specification into small engineering tasks. Now you need a safe way to manage the changes produced by those tasks. A task plan tells the agent what to do. Version control shows you what the agent actually changed.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to | Why it matters |
 |----|----|
@@ -5841,7 +5635,7 @@ In the last chapter, you learned how to turn a specification into small engineer
 
 Figure 15.1: A controlled change loop keeps AI work tied to requirements, tests, review, and commits.
 
-## 15.1 Why AI Coding Needs Version Control Discipline
+#### 15.1 Why AI Coding Needs Version Control Discipline
 
 When you work manually, you usually change one or two files at a time. An AI coding agent may change routes, components, tests, configuration files, and documentation in one attempt. Without version control, you may not know exactly what changed or why it changed.
 
@@ -5864,7 +5658,7 @@ Version control gives you a safety record. It does not replace specifications, t
 </thead>
 &#10;</table>
 
-## 15.2 Setting Up a Clean Git Repository
+#### 15.2 Setting Up a Clean Git Repository
 
 A Git repository is a folder whose changes are tracked. In a spec-driven project, you should track more than code. You should also track the documents that explain why the code exists.
 
@@ -5906,7 +5700,7 @@ git commit -m "chore(project): create initial spec-driven workspace"</th>
 
 The first commit should not contain random code. It should create a clean baseline: folders, starter documentation, and a clear place for future work. This gives you a safe point to return to before the AI agent starts changing files.
 
-## 15.3 Writing Useful Commit Messages
+#### 15.3 Writing Useful Commit Messages
 
 A commit message is not decoration. It is a short engineering record. Weak messages such as "fix stuff" or "update code" do not help you understand the project later. A strong commit message connects the change to a feature, requirement, or task.
 
@@ -5933,7 +5727,7 @@ fix(api): return 401 for invalid login credentials</p></th>
 | tests | test(tasks): add due-date validation tests for REQ-TASK-004 |
 | changes | docs(spec): update task status rules after review |
 
-## 15.4 Working with Feature Branches
+#### 15.4 Working with Feature Branches
 
 A branch lets you isolate work before it affects your stable code. Think of a branch as a safe workspace for one feature or one task. If the agent makes a mistake, the mistake stays inside that branch until you choose what to keep.
 
@@ -5951,8 +5745,8 @@ git pull                 # if you use a remote repository<br />
 git checkout -b feature/REQ-AUTH-006-login-lockout<br />
 </p>
 <p># Let the agent work on one task.<br />
-# Review the files.<br />
-# Run the tests.<br />
+&#35; Review the files.<br />
+&#35; Run the tests.<br />
 </p>
 <p>git status<br />
 git diff<br />
@@ -5964,7 +5758,7 @@ git commit -m "feat(auth): add login lockout for REQ-AUTH-006"</p></th>
 
 If you are not using a remote repository, you can still use branches locally. The important habit is not the hosting platform. The important habit is isolation, review, and traceability.
 
-## 15.5 Connecting Issues to Requirements
+#### 15.5 Connecting Issues to Requirements
 
 An issue is a work request. In spec-driven AI engineering, an issue should not be vague. It should point to the requirement, the expected behavior, the files likely involved, and the acceptance criteria.
 
@@ -5992,7 +5786,7 @@ Files likely affected:<br />
 
 This issue gives the agent a controlled target. It also gives you a clear review checklist before you accept the change.
 
-## 15.6 Creating Pull Requests for AI-Generated Changes
+#### 15.6 Creating Pull Requests for AI-Generated Changes
 
 A pull request is a review packet. It collects the code changes, test evidence, requirement links, and review notes before work is merged into the stable branch. Do not treat it as a formality. Treat it as your final safety gate.
 
@@ -6042,7 +5836,7 @@ Use this pull request template:
 </thead>
 &#10;</table>
 
-## 15.7 Reviewing Agent Changes Before Merging
+#### 15.7 Reviewing Agent Changes Before Merging
 
 AI-generated changes should be reviewed in a fixed order. If you review randomly, you may miss hidden scope changes. Start with the requirement, then inspect the diff, then check tests, then update the traceability records.
 
@@ -6076,7 +5870,7 @@ Explain:<br />
 </thead>
 &#10;</table>
 
-## 15.8 Updating Specs After Code Changes
+#### 15.8 Updating Specs After Code Changes
 
 Sometimes implementation reveals something the specification did not say clearly. For example, you may discover that a lockout rule needs a time window, a maximum attempt count, and a reset condition. When this happens, do not leave the code and spec separated. Update the spec so future work remains aligned.
 
@@ -6097,7 +5891,7 @@ Sometimes implementation reveals something the specification did not say clearly
 </thead>
 &#10;</table>
 
-## 15.9 Practical Example: Managing an AI-Built Feature with GitHub
+#### 15.9 Practical Example: Managing an AI-Built Feature with GitHub
 
 Now connect the full workflow with a simple feature: failed login lockout for a SaaS application. You will start from a requirement, create a work request, isolate the change, ask the agent to implement it, review the result, and update the spec.
 
@@ -6149,7 +5943,7 @@ Implement failed login lockout for user accounts.<br />
 
 This prompt gives the agent context, boundaries, and a reporting structure. It also protects you from silent scope expansion.
 
-## Chapter Checklist
+#### Chapter Checklist
 
 - You can explain why AI coding needs version control discipline.
 - You can create a clean Git repository for specs, tasks, tests, and code.
@@ -6158,7 +5952,7 @@ This prompt gives the agent context, boundaries, and a reporting structure. It a
 - You can connect requirements to issues, commits, pull requests, and spec updates.
 - You can review agent changes before merging them into stable code.
 
-## Key Takeaways
+#### Key Takeaways
 
 - Version control is your safety system when AI changes code quickly.
 - A good branch keeps one task separate from unrelated work.
@@ -6166,7 +5960,7 @@ This prompt gives the agent context, boundaries, and a reporting structure. It a
 - A good pull request connects requirements, code, tests, and review evidence.
 - Specs must be updated when implementation changes the documented truth.
 
-## Review Questions
+#### Review Questions
 
 1.  Why is it risky to let an AI agent make large unreviewed changes?
 
@@ -6178,7 +5972,7 @@ This prompt gives the agent context, boundaries, and a reporting structure. It a
 
 5.  What is spec drift, and why is it dangerous?
 
-## Practical Exercises
+#### Practical Exercises
 
 1.  Write three commit messages for a password reset feature using the format shown in this chapter.
 
@@ -6190,15 +5984,13 @@ This prompt gives the agent context, boundaries, and a reporting structure. It a
 
 5.  Update a sample traceability row after a code change reveals a new validation rule.
 
-## In Summary
+#### In Summary
 
 AI agents can produce code quickly, but you should not measure engineering quality by speed alone. You need a controlled workflow that lets you trace every change from requirement to task, test, commit, review, and spec update. Git gives you a change history. GitHub can give you a structured review layer. Together, they help you turn AI-generated code into accountable engineering work.
 
 In the next chapter, you will connect these habits into the complete spec-to-code pipeline. You will see how requirements, specifications, tasks, tests, implementation, review, and deployment fit into one repeatable workflow.
 
-# Chapter 16
-
-Building the Spec-to-Code Pipeline
+### Chapter 16. Building the Spec-to-Code Pipeline
 
 A spec-to-code pipeline is the complete path from a project idea to reviewed, deployable software. It helps you avoid a common beginner mistake: asking an AI agent to code before you have decided what the software must do, how it should behave, and how you will prove it works.
 
@@ -6206,7 +5998,7 @@ In this chapter, you will connect the pieces you have already learned. You will 
 
 The previous chapters taught you how to write requirements, product documents, technical specifications, context packs, prompts, and task lists. This chapter shows you how to connect them into one repeatable system. Instead of treating each document as separate paperwork, you will treat every artifact as controlled input for the next engineering step.
 
-## Learning Objectives
+#### Learning Objectives
 
 |  |  |
 |----|----|
@@ -6220,7 +6012,7 @@ The previous chapters taught you how to write requirements, product documents, t
 
 Figure 16.1: The spec-to-code pipeline turns one controlled artifact into the next.
 
-## 16.1 The End-to-End Spec-to-Code Process
+#### 16.1 The End-to-End Spec-to-Code Process
 
 The end-to-end process is simple in shape but powerful in practice. You begin with a short project brief. That brief becomes requirements. The requirements become a product specification. The product specification becomes a technical design. The technical design becomes tasks. The tasks become tests. The tests guide implementation. The implementation is reviewed against the original intent before deployment.
 
@@ -6235,7 +6027,7 @@ This order matters because AI agents are very sensitive to missing context. If y
 </tbody>
 </table>
 
-## 16.2 Project Brief to Requirements
+#### 16.2 Project Brief to Requirements
 
 A project brief explains the idea in plain language. It does not need to be technical. It should answer four beginner-friendly questions: what are you building, who is it for, what problem does it solve, and what result should exist at the end?
 
@@ -6264,7 +6056,7 @@ Requirements turn that brief into clear statements of expected behavior. A good 
 </tbody>
 </table>
 
-## 16.3 Requirements to Product Specification
+#### 16.3 Requirements to Product Specification
 
 Requirements say what the system must do. A product specification explains why those requirements matter to the user and how the feature should feel from the user side. This is where you connect behavior to value.
 
@@ -6287,7 +6079,7 @@ A product specification should not describe code structure. It should describe g
 </tbody>
 </table>
 
-## 16.4 Product Specification to Technical Design
+#### 16.4 Product Specification to Technical Design
 
 The technical design explains how the system will support the product specification. This is where you decide the architecture, components, data model, APIs, validation rules, security requirements, and error handling approach.
 
@@ -6300,7 +6092,7 @@ The technical design should not be a mystery document. You should be able to poi
 | Task data must load quickly. | Add indexes on project_id, status, due_date, and assignee_id. |
 | Errors must be clear. | Return structured API errors with code, message, and field details. |
 
-## 16.5 Technical Design to Task List
+#### 16.5 Technical Design to Task List
 
 A task list turns design into action. Each task should be small enough to complete and review. If a task is too large, the agent may change too much code at once. If a task is too vague, the agent may guess.
 
@@ -6330,7 +6122,7 @@ A strong engineering task includes a task ID, source requirement, goal, files li
 | Make errors better. | TASK-07: Return structured validation errors for task create/update requests using code, message, and field values. |
 | Add dashboard. | TASK-09: Add dashboard counts for task status categories using existing task status values only. |
 
-## 16.6 Task List to Test Plan
+#### 16.6 Task List to Test Plan
 
 A test plan explains how you will prove that each task works. In spec-driven AI engineering, tests are not an afterthought. They are a safety layer that prevents the agent from producing code that looks correct but fails important behavior.
 
@@ -6353,7 +6145,7 @@ For every task, write tests for the happy path, failure path, edge cases, and pe
 </tbody>
 </table>
 
-## 16.7 Test Plan to Implementation
+#### 16.7 Test Plan to Implementation
 
 Implementation should begin only after the task and test plan are clear. Your prompt should tell the agent the exact task, the source requirement, the files it may edit, the tests it must create or update, and the behavior it must not change.
 
@@ -6381,7 +6173,7 @@ This is where the pipeline protects you. The agent is no longer responding to a 
 </tbody>
 </table>
 
-## 16.8 Implementation to Review
+#### 16.8 Implementation to Review
 
 Review is where you compare the implemented work against the original intent. You are not only checking whether the code runs. You are checking whether the code satisfies the requirement, respects the technical design, passes the planned tests, and avoids unintended changes.
 
@@ -6399,7 +6191,7 @@ A useful review has three layers: requirement review, technical review, and chan
 
 Figure 16.2: Each stage has an artifact and a quality gate before the next stage begins.
 
-## 16.9 Review to Deployment
+#### 16.9 Review to Deployment
 
 Deployment is not just uploading code to a server. Deployment means the system is ready to run safely in an environment where real users may depend on it. Before deployment, you should check configuration, environment variables, database migrations, error handling, rollback steps, and monitoring expectations.
 
@@ -6422,7 +6214,7 @@ For beginners, the most important deployment habit is simple: never deploy a fea
 </tbody>
 </table>
 
-## 16.10 Creating a Repeatable Workflow for Any Project
+#### 16.10 Creating a Repeatable Workflow for Any Project
 
 A pipeline becomes powerful when you can reuse it. You should not create a new process for every project. Instead, keep a consistent set of artifacts: project brief, requirements, product specification, technical specification, task list, test plan, implementation prompt, review checklist, deployment checklist, and maintenance notes.
 
@@ -6444,7 +6236,7 @@ Figure 16.3: A repeatable workflow improves the next project, not only the curre
 | Review checklist        | Before accepting the agent output.        |
 | Deployment checklist    | Before release.                           |
 
-## Practical Example: One Feature Through the Pipeline
+#### Practical Example: One Feature Through the Pipeline
 
 Use this compact example to see the pipeline as one connected chain. The feature is a login flow for a project management app.
 
@@ -6461,7 +6253,7 @@ Use this compact example to see the pipeline as one connected chain. The feature
 | Review | Confirm endpoint behavior, error format, tests, and no unrelated changes. |
 | Deployment | Confirm environment secrets, session settings, logs, and rollback notes. |
 
-## Pipeline Control Checklist
+#### Pipeline Control Checklist
 
 <table class="class_s92X">
 <tbody class="class-0">
@@ -6481,7 +6273,7 @@ Use this compact example to see the pipeline as one connected chain. The feature
 </tbody>
 </table>
 
-## Key Takeaways
+#### Key Takeaways
 
 \- A spec-to-code pipeline connects every decision from idea to deployment.
 
@@ -6493,7 +6285,7 @@ Use this compact example to see the pipeline as one connected chain. The feature
 
 \- A repeatable pipeline helps you move faster because you make fewer hidden decisions during coding.
 
-## Review Questions
+#### Review Questions
 
 \- Why should a project brief come before requirements?
 
@@ -6505,7 +6297,7 @@ Use this compact example to see the pipeline as one connected chain. The feature
 
 \- How does a repeatable workflow reduce risk in future projects?
 
-## Practical Exercises
+#### Practical Exercises
 
 |  |  |
 |----|----|
@@ -6516,19 +6308,15 @@ Use this compact example to see the pipeline as one connected chain. The feature
 | Write one implementation prompt. | A scoped prompt that tells the agent what to change and what not to change. |
 | Create one deployment checklist. | A short release checklist for your chosen feature. |
 
-## In Summary
+#### In Summary
 
 The spec-to-code pipeline is the operating system for this book. It gives you a disciplined way to move from idea to reliable software without handing control to the AI agent too early. You start with intent, clarify requirements, describe the product, design the system, break the work into tasks, plan tests, implement carefully, review the output, and deploy only when the work can be explained and verified.
 
 In the next part of the book, you will apply this discipline to quality. You will learn how to plan tests before code generation so your AI-assisted workflow produces software that can be checked, trusted, and improved.
 
-# Part IV
+## Part IV: Test-Driven and Quality-Driven AI Engineering
 
-# Test-Driven and Quality-Driven AI Engineering
-
-# Chapter 17
-
-# Test Planning Before Code Generation
+### Chapter 17. Test Planning Before Code Generation
 
 Before you ask an AI agent to write code, you need to know how you will judge the code. A test plan gives you that judgment system. It tells you what the software must prove before you accept it.
 
@@ -6536,7 +6324,7 @@ This chapter shows you how to plan tests before implementation. You will not try
 
 In the previous chapter, you built the spec-to-code pipeline. Now you add a quality gate before the code stage. This is where your requirements become test expectations, and those expectations guide the AI agent toward safer implementation choices.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to | Why it matters |
 |----|----|
@@ -6549,7 +6337,7 @@ In the previous chapter, you built the spec-to-code pipeline. Now you add a qual
 
 Figure 17.1: Test planning creates a quality gate before implementation begins.
 
-## 17.1 Why Tests Should Come Before Implementation
+#### 17.1 Why Tests Should Come Before Implementation
 
 A test is not only a way to find bugs after code is written. In spec-driven AI engineering, a test is a design signal. It tells you and the AI agent what correct behavior looks like before implementation starts.
 
@@ -6565,7 +6353,7 @@ When you write tests after code, you may accidentally test what the code already
 | The code may satisfy the prompt but not the requirement. | The code must satisfy visible acceptance criteria. |
 | You may approve features based on appearance. | You approve features based on evidence. |
 
-## 17.2 Unit Test Planning
+#### 17.2 Unit Test Planning
 
 Unit tests check small pieces of logic. You use them when a rule can be tested without running the entire application. A unit test is useful for calculations, validators, permission checks, formatting rules, and small helper functions.
 
@@ -6590,7 +6378,7 @@ Failure case: status = "archived" should be rejected with a clear validation err
 </thead>
 &#10;</table>
 
-## 17.3 Integration Test Planning
+#### 17.3 Integration Test Planning
 
 Integration tests check whether separate parts of the system work together. In a spec-driven workflow, you use integration tests when a requirement depends on more than one component, such as an API endpoint, a database table, and an authentication rule.
 
@@ -6603,7 +6391,7 @@ For example, creating a task is not just a database operation. The API must acce
 | Validation + response handling | Invalid input returns a clear error without creating bad data. |
 | Service + external dependency | The system handles dependency success, failure, and timeout cases. |
 
-## 17.4 End-to-End Test Planning
+#### 17.4 End-to-End Test Planning
 
 End-to-end tests check a complete user flow. You use them when you want to prove that the system works from the user’s point of view, not only from the code’s point of view.
 
@@ -6623,7 +6411,7 @@ You should keep end-to-end tests focused. Do not try to cover every tiny rule wi
 
 Figure 17.2: A balanced test plan covers different risks at different levels.
 
-## 17.5 Security Test Planning
+#### 17.5 Security Test Planning
 
 Security tests check whether the system protects users, data, and permissions. In AI-generated software, security tests are especially important because an agent may implement the happy path and forget the denial path.
 
@@ -6636,7 +6424,7 @@ For every important feature, ask: who is allowed to do this, who is not allowed 
 | Information leakage | Does an error message reveal private data or system details? |
 | Weak authorization | Can a normal user perform an admin-only action? |
 
-## 17.6 Performance Test Planning
+#### 17.6 Performance Test Planning
 
 Performance tests check whether the system remains usable under expected load. You do not need enterprise-level load testing in every beginner project, but you should still define simple performance expectations before code generation.
 
@@ -6649,7 +6437,7 @@ A useful performance plan begins with a plain-language target: how fast should t
 | Search | Search results should appear quickly for common queries. |
 | External service call | The system should show a friendly message if the service times out. |
 
-## 17.7 Edge Cases and Failure Conditions
+#### 17.7 Edge Cases and Failure Conditions
 
 An edge case is an unusual but possible situation. A failure condition is a situation where the system cannot complete the request safely. Both must be planned before implementation because they are easy for AI agents to miss.
 
@@ -6675,7 +6463,7 @@ Return the answer as a test planning table with: case type, input, expected resu
 </thead>
 &#10;</table>
 
-## 17.8 Test Specification Template
+#### 17.8 Test Specification Template
 
 A test specification is the document that tells you how a requirement will be verified. It does not need to be long. It must be clear enough that you, another developer, or an AI agent can later create the actual tests from it.
 
@@ -6696,7 +6484,7 @@ Figure 17.3: A simple test specification matrix keeps requirements connected to 
 | Risk covered | The problem this test protects against. |
 | Status | Planned, written, passing, failing, or blocked. |
 
-## Practical Example: Planning Tests for ProjectBoard Login
+#### Practical Example: Planning Tests for ProjectBoard Login
 
 Assume you are building ProjectBoard, the sample SaaS application used throughout this book. The requirement is simple: a registered user must be able to log in with a valid email and password.
 
@@ -6730,7 +6518,7 @@ Do not write implementation code yet.</p></th>
 </thead>
 &#10;</table>
 
-## Chapter Checklist
+#### Chapter Checklist
 
 - You can explain why tests should be planned before implementation.
 - You can separate unit, integration, end-to-end, security, and performance test plans.
@@ -6738,7 +6526,7 @@ Do not write implementation code yet.</p></th>
 - You can create a simple test specification matrix.
 - You can use tests as quality gates for AI-generated software.
 
-## Review Questions
+#### Review Questions
 
 - Why can writing tests after implementation hide requirement mistakes?
 - When should you use a unit test instead of an end-to-end test?
@@ -6746,22 +6534,20 @@ Do not write implementation code yet.</p></th>
 - Why are security tests especially important when working with AI-generated code?
 - What fields should appear in a useful test specification?
 
-## Practical Exercises
+#### Practical Exercises
 
 - Choose one requirement from your own project and write three test scenarios: normal, edge, and failure.
 - Create a test specification table for a password reset feature.
 - Write a prompt that asks an AI agent to generate tests from a requirement without writing implementation code.
 - Review an existing feature idea and identify one missing security test and one missing performance test.
 
-## In Summary
+#### In Summary
 
 Test planning before code generation helps you guide AI agents with evidence, not hope. You define what correct behavior means before the implementation begins. This keeps the agent focused, makes review easier, and protects your requirements from being quietly changed by the code.
 
 You have now added a quality gate to the spec-to-code pipeline. In the next chapter, you will learn how to use AI to generate and improve tests from the test plans you create here.
 
-# Chapter 18
-
-# Using AI to Generate and Improve Tests
+### Chapter 18. Using AI to Generate and Improve Tests
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -6771,7 +6557,7 @@ By the end of this chapter, you will know how to prompt for useful tests, detect
 
 AI can generate test cases quickly, but speed is not the same as quality. A weak prompt usually produces shallow tests. A spec-driven prompt produces tests that check rules, edge cases, error messages, API contracts, and user behavior. This chapter teaches you how to guide that process in a controlled way.
 
-## Learning Objectives
+#### Learning Objectives
 
 | Objective | What You Will Practice |
 |----|----|
@@ -6785,7 +6571,7 @@ AI can generate test cases quickly, but speed is not the same as quality. A weak
 
 Figure 18.1: You use AI to draft tests, but your review turns those drafts into a reliable quality gate.
 
-## 18.1 Prompting AI to Generate Test Cases
+#### 18.1 Prompting AI to Generate Test Cases
 
 When you ask an AI agent to “write tests,” you leave too much room for guessing. The agent may test only the happy path, ignore edge cases, or create tests that pass without proving the requirement. A better approach is to give the AI the exact behavior you expect.
 
@@ -6826,7 +6612,7 @@ Output Format:<br />
 | Acceptance criterion 3 | Missing email or password returns validation errors. |
 | Test level | API tests for POST /login |
 
-## 18.2 Reviewing AI-Generated Tests
+#### 18.2 Reviewing AI-Generated Tests
 
 You should never accept AI-generated tests just because they look professional. A test can be well formatted and still be weak. Your job is to check whether each test proves a specific requirement.
 
@@ -6840,7 +6626,7 @@ A useful test has a clear purpose, a realistic input, a strong assertion, and a 
 | No invented behavior | Did the AI add behavior that is not in the spec? | Remove it or update the spec first. |
 | Stable data | Can the test run repeatedly with predictable results? | Use controlled test data and reset state when needed. |
 
-## 18.3 Avoiding Shallow Tests
+#### 18.3 Avoiding Shallow Tests
 
 Shallow tests are tests that give you confidence without giving you proof. They may check that a page loads, a function runs, or a response exists, but they do not verify the important behavior.
 
@@ -6876,7 +6662,7 @@ Current Tests: [paste tests]<br />
 </tbody>
 </table>
 
-## 18.4 Testing Business Rules
+#### 18.4 Testing Business Rules
 
 Business rules describe decisions the software must enforce. They are easy for AI to miss because they often sound like small conditions. In reality, these rules protect the product from wrong behavior.
 
@@ -6890,7 +6676,7 @@ When you prompt for business-rule tests, do not only ask for success cases. Ask 
 | Boundary case | User becomes suspended after opening the create-project screen but before submitting. |
 | Expected proof | No project record is created for the blocked case. |
 
-## 18.5 Testing Error Handling
+#### 18.5 Testing Error Handling
 
 Error-handling tests confirm that the system fails safely and clearly. A feature is not complete just because it works when everything is correct. It must also respond properly when input is missing, invalid, expired, duplicated, or unauthorized.
 
@@ -6904,7 +6690,7 @@ AI-generated error tests are often too simple. You should ask for exact expected
 | Unauthorized access | User tries to access a private project. | System returns an access error and hides private data. |
 | Temporary service issue | External email service is unavailable. | System retries or reports failure without corrupting data. |
 
-## 18.6 Testing APIs
+#### 18.6 Testing APIs
 
 API tests check the contract between the client and the backend. A strong API test does not only ask whether the endpoint responds. It checks the method, URL, request body, status code, response body, validation rules, and side effects.
 
@@ -6943,7 +6729,7 @@ assert response.status_code == 400\
     assert response.json()\['error'\] == 'Password is required'\
     assert response.json().get('session') is None
 
-## 18.7 Testing User Interfaces
+#### 18.7 Testing User Interfaces
 
 User interface tests check what you can see and do on the screen. They should focus on important user flows, not every tiny visual detail. A good UI test proves that the user can complete a required task and that the interface responds correctly when something goes wrong.
 
@@ -6961,7 +6747,7 @@ For AI-generated UI tests, describe the screen, the user action, and the visible
 
 Figure 18.3: You can test the same feature at different levels, but every test should trace back to the requirement.
 
-## 18.8 Practical Example: Generating Tests from Acceptance Criteria
+#### 18.8 Practical Example: Generating Tests from Acceptance Criteria
 
 Now you will turn one acceptance criterion into a useful test set. The feature is simple, but the process is the same for larger systems.
 
@@ -7006,7 +6792,7 @@ Acceptance Criteria:<br />
 
 This is a good start, but you still review it. You may add tests for locked accounts, rate limits, password trimming rules, or session expiry only if those behaviors exist in your requirement or technical spec. If they are not specified, you either leave them out or update the spec first.
 
-## Chapter 18 Checklist
+#### Chapter 18 Checklist
 
 | Step | Quality Check                                                 |
 |------|---------------------------------------------------------------|
@@ -7019,7 +6805,7 @@ This is a good start, but you still review it. You may add tests for locked acco
 | 7    | Did you confirm API request and response contracts?           |
 | 8    | Did you keep UI tests focused on important user flows?        |
 
-## Review Questions
+#### Review Questions
 
 1.  Why is “write tests for this feature” usually too weak as a prompt?
 
@@ -7031,7 +6817,7 @@ This is a good start, but you still review it. You may add tests for locked acco
 
 5.  How do API tests help protect request and response contracts?
 
-## Practical Exercises
+#### Practical Exercises
 
 1.  Take one requirement from your own project and write three acceptance criteria for it.
 
@@ -7043,15 +6829,13 @@ This is a good start, but you still review it. You may add tests for locked acco
 
 5.  Create a small test table that links each test back to the requirement it proves.
 
-## In Summary
+#### In Summary
 
 AI can help you generate tests faster, but you are still responsible for test quality. A useful test proves a requirement. A weak test only checks that something happened. In spec-driven AI engineering, you guide AI with acceptance criteria, review the output, remove invented behavior, strengthen weak assertions, and connect tests back to the original specification.
 
 You now have the foundation for using AI as a test assistant instead of a careless test generator. In the next chapter, you will continue this quality-driven workflow by learning how to debug AI-generated software when the tests reveal a problem.
 
-# Chapter 19
-
-Debugging AI-Generated Software
+### Chapter 19. Debugging AI-Generated Software
 
 AI-generated code can look correct while hiding broken assumptions, missing edge cases, weak validation, or incomplete error handling. In this chapter, you will learn how to debug AI-built software without guessing. You will move from symptom to evidence, from evidence to root cause, and from root cause to a controlled fix that is reflected in your tests and specifications.
 
@@ -7061,7 +6845,7 @@ AI-generated code can look correct while hiding broken assumptions, missing edge
 | Practical output | A reusable debugging specification and an authentication-flow debugging example. |
 | Why it matters | You stop asking the AI to “try again” and start guiding it with evidence and constraints. |
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you can... | What this helps you do |
 |----|----|
@@ -7075,7 +6859,7 @@ AI-generated code can look correct while hiding broken assumptions, missing edge
 
 Figure 19.1: A controlled debugging loop for AI-generated software.
 
-## 19.1 Why AI-Generated Code Fails
+#### 19.1 Why AI-Generated Code Fails
 
 AI-generated code usually fails for ordinary engineering reasons. The difference is that the failure can be hidden behind polished-looking output. The code may be syntactically clean, but it can still misunderstand the business rule, skip a validation path, use the wrong data shape, or handle only the happy path.
 
@@ -7091,7 +6875,7 @@ Never debug from memory alone. Write down the failure, the expected behavior, th
 </thead>
 &#10;</table>
 
-## 19.2 Common AI Coding Mistakes
+#### 19.2 Common AI Coding Mistakes
 
 Most AI coding mistakes fall into patterns. If you can name the pattern, you can debug faster. The goal is not to blame the agent. The goal is to find where the instruction, context, code, or test coverage was incomplete.
 
@@ -7099,7 +6883,7 @@ Most AI coding mistakes fall into patterns. If you can name the pattern, you can
 
 Figure 19.2: Common AI coding mistakes and the first evidence to check.
 
-## 19.3 Debugging with Logs and Stack Traces
+#### 19.3 Debugging with Logs and Stack Traces
 
 Logs tell you what the application was doing before it failed. A stack trace tells you where the runtime error happened. Both are evidence, but neither automatically tells the full root cause. A stack trace may point to a line of code, while the true cause may be a missing validation rule or an incorrect assumption in the specification.
 
@@ -7120,7 +6904,7 @@ Likely area: user lookup, password check, or token creation.<br />
 </thead>
 &#10;</table>
 
-## 19.4 Asking AI for Root Cause Analysis
+#### 19.4 Asking AI for Root Cause Analysis
 
 A useful root-cause prompt is narrow. It gives the AI the requirement, the failing behavior, the relevant log, and the rule that it must not rewrite unrelated code. You are asking for diagnosis first, not immediate code changes.
 
@@ -7150,7 +6934,7 @@ Relevant files or functions: [list only what matters]<br />
 
 This prompt keeps the agent in analysis mode. After you review the diagnosis, you can ask for a small patch. This prevents the agent from solving one bug by changing unrelated behavior.
 
-## 19.5 Fixing Broken Assumptions
+#### 19.5 Fixing Broken Assumptions
 
 A broken assumption happens when the code believes something that the real system does not guarantee. For example, the code may assume a user always exists, an API always returns a field, a password value is never empty, or a database record always has a related project.
 
@@ -7163,7 +6947,7 @@ To fix a broken assumption, update four things together: the code, the test, the
 | API field is always present | Crash or bad data | Define required fields | Test missing field |
 | Password is always supplied | Weak validation | Define empty input rule | Test empty password |
 
-## 19.6 Preventing Repeated Errors
+#### 19.6 Preventing Repeated Errors
 
 A repeated error means the system learned nothing from the first failure. In spec-driven AI engineering, a fix is incomplete until you add a regression test and update the document that should have prevented the bug.
 
@@ -7184,7 +6968,7 @@ After a bug is fixed, confirm that:<br />
 </thead>
 &#10;</table>
 
-## 19.7 Creating a Debugging Specification
+#### 19.7 Creating a Debugging Specification
 
 A debugging specification is a short document that records how a bug was diagnosed, what evidence proved the cause, what changed, and how you will prevent the same problem from returning. You do not need a long report. You need a clear trace from symptom to fix.
 
@@ -7209,7 +6993,7 @@ Prevention Note: [what you will not repeat]<br />
 </thead>
 &#10;</table>
 
-## 19.8 Practical Example: Debugging a Broken Authentication Flow
+#### 19.8 Practical Example: Debugging a Broken Authentication Flow
 
 Now you will debug a broken login feature using the same method. The feature should allow a user to submit an email and password, validate the credentials, and receive a session token. The AI-generated implementation looks complete, but login fails for unknown users.
 
@@ -7238,7 +7022,7 @@ Regression test: unknown email returns 401 with a generic error message.<br />
 
 The important lesson is not only the missing null check. The deeper lesson is that the original requirement did not clearly define how the system should behave when a login email is unknown. Once you update the requirement and add the regression test, the AI agent has less room to repeat the mistake.
 
-## Practical Workflow: Debugging One AI-Generated Feature
+#### Practical Workflow: Debugging One AI-Generated Feature
 
 | Step | Action                                  | Output                      |
 |------|-----------------------------------------|-----------------------------|
@@ -7250,7 +7034,7 @@ The important lesson is not only the missing null check. The deeper lesson is th
 | 6    | Run old and new tests                   | Proof                       |
 | 7    | Update spec and prevention note         | Future guardrail            |
 
-## Key Takeaways
+#### Key Takeaways
 
 • AI-generated code often fails because of unclear requirements, missing edge cases, or hidden assumptions.
 
@@ -7262,7 +7046,7 @@ The important lesson is not only the missing null check. The deeper lesson is th
 
 • A fix is complete only when the code, tests, and specification agree.
 
-## Review Questions
+#### Review Questions
 
 1\. Why should you avoid asking an AI agent to rewrite a feature before you understand the bug?
 
@@ -7274,7 +7058,7 @@ The important lesson is not only the missing null check. The deeper lesson is th
 
 5\. How can a debugging specification prevent repeated errors?
 
-## Practical Exercises
+#### Practical Exercises
 
 1\. Write a debugging specification for a failed user registration feature.
 
@@ -7286,21 +7070,19 @@ The important lesson is not only the missing null check. The deeper lesson is th
 
 5\. Review one feature specification and identify where unclear wording could lead to a bug.
 
-## In Summary
+#### In Summary
 
 Debugging AI-generated software is not about fighting the agent. It is about creating a disciplined path from failure to evidence, from evidence to root cause, and from root cause to a small safe fix. When you also update the tests and specifications, each bug becomes a learning point for the project. In the next chapter, you will use the same discipline to review and refactor AI-generated code without breaking the behavior you already proved.
 
-# Chapter 20
+### Chapter 20. Code Review and Refactoring with AI Agents
 
-# Code Review and Refactoring with AI Agents
-
-## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 AI-generated code can look complete even when it hides weak assumptions, missing validation, poor boundaries, and unsafe error handling. In this chapter, you learn how to review AI-built code against the specification before you trust it. You also learn how to refactor code safely without changing the behavior that your requirements and tests already defined.
 
 The goal is not to reject AI coding. The goal is to use AI with engineering control. You will review first, refactor in small steps, and keep every improvement connected to requirements, tests, and the technical design.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to: |
 |----|
@@ -7313,7 +7095,7 @@ The goal is not to reject AI coding. The goal is to use AI with engineering cont
 
 Figure 20.1: Review AI code through layered quality gates.
 
-## 20.1 Why AI Code Still Needs Review
+#### 20.1 Why AI Code Still Needs Review
 
 AI agents can produce code quickly, but speed is not the same as correctness. A generated module may compile, pass a few simple tests, and still violate the product requirement, ignore a security rule, or place logic in the wrong layer of the system.
 
@@ -7328,7 +7110,7 @@ Practice Box: Beginner rule
 
 Do not review AI code by asking, “Does it look okay?” Review it by asking, “Which requirement, design decision, and test does this code satisfy?”
 
-## 20.2 Reviewing Code Against Requirements
+#### 20.2 Reviewing Code Against Requirements
 
 The first review layer is requirement fit. Before you discuss style, cleverness, or framework choices, confirm that the code actually delivers the agreed behavior.
 
@@ -7346,7 +7128,7 @@ Prompt Box: Requirement review prompt
 
 Review this code only against the listed requirements. Identify each requirement that is fully satisfied, partially satisfied, missing, or implemented with extra behavior that was not requested.
 
-## 20.3 Reviewing Code Against Architecture
+#### 20.3 Reviewing Code Against Architecture
 
 The second review layer is architecture fit. AI agents often place code where it is easiest to generate, not where it belongs. This can create modules that work today but become hard to extend tomorrow.
 
@@ -7366,7 +7148,7 @@ When code crosses these boundaries, refactoring becomes harder. You are not refa
 
 Figure 20.2: Reviewing an AI-built API module before refactoring.
 
-## 20.4 Reviewing Security and Validation
+#### 20.4 Reviewing Security and Validation
 
 Security review checks whether the AI-generated code protects the system from unsafe input, unauthorized actions, exposed secrets, and confusing error messages. Validation review checks whether the code rejects invalid data before it causes damage.
 
@@ -7384,7 +7166,7 @@ Prompt Box: Security review prompt
 
 Inspect this module for authentication, authorization, validation, secrets exposure, and unsafe error handling. Do not rewrite the code yet. Return a table of risks, severity, and suggested fixes.
 
-## 20.5 Reviewing Performance
+#### 20.5 Reviewing Performance
 
 Performance review does not mean premature optimization. It means checking whether the generated code contains obvious choices that will slow down the system under normal use.
 
@@ -7400,7 +7182,7 @@ AI agents may generate repeated database queries, load too much data, call exter
 
 You should only refactor for performance when the change supports a clear goal: faster response, lower cost, fewer failures, or simpler scaling. Avoid asking the agent to optimize everything without a target.
 
-## 20.6 Refactoring Without Breaking Features
+#### 20.6 Refactoring Without Breaking Features
 
 Refactoring means improving the internal structure of code without changing what the code does. This is important because AI-generated code often starts as a working draft, not a maintainable design.
 
@@ -7424,7 +7206,7 @@ Prompt Box: Safe refactoring prompt
 
 Refactor only the selected API module. Preserve all existing behavior and response shapes. Do not add new features. Separate validation from business logic. After the refactor, explain what changed and list which tests should still pass.
 
-## 20.7 Creating a Code Review Checklist
+#### 20.7 Creating a Code Review Checklist
 
 A checklist turns code review into a repeatable habit. Without a checklist, you may review whatever is easiest to notice. With a checklist, you review what matters every time.
 
@@ -7441,7 +7223,7 @@ A checklist turns code review into a repeatable habit. Without a checklist, you 
 
 You can include this checklist directly in your project documentation. When the agent produces code, paste the checklist into your review prompt and require the agent to evaluate its own output before you inspect it manually.
 
-### Code Review Checklist Template
+##### Code Review Checklist Template
 
 Code Review Checklist
 
@@ -7467,13 +7249,13 @@ Reviewer:
 
 \[ \] Tests still pass after refactoring.
 
-## 20.8 Practical Example: Refactoring an AI-Built API Module
+#### 20.8 Practical Example: Refactoring an AI-Built API Module
 
 Now you will review and refactor a small API module. The example is intentionally simple so you can see the process clearly. The feature allows a user to create a task inside a project.
 
 The requirement says: An authenticated project member can create a task with a title inside a project. The title is required. The task must belong to the selected project. A non-member must not create a task in that project.
 
-### Before Review: AI-Built Draft
+##### Before Review: AI-Built Draft
 
 @app.post('/projects/{project_id}/tasks')
 
@@ -7508,7 +7290,7 @@ This code looks clean, but the review reveals serious gaps. It does not reject a
 | Task belongs to selected project | Partial | The project_id is used, but the project is not verified. |
 | Clear error handling | Missing | Invalid requests do not return controlled errors. |
 
-### After Refactoring: Safer Structure
+##### After Refactoring: Safer Structure
 
 def validate_task_input(data):
 
@@ -7565,7 +7347,7 @@ The refactored version is still compact, but it is easier to review. Validation 
 | Success test       | Project member creates a task with status todo.   |
 | Structure review   | Endpoint delegates validation and business logic. |
 
-## Practical Workflow: Reviewing and Refactoring AI Code
+#### Practical Workflow: Reviewing and Refactoring AI Code
 
 1.  Identify the requirement and acceptance criteria behind the code.
 
@@ -7583,7 +7365,7 @@ The refactored version is still compact, but it is easier to review. Validation 
 
 8.  Update the specification if the refactor introduces a clearer structure.
 
-## Key Takeaways
+#### Key Takeaways
 
 - AI code still needs review because generated output can be confident but incomplete.
 - Start review with requirements, then architecture, then security, validation, performance, and maintainability.
@@ -7591,7 +7373,7 @@ The refactored version is still compact, but it is easier to review. Validation 
 - Small, focused refactoring prompts are safer than broad cleanup requests.
 - A checklist makes code review repeatable and easier for beginners.
 
-## Review Questions
+#### Review Questions
 
 1.  Why should you review AI-generated code against requirements before reviewing style?
 
@@ -7603,7 +7385,7 @@ The refactored version is still compact, but it is easier to review. Validation 
 
 5.  How does a checklist improve code review quality?
 
-## Practical Exercises
+#### Practical Exercises
 
 1.  Write three review questions for a login endpoint generated by an AI agent.
 
@@ -7613,7 +7395,7 @@ The refactored version is still compact, but it is easier to review. Validation 
 
 4.  Write a prompt that asks an AI agent to refactor code without changing behavior.
 
-## In Summary
+#### In Summary
 
 Code review is where you protect the quality of an AI-assisted project. You do not trust code because it was generated quickly or because it looks professional. You test it against the requirements, the architecture, the security rules, and the expected behavior.
 
@@ -7621,19 +7403,15 @@ Refactoring helps you turn working draft code into maintainable engineering code
 
 In the next part of your workflow, this review discipline becomes the foundation for security-first engineering, reliability, deployment planning, and long-term maintenance.
 
-# Part V
+## Part V: Security, Reliability, and Production Workflows
 
-# Security, Reliability, and Production Workflows
-
-# Chapter 21
-
-Security-First Spec-Driven Engineering
+### Chapter 21. Security-First Spec-Driven Engineering
 
 Security is not a feature you add after the application works. It is a set of rules you define before code is generated, before tests are written, and before an AI agent starts changing files.
 
 In this chapter, you will learn how to turn security from a vague concern into clear requirements. You will define authentication rules, authorization rules, validation rules, data protection rules, secrets handling, and safe error behavior. By the end, you will have a reusable security specification template you can place directly inside your project documentation.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to | Why it matters |
 |----|----|
@@ -7647,7 +7425,7 @@ In this chapter, you will learn how to turn security from a vague concern into c
 
 Figure 21.1: Security is easier to build when it starts in the specification.
 
-## 21.1 Why Security Must Start in the Specification
+#### 21.1 Why Security Must Start in the Specification
 
 When you ask an AI agent to build a feature, the agent usually focuses on visible behavior first. If the request says “create a login page,” the agent may build a form, a route, and a simple success response. But it may not automatically define session expiry, role checks, password rules, rate limits, secret handling, or safe error messages.
 
@@ -7664,7 +7442,7 @@ That is why security must start in the specification. A specification tells the 
 
 A security-first specification does not make you a security expert overnight. It gives you a practical way to avoid common mistakes by writing protective rules early enough for the AI agent to follow them.
 
-## 21.2 Authentication Requirements
+#### 21.2 Authentication Requirements
 
 Authentication answers one question: who are you? Before your system allows a user to access protected data, it must identify that user in a reliable way.
 
@@ -7687,7 +7465,7 @@ For a beginner, the simplest way to think about authentication is this: the syst
 </thead>
 &#10;</table>
 
-## 21.3 Authorization and Role-Based Access Control
+#### 21.3 Authorization and Role-Based Access Control
 
 Authorization answers a different question: what are you allowed to do? A user may be authenticated but still not allowed to perform a specific action.
 
@@ -7724,7 +7502,7 @@ A role table is useful because it gives the AI agent a precise boundary. The age
 </thead>
 &#10;</table>
 
-## 21.4 Input Validation
+#### 21.4 Input Validation
 
 Input validation checks whether data entering your system follows the rules you defined. Every form, API request, file upload, search field, and configuration value is an input boundary.
 
@@ -7746,7 +7524,7 @@ A strong specification tells the AI agent what valid input looks like before cod
 </thead>
 &#10;</table>
 
-## 21.5 Data Protection
+#### 21.5 Data Protection
 
 Data protection means deciding what information your system collects, how it stores that information, who can access it, how long it is kept, and where it must not appear.
 
@@ -7760,7 +7538,7 @@ You should define data protection rules before implementation because AI-generat
 | Logging | What must not be logged? | Do not log passwords, tokens, reset links, or full secret values. |
 | Retention | How long is data kept? | Deleted project data should follow the retention rule defined in the product specification. |
 
-## 21.6 Secrets Management
+#### 21.6 Secrets Management
 
 Secrets are values that allow access to protected systems. Examples include API keys, database passwords, signing keys, and private tokens. A secret should never be hardcoded into source code, templates, screenshots, logs, or example output.
 
@@ -7783,7 +7561,7 @@ In a book project or beginner project, it is tempting to paste real-looking keys
 </thead>
 &#10;</table>
 
-## 21.7 Secure Error Handling
+#### 21.7 Secure Error Handling
 
 Error handling has two responsibilities. It should help the user recover, and it should protect the system from exposing internal details.
 
@@ -7800,11 +7578,11 @@ Figure 21.3: Secure error handling keeps internal details separate from user mes
 | Server failure | Stack trace or database error. | Something went wrong. Please try again later. |
 | Validation failure | Raw parser or framework error. | The submitted value does not match the required format. |
 
-## 21.8 Security Review Checklist
+#### 21.8 Security Review Checklist
 
 A checklist turns security review into a repeatable process. You should use it before implementation, after AI-generated code is produced, and again before deployment.
 
-### Security Review Checklist Template
+##### Security Review Checklist Template
 
 \[ \] Every protected feature has an authentication requirement.
 
@@ -7826,7 +7604,7 @@ A checklist turns security review into a repeatable process. You should use it b
 
 \[ \] The AI agent has clear instructions not to add unapproved access paths.
 
-## 21.9 Practical Example: Writing a Security Spec for a SaaS App
+#### 21.9 Practical Example: Writing a Security Spec for a SaaS App
 
 Now you will turn a basic SaaS requirement into a security specification. The example uses the same style of project you have seen in earlier chapters: a project management application where users create projects and tasks.
 
@@ -7851,7 +7629,7 @@ That requirement is not enough for implementation. It tells you the visible feat
 | Secure errors | Unauthorized users receive a safe access-denied response. |
 | Testing | Tests must cover allowed inviter, disallowed inviter, invalid email, duplicate invite, and safe error response. |
 
-### Security Specification Excerpt
+##### Security Specification Excerpt
 
 <table class="class_s92X">
 <thead class="class-0">
@@ -7881,7 +7659,7 @@ That requirement is not enough for implementation. It tells you the visible feat
 
 This is the core pattern of security-first engineering: write the protective rule, connect it to acceptance criteria, generate tests, then implement the code against those tests. The agent should not decide the security policy. You decide the policy in the specification.
 
-## Key Takeaways
+#### Key Takeaways
 
 - Security must be written into the specification before implementation begins.
 - Authentication verifies identity; authorization controls allowed actions.
@@ -7890,7 +7668,7 @@ This is the core pattern of security-first engineering: write the protective rul
 - Secrets must use placeholders in documentation and safe configuration in real projects.
 - Secure error handling helps users without exposing internal details.
 
-## Review Questions
+#### Review Questions
 
 1\. Why is “make it secure” not a useful requirement?
 
@@ -7902,7 +7680,7 @@ This is the core pattern of security-first engineering: write the protective rul
 
 5\. What makes an error message safe?
 
-## Practical Exercises
+#### Practical Exercises
 
 | Exercise | What you should produce |
 |----|----|
@@ -7911,7 +7689,7 @@ This is the core pattern of security-first engineering: write the protective rul
 | Write validation rules for a create-project form. | Field rules and safe error messages. |
 | Write a security specification for deleting a project. | Authentication, authorization, validation, data protection, and test ideas. |
 
-## In Summary
+#### In Summary
 
 Security-first spec-driven engineering means you do not wait for the AI agent to guess what safe behavior should look like. You define the security rules before code generation begins.
 
@@ -7919,9 +7697,7 @@ In this chapter, you learned how to specify authentication, authorization, valid
 
 The next chapter continues this production mindset by focusing on reliability and error handling, where you will design software that behaves predictably even when things go wrong.
 
-# Chapter 22
-
-# Reliability and Error Handling
+### Chapter 22. Reliability and Error Handling
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -7929,7 +7705,7 @@ Reliable software does not only work when everything is perfect. It keeps behavi
 
 In this chapter, you will learn how to describe reliability before code generation begins. You will define failure states, recovery paths, logging rules, retry behavior, timeouts, queues, and user-friendly error messages so an AI coding agent has clear engineering rules to follow.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to | Why it matters |
 |----|----|
@@ -7942,7 +7718,7 @@ In this chapter, you will learn how to describe reliability before code generati
 
 Figure 22.1: Reliability improves when failure behavior is specified before implementation.
 
-## 22.1 What Reliable Software Means
+#### 22.1 What Reliable Software Means
 
 Reliable software is not software that never fails. Every real system can fail. Reliable software fails in controlled, understandable, and recoverable ways.
 
@@ -7958,7 +7734,7 @@ In spec-driven AI engineering, you define reliability as behavior. You describe 
 | Predictability | How the system behaves consistently under known failure conditions. | Invalid input always returns the same validation response format. |
 | User clarity | What the user sees when something goes wrong. | Show a helpful message without exposing stack traces or secrets. |
 
-## 22.2 Designing for Failure
+#### 22.2 Designing for Failure
 
 Designing for failure means you assume that some part of the system will eventually fail. This does not make your design negative. It makes your design realistic.
 
@@ -7981,7 +7757,7 @@ Do not describe reliability as a general wish. Write it as a specific rule: “I
 | External service | What if a third-party API is unavailable? | Queue the action for later or mark it as pending. |
 | Background job | What if the job fails after the user has left the page? | Store job status, retry if safe, and expose the final result. |
 
-## 22.3 Error States and Recovery Paths
+#### 22.3 Error States and Recovery Paths
 
 An error state is a named situation where the system cannot continue normally. A recovery path is the rule that explains how the system should respond.
 
@@ -7998,7 +7774,7 @@ Figure 22.2: Every important error state should have a recovery path.
 | Database timeout | Stop the request, log the timeout, and ask the user to try again. | A simulated timeout does not show successful login. |
 | Expired session | Redirect the user to login and preserve the next safe destination. | A protected route redirects instead of crashing. |
 
-## 22.4 Logging Requirements
+#### 22.4 Logging Requirements
 
 Logging is how your software tells you what happened. Without logs, debugging becomes guesswork. With poor logs, you may have data but still not understand the failure.
 
@@ -8022,7 +7798,7 @@ Using the reliability requirements below, propose safe logging rules for this fe
 </tbody>
 </table>
 
-## 22.5 Retry Logic and Timeouts
+#### 22.5 Retry Logic and Timeouts
 
 A retry means the system tries an operation again after it fails. A timeout means the system stops waiting after a defined period. Both are useful, but both can cause problems when they are not specified.
 
@@ -8050,7 +7826,7 @@ If an AI agent adds retries without rules, it may retry unsafe operations, creat
 </tbody>
 </table>
 
-## 22.6 Background Jobs and Queues
+#### 22.6 Background Jobs and Queues
 
 A background job is work that happens outside the immediate user request. A queue is the place where that work waits until a worker process handles it.
 
@@ -8069,7 +7845,7 @@ Figure 22.3: A background job needs status, retries, failure handling, and logs.
 | Failure state | What status is stored if the job cannot complete. |
 | User visibility | Whether the user can see pending, failed, or completed status. |
 
-## 22.7 User-Friendly Error Messages
+#### 22.7 User-Friendly Error Messages
 
 A user-friendly error message explains what happened in plain language and tells the user what they can do next. It should not expose internal technical details.
 
@@ -8082,7 +7858,7 @@ This is another area where specs are important. If you do not specify user-facin
 | Unauthorized | You do not have permission to edit this project. | It explains the problem without exposing security details. |
 | Job failed | Your report could not be generated. You can try again or contact support. | It gives a next action. |
 
-## 22.8 Reliability Specification Template
+#### 22.8 Reliability Specification Template
 
 A reliability specification gives your AI agent the rules it needs before implementation. You can place this template inside your specifications folder or include it directly under a feature specification.
 
@@ -8122,7 +7898,7 @@ Definition of Done:<br />
 </tbody>
 </table>
 
-## Practical Example: Reliability Spec for Report Generation
+#### Practical Example: Reliability Spec for Report Generation
 
 Imagine your SaaS application lets a user generate a project report. The normal behavior is simple: the user clicks Generate Report, the system creates a background job, and the report becomes available when the job completes.
 
@@ -8147,7 +7923,7 @@ Implement the report generation reliability behavior exactly as specified. Do no
 </tbody>
 </table>
 
-## Reliability Review Checklist
+#### Reliability Review Checklist
 
 | Check                                                  | Yes/No |
 |--------------------------------------------------------|--------|
@@ -8160,7 +7936,7 @@ Implement the report generation reliability behavior exactly as specified. Do no
 | User-facing error messages are clear and safe.         |        |
 | Tests cover both normal behavior and failure behavior. |        |
 
-## Review Questions
+#### Review Questions
 
 1.  Why is reliable software not the same as software that never fails?
 2.  What is the difference between an error state and a recovery path?
@@ -8168,7 +7944,7 @@ Implement the report generation reliability behavior exactly as specified. Do no
 4.  What should you avoid placing in logs?
 5.  Why should user-facing error messages be specified before implementation?
 
-## Practical Exercises
+#### Practical Exercises
 
 | Exercise | What to do |
 |----|----|
@@ -8177,7 +7953,7 @@ Implement the report generation reliability behavior exactly as specified. Do no
 | Exercise 3 | Use the reliability specification template to write a complete reliability spec for a file-upload feature. |
 | Exercise 4 | Ask an AI agent to review your reliability spec and identify missing failure states before you ask it to write code. |
 
-## In Summary
+#### In Summary
 
 Reliability is not something you add after coding. You design it by defining what should happen when normal behavior breaks.
 
@@ -8185,9 +7961,7 @@ In this chapter, you learned how to specify failure states, recovery paths, logg
 
 In the next chapter, you will continue building production discipline by planning deployment and DevOps workflows. You will learn how to prepare an AI-built application for environments, configuration, CI/CD, containers, migrations, rollback, and release checks.
 
-# Chapter 23
-
-Deployment Planning and DevOps Workflows
+### Chapter 23. Deployment Planning and DevOps Workflows
 
 A software feature is not finished when the code works on your machine. It is finished when it can be released safely, configured correctly, monitored after launch, and rolled back if something goes wrong. This chapter shows you how to plan deployment before you ask an AI agent to produce production-ready code.
 
@@ -8200,7 +7974,7 @@ A software feature is not finished when the code works on your machine. It is fi
 </thead>
 &#10;</table>
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters |
 |----|----|
@@ -8210,7 +7984,7 @@ A software feature is not finished when the code works on your machine. It is fi
 | Prepare Docker, database migration, and rollback plans. | You make releases safer and easier to recover from. |
 | Use a deployment checklist for AI-built applications. | You turn deployment into a controlled quality gate. |
 
-## 23.1 Why Deployment Must Be Planned Early
+#### 23.1 Why Deployment Must Be Planned Early
 
 Deployment planning should not wait until the end of a project. If you wait until the code is already written, you may discover that the application depends on hard-coded settings, manual database changes, missing environment variables, or assumptions that only work on one machine.
 
@@ -8237,7 +8011,7 @@ A deployment plan answers five beginner-friendly questions:
 - How will you know the deployment succeeded?
 - How will you recover if it fails?
 
-## 23.2 Environment Setup
+#### 23.2 Environment Setup
 
 An environment is a place where your application runs under a specific purpose. You can keep this simple. You do not need a complex cloud platform to understand the idea. You only need to separate “where you build” from “where you verify” and “where users depend on the result.”
 
@@ -8282,7 +8056,7 @@ For most beginner projects, you can start with three environments:
 </tbody>
 </table>
 
-## 23.3 Configuration Management
+#### 23.3 Configuration Management
 
 Configuration means the values that change between environments without changing the code. Examples include database connection strings, API URLs, feature flags, log levels, upload limits, and email provider settings.
 
@@ -8312,7 +8086,7 @@ A configuration specification should define each value before implementation. Us
 | JWT_SECRET | Signs authentication tokens. | long random value | Must never be printed in logs. |
 | LOG_LEVEL | Controls logging detail. | info/warn/error | Avoid debug in production. |
 
-## 23.4 CI/CD Pipeline Planning
+#### 23.4 CI/CD Pipeline Planning
 
 CI/CD means continuous integration and continuous delivery. In simple terms, it is a repeatable path that checks your code before release. You can use hosted tools for this, but the concept does not depend on any one platform. The book keeps it self-contained by focusing on the workflow, not on a required external service.
 
@@ -8366,7 +8140,7 @@ A useful pipeline for an AI-built project should answer: what must pass before t
 </tbody>
 </table>
 
-## 23.5 Docker and Containerization
+#### 23.5 Docker and Containerization
 
 A container packages an application with the runtime instructions it needs to run consistently. Docker is a common container tool. You do not need to become a DevOps expert to understand the value: a container reduces the gap between “it works here” and “it works there.”
 
@@ -8391,7 +8165,7 @@ In a spec-driven workflow, you should tell the AI agent what the container must 
 
 This example is intentionally simple. In a real project, your final container design should match your application type, security requirements, and deployment environment. The important lesson is that container behavior should be specified before the agent writes release files.
 
-## 23.6 Database Migration Planning
+#### 23.6 Database Migration Planning
 
 A database migration is a controlled change to your database structure. For example, adding a table, renaming a column, creating an index, or adding a required field. Migrations are risky because the code and the database must change in the correct order.
 
@@ -8433,7 +8207,7 @@ AI-generated code may create models or queries but forget the release path. Your
 </tbody>
 </table>
 
-## 23.7 Rollback Strategy
+#### 23.7 Rollback Strategy
 
 Rollback means returning to a previous safe version after a release causes problems. A rollback strategy should exist before deployment begins. If you only start thinking about rollback after users are affected, you are already late.
 
@@ -8450,7 +8224,7 @@ A basic rollback strategy should include:
 - the person or role responsible for approving rollback, and
 - the communication message if users are affected.
 
-## 23.8 Deployment Checklist
+#### 23.8 Deployment Checklist
 
 A checklist turns deployment from a stressful memory test into a repeatable engineering process. You can use the following checklist directly inside your own projects.
 
@@ -8465,11 +8239,11 @@ A checklist turns deployment from a stressful memory test into a repeatable engi
 | Monitoring | Are logs and error checks available after deployment? | Not started / Ready / Blocked |
 | Rollback | Is the rollback path clear before release? | Not started / Ready / Blocked |
 
-## 23.9 Practical Example: Preparing an AI-Built App for Deployment
+#### 23.9 Practical Example: Preparing an AI-Built App for Deployment
 
 Imagine you have used the spec-driven process to build a small task management app. The app allows users to register, log in, create projects, add tasks, and mark tasks as complete. Before deployment, you prepare a release plan instead of asking the AI agent to guess the final steps.
 
-## Step 1: Define the Release Goal
+#### Step 1: Define the Release Goal
 
 <table class="class_s8RC">
 <thead class="class-0">
@@ -8489,7 +8263,7 @@ Imagine you have used the spec-driven process to build a small task management a
 </thead>
 &#10;</table>
 
-## Step 2: Define Environment Configuration
+#### Step 2: Define Environment Configuration
 
 <table class="class_s8RC">
 <thead class="class-0">
@@ -8505,7 +8279,7 @@ Imagine you have used the spec-driven process to build a small task management a
 </thead>
 &#10;</table>
 
-## Step 3: Define the Deployment Pipeline
+#### Step 3: Define the Deployment Pipeline
 
 1.  Install dependencies.
 2.  Run linting and static checks.
@@ -8516,7 +8290,7 @@ Imagine you have used the spec-driven process to build a small task management a
 7.  Run a smoke test against the health endpoint.
 8.  Monitor logs for the first release window.
 
-## Step 4: Give the AI Agent a Controlled Deployment Task
+#### Step 4: Give the AI Agent a Controlled Deployment Task
 
 <table class="class_s8RC">
 <thead class="class-0">
@@ -8536,7 +8310,7 @@ Imagine you have used the spec-driven process to build a small task management a
 </thead>
 &#10;</table>
 
-## Step 5: Review Before Release
+#### Step 5: Review Before Release
 
 Before release, you check that the agent did not introduce hidden behavior changes. You compare the generated files against your requirements, technical specification, test plan, and security rules. If anything is missing, you update the deployment task rather than letting the agent improvise.
 
@@ -8549,7 +8323,7 @@ Before release, you check that the agent did not introduce hidden behavior chang
 </thead>
 &#10;</table>
 
-### Deployment Planning Template
+##### Deployment Planning Template
 
 Use this template whenever you prepare an AI-built application for release.
 
@@ -8579,7 +8353,7 @@ Use this template whenever you prepare an AI-built application for release.
 </thead>
 &#10;</table>
 
-### Key Takeaways
+#### Key Takeaways
 
 - Deployment planning should begin before code generation, not after implementation.
 - Configuration should change between environments without changing source code.
@@ -8588,7 +8362,7 @@ Use this template whenever you prepare an AI-built application for release.
 - Database migrations need special planning because they can affect production data.
 - Rollback planning is part of responsible deployment, not a sign of failure.
 
-### Review Questions
+#### Review Questions
 
 1.  Why should deployment be planned before implementation begins?
 2.  What is the difference between local, test, and production environments?
@@ -8597,7 +8371,7 @@ Use this template whenever you prepare an AI-built application for release.
 5.  Why are database migrations more risky than ordinary code changes?
 6.  What information should a rollback plan contain?
 
-### Practical Exercises
+#### Practical Exercises
 
 1.  Write a deployment checklist for a small notes application with login and note creation.
 2.  Create a configuration table with at least six environment variables for a SaaS app.
@@ -8605,15 +8379,13 @@ Use this template whenever you prepare an AI-built application for release.
 4.  Design a rollback plan for a release that introduces a new database column.
 5.  Rewrite a vague deployment request into a clear deployment task with acceptance criteria.
 
-### In Summary
+#### In Summary
 
 In this chapter, you learned how to move from working software to deployable software. You saw why deployment planning must happen early, how environments control release risk, how configuration keeps code portable, and how CI/CD, Docker, migrations, and rollback planning create a safer path to production.
 
 The most important lesson is that deployment is part of the specification. When you describe how the software should be built, configured, released, verified, and recovered, you give your AI agent the structure it needs to help you build production-ready software instead of local-only code.
 
-# Chapter 24
-
-# Monitoring, Maintenance, and Spec Drift
+### Chapter 24. Monitoring, Maintenance, and Spec Drift
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -8642,7 +8414,7 @@ This chapter shows you how to treat production as a feedback system. You will pl
 
 Figure 24.1: A production feedback loop keeps the system, specs, tasks, and releases aligned.
 
-## 24.1 Why Production Is Not the End
+#### 24.1 Why Production Is Not the End
 
 When you deploy an application, you are not done engineering it. You have only moved the system from a controlled build environment into a real operating environment. Users will enter unexpected data. Networks will fail. Background jobs may slow down. External services may become unavailable. Requirements that looked clear during planning may need adjustment after real use.
 
@@ -8657,7 +8429,7 @@ In spec-driven AI engineering, production teaches you what your earlier document
 </tbody>
 </table>
 
-## 24.2 Monitoring Requirements
+#### 24.2 Monitoring Requirements
 
 Monitoring requirements describe what you must observe after release. You are not trying to watch everything. You are choosing the signals that tell you whether the system is healthy, useful, secure, and aligned with its requirements.
 
@@ -8683,7 +8455,7 @@ A beginner mistake is to add monitoring only after a failure. A better approach 
 </tbody>
 </table>
 
-## 24.3 Logging and Observability
+#### 24.3 Logging and Observability
 
 Logging records what happened inside the system. Observability is broader: it helps you understand why the system behaved the way it did. For a beginner, the simple difference is this: logs are the messages, while observability is the ability to use those messages with metrics, traces, and alerts to understand the system.
 
@@ -8720,7 +8492,7 @@ Figure 24.2: Production decisions should combine logs, metrics, error reports, p
 </tbody>
 </table>
 
-## 24.4 Error Tracking
+#### 24.4 Error Tracking
 
 Error tracking helps you group failures so you can see patterns instead of treating every error as a separate surprise. If ten users hit the same broken workflow, you do not want ten disconnected reports. You want one grouped issue with enough evidence to diagnose the root cause.
 
@@ -8733,7 +8505,7 @@ A good error tracking specification defines what counts as an error, what inform
 | Unauthorized user reaches restricted endpoint. | Actor, endpoint, permission result | Critical | Review authorization rule and security logs. |
 | External API call fails repeatedly. | Provider, status code, retry count | Medium | Apply fallback or degrade gracefully. |
 
-## 24.5 Performance Monitoring
+#### 24.5 Performance Monitoring
 
 Performance monitoring tells you whether the system is fast enough for the people using it. A feature can be technically correct but still frustrating if it takes too long. You should define performance expectations in plain terms before you ask an AI agent to optimize anything.
 
@@ -8746,7 +8518,7 @@ Do not begin with random optimization. Begin with a specific performance questio
 | Report export | Job completion time | Under 60 seconds for normal reports | Move work to background job or improve query plan. |
 | API list endpoint | Average response time | Under 500 ms for paginated lists | Add pagination, indexes, or filtering rules. |
 
-## 24.6 User Feedback Loops
+#### 24.6 User Feedback Loops
 
 Monitoring tells you what the system is doing. User feedback tells you how the system feels and where it fails to meet real expectations. You need both. A system can have no errors and still be confusing. A dashboard can load quickly and still show the wrong information for a user's decision.
 
@@ -8759,7 +8531,7 @@ Treat feedback as engineering input, not casual opinion. When a user reports con
 | Wrong expectation | I expected project members to see shared reports. | Clarify role permissions and access rules. |
 | Performance complaint | The dashboard is slow every morning. | Add performance requirement and monitoring signal. |
 
-## 24.7 Updating Specs After Release
+#### 24.7 Updating Specs After Release
 
 A specification is not a one-time document. It is a living source of truth. After release, you update the spec when the system behavior changes, when a requirement is corrected, when a decision is revised, or when production teaches you something important.
 
@@ -8783,7 +8555,7 @@ You should not update specs randomly. Use a simple change record so future you c
 </tbody>
 </table>
 
-## 24.8 Preventing Spec Drift
+#### 24.8 Preventing Spec Drift
 
 Spec drift happens when the system and the specification stop matching. Sometimes the code changes but the spec stays old. Sometimes the spec changes but the code never catches up. Sometimes an AI agent makes a working change that solves one issue while quietly breaking the documented design.
 
@@ -8800,7 +8572,7 @@ Figure 24.3: A spec drift loop helps you decide whether to update the spec, fix 
 | AI agent suggests changes outside scope. | The context or task instruction may be too broad. | Narrow the task and restate the boundaries. |
 | A bug fix creates a new workflow behavior. | The fix changed product behavior, not just code. | Update the product spec, technical spec, and tests. |
 
-## 24.9 Maintenance Checklist
+#### 24.9 Maintenance Checklist
 
 Use this checklist after each release, after each serious production issue, and before asking an AI agent to make a major change to an existing system. It keeps your production signals, specifications, tests, and code aligned.
 
@@ -8816,7 +8588,7 @@ Use this checklist after each release, after each serious production issue, and 
 | AI agent instructions use the current spec, not outdated context. | Yes / No |
 | Spec drift review is completed before major changes. | Yes / No |
 
-### Practical Example: Maintaining a Project Dashboard After Release
+##### Practical Example: Maintaining a Project Dashboard After Release
 
 Imagine you released a project dashboard built through the spec-to-code workflow. In production, users report that the dashboard loads slowly when a project has many tasks. No major error appears, but the experience is poor.
 
@@ -8844,7 +8616,7 @@ Also update or add tests for the new pagination behavior.<br />
 </tbody>
 </table>
 
-### Monitoring and Maintenance Specification Template
+##### Monitoring and Maintenance Specification Template
 
 | Template section | What you should define |
 |----|----|
@@ -8857,7 +8629,7 @@ Also update or add tests for the new pagination behavior.<br />
 | Test update rule | State when tests must be added or changed. |
 | Release follow-up | State what must be checked after the next deployment. |
 
-### Key Takeaways
+#### Key Takeaways
 
 - Production is the beginning of real learning, not the end of engineering.
 - Monitoring requirements should be defined before serious problems happen.
@@ -8865,7 +8637,7 @@ Also update or add tests for the new pagination behavior.<br />
 - Every meaningful production change should update the relevant specification and tests.
 - Spec drift is dangerous because it causes future AI-assisted work to rely on outdated truth.
 
-### Review Questions
+#### Review Questions
 
 1.  Why is deployment not the final step in spec-driven AI engineering?
 2.  What is the difference between logging and observability?
@@ -8873,7 +8645,7 @@ Also update or add tests for the new pagination behavior.<br />
 4.  What is spec drift, and why is it dangerous when working with AI agents?
 5.  How can user feedback become a formal engineering input?
 
-### Practical Exercises
+#### Practical Exercises
 
 | Exercise | What to do |
 |----|----|
@@ -8882,19 +8654,15 @@ Also update or add tests for the new pagination behavior.<br />
 | Exercise 3 | Create a small spec update record for a production bug you discovered after release. |
 | Exercise 4 | Use the spec drift checklist to compare a requirement, a test case, and a code behavior. |
 
-### In Summary
+#### In Summary
 
 In this chapter, you learned how to keep software reliable after deployment. You defined monitoring requirements, planned logs and observability, tracked errors, measured performance, collected user feedback, and updated specifications after release. Most importantly, you learned that production should improve your specifications, not replace them with hidden knowledge.
 
 You now have a maintenance loop that keeps requirements, specs, tests, code, and production behavior aligned. In the next part of the book, you will use the full workflow in practical projects so you can see how spec-driven AI engineering works from idea to production-ready implementation.
 
-# Part VI
+## Part VI: Real-World Spec-Driven AI Engineering Projects
 
-# Real-World Spec-Driven AI Engineering Projects
-
-# Chapter 25
-
-# Project 1 - Building a Task Management App from Requirements to Tested Code
+### Chapter 25. Project 1 - Building a Task Management App from Requirements to Tested Code
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_A complete beginner-friendly project that turns intent into requirements, specifications, tests, agent tasks, implementation, review, and a final checked feature set.
 
@@ -8922,7 +8690,7 @@ The app will allow a user to register, create projects, create tasks, update tas
 
 Figure 25.1: The task app project moves through a controlled artifact chain before code is accepted.
 
-## 25.1 Project Overview
+#### 25.1 Project Overview
 
 The project is a simple task management application for individuals and small teams. It is intentionally small enough to understand but complete enough to show the entire spec-driven workflow. A user can register, sign in, create a project, create tasks inside that project, update task status, and view tasks by project.
 
@@ -8946,7 +8714,7 @@ The project is a simple task management application for individuals and small te
 
 A beginner mistake is to begin by asking an AI agent to "build a task app". That prompt sounds simple, but it is not an engineering instruction. The agent has no stable definition of users, entities, permissions, data rules, error states, test expectations, or deployment assumptions. In a spec-driven workflow, you first define the shape of the work, then let AI help you implement it.
 
-## 25.2 Engineering Intent Document
+#### 25.2 Engineering Intent Document
 
 The engineering intent document explains why the system exists, who it serves, what outcome it should produce, and what tradeoffs are acceptable. It is shorter than a PRD. It is the project compass.
 
@@ -8985,7 +8753,7 @@ Keep it practical and suitable for a beginner project.</p></td>
 </tbody>
 </table>
 
-## 25.3 Product Requirements Document
+#### 25.3 Product Requirements Document
 
 The PRD turns intent into user-facing behavior. For this project, the PRD should be clear enough for a developer, a tester, and an AI agent to understand the expected product without guessing.
 
@@ -9006,7 +8774,7 @@ Notice how each requirement has a stable ID. These IDs will appear again in the 
 | As a user, I want to create a task so I can track work that needs to be done. | Task title is required; default status is Todo; invalid project IDs are rejected. |
 | As a user, I want to mark a task as done so I can track progress. | Only allowed statuses are accepted; users cannot update another user's task. |
 
-## 25.4 Technical Specification
+#### 25.4 Technical Specification
 
 The technical specification explains how the system will be built. It does not need to be huge. It needs to remove ambiguity before implementation begins.
 
@@ -9049,7 +8817,7 @@ Do not generate code yet. Produce a design that can guide code generation.</p></
 </tbody>
 </table>
 
-## 25.5 Database Design
+#### 25.5 Database Design
 
 The database design should reflect the product behavior. If users own projects and projects contain tasks, the schema should make those relationships clear. The first version uses three main tables.
 
@@ -9093,7 +8861,7 @@ Figure 25.2: The data model and API boundary define how users, projects, and tas
 </tbody>
 </table>
 
-## 25.6 API Specification
+#### 25.6 API Specification
 
 The API specification describes the contract between the client and the server. It tells the AI agent what endpoints to create, what inputs to validate, what responses to return, and which requirements each endpoint supports.
 
@@ -9139,7 +8907,7 @@ The API specification describes the contract between the client and the server. 
 </tbody>
 </table>
 
-## 25.7 Test Plan
+#### 25.7 Test Plan
 
 The test plan turns acceptance criteria into checks that can catch shallow or incorrect AI-generated implementation. The goal is not only to test happy paths. You also test validation, ownership, and failure behavior.
 
@@ -9171,7 +8939,7 @@ Return the result as a table with Test ID, Requirement ID, Scenario, Inputs, Exp
 </tbody>
 </table>
 
-## 25.8 Agent Task List
+#### 25.8 Agent Task List
 
 The agent task list converts the technical work into small implementation units. Each task should have a clear input artifact, expected output, acceptance checks, and stop condition. This prevents the AI agent from changing too much at once.
 
@@ -9198,7 +8966,7 @@ Rules:<br />
 </tbody>
 </table>
 
-## 25.9 Implementation Workflow
+#### 25.9 Implementation Workflow
 
 Implementation should be incremental. You do not ask the agent to build the entire system in one pass. You give it one task, provide the context pack, run the relevant tests, review the changed files, and then update the specification if implementation uncovered a useful detail.
 
@@ -9242,7 +9010,7 @@ Figure 25.3: The implementation workflow keeps AI coding work small, testable, a
 </tbody>
 </table>
 
-## 25.10 Code Review and Improvement
+#### 25.10 Code Review and Improvement
 
 After the agent generates code, review it as an engineer, not as a spectator. Your job is to compare the implementation against the artifacts. A working demo is not enough if the code violates ownership rules, skips validation, hides errors, or cannot be tested.
 
@@ -9287,7 +9055,7 @@ For every issue, provide:<br />
 </tbody>
 </table>
 
-## 25.11 Final Project Checklist
+#### 25.11 Final Project Checklist
 
 The final checklist confirms that the project is not just coded, but engineered. Use it before you move to the next project chapter.
 
@@ -9304,7 +9072,7 @@ The final checklist confirms that the project is not just coded, but engineered.
 | Specs are updated after changes | No approved behavior exists only in code. |
 | Project is ready for continuation | The system can be extended without losing traceability. |
 
-### Project Artifact Map
+##### Project Artifact Map
 
 | Artifact | Primary Owner | Used By | Main Risk If Missing |
 |----|----|----|----|
@@ -9317,7 +9085,7 @@ The final checklist confirms that the project is not just coded, but engineered.
 | Agent task list | Developer | AI coding agent | The agent changes too much at once. |
 | Review checklist | Developer/reviewer | Final acceptance | Buggy or insecure code is accepted too early. |
 
-### Key Takeaways
+#### Key Takeaways
 
 - A project chapter should produce artifacts, not only explanations.
 - The task management app is small by design so you can understand the full lifecycle.
@@ -9325,7 +9093,7 @@ The final checklist confirms that the project is not just coded, but engineered.
 - AI agents work better when each task has a context pack, acceptance checks, and a stop condition.
 - A feature is not complete until the requirement, test, code, review notes, and updated specification agree.
 
-### Review Questions
+#### Review Questions
 
 1.    Why is "build a task management app" not enough as an AI coding instruction?
 
@@ -9339,7 +9107,7 @@ The final checklist confirms that the project is not just coded, but engineered.
 
 6.    When should a code change cause an update to the specification?
 
-### Practical Exercises
+#### Practical Exercises
 
 | Exercise | Instruction |
 |----|----|
@@ -9349,15 +9117,13 @@ The final checklist confirms that the project is not just coded, but engineered.
 | Exercise 4 | Break the task priority filtering feature into three agent tasks with acceptance checks. |
 | Exercise 5 | Review the database schema and propose one safe improvement without expanding the product scope. |
 
-### In Summary
+#### In Summary
 
 You have now completed the first full project workflow in the book. The task management app began as a simple idea, but you transformed it into a controlled engineering system: intent, requirements, specifications, database design, API contracts, tests, agent tasks, implementation workflow, review, and final checklist.
 
 This matters because AI-assisted development can move quickly in the wrong direction when the work is vague. Spec-driven AI engineering gives speed a track to run on. In the next project chapters, you will repeat this pattern on more advanced systems while keeping the same core discipline: define the behavior, specify the design, plan the tests, guide the agent, review the output, and keep the specification alive.
 
-# Chapter 26
-
-# Project 2 — Building an AI Customer Support System from Specs to Deployment
+### Chapter 26. Project 2 — Building an AI Customer Support System from Specs to Deployment
 
 Project 2 - Building an AI Customer Support System from Specs to Deployment
 
@@ -9387,7 +9153,7 @@ The project uses the same spec-driven chain you have been practicing: requiremen
 
 Figure 26.1: The AI customer support system moves through a controlled spec chain before deployment.
 
-## 26.1 Project Overview
+#### 26.1 Project Overview
 
 This project is an AI customer support system for a small SaaS product. The assistant answers common questions about accounts, plans, billing rules, password resets, product features, troubleshooting steps, and escalation paths. It does not replace human support. It handles routine questions, gathers context, and passes uncertain or sensitive issues to a human support agent.
 
@@ -9411,7 +9177,7 @@ This project is an AI customer support system for a small SaaS product. The assi
 
 A weak version of this project would begin with a prompt such as, "build me a customer support chatbot." A spec-driven version begins by deciding what the system is allowed to know, what it is allowed to say, when it must ask for clarification, and when it must stop and escalate. This is the difference between a demo and an engineering workflow.
 
-## 26.2 User Requirements
+#### 26.2 User Requirements
 
 User requirements define what different people need from the system. For this project, you have two main user groups: customers and support staff. Customers need fast, helpful, accurate answers. Support staff need clear escalation records and enough context to continue the conversation.
 
@@ -9450,7 +9216,7 @@ Include requirement IDs and acceptance criteria. Do not generate implementation 
 </tbody>
 </table>
 
-## 26.3 Conversation Flow Specification
+#### 26.3 Conversation Flow Specification
 
 The conversation flow specification defines how the assistant behaves during a support interaction. This is important because AI support systems fail when they answer too quickly, ask too many questions, or pretend to know things that are not in the approved knowledge base.
 
@@ -9483,7 +9249,7 @@ The conversation flow specification defines how the assistant behaves during a s
 
 The assistant should not behave like a general chatbot. It should behave like a support workflow. That means it follows defined states and has clear conditions for moving from one state to the next.
 
-## 26.4 Knowledge Base Requirements
+#### 26.4 Knowledge Base Requirements
 
 The knowledge base is the approved information the support assistant is allowed to use. In a spec-driven project, you define the knowledge base before designing retrieval or generation. This prevents the assistant from mixing official support policy with guesses.
 
@@ -9514,7 +9280,7 @@ The knowledge base is the approved information the support assistant is allowed 
 </tbody>
 </table>
 
-## 26.5 Retrieval Workflow Design
+#### 26.5 Retrieval Workflow Design
 
 Retrieval is the process of finding the best approved support content for a user question. In this project, retrieval is not just search. It includes topic detection, safety checks, source selection, confidence evaluation, and fallback behavior.
 
@@ -9552,7 +9318,7 @@ Do not include external repository instructions.</p></td>
 </tbody>
 </table>
 
-## 26.6 Security and Privacy Rules
+#### 26.6 Security and Privacy Rules
 
 Security and privacy rules must be written before implementation. A support assistant may receive account questions, billing concerns, screenshots, or personal details. The system should handle these safely, even in the learning version of the project.
 
@@ -9574,7 +9340,7 @@ Security and privacy rules must be written before implementation. A support assi
 </tbody>
 </table>
 
-## 26.7 Test Cases
+#### 26.7 Test Cases
 
 Test cases prove that the assistant follows the specification. For an AI support system, tests should cover normal answers, unclear questions, missing knowledge, low confidence, privacy concerns, and escalation. Do not test only happy paths.
 
@@ -9606,7 +9372,7 @@ For each test, include input, expected behavior, and pass/fail criteria.</p></td
 </tbody>
 </table>
 
-## 26.8 Agent Implementation Tasks
+#### 26.8 Agent Implementation Tasks
 
 Agent implementation tasks turn the specification into small controlled work units. Each task should have a purpose, source artifact, implementation boundary, and acceptance checks. This prevents the AI agent from trying to build the entire system in one uncontrolled pass.
 
@@ -9660,7 +9426,7 @@ Agent implementation tasks turn the specification into small controlled work uni
 </tbody>
 </table>
 
-## 26.9 Deployment Plan
+#### 26.9 Deployment Plan
 
 The deployment plan explains how the support assistant moves from local development to a controlled environment. Even if you do not deploy the learning project to a public server, writing the deployment plan teaches you to think like a production engineer.
 
@@ -9712,7 +9478,7 @@ Keep the plan self-contained and suitable for a small project.</p></td>
 </tbody>
 </table>
 
-## 26.10 Production Review
+#### 26.10 Production Review
 
 Production review is the habit of checking what the system does after release. A support assistant can appear successful because it responds quickly, while still giving incomplete answers, missing escalation cases, or using outdated knowledge. Production review catches those problems.
 
@@ -9734,7 +9500,7 @@ Production review is the habit of checking what the system does after release. A
 </tbody>
 </table>
 
-## 26.11 Final Project Checklist
+#### 26.11 Final Project Checklist
 
 Use the final checklist before you call the AI customer support project complete. The checklist protects you from launching a system that answers quickly but cannot be trusted.
 
@@ -9750,7 +9516,7 @@ Use the final checklist before you call the AI customer support project complete
 | Deployment plan is ready | Configuration, test gates, rollback, monitoring, and review process are defined. |
 | Production review loop exists | Feedback updates knowledge, tests, specs, and implementation in a controlled way. |
 
-### Key Takeaways
+#### Key Takeaways
 
 - An AI customer support system should be specified as a support workflow, not as a general chatbot.
 - The knowledge base is the source of truth; the assistant should answer from approved content or escalate.
@@ -9758,7 +9524,7 @@ Use the final checklist before you call the AI customer support project complete
 - Retrieval design should include confidence checks, fallback rules, traceability, and production review.
 - Deployment is not the end of the project; monitoring and review improve the knowledge base and prevent spec drift.
 
-### Review Questions
+#### Review Questions
 
 1.    Why is it risky to let a support assistant answer without an approved knowledge base?
 
@@ -9770,7 +9536,7 @@ Use the final checklist before you call the AI customer support project complete
 
 5.    How does production review help prevent spec drift?
 
-### Practical Exercises
+#### Practical Exercises
 
 1.    Write three additional user requirements for a support assistant used by an online learning platform.
 
@@ -9782,21 +9548,19 @@ Use the final checklist before you call the AI customer support project complete
 
 5.    Draft a deployment checklist for moving the assistant from local testing to a staging environment.
 
-### In Summary
+#### In Summary
 
 In this chapter, you built the complete specification workflow for an AI customer support system. You started with user requirements, defined the conversation flow, described the knowledge base, designed retrieval, added security and privacy rules, created test cases, planned agent implementation tasks, prepared deployment, and closed the loop with production review.
 
 The important lesson is that a useful support assistant is not created by simply connecting AI to a chat box. It is created by specifying what the assistant should know, how it should respond, when it should ask for help, how it should protect users, how it should be tested, and how it should be improved after release. That is spec-driven AI engineering in practice.
 
-# Chapter 27
-
-# Project 3 - Building a SaaS Analytics Dashboard with a Spec-First Workflow
+### Chapter 27. Project 3 - Building a SaaS Analytics Dashboard with a Spec-First Workflow
 
 In this project, you will build the specification package for a SaaS analytics dashboard before allowing an AI agent to generate implementation code. The goal is not to rush into charts and screens. The goal is to define the product goals, dashboard requirements, data model, API design, frontend components, role-based access rules, testing strategy, deployment workflow, and maintenance plan so the generated system has a clear engineering target.
 
 You will work as if you are preparing a real product feature for a SaaS company. By the end of the chapter, you will have a complete workflow you can reuse for dashboards, reporting tools, internal admin panels, and analytics features.
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to | Why it matters |
 |----|----|
@@ -9809,7 +9573,7 @@ You will work as if you are preparing a real product feature for a SaaS company.
 
 Figure 27.1: The dashboard project is built from goals to maintenance, not from UI mockups alone.
 
-## 27.1 Project Overview
+#### 27.1 Project Overview
 
 You will build a SaaS analytics dashboard called TeamPulse Analytics. The application helps a SaaS company understand user activity, subscription health, and customer engagement across different accounts. The dashboard is not a toy chart page. It is a product feature with requirements, access control, test coverage, deployment planning, and maintenance rules.
 
@@ -9850,7 +9614,7 @@ Do not ask an AI agent to "build an analytics dashboard" as a vague instruction.
 </tbody>
 </table>
 
-## 27.2 Product Goals
+#### 27.2 Product Goals
 
 Product goals explain why the dashboard should exist. They are not the same as features. A feature might say, "show a chart." A product goal says, "help account owners identify declining usage before renewal risk increases." The second statement gives the AI agent a much stronger direction.
 
@@ -9897,7 +9661,7 @@ Product goals:<br />
 </tbody>
 </table>
 
-## 27.3 Dashboard Requirements
+#### 27.3 Dashboard Requirements
 
 Dashboard requirements define what users must be able to see, filter, compare, export, and understand. A dashboard requirement should not simply say, "display analytics." It should define the metric, the user role, the filter behavior, the loading state, the empty state, and the acceptance criteria.
 
@@ -9949,7 +9713,7 @@ Every dashboard requirement must say what happens when data is missing, delayed,
 </tbody>
 </table>
 
-## 27.4 Data Model
+#### 27.4 Data Model
 
 A dashboard is only as reliable as its data model. Before you design screens, define the objects that hold accounts, users, events, reports, exports, and audit records. This prevents the AI agent from inventing fields differently in the database, API, and frontend.
 
@@ -9980,7 +9744,7 @@ audit_log(id, tenant_id, actor_id, action, target_id, created_at)</th>
 </thead>
 &#10;</table>
 
-## 27.5 API Design
+#### 27.5 API Design
 
 The API design explains how the frontend will request dashboard data. In a spec-first workflow, endpoints are not guessed after the screen is built. They are defined from requirements and data needs.
 
@@ -10046,7 +9810,7 @@ Do not allow the AI agent to invent API responses inside the frontend code. Defi
 </tbody>
 </table>
 
-## 27.6 Frontend Component Specification
+#### 27.6 Frontend Component Specification
 
 The frontend component specification turns dashboard requirements into a visible interface plan. It tells the AI agent what components to create, what data they receive, what states they must handle, and how they behave when filters change.
 
@@ -10113,7 +9877,7 @@ Do not invent new metrics, roles, or endpoints.</td>
 </tbody>
 </table>
 
-## 27.7 Role-Based Access Control
+#### 27.7 Role-Based Access Control
 
 Analytics dashboards often contain sensitive business data. Role-based access control prevents users from seeing metrics, reports, exports, or account information they are not allowed to access. RBAC must be part of the specification, not an afterthought.
 
@@ -10163,7 +9927,7 @@ RBAC must be enforced on the server. Hiding a button in the frontend is helpful 
 </tbody>
 </table>
 
-## 27.8 Testing Strategy
+#### 27.8 Testing Strategy
 
 A dashboard test strategy must check more than whether components render. It must verify metric calculations, API contracts, role permissions, empty states, error states, export rules, and performance under realistic data volume.
 
@@ -10194,7 +9958,7 @@ Status: Not run / Pass / Fail / Needs review</th>
 </thead>
 &#10;</table>
 
-## 27.9 Deployment Workflow
+#### 27.9 Deployment Workflow
 
 Deployment planning ensures the dashboard can move safely from development to production. For this project, the workflow includes environment configuration, database migration, build verification, release checks, rollback planning, and post-release monitoring.
 
@@ -10249,7 +10013,7 @@ A dashboard should not be deployed only because the page loads. It should be dep
 </tbody>
 </table>
 
-## 27.10 Maintenance Plan
+#### 27.10 Maintenance Plan
 
 Maintenance keeps the dashboard trustworthy after release. Analytics systems drift when product events change, metrics are renamed, filters no longer match user needs, or new roles are added without updating the specification.
 
@@ -10302,7 +10066,7 @@ For each item, propose: affected requirement, evidence needed, fix task, test up
 </tbody>
 </table>
 
-## 27.11 Final Project Checklist
+#### 27.11 Final Project Checklist
 
 - Product goals are defined and measurable.
 - Dashboard requirements include roles, filters, acceptance criteria, and failure states.
@@ -10315,7 +10079,7 @@ For each item, propose: affected requirement, evidence needed, fix task, test up
 - Maintenance plan explains how monitoring, feedback, and spec drift will be handled.
 - Agent tasks can be created directly from the connected specifications.
 
-### Project Exercise: Build Your Own Dashboard Spec Pack
+##### Project Exercise: Build Your Own Dashboard Spec Pack
 
 Use the structure in this chapter to create a spec pack for a different dashboard, such as a finance dashboard, learning dashboard, operations dashboard, or customer success dashboard. Keep the project narrow. Define the goals first, then the requirements, data model, API design, frontend components, RBAC rules, tests, deployment workflow, and maintenance plan.
 
@@ -10327,7 +10091,7 @@ Use the structure in this chapter to create a spec pack for a different dashboar
 | 4 | Frontend specification | Components include loading, empty, error, and permission states. |
 | 5 | Testing and deployment plan | Tests and rollout steps are tied to requirements. |
 
-### Review Questions
+#### Review Questions
 
 1.  Why should dashboard product goals be written before charts are designed?
 2.  What can go wrong if the frontend invents its own API response shapes?
@@ -10335,7 +10099,7 @@ Use the structure in this chapter to create a spec pack for a different dashboar
 4.  Which dashboard states should be tested besides the happy path?
 5.  How does a maintenance plan help prevent spec drift after release?
 
-## Key Takeaways
+#### Key Takeaways
 
 - A spec-first dashboard starts with product goals, not charts.
 - Data, APIs, frontend components, RBAC, tests, and deployment must all trace back to dashboard requirements.
@@ -10343,17 +10107,15 @@ Use the structure in this chapter to create a spec pack for a different dashboar
 - AI agents are more reliable when they receive a complete project context pack instead of vague UI instructions.
 - Production dashboards require maintenance because metrics, users, roles, and product events change over time.
 
-## In Summary
+#### In Summary
 
 In this chapter, you built the specification package for a SaaS analytics dashboard. You moved from product goals to dashboard requirements, then into data modeling, API design, frontend components, RBAC, tests, deployment, and maintenance. This is the practical value of spec-driven AI engineering: you do not ask the AI agent to guess the product. You give it a clear system of artifacts that guide implementation and review.
 
 The next project in the book uses everything you have practiced so far in a larger capstone workflow. By now, you can see the pattern: clear intent creates clear specs, clear specs create better tasks, better tasks create better code, and better review keeps the system aligned after release.
 
-# Chapter 28
+### Chapter 28. Capstone Project - Building a Production-Ready AI-Powered Web Application
 
-# Capstone Project - Building a Production-Ready AI-Powered Web Application
-
-# \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+---
 
 This capstone brings the entire book together. You will design a production-ready AI-powered web application from vision to deployment, using the full spec-driven chain: requirements, product specification, technical specification, architecture decisions, database and API design, traceability, test planning, agent task planning, implementation, deployment, monitoring, and final review.
 
@@ -10368,7 +10130,7 @@ The project app is called ProjectMate AI. It is a team workspace that lets users
 </tbody>
 </table>
 
-## Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters in a production AI project |
 |----|----|
@@ -10382,7 +10144,7 @@ The project app is called ProjectMate AI. It is a team workspace that lets users
 
 Figure 28.1: The capstone artifact chain from project vision to final lessons learned.
 
-## 28.1 Capstone Project Vision
+#### 28.1 Capstone Project Vision
 
 ProjectMate AI is a web application for small teams that need one place to manage project notes, tasks, decisions, and AI-assisted summaries. Users can create a project, add approved notes or documents, ask questions about the project context, ask the assistant to suggest tasks, and review generated summaries before saving them.
 
@@ -10402,7 +10164,7 @@ ProjectMate AI is a web application for small teams that need one place to manag
 </tbody>
 </table>
 
-## 28.2 Requirements Document
+#### 28.2 Requirements Document
 
 The requirements document defines what the system must do. At this stage, avoid implementation language. Focus on user needs, constraints, acceptance criteria, and risks.
 
@@ -10433,7 +10195,7 @@ The requirements document defines what the system must do. At this stage, avoid 
 </tbody>
 </table>
 
-## 28.3 Product Specification
+#### 28.3 Product Specification
 
 The product specification turns requirements into feature behavior. It describes screens, flows, user roles, non-goals, and release priorities. It should be detailed enough for design and engineering, but not overloaded with code.
 
@@ -10453,7 +10215,7 @@ The product specification turns requirements into feature behavior. It describes
 </tbody>
 </table>
 
-## 28.4 Technical Specification
+#### 28.4 Technical Specification
 
 The technical specification explains how the system will be built. It should define components, responsibilities, interfaces, security boundaries, AI workflow rules, error handling, and operational concerns.
 
@@ -10485,7 +10247,7 @@ Figure 28.2: A production-oriented architecture for the capstone AI-powered web 
 </tbody>
 </table>
 
-## 28.5 Architecture Decision Records
+#### 28.5 Architecture Decision Records
 
 Architecture Decision Records, or ADRs, prevent important design choices from disappearing into chat history. Each ADR should state the decision, context, options considered, consequences, and review date.
 
@@ -10511,7 +10273,7 @@ Architecture Decision Records, or ADRs, prevent important design choices from di
 </tbody>
 </table>
 
-## 28.6 Database and API Design
+#### 28.6 Database and API Design
 
 The database and API design must protect ownership and support the core workflows. A small number of well-designed tables and endpoints is better than a large, unclear design.
 
@@ -10608,7 +10370,7 @@ The database and API design must protect ownership and support the core workflow
 </tbody>
 </table>
 
-## 28.7 Requirements Traceability Matrix
+#### 28.7 Requirements Traceability Matrix
 
 The requirements traceability matrix proves that the capstone is not just a collection of features. It links every requirement to design artifacts, tests, implementation tasks, and review evidence.
 
@@ -10629,7 +10391,7 @@ The requirements traceability matrix proves that the capstone is not just a coll
 </tbody>
 </table>
 
-## 28.8 Test Specification
+#### 28.8 Test Specification
 
 The test specification describes how quality will be proven before release. Because this is an AI-powered app, tests must cover normal behavior, permission failures, unsupported AI answers, retrieval boundaries, review-before-save behavior, and production smoke checks.
 
@@ -10656,7 +10418,7 @@ The test specification describes how quality will be proven before release. Beca
 </tbody>
 </table>
 
-## 28.9 Agent Task Plan
+#### 28.9 Agent Task Plan
 
 The agent task plan breaks the capstone into small, reviewable work units. Each task should have inputs, constraints, expected outputs, tests, and review instructions. Do not ask the AI agent to build the whole app in one instruction.
 
@@ -10694,7 +10456,7 @@ The agent task plan breaks the capstone into small, reviewable work units. Each 
 </tbody>
 </table>
 
-## 28.10 GitHub Workflow
+#### 28.10 GitHub Workflow
 
 This workflow is GitHub-compatible, but the capstone does not depend on an external repository. You can follow the same discipline with local Git branches, a shared review folder, or any version-control platform. The important point is not the brand of the tool. The important point is controlled change.
 
@@ -10730,7 +10492,7 @@ This workflow is GitHub-compatible, but the capstone does not depend on an exter
 </tbody>
 </table>
 
-## 28.11 Implementation Workflow
+#### 28.11 Implementation Workflow
 
 Implementation should follow the artifact chain. The safest workflow is to build one thin slice at a time: data model, API, tests, UI, AI workflow, review, then integration. Each slice should pass its tests before the next slice begins.
 
@@ -10751,7 +10513,7 @@ Implementation should follow the artifact chain. The safest workflow is to build
 </tbody>
 </table>
 
-## 28.12 Deployment and Monitoring
+#### 28.12 Deployment and Monitoring
 
 Deployment planning turns the capstone into a production workflow. You need documented configuration, migration checks, rollback steps, smoke tests, logging, metrics, error tracking, and feedback loops.
 
@@ -10787,7 +10549,7 @@ Figure 28.3: Final release quality gates for the production-ready capstone proje
 </tbody>
 </table>
 
-## 28.13 Final Review and Lessons Learned
+#### 28.13 Final Review and Lessons Learned
 
 The final review is where you decide whether the capstone is truly production-ready. Do not judge the project only by whether the interface opens. Judge it by whether the evidence chain is complete.
 
@@ -10809,7 +10571,7 @@ The final review is where you decide whether the capstone is truly production-re
 </tbody>
 </table>
 
-## Final Project Checklist
+#### Final Project Checklist
 
 | Area | Checklist Item | Status |
 |----|----|----|
@@ -10826,7 +10588,7 @@ The final review is where you decide whether the capstone is truly production-re
 | Deployment | Configuration, migrations, rollback, and monitoring are ready. | \[ \] |
 | Maintenance | Feedback and spec-drift processes are active. | \[ \] |
 
-## Practical Exercises
+#### Practical Exercises
 
 1.  Rewrite the ProjectMate AI vision for a different domain, such as classroom projects, construction project records, or customer onboarding.
 2.  Create three new requirements and add them to the traceability matrix with tests, tasks, and review evidence.
@@ -10834,7 +10596,7 @@ The final review is where you decide whether the capstone is truly production-re
 4.  Draft five API test cases for project access, knowledge approval, and AI question answering.
 5.  Create a deployment smoke test checklist for your own capstone version.
 
-### Review Questions
+#### Review Questions
 
 1.  Why is a capstone project more useful when it includes the full artifact chain instead of only implementation code?
 2.  Why should AI-generated answers be treated as reviewable outputs rather than automatic truth?
@@ -10843,7 +10605,7 @@ The final review is where you decide whether the capstone is truly production-re
 5.  Why should the GitHub workflow be understood as a controlled-change workflow rather than only a platform feature?
 6.  What monitoring signals would tell you that the capstone is drifting away from its specification?
 
-### Key Takeaways
+#### Key Takeaways
 
 - The capstone combines the complete spec-driven workflow from project vision to production monitoring.
 - A production-ready AI-powered web app needs boundaries around data, permissions, retrieval, prompts, review, logging, and deployment.
@@ -10851,17 +10613,13 @@ The final review is where you decide whether the capstone is truly production-re
 - GitHub can support the workflow, but the real discipline is controlled change, small tasks, review, and documented evidence.
 - Production is not the end of the project. Monitoring, feedback, maintenance, and spec updates keep the system trustworthy.
 
-### In Summary
+#### In Summary
 
 This chapter completed the capstone project by showing how to build a production-ready AI-powered web application through a full spec-driven workflow. You defined the vision, requirements, product specification, technical specification, ADRs, database and API design, traceability matrix, test specification, agent task plan, GitHub-compatible workflow, implementation workflow, deployment and monitoring plan, and final review process. The most important lesson is that AI-assisted development becomes reliable only when every generated change is guided by a clear specification, verified by tests, reviewed by humans, and monitored after release.
 
-# Part VII
+## Part VII: Scaling Spec-Driven AI Engineering
 
-# Scaling Spec-Driven AI Engineering
-
-# Chapter 29
-
-# Working with Product Managers, Developers, and AI Agents
+### Chapter 29. Working with Product Managers, Developers, and AI Agents
 
 Spec-driven AI engineering becomes more valuable when a team uses it together. A solo developer can keep intent in their head for a short time, but a team needs shared specifications so product managers, developers, reviewers, and AI agents are all working from the same source of truth.
 
@@ -10876,7 +10634,7 @@ This chapter explains how to scale the workflow beyond individual prompting. You
 </tbody>
 </table>
 
-### Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters when teams use AI agents |
 |----|----|
@@ -10890,7 +10648,7 @@ This chapter explains how to scale the workflow beyond individual prompting. You
 
 Figure 29.1: A shared specification hub keeps product, engineering, AI agents, reviewers, and stakeholders aligned.
 
-## 29.1 Why Teams Need Shared Specifications
+#### 29.1 Why Teams Need Shared Specifications
 
 A team needs shared specifications because every role sees the product from a different angle. A product manager focuses on user value and priority. A developer focuses on structure, constraints, and maintainability. A reviewer focuses on correctness and risk. An AI agent focuses only on the context it receives. Without a shared specification, those views drift apart.
 
@@ -10913,7 +10671,7 @@ The shared specification is not a pile of documents. It is the working memory of
 </tbody>
 </table>
 
-## 29.2 Product-to-Engineering Handoff
+#### 29.2 Product-to-Engineering Handoff
 
 The product-to-engineering handoff is where product intent becomes buildable engineering work. The goal is not to hand developers a vague idea and ask them to figure it out. The goal is to provide enough clarity for the engineering team to design, test, task, and review the work.
 
@@ -10950,7 +10708,7 @@ Figure 29.2: A clear handoff chain moves from product intent to updated specific
 </tbody>
 </table>
 
-## 29.3 Developer-to-Agent Handoff
+#### 29.3 Developer-to-Agent Handoff
 
 The developer-to-agent handoff is different from a normal task assignment. An AI agent has no hidden project memory unless you provide it. It needs the exact task, the relevant specifications, the code area or artifact area to work on, the constraints, the expected output, and the review criteria.
 
@@ -10987,7 +10745,7 @@ The developer-to-agent handoff is different from a normal task assignment. An AI
 </tbody>
 </table>
 
-## 29.4 Reviewing AI Output as a Team
+#### 29.4 Reviewing AI Output as a Team
 
 Team review is where AI-generated output becomes accountable engineering work. The review should not ask only, "Does this look good?" It should ask whether the output satisfies requirements, respects architecture, passes tests, protects users, and keeps future maintenance clear.
 
@@ -11018,7 +10776,7 @@ Team review is where AI-generated output becomes accountable engineering work. T
 </tbody>
 </table>
 
-## 29.5 Managing Feedback
+#### 29.5 Managing Feedback
 
 Feedback becomes useful when it is specific, traceable, and assigned. A vague comment such as "make this better" gives the team and the AI agent very little to act on. Good feedback identifies the affected requirement, explains the gap, proposes a decision, and states who owns the next action.
 
@@ -11050,7 +10808,7 @@ Feedback becomes useful when it is specific, traceable, and assigned. A vague co
 </tbody>
 </table>
 
-## 29.6 Handling Scope Changes
+#### 29.6 Handling Scope Changes
 
 Scope changes are not automatically bad. They become dangerous when they enter the project without a decision trail. In a spec-driven workflow, a scope change should be evaluated against value, risk, effort, timing, and impact on requirements, design, tests, and deployment.
 
@@ -11071,7 +10829,7 @@ Scope changes are not automatically bad. They become dangerous when they enter t
 </tbody>
 </table>
 
-## 29.7 Keeping Everyone Aligned
+#### 29.7 Keeping Everyone Aligned
 
 Alignment is not a one-time meeting. It is a rhythm. Teams stay aligned by using the same source of truth, reviewing the same evidence, asking clear questions, and updating specs after decisions. AI agents should also be aligned through refreshed context packs and task briefs.
 
@@ -11103,7 +10861,7 @@ Figure 29.3: A repeatable team workflow keeps specifications, AI output, feedbac
 </tbody>
 </table>
 
-## 29.8 Team Workflow Template
+#### 29.8 Team Workflow Template
 
 The team workflow template brings the chapter together. It gives product managers, developers, reviewers, and AI agents a repeatable way to move from product idea to reviewed output without losing the source of truth.
 
@@ -11144,7 +10902,7 @@ The team workflow template brings the chapter together. It gives product manager
 </tbody>
 </table>
 
-## Practical Example: Coordinating a Team Feature with an AI Agent
+#### Practical Example: Coordinating a Team Feature with an AI Agent
 
 Imagine your team is adding a "project activity summary" feature to the ProjectMate AI app. The product manager wants users to see a weekly summary of project notes, completed tasks, blockers, and AI-generated suggestions. Instead of asking an AI agent to build it immediately, the team uses the workflow template.
 
@@ -11157,7 +10915,7 @@ Imagine your team is adding a "project activity summary" feature to the ProjectM
 | Feedback | Reviewer finds the summary should exclude private draft notes. | Agent updates tests and draft code after spec update. | Regression test added. |
 | Spec update | Team updates data-source rule and traceability matrix. | Agent receives refreshed context for next task. | Source of truth matches implementation. |
 
-## Team Workflow Checklist
+#### Team Workflow Checklist
 
 | Area | Checklist Item | Status |
 |----|----|----|
@@ -11170,7 +10928,7 @@ Imagine your team is adding a "project activity summary" feature to the ProjectM
 | Scope change | Accepted changes update requirements, design, tests, tasks, and traceability. | \[ \] |
 | Alignment rhythm | The team has regular reviews for open questions, decisions, drift, and next tasks. | \[ \] |
 
-## Practical Exercises
+#### Practical Exercises
 
 1.  Choose a feature from one of the project chapters and write a product-to-engineering handoff for it.
 2.  Create a developer-to-agent handoff for one small implementation task, including forbidden changes and review rules.
@@ -11178,7 +10936,7 @@ Imagine your team is adding a "project activity summary" feature to the ProjectM
 4.  Take a scope change request and identify every artifact that must be updated before implementation begins.
 5.  Run a mock team review of an AI-generated output and classify issues as requirement gaps, design gaps, security concerns, or missing tests.
 
-### Review Questions
+#### Review Questions
 
 1.  Why does a team need shared specifications when using AI agents?
 2.  What information should be included in a product-to-engineering handoff?
@@ -11187,7 +10945,7 @@ Imagine your team is adding a "project activity summary" feature to the ProjectM
 5.  How should feedback be recorded so it becomes actionable?
 6.  Why should scope changes update tests and traceability before implementation?
 
-### Key Takeaways
+#### Key Takeaways
 
 - Shared specifications keep product managers, developers, reviewers, stakeholders, and AI agents aligned.
 - Product-to-engineering handoffs should explain the problem, users, requirements, acceptance criteria, risks, and non-goals.
@@ -11195,13 +10953,11 @@ Imagine your team is adding a "project activity summary" feature to the ProjectM
 - AI output should be reviewed as accountable engineering work, not accepted just because it looks polished.
 - Feedback and scope changes must update the source of truth, or the team will drift away from the specification.
 
-### In Summary
+#### In Summary
 
 This chapter showed how spec-driven AI engineering scales across a team. You learned why shared specifications matter, how product managers hand work to engineering, how developers hand bounded tasks to AI agents, how teams review AI output, and how feedback and scope changes should be managed. The main lesson is simple: AI agents can accelerate team delivery only when the team protects the shared source of truth. Clear handoffs, reviewable artifacts, updated specs, and repeatable workflows turn AI from a guessing tool into a disciplined engineering collaborator.
 
-# Chapter 30
-
-Building a Repeatable Spec-Driven AI Engineering System
+### Chapter 30. Building a Repeatable Spec-Driven AI Engineering System
 
 A single successful AI-assisted project is useful. A repeatable system is much more valuable. When you can move from idea to requirements, specs, tasks, tests, code, review, deployment, monitoring, and maintenance in a consistent way, you stop relying on lucky prompts and start operating like an engineering organization.
 
@@ -11216,7 +10972,7 @@ This final chapter turns everything you have learned into a reusable operating s
 </tbody>
 </table>
 
-### Learning Objectives
+#### Learning Objectives
 
 | By the end of this chapter, you will be able to... | Why it matters |
 |----|----|
@@ -11230,7 +10986,7 @@ This final chapter turns everything you have learned into a reusable operating s
 
 Figure 30.1: A repeatable spec-driven AI engineering system turns each project into a better starting point for the next one.
 
-## 30.1 Creating a Reusable Engineering Process
+#### 30.1 Creating a Reusable Engineering Process
 
 A reusable engineering process is a defined path that your project follows from first idea to production learning. It does not remove judgment. It gives your judgment a structure. Instead of asking an AI agent to build from a loose idea, you guide the work through clear artifacts and quality gates.
 
@@ -11256,7 +11012,7 @@ The process should be simple enough to use on a small feature and strong enough 
 </tbody>
 </table>
 
-## 30.2 Organizing Project Documentation
+#### 30.2 Organizing Project Documentation
 
 Project documentation should be organized so a human or AI agent can quickly find the current source of truth. The structure does not need to be complicated. It needs to be consistent. Every project should have the same broad sections, even if some sections are short.
 
@@ -11306,7 +11062,7 @@ Figure 30.2: A clear documentation and template library structure keeps the full
 </tbody>
 </table>
 
-## 30.3 Versioning Requirements and Specs
+#### 30.3 Versioning Requirements and Specs
 
 Versioning requirements and specifications means every important change is named, dated, and explained. You do not need a complicated platform to do this. A clear version label, a change log, and a decision owner are enough to prevent silent drift.
 
@@ -11342,7 +11098,7 @@ The important rule is this: code should not quietly move ahead of the specificat
 </tbody>
 </table>
 
-## 30.4 Building a Template Library
+#### 30.4 Building a Template Library
 
 A template library is one of the easiest ways to scale quality. A template does not replace thinking. It makes sure important thinking is not skipped. When every project begins with a proven engineering intent template, PRD template, technical spec template, test spec template, and review checklist, your AI workflow becomes more consistent.
 
@@ -11365,7 +11121,7 @@ A template library is one of the easiest ways to scale quality. A template does 
 </tbody>
 </table>
 
-## 30.5 Creating Agent Rules and Coding Standards
+#### 30.5 Creating Agent Rules and Coding Standards
 
 AI agents need rules because they are powerful pattern generators, not responsible engineers. Your standards tell the agent how code should be structured, what it must not change, how errors should be handled, how tests should be written, and what output must be explained before review.
 
@@ -11407,7 +11163,7 @@ AI agents need rules because they are powerful pattern generators, not responsib
 </tbody>
 </table>
 
-## 30.6 Connecting Specs to Tasks, Tests, and Code
+#### 30.6 Connecting Specs to Tasks, Tests, and Code
 
 A repeatable system depends on traceability. Traceability means you can follow a requirement from its original purpose into the product spec, technical design, task list, test plan, implementation, review, deployment, and production update. If you cannot trace the work, you cannot confidently say it was built for the right reason.
 
@@ -11427,7 +11183,7 @@ A repeatable system depends on traceability. Traceability means you can follow a
 </tbody>
 </table>
 
-## 30.7 Measuring Engineering Quality
+#### 30.7 Measuring Engineering Quality
 
 You should measure the quality of the engineering system, not just the amount of AI usage. AI can generate many files quickly, but speed alone does not prove quality. A strong system measures clarity, correctness, safety, maintainability, and production learning.
 
@@ -11465,7 +11221,7 @@ Figure 30.3: Quality measurement and team adoption improve the process through r
 </tbody>
 </table>
 
-## 30.8 Moving from Individual Use to Team Adoption
+#### 30.8 Moving from Individual Use to Team Adoption
 
 Team adoption works best when the process proves its value before it is forced on everyone. Start with one project, one small template set, and one review habit. Show that the workflow reduces confusion, improves review, and helps AI output become safer and easier to accept.
 
@@ -11486,7 +11242,7 @@ Team adoption works best when the process proves its value before it is forced o
 </tbody>
 </table>
 
-## 30.9 The Future of Spec-Driven AI Engineering
+#### 30.9 The Future of Spec-Driven AI Engineering
 
 AI engineering will keep changing. Agents will become better at planning, coding, testing, reviewing, and operating software. Tools will become more automated. But the need for clear intent will not disappear. The more powerful the agent becomes, the more important the specification becomes.
 
@@ -11499,7 +11255,7 @@ In the future, strong teams will not be the teams that simply use the newest AI 
 | Continuous production feedback | Monitoring and user feedback will update plans faster. | Treat production learning as part of the spec lifecycle. |
 | Human review becomes higher level | Humans will spend more time judging intent, risk, and tradeoffs. | Improve product thinking, systems thinking, and review discipline. |
 
-## 30.10 Final Guidance for the Reader
+#### 30.10 Final Guidance for the Reader
 
 You have now walked through the full spec-driven AI engineering lifecycle: idea, requirements, specs, tasks, tests, code, review, deployment, monitoring, maintenance, and team adoption. The most important lesson is simple: do not ask AI to replace engineering discipline. Use AI inside engineering discipline.
 
@@ -11532,7 +11288,7 @@ Start with small projects. Build your template library. Improve your agent rules
 </tbody>
 </table>
 
-### Repeatable System Checklist
+##### Repeatable System Checklist
 
 | Area | Question to Ask | Ready? |
 |----|----|----|
@@ -11545,7 +11301,7 @@ Start with small projects. Build your template library. Improve your agent rules
 | Quality metrics | Do you measure defects, rework, review findings, drift, and production stability? | Yes / No |
 | Adoption | Does the workflow help the team work with less confusion and better evidence? | Yes / No |
 
-### Key Takeaways
+#### Key Takeaways
 
 - A repeatable system is more valuable than a single successful prompt or project.
 - Project documentation should be organized around intent, specs, tasks, tests, reviews, release, and learning.
@@ -11556,7 +11312,7 @@ Start with small projects. Build your template library. Improve your agent rules
 - Quality should be measured through defects, rework, review findings, spec drift, and production stability.
 - The future belongs to teams that combine AI speed with human intent, discipline, and accountable review.
 
-### Review Questions
+#### Review Questions
 
 1.  Why is a repeatable engineering process more valuable than a collection of strong prompts?
 
@@ -11574,7 +11330,7 @@ Start with small projects. Build your template library. Improve your agent rules
 
 8.  What is the safest way to move from individual AI use to team adoption?
 
-### Practical Exercises
+#### Practical Exercises
 
 | Exercise | Task | Expected Output |
 |----|----|----|
@@ -11584,7 +11340,7 @@ Start with small projects. Build your template library. Improve your agent rules
 | 4 | Build a mini traceability matrix for three requirements. | A table linking each requirement to a task, test, code area, and review evidence. |
 | 5 | Choose five quality metrics for a team adopting AI agents. | A short quality measurement plan with metric purpose and healthy direction. |
 
-### In Summary
+#### In Summary
 
 Spec-driven AI engineering is not only a way to write better prompts. It is a way to build software with clear intent, visible decisions, testable requirements, bounded AI work, human review, production feedback, and continuous improvement.
 
@@ -11604,7 +11360,7 @@ Thank you for your support, your time, and your trust.
 
 — The Author
 
-# Appendices
+## Appendices
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -11646,11 +11402,11 @@ These appendices are designed as practical working documents. You can copy each 
 | Appendix R | Glossary of Key Terms | Use this when you need a reusable artifact for the project workflow. |
 | Appendix S | Recommended Tools and Resources | Use this when you need a reusable artifact for the project workflow. |
 
-## Appendix A: Engineering Intent Document Template
+### Appendix A: Engineering Intent Document Template
 
 The engineering intent document captures the purpose of the project before detailed requirements are written. It prevents the AI agent from optimizing for random implementation details before the real problem is understood.
 
-## Engineering Intent Fields
+#### Engineering Intent Fields
 
 | Field | What to write |
 |----|----|
@@ -11684,7 +11440,7 @@ Open Questions:</p></th>
 </thead>
 &#10;</table>
 
-## Intent Quality Checklist
+#### Intent Quality Checklist
 
 - \[ \] The problem is stated without assuming a specific technical solution.
 - \[ \] The intended users are named clearly.
@@ -11692,11 +11448,11 @@ Open Questions:</p></th>
 - \[ \] Out-of-scope items are written before implementation begins.
 - \[ \] Open questions are captured instead of being hidden.
 
-## Appendix B: Product Requirements Document Template
+### Appendix B: Product Requirements Document Template
 
 The product requirements document turns the intent into concrete product behavior. It explains what the system must do, why it matters, who it serves, and how acceptance will be judged.
 
-## PRD Fields
+#### PRD Fields
 
 | Field | What to write |
 |----|----|
@@ -11734,11 +11490,11 @@ Notes:</p></th>
 | Could | Useful improvement. | Keep for later unless capacity remains. |
 | Won't | Not included in this release. | Protects scope from uncontrolled growth. |
 
-## Appendix C: Technical Specification Template
+### Appendix C: Technical Specification Template
 
 The technical specification turns product behavior into a safe engineering plan. It describes how the system will be structured, how components interact, and what engineering decisions must be respected by AI-generated code.
 
-## Technical Specification Fields
+#### Technical Specification Fields
 
 | Field | What to write |
 |----|----|
@@ -11769,11 +11525,11 @@ The technical specification turns product behavior into a safe engineering plan.
 </thead>
 &#10;</table>
 
-## Appendix D: API Specification Template
+### Appendix D: API Specification Template
 
 An API specification prevents AI-generated endpoints from becoming inconsistent, insecure, or difficult to test. Use this template for each endpoint before implementation begins.
 
-## API Endpoint Fields
+#### API Endpoint Fields
 
 <table class="class_sG31">
 <thead class="class-1">
@@ -11867,11 +11623,11 @@ An API specification prevents AI-generated endpoints from becoming inconsistent,
 </tbody>
 </table>
 
-## Appendix E: Database Design Template
+### Appendix E: Database Design Template
 
 A database design template helps you define entities, relationships, constraints, indexes, and migration rules before the AI agent writes schema code.
 
-## Database Design Fields
+#### Database Design Fields
 
 | Field | What to write |
 |----|----|
@@ -11907,7 +11663,7 @@ Sensitive Data: no secrets; user ownership must be enforced.</p></th>
 </thead>
 &#10;</table>
 
-## Appendix F: Requirements Traceability Matrix Template
+### Appendix F: Requirements Traceability Matrix Template
 
 The requirements traceability matrix connects requirements to specifications, tasks, tests, code modules, and review evidence. It is the simplest way to prove that the final software still matches the original intent.
 
@@ -11917,7 +11673,7 @@ The requirements traceability matrix connects requirements to specifications, ta
 | REQ-002 | User can only see own tasks. | Security 3.2 | TASK-006 | TEST-021 | auth middleware | Needs review |
 | REQ-003 | Task title is required. | Validation 5.1 | TASK-007 | TEST-030 | task schema | Approved |
 
-## Traceability Checklist
+#### Traceability Checklist
 
 - \[ \] Every Must requirement has at least one task.
 - \[ \] Every Must requirement has at least one test.
@@ -11925,11 +11681,11 @@ The requirements traceability matrix connects requirements to specifications, ta
 - \[ \] Every released feature maps back to a PRD requirement.
 - \[ \] Every changed behavior is reflected in updated specs.
 
-## Appendix G: Test Specification Template
+### Appendix G: Test Specification Template
 
 The test specification explains how requirements will be verified before code is generated. It helps the AI agent create tests that prove behavior, not just tests that increase coverage numbers.
 
-## Test Specification Fields
+#### Test Specification Fields
 
 <table class="class_s186">
 <thead class="class-1">
@@ -12018,7 +11774,7 @@ The test specification explains how requirements will be verified before code is
 </tbody>
 </table>
 
-## Appendix H: AI Agent Instruction Template
+### Appendix H: AI Agent Instruction Template
 
 AI agents need clear working rules. This template tells the agent what to build, what to avoid, how to handle uncertainty, and how to report changes.
 
@@ -12053,7 +11809,7 @@ You are assisting with a spec-driven software project.<br />
 </thead>
 &#10;</table>
 
-## Agent Rule Checklist
+#### Agent Rule Checklist
 
 - \[ \] The agent is given the correct project context.
 - \[ \] The task has a clear acceptance criterion.
@@ -12061,11 +11817,11 @@ You are assisting with a spec-driven software project.<br />
 - \[ \] The agent must explain assumptions before acting on them.
 - \[ \] The agent must preserve tests and security rules.
 
-## Appendix I: Project Context Pack Template
+### Appendix I: Project Context Pack Template
 
 A project context pack gives the AI agent enough background to work safely without dumping the entire project into the prompt. Keep it concise, current, and linked to the active task.
 
-## Context Pack Sections
+#### Context Pack Sections
 
 | Field | What to write |
 |----|----|
@@ -12089,7 +11845,7 @@ A project context pack gives the AI agent enough background to work safely witho
 </thead>
 &#10;</table>
 
-## Appendix J: Prompt Library for Spec-Driven AI Engineering
+### Appendix J: Prompt Library for Spec-Driven AI Engineering
 
 Use these prompts as starting points. Replace bracketed sections with your project details. The strongest prompts connect the agent to requirements, specs, tests, and review expectations.
 
@@ -12118,7 +11874,7 @@ Use these prompts as starting points. Replace bracketed sections with your proje
 </thead>
 &#10;</table>
 
-## Appendix K: Architecture Decision Record Template
+### Appendix K: Architecture Decision Record Template
 
 An architecture decision record captures important technical decisions so that future developers and AI agents understand why a choice was made.
 
@@ -12152,11 +11908,11 @@ Review Date:</p></th>
 | Consequences | Makes trade-offs visible. |
 | Related requirements | Keeps architecture tied to product value. |
 
-## Appendix L: GitHub Workflow Checklist
+### Appendix L: GitHub Workflow Checklist
 
 This checklist is GitHub-compatible but not GitHub-dependent. You can use the same flow with any version-control platform, a local Git repository, or a structured review folder. The important habit is controlled change, not a specific website.
 
-## Before Work Starts
+#### Before Work Starts
 
 - \[ \] Requirement ID and task ID are known.
 - \[ \] The branch or working copy has a clear purpose.
@@ -12164,7 +11920,7 @@ This checklist is GitHub-compatible but not GitHub-dependent. You can use the sa
 - \[ \] Acceptance criteria and tests are listed.
 - \[ \] Out-of-scope files and behaviors are named.
 
-## During Work
+#### During Work
 
 - \[ \] Changes are small enough to review.
 - \[ \] Commit or change notes explain why the change exists.
@@ -12172,7 +11928,7 @@ This checklist is GitHub-compatible but not GitHub-dependent. You can use the sa
 - \[ \] No unrelated formatting or dependency changes are mixed in.
 - \[ \] Secrets and credentials are not committed.
 
-## Pull Request or Review Package
+#### Pull Request or Review Package
 
 - \[ \] Summary explains the requirement and behavior changed.
 - \[ \] Linked issue/task references the requirement ID.
@@ -12197,25 +11953,25 @@ Open Questions:</p></th>
 </thead>
 &#10;</table>
 
-## Appendix M: Security Review Checklist
+### Appendix M: Security Review Checklist
 
 Use this checklist before accepting AI-generated code that handles users, data, files, APIs, payments, or administrative actions.
 
-## Authentication
+#### Authentication
 
 - \[ \] Protected actions require authentication.
 - \[ \] Session or token handling is defined.
 - \[ \] Expired or invalid credentials are handled safely.
 - \[ \] Authentication errors do not reveal sensitive information.
 
-## Authorization and Access Control
+#### Authorization and Access Control
 
 - \[ \] Each protected action checks the user's role or ownership.
 - \[ \] Users cannot access another user's data by changing IDs.
 - \[ \] Admin actions are separated from normal user actions.
 - \[ \] Default access is deny unless explicitly allowed.
 
-## Validation, Data, and Secrets
+#### Validation, Data, and Secrets
 
 - \[ \] All user input is validated at the boundary.
 - \[ \] Sensitive fields are protected in storage and logs.
@@ -12223,7 +11979,7 @@ Use this checklist before accepting AI-generated code that handles users, data, 
 - \[ \] Errors are safe for users and useful for internal logs.
 - \[ \] Security tests cover abuse cases, not only happy paths.
 
-## Appendix N: Production Readiness Checklist
+### Appendix N: Production Readiness Checklist
 
 Use this before deployment. A feature is not production-ready just because it works locally. It must be configured, observable, recoverable, secure, and maintainable.
 
@@ -12239,7 +11995,7 @@ Use this before deployment. A feature is not production-ready just because it wo
 | Rollback | Is there a clear rollback or roll-forward plan? |
 | Support | Are known issues, user messages, and operational runbooks documented? |
 
-## Deployment Approval
+#### Deployment Approval
 
 - \[ \] The release owner has reviewed the final checklist.
 - \[ \] A rollback owner is named.
@@ -12247,11 +12003,11 @@ Use this before deployment. A feature is not production-ready just because it wo
 - \[ \] The team knows what signals indicate failure.
 - \[ \] Specs are updated to match the deployed behavior.
 
-## Appendix O: Debugging Checklist for AI-Generated Code
+### Appendix O: Debugging Checklist for AI-Generated Code
 
 Debugging AI-generated software requires evidence. Do not ask the agent to guess. Give it logs, failing tests, expected behavior, actual behavior, and the relevant specification.
 
-## Before Asking the AI Agent
+#### Before Asking the AI Agent
 
 - \[ \] State the expected behavior from the spec.
 - \[ \] State the actual behavior observed.
@@ -12260,7 +12016,7 @@ Debugging AI-generated software requires evidence. Do not ask the agent to guess
 - \[ \] Identify recent changes that may have introduced the issue.
 - \[ \] Name files or modules that are likely involved.
 
-## Root Cause Review
+#### Root Cause Review
 
 - \[ \] The proposed root cause is supported by evidence.
 - \[ \] The fix addresses the cause, not only the symptom.
@@ -12285,18 +12041,18 @@ Return:<br />
 </thead>
 &#10;</table>
 
-## Appendix P: Code Review Checklist
+### Appendix P: Code Review Checklist
 
 Use this checklist when reviewing code written by a human, an AI agent, or both. The review should verify behavior, maintainability, security, and alignment with the specification.
 
-## Specification Alignment
+#### Specification Alignment
 
 - \[ \] The code implements only approved requirements.
 - \[ \] Every behavior change maps to a requirement or task.
 - \[ \] The code does not introduce hidden product decisions.
 - \[ \] Specs are updated if the accepted behavior changed.
 
-## Code Quality
+#### Code Quality
 
 - \[ \] Names are clear and consistent.
 - \[ \] Functions are focused and not overloaded with unrelated behavior.
@@ -12304,18 +12060,18 @@ Use this checklist when reviewing code written by a human, an AI agent, or both.
 - \[ \] Error handling is explicit and tested.
 - \[ \] Logs are useful without exposing sensitive data.
 
-## Testing and Safety
+#### Testing and Safety
 
 - \[ \] Tests cover happy paths, failures, edge cases, and permissions.
 - \[ \] Tests verify business behavior, not only implementation details.
 - \[ \] Security-sensitive paths have negative tests.
 - \[ \] Refactoring does not change behavior unless the spec approves it.
 
-## Appendix Q: Maintenance and Spec Drift Checklist
+### Appendix Q: Maintenance and Spec Drift Checklist
 
 Spec drift happens when production behavior changes but the specification does not. This checklist helps you keep documentation, tests, and implementation aligned after release.
 
-## After Every Release
+#### After Every Release
 
 - \[ \] Update requirements to reflect accepted changes.
 - \[ \] Update API, database, and technical specs if contracts changed.
@@ -12323,7 +12079,7 @@ Spec drift happens when production behavior changes but the specification does n
 - \[ \] Record architecture decisions that changed the design direction.
 - \[ \] Add monitoring observations or known limits to the maintenance notes.
 
-## Monthly Maintenance Review
+#### Monthly Maintenance Review
 
 - \[ \] Compare top user feedback with current requirements.
 - \[ \] Review frequent errors and decide whether specs or code need updates.
@@ -12340,7 +12096,7 @@ Spec drift happens when production behavior changes but the specification does n
 </thead>
 &#10;</table>
 
-## Appendix R: Glossary of Key Terms
+### Appendix R: Glossary of Key Terms
 
 This glossary defines key terms used throughout the book in practical language.
 
@@ -12365,7 +12121,7 @@ This glossary defines key terms used throughout the book in practical language.
 | Unit test | A test for one small piece of behavior, usually a function or class. |
 | Version control | A disciplined way to track, review, and recover changes to files over time. |
 
-## Appendix S: Recommended Tools and Resources
+### Appendix S: Recommended Tools and Resources
 
 The book is designed so that the workflow does not depend on a specific external platform. Choose tools that fit your team, budget, privacy needs, and deployment environment. The categories below matter more than any single brand name.
 
@@ -12382,7 +12138,7 @@ The book is designed so that the workflow does not depend on a specific external
 | Monitoring and logs | Visibility into errors, performance, usage, and production health. | Logging system, metrics dashboard, error tracker, uptime checks. |
 | Security review | Support for dependency checks, secret detection, access review, and validation testing. | Static analysis, dependency scanner, secrets scanner, manual checklist. |
 
-## Tool Selection Checklist
+#### Tool Selection Checklist
 
 - \[ \] The tool supports your workflow without forcing unnecessary complexity.
 - \[ \] The team can use it consistently.
@@ -12392,7 +12148,7 @@ The book is designed so that the workflow does not depend on a specific external
 
 Final note: tools will change, but the engineering discipline remains the same. Start with clear intent, write testable specs, connect specs to tasks and tests, review AI output carefully, deploy with rollback plans, and keep the specs alive after release.
 
-## In Summary
+#### In Summary
 
 These appendices give you a complete reusable operating system for spec-driven AI engineering. They are not meant to sit at the back of the book unused. They are working documents: copy them, fill them out, improve them, and use them to keep AI-assisted software development controlled, traceable, testable, secure, reliable, and maintainable.
 
