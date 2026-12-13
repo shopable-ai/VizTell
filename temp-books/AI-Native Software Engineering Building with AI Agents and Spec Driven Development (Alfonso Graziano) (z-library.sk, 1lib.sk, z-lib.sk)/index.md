@@ -10,9 +10,11 @@ With Early Release ebooks, you get books in their earliest form—the author’s
 
 ![](images/page_1_image_4.jpg)
 
-## AI-Native Software Engineering
+AI-Native Software Engineering
 
-by Alfonso Graziano Copyright © 2027 Alfonso Graziano. All rights reserved.
+by Alfonso Graziano
+
+Copyright © 2027 Alfonso Graziano. All rights reserved.
 
 Published by O’Reilly Media, Inc., 141 Stony Circle, Suite 195, Santa Rosa, CA 95401.
 
@@ -38,19 +40,17 @@ The views expressed in this work are those of the author and do not represent th
 
 ## Brief Table of Contents (Not Yet Final)
 
-## Preface (unavailable)
-
-Chapter 1: The AI-Native Engineer (unavailable) Chapter 2: The AI Tool Landscape (unavailable)
-
-### Chapter 3: Context Engineering
-
-Chapter 4: Rules, Skills, and Custom Agents (unavailable) Chapter 5: Model Context Protocol (unavailable)
-
-### Chapter 6: Spec-Driven Development
-
-### Chapter 7: Spec-Driven Development Workflows (unavailable)
-
-Chapter 8: Spec-Driven Development Frameworks (unavailable) Chapter 9: Agent Orchestration Patterns (unavailable) Chapter 10: The Software Development Lifecycle (unavailable)
+- Preface (unavailable)
+- Chapter 1: The AI-Native Engineer (unavailable)
+- Chapter 2: The AI Tool Landscape (unavailable)
+- Chapter 3: Context Engineering
+- Chapter 4: Rules, Skills, and Custom Agents (unavailable)
+- Chapter 5: Model Context Protocol (unavailable)
+- Chapter 6: Spec-Driven Development
+- Chapter 7: Spec-Driven Development Workflows (unavailable)
+- Chapter 8: Spec-Driven Development Frameworks (unavailable)
+- Chapter 9: Agent Orchestration Patterns (unavailable)
+- Chapter 10: The Software Development Lifecycle (unavailable)
 
 ## Chapter 1. Context Engineering Fundamentals
 
