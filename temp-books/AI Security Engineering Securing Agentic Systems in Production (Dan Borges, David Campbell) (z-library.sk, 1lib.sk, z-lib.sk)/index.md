@@ -15,19 +15,10 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 - Acquisitions Editor: Nicole Butterfield
 - Development Editor: Gary O’Brien
 - Production Editor: Destiny Baitinger
-- <!--
-  <span class="staffrole">Copyeditor:</span> FILL IN</li>
-      <li class="proofreader">
-  <span class="staffrole">Proofreader:</span> FILL IN</li>
-      <li class="indexer">
-  <span class="staffrole">Indexer:</span> FILL IN</li>
-      <li class="cover-designer">
-      --> Cover Designer: Susan Brown
+-  Cover Designer: Susan Brown
 - Cover Illustrator: Monica Kamsvaag
 - Interior Designer: David Futato
 - Interior Illustrator: Kate Dullea
-
-<!-- -->
 
 - October 2027: First Edition
 
@@ -41,12 +32,9 @@ The O’Reilly logo is a registered trademark of O’Reilly Media, Inc. *AI Secu
 
 The views expressed in this work are those of the author(s) and do not represent the publisher’s views. While the publisher and the author(s) have used good faith efforts to ensure that the information and instructions contained in this work are accurate, the publisher and the author(s) disclaim all responsibility for errors or omissions, including without limitation responsibility for damages resulting from the use of or reliance on this work. Use of the information and instructions contained in this work is at your own risk. If any code samples or other technology this work contains or describes is subject to open source licenses or the intellectual property rights of others, it is your responsibility to ensure that your use thereof complies with such licenses and/or rights.
 
-<!--PROD: Uncomment the following sentence if appropriate and add it to the above para:--> <!--This book is not intended as [legal/medical/financial; use the appropriate reference] advice. Please consult a qualified professional if you require [legal/medical/financial] advice.-->
+ 
 
 979-8-341-67484-4
-
-<!--
-    <p class="printer">[LSI]</p> -->
 
 ## Preface
 
@@ -66,21 +54,16 @@ Shows commands or other text that should be typed literally by the user
 *`Constant width italic`*  
 Shows text that should be replaced with user-supplied values or by values determined by context
 
-### Tip
-
+**Tip**
 This element signifies a tip or suggestion.
 
-### Note
-
+**Note**
 This element signifies a general note.
 
-### Warning
-
+**Warning**
 This element indicates a warning or caution.
 
 ## Using Code Examples
-
-<!--PROD: Please reach out to author to find out if they will be uploading code examples to oreilly.com or their own site (e.g., GitHub). If there is no code download, delete this whole section. If there is, when you email digidist with the link, let them know what you filled in for title_title (should be as close to book title as possible, i.e., learning_python_2e). This info will determine where digidist loads the files.-->
 
 Supplemental material (code examples, exercises, etc.) is available for download at [*https://github.com/oreillymedia/title_title*](https://github.com/oreillymedia/title_title).
 
@@ -94,8 +77,7 @@ If you feel your use of code examples falls outside fair use or the permission g
 
 ## O’Reilly Online Learning
 
-### Note
-
+**Note**
 For more than 40 years, [O’Reilly Media](https://oreilly.com) has provided technology and business training, knowledge, and insight to help companies succeed.
 
 Our unique network of experts and innovators share their knowledge and expertise through books, articles, and our online learning platform. O’Reilly’s online learning platform gives you on-demand access to live training courses, in-depth learning paths, interactive coding environments, and a vast collection of text and video from O’Reilly and 200+ other publishers. For more information, visit [*https://oreilly.com*](https://oreilly.com).
@@ -115,8 +97,6 @@ Please address comments and questions concerning this book to the publisher:
 
 We have a web page for this book, where we list errata and any additional information. You can access this page at [*https://www.oreilly.com/catalog/\<catalog page\>*](https://www.oreilly.com/catalog/catalog_page).
 
-<!--Don't forget to update the link above.-->
-
 For news and information about our books and courses, visit [*https://oreilly.com*](https://oreilly.com).
 
 Find us on LinkedIn: [*https://linkedin.com/company/oreilly*](https://linkedin.com/company/oreilly).
@@ -124,8 +104,6 @@ Find us on LinkedIn: [*https://linkedin.com/company/oreilly*](https://linkedin.c
 Watch us on YouTube: [*https://youtube.com/oreillymedia*](https://youtube.com/oreillymedia).
 
 ## Acknowledgments
-
-<!--Fill in...-->
 
 ## Chapter 1. The AI and Security Problem Spaces
 
