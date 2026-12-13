@@ -26,7 +26,6 @@ by Anthony Alcaraz and Sam Julien
 
 Copyright © 2026 Anthony Alcaraz and Sam Julien. All rights reserved.
 
-
 Published by O’Reilly Media, Inc., 141 Stony Circle, Suite 195, Santa Rosa, CA 95401.
 
 O’Reilly books may be purchased for educational, business, or sales promotional use. Online editions are also available for most titles ([*http://oreilly.com*](http://oreilly.com)). For more information, contact our corporate/institutional sales department: 800-998-9938 or *corporate@oreilly.com*.
@@ -45,7 +44,6 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 <!-- -->
 
 - August 2026: First Edition
-
 
 ## Revision History for the First Edition
 
@@ -162,8 +160,6 @@ This element indicates a warning or caution.
 
 ## Using Code Examples
 
-
-
 Supplemental material (code examples, exercises, etc.) is available for download at [*https://github.com/AnthonyAlcaraz/agentic-graph-rag-skills*](https://github.com/AnthonyAlcaraz/agentic-graph-rag-skills).
 
 If you have a technical question or a problem using the code examples, please send email to [*support@oreilly.com*](mailto:support@oreilly.com).
@@ -196,7 +192,6 @@ Please address comments and questions concerning this book to the publisher:
 - [*https://oreilly.com/about/contact.html*](https://oreilly.com/about/contact.html)
 
 We have a web page for this book, where we list errata and any additional information. You can access this page at [*https://oreil.ly/agentic-graphrag*](https://oreil.ly/agentic-graphrag).
-
 
 For news and information about our books and courses, visit [*https://oreilly.com*](https://oreilly.com).
 
@@ -673,7 +668,7 @@ This architecture provides you with several advantages over traditional vector-b
 
 Note how in Example 1-1 the `graph_traverse` method enables exploration of relationship networks that vector search alone cannot access.
 
-###### Example 1-1. Simplified implementation of the three-stage GraphRAG architecture
+**Example 1-1. Simplified implementation of the three-stage GraphRAG architecture**
 
 ```
 
@@ -745,7 +740,7 @@ Now ask: *What services depend on the payments database, and which of them were 
 
 The same question against a knowledge graph is a direct traversal, as in Example 2-1.
 
-##### Example 2-1. Vector retrieval versus graph query
+**Example 2-1. Vector retrieval versus graph query**
 
 ```
 # Vector retrieval: find similar text
@@ -825,7 +820,7 @@ Temporal ignorance becomes addressable because temporal metadata is a property o
 
 Example 2-2 shows what a fragment of an infrastructure knowledge graph looks like.
 
-###### Example 2-2. A fragment of an infrastructure vertical knowledge graph
+**Example 2-2. A fragment of an infrastructure vertical knowledge graph**
 
 ```
 // Entities: services, databases, libraries
@@ -914,7 +909,7 @@ The sixth surface, the observation record, deserves a second look because it is 
 
 A system that self-evolves is a harness with a high-fidelity observation record and a feedback loop closed over it. A system without that record cannot self-improve because there is nothing to diagnose, nothing to attribute, and nothing to validate an improvement against. The harness is not only the executor of the present workflow. It is the substrate on which future workflows are trained. Example 2-3 illustrates what a simple workflow graph looks like for a latency investigation.
 
-###### Example 2-3. A horizontal workflow graph for latency investigation
+**Example 2-3. A horizontal workflow graph for latency investigation**
 
 ```
 # A simplified horizontal workflow graph as a DAG.
@@ -1385,7 +1380,7 @@ Property graphs can represent *n*-ary relations by introducing intermediate node
 
 Hypergraphs, in contrast, naturally support *n*-ary relations through hyperedges ([Cagle, 2024](https://oreil.ly/MaJjF)). A single *hyperedge* can connect any number of nodes, directly representing relationships involving multiple entities without auxiliary nodes or complex reification patterns. This makes hypergraphs highly intuitive and efficient for modeling complex, multiway interactions. Example 3-1 shows how you might represent complex interactions using a hypergraph model.
 
-###### Example 3-1. Hypergraph implementation
+**Example 3-1. Hypergraph implementation**
 
 ```
 # Representation of a prescription event as a hyperedge
@@ -1457,7 +1452,7 @@ Organizations have also found success in [implementing graph-like structures dir
 
 Example 3-2 is a simple PostgreSQL schema that lets you implement a knowledge graph without specialized graph databases. Each row represents a semantic relationship (subject-predicate-object) with a confidence score, striking a balance between conceptual structure and operational simplicity.
 
-###### Example 3-2. Graph model in PostgreSQL
+**Example 3-2. Graph model in PostgreSQL**
 
 ```
 CREATE TABLE triples (
@@ -1623,7 +1618,7 @@ Effective agent reasoning begins with schema patterns explicitly designed to sup
 
 Temporal reasoning forms a cornerstone of agent intelligence. The *event-centric pattern* structures knowledge around occurrences rather than static entities. Consider Example 3-3.
 
-###### Example 3-3. Event-centric pattern
+**Example 3-3. Event-centric pattern**
 
 ```
 Event [type: Meeting]
@@ -1648,7 +1643,7 @@ This pattern enables temporal reasoning and causal analysis, which are critical 
 
 Knowledge validity frequently depends on specific contextual parameters. The *contextual boundary pattern* explicitly encapsulates information within defined scopes, as shown in Example 3-4.
 
-###### Example 3-4. Contextual boundary pattern
+**Example 3-4. Contextual boundary pattern**
 
 ```
 Context [type: Project-X]
@@ -1672,7 +1667,7 @@ This pattern is essential for preventing *context mixing*, a common source of re
 
 Real-world knowledge often incorporates multiple, sometimes contradictory perspectives. The *multiperspective pattern* explicitly models these viewpoints, as shown in Example 3-5.
 
-###### Example 3-5. Multiperspective pattern
+**Example 3-5. Multiperspective pattern**
 
 ```
 Statement [id: Revenue-Forecast]
@@ -1698,7 +1693,7 @@ This approach enables agents to handle real-world information complexity, where 
 
 Self-aware agents must understand their own capabilities and limitations. The *capability model pattern* explicitly represents operational parameters, such as in Example 3-6.
 
-###### Example 3-6. The capability model pattern
+**Example 3-6. The capability model pattern**
 
 ```
 Agent [id: Customer-Support-Agent]
@@ -1737,7 +1732,7 @@ Beyond schema patterns, agent-friendly knowledge graphs require *homoiconicity*,
 
 In *metaknowledge structures*, you store knowledge about knowledge using the same graph structures as for the knowledge itself, as seen in Example 3-7.
 
-###### Example 3-7. Metaknowledge structure
+**Example 3-7. Metaknowledge structure**
 
 ```
 # Define a metaschema that describes the schema itself
@@ -1784,7 +1779,7 @@ Unlike traditional systems where schema and data are fundamentally different ent
 
 To support procedural knowledge, Example 3-8 encodes operational rules within the graph structure itself as *executable knowledge patterns*.
 
-###### Example 3-8. Executable knowledge patterns
+**Example 3-8. Executable knowledge patterns**
 
 ```
 # Define a rule directly in the knowledge graph
@@ -1913,7 +1908,7 @@ Make vocabularies accessible via APIs.
 
 Example 3-9 uses the *Simple Knowledge Organization System* (SKOS) to map between different terminologies.
 
-###### Example 3-9. SKOS mapping
+**Example 3-9. SKOS mapping**
 
 ```
 # SKOS mapping between different terminology systems
@@ -1970,7 +1965,7 @@ While integrating existing organizational knowledge structures, you’ll inevita
 
 OWL-based ontologies offer formal logic foundations but present limitations for agentic systems: an atomic subject-predicate-object structure complicates *n*-ary relationships (prescriptions involving doctor, patient, medication, dosage, condition), first-order logic limits higher-order reasoning (sets of sets, metarelationships), and blending data modeling with logic reasoning creates conceptual tensions. Example 3-10 is a simple OWL representation of a medical prescription event.
 
-###### Example 3-10. OWL representation
+**Example 3-10. OWL representation**
 
 ```
 :prescription123 a :Prescription ;
@@ -1988,7 +1983,7 @@ As knowledge graphs evolve, it becomes necessary to manage two change types: dat
 
 Using upper ontologies like *Basic Formal Ontology* (BFO) or [DOLCE](https://oreil.ly/9ynct) as integration points can provide a more stable semantic foundation, as Example 3-11 shows.
 
-###### Example 3-11. BFO example
+**Example 3-11. BFO example**
 
 ```
 # Using BFO as an upper ontology integration point
@@ -2100,7 +2095,7 @@ Materialize frequently used information while dynamically mapping less common pa
 
 Example 3-12 uses [Neo4j’s APOC library](https://oreil.ly/enevI) to import from a relational database.
 
-###### Example 3-12. Neo4j APOC library
+**Example 3-12. Neo4j APOC library**
 
 ```
 # Using Neo4j's APOC library to import from a relational database
@@ -2114,7 +2109,7 @@ CREATE (c:Customer {id: row.customer_id, name: row.name, email: row.email})
 
 LLMs excel at extracting structured information from unstructured text. For agentic systems, you can implement a pattern like Example 3-13.
 
-###### Example 3-13. Extraction of unstructured text
+**Example 3-13. Extraction of unstructured text**
 
 ```
 def extract_knowledge_triples(text, domain_ontology):
@@ -2146,7 +2141,7 @@ Building upon the extraction techniques we’ve explored, recent innovations hav
 
 The [iText2KG framework](https://oreil.ly/BiCBs) (now enhanced as ATOM, discussed in “Temporal dynamics: ATOM”) represents an innovative method for incremental, topic-independent knowledge graph construction without the need for postprocessing. Unlike batch-oriented approaches, iText2KG enables continuous updating and expansion of knowledge graphs as new information becomes available. The system also operates without domain-specific schemas, making it adaptable across various subject areas. Finally, advanced disambiguation techniques ensure that each entity and relation maintains semantic distinctiveness. Example 3-14 uses an iText2KG modular pipeline for entity extraction and disambiguation.
 
-###### Example 3-14. iText2KG implementation
+**Example 3-14. iText2KG implementation**
 
 ```
 def extract_entities_for_all_sections(self, sections: List[str], ent_threshold=0.8):
@@ -2175,7 +2170,7 @@ Whereas iText2KG focuses on incremental construction, the [Document-level Retrie
 
 Example 3-15 uses the RAKG retrieval augmentation process for relationship extraction.
 
-###### Example 3-15. RAKG implementation
+**Example 3-15. RAKG implementation**
 
 ```
 def extract_relations(self, entity, retrieverVT, retrieverVkg):
@@ -2317,7 +2312,7 @@ The schema design patterns introduced earlier in this chapter directly address D
 
 The *event-centric pattern* (see Example 3-16) structures deployment history and configuration changes as first-class entities. Rather than storing a deployment as a property update on a service node, you create a `DeploymentEvent` node with explicit timestamp, associated Git commit, affected services, and modified resources. This event becomes a queryable artifact in the knowledge graph, enabling questions like *What deployments affected the payment service in the past week?* or *Which Git commit deployed version 2.3.1 to production?*
 
-###### Example 3-16. Event-centric schema
+**Example 3-16. Event-centric schema**
 
 ```
 def create_deployment_event(graph, deployment_data):
@@ -2712,7 +2707,7 @@ A graph-based memory system is built from three core pieces: *nodes*, *edges*, a
 
 A *node* represents a unit of knowledge: a person, project, incident, decision, or even a specific conversation turn. The key design challenge is determining how to balance structure and flexibility. You want enough structure for consistent processing but enough flexibility to handle new and messy information. A simple node model might look like Example 4-1.
 
-###### Example 4-1. Memory node
+**Example 4-1. Memory node**
 
 ```
 class MemoryNode:
@@ -2809,7 +2804,7 @@ Temporal awareness solves this by tracking three different notions of time:
 
 Graphiti has popularized a bitemporal model for this: each relationship has a *validity window* and an *ingestion timeline*. A simple implementation might look like Example 4-2.
 
-###### Example 4-2. A temporal edge
+**Example 4-2. A temporal edge**
 
 ```
 class TemporalEdge:
@@ -2870,7 +2865,7 @@ At a minimum, you need four capabilities:
 
 The encouraging part is that the initial integration does not need to be complicated. [Mem0 advertises four lines of integration code](https://oreil.ly/n3Ghq), and [Cognee markets memory for AI agents in six lines of code](https://oreil.ly/Pe0si). The complexity shows up in optimization and scale, not in bootstrapping a basic memory loop. A simple orchestration class might look like Example 4-3.
 
-###### Example 4-3. Memory orchestration class
+**Example 4-3. Memory orchestration class**
 
 ```
 class GraphMemory:
@@ -2940,7 +2935,7 @@ As covered in Chapter 3, a *hypergraph* solves this by allowing edges that conn
 
 You can layer hypergraph behavior on top of your existing memory class, as in Example 4-4.
 
-###### Example 4-4. Hyperedge
+**Example 4-4. Hyperedge**
 
 ```
 class HypergraphMemory(GraphMemory):
@@ -2991,7 +2986,7 @@ This is not just a metaphor. Research from Letta and University of California, B
 
 At a high level, the consolidation process (Example 4-5) groups related memories, extracts key insights, turns them into graph structures, and keeps a clear provenance trail for trust and debugging.
 
-###### Example 4-5. Consolidation process
+**Example 4-5. Consolidation process**
 
 ```
 def consolidate_memories(self, short_term_memories):
@@ -3079,7 +3074,7 @@ Each solves for a different pain point: balancing fast access with long-term sto
 
 Letta popularized *hierarchical memory* ([Packer et al., 2024](https://oreil.ly/LonVK)), which mirrors human cognition. It’s a small, fast working set backed by a much larger searchable archive. The core idea is to make forgetting and archiving explicit parts of the design instead of afterthoughts. A simplified version of the pattern looks like Example 4-6.
 
-###### Example 4-6. Hierarchical memory
+**Example 4-6. Hierarchical memory**
 
 ```
 class HierarchicalMemory:
@@ -3127,7 +3122,7 @@ While hierarchical memory focuses on *where* to store information, the A-Mem pat
 
 A minimal sketch of an A-Mem-style evolving knowledge network looks like Example 4-7.
 
-###### Example 4-7. Evolving memory
+**Example 4-7. Evolving memory**
 
 ```
 class EvolvingMemory:
@@ -3164,7 +3159,7 @@ The result is a graph that doesn’t just accumulate facts but maintains an evol
 
 As your memory graph grows, performance becomes the next challenge. Graphiti by Zep illustrates a pattern for keeping query and update times low ([Rasmussen et al., 2025](https://oreil.ly/Qp75T)): *do everything incrementally*. Instead of recomputing embeddings, entities, or neighborhoods for the entire graph, touch only what the latest change requires. At a high level, adding a new interaction might look like Example 4-8.
 
-###### Example 4-8. Graphiti pattern
+**Example 4-8. Graphiti pattern**
 
 ```
 def add_episode(self, episode_content):
@@ -3482,7 +3477,7 @@ In MEM1, agents trained on question-answering tasks. They did not learn generic 
 
 The next step is to force trade-offs. MEM1’s real breakthrough was not just training but training under a memory budget. When agents cannot store everything, they must learn what actually matters. Consider Example 4-9, which shows a simple implementation of constrained memory training.
 
-###### Example 4-9. Constrained memory training
+**Example 4-9. Constrained memory training**
 
 ```
 class ConstrainedMemoryTraining:
@@ -3639,7 +3634,7 @@ This section shows you how to extend the DevOps agent with graph-based memory th
 
 The knowledge graph from Chapter 3 already models entities and relationships. Memory adds three new dimensions: episodes that capture raw operational events, temporal edges that track when facts were true, and consolidated knowledge that distills patterns from accumulated experience. Example 4-10 extends the schema to separate these concerns.
 
-###### Example 4-10. DevOps memory schema extensions
+**Example 4-10. DevOps memory schema extensions**
 
 ```
 # Episode types: raw operational events
@@ -3659,7 +3654,7 @@ Each category serves a distinct purpose. Episodes are append-only records of wha
 
 The core abstraction is a `DevOpsMemory` class that handles ingestion, temporal tracking, and retrieval. The `ingest_episode` method on this class is shown in Example 4-11.
 
-###### Example 4-11. DevOps memory ingestion
+**Example 4-11. DevOps memory ingestion**
 
 ```
 def ingest_episode(self, episode_type, content, metadata):
@@ -3688,7 +3683,7 @@ The method creates a richly attributed node with both semantic content (the embe
 
 The bitemporal model pays off when your agent needs to answer the question *What changed recently that might explain this failure?* Example 4-12 shows the query pattern.
 
-###### Example 4-12. Temporal query for root cause analysis
+**Example 4-12. Temporal query for root cause analysis**
 
 ```
 def find_changes_before_incident(self, incident_id, lookback_hours=4):
@@ -3711,7 +3706,7 @@ This query combines temporal filtering with graph traversal, then scores results
 
 Raw episodes are too noisy for direct reasoning. Consolidation extracts durable patterns that generalize across incidents, as shown in Example 4-13.
 
-###### Example 4-13. Pattern consolidation
+**Example 4-13. Pattern consolidation**
 
 ```
 def consolidate(self):
@@ -3742,7 +3737,7 @@ Handcrafted heuristics work, but they do not adapt to your specific environment.
 
 Frame memory management as an RL problem where the agent takes actions (store, retrieve, consolidate, forget) and receives rewards based on incident resolution performance, as shown in Example 4-14.
 
-###### Example 4-14. DevOps memory RL environment
+**Example 4-14. DevOps memory RL environment**
 
 ```
 class DevOpsMemoryEnvironment:
@@ -3771,7 +3766,7 @@ The memory budget constraint forces trade-offs. When working memory is full, the
 
 Nova Forge’s BYOO mode connects your custom environment to the RL training loop, as shown in Example 4-15.
 
-###### Example 4-15. Nova Forge configuration
+**Example 4-15. Nova Forge configuration**
 
 ```
 run:
@@ -4067,7 +4062,7 @@ Each path receives a reliability score based on average resource values. Your ag
 
 To integrate PathRAG into your graph-based agent system, you’ll modify your retrieval layer as shown in Example 5-1.
 
-###### Example 5-1. PathRAG retriever implementation
+**Example 5-1. PathRAG retriever implementation**
 
 ```
 class PathRAGRetriever: 
@@ -4123,7 +4118,7 @@ Complex queries might need strategic decomposition.
 
 R3-RAG transforms retrieval from a static operation into a learned behavior through a dual-reward system, as shown in Example 5-2.
 
-###### Example 5-2. Dual-reward system for retrieval learning
+**Example 5-2. Dual-reward system for retrieval learning**
 
 ```
 # Outcome reward: Was the final answer correct?
@@ -4144,7 +4139,7 @@ In the research, R3-RAG achieves 52.6% average accuracy on multi-hop QA tasks—
 
 When you combine PathRAG’s structural approach with R3-RAG’s learned strategies, you create a retrieval system that adapts its behavior to each query’s characteristics, as shown in Example 5-3.
 
-###### Example 5-3. Adaptive retrieval combining PathRAG with R3-RAG
+**Example 5-3. Adaptive retrieval combining PathRAG with R3-RAG**
 
 ```
 class R3PathRAG:
@@ -4270,7 +4265,7 @@ Adding adaptive reasoning to a node that validates payment information introduce
 
 Example 5-4 shows how to extend specific nodes with adaptive capabilities.
 
-###### Example 5-4. Interleaved reasoning node with adaptive execution
+**Example 5-4. Interleaved reasoning node with adaptive execution**
 
 ```
 class InterleavedReasoningNode(GraphReasoningNode):
@@ -4371,7 +4366,7 @@ Individual nodes can now reason adaptively and communicate reliably. How do you 
 
 *Sequential pipelines* offer simplicity through a fixed execution order, which is ideal for tasks with strict dependencies between steps. Example 5-5 demonstrates this pattern.
 
-###### Example 5-5. Sequential pipeline with linear execution
+**Example 5-5. Sequential pipeline with linear execution**
 
 ```
 builder = StateGraph(AgentState)
@@ -4390,7 +4385,7 @@ Choose a sequential pipeline when dependencies between steps are strict and well
 
 *Loop pipelines* introduce feedback capabilities for self-correction when perfect first-attempt reasoning is unrealistic. Example 5-6 shows the routing logic that enables iterative refinement.
 
-###### Example 5-6. Loop pipeline with iterative refinement
+**Example 5-6. Loop pipeline with iterative refinement**
 
 ```
 def check_plan_validity(state: AgentState) -> str:
@@ -4413,7 +4408,7 @@ Choose a loop when perfect first-attempt solutions are unrealistic, validation c
 
 *Tree pipelines* enable parallel exploration of multiple hypotheses simultaneously, as shown in Example 5-7.
 
-###### Example 5-7. Tree pipeline with parallel hypothesis exploration
+**Example 5-7. Tree pipeline with parallel hypothesis exploration**
 
 ```
 def explore_reasoning_paths(state: AgentState):
@@ -4436,7 +4431,7 @@ Moving from conceptual pipeline types to production deployment requires attentio
 
 Your state schema becomes the contract between pipeline stages, defining what information flows forward and how concurrent updates resolve. Example 5-8 demonstrates typed state with reducer annotations.
 
-###### Example 5-8. State schema with reducer annotations
+**Example 5-8. State schema with reducer annotations**
 
 ```
 class AgentState(TypedDict):
@@ -4456,7 +4451,7 @@ Each pipeline type demands a different error-handling philosophy. Sequential pip
 
 Loop pipelines require sophisticated error routing to distinguish between correctable errors and fundamental failures. Example 5-9 shows this routing logic.
 
-###### Example 5-9. Error routing for loop pipelines
+**Example 5-9. Error routing for loop pipelines**
 
 ```
 def route_after_validation(state: AgentState) -> str:
@@ -4489,7 +4484,7 @@ Production systems rarely use pure pipeline types. Real-world tasks exhibit vari
 
 One approach is to treat pipeline selection as a routing decision within a meta-pipeline. Example 5-10 demonstrates dynamic architecture selection.
 
-###### Example 5-10. Dynamic architecture selection based on task characteristics
+**Example 5-10. Dynamic architecture selection based on task characteristics**
 
 ```
 def analyze_and_route(state: AgentState) -> str:
@@ -4530,7 +4525,7 @@ Hybrid architectures should degrade gracefully when resource constraints bite. I
 
 The routing logic can incorporate runtime constraints alongside task characteristics, as shown in Example 5-11.
 
-###### Example 5-11. Graceful degradation with resource-aware routing
+**Example 5-11. Graceful degradation with resource-aware routing**
 
 ```
 def route_with_constraints(state: AgentState) -> str:
@@ -4654,7 +4649,7 @@ When you combine planning and execution in a single component, you create compet
 
 Example 5-12 shows a basic planning node using the base language model without tool bindings.
 
-###### Example 5-12. Basic planning node implementation
+**Example 5-12. Basic planning node implementation**
 
 ```
 def planning_node(state: AgentState):
@@ -4679,7 +4674,7 @@ This planning happens before any substantive processing, ensuring that the agent
 
 As requirements become more sophisticated, linear planning hits limitations. Complex queries involve multiple independent research tracks that could execute in parallel. Hypertree decomposition addresses this. Instead of flat sequences, your planning node identifies parallel subtasks and organizes them into tree structures, as shown in Example 5-13.
 
-###### Example 5-13. Hierarchical planning with hypertree decomposition
+**Example 5-13. Hierarchical planning with hypertree decomposition**
 
 ```
 class HierarchicalPlanningNode:
@@ -4716,7 +4711,7 @@ This multilevel parallelism significantly reduces total processing time for comp
 
 In regulated environments, your planning node must ensure that plans respect domain constraints and business rules. Example 5-14 demonstrates constraint-guided planning.
 
-###### Example 5-14. Constraint-guided planning with validation
+**Example 5-14. Constraint-guided planning with validation**
 
 ```
 class ConstraintAwarePlanningNode:
@@ -4742,7 +4737,7 @@ This planning node extracts constraints from the user’s request, generates an 
 
 The most sophisticated evolution involves dynamic construction of directed acyclic graphs that represent optimal execution strategies. Example 5-15 shows this pattern.
 
-###### Example 5-15. Dynamic DAG construction for execution planning
+**Example 5-15. Dynamic DAG construction for execution planning**
 
 ```
 class GraphConstructingPlanningNode:
@@ -4807,7 +4802,7 @@ Your graph architecture must provide the coordination framework that makes safe 
 
 Parallel agents work well when they explore different information spaces without shared decision making. Example 5-16 shows an orchestrator coordinating parallel research tasks.
 
-###### Example 5-16. Parallel execution with safeguards
+**Example 5-16. Parallel execution with safeguards**
 
 ```
 class ResearchOrchestrator(GraphNode):
@@ -4862,7 +4857,7 @@ The critical design choice involves what the workflow graph *does not carry*. Th
 
 Example 5-17 shows the graph definition. Note that `build_diagnostic_graph` accepts the knowledge graph and memory as parameters, threading them into every node.
 
-###### Example 5-17. Diagnostic workflow graph in which each node queries the knowledge graph and memory system
+**Example 5-17. Diagnostic workflow graph in which each node queries the knowledge graph and memory system**
 
 ```
 def build_diagnostic_graph(knowledge_graph, memory):
@@ -5044,7 +5039,7 @@ MCP’s `tools/call` interface does not care what sits behind the tool name. It 
 
 Nicholas Aldridge from AWS demonstrated an elegant pattern ([Patel, Rustagi, and Liu, 2025](https://oreil.ly/67-nI)) in his Spring AI implementation: exposing entire agents as MCP tools. The pattern extends MCP beyond individual tools to capabilities at any level of abstraction, as shown in Example 6-1.
 
-###### Example 6-1. Agent exposed as an MCP tool (Spring AI)
+**Example 6-1. Agent exposed as an MCP tool (Spring AI)**
 
 ```
 // An entire agent becomes just another tool
@@ -5145,7 +5140,7 @@ This gateway architecture takes on additional significance when organizations de
 
 The Toolshed research ([Lumer et al., 2024](https://oreil.ly/W4nrM)) enhances tool representations with five key components—name, description, argument schema, synthetic queries, and key topics—creating multiple semantic hooks for accurate retrieval. Each tool becomes findable not just by its name but by what it does, how it’s used, and what problems it solves. Example 6-2 shows a simple implementation of enhanced tool representation.
 
-###### Example 6-2. Enhanced tool representation for retrieval
+**Example 6-2. Enhanced tool representation for retrieval**
 
 ```
 def enhance_tool_representation(tool):
@@ -5225,7 +5220,7 @@ These five dimensions mirror the evaluation criteria that enterprise platform te
 
 The knowledge graph approach to tool selection from earlier in this chapter computes relevance through semantic matching and graph traversal. Quality ratings add a second signal for skills. Instead of returning the most relevant skill, the system returns the most relevant skill that passes a quality threshold, as Example 6-3 demonstrates.
 
-###### Example 6-3. Quality-gated skill retrieval using SkillNet dimensions in a graph database
+**Example 6-3. Quality-gated skill retrieval using SkillNet dimensions in a graph database**
 
 ```
 from dataclasses import dataclass
@@ -5405,7 +5400,7 @@ The [“Going Meta” research from Neo4j](https://oreil.ly/vW9I4) demonstrates 
 
 The first step is to represent tools themselves as data in the knowledge graph, alongside the entities they operate on. When a tool is a node with typed relationships to domain entities, the agent can discover it through graph traversal rather than a separate registry lookup. In the [Tate art gallery dataset demonstration](https://oreil.ly/RGqr0), tools are defined declaratively within the graph, as shown in Example 6-4.
 
-###### Example 6-4. Declarative tool definition in a knowledge graph
+**Example 6-4. Declarative tool definition in a knowledge graph**
 
 ```
 // Tools are nodes in the graph
@@ -5443,7 +5438,7 @@ The relationship between tools and data is explicit in the graph. You can trace 
 
 The NESTFUL benchmark ([Basu et al., 2025](https://oreil.ly/go05h)) shows why explicit relationships matter. Even the most advanced LLMs achieve only a 41% success rate on nested API calls when they can’t understand tool relationships. They fail to recognize that getting COVID statistics for a country requires first obtaining the country code. They struggle with type matching between API outputs and inputs. They miss implicit dependencies that aren’t stated in the query. A graph-based approach makes these relationships explicit, as Example 6-5 demonstrates.
 
-###### Example 6-5. Tool dependency and type matching via graph relationships
+**Example 6-5. Tool dependency and type matching via graph relationships**
 
 ```
 // Explicit representation of tool dependencies
@@ -5506,7 +5501,7 @@ The ontology-based approach opens a practical door. Storing tool definitions as 
 
 Every tool invocation is recorded in the graph, creating a rich history of what works and what doesn’t. Example 6-6 shows how this tracking works.
 
-###### Example 6-6. Tool usage tracking in the graph
+**Example 6-6. Tool usage tracking in the graph**
 
 ```
 // Track tool usage and effectiveness
@@ -5528,7 +5523,7 @@ This query increments the tool’s usage counter and creates a detailed usage re
 
 The system begins to identify patterns in how tools are used together, as in Example 6-7.
 
-###### Example 6-7. Co-occurrence query for tool pattern recognition
+**Example 6-7. Co-occurrence query for tool pattern recognition**
 
 ```
 // Find tools that are frequently used together
@@ -5545,7 +5540,7 @@ This query finds tool pairs that frequently appear together in the same session.
 
 Based on these patterns, the system can suggest or even create new tools. Example 6-8 demonstrates composite tool suggestion.
 
-###### Example 6-8. Composite tool suggestion from usage patterns
+**Example 6-8. Composite tool suggestion from usage patterns**
 
 ```
 def suggest_composite_tool(
@@ -5623,7 +5618,7 @@ WRITER’s MCP gateway solution, described in “The Gateway Pattern”, found t
 
 What if your system could create new tools on demand? Traditional thinking says that tools are built by developers. But when tools are data in a knowledge graph, AI agents can compose, modify, and create them dynamically. The ontology-based approach makes this straightforward. Since tools are defined declaratively in the graph, creating a new tool is as simple as adding new nodes and relationships, as Example 6-9 shows.
 
-###### Example 6-9. Automatic tool creation from repeated sequences
+**Example 6-9. Automatic tool creation from repeated sequences**
 
 ```
 async def create_tool_from_pattern(usage_pattern: UsagePattern) -> None:
@@ -5690,7 +5685,7 @@ But they face a new threat: AI-native startups that deliver instant gratificatio
 
 The intelligent orchestrator bridges this gap, turning traditional SaaS into an AI-powered platform without abandoning its strengths, as Example 6-10 demonstrates.
 
-###### Example 6-10. SaaS modernization orchestrator
+**Example 6-10. SaaS modernization orchestrator**
 
 ```
 class SaaSModernizationOrchestrator:
@@ -5775,7 +5770,7 @@ Enterprise Orchestrator
 
 Each level uses the same graph-based intelligence but with domain-specific knowledge. Example 6-11 shows how the system routes requests intelligently.
 
-###### Example 6-11. Hierarchical domain routing
+**Example 6-11. Hierarchical domain routing**
 
 ```
 async def route_request(self, query: str) -> Response:
@@ -5848,7 +5843,7 @@ MCP’s success in standardizing tool access points to a deeper need for a compr
 
 An AI OS layer can serve as the control plane for enterprise AI deployment, as Example 6-12 shows.
 
-###### Example 6-12. Enterprise AI OS control plane
+**Example 6-12. Enterprise AI OS control plane**
 
 ```
 class EnterpriseAIOS:
@@ -5922,7 +5917,7 @@ The final piece connecting orchestration to intelligence is memory—specificall
 
 Toolshed’s research into its proposed [Advanced RAG-Tool Fusion](https://oreil.ly/ivVkv) shows how layered memory systems improve tool selection over time. This approach, shown in Example 6-13, goes beyond simple usage counting to understand context and effectiveness.
 
-###### Example 6-13. Memory-enabled orchestrator with four memory types
+**Example 6-13. Memory-enabled orchestrator with four memory types**
 
 ```
 class MemoryEnabledOrchestrator:
@@ -5983,7 +5978,7 @@ Over time, structural improvements reshape capabilities. Tools that consistently
 
 The memory system also enables predictive capabilities, as shown in Example 6-14.
 
-###### Example 6-14. Predictive tool pre-warming
+**Example 6-14. Predictive tool pre-warming**
 
 ```
 async def predict_next_need(
@@ -6016,7 +6011,7 @@ This predictive function finds historical contexts similar to the current one an
 
 The NESTFUL benchmark exposes a critical limitation: even advanced LLMs struggle with nested tool execution, where outputs from one tool become inputs to another. The research shows that even the best models achieve only 41.46% success rate on these challenges. The pseudocode in Example 6-15 illustrates why this is so difficult.
 
-###### Example 6-15. Nested tool execution challenge
+**Example 6-15. Nested tool execution challenge**
 
 ```
 # What the user asks:
@@ -6038,7 +6033,7 @@ The NESTFUL benchmark exposes a critical limitation: even advanced LLMs struggle
 
 The graph-based approach with structured output makes this tractable, as Example 6-16 demonstrates.
 
-###### Example 6-16. Graph-based execution path for nested API calls
+**Example 6-16. Graph-based execution path for nested API calls**
 
 ```
 // Explicit modeling of the execution path
@@ -6155,7 +6150,7 @@ In Chapter 5, the agent’s `evidence_collection_node` called functions like `c
 
 The `QueryMetricsAPI` tool becomes a node in the same graph that already contains your services, dependencies, and incident history. Its relationships make the tool discoverable based on context rather than hardcoded logic, as shown in Example 6-17.
 
-###### Example 6-17. DevOps `QueryMetricsAPI` tool registration
+**Example 6-17. DevOps `QueryMetricsAPI` tool registration**
 
 ```
 // Register the metrics query tool as a node in the Knowledge Graph
@@ -6195,7 +6190,7 @@ Registering the tool in the graph handles discovery. However, the agent still ne
 
 Example 6-18 demonstrates a function that uses Pydantic models to constrain the agent’s output into a valid API request, execute the call, and parse the response back into the knowledge graph.
 
-###### Example 6-18. Structured metrics query with Pydantic validation
+**Example 6-18. Structured metrics query with Pydantic validation**
 
 ```
 from pydantic import BaseModel, Field
@@ -6296,12 +6291,11 @@ In Chapter 5, the agent investigated a checkout service latency spike and ident
 
 Example 6-19 shows how the tool orchestration layer coordinates the investigation, picking up from where Chapter 5’s workflow graph hands control to the evidence collection and hypothesis-testing nodes.
 
-###### Example 6-19. Orchestrated latency investigation
+**Example 6-19. Orchestrated latency investigation**
 
 ```
 import asyncio
 from datetime import datetime, timedelta
-
 
 async def orchestrated_investigation(
     state: DiagnosticState,
@@ -6534,7 +6528,7 @@ This is not a logging system. It is a queryable record of the agent’s full exe
 
 In practice, execution graphs are built by combining distributed tracing with a graph store. OpenTelemetry instruments the agent’s code and captures calls between components as spans; those spans are then assembled in Neo4j or a similar graph database into the full execution graph structure. Example 7-1 shows what this looks like in code.
 
-###### Example 7-1. Execution graph node logging with OpenTelemetry and Neo4j
+**Example 7-1. Execution graph node logging with OpenTelemetry and Neo4j**
 
 ```
 import opentelemetry.trace as otel_trace
@@ -6631,7 +6625,7 @@ Produces hallucinations through attention dilution. When you retrieve a 50-node 
 
 Each source has a different fix (graph expansion, retrieval tuning, context pruning), but all three are detectable by the same NLI classifier because they all produce answers that contradict or extend beyond the provided context. Example 7-2 implements this solution as a prescreening gate.
 
-###### Example 7-2. Zero-shot hallucination pregate with graph-sourced context
+**Example 7-2. Zero-shot hallucination pregate with graph-sourced context**
 
 ```
 class HallucinationGate:
@@ -6686,7 +6680,7 @@ For this evaluation to be reliable, you need more than a binary classifier. The 
 
 A judge model also needs its own validation loop. In their article [“Who Validates the Validators?”](https://oreil.ly/2AFAH) Shankar et al. (2024) show that automated judges drift from human preferences unless regularly checked. Therefore, it is important to have a domain expert label a sample of cases with binary pass/fail judgments, compare those labels against the judge’s verdicts, and iterate on the judge prompt until agreement exceeds 90%. The judge’s verdicts should be binary (sufficient or not), not scored on a numeric scale, because binary decisions force clarity about what matters and produce more consistent results across evaluators. Example 7-3 shows how that judge prompt looks in practice, using a DevOps query.
 
-###### Example 7-3. J1 context sufficiency judge prompt with reasoning trace
+**Example 7-3. J1 context sufficiency judge prompt with reasoning trace**
 
 ```
 <system>
@@ -6754,7 +6748,7 @@ Your context evaluator checks whether the agent retrieved enough information. Yo
 
 TIR-Judge ([Xu et al., 2026](https://oreil.ly/sMANC)) introduces evaluation judges that interleave natural language reasoning with Python code execution (tool-integrated reasoning, or TIR). Instead of estimating whether an answer looks right, the judge writes and runs verification code: querying the knowledge graph, computing expected values, and comparing them to the agent’s claims. Example 7-4 shows the three-component reward structure.
 
-###### Example 7-4. Tool-integrated evaluation with three-component reward
+**Example 7-4. Tool-integrated evaluation with three-component reward**
 
 ```
 class TIRJudge:
@@ -6819,7 +6813,7 @@ The practical guidance is to use Layers 0 through 2 for production diagnosis, bu
 
 The output of this framework is a structured diagnostic report: a JSON object that names the failure mode (contextual, knowledge, or reasoning), locates it in the execution graph by node ID, and specifies the evidence that led to that conclusion. Example 7-5 shows the structure.
 
-###### Example 7-5. Diagnostic report structure from the multi-layered evaluation framework
+**Example 7-5. Diagnostic report structure from the multi-layered evaluation framework**
 
 ```
 {
@@ -6965,7 +6959,7 @@ Do this when the diagnostic report identifies a `FormatViolation` or `Parsing​
 
 In practice, this decision can be automated. The diagnostic report already contains the failure type and target nodes; mapping those to an intervention is a straightforward routing function, as Example 7-6 shows.
 
-###### Example 7-6. Intervention routing from diagnostic report to fix type
+**Example 7-6. Intervention routing from diagnostic report to fix type**
 
 ```
 def select_intervention(report: dict) -> dict:
@@ -7038,7 +7032,7 @@ Semantic backpropagation determines *where* to change and *what* the change shou
 
 A Self-Adapting LLM (SEAL; [Zweiger et al., 2025](https://oreil.ly/T46GJ)) generates a targeted training curriculum based on the diagnostic report. When the report identifies a reasoning failure, SEAL receives it as input and generates a set of targeted training examples designed to exercise exactly that failure mode. For example, if the diagnostic report identifies “confusion between correlation and causation at step 4,” SEAL generates training examples where two correlated variables and a confounding factor appear together, and the correct reasoning trace must explicitly distinguish correlation from causation rather than inferring one from the other. This targeted curriculum is then used to fine-tune the agent on its specific weakness rather than on a generic benchmark. Example 7-7 shows the generation function.
 
-###### Example 7-7. SEAL curriculum generation from a diagnostic report
+**Example 7-7. SEAL curriculum generation from a diagnostic report**
 
 ```
 def generate_seal_curriculum(diagnostic_report: dict, n_examples: int = 50) -> list:
@@ -7079,7 +7073,7 @@ Self-questioning alone accounts for the largest single improvement: +20.3%. The 
 
 *Self-attributing* solves the credit assignment problem that plagues multistep agentic workflows, and it depends entirely on the execution graph from Example 7-1. When a 10-step reasoning chain produces a wrong answer, which step caused the failure? A flat log gives you a sequence, but the execution graph gives you causal structure: which steps depended on which prior outputs, which retrieval events fed into which decisions, and where the reasoning chain first diverged from the correct path. Example 7-8 shows how per-step rewards combine attribution with outcome.
 
-###### Example 7-8. Step-level credit assignment with composite reward
+**Example 7-8. Step-level credit assignment with composite reward**
 
 ```
 class StepAttributor:
@@ -7117,7 +7111,7 @@ The results justify the risk. On SWE-bench Verified, SICA improves from 17% to 5
 
 But code-level self-modification without graph-based provenance would be reckless. Every code change must be a traceable node in the execution graph, yielding information on which diagnostic triggered it, what utility score motivated it, which previous modifications it builds on, and what rollback path exists. Alshikh’s 2025 research on self-evolving models calls this the *versioned learning log*, a graph where each adaptation event becomes an auditable node with full causal ancestry. Example 7-9 shows the multifactor utility function that prevents the agent from gaming its score by throwing compute at the problem.
 
-###### Example 7-9. Multifactor utility for code-level self-modification
+**Example 7-9. Multifactor utility for code-level self-modification**
 
 ```
 class SelfModificationUtility:
@@ -7177,7 +7171,7 @@ The agent is fine-tuned exclusively on the surviving gold standard traces. Becau
 
 Example 7-10 shows the full TPT pipeline.
 
-###### Example 7-10. TPT pipeline for generating and pruning gold-standard reasoning traces
+**Example 7-10. TPT pipeline for generating and pruning gold-standard reasoning traces**
 
 ```
 def tpt_pipeline(
@@ -7249,7 +7243,7 @@ The framework operates in three phases, each building on the previous:
 Reflect  
 When an attempt fails, the agent is prompted to generate a structured self-analysis. The prompt includes the full diagnostic report, which anchors the reflection in ground-truth evidence rather than in the agent’s self-serving narrative. The agent must identify what went wrong, where in its reasoning the error occurred, and what it would do differently. Example 7-11 shows the reflection prompt.
 
-###### Example 7-11. Reflection prompt for the reflect-retry-reward framework
+**Example 7-11. Reflection prompt for the reflect-retry-reward framework**
 
 ```
 reflection_prompt = f"""
@@ -7278,7 +7272,7 @@ The agent attempts the same task again but now with its own reflection prepended
 Reward  
 If the retry succeeds, the framework rewards the *reflection itself*, not just the successful output. The reward is proportional to how well the agent’s self-diagnosis matches the ground-truth diagnosis from the evaluation framework. A reflection that correctly identifies *premature commitment to the API failure hypothesis at step 4* earns a high reward. A reflection that *I should have been more careful* earns little, even if the retry happened to succeed. This reward signal teaches the agent to become an accurate self-critic, a skill that transfers across task types. Example 7-12 shows how the reflection is scored.
 
-###### Example 7-12. Reflection scoring for metacognitive reward signal
+**Example 7-12. Reflection scoring for metacognitive reward signal**
 
 ```
 def score_reflection(
@@ -7321,7 +7315,7 @@ Putting these pieces into production means solving three problems at once: assem
 
 The individual components (execution graph, evaluation framework, intervention strategy, semantic backpropagation, and improvement frameworks) are designed to compose. The complete self-evolution cycle connects them into a single feedback loop. Example 7-13 sketches the orchestration.
 
-###### Example 7-13. The full evolutionary loop
+**Example 7-13. The full evolutionary loop**
 
 ```
 def evolutionary_loop(query: str, agent: Agent) -> Response:
@@ -7444,7 +7438,7 @@ The SRE on call receives an automated notification: the platform team is deployi
 
 The first step is to understand the blast radius. The agent needs to know which services depend on this library, which specific methods they call, and what sits downstream in the request path. All of this information already lives in the knowledge graph, modeled through the dependency relationships introduced in Chapter 3. In Example 7-14, the agent queries those relationships.
 
-###### Example 7-14. Knowledge graph query for service dependency analysis
+**Example 7-14. Knowledge graph query for service dependency analysis**
 
 ```
 MATCH (s:Service {name: "checkout-service"})
@@ -7460,7 +7454,7 @@ The graph returns `checkout-service` calls `payments.charge()` and `pay⁠ments.
 
 With the dependency map in hand, the agent’s prediction node reasons through the dependency chain. This is the Chapter 5 reasoning engine applied to a proactive scenario: instead of diagnosing a failure that has already happened, the agent is reasoning about what *could* fail given a known change. Example 7-15 shows the structured prediction output.
 
-###### Example 7-15. Structured prediction output for a dependency update
+**Example 7-15. Structured prediction output for a dependency update**
 
 ```
 {
@@ -7526,7 +7520,7 @@ The Knowledge Index is 0.91: the agent used accurate facts. The facts about API 
 
 The InfoGain trace for `CausalAttributionNode` shows a clear inflection point (see Example 7-16).
 
-###### Example 7-16. InfoGain trace showing premature closure in causal reasoning
+**Example 7-16. InfoGain trace showing premature closure in causal reasoning**
 
 ```
 infogain_trace = {
@@ -7543,7 +7537,7 @@ Steps 4 and 5 reveal the failure: the agent committed to *API contract violation
 
 This is a classic *premature closure* reasoning failure, not a knowledge gap. The distinction matters because it changes the intervention. A knowledge failure would call for better retrieval or richer context. A reasoning failure calls for a prompt or model change that forces the agent to consider multiple hypotheses before committing. Example 7-17 shows the diagnostic report.
 
-###### Example 7-17. Diagnostic report for the DevOps prediction failure
+**Example 7-17. Diagnostic report for the DevOps prediction failure**
 
 ```
 {
@@ -7570,7 +7564,7 @@ The report’s conclusion is precise: the failure is cognitive (not contextual),
 
 The diagnostic report has identified the failure and located the responsible node. The next question is *What, specifically, should change?* This is where semantic backpropagation generates feedback with the necessary precision. Rather than a generic “do better” signal, the framework propagates structured feedback backward from the prediction error to the `CausalAttributionNode`. Crucially, this feedback is neighbor-aware: it includes the outputs of adjacent nodes (`ChangelogRetrieval` and `KnowledgeGraphQuery`) so that the correction is grounded in what the node actually received as input, not just what it produced as output. Example 7-18 shows the feedback structure.
 
-###### Example 7-18. Neighbor-aware semantic feedback for the causal attribution node
+**Example 7-18. Neighbor-aware semantic feedback for the causal attribution node**
 
 ```
 semantic_feedback = {
@@ -7628,7 +7622,7 @@ These operate at the task level. They capture multistep patterns that solve cate
 
 XSkill’s evaluation on Gemini-3-Flash shows the complementary effect: experiences alone reduce tool errors from 29.9% to 16.3% (a 45% reduction), while skills alone improve task success rate. Together, the average success rate increases from 33.6% to 40.3%. Example 7-19 shows the dual-stream extraction classes.
 
-###### Example 7-19. Dual-stream knowledge extraction from execution graphs
+**Example 7-19. Dual-stream knowledge extraction from execution graphs**
 
 ```
 from dataclasses import dataclass
@@ -7725,7 +7719,7 @@ Every execution generates an observation record linking the task, the skill used
 
 When failures accumulate against a particular skill, Cognee triggers a structured improvement cycle. The system inspects connected execution history through graph traversal, starting from the failing skill node, tracing edges to execution records, and surfacing patterns in repeated weak outcomes. The amendment itself happens through `.amendify()`, which generates evidence-grounded modifications to trigger conditions, edge cases, step ordering, or output formats. Every amendment undergoes validation against held-out execution records before replacing the current version. Failed amendments roll back automatically. Example 7-20 shows the skill graph structure.
 
-###### Example 7-20. Skill graph object with amendment capability
+**Example 7-20. Skill graph object with amendment capability**
 
 ```
 class SkillNode:
@@ -7898,7 +7892,7 @@ FrugalGPT ([Chen, Zaharia, and Zou, 2023](https://oreil.ly/Vmhg3)) introduced th
 
 The cascade works well for nodes where task difficulty varies. A synthesis node might handle half of queries with the cheapest model, another 30% with a midtier model, and need the frontier model only for the remaining 20%. The main engineering challenge is calibrating the confidence thresholds: set them too low and you miss failures, but set them too high and you lose the cost savings. Example 8-1 shows the basic pattern across a three-tier ladder.
 
-###### Example 8-1. Threshold-based model cascade for a synthesis node
+**Example 8-1. Threshold-based model cascade for a synthesis node**
 
 ```
 async def synthesis_cascade(
@@ -7927,7 +7921,7 @@ RouteLLM ([Ong et al., 2025](https://oreil.ly/ePwgD)) trains a lightweight route
 
 In practice, a learned router slots into the horizontal workflow graph as an additional node that executes before each specialist. The router receives the same input payload as the specialist and returns a model identifier, as shown in Example 8-2.
 
-###### Example 8-2. Integrating a learned router into the workflow graph
+**Example 8-2. Integrating a learned router into the workflow graph**
 
 ```
 from routellm.controller import Controller
@@ -7967,7 +7961,7 @@ This is the minimum acceptable quality for each node type. Your validation node 
 
 In practice, this means instrumenting every node in the pipeline to track both cost and correctness per invocation. Example 8-3 shows a harness that wraps any specialist node and logs the data you need to compute cost per successful completion.
 
-###### Example 8-3. Tracking cost per successful completion for a multimodel pipeline
+**Example 8-3. Tracking cost per successful completion for a multimodel pipeline**
 
 ```
 import time
@@ -8017,7 +8011,7 @@ The `evaluator` callback is the key. It is different for every node because what
 
 That raises this practical question: How do you build the evaluation set for each node? You cannot use a generic benchmark. A model that scores well on Massive Multitask Language Understanding (MMLU) may still fail on your specific alert classification taxonomy. The evaluation must be *per node*, drawn from real production data. Example 8-4 illustrates this for two DevOps agent nodes with very different quality requirements.
 
-###### Example 8-4. Per-node evaluation sets with different quality thresholds
+**Example 8-4. Per-node evaluation sets with different quality thresholds**
 
 ```
 # AlertClassifier: high-stakes, needs 99%+ accuracy
@@ -8082,7 +8076,7 @@ This section covers three governance concerns specific to graph-backed agents: c
 
 The first governance concern is scoping what each agent persona can see. In a relational database, you restrict access at the table or row level. In a graph database, the equivalent is to restrict which nodes an agent can traverse to and which properties it can read. Production graph databases provide fine-grained access control well beyond database-level permissions. [Neo4j Enterprise](https://oreil.ly/gFJvW) supports privileges at the node label, relationship type, and property level. You can grant traverse rights on specific labels, deny read access to specific properties, and combine these into role-based policies, as Example 8-5 demonstrates.
 
-###### Example 8-5. Fine-grained access control primitives in Neo4j
+**Example 8-5. Fine-grained access control primitives in Neo4j**
 
 ```
 // Grant traversal on specific node labels and relationship types
@@ -8135,7 +8129,7 @@ That same structure is exactly what auditors need. A compliance review of an age
 
 The KG.GOV framework ([Meroño-Peñuela et al., 2025](https://oreil.ly/vAQ7b)) formalizes this idea: the same graph structure used for AI reasoning can simultaneously encode governance metadata including data quality rules, privacy constraints, lineage, and ethical use policies. Governance becomes a first-class citizen of the knowledge architecture rather than an external overlay. In practice, this means extending the execution graph nodes from Chapter 7 with governance-relevant metadata. Example 8-6 shows a representative set of fields.
 
-###### Example 8-6. Execution graph node with governance metadata
+**Example 8-6. Execution graph node with governance metadata**
 
 ```
 governance_metadata = {
@@ -8166,7 +8160,7 @@ Graph databases do not have the equivalent of `ALTER TABLE`. There is no built-i
 
 [Neo4j-Migrations](https://oreil.ly/rm2EC), built by Michael Simons on the Neo4j team, provides the closest equivalent to Flyway or Liquibase for graph databases. Migration history is stored as a subgraph in the database itself as a graph-native approach to tracking schema evolution. Migrations can be Cypher scripts or Java classes, and the tool supports a version-agnostic XML format for managing constraints and indexes. Example 8-7 walks through a typical migration.
 
-###### Example 8-7. A graph schema migration adding a new relationship type
+**Example 8-7. A graph schema migration adding a new relationship type**
 
 ```
 // Migration V003__add_monitored_by_relationship.cypher
@@ -8199,7 +8193,7 @@ CrowdStrike’s Threat Graph ([King and Caraveo, 2020](https://oreil.ly/wmAKH)) 
 Temporal invalidation  
 Graphiti ([Rasmussen et al., 2025](https://oreil.ly/7SVwY)), the temporal knowledge graph engine behind Zep, uses a bitemporal model: every edge carries explicit validity intervals tracking both when an event occurred and when it was ingested. When new information conflicts with existing facts, Graphiti invalidates the old edge (sets its `t_invalid` timestamp) but does not delete it. Historical queries can still traverse the old edge by filtering on validity windows. This pattern is especially valuable for the DevOps agent, where understanding what the infrastructure looked like *before* a change is as important as understanding its current state. Example 8-8 shows this in Cypher.
 
-###### Example 8-8. Temporal invalidation of a knowledge graph edge
+**Example 8-8. Temporal invalidation of a knowledge graph edge**
 
 ```
 // When a service dependency changes, invalidate the old edge
@@ -8228,7 +8222,7 @@ LightRAG ([Guo et al., 2025](https://oreil.ly/2oHeL)) provides the reference arc
 
 For the DevOps agent, this pattern applies directly. When a new deployment event fires (e.g., a Kubernetes rollout, a config change, a library update), the agent needs to reflect that change in its knowledge graph immediately, not wait for a nightly batch rebuild. Example 8-9 demonstrates the incremental merge.
 
-###### Example 8-9. Incremental knowledge graph update from a deployment event
+**Example 8-9. Incremental knowledge graph update from a deployment event**
 
 ```
 from neo4j import GraphDatabase
@@ -8293,7 +8287,7 @@ Schema migrations deploy first with *N* – 1 compatibility, followed by data ba
 
 In practice, teams track this coordination in a deployment manifest that ties all three components together. For the DevOps agent, the Chapter 7 improvement (adding the `MONITORED_BY` relationship and updating the `CausalAttributionNode` prompt) would be deployed as shown in Example 8-10.
 
-###### Example 8-10. Deployment manifest coordinating graph schema, data, and agent code
+**Example 8-10. Deployment manifest coordinating graph schema, data, and agent code**
 
 ```
 # deploy/release-2026-03-18.yaml
@@ -8351,7 +8345,7 @@ What does this mean for the DevOps agent? GPU acceleration is most valuable in t
 
 A practical caveat: no major graph database natively executes Cypher or Gremlin traversal queries on GPU. GPU acceleration is available for *analytics* (PageRank, community detection, centrality) via external libraries like cuGraph. The traversal query engine itself remains CPU bound. The production pattern is a three-phase round trip: extract the subgraph from the database, run analytics on GPU, and write the results back as node properties. Example 8-11 walks through all three phases.
 
-###### Example 8-11. Full GPU round trip: Extract, analyze, and write back
+**Example 8-11. Full GPU round trip: Extract, analyze, and write back**
 
 ```
 import os
@@ -8400,7 +8394,7 @@ Not all nodes in the horizontal workflow graph are sequential. The workflow DAG 
 
 A virtual LLM, or vLLM ([Raiput, 2025](https://oreil.ly/-oXJq)), supports continuous batching and multiple low-rank adaptation (multi-LoRA) serving: you can serve multiple fine-tuned specialist variants from a single base model on a single GPU. This eliminates the overhead of loading separate model weights for each specialist. Example 8-12 shows the DevOps agent’s multi-LoRA configuration.
 
-###### Example 8-12. Serving the DevOps agent’s specialist SLMs via vLLM multi-LoRA
+**Example 8-12. Serving the DevOps agent’s specialist SLMs via vLLM multi-LoRA**
 
 ```
 # Start vLLM with the base model and enable LoRA adapter loading
@@ -8483,7 +8477,7 @@ This section applies all three optimization dimensions to bring the DevOps agent
 
 Up to now in this chapter, the discussion of these concepts has been general in nature. Now let’s apply them to the DevOps agent specifically. The horizontal workflow graph, as built in Chapter 5, has several node types with very different computational demands. Example 8-13 assigns each one the model it actually needs.
 
-###### Example 8-13. Selective intelligence configuration for the DevOps agent
+**Example 8-13. Selective intelligence configuration for the DevOps agent**
 
 ```
 DEVOPS_MODEL_CONFIG = {
@@ -8540,7 +8534,7 @@ Over a month of continuous monitoring, with thousands of deployment events each 
 
 The DevOps agent’s most latency-sensitive operation is dependency analysis during incident response. When an SRE reports high latency, the agent needs to traverse the knowledge graph to identify the full dependency chain, calculate which nodes are most critical (PageRank), and estimate the blast radius. In Chapter 5, this traversal ran on CPU against a graph of hundreds of nodes. In production, the infrastructure graph has tens of thousands of nodes and hundreds of thousands of relationships. Example 8-14 shows the GPU-accelerated version.
 
-###### Example 8-14. GPU-accelerated dependency analysis for incident response
+**Example 8-14. GPU-accelerated dependency analysis for incident response**
 
 ```
 import os
@@ -8586,7 +8580,7 @@ On CPU, this analysis takes 3–5 seconds for the full infrastructure graph. Wit
 
 Cost optimization and hardware acceleration make the agent fast and affordable. Governance makes it safe to deploy. The DevOps agent’s knowledge graph contains sensitive infrastructure data: service configurations, deployment credentials, internal IP addresses, cost data, and on-call schedules that include employee names. Different personas need different views of this data, as Example 8-15 illustrates.
 
-###### Example 8-15. Role-based access control for the DevOps knowledge graph
+**Example 8-15. Role-based access control for the DevOps knowledge graph**
 
 ```
 // SRE role: full infrastructure visibility, no cost data
@@ -8632,7 +8626,7 @@ To see all eight pillars working together, trace a single incident through the o
 
 Each step is annotated with the pillar it exercises and the model tier that powers it. Example 8-16 provides the code.
 
-###### Example 8-16. End-to-end optimized pipeline for a single deployment event
+**Example 8-16. End-to-end optimized pipeline for a single deployment event**
 
 ```
 async def handle_deployment_event(event, tracker: CostTracker):
