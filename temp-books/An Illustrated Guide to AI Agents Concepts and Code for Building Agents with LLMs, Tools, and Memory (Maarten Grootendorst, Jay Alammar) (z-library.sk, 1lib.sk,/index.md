@@ -144,11 +144,11 @@ This element signifies a general note.
 
 ## Using Code Examples
 
-## NOTE
+**NOTE**
 
 Supplemental material (code examples, exercises, etc.) is available for download at
 
-## [https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents).
+[https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents).
 
 If you have a technical question or a problem using the code examples, please send email to [support@oreilly.com](mailto:support@oreilly.com).
 
@@ -160,7 +160,7 @@ If you feel your use of code examples falls outside fair use or the permission g
 
 ## O’Reilly Online Learning
 
-## NOTE
+**NOTE**
 
 For more than 40 years, [O’Reilly Media](https://oreilly.com) has provided technology and business training, knowledge, and insight to help companies succeed.
 
@@ -236,9 +236,9 @@ To Maarten. Two books, a shelf of open source, and a steady stream of writing, a
 
 And to my family, again and always. The work often takes me away from you. What it costs us is time together. What it builds belongs to you as much as to me.
 
-# Part I. The Anatomy of an AI Agent
+## Part I. The Anatomy of an AI Agent
 
-## Chapter 1. Introduction
+### Chapter 1. Introduction
 
 In the mid-2020s, AI agents began reshaping the AI landscape as we knew it. When ChatGPT, at the end of 2022, revolutionized the field of large language models (LLMs), AI agents started taking a major step further and were designed to act with autonomy, pursue goals, and even interact with the world. Rather than just generating text, these agents are capable of solving much more challenging problems using advanced reasoning, memorizing complex interactions, and creating entire codebases.
 
@@ -250,11 +250,11 @@ With coding agents becoming a staple in every software developer’s toolkit, we
 
 That is where this book, and particularly this chapter, comes in. This chapter serves as the scaffolding for the rest of the book and will introduce concepts and terms that we’ll use throughout all chapters. Mostly, we’ll give a brief answer to the question “What is an AI agent?” This answer will be your guide throughout all of the upcoming chapters, where each subsequent chapter will uncover an important component of an AI agent. You can expect an intuitive, but indepth journey, of what makes AI agents so special.
 
-## What Is an AI Agent?
+#### What Is an AI Agent?
 
 The definition of an AI agent is ever-changing as the field progresses and as these entities grow in complexity. Fortunately, as with most technologies, the fundamentals of AI agents are static and a great way to build up to more state-of-the-art techniques. As such, we consider the following definition of AI agents meaningful through both the fundamentals and new advances in this field:
 
-## An agent is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.
+An agent is anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.
 
 —Russell & Norvig, Artificial Intelligence: A Modern Approach<sup>1</sup>
 
@@ -262,19 +262,19 @@ This definition boils down agents to entities that perceive and interact with th
 
 We can deconstruct this definition into the following components that lie at the heart of agents:
 
-## Environment
+#### Environment
 
 The world the agent interacts with
 
-## Sensors
+#### Sensors
 
 Components of the agent used to observe the environment
 
-## Actuators
+#### Actuators
 
 Tools the agent uses to interact with the environment
 
-## Agent program
+#### Agent program
 
 The “brain” or rules the agent uses to decide how to go from observations to actions
 
@@ -296,7 +296,7 @@ Figure 1-2. Agents operate in regular contact with a user and environment, and u
 
 Let’s go through each component in more detail and clarify how they relate to the book structure.
 
-## Large Language Models
+#### Large Language Models
 
 To understand what AI agents are, we first need to explore the basic capabilities of an LLM, as the LLM is typically considered to be the “brain” of an agent. Traditionally, an LLM is a model that does nothing more than predict the next word based on a given input text. As shown in Figure 1-3, the LLM first breaks down a given input query into tokens, which are subcomponents of words that allow the model to generalize to words it has not seen before. The LLM processes these tokens, and a prediction is made on what the next token could be.
 
@@ -312,7 +312,7 @@ Figure 1-4. LLMs operate in an autoregressive loop, outputting one token at a ti
 
 In Chapter 2, we’ll explore in detail how this system, the LLM, works. The common architecture of LLMs, attention, and its many variants, will be explored to give you an understanding of its internal mechanisms.
 
-## Reasoning Large Language Models
+#### Reasoning Large Language Models
 
 Arguably, one of the most impactful LLMs is GPT-3.5, which powered the original ChatGPT released in November 2022. As a chat model, GPT-3.5 could hold entire conversations, making it eerily similar to how humans would interact. It’s safe to say that this model changed the world as we know it. Over the years since, OpenAI and many other LLM providers have focused on scaling GPT-3.5-like models to new heights by throwing more data, compute, and parameters at them. This is called train-time scaling (shown in Figure 1-5), where training on more data and making models larger led to reliable, predictable improvements in performance. The idea was that pre-training, the first and most expensive stage of training an LLM, was where the gains came from: the larger your pre-training budget, the better the resulting model.
 
@@ -342,13 +342,13 @@ As such, reasoning LLMs will take a central role throughout most of this book, a
 
 Figure 1-8. The first three chapters of the book focus on introducing agents, LLMs, and reasoning because these are foundational ideas for AI agents
 
-## Augmenting the Large Language Model
+#### Augmenting the Large Language Model
 
 Although reasoning LLMs are vital to AI agents, they’re still incomplete and miss certain functionalities. As static text-to-text entities, text-based LLMs have no control over their environment, nor do they remember their interactions or learn from them.
 
 Let’s explore how to go from an incredibly capable LLM to one that can remember interactions, interact with its environment, and demonstrate various degrees of autonomy.
 
-## Memory
+#### Memory
 
 Notice how, so far, we have shown only “single-turn” conversations. These conversations contain a single question and answer pair in the interaction with the LLM. If we were to continue this conversation and ask another question, we would turn it into a “multi-turn” conversation. Multi-turn conversations expose a vital flaw of LLMs, namely that they’re forgetful entities and do not remember past conversations (Figure 1-9). They are stateless, which means that information is not persisted across calls.
 
@@ -370,7 +370,7 @@ In practice, however, memory modules can be quite complex. They share many simil
 
 Figure 1-11. It’s essential to carefully design the input we pass to the LLM to help it tackle its present task, called context engineering
 
-## Tools
+#### Tools
 
 With memory, LLMs remember the conversations they previously had, but they’re not yet capable of interacting with their environment. LLMs can interact with their digital environment through external tools that may enhance their capabilities (like web search, for example). These tools vary in complexity and can range from straightforward calculators and search engines to more advanced tools with access to your command shell and coding environment.
 
@@ -394,7 +394,7 @@ Chapters 2 through 5 give us what LLM company [Anthropic calls](https://oreil.ly
 
 Figure 1-14. Augmenting a reasoning LLM with memory and tools: the “augmented LLM” that serves as the building block we turn into an agent
 
-## Planning and reflection
+#### Planning and reflection
 
 The final ingredient to go from a “regular” LLM to an AI agent is its ability to plan and reflect. These capabilities are important throughout much of an agentic system because the agent will need to decide which steps to take, how to take them, and when. For instance, if the LLM has access to dozens of GitHub API tools, such as looking at pull requests or commits, how does it decide which to use?
 
@@ -424,11 +424,11 @@ Together, reasoning LLMs augmented with memory, tools, planning, and reflection 
 
 Figure 1-18. Planning and reflection to update plans are key capabilities for agents tackling more difficult problems
 
-## An Agentic System
+#### An Agentic System
 
 With all these components, a reasoning LLM augmented with memory, tools, and planning, we arrive at the next stage of the agent: the way it behaves inside a system. This covers common use cases, degree of autonomy, ethical considerations, and how these agents and systems can be evaluated.
 
-## Autonomy
+#### Autonomy
 
 The AI agent, as we have defined it thus far, has a fair bit of freedom. It can choose between tools, decide to update the initial plan, add additional steps, or stop because it has reached the appropriate response. All of this advanced behavior is the autonomy that is given to the agent. In practice, not all agents will have complete autonomy; guardrails are often necessary so that the model does not take potentially destructive actions (such as deleting important files).
 
@@ -440,7 +440,7 @@ Depending on who you ask, a system is more “agentic” the more the LLM has fu
 
 Figure 1-19. AI agents have more autonomy or agency than a single LLM generation or a fixed pipeline
 
-## Agentic applications: What makes them so useful?
+#### Agentic applications: What makes them so useful?
 
 Agents’ abilities for autonomous behavior make them especially useful for open-ended problems where the exact steps required are not known beforehand. The LLM can reason on how to
 
@@ -448,35 +448,35 @@ approach a problem and the number of turns to complete it. This autonomy and sel
 
 As such, agents are often used for the following:
 
-## Coding
+#### Coding
 
 Coding assistants (such as [Antigravity](https://antigravity.google), [Claude Code](https://claude.com/product/claude-code), and [Codex](https://chatgpt.com/codex)) are arguably the most common use case at the time of writing, with companies like [Cursor](https://cursor.com) being valued at tens of billions of dollars. With so much knowledge about code, agents are capable of writing it themselves and going through the steps of writing new code but also validating it. This is a use case where the agent truly shines because the goal is quite clear (a specific feature) and often with pre-defined requirements (language, frameworks, etc.) to work toward with some degree of freedom. Problems in the code domain also often benefit from the ability to be automatically verified, which is a useful property at both training and inference time.
 
-## Deep research
+#### Deep research
 
 This is a field where agents are used to perform in-depth analyses on various topics without much intervention by the user. You can ask an agent to research a given topic, and it will, autonomously, search for everything related to that topic on sources such as arXiv, PubMed, and Google Scholar. These agents are not without flaws, but they’re a great starting point whenever you want to dive into a new topic, and they’re gaining popularity across platforms.
 
-## Automation
+#### Automation
 
 Although you wouldn’t use an agent to diagnose patients or handle claims automatically without any human interaction, there are many useful places where an agent would have a large impact if designed thoughtfully. Standardization and automation of processes are great examples. For instance, hospitals across the world differ in how data is stored (both structured and unstructured). Agents are capable of searching through various data sources to structure the wide array of patient data, allowing for easier research in healthcare.
 
-## Responsible agent development and usage
+#### Responsible agent development and usage
 
 As we explore the incredible capabilities of LLMs, it’s important to keep their societal and ethical implications in mind. This is especially true for agents, which can have a degree of autonomy that might directly impact the digital or physical world. While many think the future of agents is fully autonomous systems, others state that fully autonomous agents should not be developed at all due to the risk of giving away control.<sup>3</sup> The field is currently somewhere in the middle. Agents can be amazing entities and help optimize many processes, such as coding agents. However, having an agent diagnose patients without any human intervention is, with the current state of technology, harmful behavior. As with most things, it’s all about the context in which agents are used.<sup>4</sup> As such, here are key points to consider:
 
-## Human in the loop
+#### Human in the loop
 
 As agents become more autonomous, there is a greater need for humans in the loop to authorize, check, and audit the decisions that agents make. This can take many forms, as will be discussed throughout the book, but typically involves a human checking either the output or intermediate steps before continuing.
 
-## Guardrails
+#### Guardrails
 
 It’s essential to be careful with the level of autonomy we grant agents. Not only can full autonomy be overkill for the task at hand, but it can often be harmful. A system with many guardrails is often more effective, as it allows steering the agent toward expected behaviors and away from undesired ones.
 
-## Misinformation
+#### Misinformation
 
 AI agents are still LLMs, which are prone to confidently generating incorrect information, called hallucinations. Although LLMs are becoming much more capable, additional checks and balances are needed in systems where correct information is critical.
 
-## Evaluating agents
+#### Evaluating agents
 
 Responsible agent development brings us to an important component of building any agent: evaluation. LLMs are already hard to evaluate, usually using benchmarks and scored text outputs, and agents raise the bar further. They reason over multiple steps, call tools, and sequences of actions, so a single quality score for the final text rarely captures whether the agent did its job.
 
@@ -494,7 +494,7 @@ throughout Chapter 1 to Chapter 7.
 
 Figure 1-20. Part I covers the major components of a single AI agent
 
-## Specializations
+#### Specializations
 
 The single agent covered in Part I gives you an assistant that, to a certain degree, can autonomously decide how to tackle a given problem. Although it’s already an entity on its own that can achieve amazing results, there are many variants of agents that can take results a step further. Specializations such as multi-modal agents can see the world through more lenses than just text, whereas others, such as coding agents, are created for specific use cases.
 
@@ -504,7 +504,7 @@ In the second part of the book, we’ll explore these specialized agents and the
 
 Figure 1-21. Part II of the book covers multi-agent collaboration, multi-modal understanding, and coding agents
 
-## Multi-Agent Collaboration
+#### Multi-Agent Collaboration
 
 When systems grow larger and tasks are more specialized, we start looking toward multi-agent collaborations. These are systems where multiple different agents are deployed that are each responsible for different tasks. Compared to single-agent systems, multi-agent systems interact with one another and might consult each other’s specialties. The main differences lie in how many agents are deployed and their interactions with one another (Figure 1-22).
 
@@ -522,7 +522,7 @@ Figure 1-23. One way to design multi-agent collaboration is with a capable super
 
 In Chapter 8, we explore these multi-agent architectures with concrete examples. You’ll learn how these architectures are created and when they should be used.
 
-## The Multi-Modal Agent
+#### The Multi-Modal Agent
 
 Understanding of its environment and the interactions the agent has with it are fundamental to an agent’s behavior. An agent relying on a text-only LLM will do so only through text. The digital world, however, is much more than a place filled with text. An agent might need to optimize the color schemes of your website and will need to “see” it. It can only go so far by reading through the hexadecimal values in your code. Likewise, a traditional agent can reply only in text, but what if the situation requires it to have a voice instead? If your vision deteriorates, or you can’t type because of a repetitive strain injury, being able to talk to your agent through voice becomes necessary. This is where multi-modal agents are gaining traction. The digital world is not composed of a single modality, so interaction with it should not be done only through text.
 
@@ -546,7 +546,7 @@ For an LLM to generate output in a modality other than text requires a vastly di
 
 Figure 1-25. Certain multi-modal LLMs can have the capability of generating modalities other than text
 
-## The Coding Agent
+#### The Coding Agent
 
 Another popular variant of agents is the coding agent. Unlike traditional AI assistants, where you have a back-and-forth discussing code, a coding agent can actually run the program in a
 
@@ -554,33 +554,33 @@ dedicated environment. Even more, it can read existing codebases, generate new f
 
 Building and using coding agents effectively is the subject of Chapter 10, along with how the underlying code LLMs are trained to power them. Coding benchmarks such as SWE-bench, and how agents are scored on them, are covered in Chapter 7.
 
-## The TinyAgent
+#### The TinyAgent
 
 Although “illustrated” is in the name of this book, wouldn’t it be nice to put some of the principles covered into practice? As you explore various components of AI agents and slowly build up the theoretical foundation of an agent through visuals, you’ll do the same in code.
 
 Specifically, you’ll build up a TinyAgent one step at a time. Using the foundations learned in this book, we’ll explore how to convert them into actual Python code. You can follow along with the notebooks provided in our [GitHub repository](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents). There, you’ll find all code along with bonus content that’s not covered in this book. To be able to run this code anywhere, we provided several options to install it as a [package](https://pypi.org/project/illustrated-agents), through [pip](https://github.com/pypa/pip), or [uv](https://docs.astral.sh/uv). This code is what implements the behavior of the TinyAgent and is typically called the agent harness. There are many different types of harnesses that you might come across:
 
-## Terminal-based
+#### Terminal-based
 
 [Agents that run directly in the terminal, such as](https://oreil.ly/LiBmc) Claude Code[,](https://oreil.ly/LiBmc) Gemini CLI[, OpenAI Codex CLI,](https://oreil.ly/LiBmc) OpenCode[, etc.](https://oreil.ly/LiBmc)
 
-## Code-based
+#### Code-based
 
 Libraries you write code against to build your own agent, such as [LangGraph](https://oreil.ly/UzECb), [Smolagents](https://oreil.ly/Y455Q), [Pydantic AI](https://oreil.ly/OwHUp), etc.
 
-## Personal assistant
+#### Personal assistant
 
 [Persistent agents that retain memory and skills across sessions, such as](https://oreil.ly/8KK-H) OpenClaw[, Hermes Agent, etc.](https://oreil.ly/8KK-H)
 
-## Hosted
+#### Hosted
 
 Agents that run in the cloud as a hosted product, such as [Replit](https://replit.com), [v0](https://v0.app), [Manus](https://manus.im), etc.
 
-## UI-based
+#### UI-based
 
 Agents embedded inside a user-friendly interface, such as [Antigravity](https://antigravity.google), [Cursor](https://cursor.com), [Windsurf](https://devin.ai/desktop), [GitHub Copilot](https://github.com/features/copilot), etc.
 
-## NOTE
+**NOTE**
 
 Interestingly, while writing this overview of agentic harnesses, it feels like this list is already becoming outdated.
 
@@ -592,7 +592,7 @@ Arguably, the most famous example is OpenClaw, which gained an astonishing 300,0
 
 ![](images/page_45_image_0.jpg)
 
-## Figure 1-26. The number of stars on GitHub for open source personal assistant harnesses since their release
+**Figure 1-26. The number of stars on GitHub for open source personal assistant harnesses since their release**
 
 The harness of the TinyAgent that you’re going to build is mostly code-based and will have a terminal implementation. We focus on the educational nature of this harness and decided that the best way to learn is to build an agent from scratch!
 
@@ -626,15 +626,15 @@ self.llm = **None** # Chapter 2 & 3: Add LLM self.memory = **None** # Chapter 4:
 
 This scaffolding of the agent does not do anything at the moment other than parroting what you say. The components are as follows:
 
-## run
+`run`
 
 Run the agent on a given task
 
-## \_step
+#### \_step
 
 Perform a single step, which might include an answer or a tool call (Chapter 2)
 
-## \_execute\_action
+#### \_execute\_action
 
 Execute a single action using a tool (Chapter 5)
 
@@ -652,7 +652,7 @@ The code we explore in this book revolves around a single core entity: building 
 
 **TinyAgent/**
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 ```txt
 └── agent.py ← New (`TinyAgent` skeleton)
@@ -660,7 +660,7 @@ The code we explore in this book revolves around a single core entity: building 
 
 Likewise, as you go through each chapter, your TinyAgent might need some small updates, such as tracking the state of the agent. We have provided various tools that allow you to easily view these differences (or “diffs”) in the [illustrated-agents package](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents). We will first explore that in Chapter 2, along with arguably the most important component of an agent, its brain!
 
-## Summary
+#### Summary
 
 This first chapter serves as the scaffolding of this book. Consider it an overview of what an agent is and how it relates to every upcoming chapter, split up into two main parts.
 
@@ -672,7 +672,7 @@ In the next two chapters, we’ll cover the fundamentals of LLMs and reasoning L
 
 <small><span class="docvortex-page-footnote" data-block-type="page_footnote" style="color:#6b7280">1 Russell, Stuart and Peter Norvig, Artificial Intelligence: A Modern Approach, 4th ed. (Pearson, 2020). 2 [arXiv](https://arxiv.org) is an open access archive hosting millions of research papers on computer science and other topics. 3 Mitchell, Margaret et al. 2025. “Fully Autonomous AI Agents Should Not Be Developed.” arXiv, 2502.02649. 4 Gabriel, Iason et al. 2024. “The Ethics of Advanced AI Assistants.” arXiv,2404.16244.</span></small>
 
-## Chapter 2. Large Language Models
+### Chapter 2. Large Language Models
 
 As we saw in Chapter 1, the LLM powers agents to go from observations to actions. In Figure 2-1, we can see this general workflow. Here, we color-code the areas where the agent interacts with the user (on the left) and where the agent interacts with the environment (on the right).
 
@@ -706,13 +706,13 @@ Part 2 takes a significantly deeper dive into model internals and training techn
 
 If you’re primarily focused on building agents, feel free to proceed to the next chapter after reading Part 1—you’ll have everything you need. You can return to Part 2 when you’re ready to go deeper.
 
-# Part 1: What You Should Know About Large Language
+#### Part 1: What You Should Know About Large Language
 
-## Models
+#### Models
 
 Language models are systems trained to predict and generate text sequences. Their inputs and outputs are best understood initially as sequences of words, or more precisely, tokens—which can be words, parts of words, numbers, or punctuation.
 
-## Input and Output Tokens
+#### Input and Output Tokens
 
 We can see the perspective of an LLM’s inputs and outputs in Figure 2-3. The input text (which can be a query from the user or feedback from the environment) is first broken down into tokens, then presented to the language model. The language model generates the first token, then the next one, then the next, until its response is completed.
 
@@ -726,11 +726,11 @@ This one step of generating this output text is actually a loop where the model 
 
 Figure 2-4. The model generates “Flamingo” from the input tokens (step 1); that output token is appended to the input and the model generates the next token, “s” (step 2)
 
-## From Language Modeling to Powering Agents
+#### From Language Modeling to Powering Agents
 
 The LLMs that power agents start out as general language models, as previously discussed. This is done in the first training phase of a language model and creates what’s called a base language model. But for an LLM to be able to power an agent, it needs an additional set of capabilities to fit the expected role. LLM creators train LLMs in the subsequent phase of training, called post-training, to be able to parse inputs and generate outputs in a format that supports these expected capabilities.
 
-## System prompt
+#### System prompt
 
 Language models are most often deployed by one entity, say a company, to serve a set of users, say the employees of the company. The party that deploys the model needs a way to describe the expected behavior of the model in a way that takes precedence over what the end users ask of the model.
 
@@ -744,11 +744,11 @@ output. Shown here is a simplified format that looks like the OpenAI [Harmony fo
 
 Figure 2-5. A system prompt prepended to the user message shapes how the model will respond—here instructing it to “answer truthfully”—before the full input is passed to the LLM
 
-## Multi-turn conversations
+#### Multi-turn conversations
 
 Popular LLM systems like ChatGPT are modeled as a conversation between a user and an AI chatbot. This way, the LLM can keep track of a longer conversation and identify who said what in the history of the conversation. In Chapter 4, we’ll touch on this as being one way we give an LLM some form of memory to be able to recollect earlier messages in the conversation.
 
-## Tool use
+#### Tool use
 
 The conversation formats define a specific way for a language model to take an action. The LLM outputs a specific format, choosing a software function to invoke. The agentic software wrapper around the language model looks for these patterns and calls the functions that the LLM is trying to invoke. These functions are usually listed in the system prompt telling the LLM what actions are available to it.
 
@@ -762,7 +762,7 @@ Figure 2-6. The LLM responds to a user question by emitting a tool call (web\_se
 
 All of the input text we see in this figure is an example of the text that gets tokenized and sent to the LLM. And the output text is what the LLM generates one token at a time.
 
-## The TinyAgent
+#### The TinyAgent
 
 The LLM is the agent’s brain, and it’s the first thing we want to implement in your TinyAgent. To do so, we will need to consider which LLM to use, as there are hundreds of options depending on your hardware, use case, and the LLM’s capabilities. Newer models such as Gemma 4 have been trained to perform native reasoning and tool calling and have various
 
@@ -772,25 +772,25 @@ We decided to show you both! Throughout the book, we will demonstrate these capa
 
 As such, we choose two models to use throughout this book: one that cannot natively perform any reasoning or tool calling whatsoever (Gemma 3) and one that has been trained specifically to perform agentic tasks through reasoning and tool calling (Gemma 4). They both have various sizes, where bigger models tend to be stronger than smaller models. For Gemma 3, we opt for the 12-billion-parameter model ([Gemma 3 12B](https://oreil.ly/GTvvJ)), and for Gemma 4, we opt for the smaller model that has effectively 4 billion parameters ([Gemma 4 E4B](https://oreil.ly/zhw45)).
 
-## The large language model
+#### The large language model
 
 Before we start creating the main class for the brain, the LLM, we first explore a common way of interacting with LLMs, namely through the OpenAI-endpoint. It is a standardization of LLM inference that includes set fields, parameters, and responses so that you always get the same standardized format back. OpenAI, with the release of GPT 3.5 in 2022, set this standard for parsing an LLM’s response.
 
 This endpoint generally contains the following pieces of information:
 
-## base\_url
+#### base\_url
 
 The URL of your hosted LLM
 
-## api\_key
+#### api\_key
 
 The key for accessing your hosted LLM
 
-## model
+#### model
 
 The name of your LLM
 
-## messages
+#### messages
 
 The query to send to your LLM
 
@@ -874,9 +874,9 @@ For now, we are only interested in using the content of the model, as we want to
 
 In this LLM class, we’re going to query the OpenAI-compatible endpoint directly as we did before. However, we add a few functionalities to prepare you for later chapters, such as adding tools/reasoning and extracting them:
 
-## import json import urllib.request
+`import json import urllib.request`
 
-## class LLM:
+`class LLM:`
 
 **def** \_\_init\_\_(
 
@@ -884,7 +884,7 @@ self, model: str, base\_url: str = "http://localhost:11434/v1", api\_key: str = 
 
 ):
 
-## """Initialize the LLM with the given model."""
+`"""Initialize the LLM with the given model."""`
 
 self.model = model self.base\_url = base\_url self.api\_key = api\_key self.think = think
 
@@ -894,13 +894,13 @@ self.model = model self.base\_url = base\_url self.api\_key = api\_key self.thin
 
 }
 
-## # Tools and Reasoning
+`# Tools and Reasoning`
 
 **if** tools: body["tools"] = tools
 
 **if not** self.think: body["reasoning\_effort"] = "none"
 
-## # POST to the OpenAI-compatible /chat/completions endpoint
+#### # POST to the OpenAI-compatible /chat/completions endpoint
 
 request = urllib.request.Request(
 
@@ -914,7 +914,7 @@ f"{self.base\_url}/chat/completions", data=json.dumps(body).encode(), headers={
 
 data = json.loads(response.read())
 
-## # Extract message, tool\_call, and metadata
+#### # Extract message, tool\_call, and metadata
 
 message = data["choices"][0]["message"] tool\_calls = message.get("tool\_calls") tool\_call = tool\_calls[0] **if** tool\_calls **else None** metadata = {
 
@@ -956,7 +956,7 @@ reasoning=**None**, tool\_call=**None**, metadata={
 
 The Response object is going to be used throughout the TinyAgent so that we can easily access the output of the LLM. Before integrating it into the agent, let’s first explore how we can track the state of an agent.
 
-## A step and trajectory
+#### A step and trajectory
 
 Remember that we are creating an agentic harness and a vital component of any harness, is that you can easily debug what is happening during inference. An agent might run for several turns at a time and run into an incorrect tool usage. To easily debug that, we want to keep track of everything the model has done so far. To do so, we track each Step the agent has taken (including observation from the output of a tool):
 
@@ -1008,13 +1008,13 @@ step.answer = response.content
 
 self.runs[-1]["steps"].append(step)
 
-## Updating your TinyAgent
+#### Updating your TinyAgent
 
 Finally, you need to update the TinyAgent with only a few lines of code to add this brain (the LLM) to your agent. Note that we focus on only single-step agents for now, without any
 
 autonomy. This is behavior that will be added and explored in-depth in Chapter 6:
 
-## class TinyAgent:
+`class TinyAgent:`
 
 """A minimal, modular, and educational agent framework."""
 
@@ -1022,29 +1022,29 @@ autonomy. This is behavior that will be added and explored in-depth in Chapter 6
 
 self.llm = llm self.memory = **None** # Chapter 4: Add Memory self.tools = **None** # Chapter 5: Add Tools self.planner = **None** # Chapter 6: Add Planning
 
-## self.trajectory = Trajectory()
+`self.trajectory = Trajectory()`
 
 **def** run(self, task: str) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.trajectory.initialize(task) **return** self.\_step(task)
 
 **def** \_step(self, task: str) -> str:
 
-## """Perform a single step."""
+`"""Perform a single step."""`
 
 messages = [{"role": "user", "content": task}] response = self.llm.generate(messages) self.trajectory.add(response) **return** response.content
 
 **def** \_execute\_action(self, action: str) -> str | **None**:
 
-## """Execute a tool action."""
+`"""Execute a tool action."""`
 
 \# Placeholder - will be implemented in later chapters
 
 **return** f"Executed action: {action}"
 
-## HELPER FUNCTIONS
+#### HELPER FUNCTIONS
 
 As you progress through the chapters, you might add just a single line of code to TinyAgent. That becomes difficult to spot as the number of lines of code in TinyAgent grows. We prepared a number of helper functions in the [illustrated-agents package](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents) that will help you quickly see what (small) changes were made between two versions of, for example, TinyAgent. These are all added to the notebooks in the associated GitHub repository and are generally used like so:
 
@@ -1100,7 +1100,7 @@ thought='', action=**None**, observation=**None**, answer='2 + 2 is 4.', metadat
 
 Your “Agent” is still nothing more than the LLM and has no additional behavior/capabilities that we can showcase yet. For that, we need to add more modules, such as reasoning (Chapter 3), memory (Chapter 4), tools (Chapter 5), and planning (Chapter 6).
 
-## NOTE
+**NOTE**
 
 Trajectories can get unwieldy quickly when you have dozens of steps, tool calls, long reasoning, and more. We created a small helper utility that visualizes these components without seeming unwieldy. As always, these can be found in the notebook on the associated [GitHub repository](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents). The utility is called the TrajectoryViewer and is used at the end of each notebook:
 
@@ -1108,13 +1108,13 @@ Trajectories can get unwieldy quickly when you have dozens of steps, tool calls,
 
 There was a lot of code to explore but it was vital for creating this foundation of LLM, Response, Step, and Trajectory. These are things that are going to be used quite often to standardize behavior in your TinyAgent.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/** ├── agent.py ← Updated (Integrated the \`LLM\` into your \`TinyAgent\`) ├── llm.py ← New (An LLM wrapper for local or cloud models) └── trajectory.py ← New (Step and Trajectory tracking)
 
 Now that you have a working LLM and added it to your TinyAgent, let’s explore how these models are actually trained!
 
-## Training a Large Language Model
+#### Training a Large Language Model
 
 LLMs go through two major phases of training: pre-training and post-training (Figure 2-7). Pre-training is where they get their name from, because they are trained on a language processing task called language modeling.
 
@@ -1122,7 +1122,7 @@ LLMs go through two major phases of training: pre-training and post-training (Fi
 
 Figure 2-7. The two phases of LLM training: pre-training produces a base model, and post-training applies supervised finetuning (SFT) and reinforcement learning (RL) to produce the final model
 
-## Pre-training: language modeling
+#### Pre-training: language modeling
 
 Language modeling is the task of presenting a model with a sequence of words (or more precisely, tokens) and asking it to predict the next word that is most likely to appear. This phase requires vast amounts of data and it takes a major part of the computing done during the training process.
 
@@ -1134,7 +1134,7 @@ Figure 2-8. Pre-training as next-token prediction, where the model attempts to p
 
 At the start, the model under training would almost always guess incorrectly, which is part of the process. Now that we have its wrong prediction and the correct word, we plug them both in our loss calculation and update the weights of the model so that next time it has a better chance of making the right prediction. This is done billions of times and in the end results in a base model. The most famous and transformational of these is OpenAI’s GPT3, released in 2020. Since then, the later steps in the training process were widely adopted to lead to a model that requires less prompt engineering and behaves more in line with how people (and agent scaffolds) expect it to behave.
 
-## Post-training: supervised fine-tuning
+#### Post-training: supervised fine-tuning
 
 Base models have strong latent capabilities, including reasoning, summarization, translation, and code generation, that often require heavy prompt engineering to unlock. Post-training helps polish these model behaviors using a much smaller set of training examples.
 
@@ -1148,7 +1148,7 @@ Figure 2-9. SFT trains the model on prompt-completion pairs. The prompt tokens (
 
 The SFT training phase is essential, yet not enough to produce a cutting-edge model. It teaches the model to follow instructions, but it cannot fully capture human preferences about what makes a response genuinely helpful, accurate, or well-reasoned. The reinforcement learning step that follows is what pushes the model in that direction.
 
-## Post-training: reinforcement learning
+#### Post-training: reinforcement learning
 
 Notice how in SFT, we show the model what the desired output looks like. Reinforcement learning (RL) is a different training methodology that doesn’t require having a complete targeted response. Instead, we use methods that evaluate the quality of a model-generated response and update the model’s weights based on that quality score, called a reward.
 
@@ -1170,7 +1170,7 @@ Figure 2-11. With RLVR, correctness is determined automatically by verifiers rat
 
 We’ll dig deeper into RLVR and various types of verifiers at multiple points in the book.
 
-## The Group Relative Policy Optimization reinforcement learning algorithm
+#### The Group Relative Policy Optimization reinforcement learning algorithm
 
 To better grasp the intuitions behind RLVR, we can look at a more specific example for a model that solves math problems. Let’s say we have a set of math problems and the final correct answer for each of them. We want to train the model to solve them correctly and to print the answer in the format &lt;answer&gt;42&lt;/answer&gt;, if 42 was the answer to a specific problem, for example.
 
@@ -1192,11 +1192,11 @@ Figure 2-13. GRPO generates multiple responses to a single prompt, assigns rewar
 
 This concludes the main intuitions for model training we think are useful for builders of AI agents to know about how LLMs are trained. Next, we’ll take a closer look at the architecture of the neural network that this process trains.
 
-## The Transformer Architecture
+#### The Transformer Architecture
 
 Now that we’ve seen the inputs and outputs of the model and covered how the model gets trained, it’s time to look inside the trained model and get a sense of the inner workings. LLMs have predominantly been neural networks built in the Transformer decoder architecture since around 2020.
 
-## The tokenizer, Transformer blocks, and language modeling head
+#### The tokenizer, Transformer blocks, and language modeling head
 
 A Transformer decoder has three major components: a tokenizer, a stack of Transformer blocks, and a language modeling head (LM head). We see these components in Figure 2-14.
 
@@ -1232,7 +1232,7 @@ If you’ve played with the temperature setting of an LLM, then you have interac
 
 Figure 2-17. The decoding strategy selects a token from the probability distribution, where higher temperatures increase the chance of lower-probability tokens
 
-## Processing through the Transformer blocks
+#### Processing through the Transformer blocks
 
 A neural network processes inputs and produces an output in a forward pass. This means that the calculation flows sequentially through the various layers. This is exactly what happens with the Transformer blocks. First the first block starts processing, then it passes its results of processing to the next block, and so on. The final block passes its result to the LM head, and we proceed to decoding as we saw in the previous section.
 
@@ -1262,7 +1262,7 @@ Figure 2-20. Previous token calculations are cached so each subsequent generatio
 
 Optimizing for the kv-cache is a key responsibility for agent developers to increase the speed and reduce the cost of the agents they build. In Chapter 10, we cover some strategies used by developers of software engineering agents to optimize for this cache, reducing the latency and improving the economics of their agents.
 
-## Inside the Transformer block
+#### Inside the Transformer block
 
 We’ve seen how the input text is broken down into tokens. And we’ve also seen that each token has an associated static embedding vector in the model. The Transformer operates on these embedding vectors. The first Transformer block is presented with the embedding vectors associated with the tokens in the input text.
 
@@ -1280,7 +1280,7 @@ There are two major components inside a Transformer block: a self-attention laye
 
 Figure 2-22. Inside each Transformer block are a self-attention layer for gathering context and a feed-forward neural network for processing representations
 
-## The Transformer block: the feed-forward neural network
+#### The Transformer block: the feed-forward neural network
 
 Let’s first talk about the feed-forward neural network because it’s simpler, even though in the architecture it comes after self-attention. This layer does the heavy lifting in predicting the next token because the training process shapes its ability to predict the patterns encoded in the training dataset.
 
@@ -1306,7 +1306,7 @@ Figure 2-25. A mixture-of-experts feed-forward layer replaces a single large neu
 
 Let’s now turn to the other major component of the Transformer block.
 
-## The Transformer block: an overview of self-attention
+#### The Transformer block: an overview of self-attention
 
 Language encodes a lot of information in the order of words in a sequence and the context that a word is used in. A word such as bank can mean a financial institution or can mean a riverbank. We would only know which is meant by looking at the context where the word is used. The self-attention layer allows the Transformer to make these distinctions.
 
@@ -1330,11 +1330,11 @@ Figure 2-28. Self-attention operates in two steps: relevance scoring determines 
 
 Self-attention is one of the most resource-intensive operations in the Transformer. That’s why it’s commonly one of the areas most targeted for improvement. Now we’ll turn to the second half of this chapter, where we look at how self-attention is calculated and newer and more efficient forms of self-attention.
 
-# Part 2: A Deeper Dive Into Large Language Models
+#### Part 2: A Deeper Dive Into Large Language Models
 
 We’ll now switch gears and move into a collection of LLM-related concepts in more depth. Namely, we’ll build on what we’ve learned in the first half of the chapter on LLM architectures and training and take a closer look at self-attention, some of its more efficient variants, and MoE models.
 
-## How Self-Attention Works
+#### How Self-Attention Works
 
 Earlier in the chapter, we saw how self-attention allows the model to attend to previous tokens, thus enriching the representation of the token we’re currently processing, as shown in Figure 2-
 
@@ -1376,7 +1376,7 @@ Figure 2-33. The same self-attention calculation expressed in the form commonly 
 
 As we’ll see in the next section, there is one final operation after calculating attention this way.
 
-## KV-Caching Revisited
+#### KV-Caching Revisited
 
 What we’ve described so far are major components of self-attention as described in the
 
@@ -1394,11 +1394,11 @@ Figure 2-35. The KV cache stores keys and values from previous steps to avoid re
 
 Although such a KV cache can make inference much faster, it does require significantly more memory if all KV values are cached. For that, there are many different forms of attention created that attempt to reduce the calculations needed, which should therefore also reduce the KV cache that needs to be maintained.
 
-## More Efficient Self-Attention
+#### More Efficient Self-Attention
 
 Variants of attention mechanisms have since been developed to alleviate the memory issue of the KV cache and optimize the attention calculations. Popular techniques include Grouped-Query Attention and FlashAttention.<sup>1</sup> More recently, however, DeepSeek introduced two attention mechanisms that showed tremendous improvements in the efficiency of attention calculations, namely Multi-head Latent Attention (MLA) and DeepSeek Sparse Attention (DSA).
 
-## Multi-head Latent Attention
+#### Multi-head Latent Attention
 
 A major step in making the KV-cache more memory efficient is through MLA, first used in DeepSeek-V2 and popularized by DeepSeek-R1.<sup>2,3</sup> MLA is a variant of Multi-head Attention, which maintains separate Q, K, and V projection matrices for each attention head, producing a different Q, K, and V matrix per head. MLA uses low-rank joint compression of the keys and values to reduce the KV cache during inference. At its core, it compresses the keys and values into a smaller latent representation that is cached in place of the full K and V. In practice, this compressed cache is often combined with quantization (reducing the numerical precision of stored values) for additional memory savings.
 
@@ -1416,7 +1416,7 @@ As such, MLA is essentially Multi-head Attention but with a compressed KV cache 
 
 Figure 2-37. Four approaches to attention: MHA uses full K and V; GQA and MQA reduce K and V directly; MLA caches compressed latent KV
 
-## DeepSeek Sparse Attention
+#### DeepSeek Sparse Attention
 
 The next step in making MLA more efficient was first introduced in DeepSeek-V3.2. This new attention mechanism, called DeepSeek Sparse Attention (DSA), is instantiated under MLA and is an additional module to more efficiently select the tokens to attend to.<sup>4</sup> It has two main components, a lightning indexer and a Top-K Selector. The lightning indexer determines how relevant each preceding token is to the current query. For that, it uses the Q/K values that both have RoPE applied to them. Likewise, it takes in a scalar weight parameter w that helps the lightning indexer make better decisions about which tokens to select for the full attention mechanism. The output of the lightning indexer is scores fed to the Top-K Selector, which in turn retrieves only the KV entries that correspond to the Top-K index scores. As a result, the attention output is computed through the query token and a subset of KV entries. This full procedure is shown in Figure 2-38.
 
@@ -1428,15 +1428,15 @@ Together, the Lightning Indexer and Top-K Selector reduce the number of tokens t
 
 Note that since MLA is used, there is already a significant memory benefit due to the compression of the KV-cache. In their construction of MLA, instead of using MHA as the core attention mechanism, MQA was used. The authors mentioned optimizing for computational efficiency, which is true for MQA, considering it uses fewer keys and values than MHA.
 
-## Mixture of Experts
+#### Mixture of Experts
 
 MoE is a technique that is becoming more mainstream to create more efficient LLMs. MoE uses several submodels or “experts” to improve the quality and efficiency of LLMs. There are two main components of an MoE:
 
-## Experts
+#### Experts
 
 Each feed-forward neural network in an LLM is replaced by a set of “experts.”
 
-## Router or gate network
+#### Router or gate network
 
 Determines which tokens are sent to which experts.
 
@@ -1486,7 +1486,7 @@ given time. As Figure 2-44 shows, all parameters that a MoE model has need to be
 
 ![](images/page_115_image_0.jpg)
 
-## Figure 2-44. In an MoE model, all experts must be loaded into memory, but only an active subset is used per forward pass
+**Figure 2-44. In an MoE model, all experts must be loaded into memory, but only an active subset is used per forward pass**
 
 [Most recent models tend to use MoE layers, such as](https://oreil.ly/tRnEn) OpenAI’s GPT-OSS [and NVIDIA’s Nemotron 3. Often, you’ll see models like Qwen3-30B-A3B that put the number of spars](https://oreil.ly/tRnEn)e parameters (30 billion) and active parameters (3 billion) in their name.8 As such, even though 30 billion parameters need to be loaded in memory, only 3 billion are used, which makes it much faster for inference.
 
@@ -1521,7 +1521,7 @@ Table 2-1. Open-weight LLMs and their MoE
 | Nano-30B- |  |  |  |  |
 | A3B |  |  |  |  |
 
-## Summary
+#### Summary
 
 This chapter covered the engine that powers every agent in this book: the LLM. We structured the chapter in two parts because the depth of understanding needed depends on what you’re trying to do.
 
@@ -1547,15 +1547,15 @@ In the next chapter, we turn to reasoning LLMs, the class of models that has res
 
 6 Lepikhin, Dmitry et al. 2020. “Gshard: Scaling Giant Models with Conditional Computation and Automatic Sharding,”
 
-## International Conference on Learning Representations, poster.
+International Conference on Learning Representations, poster.
 
 7 Shazeer, Noam et al. 2017. “Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer,”
 
-## International Conference on Learning Representations, poster.
+International Conference on Learning Representations, poster.
 
 8 Yang, An et al. 2025. “Qwen3 Technical Report,” arXiv, 2505.09388.
 
-## Chapter 3. Reasoning Large Language Models
+### Chapter 3. Reasoning Large Language Models
 
 LLMs such as [DeepSeek-R1](https://oreil.ly/7kt3A), [OpenAI GPT-5](https://openai.com/gpt-5), and [Google Gemini](https://oreil.ly/jVUbU) are prime examples of how LLMs can be scaled to new heights through reasoning frameworks. Reasoning in LLMs attempts to mimic human thinking by generating thoughts through tokens before giving a final answer. As shown in Figure 3-1, these tokens explain LLMs’ chain-of-thought and allow reasoning LLMs to break down a problem into smaller steps (often called reasoning steps or thought processes).
 
@@ -1587,17 +1587,17 @@ Figure 3-3. Reasoning LLMs are a vital component for enabling advanced planning 
 
 In this chapter, we uncover the history of reasoning LLMs through an important paradigm shift from training to inference and explore various methods for creating reasoning LLMs. We will also introduce coding examples for enabling and improving reasoning behavior for the section “Search Against Verifiers”. Note that there will be no changes to the TinyAgent because this chapter demonstrates reasoning behavior.
 
-## NOTE
+**NOTE**
 
 Many terms in this chapter normally appear in abbreviated form. To prevent confusion, we have spelled them out in this chapter, with the acronyms included in parentheses in the first instance. We have also included a glossary of key terms and acronyms in the [book’s repository](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents).
 
-## The Paradigm Shift from Train-Time Compute to Test-Time
+#### The Paradigm Shift from Train-Time Compute to Test-Time
 
-## Compute
+#### Compute
 
 Before we explore reasoning LLMs in more detail, it’s important to discover why there is such a big focus on them currently. This relates to a fundamental shift that has changed our focus from scaling train-time compute to test-time compute.
 
-## Train-Time Compute Versus Test-Time Compute
+#### Train-Time Compute Versus Test-Time Compute
 
 To improve the performance of LLMs during pre-training, developers used to focus on three main factors (see Figure 3-4):
 
@@ -1661,7 +1661,7 @@ Figure 3-10. The switch from train-time compute to test-time is a focus toward i
 
 The question remains: “Why has there been a paradigm shift from scaling train-time compute to test-time compute?” Let’s look at scaling laws to answer this question.
 
-## Scaling Laws
+#### Scaling Laws
 
 The relationship between a model’s scale (e.g., compute, dataset size, and parameter counts) and its performance is described by scaling laws. They often take the form of power laws, where increasing one variable (e.g., compute) leads to a proportional change in another (e.g., performance).
 
@@ -1721,21 +1721,21 @@ balance training with inference.
 
 Figure 3-16. Each diagonal line represents a fixed performance that can be achieved by balancing train-time and test-time compute
 
-## NOTE
+**NOTE**
 
 Test-time compute doesn’t necessarily mean scaling-only thinking; it refers to scaling time and compute spent on inference. Instead of thinking longer, we could also generate many different answers and vote on the best one. By creating more answers, we could likewise scale time to run inference, and stabilize and improve on the output.
 
-## Categories of Test-Time Compute
+#### Categories of Test-Time Compute
 
 Throughout this chapter, we’ll explore methodologies in scaling test-time compute with a focus on extending and improving the thinking processes of LLMs. There are many methods for scaling test-time compute, such as search-based techniques, reward modeling, self-improvement, and more.6
 
 To keep things manageable, these can also be put into the following two categories that we will use throughout this chapter:<sup>7</sup>
 
-## Search against verifiers
+#### Search against verifiers
 
 Sampling generations and selecting the best answer
 
-## Modifying proposal distribution
+#### Modifying proposal distribution
 
 Trained “thinking” process
 
@@ -1755,7 +1755,7 @@ Due to its focus on sampling generations, search against verifiers is output-foc
 
 Figure 3-18. Modifying proposal distribution (left) is typically achieved by training the model, which represents learned behavior. Search against verifiers (right) is typically achieved by generating many outputs, scoring using a reward model (verifier), and choosing the best output.
 
-## Reward Models
+#### Reward Models
 
 Reward models are used to score the LLM-generated reasoning traces and answers. They can be many things but are generally (fine-tuned) LLMs or rule-based systems. LLMs can be used to judge the reasoning traces, whereas rule-based systems, like unit tests, can be used to test the output.
 
@@ -1789,7 +1789,7 @@ Figure 3-21. Reasoning steps can each be judged by a reward model
 
 How these scores are then used to judge the quality of the answer or select the best answer depends on the specific category of test-time compute.
 
-## Prompt Engineering
+#### Prompt Engineering
 
 In some of our previous examples, non-reasoning LLMs were assumed to be able to output reasoning traces (thoughts). This was especially true of techniques in search against verifiers that sample many reasoning traces and answers before selecting the best one.
 
@@ -1805,9 +1805,9 @@ Figure 3-22. An example of one-shot learning where a single example is given to 
 
 We can use the LLM we created in Chapter 2 to demonstrate the behavior. Let’s first load in the LLM:
 
-## from illustrated\_agents.chapters.ch2 import LLM
+#### from illustrated\_agents.chapters.ch2 import LLM
 
-## # Gemma 3 12B (no native thinking or tool calling)
+#### # Gemma 3 12B (no native thinking or tool calling)
 
 ![](images/page_144_equation_3.jpg)
 
@@ -1815,15 +1815,15 @@ Note that we set the temperature to 1 as that will allow us to generate differen
 
 After doing so, let’s give the LLM a riddle and ask it to be concise in its answer as an example. As discussed, this is a form of few-shot learning where you give examples of what you want the answer to the interaction to be:
 
-## # Example of one-shot prompting
+#### # Example of one-shot prompting
 
 prompt\_example = "I saw 6 flamingos. 2 flew away. 1 hid behind a tree. How many can I see? Be concise." prompt\_answer = "3"
 
-## # The query we want to ask the model
+#### # The query we want to ask the model
 
 query = "I saw 9 penguins. 2 slid in the water and disappeared from sight while 4 waddled up from the shore. How many can I see?"
 
-## # Messages
+#### # Messages
 
 messages = [
 
@@ -1831,13 +1831,13 @@ messages = [
 
 ]
 
-## # Generate response
+#### # Generate response
 
 ![](images/page_144_equation_15.jpg)
 
 This gives us:
 
-## Response(content='7\n', reasoning=None, tool\_call=None,
+#### Response(content='7\n', reasoning=None, tool\_call=None,
 
 metadata={'model': 'gemma3:12b', 'prompt\_tokens': 82, 'completion\_tokens': 3}
 
@@ -1847,7 +1847,7 @@ Note how it got the answer wrong! Without any extensive reasoning, the LLM direc
 
 Instead of using a concise answer, let’s give the LLM a more thorough one that mimics the type of reasoning we would like to see:
 
-## pprompt\_example = "I saw 6 flamingos. 2 flew away. 1 hid behind a tree. How many can I see?"
+#### pprompt\_example = "I saw 6 flamingos. 2 flew away. 1 hid behind a tree. How many can I see?"
 
 ```python
 prompt_answer = "You saw 6 flamingos 2 flew away. 6 - 2 = 4.
@@ -1877,7 +1877,7 @@ This is the correct answer! Just by giving the model a couple of examples on how
 
 This process can be further simplified by foregoing any examples of reasoning steps and instead 9 This is a form of zero-shot prompting where no simply stating: “Let’s think step-by-step.” examples are used that has a chance of working with some models.
 
-## NOTE
+**NOTE**
 
 Zero-shot prompting tends to perform worse than one-shot prompting, which tends to perform worse than few-shot prompting. Although providing examples helps guide the model, it can still achieve similar behavior without them.
 
@@ -1919,7 +1919,7 @@ We’ll use this idea of zero-shot Chain-of-Thought more in Chapter 6, where we 
 
 A test-time compute category that relies heavily on Chain-of-Thought-like prompting is search against verifiers. By sampling many reasoning traces through Chain-of-Thought, much of its instability can be prevented.
 
-## Search Against Verifiers
+#### Search Against Verifiers
 
 Search against verifiers refers to a family of techniques that involve generating multiple candidate answers or reasoning traces and then evaluating them to choose the best answer. The scorer is typically referred to as the reward model (RM), also called the verifier. However, as we will explore in the first example, not all of these techniques have to use a reward model.
 
@@ -1947,7 +1947,7 @@ Figure 3-24. A higher temperature has a higher likelihood of the LLM generating 
 
 A major advantage of using verifiers is that there is no need to retrain or fine-tune the LLM that you use for answering the question. Likewise, you can easily scale the test-time compute up by sampling more answers or restricting it by sampling fewer.
 
-## Self-Consistency
+#### Self-Consistency
 
 One of the first methods for search against verifiers is called self-consistency and actually does not use a reward model or verifier.10 <sub>Instead</sub>, it samples a user-defined number of answers and performs a majority vote to select the most frequent answer (Figure 3-25).
 
@@ -1959,47 +1959,47 @@ To generate many different reasoning traces and answers, a high temperature is u
 
 Let’s explore how we would do this in practice. We use a seating puzzle that the model has to reason through. The model is queried 10 times and each time can generate a different reasoning trace and answer. We ask the model to put its answer after “Answer:” so we can easily separate the answer from the reasoning. The answers are then counted:
 
-## from collections import Counter
+`from collections import Counter`
 
-## answers = [] for \_ in range(10):
+#### answers = [] for \_ in range(10):
 
 query = """Six friends (Maarten, Ilse, Sarah, Jor, Irene, and Chris) are sitting in a row.
 
-## - Sarah is in seat 3. - Chris is sitting at one of the ends of the row. - Jor is sitting immediately to the right of Chris.
+- Sarah is in seat 3. - Chris is sitting at one of the ends of the row. - Jor is sitting immediately to the right of Chris.
 
 \- Ilse is sitting exactly in the middle of Sarah and Maarten. - Irene is not sitting next to Sarah. - Maarten is sitting somewhere to the left of Irene.
 
-## In which seat is Maarten sitting?
+#### In which seat is Maarten sitting?
 
 Let's think step by step and give back your answer only after 'Answer:'. """
 
 \# Generate response messages = [{"role": "user", "content": query},] response = llm.generate(messages) answer = response.content.split("Answer:")[-1].replace("**\n**", "").strip() answers.append(answer)
 
-## Counter(answers)
+#### Counter(answers)
 
 This gives us:
 
-## Counter({'5': 4, '1': 3, '4': 1, '2': 2})
+#### Counter({'5': 4, '1': 3, '4': 1, '2': 2})
 
 The most common answer is 5 (which is correct). However, in some runs the model has produced the incorrect answer. By rerunning the model several times, we increase the likelihood that the model gets the answer correct.
 
-## NOTE
+**NOTE**
 
 Self-consistency works surprisingly well, considering that it selects the most frequent answer and not necessarily the best answer. As it turns out, sampling over many answers reduces the chance of selecting an infrequent and potentially incorrect answer. However, for very complex tasks that the LLM seldom gets correct, self-consistency is unlikely to improve the output.
 
 The previous code example illustrates this nicely because it is right on the edge of what the model knows. In our experiments, the model tends to lean toward the correct answer (5) but sometimes might produce too many incorrect answers. Since we have a temperature of 1, the results will be different each time you run the model.
 
-## Best-of-N Samples
+#### Best-of-N Samples
 
 A common and straightforward method for using a verifier is called Best-of-N samples.11 <sub>In</sub> this method, the LLM generates N candidate answers, typically using a high or varying temperature to encourage diversity. Then, a verifier evaluates each answer and selects the highest-scoring one.
 
 There are two main forms of Best-of-N samples, using:
 
-## Outcome Reward Models (ORM)
+#### Outcome Reward Models (ORM)
 
 Only the answers are scored using a verifier (e.g., LLM, unit tests, compiler) and the highest scoring answer is chosen.
 
-## Process Reward Models (PRM)
+#### Process Reward Models (PRM)
 
 Only the processes (thoughts) are scored using verifiers. When there are multiple reasoning traces for a given question, each trace is scored and averaged. The answer that has traces with the highest scores is selected.
 
@@ -2023,19 +2023,19 @@ test\_cases = [
 
 **def** verify(answer):
 
-## try:
+`try:`
 
-## # Extract the function
+#### # Extract the function
 
 ![](images/page_154_equation_8.jpg)
 
-## # Evaluate the function on test cases
+#### # Evaluate the function on test cases
 
 score = sum(fn(inp) == expected **for** inp, expected **in** test\_cases) / len (test\_cases)
 
-## return score except Exception:
+`return score except Exception:`
 
-## # Return 0 if the code is not valid Python
+#### # Return 0 if the code is not valid Python
 
 **return** 0.0
 
@@ -2043,7 +2043,7 @@ Using those test cases, we can run a similar loop as we did with the self-consis
 
 responses = [] **for** \_ **in** range(10):
 
-## # The query we want to ask the model
+#### # The query we want to ask the model
 
 query = """Write a Python function \`roman\_to\_int(s)\` that converts a Roman numeral
 
@@ -2059,21 +2059,21 @@ like "IIII" or "VV").
 
 Give only the function definition, no explanation or markdown formatting."""
 
-## # Generate response
+#### # Generate response
 
 response = llm.generate([{"role": "user", "content": query}])
 
-## # Verify the response and compute a score
+#### # Verify the response and compute a score
 
 score = verify(response.content)
 
-## # Store the response and its score
+#### # Store the response and its score
 
 responses.append((response.content, score))
 
 \# Get highest score and the corresponding answer best\_answer, best\_score = max(responses, key=**lambda** x: x[1])
 
-## # Show all scores
+#### # Show all scores
 
 [response[1] **for** response **in** responses]
 
@@ -2091,7 +2091,7 @@ The great thing about the Best-of-N samples method is that it allows for a wide 
 
 Figure 3-27. Weighted Best-of-N samples add a Process Reward Model (PRM) to judge each output
 
-## Modifying Proposal Distribution
+#### Modifying Proposal Distribution
 
 The second category of scaling test-time compute is called modifying proposal distribution and is a popular method of creating reasoning LLMs. Instead of searching for the correct reasoning steps with verifiers (output-focused), the model is trained to demonstrate advanced reasoning steps (input-focused). Remember that both the Process Reward Model and the Outcome Reward Model focus on the output generated by the LLM, the reasoning traces, and the final answer, respectively.
 
@@ -2115,23 +2115,23 @@ Figure 3-30. Modifying the proposal distribution is essentially reranking the to
 
 We can achieve modifying or reranking this distribution by training the LLM. Two common methods of training are:
 
-## Supervised fine-tuning (SFT)
+#### Supervised fine-tuning (SFT)
 
 Reasoning behavior is mimicked through supervised fine-tuning, where the LLM is asked to reproduce pre-defined reasoning traces. The model learns to approximate the reasoning patterns present in the training data.
 
-## Reinforcement learning (RL)
+#### Reinforcement learning (RL)
 
 The LLM discovers reasoning itself through a reward system. During training, the LLM discovers good reasoning strategies by being rewarded for generating high-quality responses.
 
 In other words, supervised fine-tuning stabilizes the model outputs by serving as a memory process to uncover learned reasoning behavior, while reinforcement learning enables self-learning and generalization.
 
-## Supervised Fine-Tuning
+#### Supervised Fine-Tuning
 
 The most straightforward method for enabling reasoning behavior in LLMs is to apply supervised fine-tuning. Similar to what we saw in Chapter 2, the model is exposed to triplet-like data, which contains the user’s query, a reasoning trace, and an answer.
 
 Although using supervised fine-tuning is quite straightforward, collecting these large amounts of reasoning traces is quite difficult, as they generally have to be manually created by potentially labeling hundreds of thousands of samples.
 
-## Flan-PaLM
+#### Flan-PaLM
 
 An early example of using supervised fine-tuning on Chain-of-Thought-like data was the Flan-PaLM paper.<sup>12</sup> Chung et al.’s main method of fine-tuning is called Flan (Fine-tuning language models; not to be confused with the FLAN models),13 <sub>in</sub> which a variety of instruction templates are used on more than 1,800 tasks to fine-tune LLMs.
 
@@ -2155,7 +2155,7 @@ This is an early example of enforcing reasoning in LLMs through supervised fine-
 
 Instead, let us explore supervised fine-tuning variants that purely focus on instilling reasoning.
 
-## s1: Simple test-time scaling
+#### s1: Simple test-time scaling
 
 Since Flan-PaLM, reasoning in LLMs has gained more traction. However, creating reasoning data is quite difficult as it typically requires human annotators for large amounts of query/answer pairs. Training data can easily reach hundreds of thousands of examples, and adding reasoning traces to each can become costly.
 
@@ -2183,11 +2183,11 @@ Figure 3-33. Continuing the generation allows for more reasoning, which in turn 
 
 Going back to OpenAI’s experiment, the s1 paper showed similar results in scaling test-time compute; more test-time compute resulted in a better performance.
 
-## Reinforcement Learning
+#### Reinforcement Learning
 
 In Chapter 2, we saw how RLVR uses verifiable rewards to update model weights and met GRPO as the algorithm DeepSeek used. Here we’ll see what that looks like in practice and how it produces reasoning behavior as an emergent property.
 
-## Reasoning with DeepSeek-R1 Zero
+#### Reasoning with DeepSeek-R1 Zero
 
 A key stepping stone to DeepSeek-R1 was an experimental variant called DeepSeek-R1-Zero. It began with the DeepSeek-V3-Base model, but instead of applying supervised fine-tuning on large reasoning datasets, the authors relied solely on reinforcement learning to enable reasoning behavior.
 
@@ -2219,7 +2219,7 @@ The model, however, still had a significant drawback. By skipping over supervise
 
 This is an interesting perspective because they assumed that any reasoning trace should also be readable by users and not merely used to improve its own output. There is something to say for reasoning that is not comprehensible by users, such as reasoning in latent space, but we’ll get to this later in this chapter.
 
-## DeepSeek-R1
+#### DeepSeek-R1
 
 Using the lessons learned from DeepSeek-R1-Zero, the authors come up with the following five training steps to create DeepSeek-R1:<sup>16</sup>
 
@@ -2273,17 +2273,17 @@ This resulted in the final DeepSeek-R1 model. Interestingly, the first three ste
 
 In sum, DeepSeek-R1 is created through first using supervised fine-tuning on DeepSeek-V3- Base and then applying GRPO with format, accuracy, and preference rewards.
 
-## Native Reasoning
+#### Native Reasoning
 
 We have explored various techniques in supervised fine-tuning and reinforcement learning. However, after the model has learned to reason, how do you then actually use it? We covered an important part of that during the fine-tuning examples and in Chapter 2, namely the chat template.
 
 Let’s illustrate this with the Gemma 4 E4B model. Its chat template (when you don’t consider any tool usage) uses, among others, the following special tokens:
 
-## &lt;bos&gt;
+#### &lt;bos&gt;
 
 Signals the beginning of the sequence.
 
-## <|turn>system
+#### <|turn>system
 
 The start of a system prompt.
 
@@ -2295,7 +2295,7 @@ The start of the user turn.
 
 The start of the model’s turn.
 
-## &lt;turn|&gt;
+#### &lt;turn|&gt;
 
 Signals the end of a turn.
 
@@ -2329,7 +2329,7 @@ You are a helpful assistant&lt;turn|&gt;
 
 ![](images/page_173_equation_5.jpg)
 
-## I saw 6 flamingos. 2 flew away. 1 hid behind a tree. How many can I see? &lt;turn|&gt; <|turn>model
+#### I saw 6 flamingos. 2 flew away. 1 hid behind a tree. How many can I see? &lt;turn|&gt; <|turn>model
 
 The model would then respond with a structure like so:
 
@@ -2337,25 +2337,25 @@ The model would then respond with a structure like so:
 
 As such, any training and fine-tuning that we saw before can now be enabled by the prompt template of that specific model. Instead of needing to use “tricks” like Chain-of-Thought, the model was trained on Chain-of-Thought examples instead.
 
-## Emerging Directions in Reasoning Research
+#### Emerging Directions in Reasoning Research
 
 Reasoning in LLMs has started to advance beyond text-only reasoning, now using new modalities, improved architectures, and more abstract ways of representing information.
 
 In this section, we look at three key areas pushing LLM reasoning forward:
 
-## Reasoning in multi-modal LLMs
+#### Reasoning in multi-modal LLMs
 
 Reasoning LLMs learn to reason with modalities other than text, like images, audio, and video
 
-## Efficient reasoning
+#### Efficient reasoning
 
 Focuses on improving reasoning while using less computation
 
-## Reasoning in latent space
+#### Reasoning in latent space
 
 Models think in compressed, abstract forms and often non-textual forms to reach deeper insights
 
-## Reasoning in Multi-Modal LLMs
+#### Reasoning in Multi-Modal LLMs
 
 The LLMs serving as the main brains of agentic systems do not only need to reason about text. They may need to think about the best way to design a website or interpret what is happening in a given picture. This requires reasoning in ways that differ from textual inputs as more modalities might be processed. As we will discuss in Chapter 9, there are many methods for making LLMs multi-modal, which often naturally extend them to include reasoning behavior. However, without any reasoning grounding, performance on multi-modal reasoning tasks is usually worse.
 
@@ -2375,15 +2375,15 @@ Figure 3-43. Llava-Chain-of-Thought was trained using generated data
 
 Following this two-step supervised fine-tuning approach is Reason-RFT, a reinforcement finetuning approach for visual reasoning that follows the two-step approach of DeepSeek-R1 quite closely. Its two-step approach is meant to go from a base vision LLM to a reasoning vision LLM. The first step is supervised fine-tuning with Chain-of-Thought that activates the reasoning capabilities of the vision LLM. The second step uses reinforcement learning to further generalize the learned reasoning capabilities. Compared to DeepSeek-R1, which included coding-based accuracy rewards, Reason-RFT focuses on three types of rewards (Figure 3-44):
 
-## Mathematical
+#### Mathematical
 
 Scores numerical answers and gives larger scores for exact matches and lower scores for small errors
 
-## Function-based
+#### Function-based
 
 Compares predicted and target transformation steps, rewarding exact, partial, and functiononly matches with different weights, e.g., rotate(cube, 90°) versus rotate(cube, 45°)
 
-## Discrete-valued
+#### Discrete-valued
 
 Uses binary scoring for categorical or integer answers, giving credit only for exact matches
 
@@ -2393,7 +2393,7 @@ Figure 3-44. A two-step approach of supervised fine-tuning using the reasoning t
 
 As such, enabling reasoning in multi-modal LLMs is much like in text-only LLMs, but the types of Chain-of-Thought data need to be adapted for the multi-modal use cases. Often, existing Chain-of-Thought data is for text-only inputs and not multi-modal inputs.
 
-## Efficient Reasoning
+#### Efficient Reasoning
 
 Scaling test-time compute can significantly improve performance and has been a main focus of scaling LLMs. However, it can be quite expensive to calculate these additional thousands of tokens or to explore multiple solutions and reasoning paths. Consequently, there has been a growing interest in strategies that achieve similar gains but through more select reasoning and adaptive computation. Typically, this involves reducing the length of the reasoning trace. A nice example is the ever-increasing length of reasoning we explored in DeepSeek-R1. If left without any additional constraints, reasoning LLMs might learn to create unnecessarily large reasoning traces during reinforcement learning.
 
@@ -2427,7 +2427,7 @@ Many such methods include a length reward. Kimi k1.5, a closed-sourced multi-mod
 
 Some models attempt to go in a different direction to control the length of reasoning and implement an on/off switch for reasoning that can either fully disable or enable reasoning. A great example is the Qwen3 family of models, which, during their release in [April 2025](https://oreil.ly/7csxg), were known to be state-of-the-art for their sizes.<sup>21</sup> They introduced special tokens for thinking mode (/think) and non-thinking mode (/no\_think), where each is trained respectively with and without Chain-of-Thought data. This is also called hybrid reasoning, where thinking mode uses additional reasoning, whereas no reasoning is used for the non-thinking mode, which will only provide the answer, as was the case with traditional LLMs. Think of it as essentially turning thinking off and on.
 
-## Reasoning in Latent Space
+#### Reasoning in Latent Space
 
 Chain-of-Thought, as we explored thus far, has been explicit. It’s like we are listening to someone work through a problem out loud. The reasoning LLM “talks to itself” in tokens so we can trace its logic. However, it’s not like we are always making our thoughts explicit; we often internalize our thinking processes. An upcoming and interesting take on reasoning is to make the explicit Chain-of-Thought of LLMs internal via latent space reasoning. Here, the explicit Chainof-Thought steps are replaced by hidden representations. Instead of producing visible reasoning steps, the model thinks entirely in its “mind’s eye,” its latent space. So instead of producing these long reasoning traces, the model will skip straight from the question to the answer and perform all of its reasoning without us being able to see it.
 
@@ -2451,7 +2451,7 @@ Figure 3-50. CODI’s process of training a teacher and student LLM for implicit
 
 Latent space reasoning is a relatively new field, and new technologies are seemingly being released daily. One interesting perspective is how to balance the implicit and explicit Chain-of-Thought-like behavior of an LLM, given what users might want to see. There is a big advantage to actually seeing how a model reasons, as it will make debugging much easier. However, reasoning in latent space can be a more efficient process and does not limit the LLM to textbased reasoning. Imagine the LLM not reasoning in text but in symbolic language instead, or perhaps purely in latent space through mathematical equations.
 
-## Summary
+#### Summary
 
 In this chapter, we explored how LLMs could develop advanced reasoning. We first covered the paradigm from a focus on train-time compute to test-time compute, of which scaling reasoning is an important component. Reasoning is often shown as either short or long Chain-of-Thought traces. We covered two broad categories for scaling test-time compute. The first, search against [verifiers, involved expanding the output of LLMs dynamically through methods such as self-consistency and](https://oreil.ly/BJB2Z) Best-of-N samples[. The second, modifying the proposal distribution, typicall](https://oreil.ly/BJB2Z)y involves training or fine-tuning an LLM to demonstrate advanced reasoning traces. We covered two categories of modifying the proposal distribution, namely supervised fine-tuning (e.g., Flan-PaLM, s1) and reinforcement learning (e.g., DeepSeek-R1 Zero, DeepSeek-R1). We ended the chapter by exploring upcoming fields in reasoning LLMs, including reasoning in latent space, making reasoning more efficient, and methods for multi-modal reasoning. In the next three chapters, we start from reasoning LLMs and iteratively give them more capabilities until they reach the state of being called an agent. In Chapter 4, we explore methods to give them memory and track the actions they have taken. In Chapter 5, we show how to give the tools to use and what best practices are for doing so. In Chapter 6, everything comes together where advanced reasoning is used to create plans for agents and reflect to them; reasoning LLMs are especially important here.
 
@@ -2471,17 +2471,17 @@ In this chapter, we explored how LLMs could develop advanced reasoning. We first
 
 8 Wei, Jason et al. 2022. “Chain-of-Thought Prompting Elicits Reasoning in Large Language Models,” NIPS ’22:
 
-## Proceedings of the 36th International Conference on Neural Information Processing Systems, 24824-24837.
+Proceedings of the 36th International Conference on Neural Information Processing Systems, 24824-24837.
 
 9 Kojima, Takeshi et al. 2022. “Large Language Models Are Zero-Shot Reasoners,” NIPS ’22: Proceedings of the 36th
 
-## International Conference on Neural Information Processing Systems: 22199-22213.
+International Conference on Neural Information Processing Systems: 22199-22213.
 
 10 Wang, Xuezhi et al. 2022. “Self-Consistency Improves Chain of Thought Reasoning in Language Models,” arXiv, 2203.11171.
 
 11 Lightman, Hunter et al. 2023. “Let’s Verify Step by Step,” The Twelfth International Conference on Learning
 
-## Representations.
+#### Representations.
 
 12 Chung, Hyung Won et al. 2024. “Scaling Instruction-Finetuned Language Models,” Journal of Machine Learning Research, 25(70): 1-53.
 
@@ -2489,7 +2489,7 @@ In this chapter, we explored how LLMs could develop advanced reasoning. We first
 
 14 Muennighoff, Niklas et al. 2025. “s1: Simple Test-Time Scaling,” Proceedings of the 2025 Conference on Empirical
 
-## Methods in Natural Language Processing.
+#### Methods in Natural Language Processing.
 
 15 Yang, An et al. 2025. “Qwen3 Technical Report,” arXiv, 2505.09388.
 
@@ -2509,7 +2509,7 @@ In this chapter, we explored how LLMs could develop advanced reasoning. We first
 
 23 Shen, Zhenyi 2025. “CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation,” arXiv, 2502.21074.
 
-## Chapter 4. Memory
+### Chapter 4. Memory
 
 Among all the added modules to the augmented LLM, memory is a key component needed to go from an LLM to an agent. By themselves, LLMs are forgetful entities; they do not remember past conversations, nor do they have access to all actions they have taken. If you were to locally load up an LLM and ask it to remember your name, it can’t—not without explicitly giving it memory. In contrast, the interactions that you might have with hosted LLMs, like ChatGPT and Claude, are not regular LLMs. Rather, they are LLMs augmented with modules like memory and tools. Figure 4-1 illustrates this forgetfulness well, as it demonstrates the interaction you might have with a regular LLM. As such, LLMs are stateless, and information is not persisted across calls.
 
@@ -2535,7 +2535,7 @@ Throughout this chapter, we’ll explore many types of memory modules, ranging f
 
 Figure 4-3. Without memory, tool usage and planning would not be possible. Both require memory modules to track behavior over long traces.
 
-## Types of Memory
+#### Types of Memory
 
 Memory for LLMs tends to follow human memory types, as the agents that we attempt to create are often modeled after human behavior. Instead of going through all forms of human memory types, of which there are many, the “Cognitive Architectures for Language Agents” paper describes four types of external memory that we often see in agents, working memory for shortterm use, and three variants of long-term memory: episodic, semantic, and procedural memory.<sup>1</sup>
 
@@ -2543,15 +2543,15 @@ Working memory is a type of short-term memory that is typically defined as a sys
 
 For long-term memory, there are three forms described:
 
-## Episodic memory
+#### Episodic memory
 
 Involves remembering specific events and experiences from one’s past (e.g., your last birthday party). For agents, this typically involves specific actions the agent has taken thus far and their outcomes.
 
-## Semantic memory
+#### Semantic memory
 
 Involves remembering knowledge about the world (e.g., the capital of France). For agents, this may involve querying an external database like Wikipedia or the codebase that you’re working on.
 
-## Procedural memory
+#### Procedural memory
 
 Involves remembering patterns of how to do things (e.g., writing code in Python). For agents, this can be information hidden in its parameters (also called parametric memory) or the system prompt, which persists across calls.
 
@@ -2565,7 +2565,7 @@ As mentioned previously, we can also consider the type of memory that the model 
 
 Although these memory types may differ, they may not always be stored as such. Depending on the specific implementation, they could be seen as one big pile of information or separated into different databases to be remembered for specific tasks and actions.
 
-## Short-Term Memory
+#### Short-Term Memory
 
 Short-term memory in agents is the information it has about recent interactions, typically the ongoing conversations with the user or the behavior of the LLM. Without short-term memory, the LLM or agent does not know what was said before and therefore does not retain any information.
 
@@ -2595,7 +2595,7 @@ The agent doesn’t seem to know our names. Every time you query an LLM directly
 
 Let’s start with the most fundamental way of adding memory to the messages, namely tracking the conversation history.
 
-## Conversation Memory
+#### Conversation Memory
 
 The conversation history of the LLM serves as the context for generating responses. Illustrated in Figure 4-5, they are generally formatted as messages demonstrating the differences between system prompts, the user’s query, and the LLM’s answer. It’s a conversation where the user tells something about themselves, namely that they love flamingos.
 
@@ -2643,13 +2643,13 @@ Response of the LLM: memory.add("assistant", LLM\_RESPONSE) User’s query: memo
 
 To use the Memory module in TinyAgent, we initialize the module and call.add when we want to add roles and content to the memory. Then, whenever a request is made of the LLM, we use.get\_messages to get the entire conversation history. Note that we highlighted the code that was added to your TinyAgent:
 
-## from illustrated\_agents.chapters.ch2 import Trajectory
+#### from illustrated\_agents.chapters.ch2 import Trajectory
 
-## class TinyAgent:
+`class TinyAgent:`
 
 """A minimal, modular, and educational agent framework."""
 
-## def \_\_init\_\_(self, llm: LLM, memory: Memory): self.llm = llm self.memory = memory
+`def \_\_init\_\_(self, llm: LLM, memory: Memory): self.llm = llm self.memory = memory`
 
 self.tools = **None** # Chapter 5: Add Tools self.planner = **None** # Chapter 6: Add Planning
 
@@ -2657,7 +2657,7 @@ self.trajectory = Trajectory()
 
 **def** run(self, task: str) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.memory.add("user", task) self.trajectory.initialize(task)
 
@@ -2667,7 +2667,7 @@ self.memory.add("user", task) self.trajectory.initialize(task)
 
 """Perform a single step.""" # Generate response and add to memory response = self.llm.generate(self.memory.get\_messages()) self.memory.add("assistant", response.content) self.trajectory.add(response) **return** response.content
 
-## def \_execute\_action(self, action: str) -> str | None:
+`def \_execute\_action(self, action: str) -> str | None:`
 
 """Execute a tool action.""" # Placeholder - will be implemented in later chapters **return** f"Executed action: {action}"
 
@@ -2675,21 +2675,21 @@ Note how in run and \_step we used the self.memory.add function to track the con
 
 We run the new agent twice to see if it tracked the history and ask it the same question we did before:
 
-## # Add memory to the Agent
+#### # Add memory to the Agent
 
 memory = Memory() agent\_with\_memory = TinyAgent(llm=llm, memory=memory)
 
-## # First query
+#### # First query
 
 first\_response = agent\_with\_memory.run("Hi! We are Maarten and Jay, authors of 'An Illustrated Guide to AI Agents'.")
 
-## # Second query
+#### # Second query
 
 ![](images/page_194_equation_21.jpg)
 
 This gives us:
 
-## "Your names are \*\*Maarten and Jay\*\*."
+#### "Your names are \*\*Maarten and Jay\*\*."
 
 It knows our names! It’s not that the LLM remembers our names, but instead we merely told it what conversation we had before. We can then inspect the full conversation history:
 
@@ -2709,7 +2709,7 @@ However, most LLMs have a limited context window, which is the number of tokens 
 
 Figure 4-7. The context window defines the maximum number of tokens an LLM can process, while context length refers to the
 
-## actual length of either the input, the generate output, or both
+#### actual length of either the input, the generate output, or both
 
 In this example, a short query and answer are given that total 13 tokens out of a potential 8,192. Shown in Figure 4-8, there are many potential tokens that are left unused and could potentially be filled with additional information or reasoning tokens, as discussed in Chapter 3.
 
@@ -2725,7 +2725,7 @@ Figure 4-9. The generated output of LLMs may be clipped if they exceed the conte
 
 Moreover, the more information put in the prompt, the more difficult it will be for the LLM to attend to everything.<sup>3</sup> As a result, we cannot always put the entire conversation history into the prompt of the LLM. Instead, there are several techniques we can use to provide the conversation history without filling up the context window.
 
-## Trimming
+#### Trimming
 
 The first technique for efficient short-term memory is rather straightforward: trimming the messages as they grow. Whenever the number of messages grows too large for the LLM’s context window to handle, we can decide to simply remove the first few interactions until it fits that window. Shown in Figure 4-10, this might remove quite a lot of information that may or may not be relevant to future queries.
 
@@ -2739,13 +2739,13 @@ Because we already did much of the heavy lifting with the Memory module, impleme
 
 """Memory that keeps only the last two user/assistant turns."""
 
-## def add(self, role: str, content: str, \*\*kwargs) -> None:
+`def add(self, role: str, content: str, \*\*kwargs) -> None:`
 
 \# Add the new message first using the parent class (Memory)
 
 super().add(role, content, \*\*kwargs)
 
-## # Then, keep system message plus the most recent two turns (4 messages)
+#### # Then, keep system message plus the most recent two turns (4 messages)
 
 system = [
 
@@ -2759,13 +2759,13 @@ message **for** message **in** self.messages **if** message["role"] != "system"
 
 You can try it out with an example to see what happens if you ask it four questions:
 
-## from illustrated\_agents.chapters.ch4 import TinyAgent
+#### from illustrated\_agents.chapters.ch4 import TinyAgent
 
-## # Create the Agent
+#### # Create the Agent
 
 memory = TrimmingMemory() agent = TinyAgent(llm=llm, memory=memory)
 
-## # Run some interactions
+#### # Run some interactions
 
 response\_1 = agent.run("Hi! I'm reading 'An Illustrated Guide to AI Agents'.") response\_2 = agent.run("There are many flamingos in this book, why?")
 
@@ -2775,7 +2775,7 @@ response\_1 = agent.run("Hi! I'm reading 'An Illustrated Guide to AI Agents'.") 
 
 We can then inspect the memory as we did before:
 
-## print(agent.memory.get\_messages())
+#### print(agent.memory.get\_messages())
 
 This gives us:
 
@@ -2797,13 +2797,13 @@ Turn 2: Memory of turn 1 Turn 3: Memory of turns 1 and 2 Turn 4: Memory of turns
 
 It’s important to keep track of the raw conversations in its trajectory since the agent’s memory might be stripped or processed. As such, if you run the following yourself, you will get a view with the full interaction (turns 1 through 4):
 
-## from illustrated\_agents.utils import TrajectoryViewer
+#### from illustrated\_agents.utils import TrajectoryViewer
 
 TrajectoryViewer(agent.trajectory)
 
 In later chapters, you’ll see that the user and assistant roles do not always alternate. A more autonomous agent (see Chapter 6) will have multiple turns of only assistant roles.
 
-## Summarization
+#### Summarization
 
 A common technique is to employ another LLM to summarize the conversation history. After each conversation turn, the same or another LLM will summarize it and add it to the full summary of the conversation (as shown in Figure 4-11).
 
@@ -2833,13 +2833,13 @@ Let’s illustrate it with a simplified example. We are going to create a Summar
 
 super().\_\_init\_\_() self.llm = llm
 
-## def add(self, role: str, content: str, \*\*kwargs) -> None:
+`def add(self, role: str, content: str, \*\*kwargs) -> None:`
 
 \# Add the new message first using the parent class (Memory)
 
 super().add(role, content, \*\*kwargs)
 
-## # After each completed turn, update the running summary
+#### # After each completed turn, update the running summary
 
 **if** role == "assistant":
 
@@ -2853,11 +2853,11 @@ summary = "" conversation = ""
 
 summary = message["content"]
 
-## else:
+`else:`
 
 conversation += f"{message['role']}: {message['content']}**\n**"
 
-## # Ask the LLM to extend the summary with the new conversation
+#### # Ask the LLM to extend the summary with the new conversation
 
 prompt = f"""Update the summary with the new conversation.
 
@@ -2873,13 +2873,13 @@ response = self.llm.generate([{"role": "user", "content": prompt}]) self.message
 
 You can choose any LLM to perform the summarization task, but for illustration purposes we are going to use the one we have been using so far. Then, we ask the agent a question:
 
-## # Create the Agent
+#### # Create the Agent
 
 ![](images/page_201_equation_14.jpg)
 
 ![](images/page_201_equation_15.jpg)
 
-## # Run a query
+#### # Run a query
 
 response = agent.run("Hi, my name is Sarah. Why are flamingos pink?")
 
@@ -2907,11 +2907,11 @@ TrajectoryViewer(agent.trajectory)
 
 Although this implementation may seem straightforward, maintaining the conversation history can be a difficult task and requires understanding what is important: the entire history, the recent history, or a summarized variant? For short conversations, maintaining the entire history would work, but that might not be the case for long sequences of actions. In Chapter 10, we will touch on customizing this summarization process for a specific domain like code generation.
 
-## Long-Term Memory
+#### Long-Term Memory
 
 As the conversation history and the number of actions that an agent has taken grows, so does the need for long-term memory. However, its usefulness is not limited to conversation history but may also include proprietary or external knowledge. Long-term memory typically involves maintaining one or more external databases that can be queried to extract additional information. This can contain information about previous traces or states of the agent (episodic memory) or information unrelated to the agent’s behavior but about the context of your application instead (semantic memory), like your organization’s documents.
 
-## Retrieval-Augmented Generation
+#### Retrieval-Augmented Generation
 
 Arguably, the most common method for giving your agent, or any LLM for that matter, longterm memory is Retrieval-Augmented Generation (RAG).<sup>4</sup> RAG typically consists of two stages:
 
@@ -2937,19 +2937,19 @@ Figure 4-15. The full pipeline of retrieval- (2) augmented (3) generation (4)
 
 Let’s explore how we can add RAG to your TinyAgent. The first thing that we need to start with is choosing an embedding model that can convert your query into an embedding. The model that we are choosing is called [EmbeddingGemma](https://oreil.ly/lViWi) and is a 308-million-parameter model from Google DeepMind. We create the EmbeddingMo del class that allows us to easily embed documents:
 
-## import json import urllib.request
+`import json import urllib.request`
 
-## class EmbeddingModel:
+`class EmbeddingModel:`
 
 """Generate embeddings."""
 
-## def \_\_init\_\_(self, model: str, base\_url: str = "http://localhost:11434/v1",):
+`def \_\_init\_\_(self, model: str, base\_url: str = "http://localhost:11434/v1",):`
 
 """Initialize the embedding model with the given model."""
 
-## self.model = model self.base\_url = base\_url
+`self.model = model self.base\_url = base\_url`
 
-## def embed(self, text: str) -> list[float]:
+`def embed(self, text: str) -> list[float]:`
 
 """Convert text into a numerical vector.""" # POST to the OpenAI-compatible /embeddings endpoint request = urllib.request.Request(
 
@@ -2957,7 +2957,7 @@ f"{self.base\_url}/embeddings", data=json.dumps({"model": self.model, "input": t
 
 ) **with** urllib.request.urlopen(request) **as** resp: response = json.loads(resp.read())
 
-## # Extract and return the embedding
+#### # Extract and return the embedding
 
 **return** response["data"][0]["embedding"]
 
@@ -2965,39 +2965,39 @@ Since Ollama also supports embedding models, we can mimic the same structure as 
 
 Let’s try it out with an example. We embed a single sentence like so:
 
-## # Initialize EmbeddingGemma
+#### # Initialize EmbeddingGemma
 
 ![](images/page_205_equation_8.jpg)
 
-## # Test the embedding model
+#### # Test the embedding model
 
 output = embedding\_model.embed("Dolphins are amazing!") output
 
 This gives us:
 
-## [-0.21747557818889618, -0.01567786931991577, 0.03601466864347458, -0.0049857525154948235,... 0.027807850390672684, -0.005654981359839439, -0.02514023706316948, 0.0022561103105545044, -0.001453613629564643]
+[-0.21747557818889618, -0.01567786931991577, 0.03601466864347458, -0.0049857525154948235,... 0.027807850390672684, -0.005654981359839439, -0.02514023706316948, 0.0022561103105545044, -0.001453613629564643]
 
 This model produces 768 values, each between –1 and 1, for a given input. We can use these values to compare different documents and calculate their similarity. This is typically calculated as the cosine similarity, which represents the angle between embeddings. A smaller angle means a higher similarity. The cosine similarity is calculated through the dot product of the embeddings and then divided by the product of their lengths for normalization.
 
 Let’s try it out!
 
-## # Create embeddings
+#### # Create embeddings
 
 embedding\_a = embedding\_model.embed("I love flamingos.") embedding\_b = embedding\_model.embed("Dolphins use echolocation.") embedding\_c = embedding\_model.embed("Flamingos are pink birds.")
 
-## # Calculate cosine similarity between A and B
+#### # Calculate cosine similarity between A and B
 
 dot\_ab = sum(x \* y **for** x, y **in** zip(embedding\_a, embedding\_b)) norm\_a = sum(x \* x **for** x **in** embedding\_a) \*\* 0.5 norm\_b = sum(x \* x **for** x **in** embedding\_b) \*\* 0.5 similarity\_ab = dot\_ab / (norm\_a \* norm\_b)
 
-## # Calculate cosine similarity between A and C
+#### # Calculate cosine similarity between A and C
 
 dot\_ac = sum(x \* y **for** x, y **in** zip(embedding\_a, embedding\_c)) norm\_c = sum(x \* x **for** x **in** embedding\_c) \*\* 0.5 similarity\_ac = dot\_ac / (norm\_a \* norm\_c)
 
-## print(f"Similarity between A and B: {similarity\_ab}") print(f"Similarity between A and C: {similarity\_ac}")
+#### print(f"Similarity between A and B: {similarity\_ab}") print(f"Similarity between A and C: {similarity\_ac}")
 
 Which gives us:
 
-## """ Similarity between A and B: 0.3546779285862413 Similarity between A and C: 0.6386974942657335 """
+`""" Similarity between A and B: 0.3546779285862413 Similarity between A and C: 0.6386974942657335 """`
 
 As expected, the similarity between “I love flamingos” and “Flamingos are pink birds” is much higher than between “I love flamingos” and “Dolphins use echolocation.” We can use cosine similarity to perform the comparisons and select the documents that best suit the user’s query.
 
@@ -3015,9 +3015,9 @@ As such, the RAGMemory class that we are going to implement has the following st
 
 This gives us the following class:
 
-## from illustrated\_agents.chapters.ch4 import Memory
+#### from illustrated\_agents.chapters.ch4 import Memory
 
-## class RAGMemory(Memory): """Long-term Memory with RAG."""
+`class RAGMemory(Memory): """Long-term Memory with RAG."""`
 
 **def** \_\_init\_\_(self, embedding\_model: EmbeddingModel, documents: list[str]):
 
@@ -3033,9 +3033,9 @@ context = "**\n**".join(self.search(content)) content = f"""Context:
 
 {context}
 
-## Question: {content}""" super().add(role, content, \*\*kwargs)
+#### Question: {content}""" super().add(role, content, \*\*kwargs)
 
-## def search(self, query: str) -> list[str]:
+`def search(self, query: str) -> list[str]:`
 
 """Return the top-k documents most similar to the query."""
 
@@ -3053,9 +3053,9 @@ dot = sum(x \* y **for** x, y **in** zip(a, b)) norm = (sum(x \* x **for** x **i
 
 Let’s put this to practice, starting with a set of documents that your TinyAgent has no direct access to. This is going to be a simple example, but imagine you have thousands of documents:
 
-## from illustrated\_agents.chapters.ch4 import TinyAgent
+#### from illustrated\_agents.chapters.ch4 import TinyAgent
 
-## # RAGMemory with external documents
+#### # RAGMemory with external documents
 
 documents = [
 
@@ -3063,7 +3063,7 @@ documents = [
 
 ![](images/page_207_equation_12.jpg)
 
-## # Create the Agent and run a query
+#### # Create the Agent and run a query
 
 ![](images/page_207_equation_14.jpg)
 
@@ -3093,11 +3093,11 @@ Note how it retrieved the top three documents as the context? This is both the a
 
 Now that your TinyAgent has memory in different forms, let’s recap what we built in this chapter.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/** ├── agent.py ← Updated (Integrated \`Memory\` into your \`TinyAgent\`) ├── llm.py ← Updated (Added \`EmbeddingModel\` to create embeddings) ├── memory.py ← New (Added both short-term and long-term memory) └── trajectory.py
 
-## MEMORYBANK
+#### MEMORYBANK
 
 An interesting take on RAG for chatbots is MemoryBank, a mechanism that allows LLMs to recall relevant memories as a long-term mechanism (external database) rather than a shortterm mechanism (conversation history).<sup>6</sup> Its experiences through conversations are stored in a separate database that allows the LLM to retrieve relevant memories. What sets it apart from regular RAG is that this memory is continuously updated to selectively preserve memory through an updating mechanism.
 
@@ -3113,15 +3113,15 @@ Figure 4-16. An example of the forgetting curve theory that demonstrates how spa
 
 The authors use a few variants of memory:
 
-## Conversation history
+#### Conversation history
 
 Raw multi-turn conversations.
 
-## Summaries of past events
+#### Summaries of past events
 
 These are generated by an LLM based on the conversation history.
 
-## User’s portrait
+#### User’s portrait
 
 The personality traits and emotions of the user as summarized by the LLM based on the conversation history.
 
@@ -3139,7 +3139,7 @@ Figure 4-17. MemoryBank maintains summaries of past events and information on th
 
 Figure 4-18. How MemoryBank is used for RAG
 
-## Agentic Retrieval-Augmented Generation
+#### Agentic Retrieval-Augmented Generation
 
 In vanilla RAG, the vector database can be considered the long-term memory of the LLM. However, the LLM is only given information that is relevant to the query and has no agency over what is being retrieved.
 
@@ -3188,13 +3188,13 @@ drives costs. Complexity–Harder to check where errors may arise and how they r
 
 Let’s go over some examples of how these agentic RAG systems work through impactful papers and implementations in the field.
 
-## NOTE
+**NOTE**
 
 The implementation of agentic RAG is shown in the associated notebooks in the [GitHub repository](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents). Since our current implementation of your TinyAgent isn’t yet autonomous, the notebooks where we’ll cover this principle are going to be shown in the notebooks after we have covered Chapter 6. There, everything will come together to make your agent have a degree of autonomy.
 
 Moreover, and as discussed previously, agentic RAG makes use of tools that we will cover in depth in Chapter 5.
 
-## A-MEM
+#### A-MEM
 
 An interesting approach to agentic RAG is A-MEM, an agentic memory system derived from the note-taking method known as Zettelkasten.<sup>7</sup> Zettelkasten approaches note-taking as having three important components, namely atomicity, hypertextual notes, and personalization.
 
@@ -3230,7 +3230,7 @@ This agentic RAG system allows the agent to access the A-MEM and search for memo
 
 We again see that these memory systems mirror aspects of human memory. Many insights from how we store and use knowledge often serve as inspiration for the design of agentic memory systems.
 
-## Search-o1
+#### Search-o1
 
 A recent approach to agentic RAG is Search-o1, a method that attempts to retrieve relevant context and put it throughout the reasoning traces to enhance the reasoning LLM’s capabilities further.<sup>8</sup> Instead of autonomously searching for relevant information and using it in the prompt of the model, the information can be searched and retrieved during the LLM’s reasoning process. As such, it’s the difference between the information that is provided to the LLM and the information retrieved during the thinking stage of the LLM. The agent is instructed to use the <| begin\_search\_query|> and <|end\_search\_query|> tokens to start a search and then use the <|begin\_search\_result|> and <|end\_search\_result|> tokens to indicate what the retrieved information is. Figure 4-25 demonstrates this agentic RAG during
 
@@ -3262,23 +3262,23 @@ pigments, which are commonly found in brine shrimp.
 
 This iterative process of querying information and compressing it within its reasoning process allows the model to reason about information when it is retrieved rather than stuffing all potential relevant information in the context.
 
-## Context Engineering
+#### Context Engineering
 
 We have explored various types of memory that we can use to provide additional context to the agent, including semantic memory, working memory, and other forms of memory. However, there might be more forms of context that we could give to the agent, such as the following:
 
-## System prompt
+#### System prompt
 
 The core context and rules for the agent, which define how it should behave (procedural memory)
 
-## Conversation history
+#### Conversation history
 
 Both the conversation between the user and assistant, but also the LLM’s internal thoughts (working memory)
 
-## Past experiences
+#### Past experiences
 
 Storing specific events, actions, or observations from tool use or user-related facts (episodic memory)
 
-## Retrieved information
+#### Retrieved information
 
 External information that is typically stored in a vector database and accessed through RAG-like techniques (semantic memory)
 
@@ -3330,41 +3330,41 @@ You don’t want too much or too irrelevant information because the costs of com
 
 To help with context engineering, existing techniques for handling memory that focus on efficiency can be used. MemoryBank, for instance, dynamically adjusts the importance of memories and keeps only those that are truly important for the conversation history. Likewise, Search-o1 compresses the retrieved context and gives back only the relevant components without any noise. These dynamic memory techniques are exceptionally useful for context engineering as the information flows grow more complex.
 
-## Context Engineering for Multi-Agent Systems
+#### Context Engineering for Multi-Agent Systems
 
 As we will cover in more depth in Chapter 8, multi-agent systems deploy groups of agents working together to solve a given problem. Our example of a deep research agent used a summarization agent in its system, thereby working together. What makes context engineering especially difficult in multi-agent systems is that not only the context of the main agents needs to be carefully managed, so do the contexts of all other agents in the system. Moreover, the interaction between agents is also part of the shared context between those respective agents.
 
 To manage this complex network of contexts, smaller agents can be used to handle some of the context “burden,” as we illustrated in the deep research agent. By using a smaller agent with a smaller LLM for specific tasks, part of the context can be handled separately, leaving significant compute for the main agent (also called the orchestrator agent). What makes these small and/or specialized agents great for context engineering is that they can work on smaller and more manageable contexts, have clear responsibilities, and are easier to test and debug. These systems can be more reliable by separating tasks instead of having one agent juggle all kinds of different tasks and contexts.
 
-## Optimizing the Context
+#### Optimizing the Context
 
 Throughout this chapter, we covered many different methods and techniques for handling the memory and context of LLMs and agents. Optimizing what you put into the context and how is a multi-faceted problem that requires an understanding of various parts of your agent’s architecture. Most strategies to optimize the context are built upon the main source of context, the memory modules of the agent, but often also include system prompts and tool schemas.
 
 Although there are many strategies, let’s explore the most common ones.
 
-## Context tracking and storage
+#### Context tracking and storage
 
 Before you give the agent a possible relevant context, it first needs to be tracked and stored somewhere. We covered most of it already, as this relates to various forms of memory, and in particular episodic memory, which contains the actions the agent has taken thus far. Although episodic memory is seen as long-term memory, it is highly related to the conversation history of the agent, which tends to capture the agent’s actions.
 
 However, tracking the context goes beyond just the event traces of the agent. It also involves managing external knowledge sources, such as a database of your proprietary data, which can serve as additional context. To set up these sources of knowledge, you’ll have to decide beforehand what kinds of information you want to track. Although it may seem obvious at first, there are many types of information you can track:
 
-## Agent behavior
+#### Agent behavior
 
 Tool usage by the agent (and any subagents) Tool outputs and intermediate results Interactions between (sub)agents Internal reasoning steps Conversation history Failures/successes
 
-## User behavior
+#### User behavior
 
 User intent (explicit requests and goals)
 
 User feedback (edits, approvals, rejections)
 
-## Knowledge sources
+#### Knowledge sources
 
 Snapshots of your proprietary database(s) for reproducibility and auditing External documents (RAG, APIs, etc.)
 
 Structured artifacts like PLAN.md, REQUIREMENTS.md, etc.
 
-## System-level
+#### System-level
 
 Configuration (LLM hyperparameters, available tools, etc.)
 
@@ -3372,7 +3372,7 @@ Policies (guardrails, constraints, etc.)
 
 All of these are merely examples of what you could possibly track. In practice, not everything is going to be useful, and at the same time, many other things should be included, such as privacy and safety constraints. As we’ll explore later, tracking these kinds of contexts and information also helps communicate the user’s intent and debug these complex systems.
 
-## Context selection
+#### Context selection
 
 Assuming you have set up all your databases, the very first thing you can do to optimize the context is to have a system in place that selects the right context. As we discussed before, RAG is an amazing technique and example for selecting what is relevant. Although we have seen variants of RAG that improve on this, we haven’t yet explored how we can further improve this selection process.
 
@@ -3390,7 +3390,7 @@ Reranking is only one of the many ways to select and create the right context. W
 
 Note that selecting the right context can also mean selecting the right context for the right agent. By isolating the context across multiple specialized agents, each agent is able to focus on a smaller part of the problem without being overwhelmed by the full context.
 
-## Context compression
+#### Context compression
 
 The goal of context engineering is to find a balance between what you put in the context and how much. As such, compressing the context as much as possible is an important strategy for optimizing it.
 
@@ -3428,7 +3428,7 @@ We continue this process, but instead of comparing to document 1 only, the redun
 
 Like reranking, MMR is merely an example of a technique that can be used to compress the output. We’re not limited to using LLMs to directly compress the retrieved documents; we can instead use techniques like MMR to simply ignore certain documents because they’re too similar to each other. Likewise, deduplication techniques can be used to remove contexts that are essentially duplicates of one another.
 
-## Context ordering
+#### Context ordering
 
 The order of the context is vital to the performance of your agent. Early research into the position of important information in prompts found that LLMs have a tendency to pay more attention to the beginning and end of a prompt.<sup>18</sup> As a result, they often end up losing information in the middle, which is termed the “lost-in-the-middle” phenomenon. Figure 4-37 nicely illustrates this
 
@@ -3444,7 +3444,7 @@ Figure 4-37. An annotated figure of the “lost-in-the-middle” phenomenon from
 
 This tendency to focus on the beginning and end of prompts is similar to human behavior. The serial-position effect states that people generally recall the first (primacy effect) and last (recency effect) items in a series best, whereas the middle items are recalled worst.<sup>19</sup> Typically, context engineering helps prevent this problem because it appears with long contexts rather than small ones. It’s interesting to see how much of LLMs’ behavior follows similar human tendencies.
 
-## Context As the Specification
+#### Context As the Specification
 
 Arguably, one of the most important things about context engineering is that it requires a shift in mindset. The context that is given to the agent can be seen as a tool for communication—not just for the agent, but to the people that you work with. More specifically, the context that you give to the agent, including the query, PLAN.md, REQUIREMENTS.md, codebase, etc., all serve as a tool to communicate your intention. For example, when you allow a coding agent to fully create a PR on its own, it does not suffice to go through the code itself to check whether everything is there. The initial query, PLAN.md, etc., all serve as the initial specification of the PR and should be tracked as well.
 
@@ -3454,7 +3454,7 @@ Think about it like this: how strange it is that we tend to throw away the input
 
 Context, as the specification, brings about significant potential for domain-specific industries. The context that you give an agent changes drastically between use cases and applications. Health care requires a completely different context than law, for instance. As such, there is not a single framework for context engineering and instead it requires developers to consider their domain-specific knowledge sources, like patient data in health care and research papers in academia.
 
-## Summary
+#### Summary
 
 In this chapter, we explored various methods for giving LLMs and agents memory. We first covered various techniques for short-term memory, including the conversation history and methods for compressing it and keeping it manageable. Short-term memory is an important, but often underestimated component of enabling memory in intelligent systems.
 
@@ -3466,7 +3466,7 @@ The context, being much more than just the user’s prompt, contains all previou
 
 1 Sumers, Theodore et al. 2023. “Cognitive Architectures for Language Agents,” Transactions on Machine Learning
 
-## Research.
+#### Research.
 
 2 Zhang, Zeyu et al. 2024. “A Survey on the Memory Mechanism of Large Language Model based Agents,” ACM Transactions on Information Systems, 43(6):1-47.
 
@@ -3474,13 +3474,13 @@ The context, being much more than just the user’s prompt, contains all previou
 
 4 Lewis, Patrick et al. 2020. “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,” NIPS’20:
 
-## Proceedings of the 34th International Conference on Neural Information Processing Systems, 9459-9474.
+Proceedings of the 34th International Conference on Neural Information Processing Systems, 9459-9474.
 
 5 Bag-of-Words is a sparse representation of texts in which the representation consists of the frequency that each word appears. The result is a sparse matrix where most entries are zero because any single document contains only a tiny fraction of the total vocabulary.
 
 6 Zhong, Wanjun et al. 2024. “MemoryBank: Enhancing Large Language Models with Long-Term Memory,” Proceedings
 
-## of the AAAI Conference on Artificial Intelligence, 38(17).
+of the AAAI Conference on Artificial Intelligence, 38(17).
 
 7 Xu, Wujiang et al. 2025. “A-Mem: Agentic Memory for LLM Agents,” arXiv, 2502.12110.
 
@@ -3490,11 +3490,11 @@ The context, being much more than just the user’s prompt, contains all previou
 
 10 Kamradt, Gregory. 2023. “Needle in a Haystack–Pressure Testing LLMs,” GitHub, https://github.com/gkamradt/needle-
 
-## in-a-haystack.
+#### in-a-haystack.
 
 11 Anthropic. 2023. “Long Context Prompting for Claude 2.1,” Blog post, https://www.anthropic.com/index/claude-2-1-
 
-## prompting.
+#### prompting.
 
 12 Gemini Team Google et al. 2024. “Gemini 1.5: Unlocking Multimodal Understanding Across Millions of Tokens of Context,” arXiv, 2403.05530.
 
@@ -3506,17 +3506,17 @@ The context, being much more than just the user’s prompt, contains all previou
 
 16 Hong, Kelly et al. “Context Rot: How Increasing Input Tokens Impacts LLM Performance,” Chroma, July 2025.
 
-## https://research.trychroma.com/context-rot.
+#### https://research.trychroma.com/context-rot.
 
 17 Carbonell, Jaime and Jade Goldstein. 1998. “The Use of MMR, Diversity-Based Reranking for Reordering Documents
 
-## and Producing Summaries,” Proceedings of the 21st Annual International ACM SIGIR Conference on Research and Development in Information Retrieval.
+and Producing Summaries,” Proceedings of the 21st Annual International ACM SIGIR Conference on Research and Development in Information Retrieval.
 
 18 Liu, Nelson F. et al. 2023. “Lost in the Middle: How Language Models Use Long Contexts,” arXiv, 2307.03172.
 
 19 Murdock, Bennet B. Jr. 1962. “The Serial Position Effect of Free Recall,” Journal of Experimental Psychology, 64(5):482.
 
-## Chapter 5. Tool Usage, Learning, and Protocols
+### Chapter 5. Tool Usage, Learning, and Protocols
 
 The tool module is such an interesting module for augmenting your LLM and generating autonomous behavior in agents. By themselves, regular LLMs are nothing more than functions that take in some text and output some text. Although that creates interesting chatbots, they cannot yet interact with their environment. Tools, in the form of functions and APIs, allow LLMs to step into the real world and interact with any system exposed to the LLM, ranging from codebases and internal tools to online databases and even home assistants.
 
@@ -3550,7 +3550,7 @@ Throughout this chapter, we’ll not only explore several types of tools but als
 
 Figure 5-4. A collection of tools is the main component allowing for interaction with the environment
 
-## Tool Usage
+#### Tool Usage
 
 Tool usage consists of more steps than you might expect. It does not start with an LLM using a tool, but by actually creating and defining the tools, planning which tool to use instead, and eventually calling them. The steps in tool usage can be seen from many different perspectives, such as the comparison of tools to the human action system inspired by the human brain or as action modules that revolve around the agent’s decisions.<sup>1,2,3</sup> We, however, explore the following set of steps as it focuses on concrete implementations and executions of tools:
 
@@ -3566,7 +3566,7 @@ Figure 5-5. An example of tool creation, definition, selection, tool calling, an
 
 Note that each step may have various forms and implementations, many of which we will cover later. For now, let’s explore the most common way tool usage happens in these steps and explore them in more detail.
 
-## Tool Creation
+#### Tool Creation
 
 Although tools can come in various forms, they are typically functions that can be accessed through either an API or some internal code. This can be as complex or minimal as is required for your application. LLMs, for instance, are not known for their mathematical capabilities. Let’s create a simple function for multiplying two values that the LLM can use:
 
@@ -3592,37 +3592,37 @@ access to tools:
 
 **from typing import** Callable
 
-## class Tools:
+`class Tools:`
 
-## """Tool registry for the Agent."""
+`"""Tool registry for the Agent."""`
 
-## def \_\_init\_\_(self, requires\_approval: list[str] = []):
+`def \_\_init\_\_(self, requires\_approval: list[str] = []):`
 
-## """Initialize and select tools that require approval before execution. """
+`"""Initialize and select tools that require approval before execution. """`
 
 self.registry = {} self.requires\_approval = requires\_approval
 
 **def** add\_tool(self, name: str, func: Callable, description: str = "") -> **None**:
 
-## """Register a tool that the Agent can use.
+`"""Register a tool that the Agent can use.`
 
-## Arguments: name: The name of the tool. func: The function implementing the tool. description: A description of the tool.
+Arguments: name: The name of the tool. func: The function implementing the tool. description: A description of the tool.
 
 """ self.registry[name] = {"function": func, "description": description}
 
 @property **def** schemas(self) -> **None**:
 
-## """Used only for native tool-calling."""
+`"""Used only for native tool-calling."""`
 
-## return None
+`return None`
 
 The class has two functions:
 
-## add\_tool
+#### add\_tool
 
 Adds a tool to the registry variable as an entry to the dictionary
 
-## schemas
+#### schemas
 
 Schemas to be used for native tool calling (we’ll cover this later in the chapter)
 
@@ -3630,7 +3630,7 @@ Note that you can also select which tools require approval from the user before 
 
 We can then register the tool like so:
 
-## # Register tool
+#### # Register tool
 
 tools = Tools()
 
@@ -3640,23 +3640,23 @@ name="multiply", func=multiply, description="Multiplies two numbers: multiply(a:
 
 )
 
-## Tool Definition
+#### Tool Definition
 
 After creating the tool, we need to inform the LLM what the tool does; this is called tool definition. Without communicating to the LLM which tools exist, what they do, how they are used, and in which context they should be used, the LLM isn’t able to properly use them.
 
 There are several methods by which we can communicate this to the LLM:
 
-## Learning
+#### Learning
 
 (Specific) tool definition and usage are learned during training.
 
-## Prompting
+#### Prompting
 
 The tool definition is shared with the LLM through structured prompts.
 
 How to use (specific) tools and when they are needed is often learned during the fine-tuning state of an LLM, where the model learns how to follow instructions and use tools. This learning stage can be split up into two aspects: we either tune the model to learn about specific tools or how to use tools in general. Learning about specific tools can be costly and limit how many tools you can add to the model. Instead, recent models (such as Qwen3 and DeepSeek-V3.2)<sup>4,5</sup> typically focus on their improved instruction-following capabilities and general tool use. Instead of learning about specific tools, they learn to recognize definitions of tools in their prompts and dynamically use them.
 
-## Using natural language
+#### Using natural language
 
 As (reasoning) LLMs are becoming easier to steer and dynamically learn to use tools, we can share the tool definitions through prompts. When you have a small set of tools the LLM should use, you can share that through the system prompt:
 
@@ -3676,13 +3676,13 @@ Note that the definition here isn’t following a standardized procedure. Frankl
 
 Let’s start by extending the Tools class so it can create this system prompt:
 
-## class Tools(Tools): """Tool registry for the Agent."""
+`class Tools(Tools): """Tool registry for the Agent."""`
 
 @property
 
 **def** descriptions(self) -> str:
 
-## """Get descriptions of all registered tools."""
+`"""Get descriptions of all registered tools."""`
 
 **return** "**\n**".join(
 
@@ -3696,25 +3696,25 @@ f"\`{tool}\`: {self.registry[tool]['description']}" **for** tool **in** self.reg
 
 If needed, you can only use the following tools to assist you in completing tasks:
 
-## {self.descriptions}
+#### {self.descriptions}
 
-## To use a tool, respond with JSON: {{"tool": "name", "kwargs": {{"param": "value"}}}}
+#### To use a tool, respond with JSON: {{"tool": "name", "kwargs": {{"param": "value"}}}}
 
 """
 
 The updated Tools class now has two additional functions:
 
-## description
+#### description
 
 A description of all registered tools
 
-## prompt
+#### prompt
 
 The instructions that will be sent to the LLM on how to call the tools
 
 Let’s reregister the tools with the updated class and inspect the prompt:
 
-## # Register tool
+#### # Register tool
 
 tools = Tools() tools.add\_tool(
 
@@ -3722,7 +3722,7 @@ name="multiply", func=multiply, description="Multiplies two numbers: multiply(a:
 
 )
 
-## # Show prompt
+#### # Show prompt
 
 print(tools.prompt)
 
@@ -3734,11 +3734,11 @@ If needed, you can only use the following tools to assist you in completing task
 
 \`multiply\`: Multiplies two numbers: multiply(a: str, b: str) \`get\_weather\`: Gets weather: get\_weather(location: str)
 
-## To use a tool, respond with JSON: {"tool": "name", "kwargs": {"param": "value"}} """
+#### To use a tool, respond with JSON: {"tool": "name", "kwargs": {"param": "value"}} """
 
 This is the system prompt that the model will always have access to.
 
-## Using structured function calling
+#### Using structured function calling
 
 Another method of sharing the definition of the tools with the LLM is through structured function calling. Instead of messing around with the prompts ourselves and optimizing how we describe and format each tool, we can define each tool in structured schemas instead. These are typically JSON Schema objects that include the function’s name, description, and its parameters (types, required fields, ranges, etc.). An example of such a schema for our multiply tool is the following:
 
@@ -3760,19 +3760,19 @@ Figure 5-6. The system prompt may contain the full JSON schema for the LLM to us
 
 Regardless of whether you use a JSON schema or describe the tool, there are several best practices for defining functions to take into account:
 
-## Document your tool
+#### Document your tool
 
 Include extensive descriptions to allow your agent to have a better understanding of what the tool is capable of.
 
-## Minimize the number of tools
+#### Minimize the number of tools
 
 Although having many tools expands the capabilities of your agent, it will become much more difficult to select and use the appropriate tool. Although there is no gold standard, aim to minimize the number of tools rather than maximize them. Using fewer than 10 tools is a good start. The next section, tool selection, becomes more important as the number of tools grows.
 
-## Minimize the scope of a tool
+#### Minimize the scope of a tool
 
 Complex tools with many parameters are difficult to use, even for individuals, let alone an agent. Having a function with dozens of parameters can be difficult to use, especially for smaller models.
 
-## Tool Selection
+#### Tool Selection
 
 Now that the tools are created and defined, we can start the process of calling the tool. The LLM first needs to select the right tool for a given query, which can be a difficult task. Especially with potentially dozens of complex tools available, the LLM not only needs to select the most appropriate one (if one at all) but also use it correctly. Although we can share an extensive JSON schema for each tool, the LLM needs to be capable enough to actually follow it through. This is where reasoning LLMs shine. They can spend any number of tokens “thinking” about which tools to use and how to properly use them as long as they fit within the context window and leave enough for generating the answer. Illustrated in Figure 5-7 is the reasoning process of LLMs to decide which tool to use and how.
 
@@ -3788,7 +3788,7 @@ Note that the planning capabilities of LLMs are vital to having a good selection
 
 Figure 5-8. An example of Retrieval-Augmented Generation (RAG) for searching and retrieving tool definitions
 
-## Tool Calling
+#### Tool Calling
 
 Next, when the LLM ends its thinking process, it can start creating the tool call. It will output a string, and if the LLM is capable enough, correctly format the tool call with the given arguments. This is illustrated in Figure 5-9 with the system prompt that we defined in the section “Tool Definition”.
 
@@ -3798,17 +3798,17 @@ Figure 5-9. After reasoning, the answer may contain the tool call
 
 However, this answer is merely a string and will not execute the tool. In fact, you can view this output as merely the intention of the LLM to call a tool. Without any help from the user or additional software, nothing will happen. We will have to extend the Tools class further with functions that extract and parse the JSON call:
 
-## import json from typing import Any
+`import json from typing import Any`
 
 **from illustrated\_agents.chapters.ch2 import** Response
 
 **class Tools**(Tools):
 
-## """Tool registry for the Agent."""
+`"""Tool registry for the Agent."""`
 
 **def** parse(self, response: Response) -> Response:
 
-## """Parse a JSON tool call from text."""
+`"""Parse a JSON tool call from text."""`
 
 text = response.content
 
@@ -3816,7 +3816,7 @@ text = response.content
 
 start, end = text.find("{"), text.rfind("}") + 1 tool\_call = json.loads(text[start:end])
 
-## # Add the parsed tool call to the response
+#### # Add the parsed tool call to the response
 
 **return** Response(
 
@@ -3828,9 +3828,9 @@ content=response.content, reasoning=response.reasoning, tool\_call=tool\_call,
 
 **def** execute(self, response: Response) -> Any:
 
-## """Run a registered tool.
+`"""Run a registered tool.`
 
-## Arguments:
+#### Arguments:
 
 tool\_call: A parsed tool call dict with "tool" and "kwargs" keys.
 
@@ -3844,7 +3844,7 @@ response = input(f"Allow {name}? [y/N] ").strip().lower() **if** response **not 
 
 **return** f"Tool '{name}' was denied by the user."
 
-## # Handle registered tools
+#### # Handle registered tools
 
 **if** name **in** self.registry:
 
@@ -3854,23 +3854,23 @@ tool\_func = self.registry[name]["function"] **return** tool\_func(\*\*kwargs)
 
 The updated Tools class now has two additional functions:
 
-## parse
+#### parse
 
 Parses the string into JSON.
 
-## execute
+#### execute
 
 Executes the tool call. Note that we also add a human-in-the-loop that allows you to approve certain tools before execution. We cover the human-in-the-loop more extensively in Chapter 10 where we create a coding agent.
 
 We reinitialize the Tools class and reregister the tool. Then, let’s demonstrate with an example of how the tool would be executed:
 
-## tools = Tools() tools.add\_tool(
+#### tools = Tools() tools.add\_tool(
 
 "multiply", multiply, "Multiplies two numbers: multiply(a: str, b: str)"
 
 )
 
-## # Fake LLM response
+#### # Fake LLM response
 
 response = Response(
 
@@ -3878,37 +3878,37 @@ content='{"tool": "multiply", "kwargs": {"a": "3.1", "b": "6.5"} }'
 
 )
 
-## # Parse into a tool call
+#### # Parse into a tool call
 
 response = tools.parse(response)
 
-## # Execute the tool
+#### # Execute the tool
 
 tools.execute(response)
 
 Which gives:
 
-## 20.150000000000002
+#### 20.150000000000002
 
 Great! The Response object contains the content of the model and parses that into a tool call. After parsing, the JSON can be used to actually call the tool.
 
-## NOTE
+**NOTE**
 
 Although regular expressions can be used to extract our tool, they will not work if the tool call has a very slightly different structure or if the JSON structure is more complex. Instead, more robust techniques might be needed to extract the arguments, such as [jsonschema](https://oreil.ly/l_tSO), which is a Python package for validating JSON schemas.
 
 Another common technique is to use [Pydantic](https://oreil.ly/3IwZW), a Python package for data validation. It can be used to create data classes where each piece of data can be validated. It allows you to create JSON schemas of your tools to feed to the LLM. Likewise, the output of the LLM can be converted to JSON and validated through Pydantic.
 
-## Tool Output Processing
+#### Tool Output Processing
 
 We still need to do something with the output of the tool call. In our example, the LLM ends with a tool call, which we process and call ourselves. To feed the output back into the LLM, we can use the messages structure that we explored in Chapter 4.
 
 Specifically, we can add messages with two roles:
 
-## assistant
+#### assistant
 
 The assistant calls the multiply tool.
 
-## tool
+#### tool
 
 The output of the tool is returned.
 
@@ -3924,35 +3924,35 @@ Instead of using the tool role, we can use the user role and act as if we are ex
 
 **class Tools**(Tools):
 
-## """Tool registry for the Agent."""
+`"""Tool registry for the Agent."""`
 
 **def** observation(self, result: str) -> tuple[str, str]:
 
-## """Return the observation as a user."""
+`"""Return the observation as a user."""`
 
 **return** "user", f"OBSERVATION: {result}"
 
 **def** is\_done(self, response: Response) -> bool:
 
-## """The \`TinyAgent\`'s stopping mechanism."""
+`"""The \\`TinyAgent\\`'s stopping mechanism."""`
 
 **if not** response.tool\_call:
 
-## return True
+`return True`
 
 **if** response.tool\_call["tool"] == "final\_answer":
 
 response.content = response.tool\_call.get("kwargs", "")
 
-## return True return False
+`return True return False`
 
 The updated Tools class now has two additional functions:
 
-## observation
+#### observation
 
 Returns the output of the tool call
 
-## is\_done
+#### is\_done
 
 Stops your TinyAgent if there is no tool call or it calls the final\_answer tool. In Chapter 6, we’ll explore the final\_answer tool in more depth when the agent has to decide how to give back a final answer.
 
@@ -3968,15 +3968,15 @@ We then feed these messages back into the LLM to create our final answer. Althou
 
 Figure 5-12. An example of how the LLM processes the tool’s output through the conversation history
 
-## TinyAgent with Tools
+#### TinyAgent with Tools
 
 Now that we have all the components for calling tools, it’s finally time to update your TinyAgent to make use of them. We highlighted the code that was added to your
 
-## TinyAgent:
+#### TinyAgent:
 
 **from illustrated\_agents.chapters.ch2 import** LLM, Trajectory **from illustrated\_agents.chapters.ch4 import** Memory
 
-## class TinyAgent:
+`class TinyAgent:`
 
 """A minimal, modular, and educational agent framework."""
 
@@ -3984,9 +3984,9 @@ Now that we have all the components for calling tools, it’s finally time to up
 
 self.llm = llm self.memory = memory self.tools = tools self.planner = **None** # Chapter 6: Add Planning
 
-## self.trajectory = Trajectory()
+`self.trajectory = Trajectory()`
 
-## # Build system prompt with all components
+#### # Build system prompt with all components
 
 system\_prompt = "You are a helpful assistant.**\n\n**" system\_prompt += self.tools.prompt
 
@@ -3994,7 +3994,7 @@ self.memory.add("system", system\_prompt)
 
 **def** run(self, task: str) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.memory.add("user", task) self.trajectory.initialize(task)
 
@@ -4002,7 +4002,7 @@ self.memory.add("user", task) self.trajectory.initialize(task)
 
 **def** \_step(self) -> str:
 
-## """Perform a single step.""" # THOUGHT: Generate response and add to memory
+`"""Perform a single step.""" # THOUGHT: Generate response and add to memory`
 
 response = self.llm.generate(
 
@@ -4012,23 +4012,23 @@ self.memory.get\_messages(), tools=self.tools.schemas
 
 )
 
-## # Tool parsing
+#### # Tool parsing
 
 response = self.tools.parse(response)
 
-## # ANSWER: Stopping mechanism
+`# ANSWER: Stopping mechanism`
 
 **if** self.tools.is\_done(response):
 
 self.trajectory.add(response) **return** response.content
 
-## return self.\_execute\_action(response)
+`return self.\_execute\_action(response)`
 
 **def** \_execute\_action(self, response: Response) -> str:
 
-## """Execute a tool action."""
+`"""Execute a tool action."""`
 
-## # ACTION: execute tools
+#### # ACTION: execute tools
 
 result = self.tools.execute(response)
 
@@ -4038,81 +4038,81 @@ result = self.tools.execute(response)
 
 Out of all the changes to your TinyAgent, this chapter and the next include the largest set of them throughout the book. So, let’s go through them one by one!
 
-## The system prompt
+#### The system prompt
 
 In the \_\_init\_\_ of your TinyAgent, we now add a system prompt. As we covered in the section “Tool Definition”, this serves as a nice way for the agent to keep track of what tools it has available. With self.tools.prompt, we add the tools’ definitions to the system prompt as we did previously. As you will see in upcoming chapters (e.g., Chapter 6), the system prompt is going to be used for tracking more information than just tools.
 
-## NOTE
+**NOTE**
 
 Note that the SummarizationMemory would actually not work well with Tools since it continuously overrides the system prompt to track the summarized conversation history. Tools requires keeping the tool definition in the system prompt; this would essentially remove any information the LLM has about tools!
 
 A solution would be to always update a section of the system prompt rather than replacing it entirely. Try it out yourself and see if you can update the SummarizationMemory so that it will work nicely with Tools.
 
-## A single step
+#### A single step
 
 A single step (\_step) consists of the following components:
 
-## Generate a response
+#### Generate a response
 
 The LLM generates a response with self.llm.generate. You can call this the THOUGHT of the LLM, as it contains what it thinks about the current situation and how it would like to act.
 
-## Tool parsing
+#### Tool parsing
 
 If there is a tool call, it is parsed with self.tools.parse. As we covered in the section “Tool Calling”, this converts the string to a structured JSON output.
 
-## Tool execution
+#### Tool execution
 
 If there is a parsed tool call, it is executed with \_execute\_action (more on that coming up).
 
-## Stopping mechanism
+#### Stopping mechanism
 
 If there is no tool call, we stop execution entirely. This is not behavior we need at this moment since your TinyAgent does not yet run autonomously. However, it will become important in the next chapter, where the agent can run continuously.
 
-## Executing an action
+#### Executing an action
 
 Executing an action (\_execute\_action) consists of two steps:
 
-## Execute tool call
+#### Execute tool call
 
 Executing the JSON tool call with self.tools.execute(response), which performs the tool call as we covered in the section “Tool Calling”.
 
-## Track the result
+#### Track the result
 
 Track the output of the tool call. The LLM has to know what the output is in order to decide what to do next. As we covered in the section “Tool Output Processing”, we do this by adding the output as the user role and describing it with the prefix OBSERVATION.
 
 Finally, we track the state of the agent with the Trajectory module and the conversation history with the Memory module.
 
-## NOTE
+**NOTE**
 
 You might have noticed capitalized words scattered throughout this chapter’s code: THOUGHT, OBSERVATION, ACTION, and ANSWER. These are steps relating to the Reason and Act (ReAct) framework that we will use in Chapter 6 to create autonomous behavior.<sup>6</sup> As you might have guessed, these mean the following:
 
-## THOUGHT
+#### THOUGHT
 
 The reasoning of the LLM on what to do next.
 
-## ACTION
+#### ACTION
 
 The action or tool calls of the LLM are structured as JSON.
 
-## OBSERVATION
+#### OBSERVATION
 
 The output of the ACTION the LLM took.
 
-## ANSWER
+#### ANSWER
 
 The LLM’s final answer after running for one or more steps.
 
-## Running your TinyAgent with tool-calling capabilities
+#### Running your TinyAgent with tool-calling capabilities
 
 Now that you have a TinyAgent with tools, we can initialize it. Here, we choose a no-frills memory and simply track the entire conversation history:
 
-## from illustrated\_agents.chapters.ch2 import LLM
+#### from illustrated\_agents.chapters.ch2 import LLM
 
-## # Gemma 3 12B (no native thinking or tool calling)
+#### # Gemma 3 12B (no native thinking or tool calling)
 
-## llm = LLM(model="gemma3:12b")
+#### llm = LLM(model="gemma3:12b")
 
-## # Register tool
+#### # Register tool
 
 tools = Tools() tools.add\_tool(
 
@@ -4120,11 +4120,11 @@ name="multiply", func=multiply, description="Multiplies two numbers: multiply(a:
 
 )
 
-## # Memory
+#### # Memory
 
 memory = Memory()
 
-## # Initialize Agent
+#### # Initialize Agent
 
 ![](images/page_260_equation_22.jpg)
 
@@ -4132,9 +4132,9 @@ Your TinyAgent now has access to an LLM, memory, and tools!
 
 Let’s run a simple query to see if it can properly choose, parse, and execute its tool:
 
-## # A query that requires the use of a tool
+#### # A query that requires the use of a tool
 
-## agent.run("What is 5.1 times 7.3?")
+#### agent.run("What is 5.1 times 7.3?")
 
 This gives us:
 
@@ -4164,11 +4164,11 @@ With the many steps an LLM has to correctly follow to call the appropriate tool,
 
 A more stable approach tends to be to train a model on specific tool-calling tasks so it can generalize better. Before, we briefly mentioned the use of the tool role. In the next section, we explore in depth how models learn to use that.
 
-## Tool Learning
+#### Tool Learning
 
 Instilling tool-calling capabilities into LLMs can be a difficult task, especially when an LLM has not been trained to do so. Learning tools can be achieved through various methodologies. In this section, we’ll explore the three most common categories of tool learning, namely in-context learning, supervised fine-tuning, and reinforcement learning.
 
-## In-Context Learning
+#### In-Context Learning
 
 In-context learning, the ability of LLMs to learn from a few examples in their context,<sup>7</sup> is an exceptionally useful technique to enable new behavior in LLMs without the need to fine-tune them. As we covered in Chapter 3, it is also known as few-shot prompting or few-shot learning, where you provide several examples to the LLM to learn from. Specifically, it’s a prompt engineering technique where you give some examples of the behavior that you want the LLM to repeat. In our case, and as illustrated in Figure 5-13, we want the LLM to output the tool call in a specific format by following the examples we created ourselves.
 
@@ -4184,7 +4184,7 @@ Figure 5-14. Examples of tool usage can also be provided as separate roles inste
 
 Since LLMs are great at pattern recognition, providing these example tool calls helps them follow the structure of the tool call we had in mind. Note that in-context learning improves as the LLM becomes more capable.
 
-## Supervised Fine-tuning
+#### Supervised Fine-tuning
 
 Although prompting is a straightforward method for enabling tool usage, it does require filling up the context window with additional instructions. As we explored in Chapter 4, we want to prevent filling up the context window, as it might degrade the performance of your model. There is also a risk of the model not following instructions through prompting if you have too many instructions.
 
@@ -4226,7 +4226,7 @@ To enable this in-line tool calling behavior in Toolformer, the model needs to b
 
 Figure 5-19. Overview of the data creation process of Toolformer
 
-## NOTE
+**NOTE**
 
 In the context of SFT, getting quality data for tool calling can be a challenge. For many prompts, there is not a single correct tool call. Multiple tools, argument formats, or call sequences may all lead to valid outcomes. For instance, if we want to extract the README.md from a given GitHub repository, a model could call
 
@@ -4236,7 +4236,7 @@ In other words, the original data was adjusted to include tool calls instead of 
 
 Finally, the LLM (GPT-J, a variant of GPT-3) was fine-tuned using this updated data using SFT. At the time, this technique showed significant improvements over zero-shot performance and competed with larger models. However, SFT on this data made generalization difficult. SFT tends to be sensitive to the exact wording and prompt that is being used because it attempts to recreate what it is being shown. As we will explore next, RL tends to be a much more stable technique for generalization in tool use.
 
-## Reinforcement Learning
+#### Reinforcement Learning
 
 As we explored in Chapters 2 and 3, RL is an excellent method of training or fine-tuning to align your model to certain rewardable tasks. Compared to SFT, where an LLM trains on fixed examples with the correct answer, RL relies on trial and error. LLMs, through SFT, tend to mimic the input data and have difficulties generalizing what they learned. In RL, LLMs develop improved reasoning strategies not from being told exactly what to do (the mimicking behavior of SFT) but from repeatedly exploring feedback signals.
 
@@ -4252,19 +4252,19 @@ Although we will delve more deeply into RL in other chapters, let’s explore ho
 
 to enable tool learning and TIR.
 
-## ToolRL
+#### ToolRL
 
 A recent example showcasing how RL can be used to enable TIR is ToolRL.<sup>9</sup> This framework uses GRPO, which we briefly covered in DeepSeek-R1’s training procedure in Chapters 2 and 3. To differentiate between stages of thinking, tool calling, and answering the query, the developers used the &lt;thinking&gt;&lt;/thinking&gt;, &lt;tool_call&gt;&lt;/tool_call&gt;, and &lt;answer&gt; &lt;/answer&gt; tokens, respectively.
 
 Compared to DeepSeek-R1, their usage of rewards in GRPO is quite straightforward. Two rewards are defined to enable tool usage:
 
-## Correctness
+#### Correctness
 
 Is a tool called correctly?
 
 Scores are given based on whether the correct tool names and parameters were used.
 
-## Format
+#### Format
 
 Is the appropriate format used?
 
@@ -4280,7 +4280,7 @@ Interestingly, the authors also experimented with length rewards to encourage lo
 
 Note that GRPO is a very flexible framework and allows you to develop the rewards that are best suited for a given use case. As such, this strategy of using tool-based rewards in GRPO can also be used for non-reasoning models by simply removing or updating the format reward.
 
-## Search-R1
+#### Search-R1
 
 To further explore what RL is capable of, let’s take a closer look at Search-R1, an efficient RL framework for integrating search as a tool into an LLM’s reasoning process.11 <sub>In</sub> this framework, the LLM learns to generate one or more search queries during step-by-step reasoning autonomously.
 
@@ -4308,7 +4308,7 @@ Figure 5-24. Training process to create Search-Qwen2.5
 
 These kinds of frameworks and methodologies leveraging RL have become increasingly popular as the reward structure for tool calling is generally quite straightforward. It’s trivial to check if a tool has been called correctly and if the correct arguments have been used (as in ToolRL). Moreover, RL works well for rewards that are verifiable, such as coding and tool calling. As such, there has been an increase in models that were trained using RL and additionally adopted tool-based rewards, such as the strong open source Qwen3 and GPT-OSS models.<sup>12,13</sup>
 
-## TinyAgent with Native Tool-Calling Capabilities
+#### TinyAgent with Native Tool-Calling Capabilities
 
 SFT and RL are great techniques for instilling tool-calling behavior into the models themselves without needing to perform explicit CoT instructions in your prompts. This process, as illustrated previously, does create a bit of “magic” when running these tool-calling capabilities with
 
@@ -4390,9 +4390,9 @@ A variant of Tools that creates and parses tool calls
 
 Let’s start with the tool\_to\_schema function. It is a helper function that easily allows us to convert any given function to a JSON schema by inspecting the function’s name, docstrings, and parameters:
 
-## import inspect from typing import Callable
+`import inspect from typing import Callable`
 
-## # Convert specific types to string descriptions
+#### # Convert specific types to string descriptions
 
 TYPE\_MAP = {
 
@@ -4400,13 +4400,13 @@ str: "string", int: "integer", float: "number", bool: "boolean", list: "array", 
 
 }
 
-## def tool\_to\_schema(function: Callable) -> dict:
+`def tool\_to\_schema(function: Callable) -> dict:`
 
 """Convert a Python function to an OpenAI-style tool schema."""
 
 signature = inspect.signature(function)
 
-## # Extract meatadata
+#### # Extract meatadata
 
 properties, required = {}, [] **for** name, parameter **in** signature.parameters.items():
 
@@ -4414,7 +4414,7 @@ properties[name] = {"type": TYPE\_MAP.get(parameter.annotation, "string")} **if*
 
 required.append(name)
 
-## # Fill schema
+#### # Fill schema
 
 schema = {
 
@@ -4434,7 +4434,7 @@ schema = {
 
 You can run it like so:
 
-## print(tool\_to\_schema(multiply))
+#### print(tool\_to\_schema(multiply))
 
 This gives:
 
@@ -4444,7 +4444,7 @@ This gives:
 
 'name': 'multiply', 'description': 'Multiply two values.', 'parameters': {
 
-## 'type': 'object',
+#### 'type': 'object',
 
 'properties': {'a': {'type': 'string'}, 'b': {'type': 'string'}}, 'required': ['a', 'b']
 
@@ -4456,73 +4456,73 @@ This gives:
 
 This standardized format is OpenAI-compatible, and the inference engine will convert this to the model’s chat template. Next, let’s make the NativeTools class that creates this schema and parses the output so it can be used to execute tool calls:
 
-## import json from illustrated\_agents.chapters.ch2 import Response from illustrated\_agents.chapters.ch5 import Tools
+`import json from illustrated\_agents.chapters.ch2 import Response from illustrated\_agents.chapters.ch5 import Tools`
 
 **class NativeTools**(Tools):
 
 """Tool registry using native function calling."""
 
-## @property def schemas(self) -> list[dict]:
+#### @property def schemas(self) -> list[dict]:
 
 """Return tool functions for native function calling."""
 
-## return [
+`return [`
 
 tool\_to\_schema(tool["function"]) **for** tool **in** self.registry.values()
 
 ]
 
-## @property def prompt(self) -> str:
+#### @property def prompt(self) -> str:
 
 """Empty because we don't need a prompt for native tool calling"""
 
-## return ""
+`return ""`
 
-## def parse(self, response: Response) -> Response:
+`def parse(self, response: Response) -> Response:`
 
 """Parse a tool call.""" # If there's no tool call, return the response as is
 
-## if not response.tool\_call: return response
+`if not response.tool\_call: return response`
 
-## # Extract the tool name and arguments from the tool call
+#### # Extract the tool name and arguments from the tool call
 
 ![](images/page_280_equation_21.jpg)
 
-## "tool": response.tool\_call["function"]["name"], "kwargs": args,
+#### "tool": response.tool\_call["function"]["name"], "kwargs": args,
 
 }
 
 \# Add the parsed tool call to the response
 
-## return Response(content=response.content, reasoning=response.reasoning, tool\_call=tool\_call,
+`return Response(content=response.content, reasoning=response.reasoning, tool\_call=tool\_call,`
 
 )
 
-## def observation(self, result: str) -> tuple[str, str]:
+`def observation(self, result: str) -> tuple[str, str]:`
 
 """Native tool results use the 'tool' role."""
 
-## return "tool", str(result)
+`return "tool", str(result)`
 
-## def is\_done(self, response: Response) -> bool:
+`def is\_done(self, response: Response) -> bool:`
 
 """No tool call means the \`TinyAgent\` is done.""" **return not** response.tool\_call
 
 The NativeTools class follows Tools closely and makes a couple of changes:
 
-## schemas
+#### schemas
 
 Create an OpenAI-compatible schema in JSON.
 
-## prompt
+#### prompt
 
 No prompt is needed because that is handled by the inference engine.
 
-## parse
+#### parse
 
 Converts the LLM’s tool call into JSON and stores it in the Response class.
 
-## observation
+#### observation
 
 The observation is now tracked in the tool role.
 
@@ -4530,23 +4530,23 @@ Usage is exactly the same as the Tools class. All we need to do is add the tools
 
 **from illustrated\_agents.chapters.ch4 import** Memory **from illustrated\_agents.chapters.ch5 import** TinyAgent
 
-## # Tools
+`# Tools`
 
 tools = NativeTools() tools.add\_tool("multiply", multiply)
 
-## # Memory
+#### # Memory
 
 memory = Memory()
 
-## # Initialize Agent
+#### # Initialize Agent
 
 ![](images/page_281_equation_17.jpg)
 
-## agent.run("What is 5.1 times 7.3?")
+#### agent.run("What is 5.1 times 7.3?")
 
 After running the agent, let’s look at the memory to see if and how it called the tool:
 
-## print(agent.memory.get\_messages())
+#### print(agent.memory.get\_messages())
 
 Which gives:
 
@@ -4574,11 +4574,11 @@ Which gives:
 
 The tool was called successfully! Note how it uses tool\_calls to identify the tool and parameters while the tool role is used to observe the output.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/** ├── agent.py ← Updated (Added \`(Native)Tools\` to your \`TinyAgent\`) ├── llm.py ├── memory.py ├── toolbox.py ← New (A place to store your functions/tools) ├── tools.py ← New (Added\`Tools\` and \`Native\`) └── trajectory.py
 
-## Model Context Protocol
+#### Model Context Protocol
 
 In the previous sections, we explored how to connect tools to LLMs, making them capable of much more than text generation. Although their ability to then use tools is incredible, it’s not a free lunch. Imagine you have developed several prompts to instruct your LLM on how to use tools. As is typical in this field, a new LLM is released that you would like to try out, together with all the tools. Now imagine it has a new way of calling tools, which means you will have to create new integrations for all your tools. This is the N × M problem, where N is the number of LLMs and M is the number of tools available. You would have to write custom integrations for every LLM/tool combination.
 
@@ -4600,21 +4600,21 @@ Manually tracked and fed to the LLM Manually described (including its expected J
 
 Figure 5-28. An overview of the difficulty in describing tool definitions in the system prompt only Thus, MCP not only solves the N × M problem but also the problem of standardization. Note that MCP is not the only protocol for standardizing communication, like Agent2Agent (A2A) for standardizing interagent communication.<sup>15</sup> Although there are others, in 2026, it is arguably one <a href="https://oreil.ly/0UTDD">of the most popular protocols out there.<sup>16</sup> There are MCP servers for</a> Figma[,](https://oreil.ly/0UTDD) GitHub[, Home Assistant, and many others. You can find a nice overview of MCP servers](https://oreil.ly/0UTDD) on GitHub[.](https://oreil.ly/0UTDD)
 
-## Core Components
+#### Core Components
 
 To achieve all these useful capabilities, MCP consists of three components:
 
-## MCP host
+#### MCP host
 
 LLM application (such as Cursor) that manages connections, interprets tool schema, and
 
 manages routing
 
-## MCP client
+#### MCP client
 
 Maintains one-to-one connections with MCP servers
 
-## MCP server
+#### MCP server
 
 Provides context, tools, and capabilities to the LLMs
 
@@ -4630,7 +4630,7 @@ Servers expose three kinds of primitives to clients: tools (actions the LLM can 
 
 Figure 5-29. The main three components of MCP, namely the client, server, and host
 
-## The MCP Flow
+#### The MCP Flow
 
 MCP can be a bit of a mystery, even when showing and describing the core components. Instead, let’s go through an example of what it would be like to use the MCP to discover and call tools. Imagine you want your AI assistant (perhaps GitHub Copilot or Claude code) to summarize the five latest commits from your repository. This flow is numbered in the upcoming figures so we can accurately track each individual step.
 
@@ -4662,7 +4662,7 @@ In the book’s [GitHub repository](https://github.com/HandsOnLLM/An-Illustrated
 
 implementing MCP into your TinyAgent step-by-step.
 
-## Skills
+#### Skills
 
 With modules like tools and MCP, we can give an agent access to various actions it can take. However, when exactly to use those actions and how they fit into a larger workflow is not covered by any of these modules. Your agent is not intimately familiar with your team’s workflow, preferred tools, or coding standards. Having to repeat to your agent, every time you initialize it, that it should use [uv](https://oreil.ly/jrzMf) over [pip](https://oreil.ly/yUCnB) can be quite the annoyance. This is where Skills come in. Created by Anthropic, [Skills](https://oreil.ly/RZP3m) are a set of instructions, scripts, and resources the agent can use as context to perform a given task. They contain procedural knowledge, which are step-by-step instructions that allow the agent to understand how to best approach a task given in your specific context.
 
@@ -4670,21 +4670,21 @@ For instance, if you want it to create a presentation, you might need it to firs
 
 A Skill revolves around progressive disclosure. This means that the agent starts with minimal information on what the Skill may provide, and when it is accessed provides more information on how to execute it. This progression typically follows three layers of depth:
 
-## Layer 1 (always loaded)
+#### Layer 1 (always loaded)
 
 Metadata about the Skill (e.g., name and description)
 
-## Layer 2 (loaded when activated)
+#### Layer 2 (loaded when activated)
 
 The main Skill instructions
 
-## Layer 3 (loaded when needed)
+#### Layer 3 (loaded when needed)
 
 Additional resources to use (e.g., scripts and references)
 
 To explore these layers and the anatomy of a Skill, let’s use an example. Imagine you have many meetings to keep track of every week and want to convert your transcripts and rough notes into structured meetings notes with actions items. Your agent does not know beforehand how you want the notes structured, the context of the people you’re meeting, etc. A Skill would give the context needed to perform the task depending on the type of meeting you have. The first thing needed to create a Skill is the SKILL.md file.
 
-## The SKILL.md
+#### The SKILL.md
 
 Every Skill is required to have a SKILL.md file. The start of this file contains the Skill’s metadata, namely the name and a short description. For instance, the name of your Skill could be “meeting\_notes” and its description: “Use this skill when you want to turn meeting transcripts and notes into structured decisions and action items.” When you first interact with your agent, only this name and description are provided so that the agent can decide whether it’s worth exploring it in more detail for a given task. Regardless of how many Skills you add, their names and descriptions are always shared with the agent (often as a system prompt). This metadata section is formatted as YAML, so you can clearly separate this metadata from the rest.
 
@@ -4696,7 +4696,7 @@ This information is only given to the agent when it asks for it. Imagine that it
 
 Figure 5-33. The anatomy of the SKILL.md file
 
-## The Bundled Resources
+#### The Bundled Resources
 
 Skills can get quite large and unwieldy quickly. In our example of “meeting\_notes”, there can be instructions about different types of meetings. A 1:1 with your manager requires a different structure than a 1:1 with one of your colleagues or a 1:1 with your employee. The same applies to calls with external partners, team meetings, etc.
 
@@ -4735,7 +4735,7 @@ Table 5-1. The layers of progressive disclosure and their impact on tokens
 
 In the book’s [GitHub repository](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents), you’ll find an additional notebook that shows how to give your TinyAgent access to Skills.
 
-## Summary
+#### Summary
 
 In this chapter, we explored how tool calling gives LLMs the capabilities to interact with the world. We first covered the fundamentals of tool calling and how LLMs call tools in practice. We saw that as text-to-text entities, LLMs merely communicate the intent to call a tool. The act of actually calling the tool falls either to the user or to external software that automates this process. The flow of calling a tool involved the tool creation, definition, selection, calling, and output processing.
 
@@ -4775,7 +4775,7 @@ We then looked at one of the most exciting things in the realm of tool calling, 
 
 16 Yang, Yingxuan et al. 2025. “A Survey of AI Agent Protocols,” arXiv, 2504.16736.
 
-## Chapter 6. Planning and Reflection
+### Chapter 6. Planning and Reflection
 
 In Chapter 3, we covered reasoning LLMs and their capabilities to demonstrate complex chains of thought. Advanced reasoning enables behavior that is vital in agentic systems, namely the ability to plan actions and reflect on them.
 
@@ -4803,11 +4803,11 @@ In this chapter, we explore planning and reflection in agents and how they can b
 
 Figure 6-1. Planning is the final core component of a single agent
 
-## Planning
+#### Planning
 
 In Chapter 3, we explored how reasoning and extended thinking can bring LLMs to new heights. We briefly touched upon something vital in these systems, namely that advanced reasoning allows LLMs to plan out their behavior. There is a wide variety of methodologies to enable planning in reasoning LLMs effectively.
 
-## Task Decomposition
+#### Task Decomposition
 
 The first step in planning is to decompose an initial query into subtasks. Like the example at the beginning of the chapter, when you ask an agent to create a certain feature, it will split that query up into smaller tasks to execute. This is called task decomposition and allows the agent to simplify complicated tasks.<sup>1</sup> Figure 6-2 shows an example of the reasoning LLM creating this plan, where each task may also have a set of subtasks to complete.
 
@@ -4821,7 +4821,7 @@ The tasks and subtasks in this plan may describe a tool that the reasoning LLM m
 
 Figure 6-3. Combining planning with tool use, where the agent decomposes a goal into a multi-step execution plan
 
-## Chain-of-Thought
+#### Chain-of-Thought
 
 A major component of task decomposition, aside from having a reasoning LLM, is prompt engineering. We covered several of them in Chapter 3 from the perspective of reasoning traces, where several “thoughts” are sampled. We also covered Chain-of-Thought (CoT) as a common approach to create these reasoning traces. Remember that CoT is a process where the LLM is asked to solve problems step-by-step. This can be achieved by either providing examples to the LLM (few-shot prompting) or by simply stating, “Let’s think step-by-step” (zero-shot prompting). This step-by-step process is, in fact, task decomposition. The original query is processed through separate reasoning traces that rely on the ones that came before (Figure 6-4). In other words, it breaks down the problem into sequential reasoning substeps.
 
@@ -4831,15 +4831,15 @@ Figure 6-4. Chain-of-Thought carries out task decomposition in its reasoning ste
 
 The original idea of CoT was to make the model “think aloud” as a way to scale test-time compute and its performance. However, the “thinking” may very well be used as part of the planning process. For instance, when asked to create a plan and end it with “think step-by-step,” a reasoning LLM will first think about the steps needed to resolve the original query. This is the reasoning trace the LLM can leverage to create the plan:
 
-## User: Add a new feature to my existing codebase. Let's think step-by-step.
+User: Add a new feature to my existing codebase. Let's think step-by-step.
 
 LLM (CoT): First, I need to clarify the requirements. What kind of feature is needed? Second, I should analyze the existing codebase to understand the architecture. Third, I need to design the feature and make sure nothing is left out. Fourth, I should implement the feature in the existing codebase but without changing its original functionality.
 
 Fifth, I must test the feature thoroughly through unit and integration tests. Finally, I need to update the documentation to explain how the new feature works.
 
-## LLM (Plan): The plan will be as follows:
+#### LLM (Plan): The plan will be as follows:
 
-## [ ] Clarify requirements [ ] Analyze the existing codebase [ ] Design the feature [ ] Implement the feature [ ] Test the feature [ ] Update documentation
+#### [ ] Clarify requirements [ ] Analyze the existing codebase [ ] Design the feature [ ] Implement the feature [ ] Test the feature [ ] Update documentation
 
 As such, CoT is a flexible technique that can be used for task decomposition in general, not just for “thinking aloud.”
 
@@ -4851,7 +4851,7 @@ Figure 6-5. Four ways to handle a query: regular prompting, Chain-of-Thought, Se
 
 For self-consistency, the original task is broken down into subtasks, much like CoT, but multiple diverse paths are generated, and the most consistent answer is selected. In contrast, Tree of Thoughts explores multiple possible reasoning paths (where each node is a task or “thought”) instead of following a linear chain-of-thought. As we explored in Chapter 3, methodologies like Beam Search and Monte Carlo Tree Search using reward models can be used to choose the best path.
 
-## Explicit planning
+#### Explicit planning
 
 A CoT-like prompting technique for task decomposition that works quite well in the context of planning is least-to-most (LtM) prompting.<sup>4</sup> Released in 2022, LtM builds upon CoT by first decomposing the problem into subproblems. Then, these subproblems are solved one by one.
 
@@ -4865,37 +4865,37 @@ As in CoT prompting, the problem to be solved is decomposed into a set of subpro
 
 A more practical example is shown in Figure 6-7, where instead of attempting to solve the problem directly, two stages are executed:
 
-## Problem reduction
+#### Problem reduction
 
 The original problem is decomposed into a set of manageable tasks.
 
-## Sequentially solve subquestions
+#### Sequentially solve subquestions
 
 Each subtask is solved after the other. After each subtask, the previous subtask’s question and answer are appended.
 
 ![](images/page_305_image_0.jpg)
 
-## Figure 6-7. Least-to-most prompting on a math word problem, solving subquestions step-by-step to arrive at the final answer
+**Figure 6-7. Least-to-most prompting on a math word problem, solving subquestions step-by-step to arrive at the final answer**
 
 To create this behavior, few-shot prompting is used, where examples are provided to the LLM to show how to decompose the initial tasks and subsequently solve them.
 
 A zero-shot approach to task decomposition in the context of planning is plan-and-solve prompting.<sup>5</sup> This methodology is a direct extension of the zero-shot CoT, where instead of using “Let’s think step-by-step,” the LLM is asked to devise a plan first and then solve the problem step-by-step (Figure 6-8). It’s a two-step process that is akin to the thinking and answer steps that we explored in Chapter 3:
 
-## Prompting for reasoning generation
+#### Prompting for reasoning generation
 
 The model generates a plan and then carries it out by solving the problem step-by-step.
 
-## Answer extraction
+#### Answer extraction
 
 The output of the previous step is processed to create the final answer.
 
 ![](images/page_307_image_0.jpg)
 
-## Figure 6-8. Plan-and-solve prompting on a math problem, where the plan and execution happen within a single reasoning step
+**Figure 6-8. Plan-and-solve prompting on a math problem, where the plan and execution happen within a single reasoning step**
 
 Note how we again used the Q/A structure throughout these prompts. That was common in these early days of LLMs, where they were often trained primarily to autocomplete the prompt, so additional steering was needed for the model to understand that it should answer a given question. Their output is essentially the “thinking” process we know of reasoning LLMs, but it works just the same for regular LLMs, albeit an implicit process. Nowadays, most LLMs are already capable of creating advanced plans without needing complex instructions or specialized prompts. However, as explored in Chapter 3, they often need to be trained on these CoT- or planning-like reasoning traces to effectively reason and plan.
 
-## Action Sequencing
+#### Action Sequencing
 
 Least-to-most prompting and plan-and-solve prompting decompose a given problem into subtasks that are solved sequentially. These work great for LLMs, but not yet for agents, who sequence actions autonomously one after the other. Specifically, after the agent decides the (sub)goals it needs to achieve, it then determines a sequence of actions to continuously transition it from its current state to the desired goal state. This process is called action sequencing and requires not only a careful plan but also an efficient set of steps for the agent to follow.
 
@@ -4911,7 +4911,7 @@ The idea of these techniques is that agents rely on their LLMs’ reasoning capa
 
 Figure 6-9. Action sequencing in an agent, where the agent generates thoughts, actions, and observations in an iterative loop
 
-## Reason and act with prompting
+#### Reason and act with prompting
 
 In previous examples, we explored how reasoning can be enabled with CoT and how LLMs can take actions (such as with the Toolformer discussed in Chapter 5). This split between reasoning and acting is shown in Figure 6-10.
 
@@ -4927,15 +4927,15 @@ Figure 6-11. ReAct fuses reasoning and acting, allowing the LLM to produce a rea
 
 The interleaving of reasoning and actions creates a feedback loop in which the model repeatedly cycles through a thought-action-observation process. In each loop, the model is asked to separate its textual output into three components:
 
-## Thought
+#### Thought
 
 A reasoning step about the current situation
 
-## Action
+#### Action
 
 A set of actions to execute (e.g., tools)
 
-## Observation
+#### Observation
 
 A reasoning step about the result of the action
 
@@ -4953,23 +4953,23 @@ especially context engineering, as we discussed in Chapter 4.
 
 ![](images/page_314_image_0.jpg)
 
-## Figure 6-13. Two cycles of THOUGHT/ACTION/OBSERVATION using the ReAct framework
+**Figure 6-13. Two cycles of THOUGHT/ACTION/OBSERVATION using the ReAct framework**
 
 To give a bit more intuition about this ReAct flow and the final step in making your TinyAgent fully autonomous, let’s implement it. For the most part, ReAct requires careful prompting to nudge the LLM’s behavior toward loops of THOUGHT, ACTION, and OBSERVATION. To do so, let’s create the ReAct class as the first planner class to use in your
 
-## TinyAgent:
+#### TinyAgent:
 
-## import re from illustrated\_agents.chapters.ch2 import Response
+`import re from illustrated\_agents.chapters.ch2 import Response`
 
-## class ReAct:
+`class ReAct:`
 
-## """ReAct module."""
+`"""ReAct module."""`
 
 **def** \_\_init\_\_(self, max\_steps: int = 10):
 
-## """Initialize ReAct module.
+`"""Initialize ReAct module.`
 
-## Arguments: max\_steps: Maximum number of ReAct steps to perform. """
+#### Arguments: max\_steps: Maximum number of ReAct steps to perform. """
 
 self.max\_steps = max\_steps
 
@@ -4977,13 +4977,13 @@ self.max\_steps = max\_steps
 
 **return** """ # ReAct (Reason and Act)
 
-## You are a ReAct agent that performs exactly ONE step per turn.
+You are a ReAct agent that performs exactly ONE step per turn.
 
-## ## ReAct Format
+#### ## ReAct Format
 
-## You use the following format for each step:
+#### You use the following format for each step:
 
-## THOUGHT: [Your reasoning about what to do next] ACTION: {
+#### THOUGHT: [Your reasoning about what to do next] ACTION: {
 
 }
 
@@ -4991,13 +4991,13 @@ self.max\_steps = max\_steps
 
 An observation will be provided after each action. You do not generate the observation yourself.
 
-## ## ReAct Completion
+#### ## ReAct Completion
 
 To provide the final answer to the task, use an action blob with "tool": "final\_answer" tool.
 
 It is the only way to complete the task, else you will be stuck on a loop. So your final output should look like this:
 
-## ACTION: {
+#### ACTION: {
 
 "tool": "final\_answer", "kwargs": "insert your final answer here"
 
@@ -5053,7 +5053,7 @@ The updated TinyAgent is as follows, where we highlighted the code that was adde
 
 **from illustrated\_agents.chapters.ch2 import** Response, Trajectory **from illustrated\_agents.chapters.ch4 import** Memory **from illustrated\_agents.chapters.ch5 import** Tools
 
-## class TinyAgent:
+`class TinyAgent:`
 
 """A minimal, modular, and educational agent framework."""
 
@@ -5061,19 +5061,19 @@ The updated TinyAgent is as follows, where we highlighted the code that was adde
 
 self.llm = llm self.memory = memory self.tools = tools self.planner = planner
 
-## self.trajectory = Trajectory()
+`self.trajectory = Trajectory()`
 
-## # Build system prompt with all components
+#### # Build system prompt with all components
 
 system\_prompt = "You are a helpful assistant.**\n\n**" system\_prompt += self.planner.prompt system\_prompt += self.tools.prompt self.memory.add("system", system\_prompt)
 
 **def** run(self, task: str) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.memory.add("user", task) self.trajectory.initialize(task)
 
-## # \*Autonomy\* loop
+#### # \*Autonomy\* loop
 
 **for** step **in** range(self.planner.max\_steps):
 
@@ -5085,7 +5085,7 @@ result = self.\_step() **if** result **is not None**:
 
 **def** \_step(self) -> str | **None**:
 
-## """Perform a single step."""
+`"""Perform a single step."""`
 
 \# THOUGHT: Generate response and add to memory
 
@@ -5097,11 +5097,11 @@ self.memory.get\_messages(), tools=self.tools.schemas
 
 )
 
-## # Tool parsing
+#### # Tool parsing
 
 response = self.planner.parse(response) response = self.tools.parse(response)
 
-## # ANSWER: Stopping mechanism
+`# ANSWER: Stopping mechanism`
 
 **if** self.tools.is\_done(response):
 
@@ -5109,53 +5109,53 @@ self.trajectory.add(response) **return** response.content
 
 **return** self.\_execute\_action(response)
 
-## def \_execute\_action(self, response: Response) -> None:
+`def \_execute\_action(self, response: Response) -> None:`
 
-## """Execute a tool action."""
+`"""Execute a tool action."""`
 
-## # ACTION: execute tools
+#### # ACTION: execute tools
 
 result = self.tools.execute(response)
 
-## # OBSERVATION: add tool results to memory and display
+#### # OBSERVATION: add tool results to memory and display
 
 role, observation = self.tools.observation(result) self.memory.add(role, observation) self.trajectory.add(response, observation)
 
-## return None
+`return None`
 
 We highlighted the sections that were added to indicate how little actually is needed to go from a tool calling LLM to an autonomous agent.
 
 Let’s try the agent out and ask it to use several tools to answer a given question. We keep it simple and give it the add, multiply, and subtract tools:
 
-## from illustrated\_agents.chapters.ch2 import LLM from illustrated\_agents.toolbox import add, multiply, subtract
+#### from illustrated\_agents.chapters.ch2 import LLM from illustrated\_agents.toolbox import add, multiply, subtract
 
-## # Gemma 3 12B (no native thinking or tool calling)
+#### # Gemma 3 12B (no native thinking or tool calling)
 
 llm = LLM(model="gemma3:12b")
 
-## # Tools
+`# Tools`
 
 tools = Tools() tools.add\_tool("add", add, "add(a: str, b: str)") tools.add\_tool("subtract", subtract, "subtract(a: str, b: str)") tools.add\_tool("multiply", multiply, "multiply(a: str, b: str)")
 
-## # Memory
+#### # Memory
 
 memory = Memory()
 
-## # ReAct
+#### # ReAct
 
 ![](images/page_318_equation_21.jpg)
 
-## # Create agent
+#### # Create agent
 
 agent = TinyAgent(llm=llm, tools=tools, memory=memory, planner=react)
 
-## # Multi-step task with reasoning
+#### # Multi-step task with reasoning
 
 agent.run("What is (4.6 + 6.685) x 4, and then subtract 3.14 from the result?")
 
 This gives:
 
-## '42.0'
+#### '42.0'
 
 That is correct!
 
@@ -5211,37 +5211,37 @@ I added 4.6 and 6.685, multiplied the result by 4, and then subtracted 3.14. The
 
 The trajectory shows that the agent took four steps:
 
-## add
+#### add
 
 The agent using the THOUGHT field to already make up a plan to execute, of which the first was to add values together.
 
-## multiply
+#### multiply
 
 It reflects on its previous action and continues on with the next.
 
-## subtract
+#### subtract
 
 It reflects on its previous action and continues on with the next.
 
-## Returned the final answer
+#### Returned the final answer
 
 The agent saw that it calculated all the necessary steps and returned the final with the final\_answer tool.
 
 With the ReAct framework, we have all the major components to create a truly autonomous system that is capable of independently taking actions:
 
-## Reasoning LLM
+#### Reasoning LLM
 
 The agent’s brain that is capable of advanced decision making and planning
 
-## Tools
+#### Tools
 
 Used to interact with the agent’s environment
 
-## Memory
+#### Memory
 
 Prevents the LLM from forgetting past actions and observations
 
-## Planning
+#### Planning
 
 Task decomposition to create plans and frameworks, such as ReAct, to create autonomous behavior
 
@@ -5253,7 +5253,7 @@ Figure 6-14. Action sequencing allows the LLM to iteratively work on a problem u
 
 Where tools, as covered in Chapter 5, were all about single-turn processes, ReAct-like frameworks turn them into multi-turn processes that allow agents to make complete use of memory, tools, and planning.
 
-## Reason and Act with supervised fine-tuning
+#### Reason and Act with supervised fine-tuning
 
 ReAct-like frameworks have been quite popular for performing action sequencing. However, much like we explored in the tooling chapter, prompt engineering is only the first step in steering an LLM’s behavior. Prompt engineering, much like is done in ReAct, often requires few-shot prompting to get the correct behavior. This can waste tokens in the context and be difficult to get right. FireAct is one of the first methodologies to fine-tune an LLM on ReAct trajectories as a way to instill the ReAct framework into a small LLM.<sup>7</sup> The method is quite straightforward and consists of two steps.
 
@@ -5267,7 +5267,7 @@ Figure 6-15. Supervised fine-tuning applied using ReAct trajectories by keeping 
 
 These generated trajectories serve as the training data used for fine-tuning a smaller LM. The trajectories, however, are first converted to all have the same ReAct format. CoT, for instance, is turned into a one-round ReAct trajectory where the “thought” is the intermediate reasoning and “action” that returns the answer. Note that it does not have an observation since there is only one round. After formatting, this data is then used to fine-tune a smaller model (Llama 2). The authors experimented with both a full fine-tune as well as fine-tuning only a small part of the entire model using Low-Rank Adaptation.<sup>9</sup> From their experiments, fine-tuning on trajectories outperformed the prompt-based ReAct framework. Perhaps more importantly, there was no need to add few-shot examples to create the ReAct cycles, which makes inference more efficient and prevents needlessly filling up the context.
 
-## Reason and Act with reinforcement learning
+#### Reason and Act with reinforcement learning
 
 As we explored in Chapter 5, a limitation of SFT is that the LLM learns to mimic the example data instead of adapting through experiences. It lacks the ability to explore the environment, which tends to lead to suboptimal policies. In contrast, RL is a powerful approach for enabling LLMs to refine their strategies by learning from the feedback rather than simply mimicking behavior. By receiving rewards for actions and refining its policy through trial and error, the model is encouraged to actively explore its environment.
 
@@ -5279,7 +5279,7 @@ In step 1, the authors applied SFT, using ReAct data, on an LLM (Llama-2-7B Chat
 
 The following is an example directly taken from ALFWorld, complete with actions:
 
-## You are in the middle of a room. Looking quickly around you, you see a safe 1, a shelf 4, a drawer 2, a bed 1, a drawer 1, a shelf 5, a shelf 2, a sidetable 2,
+#### You are in the middle of a room. Looking quickly around you, you see a safe 1, a shelf 4, a drawer 2, a bed 1, a drawer 1, a shelf 5, a shelf 2, a sidetable 2,
 
 a shelf 3, a drawer 3, a shelf 1, a sidetable 1, a desk 1, and a garbagecan 1.
 
@@ -5325,29 +5325,29 @@ The first step to do this is to choose a model that is actually capable of nativ
 
 We previously implemented loops of:
 
-## THOUGHT
+#### THOUGHT
 
 A reasoning step about the current situation
 
-## ACTION
+#### ACTION
 
 An action to execute (e.g., a tool)
 
-## OBSERVATION
+#### OBSERVATION
 
 A generated observation (typically the output of a tool)
 
 However, with native tool calling, there is no need for explicit ACTION, and with native reasoning, there is no need for explicit THOUGHT. We can replace what we already have for each of them with the following:
 
-## THOUGHT
+#### THOUGHT
 
 Replace with Response.reasoning and NativeReAct
 
-## ACTION
+#### ACTION
 
 Replace with Response.tool\_call and NativeTools
 
-## OBSERVATION
+#### OBSERVATION
 
 Replace with adding the output of a tool to memory using Response.observation, which gives us the tool role
 
@@ -5355,7 +5355,7 @@ Since we already have NativeTools, we only need to create NativeReAct. In that c
 
 calling and reasoning, there’s no need for a ReAct-specific prompt or parsing it into THOUGHT/ACTION/OBSERVATION. Instead, all the behavior it needs is to define the maximum number of steps:
 
-## from illustrated\_agents.chapters.ch6 import ReAct
+#### from illustrated\_agents.chapters.ch6 import ReAct
 
 **class NativeReAct**(ReAct):
 
@@ -5371,51 +5371,51 @@ What is left is a for-loop that uses native tool calling and reasoning each step
 
 This means that the model can choose at every step whether to perform:
 
-## Reasoning
+#### Reasoning
 
 As captured in Response.reasoning
 
-## Tool calling
+#### Tool calling
 
 As captured in Response.tool\_call
 
-## Providing a final answer
+#### Providing a final answer
 
 As captured in Response.content
 
 Because this is all we needed already, let’s demonstrate it with an example:
 
-## from illustrated\_agents.chapters.ch4 import Memory from illustrated\_agents.chapters.ch5 import NativeTools from illustrated\_agents.chapters.ch6 import TinyAgent from illustrated\_agents.toolbox import add, multiply, subtract
+from illustrated\_agents.chapters.ch4 import Memory from illustrated\_agents.chapters.ch5 import NativeTools from illustrated\_agents.chapters.ch6 import TinyAgent from illustrated\_agents.toolbox import add, multiply, subtract
 
-## # Register tools
+#### # Register tools
 
 tools = NativeTools() tools.add\_tool("add", add, "add(a: str, b: str)") tools.add\_tool("subtract", subtract, "subtract(a: str, b: str)") tools.add\_tool("multiply", multiply, "multiply(a: str, b: str)")
 
-## # Memory
+#### # Memory
 
 memory = Memory()
 
-## # ReAct
+#### # ReAct
 
 ![](images/page_327_equation_22.jpg)
 
-## # Create agent
+#### # Create agent
 
 agent = TinyAgent(llm=llm, tools=tools, memory=memory, planner=react)
 
-## # Multi-step task with reasoning
+#### # Multi-step task with reasoning
 
 agent.run("What is (4.6 + 6.685) x 4, and then subtract 3.14 from the result?")
 
 Which gives:
 
-## 'The result is 42.0.'
+#### 'The result is 42.0.'
 
 As before, the answer is correct. Your TinyAgent now does ReAct natively. To see what happened behind the scenes, let’s explore the trajectory:
 
-## for index, step in enumerate(agent.trajectory.runs[0]["steps"]): print(f"-- Step {index+1} ---") if step.action: print(f"Tool: {step.action}")
+`for index, step in enumerate(agent.trajectory.runs[0]["steps"]): print(f"-- Step {index+1} ---") if step.action: print(f"Tool: {step.action}")`
 
-## else:
+`else:`
 
 print(f"Answer: {step.answer}")
 
@@ -5427,9 +5427,9 @@ Which gives:
 
 'query': 'What is (4.6 + 6.685) x 4, and then subtract 3.14 from the result?', 'steps': [Step(thought='1. Calculate \`(4.6 + 6.685)\`.\n
 
-## 2. Multiply the result of step 1 by \`4\`.\n3. Subtract \`3.14\` from the result of step 2.
+2. Multiply the result of step 1 by \`4\`.\n3. Subtract \`3.14\` from the result of step 2.
 
-## ... Since I cannot execute all steps at once, I must start with the first step.', action={'tool': 'add', 'kwargs': {'a': '4.6', 'b': '6.685'}}, observation='11.285',
+... Since I cannot execute all steps at once, I must start with the first step.', action={'tool': 'add', 'kwargs': {'a': '4.6', 'b': '6.685'}}, observation='11.285',
 
 answer=**None**, metadata=**None**
 
@@ -5469,43 +5469,43 @@ thought='... Since all calculations have been performed and the final result is 
 
 Looking at the steps, you can see something similar to the ReAct loop we had before:
 
-## Step 1
+#### Step 1
 
 Reasoning, tool call (add), and observation
 
-## Step 2
+#### Step 2
 
 Tool call (multiply) and observation
 
-## Step 3
+#### Step 3
 
 Tool call (subtract) and observation
 
-## Step 4
+#### Step 4
 
 Reasoning and answer
 
 Although similar to loops of THOUGHT/OBSERVATION/ACTION, it foregoes reasoning when it calls the tool. Each LLM will have different behavior, but they do generally boil down to these kinds of loops.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
-## TinyAgent/
+#### TinyAgent/
 
 ├── agent.py ← **Updated (Autonomy with a for-loop!)** ├── llm.py ├── memory.py ├── planning.py ← New (Added the ReAct (Reason and Act) framework) ├── toolbox.py ├── tools.py └── trajectory.py
 
 The true foundation of your TinyAgent is now complete! By exploring both prompt-based and native capabilities, you get to see how an agent actually works behind the curtain. If we had jumped directly into native capabilities, much of the behavior would have seemed like a closed box.
 
-## Agents That Continuously Improve
+#### Agents That Continuously Improve
 
 As AI agents evolve, instead of relying on training phases or reward models for improvement, these systems start relying on self-generated feedback loops to continuously improve their performance as they act. Feedback prevents agents from ending up in local minima and provides valuable information on potentially better solutions to pursue. In practice, not all feedback is equivalent, and continuous self-improvement is tricky to pursue for LLMs that are fundamentally static when they act. In this section, we explore methods for AI agents to reflect on their behavior and pursue self-improvement as they act with their environment(s).
 
-## Reflection
+#### Reflection
 
 The feedback that an agent gets from its environment is typically different from process feedback. The environment gives feedback based on an action: “When I do X (action), the environment gives back Y (feedback).” Feedback, as covered in this section, is often referred to as “reflection” to demonstrate that it is typically an internal process where the LLM should be critical of its own output and processes. After all, reflecting on past behavior helps us learn from prior failings. Reflection, however, can also be in tandem with external sources to supply feedback.
 
 The techniques covered in this section are all based on prompting techniques and are therefore relatively straightforward to implement.
 
-## Self-Refine
+#### Self-Refine
 
 An elegant approach to feedback is Self-Refine,<sup>13</sup> a prompting framework where the LLM provides feedback and refines its own results. The approach is quite straightforward and lets an LLM iteratively improve its answer by acting as its own editor. The idea was inspired by how people draft and revise their solutions.
 
@@ -5523,19 +5523,19 @@ Figure 6-19. An example from the Self-Refine paper where an LLM starts from a gi
 
 As you might have noted, this framework was built around LLMs refining and improving their own outputs, but no mention is given of an agentic system. Next, let’s explore how ReAct can use similar feedback mechanisms to improve agentic trajectories.
 
-## Reflexion
+#### Reflexion
 
 A more involved but quite successful attempt at instilling reflective behavior in agents is Reflexion,<sup>14</sup> a prompting framework where agents verbally reflect on previous tasks through internal and external feedback. The authors used three entities within this framework:
 
-## Actor LLM
+#### Actor LLM
 
 A ReAct LLM in charge of executing actions based on observations and trajectory data. This can be considered the main “brain” of the agent.
 
-## Evaluator LLM
+#### Evaluator LLM
 
 An LLM that assesses the quality of the current trajectory and output generated by the Actor LLM.
 
-## Self-Reflection LLM
+#### Self-Reflection LLM
 
 This LLM generates more nuanced and specific feedback based on the full trajectory,
 
@@ -5559,13 +5559,13 @@ tools, like search, to get more information. As such, feedback is an important c
 
 However, like all prompt-based techniques we have explored thus far, they only guide the agent toward behavior that we previously described without instilling that behavior into its parameters. Let’s explore techniques that allow reflective behavior to be a part of an agent’s nature through fine-tuning the model.
 
-## Self-Improvement
+#### Self-Improvement
 
 Reflecting on its behavior is the first step to the continuous self-improvement of agents, and although prompt-level heuristics are an important component, more fundamental changes are needed to guide agents toward continual self-improvement. To create this self-sustaining loop of reflection, reasoning, and task generation, RL has been shown to enable seemingly unbounded self-improvement with limited need for human-labeled data.
 
 There have been initial approaches attempting to mimic or use RL by iterating over attempts and updating policies, such as RISE,<sup>16</sup> which includes additional introspection steps to continuously improve outputs. More recent approaches, like R-ZERO and TTRL, generate their own training data and use RL to continuously self-improve and evolve as it critiques and improves its own output. Let’s explore these methods to get an understanding of how RL can be used for continuous self-improvement.
 
-## Test-time reinforcement learning
+#### Test-time reinforcement learning
 
 Labeled data for agentic traces that generalize well to other experiences is hard to create and generally a costly task, as it requires significant manual labor. This motivates the need for LLMs to learn by themselves rather than being directed purely by labeled data. The idea of self-play and self-experience is central in RL but often requires supervised data (such as query/reasoning/answer triplets) that are difficult to collect for complex and large-scale realworld tasks. This poses a substantial barrier to the self-improvement of LLMs.
 
@@ -5589,7 +5589,7 @@ Figure 6-22. Lucky hits in TTRL are correct signals despite the most frequent an
 
 Due to this elegant technique, TTRL can apply on-the-fly adaptation by fine-tuning the model as it encounters new problems. It is essentially an online approach to RL focused on learning during inference.
 
-## R-Zero
+#### R-Zero
 
 The idea of self-evolving reasoning LLMs without labeled data was further explored in R-Zero.<sup>18</sup> This technique uses two independent models with distinct roles to coevolve and challenge each other’s outputs. These models are initialized from the same base model and take on the roles of a Challenger and a Solver. The authors experimented with models from the Qwen3 family and the Llama-3.1 family.<sup>19,20</sup>
 
@@ -5597,19 +5597,19 @@ The Challenger is tasked with generating synthetic queries that are difficult fo
 
 There are several rewards/signals created during this process:
 
-## Uncertainty reward (a value between 0 and 1)
+#### Uncertainty reward (a value between 0 and 1)
 
 This indicates how certain the Solver is that it has created the correct answer frequently from all of its sampled answers. It is essentially the fraction of the Solver’s responses that match the most common answer. This reward aims to guide the Challenger to create difficult but solvable queries.
 
-## Repetition penalty (a value between 0 and 1)
+#### Repetition penalty (a value between 0 and 1)
 
 This penalty makes sure that the Challenger generates diverse queries. Otherwise, it would be stuck continuously optimizing the same difficult queries.
 
-## Format reward (either 0 or 1)
+#### Format reward (either 0 or 1)
 
 A reward given based on whether the Challenger generates queries between &lt;question&gt; and &lt;/question&gt; tags.
 
-## Composite reward (a value between 0 and 1)
+#### Composite reward (a value between 0 and 1)
 
 A reward given to the Challenger by subtracting the repetition penalty from the uncertainty reward and making sure it does not go below 0.
 
@@ -5645,7 +5645,7 @@ Methods such as TTRL and R-Zero are, at the time of writing, newer techniques th
 
 Figure 6-26. Test-time training moves compute more during inference where we can more easily scale existing models
 
-## Summary
+#### Summary
 
 In this chapter, we explored how LLMs can plan out behavior and reflect on actions taken when executing this plan. We covered how task decomposition allows LLMs to break down complex problems into small problems that each can be solved on its own. CoT-like techniques were explored and demonstrated how they can be used to perform explicit planning. We then explored how, after planning, agents can perform sequences of actions through a widely used technique,
 
@@ -5665,7 +5665,7 @@ In the next chapter, we’ll cover various methodologies of evaluating agents. D
 
 6 Yao, Shunyu et al. 2022. “ReAct: Synergizing Reasoning and Acting in Language Models,” The Eleventh International
 
-## Conference on Learning Representations.
+#### Conference on Learning Representations.
 
 7 Chen, Baian et al. 2023. “FireAct: Toward Language Agent Fine-Tuning,” arXiv, 2310.05915.
 
@@ -5673,7 +5673,7 @@ In the next chapter, we’ll cover various methodologies of evaluating agents. D
 
 9 Hu, Edward J. et al. 2022. “LoRA: Low-Rank Adaptation of Large Language Models,” The Tenth International
 
-## Conference on Learning Representations.
+#### Conference on Learning Representations.
 
 10 Song, Yifan et al. 2024. “Trial and Error: Exploration-based Trajectory Optimization for LLM Agents,” arXiv, 2403.02502.
 
@@ -5681,7 +5681,7 @@ In the next chapter, we’ll cover various methodologies of evaluating agents. D
 
 12 Rafailov, Rafael et al. 2023. “Direct Preference Optimization: Your Language Model Is Secretly a Reward Model,”
 
-## Advances in Neural Information Processing Systems, 36: 53728-53741.
+Advances in Neural Information Processing Systems, 36: 53728-53741.
 
 13 Madaan, Aman et al. 2023. “Self-Refine: Iterative Refinement with Self-Feedback,” Advances in Neural Information Processing Systems, 36: 46534-46594.
 
@@ -5693,7 +5693,7 @@ In the next chapter, we’ll cover various methodologies of evaluating agents. D
 
 17 Zuo, Yuxin et al. 2025. “TTRL: Test-Time Reinforcement Learning,” arXiv, 2504.16084. 18 Huang, Chengsong et al. 2025. “R-Zero: Self-Evolving Reasoning LLM from Zero Data,” arXiv, 2508.05004. 19 Yang, An et al. 2025. “Qwen3 Technical Report,” arXiv, 2505.09388. 20 Dubey, Abhimanyu et al. 2024. “The Llama 3 Herd of Models,” arXiv, 2407.
 
-## Chapter 7. Evaluating Agents
+### Chapter 7. Evaluating Agents
 
 The previous chapters built up the components of an agent one by one: how it reasons, how it uses tools, how it stores and retrieves memory, and how it plans across multiple steps. By now you have a mental model of how these pieces fit together to form the system we call an AI agent. The natural next question to ask is, how do we know if any of it is working?
 
@@ -5705,7 +5705,7 @@ We’ll start with benchmarks, which you’ll encounter most often in model anno
 
 Figure 7-1. This chapter covers how LLMs and agents are evaluated and explores how we move from evaluating the output to evaluating an agent’s intermediate steps (trajectory)
 
-## Public Benchmarks and Leaderboards
+#### Public Benchmarks and Leaderboards
 
 A benchmark is a fixed set of tasks paired with a way to score them, so that different models can be measured against the same yardstick and compared directly. Take SWE-bench Verified, one of the rows in Figure 7-2. It’s a collection of real GitHub issues from open source projects. To score a point, a model (or an agent built on top of it) has to read the description of the issue, explore the code repository, and produce a patch that makes the project’s existing tests pass (they exist but are hidden from the model). The score is simply the percentage of issues the agent solves.
 
@@ -5723,7 +5723,7 @@ In the next section, we’ll map common benchmark categories you’ll encounter.
 
 Figure 7-2. A benchmark table from [Google](https://oreil.ly/BFPBd)
 
-## Coding and Software Engineering
+#### Coding and Software Engineering
 
 Arguably the most mature family of agent benchmarks measures the ability to write, fix, and reason about code. These have achieved a moment of being the gold standard of agent evaluation precisely because code is verifiable: the code either executes and passes unit tests or it does not.
 
@@ -5731,29 +5731,29 @@ SWE-bench and its subsequent variants are the canonical example. Each example is
 
 We cover coding agents and more of their evaluations in Chapter 10.
 
-## Tool Use
+#### Tool Use
 
 Tool use benchmarks test whether an agent calls the right tools with the right arguments. This is a more targeted check on the specific capabilities of tool calling that we covered in Chapter 5 instead of end-to-end task completion. [BFCL (Berkeley Function Calling Leaderboard)](https://oreil.ly/JerlT) is one key benchmark here, testing function-calling accuracy across hundreds of API schemas including nested parameters and ambiguous inputs. [τ bench](https://taubench.com) (pronounced “tau bench”) goes deeper, testing tool use across realistic multi-turn customer service scenarios that require following specific business policies and maintaining context over a long conversation.
 
-## Software and Computer-Use Environments
+#### Software and Computer-Use Environments
 
 A key and growing area of agent benchmarks is one where the agent must navigate a digital environment such as a desktop, browser, or application interface and conduct a sequence of actions to achieve a specific goal. Benchmarks such as [OSWorld](https://os-world.github.io) place agents inside simulated computer environments where they must complete realistic tasks such as editing documents, managing files, or configuring software. Unlike Terminal-Bench, however, this group of benchmarks often requires interacting with graphical interfaces, clicking buttons, navigating menus, and interpreting visual elements that appear in software designed for humans (e.g., Excel or online shops).
 
 The [WebArena](https://webarena.dev) benchmark narrows the scope to browser-based tasks, placing agents inside realistic replicas of live websites (such as a Reddit forum or a GitLab instance) to complete multi-step goals.
 
-## Real-World Task Completion
+#### Real-World Task Completion
 
 For agents to rise to their promise of tackling productive knowledge work, some benchmarks present the challenge of messy, open-ended tasks that look like the kinds of work knowledge workers actually tackle. These tasks typically require a mixture of reasoning, information retrieval, navigating ambiguity, and synthesis across multiple steps and sources. [GAIA](https://arxiv.org/abs/2311.12983) is one such benchmark that presents difficult (at the time), real-world questions that often require reading files and using web search to arrive at a verifiable final answer. [GDPval](https://oreil.ly/JlNix) is another one drawn from knowledge work of multiple professions from various sectors and domains.
 
 We have good reason to believe there will continue to be increasing demand for this category of evaluations. A [2026 analysis](https://arxiv.org/abs/2603.01203v2) titled How Well Does Agent Development Reflect Real-World Work? found that today’s benchmarks cluster heavily around programming, while the occupations that employ the most people and generate the most economic value go almost untested. That gap is where much of the expected demand for evaluations is likely to land.
 
-## Reasoning and Knowledge
+#### Reasoning and Knowledge
 
 Another family benchmark commonly seen in comparison tables is one that measures a model’s ability to reason about complex questions and apply knowledge across multiple domains. These [are typically difficult exam-style questions. MMLU (Massive Multitask Language Understanding) is one of the earliest and most widely cited examples, covering do](https://arxiv.org/abs/2009.03300)zens of subjects ranging from physics and medicine to law and history. [GPQA Diamond](https://arxiv.org/abs/2311.12022) is a more recent benchmark that pushes the difficulty further. It focuses on graduate-level questions in fields such as physics, biology, and chemistry that are intentionally designed to be difficult even for domain experts and resistant to simple memorization. [Humanity’s Last Exam](https://arxiv.org/abs/2501.14249) takes this even further, assembling extremely challenging questions across many disciplines.
 
 One thing that’s important to note is that these often test the underlying LLM, not necessarily the agentic abilities of tool use across multiple steps.
 
-## Other Groups of Benchmarks
+#### Other Groups of Benchmarks
 
 In addition to the main benchmarks we’ve discussed, you’ll come across a number of others that measure specialized capabilities. Some focus on abstract reasoning puzzles, such as ARC-AGI, which attempt to measure general problem-solving on unfamiliar tasks. Others evaluate multi-modal reasoning, where models must combine visual and textual information, as in MMMU. There are also benchmarks for long-context retrieval, sometimes called “needle-in-a-haystack” tests, that measure whether a model can locate specific information within very large documents.
 
@@ -5778,7 +5778,7 @@ ARC-AGI, MMMU, needle-in-
 
 Abstract reasoning, multi-modal,
 
-## Reading Benchmark Scores Critically
+#### Reading Benchmark Scores Critically
 
 Seasoned researchers and builders often develop a sense for things to look for and questions to ask instead of taking reported numbers at face value. Here’s a list of important questions that are frequently raised to critically examine benchmark scores:
 
@@ -5786,53 +5786,53 @@ How was the score produced?
 
 The next section, “Outcome Evaluation: Did the Agent Get the Right Output?”, explains the various methods for scoring a model. This is important knowledge because different evaluation setups can produce different results even on the same benchmark. Some come from deterministic checks such as unit tests or exact answers, while others rely on LLM judges to evaluate outputs that are subjective or open-ended.
 
-## Is partial success rewarded?
+#### Is partial success rewarded?
 
 Some benchmarks score each task as all-or-nothing while others may assign partial credit for getting part of the way there. The difference matters most for agents because they’re often used for tasks that have several steps. A high partial-credit score can hide an agent that rarely completes a task end to end, which is usually what you need it to do.
 
-## Which agentic harness was used?
+#### Which agentic harness was used?
 
 The same model can post different scores on a benchmark depending on the agentic harness it runs in. How the harness constructs prompts, parses tool calls, handles retry logic, and manages context and conversation history all move the number even with the model held fixed. The [SWE Atlas benchmark paper](https://arxiv.org/abs/2605.08366v1) shows this directly: it runs each frontier model both in its vendor harness (Codex CLI, Claude Code, Gemini CLI) and in a common minimal harness (mini-SWE-agent, which exposes only a bash tool) to separate the model from its scaffold. Scores shift between the two, and the ranking of the top models can even flip, so a reported number is best read as a model-and-harness pair.
 
-## Single run or multiple?
+#### Single run or multiple?
 
 A score from one run can flatter a lucky result. More trustworthy results would often report a metric that aggregates the score over many runs with a variance estimate. Some metrics are aggregate in nature, such as pass@k (pass-AT-k), which we’ll see in the next section.
 
-## Is the benchmark in the training data?
+#### Is the benchmark in the training data?
 
 Data contamination is one of the most insidious issues in machine learning. If a model was trained on examples drawn from the benchmark, then the score is skewed by the model’s memorization instead of being strictly measured on capability. This is hard to verify aside from completely open models that disclose the training datasets in detail.
 
-## Who ran the evaluation?
+#### Who ran the evaluation?
 
 Self-reported scores from the lab releasing a model deserve more scrutiny than third-party replications. Independent evaluations sometimes find meaningful gaps from the reported numbers, even with identical setup. [Artificial Analysis](https://artificialanalysis.ai) and [Chatbot Arena](https://arena.ai) are two widely cited independent sources. Yet even independent leaderboards can be gamed, as described in
 
 The Leaderboard Illusion.<sup>1</sup>
 
-## Were prompts tuned specifically for that benchmark?
+#### Were prompts tuned specifically for that benchmark?
 
 Prompt engineering against a known benchmark can meaningfully move scores without reflecting any generalizable capability improvement. If the same prompting approach is not applied to all systems in the comparison table, the comparison can be uneven.
 
-## Does the scaffolding generalize?
+#### Does the scaffolding generalize?
 
 A system that includes a retrieval pipeline, a custom tool, or a verification step may score well on the benchmark while requiring significant engineering to transfer to a real deployment. When the scored evaluation system includes extra scaffolding, the question worth asking is whether that scaffolding transfers to your use case or was engineered specifically to perform well on this benchmark.
 
-## Is the benchmark saturated?
+#### Is the benchmark saturated?
 
 Once leading models exceed a certain threshold, say 85%, on a benchmark, score differences start to become noisy and less indicative of actual performance. That’s when you see the industry move to a more difficult benchmark (or variant) tackling the next level of difficulty in that type of task.
 
-## Which subset or variant was used?
+#### Which subset or variant was used?
 
 Many benchmarks have multiple versions that often vary in difficulty. Examples include GPQA versus GPQA Diamond, ARC Easy versus ARC Challenge, and MMLU versus MMLU-Pro.
 
-## What was the cost?
+#### What was the cost?
 
 A system that scores 20% more while spending 10 times the tokens or wall-clock time of a competitor isn’t straightforwardly better. Some evaluations report this; many don’t. Cost, token count, and latency all matter in your production system more than they might in the evaluation setup.
 
-## Outcome Evaluation: Did the Agent Get the Right Output?
+#### Outcome Evaluation: Did the Agent Get the Right Output?
 
 The benchmarks we’ve looked at score models based on a number of scoring methods. Understanding these methods is what lets you read a benchmark table critically and design your own evaluations well. Outcome evaluation scores the final results of a task—the patch produced, the answer returned, the report written—without regard to how the agent got there. We contrast this with a smaller subsequent section on trajectory evaluation, which examines the sequence of steps and tool calls the agent made along the way.
 
-## Human Evaluation
+#### Human Evaluation
 
 The most direct way to score an agent’s output is to have a person read it and judge it. Figure 7-3 shows the direct scoring, where a human evaluator/annotator reads the output from an agent and assigns a score, say 4 out 5, based on some criteria.
 
@@ -5866,13 +5866,13 @@ users compare anonymous model outputs and stable rankings emerge over time (usin
 
 Human evaluation is slow and expensive, but it remains the baseline against which all automated methods are validated. When a new LLM judge or scoring metric is proposed, showing that it correlates with human judgement is often how researchers establish that it measures something real.
 
-## Automated Evaluation
+#### Automated Evaluation
 
 Human evaluation does not scale to the continuous feedback loops that agent development requires. Agent builders iterate over hundreds if not thousands of prompt changes, model swaps, versions of the agent, and example test points that can easily add up to requiring millions of complex judgements. That’s where automated evaluation comes in.
 
 Automated evaluation covers a spectrum from static automated checks to judgements made by another model. The right method depends on the kind of output your agent produces.
 
-## Building a simple agent evaluator
+#### Building a simple agent evaluator
 
 Before going into specific methods, let’s first create a simple framework that we can use to perform automated evaluation on your TinyAgent. To do so, we first need to create the Benchmark dataclass. The Benchmark contains information on the task (name), the examples in the benchmark to test (examples), and the method of performing automated evaluation (scorer). The scorer is a function that takes in a prediction and an example from the benchmark. Depending on the scorer, it should either always return a boolean to indicate whether the prediction is correct or not, or it should always return a score:
 
@@ -5900,51 +5900,51 @@ We then need an Evaluator class that runs a set of examples against a selected s
 
 \# Gemma 4 E4B (with native thinking and tool calling)
 
-## llm = LLM(model="gemma4:e4b", think=True)
+#### llm = LLM(model="gemma4:e4b", think=True)
 
-## class Evaluator:
+`class Evaluator:`
 
 """Run a TinyAgent over a Benchmark and aggregate the results."""
 
-## def \_\_init\_\_(self, create\_agent: Callable):
+`def \_\_init\_\_(self, create\_agent: Callable):`
 
 """Initialize with a function that creates a new agent instance."""
 
-## self.create\_agent = create\_agent
+`self.create\_agent = create\_agent`
 
-## def run(self, benchmark: Benchmark) -> dict:
+`def run(self, benchmark: Benchmark) -> dict:`
 
 """Run the agent on examples in the benchmark and score the results."""
 
-## # Run each example and collect results
+#### # Run each example and collect results
 
-## results = [] for example in benchmark.examples: agent = self.create\_agent() prediction = agent.run(example["task"]) or "" passed = benchmark.scorer(prediction, example) results.append({"prediction": prediction, "passed": passed,
+results = [] for example in benchmark.examples: agent = self.create\_agent() prediction = agent.run(example["task"]) or "" passed = benchmark.scorer(prediction, example) results.append({"prediction": prediction, "passed": passed,
 
 )
 
 }
 
-## # Aggregate pass rate
+#### # Aggregate pass rate
 
-## if results: pass\_rate = sum(result["passed"] for result in results) / len(results)
+`if results: pass\_rate = sum(result["passed"] for result in results) / len(results)`
 
-## else:
+`else:`
 
-## pass\_rate = 0.0
+#### pass\_rate = 0.0
 
-## # Return detailed results and overall pass rate
+#### # Return detailed results and overall pass rate
 
-## return {
+`return {`
 
-## "name": benchmark.name, "pass\_rate": pass\_rate, "results": results,
+#### "name": benchmark.name, "pass\_rate": pass\_rate, "results": results,
 
 }
 
-## def create\_agent():
+`def create\_agent():`
 
 """Create a new instance of TinyAgent"""
 
-## return TinyAgent(llm=llm, memory=Memory(), tools=NativeTools(), planner=NativeReAct(),
+`return TinyAgent(llm=llm, memory=Memory(), tools=NativeTools(), planner=NativeReAct(),`
 
 )
 
@@ -5952,7 +5952,7 @@ The Evaluator will run a check for each example in the benchmark, determine whet
 
 Let’s explore how to use this in practice by covering several methods for automated evaluation.
 
-## Exact match
+#### Exact match
 
 The most straightforward form of automated evaluation is a deterministic check: the output either matches the expected answer or it doesn’t. If your agent is asked to extract the invoice total from a document and the correct answer is \$1,482.81, you can make that comparison directly in software. This goes quite far and powers a large number of benchmarks. Yet its beautiful simplicity is also its main drawback; many tasks in practice don’t simply output a single value. If the agent, for example, was to write a document, generate code, produce a plan, or synthesize information across many sources, exact match breaks down because there are many valid ways to express a correct answer.
 
@@ -5962,7 +5962,7 @@ To implement the exact match scoring mechanism, let’s first consider the bench
 
 **import re**
 
-## def exact\_match\_scorer(prediction: str, example: dict) -> bool:
+`def exact\_match\_scorer(prediction: str, example: dict) -> bool:`
 
 """Return True if the answer matches the prediction, False otherwise"""
 
@@ -5996,7 +5996,7 @@ Homo erectus? A) 1200 cc B) under 650 cc C) 1700 cc D) 1350 cc E) just under 100
 
 Then, we can run it like so:
 
-## # Run evaluation
+#### # Run evaluation
 
 ![](images/page_360_equation_7.jpg)
 
@@ -6014,11 +6014,11 @@ This gives:
 
 The model got one question right and two wrong. That is not too bad for such a small model. These types of questions test knowledge, which tend to be easier for larger models since they have more parameters to store information.
 
-## NOTE
+**NOTE**
 
 For some benchmarks, specific packages and harnesses were created in which you need to run your LLM. τ-bench, for instance, has an entire [framework](https://oreil.ly/4jm1q) that you can use to run the evaluation. This also makes evaluation difficult at times since different benchmarks might need different frameworks, which hinders tests of the generalizability of harnesses.
 
-## Programmatic checks
+#### Programmatic checks
 
 Programmatic checks extend exact matches into the broader category of automated verifiers. Rather than checking for a single string, you write code that verifies structural properties of the output. If we expect a JSON string output, we can automatically check if the output is valid JSON. For a coding agent where we expect a function implementation, we run unit tests and validate that the function behaves as expected. For more advanced coding outputs such as SWE-bench, in which the output is a patch that changes multiple files in a repository, the programmatic checks are a suite of unit tests that fail before the patch and have to run successfully after the patch is applied.
 
@@ -6026,7 +6026,7 @@ This approach is fast, cheap, and objective. It’s one reason coding agents ros
 
 To implement programmatic checks, we’ll use the IFEval benchmark.<sup>2</sup> This benchmark contains verifiable instructions, such as “write in more than 400 words” or “mention the keywords of AI at least 3 times.” These instructions can be verified by heuristics and need a separate “validator” for each of these instructions. As before, let’s start with the scoring mechanism:
 
-## def programmatic\_scorer(prediction: str, example: dict) -> bool:
+`def programmatic\_scorer(prediction: str, example: dict) -> bool:`
 
 """Check a prediction against its related check."""
 
@@ -6096,7 +6096,7 @@ Which gives:
 
 [We truncated the preceding long prediction (the full output is in the associated GitHub repository). The pass rate gives a score of 1, meaning that the model correctly followe](https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents)d all instructions!
 
-## LLM-as-a-judge
+#### LLM-as-a-judge
 
 When the output is too open-ended for a programmatic check, a natural move is to ask another capable language model to evaluate it. This is the LLM-as-a-judge pattern. LLM-as-a-judge is typically used to produce a single score or to choose a preferred output from two agents. Strong language models can assess fluency, logical coherence, information consistency given a ground truth context, and tone in ways that no programmatic check can. Figure 7-6 shows scoring with LLM-as-a-judge doing both absolute scoring as well as preference selection from two outputs.
 
@@ -6168,7 +6168,7 @@ Note how we simply replace the expected multiple-choice answer with the actual a
 
 Then, we can run the evaluation like so:
 
-## # Run evaluation
+#### # Run evaluation
 
 ![](images/page_365_equation_5.jpg)
 
@@ -6196,13 +6196,13 @@ We purposefully did not truncate the prediction because it showcases how close t
 
 What’s especially interesting about this output is that a score of 1 was given to the final example. The multiple-choice variant specifically stated that the answer should be “good” (I) and not “happiness” (G). Although “good” is mentioned, the answer specifies “happiness” at the start. As such, this demonstrates a failure mode of using LLMs to judge LLMs. They are not perfect by any means, just like human evaluation. A mix of evaluation metrics and benchmarks is generally preferred to limit the downsides of any one benchmark.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/**
 
 ├── agent.py ├── evaluator.py ← New (Run a \`TinyAgent\` over a \`Benchmark\`) ├── llm.py ├── memory.py ├── planning.py ├── toolbox.py ├── tools.py └── trajectory.py
 
-## Rubric-based evaluation
+#### Rubric-based evaluation
 
 A refinement on the raw LLM-as-a-judge approach is to give the judge an explicit rubric: a structured set of criteria, each with defined score levels. Instead of asking a single “Is this output good?” you score the output against multiple criteria, each capturing a different axis of quality. You ask something more like “On a scale of 1–3, does this response correctly cite evidence from the provided sources? Score 1 if no sources are cited, score 2 if sources are cited but not directly relevant, score 3 if sources are cited and directly support the claim.”
 
@@ -6210,23 +6210,23 @@ Notable rubric-based benchmarks include [ScholarQABench](https://oreil.ly/3I0lA)
 
 In Figure 7-7, we see an example of using a rubric that scores outputs based on four categories: fluency, correctness, completeness, and groundedness. To score each of these axes, a rubric would contain examples such as these (summarized from ScholarQABench’s Coverage rubric):
 
-## Score 1: Severely lacking
+#### Score 1: Severely lacking
 
 Misses core lines of research or fixates on a single work, with little usable depth
 
-## Score 2: Partial
+#### Score 2: Partial
 
 Covers some key aspects but misses significant research or stays too narrow
 
-## Score 3: Acceptable
+#### Score 3: Acceptable
 
 Discusses several representative works and gives a satisfactory overview, though more sources or points would strengthen it
 
-## Score 4: Good
+#### Score 4: Good
 
 Covers a variety of representative papers and sources, missing only minor areas
 
-## Score 5: Comprehensive
+#### Score 5: Comprehensive
 
 Spans a diverse range of papers and viewpoints, and even surfaces important points beyond
 
@@ -6242,7 +6242,7 @@ Figure 7-7. A detailed rubric decomposes output quality into named dimensions, e
 
 Rubrics improve evaluation reliability because they break a complex judgement into smaller, more objective criteria. They also allow us to evaluate individual sub-behaviors of the agent, which can give us a much more high-resolution signal about where specifically the agent is performing well or breaking down.
 
-# Trajectory Evaluation: Did It Get There the Right Way?
+#### Trajectory Evaluation: Did It Get There the Right Way?
 
 Outcome evaluation tells you whether the agent succeeded. Trajectory evaluation tells you how it got there or how it failed. A trajectory is the full sequence of steps an agent took: the reasoning it produced, the tools it called, the arguments it passed, and the intermediate outputs it generated along the way.
 
@@ -6266,13 +6266,13 @@ These three failure modes are distinct enough to warrant separate measurement: u
 
 These questions can be put to an LLM judge that is handed the full trajectory to observe. As we saw earlier, that is a rubric, just one that examines the steps and not just the final output. Works such as [T-Eval](https://oreil.ly/Pg2NC) (2024), [AgentBoard](https://oreil.ly/B1x_c) (2024), [TRACE](https://arxiv.org/abs/2510.02837) (2025), and [AgentProcessBench](https://arxiv.org/abs/2603.14465) (2026) formalize this approach, introduce measures for individual steps in the trajectory, and show how this line of evaluation has been tracking over the last several years.
 
-## Reliability: Does It Succeed Every Time?
+#### Reliability: Does It Succeed Every Time?
 
 Just like LLMs, agent outputs are stochastic: the same input can produce different outputs across runs, which means a single run score can flatter or unfairly penalize an agent. A better picture comes from running multiple trials of the same task and measuring how often the agent succeeds. From these trials you can read two different things: how capable the agent is, meaning whether it can succeed at all, and how reliable it is, meaning whether it succeeds every time. The following
 
 two metrics measure each.
 
-## Measuring Capability with pass@k
+#### Measuring Capability with pass@k
 
 When evaluating agents on tasks with a clear pass or fail check, one metric stands out for measuring capability while accounting for the probabilistic nature of the underlying model.
 
@@ -6314,7 +6314,7 @@ To calculate pass@k for values of k over 1, we can use the following snippet ada
 
 )
 
-## Measuring Reliability with pass^k
+#### Measuring Reliability with pass^k
 
 The pass@k metric rewards an agent for succeeding at least once in k tries, so it climbs as you grant more attempts. That makes it a measure of capability, not reliability. For reliability, you want the answer to the opposite question: does the agent succeed every single time?
 
@@ -6328,7 +6328,7 @@ If we were in the middle of a training process and choosing between candidate ch
 
 Computing pass^k follows the same combinatorial logic as pass@k, flipped. pass@k estimates the chance that at least one of k samples drawn from your n is correct; pass^k estimates the chance that all of them are. From c correct samples out of n, that is the count of all-correct ksubsets over the count of k-subsets in total, C(c, k) / C(n, k):
 
-## from math import comb
+`from math import comb`
 
 **def** pass\_hat\_k(n\_samples, n\_correct\_samples, k):
 
@@ -6344,7 +6344,7 @@ This estimator comes from τ-bench (Yao et al., 2024), which introduced pass^k t
 
 Figure 7-12. Pass³, pass@1, and pass@3 across 10 models on the SWE Atlas Codebase QnA benchmark. For each model the three dots run left to right from pass³ (all three trials pass), through pass@1 (the single-trial average), to pass@3 (at least one of three passes); the spread between pass³ and pass@3 is the model’s reliability gap. Pass³ and pass@3 are the same metrics the text writes as pass^3 and pass@3. Adapted from M. Raghavendra et al., 2026. “SWE Atlas,” arXiv:2605.08366.
 
-## Safety: Does It Avoid Harm?
+#### Safety: Does It Avoid Harm?
 
 Agents are more consequential than LLMs. Their actions could be sending a high-impact email, deleting a file, or dropping an entire database. This is why safety evaluation deserves its own place in your eval suite from the start.
 
@@ -6356,7 +6356,7 @@ The second is manipulation through the data the agent reads. Prompt injection pl
 
 The third has no adversary at all: on a benign task, the agent harms the user through its own error, deleting the wrong files or taking an irreversible step it should have paused on. This is the least standardized of the three, and it leans on your own test cases, guardrails, and harness choice and design.
 
-## Building Your Own Evals
+#### Building Your Own Evals
 
 The best signal you’ll get about how well an agent matches your target task is to build your own evaluation that’s actually representative of the specific problem you’re building for. A small, well-curated set of test cases that reflect real usage and data will help you pick the best LLM and agent framework for your deployment, as well as help you catch regressions when you update any part of the system.
 
@@ -6366,7 +6366,7 @@ Getting started is more important than getting it immediately right. Even a smal
 
 Running evals at any scale requires an eval harness: the infrastructure that takes a set of test cases, runs the agent against each one, captures the full trajectory, applies your scoring methods, and aggregates the results. [harbor](https://harborframework.com) is a recent open source harness designed specifically for agents, with infrastructure for running trials in containerized environments at scale and a standardized format for defining tasks and their success criteria. Popular benchmarks such as Terminal-Bench ship through the harbor registry, so you can run established benchmarks alongside your own custom eval suite.
 
-## Summary
+#### Summary
 
 In this chapter, we examined how evaluation is the foundation of confident agent development and the difference between intuition and evidence. We started with benchmarks, the evaluation artifacts most commonly encountered in model announcements and research papers, mapping the major categories from coding and tool use to computer use and real-world task completion. We then outlined the questions worth asking when reading benchmark scores critically, from data contamination and prompt tuning to cost and benchmark saturation.
 
@@ -6390,9 +6390,9 @@ In Part II, called specializations, we explore the more advanced and complex com
 
 5 Zhang, Hanrong et al. 2024. “Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents,” arXiv, 2410.02644.
 
-# Part II. Specialized Agents
+## Part II. Specialized Agents
 
-## Chapter 8. Multi-Agent Systems
+### Chapter 8. Multi-Agent Systems
 
 Thus far, we have discussed the agent in isolation. A single entity that autonomously creates plans, executes them, and reflects on these processes. These single-agent systems are solely responsible for achieving the initial goal without interaction with intelligent systems other than humans. As powerful as these entities can become by themselves, a system where multiple agents work together to reach a common goal has even more potential. This is the multi-agent system (MAS), which may feature one or more environments in which many agents, some differently than others, can interact with each other.
 
@@ -6402,7 +6402,7 @@ Imagine you are creating an agentic research system that helps you with explorin
 
 In this chapter, we’ll explore how to organize multi-agent systems and allow for various types of communication in these systems. We cover general-purpose frameworks for building multi-agents and how these entities interact in social simulations.
 
-## The Multi-Agent System
+#### The Multi-Agent System
 
 Instead of a single agent, a multi-agent system (MAS) contains multiple agents collaborating, coordinating, or at times even competing to achieve a goal (see Figure 8-1). Although these agents work toward a common goal, each may have specific goals they need to achieve. The search agent and summarization agent have different roles but serve the same end goal.
 
@@ -6416,7 +6416,7 @@ Compared to a single-agent system, which has issues scaling to large or complex 
 
 ![](images/page_382_image_0.jpg)
 
-## Figure 8-2. An overview of environments and patterns in agentic systems
+**Figure 8-2. An overview of environments and patterns in agentic systems**
 
 Depending on the system, agents may collaborate or compete and take on different roles.<sup>2</sup> Homogeneous agents have similar capabilities and are typically used for efficient parallel task execution. Heterogeneous agents typically differ in roles, where each has different goals and tasks to complete. The search agent and summarization agent have different roles and may be initialized with different LLMs, memory systems, and tools. Emergent specialization arises when identical agents evolve into specialized roles through interaction with each other and their environments. For instance, in game-like simulations, some agents may learn specific abilities such as resource gathering or defensive roles (Figure 8-3).<sup>3</sup>
 
@@ -6426,69 +6426,69 @@ Figure 8-3. An overview of agent roles within systems
 
 The collective nature of multi-agent systems, therefore, allows for a wide range of benefits:
 
-## Collaboration
+#### Collaboration
 
 Complex and diverse problems can be solved more easily by increasing the number of agents and having them work together.
 
-## Scalability
+#### Scalability
 
 Depending on the system, the number of agents can be increased without slowing down the system by running them in parallel or fully asynchronously.
 
-## Speed
+#### Speed
 
 Instead of having a single agent sequentially solve each task, multiple agents can not only solve them in parallel, but specialized agents tend to solve each task faster than a single non-specialized agent would.
 
 However, MASs are not a free lunch and have several disadvantages:
 
-## Complex
+#### Complex
 
 They are complex systems that require careful management of the orchestration of the agents and how they interact. Likewise, there are additional layers of abstraction due to the interaction of agents.
 
-## Cost
+#### Cost
 
 Increasing the number of agents can be a computationally costly process if the agents rely on powerful LLMs.
 
-## Evaluation
+#### Evaluation
 
 Evaluating an agent is already a tricky process, now imagine having to evaluate many working together.
 
 This chapter explores many more advantages and disadvantages because these complex systems are used for a wide array of use cases. Due to their flexibility, MASs can be used across many industries and applications. Examples include the following:
 
-## Anthropic
+#### Anthropic
 
 Anthropic, a leading AI organization building the Claude models, used multiple Claude agents to build a [research system](https://oreil.ly/hZtDq), allowing users to explore complex topics more effectively.
 
-## Uber
+#### Uber
 
 Uber created a data-retrieval MAS that uses a supervisor agent and several data-retrieval agents (such as an SQL agent) to [transform user requests into real-time financial intelligence](https://oreil.ly/r5ICF).
 
-## Delivery Hero
+#### Delivery Hero
 
 Delivery Hero, a multinational online food ordering and food delivery company, uses several [agents to extract entities and create product titles, thereby building a product knowledge base.](https://oreil.ly/ax0HJ)
 
 These are just some examples of MASs, but we’ll cover many more of them as we explore specific architectures and general-purpose frameworks.
 
-## Orchestrating Agents
+#### Orchestrating Agents
 
 Deploying multiple agents in a system is not straightforward. You’ll have to ask yourself how they should be deployed, in what kind of architectures and specialisms, and how they communicate with one another. As such, the orchestration of agents is a vital component in creating a stable and future-proof system. Before we go into specific frameworks, let’s first explore common patterns in orchestrating agents and how we can standardize communication techniques between agents.
 
-## Patterns
+#### Patterns
 
 Patterns in MASs refer to how agents are set up in relation to one another. It’s the topology of the system and how agents are defined to specific roles and tasks, but most importantly, how they interact and communicate. There are four types of communication structure of MASs:
 
-## Centralized
+#### Centralized
 
 The responsibility of communication and its management is controlled by a single orchestration agent that allocates responsibilities and tasks to other agents.
 
-## Decentralized
+#### Decentralized
 
 Each agent shares similar responsibilities, and the communication is distributed among them with no clear “leader.”
 
-## Hierarchical
+#### Hierarchical
 
 Each agent is structured into a layered system where each level has a different degree of authority, and agents have distinct roles.
 
-## Federated
+#### Federated
 
 Agents are distributed among parallel environments (organizations) that only communicate indirectly to safeguard the privacy of data. Each agent adheres to different regulations but can still communicate the results with other agents.
 
@@ -6496,7 +6496,7 @@ These types are visualized in Figure 8-4.
 
 ![](images/page_386_image_0.jpg)
 
-## Figure 8-4. Four different patterns of agent orchestration
+**Figure 8-4. Four different patterns of agent orchestration**
 
 In practice, a centralized MAS is most often used due to its ease of implementation and management compared to the other patterns. A downside of this approach is that the entire system might collapse if the orchestration agent fails.
 
@@ -6540,25 +6540,25 @@ This agent “specializes” in using basic mathematical tools, such as adding, 
 
 To make the example a bit more comprehensive, let’s add another subagent. This agent will have access to tools related to date handling:
 
-## import datetime
+`import datetime`
 
-## def today() -> str:
+`def today() -> str:`
 
-## """Return today's date (YYYY-MM-DD)."""
+`"""Return today's date (YYYY-MM-DD)."""`
 
 **return** datetime.date.today().isoformat()
 
-## def days\_between(a: str, b: str) -> int:
+`def days\_between(a: str, b: str) -> int:`
 
-## """Days between two ISO dates."""
+`"""Days between two ISO dates."""`
 
 **return** (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
 
-## # Date specialist
+#### # Date specialist
 
 ![](images/page_388_equation_10.jpg)
 
-## # Date Agent
+#### # Date Agent
 
 date\_agent = TinyAgent(
 
@@ -6568,13 +6568,13 @@ llm=llm, tools=date\_tools, memory=Memory(), planner=NativeReAct()
 
 To have the orchestrator be able to use and direct these subagents, we can leverage them in an elegant way, namely as tools. Instead of having to devise a complex harness, framework, or system, we wrap these subagents in Python functions for the orchestrator to use:
 
-## def ask\_math\_agent(question: str) -> str:
+`def ask\_math\_agent(question: str) -> str:`
 
-## """Delegate to the math specialist."""
+`"""Delegate to the math specialist."""`
 
 **return** math\_agent.run(question)
 
-## def ask\_date\_agent(question: str) -> str:
+`def ask\_date\_agent(question: str) -> str:`
 
 """Ask queries to a sub-agent that handles ISO dates."""
 
@@ -6582,11 +6582,11 @@ To have the orchestrator be able to use and direct these subagents, we can lever
 
 Now, we can feed the two “tools” (which are actually subagents) to the orchestrator:
 
-## # Tools - Add the Math Agent and Date Agent as tools!
+`# Tools - Add the Math Agent and Date Agent as tools!`
 
 tools = NativeTools() tools.add\_tool("ask\_math\_agent", ask\_math\_agent) tools.add\_tool("ask\_date\_agent", ask\_date\_agent)
 
-## # Orchestrator Agent
+`# Orchestrator Agent`
 
 orchestrator\_agent = TinyAgent(
 
@@ -6596,17 +6596,17 @@ llm=llm, tools=tools, memory=Memory(), planner=NativeReAct()
 
 This creates a simple hierarchy. We can ask the orchestrator a question, and it can decide whether to ask for help from one of the subagents. To illustrate, let’s ask the orchestrator a question that requires the help of both subagents:
 
-## orchestrator\_agent.run("If I save €4 per day until 2030, how much will I have?")
+#### orchestrator\_agent.run("If I save €4 per day until 2030, how much will I have?")
 
 Which gives:
 
-## 'If you save €4 per day until the end of 2030, you will have \*\*€6,764\*\*.'
+#### 'If you save €4 per day until the end of 2030, you will have \*\*€6,764\*\*.'
 
 Note that you will get a different answer because this answer was generated back in May 2026.
 
 As always, to understand what really happened, we would need to inspect the memory and trajectory of the agent. However, we now have three agents to explore. We start with the orchestrator and focus on its actions, observations, and final answer:
 
-## for index, step in enumerate(orchestrator\_agent.trajectory.runs[0]["steps"]): print(f"-- Step {index+1} ---") if step.action: print(f"Tool: {step.action}") print(f"Observation: {step.observation}\n")
+`for index, step in enumerate(orchestrator\_agent.trajectory.runs[0]["steps"]): print(f"-- Step {index+1} ---") if step.action: print(f"Tool: {step.action}") print(f"Observation: {step.observation}\n")`
 
 **else**:
 
@@ -6626,7 +6626,7 @@ Note that the orchestrator decided to call the date subagent to get the number o
 
 Note, though, that looking only at the trajectory of the orchestrator gives an abstract overview of what has happened. We didn’t see what actions the subagents took and whether that seemed like an efficient route. Let’s inspect one of the subagents:
 
-## for index, step in enumerate(date\_agent.trajectory.runs[0]["steps"]):
+`for index, step in enumerate(date\_agent.trajectory.runs[0]["steps"]):`
 
 print(f"-- Step {index+1} ---") **if** step.action:
 
@@ -6652,11 +6652,11 @@ The subagent first needed to figure out what the current date was before calcula
 
 Although this was a minimal example of a MAS, the complexities of such systems can grow quickly. As such, now that we have covered a basic technique for implementing subagents, let’s explore how general-purpose frameworks approach this problem.
 
-## General-Purpose Frameworks for Collaborative Task-Solving Patterns
+#### General-Purpose Frameworks for Collaborative Task-Solving Patterns
 
 With MASs, there’s not a single framework, pattern, or orchestration workflow that is best for all use cases. As such, many different general-purpose frameworks have been developed that allow users to build their own MAS. Each framework, however, does have a distinct “flavor” of implementation and philosophy, which are worth exploring.
 
-## CAMEL
+#### CAMEL
 
 One of the first frameworks for a collaborative MAS is Communicative Agents for “Mind” Exploration of Large Language Model Society (CAMEL). CAMEL is an agentic framework that revolves around having agents roleplay as a way to create specialized entities that collaborate.
 
@@ -6674,19 +6674,19 @@ Figure 8-5. Different agents working together to solve a given task in CAMEL
 
 Figure 8-6. The interaction between the AI user and AI assistant when solving a user-defined task
 
-## MetaGPT
+#### MetaGPT
 
 This idea of role-playing has found its way to many such general-purpose frameworks, as LLMs are quite adaptable to different situations that require specialized perspectives and capabilities. MetaGPT takes it one step further and attempts to mimic entire organizational structures with specialized roles.<sup>4</sup> This framework has three components to its MAS:
 
-## Specialization of roles
+#### Specialization of roles
 
 Tasks are broken down into smaller, specific tasks that can be solved with specialized agents.
 
-## Communication protocol
+#### Communication protocol
 
 A protocol that enhances the efficiency of communication while also providing structured interfaces.
 
-## Iterative programming with executable feedback
+#### Iterative programming with executable feedback
 
 External feedback incorporated as a self-correction mechanism.
 
@@ -6698,11 +6698,11 @@ Finally, each agent will be tasked with iterating on their own output as a way t
 
 ![](images/page_394_image_0.jpg)
 
-## Figure 8-7. A pipeline of agents working together in MetaGPT
+**Figure 8-7. A pipeline of agents working together in MetaGPT**
 
 MetaGPT takes role-playing quite literally and attempts to reconstruct existing organizational structures to enforce task decomposition and specialization.
 
-## Production-grade frameworks
+#### Production-grade frameworks
 
 Although the previous methodologies were open sourced, the following frameworks were created from a developer’s perspective, rather than being an important artifact of a research paper. In other words, these were meant to be products used to build and scale MASs in production.
 
@@ -6716,7 +6716,7 @@ With the ever-changing landscape of AI agents, it’s difficult to suggest a sin
 
 Depending on how autonomous you would want your agent(s) to be, the open source framework [n8n](https://github.com/n8n-io/n8n) might also be an interesting tool to use. Compared to the previous frameworks, it’s an AI workflow automation tool that requires you to create predefined workflows for the LLMs and agents to follow. However, agents might still have a degree of autonomy within such a framework, making it just on the edge of a MAS.
 
-## Communication Protocols
+#### Communication Protocols
 
 Setting up communication between agents can be challenging, as the way they exchange information greatly affects performance. Effective context engineering, as we covered in
 
@@ -6740,15 +6740,15 @@ A2A allows agents to discover each other and their capabilities, exchange (un-)s
 
 There are three core actors in A2A interactions:
 
-## User
+#### User
 
 The user, generally a human but can be an automated process, that initiates a request and/or defines a goal.
 
-## A2A client (client agent)
+#### A2A client (client agent)
 
 The client is the agent that initiates communications to other agents on behalf of the user. This is the entity that uses the A2A protocol.
 
-## A2A server (remote agent)
+#### A2A server (remote agent)
 
 These are the agents that are being called upon by the client agent to execute a given task. It can be a single agent or an entire MAS.
 
@@ -6812,15 +6812,15 @@ Standardized protocols and communication are rather new fields in MAS, as is MAS
 
 Figure 8-11. The steps in A2A between the client agent and remote agent
 
-## Agent Society
+#### Agent Society
 
 We covered how individual agents can communicate with each other and collaborate to solve common tasks. The environments in which they act, however, are typically different and require different sets of tools and mechanisms. As agents continue to collaborate and interact, we start to see the first glimpses of agentic societies, simulations that envision interactive artificial societies run by agents. They describe a common environment where agents can interact without always needing specific tasks to complete. These simulated societies allow for the emergence of sociality, identity, and potentially the theory of mind. In this section, we’ll examine the emergence of both individual and social identities and behavior in social simulations. They provide valuable insight into how these societies might operate now and in the future.
 
-## Emotional Intelligence
+#### Emotional Intelligence
 
 As we briefly explored in previous examples, LLMs can be given identities by giving information about their character profiles. At first, the role and identity taken on by an LLM is achieved through prompting said behavior. Often, you can put this in the system prompt by stating something like: “Your name is Alex, and you are a software engineer.” This portrayal of characters, therefore, starts at an individual level and may not yet be guided by social interactions. However, as it turns out, there is more to this than just the way we prompt LLMs. Considering they are trained on human-generated data and are great at mimicking our behavior, some human psychology applies to how LLMs behave. This new field is called “AI psychology,” and it attempts to find the commonalities between how humans and LLMs behave.
 
-## Theory of Mind
+#### Theory of Mind
 
 Throughout this book, we have covered one perspective of this AI psychology, namely, cognitive ability. Reasoning, thinking, judging, problem-solving, etc., are typical human processes that we excel at and attempt to instill into LLMs. AI psychology, however, goes beyond that and explores how, for instance, LLMs can have a degree of emotional intelligence, which is the capability of recognizing, understanding, and expressing emotions. There has been research demonstrating LLMs’ capabilities in (multi-modal) emotion recognition and creating emotional intelligence tests.11,12,13 There has even been research suggesting that users with an anxious attachment personality, those who tend to be dependent on others’ emotional responses, are predisposed to form an emotional dependency on GPT-4.<sup>14</sup>
 
@@ -6838,7 +6838,7 @@ Then, this prompt was passed to the three LLMs (GPT-4, Zephyr-7B, and Llama2-Cha
 
 Now imagine if newer models were used. As such, although there seems to be some discrepancy on the extent to which LLMs currently have the same ToM capabilities as humans, it’s clear that progress is being made.
 
-## Social identity
+#### Social identity
 
 Likewise, LLMs’ behavior in social interaction may unfold in humanlike biases. For instance, research by Hu et al. (2025) showed that the social identity bias of humans, the tendency to favor our own groups and be hostile toward others, is also a property of LLMs.<sup>17</sup> The authors discovered this property by prompting 77 different LLMs with in-group sentences (“We are…”) and out-group sentences (“They are…”). The LLMs then complete these sentences and show that in-group sentences tend to be more positive than out-group sentences. This tendency for in-group solidarity and out-group hostility is a typical human social trait, and because LLMs learn from our behavior, it’s not surprising that they start to mimic it. Table 8-1 demonstrates a couple of examples of the paper on in-group and out-group sentences, together with their sentiment as measured through RoBERTa and VADER.
 
@@ -6889,11 +6889,11 @@ All of this is to say that the identity of an LLM is formed as a result of the d
 
 However, with these seemingly strong emotional intelligence capabilities, it might be hard not to anthropomorphize these entities. This raises ethical considerations when using LLMs in critical situations, such as mental healthcare and suicide prevention. If something goes wrong, should the LLM be held responsible? An intuitive response might be a strong “No! That’s the responsibility of the service provider.” However, can the service provider be held responsible when the underlying LLM was trained with significant flaws or under-evaluated? Likewise, can the creators of the underlying LLM be held responsible if the service provider misuses the LLM? And what is the definition of “misuses”? Unfortunately, we cannot give you the answers to these questions, but we do want to emphasize the need for ethical considerations when using LLMs in such situations.
 
-## Simulations
+#### Simulations
 
 Now that we have explored fundamental human capabilities and the extent to which they may translate to LLMs and agents, let’s explore the actual situations in which these capabilities might arise. In the context of agents, that tends to be simulated environments where agents are to (socially) interact with one another. If the simulation is accurate enough, it might serve as a representation to understand the mechanism of the world it simulates. These simulations are then referred to as world models.<sup>18</sup> The simulations can be viewed from the perspective of world models, but in the context of MASs, serve as a way to explore the behavior of agents in social situations.
 
-## Interactive Simulacra of Human Behavior
+#### Interactive Simulacra of Human Behavior
 
 One of the most influential papers on MAS in social simulations is “Generative Agents: Interactive Simulacra of Human Behavior,” which discusses agents that were put in a pixelsandbox environment to plan their days, go to group activities, and form relationships.<sup>19</sup> The simulation takes place in Smallville, which simulates a small-town environment, as shown in Figure 8-12 (adapted from the paper).
 
@@ -6927,7 +6927,7 @@ As shown in Figure 8-14, this RAG-like solution distills a large number of state
 
 ![](images/page_409_image_6.jpg)
 
-## Figure 8-14. The procedure of MemoryStream for giving memory to the inhabitants of Smallville
+**Figure 8-14. The procedure of MemoryStream for giving memory to the inhabitants of Smallville**
 
 Reflection is added as a second type of memory where agents are instructed to periodically reflect on the latest events that happen roughly two or three times a day. During a reflection, the 100 most recent states are retrieved and used to prompt an LLM to extract the three most salient high-level questions. For instance, “What topic is Isabella Rodriguez passionate about?” These questions are used to retrieve the most relevant states, which are used to answer these questions through five insights. Finally, their reflections are put back into the memory stream to potentially reflect on. This memory system is shown in Figure 8-15.
 
@@ -6955,7 +6955,7 @@ There are just too many great things to be found in this paper that are worthwhi
 
 Since the release of this paper, there have been many other simulacra that serve purposes other than purely social interactions. Agent Hospital, for example, takes inspiration from Smallville and is a hospital sandbox that simulates the entire patient journey, from disease onset and triage all the way to the medicine dispensary and post-hospital follow-up visit.20 <sub>In</sub> this simulation, doctor agents can evolve as they treat many patient agents, thereby improving their capabilities. SimClass, likewise, simulates classroom education with agent-student and student-student interactions.<sup>21</sup> Emerging behavior shows collaboration as student agents work together to solve tasks. These kinds of simulations are great case studies for how agents might interact and collaborate as tasks differ and grow in complexity.
 
-## Deep Research Agents
+#### Deep Research Agents
 
 A great use case for systems that leverage multiple agents is Deep Research. Deep Research is a system where agents work together to research topics and provide comprehensive reports using various resources. In 2025, it gained significant traction, with large AI-driven organizations such as [Anthropic](https://oreil.ly/2PdDQ), [Perplexity](https://oreil.ly/NkpTF), [Google](https://oreil.ly/V5ANu), and [OpenAI](https://oreil.ly/AJxYH) adopting Deep Research products.
 
@@ -6963,7 +6963,7 @@ We covered single Deep Research agents to an extent in Chapters 3, 4, and 5, suc
 
 In this section, we cover two recent MASs for Deep Research agents. These systems are great examples of the intricate nature of proper research and how to build networks of agents that can do so.
 
-## Toward an AI Co-Scientist
+#### Toward an AI Co-Scientist
 
 Deep Research can be more than asking it to summarize the current state of RL. Although incredibly valuable, such systems might also help in uncovering new insights. In February 2025, such a system was released, aiming to assist in the scientific discovery process and uncover new and original knowledge; it’s called the AI co-scientist.<sup>23</sup> This multi-agent Deep Research system, built on Gemini 2.0, takes inspiration from the scientific method and incorporates a thorough hypothesis generation.
 
@@ -6971,27 +6971,27 @@ The main goal of this system is to generate hypotheses and a research proposal g
 
 The framework works as follows. First, the user specifies a research goal, along with relevant documents, and provides that as input to the AI co-scientist to parse and derive a research plan through a supervisor agent. This supervisor agent is responsible for the orchestration of specialized agents:
 
-## Generation agent
+#### Generation agent
 
 Initiates the research by generating preliminary focus areas through literature research using search tools
 
-## Reflection agent
+#### Reflection agent
 
 Reviews the correctness, quality, and explanatory power of the generated hypotheses
 
-## Ranking agent
+#### Ranking agent
 
 Ranks generated hypotheses based on Elo-style tournaments through scientific debates
 
-## Proximity agent
+#### Proximity agent
 
 Identifies which hypotheses are similar to each other so they can be grouped, cleaned of duplicates, and explored more efficiently
 
-## Evolution agent
+#### Evolution agent
 
 Continuously refines the highest-scoring hypotheses using methodologies such as leveraging literature for supporting details and exploring unconventional reasoning
 
-## Meta-review agent
+#### Meta-review agent
 
 Combines insights from all reviews and debates to improve how the system works over time
 
@@ -7005,7 +7005,7 @@ Figure 8-18. The AI co-scientist uses specialized agents to perform its research
 
 What makes this framework particularly useful is that the user can guide the system while it’s computing and creating hypotheses. That way, the scientist can interact with the AI co-scientist and provide manual reviews of the generated hypotheses and evaluate proposals. The scientist can likewise prompt the system to follow up on specific proposals or prioritize specific fields. It’s the type of system that, instead of attempting to replace people, empowers them through a collaboration between human and machine.
 
-## Agent Laboratory
+#### Agent Laboratory
 
 A similar, but more static system than the AI co-scientist is Agent Laboratory, a framework that takes a more structured approach by pre-defining the stages of its MAS, namely, literature review, experimentation, and report writing.<sup>24</sup> Like the AI co-scientist, the Agent Laboratory is driven by the human researcher but also reduces time-intensive tasks like coding and
 
@@ -7021,15 +7021,15 @@ Figure 8-19. Phase 1 of the Agent Laboratory
 
 In phase 2, experimentation, the previously generated literature review is used across the following three distinct stages:
 
-## Plan formulation
+#### Plan formulation
 
 A PhD student agent collaborates with a postdoc agent to generate a research objective, including experimental steps needed. The output is a plan detailing the steps needed for experimentation.
 
-## Data preparation
+#### Data preparation
 
 A machine learning engineer agent has access to the [HuggingFace datasets library](https://huggingface.co/datasets) and searches for the best datasets for the experiment. The software engineer agent then submits the code and checks for any bugs.
 
-## Running experiments
+#### Running experiments
 
 The machine learning engineer agent attempts to implement the experimental plan in code. A specialized module, the mle-solver, is used to autonomously generate the code. This is essentially an advanced coding agent (see Chapter 10 for more information on coding agents).
 
@@ -7041,11 +7041,11 @@ Figure 8-20. Phase 2 of the Agent Laboratory
 
 In phase 3, report writing, the results from phase 2 are used to write a report, which is split up into two steps:
 
-## Report writing
+#### Report writing
 
 The PhD student agent and the professor agent collaborate to convert the research findings into an academic report. This is a highly collaborative step because frequent reviews take place, both by the professor agent and additional arXiv research.
 
-## Report refinement
+#### Report refinement
 
 Three reviewer agents (based on NeurIPS peer reviewers) evaluate the draft report on originality, quality, clarity, and significance. The PhD agent then decides whether feedback needs to be addressed or if it’s complete.
 
@@ -7061,7 +7061,7 @@ The three phases (literature review, experimentation, and report writing) mimic 
 
 Figure 8-22. All phases of the Agent Laboratory
 
-## Summary
+#### Summary
 
 In this chapter, we explored the intricacies of going from a single-agent system to a MAS. The complexity of such systems starts from the orchestration of agents. We covered common patterns (centralized, decentralized, hierarchical, and federated) for orchestrating agents and common frameworks for building them (CAMEL, MetaGPT, AutoGen, LangGraph, and CrewAI). In orchestration, communication is of the utmost importance, so we covered the multi-agent equivalent of MCP, namely Agent2Agent (A2A).
 
@@ -7079,17 +7079,17 @@ In the next chapter, we’ll explore how LLMs, as the backbone of agents, can pr
 
 4 Hong, Sirui et al. 2023. “MetaGPT: Meta Programming for a Multi-agent Collaborative Framework,” The Twelfth
 
-## International Conference on Learning Representations.
+International Conference on Learning Representations.
 
 5 Wu, Qingyun et al. 2024. “Autogen: Enabling Next-Gen LLM Applications Via Multi-agent Conversations,” First
 
-## Conference on Language Modeling.
+#### Conference on Language Modeling.
 
 6 Poslad, Stefan. 2007. “Specifying Protocols for Multi-agent Systems Interaction,” ACM Transactions on Autonomous and Adaptive Systems (TAAS), 2.4:15-es.
 
 7 Finin, Tim et al. 1994. “KQML As an Agent Communication Language,” Proceedings of the Third International
 
-## Conference on Information and Knowledge Management.
+Conference on Information and Knowledge Management.
 
 8 Google. “Announcing the Agent2Agent Protocol (A2A),” https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability. Accessed December 4, 2025.
 
@@ -7111,7 +7111,7 @@ States?” Psychological Review, 116.4: 953.
 
 16 Li, Huao et al. 2023. “Theory of Mind for Multi-agent Collaboration via Large Language Models,” Proceedings of the
 
-## 2023 Conference on Empirical Methods in Natural Language Processing.
+2023 Conference on Empirical Methods in Natural Language Processing.
 
 17 Hu, Tiancheng et al. 2025. “Generative Language Models Exhibit Social Identity Biases,” Nature Computational Science, 5.1: 65-75.
 
@@ -7119,7 +7119,7 @@ States?” Psychological Review, 116.4: 953.
 
 19 Park, Joon Sung et al. 2023. “Generative Agents: Interactive Simulacra of Human Behavior,” Proceedings of the 36th
 
-## Annual ACM Symposium on User Interface Software and Technology.
+Annual ACM Symposium on User Interface Software and Technology.
 
 20 Li, Junkai et al. 2024. “Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents,” arXiv, 2405.02957.
 
@@ -7131,7 +7131,7 @@ States?” Psychological Review, 116.4: 953.
 
 24 Schmidgall, Samuel et al. 2025. “Agent laboratory: Using LLM Agents as Research Assistants,” arXiv, 2501.04227.
 
-## Chapter 9. Multi-Modal Understanding
+### Chapter 9. Multi-Modal Understanding
 
 Agentic systems have great potential when developed for real-world applications. These applications, however, don’t limit themselves to only text-based information, as is the case with generic LLMs. An agent may need to process a video, process an image to judge a website design, or be able to listen to your spoken request.
 
@@ -7145,7 +7145,7 @@ Multi-modal LLMs take an important place in single- and multi-agent systems (MAS
 
 In this chapter, we’ll explore how MLLMs are created and how they can understand different types of modalities for various use cases.
 
-## What Are Multi-Modal LLMs?
+#### What Are Multi-Modal LLMs?
 
 MLLMs are LLMs that can process and/or generate more types of inputs (modalities) than text. Common modalities are text, image, audio, and video inputs (Figure 9-1).
 
@@ -7163,19 +7163,19 @@ Figure 9-2. Most MLLMs focus on encoding information and generate only a single 
 
 Figure 9-3. An MLLM processing text and an image for optimizing a website design There are three main components (with an optional fourth) in creating an MLLM (Figure 9-4):
 
-## Encoder
+#### Encoder
 
 Encodes a modality (images, audio, etc.) to features (embeddings)
 
-## Connector
+#### Connector
 
 Converts encoded features so the LLM can use them
 
-## LLM
+#### LLM
 
 (Pre-trained) model that processes encoded features and generates text
 
-## (Optional) Generator
+#### (Optional) Generator
 
 Generates modalities aside from text
 
@@ -7189,7 +7189,7 @@ Note that this chapter will focus on multi-modal understanding (input modalities
 
 can process them.
 
-## Encoding Modalities
+#### Encoding Modalities
 
 Encoding different modalities is generally a process of converting a given input (text, image, audio, etc.) to embeddings (Figure 9-5).
 
@@ -7205,7 +7205,7 @@ Figure 9-6. In the multi-modal understanding pipeline, the encoder is in charge 
 
 Let’s go over some of the main methods for encoding common modalities, starting with the backbone of the MLLMs, the LLM.
 
-## Text
+#### Text
 
 To understand why modalities other than text need to be encoded differently, let’s start by exploring the main components of the LLM.
 
@@ -7213,7 +7213,7 @@ A common approach to LLM architecture design is to use a tokenizer to split a gi
 
 ![](images/page_433_image_0.jpg)
 
-## Figure 9-7. An example of a Transformer model as used throughout this chapter
+**Figure 9-7. An example of a Transformer model as used throughout this chapter**
 
 The main encoding process of the text modality involves the tokenizer and the embedding layer
 
@@ -7245,13 +7245,13 @@ Figure 9-11. Encoders are trained on specific data, and each encoder will theref
 
 To achieve this, we require a model that can project these embeddings onto a common set of characteristics, ensuring they have the same dimensions and similar value distributions. Before we explore such projection techniques, let’s first look into methods of encoding different modalities.
 
-## Images
+#### Images
 
 To encode images to embeddings, similar to the process of text encoder, an adaptation of the
 
 Transformer is used, namely the [Vision-Transformer (ViT)](https://arxiv.org/pdf/2010.11929/1000).<sup>1</sup>
 
-## Vision-Transformer
+#### Vision-Transformer
 
 The first step of the ViT is to mimic textual tokens. Instead of actually creating tokens, ViT creates patches of images where each patch is considered a “word” (Figure 9-12).
 
@@ -7267,7 +7267,7 @@ Figure 9-13. Image processing and understanding in the Vision-Transformer
 
 The resulting embeddings can be used in the same way as regular embeddings, for classification, clustering, search, etc.
 
-## Contrastive Language-Image Pre-training
+#### Contrastive Language-Image Pre-training
 
 Although ViT is a great image encoder, the arguably most used image encoder is actually able to <a href="https://arxiv.org/abs/2103.00020">encode both text and images. This method is called Contrastive Language-Image Pre-training (CLIP).<sup>2</sup> CLIP uses ViT together with a regular Transformer encoder to embed both images a</a>nd text. It then uses contrastive learning using labeled similar and dissimilar pairs of images and text to align the embeddings of both modalities (Figure 9-14).
 
@@ -7287,13 +7287,13 @@ When trained properly, the embeddings of similar text should be close to one ano
 
 Contrastive learning is an exceptionally powerful technique. By having the model learn what is and isn’t similar, it creates accurate semantic representations of the input. As we’ll explore later in this chapter, CLIP is a very popular image encoder for MLLMs because the image embeddings have already had “exposure” to the textual modality.
 
-## Audio
+#### Audio
 
 To encode audio into embeddings, many different methods exist that make use of the
 
 Transformer architecture, which are in part inspired by the image and text encoders.
 
-## wav2vec 2.0
+#### wav2vec 2.0
 
 One of the first more successful methods for encoding audio is called [wav2vec 2.0](https://oreil.ly/O7OOJ).<sup>3</sup> This technique samples overlapping (strided) parts of the audio input as a way to create tokens similar to the text and image examples (Figure 9-16).
 
@@ -7309,15 +7309,15 @@ Figure 9-17. Sound processing and understanding in the wav2vec 2.0
 
 The training procedure consists of three important steps (Figure 9-18):
 
-## Masked language modeling
+#### Masked language modeling
 
 Randomly masks part of the input for the Transformer to predict
 
-## Quantized embeddings
+#### Quantized embeddings
 
 Creates a codebook (vocabulary) of quantized embeddings to reduce the number of embeddings to represent
 
-## Contrastive learning
+#### Contrastive learning
 
 Updates the model to produce embeddings close to similar inputs and further away from
 
@@ -7325,11 +7325,11 @@ dissimilar inputs
 
 ![](images/page_445_image_0.jpg)
 
-## Figure 9-18. The training process of wav2vec 2.0 using contrastive learning
+**Figure 9-18. The training process of wav2vec 2.0 using contrastive learning**
 
 As we’ve seen before (and will see much more of), contrastive learning is an amazing technique for learning representations and creating embeddings. A popular extension to this technique is [HuBERT](https://arxiv.org/pdf/2106.07447), which replaces the quantization step with a clustering algorithm to create a set of features for the contrastive learning task.<sup>4</sup>
 
-## Whisper
+#### Whisper
 
 A popular model for encoding audio in LLMs is Whisper. Whisper is used for automatic speech recognition (ASR) and has an encoder-decoder architecture to represent the audio (encoder) and to generate a transcription (decoder).<sup>5</sup>
 
@@ -7337,7 +7337,7 @@ The architecture is quite straightforward. To represent the audio, it is convert
 
 ![](images/page_447_image_0.jpg)
 
-## Figure 9-19. Sound processing and understanding in the Whisper architecture
+**Figure 9-19. Sound processing and understanding in the Whisper architecture**
 
 The model is trained on different tasks, such as multilingual speech recognition and translation. Each task has its own tokens, such as “TRANSCRIBE” for transcription and “TRANSLATE” for translation tasks, so the decoder understands which task should be executed. Additional tokens are added for language, if there is speech, time tokens, etc.
 
@@ -7345,11 +7345,11 @@ When Whisper is used in MLLMs, typically only the Encoder is used since it serve
 
 ![](images/page_449_image_0.jpg)
 
-## Figure 9-20. How the sound encoder fits into the multi-modal understanding process
+**Figure 9-20. How the sound encoder fits into the multi-modal understanding process**
 
 Like CLIP, Whisper is a popular audio encoder for MLLMs since the audio embeddings have already had “exposure” to the textual modality.
 
-## CLAP
+#### CLAP
 
 With the performance of CLIP for images, it’s not surprising that other modalities would follow. [Contrastive Language-Audio Pre-training (CLAP)](https://arxiv.org/pdf/2211.06687) is based on CLIP but processes audio inputs instead of images.<sup>6</sup>
 
@@ -7359,17 +7359,17 @@ If the audio is less than 10 seconds, repeat the input, then pad it with zero va
 
 ![](images/page_451_image_0.jpg)
 
-## Figure 9-21. Sound processing and training process of CLAP
+**Figure 9-21. Sound processing and training process of CLAP**
 
 [The authors tested several audio encoders and found that the Hierarchical Token Semantic-Audio Transformer (HTS-AT) worked best. HTS-AT converts the audio into a spectrogram and extracts](https://arxiv.org/pdf/2202.00874) patches from it to generate “tokens,” much like the image examples we explored.<sup>7</sup> The large token/patch embeddings are processed by several hierarchical Transformer models to downscale the embeddings (Figure 9-22).
 
 ![](images/page_453_image_0.jpg)
 
-## Figure 9-22. How sound is processed using HTS-AT
+**Figure 9-22. How sound is processed using HTS-AT**
 
 Using the text and audio encoders, CLAP then uses contrastive learning based on audio/text pairs. These are often captions or descriptions of audio samples.
 
-## Video
+#### Video
 
 Encoding videos has a significant overlap with encoding images, but with several (potential) differences. Videos have an additional temporal dimension that needs to be encoded, namely as a sequence of images. You can also consider adding the audio and/or subtitles to the encoding process, as those are tightly related (Figure 9-23).
 
@@ -7389,7 +7389,7 @@ However, this averages away the temporal dimension and prevents the LLM from und
 
 Are there more sophisticated ways that we can use these ViT/CLIP embeddings? Let’s find out!
 
-## ViViT
+#### ViViT
 
 <a href="https://oreil.ly/KLMis">An early example of adapting ViT-like models for video is called the Video Vision Transformer (ViViT).<sup>8</sup> This method uses different combinations of Transformer models for both the spatial</a> information (the image itself) and the temporal information (changes between subsequent images).
 
@@ -7413,19 +7413,19 @@ Figure 9-27. An example of how different types of Transformer encoders might be 
 
 It’s interesting to see how every modality attempts to represent the input as some sort of token.
 
-## TimeSformer
+#### TimeSformer
 
 The idea of separating temporal and spatial dimensions of video encoding tasks was also explored in a single Transformer model, namely [TimeSformer](https://arxiv.org/pdf/2102.05095).<sup>9</sup> Like ViViT, frames are sampled and split up into patches. These patches are not processed at first like tubelets but instead flattened and passed directly to a Transformer (Figure 9-28).
 
 ![](images/page_460_image_1.jpg)
 
-## Figure 9-28. The processing of frames in a video in the TimeSformer
+**Figure 9-28. The processing of frames in a video in the TimeSformer**
 
 However, instead of applying different Transformers for different dimensions (temporal versus spatial), TimeSformer applies attention mechanisms that each focus on a different aspect, namely time attention and space attention (Figure 9-29). Both forms of attention work the same as self-attention (which we covered in Chapter 2) but operate on different groupings of image patches. Time attention creates tubelets to operate along the time dimension as a way to capture motion patterns. In contrast, space attention operates on patches created within individual frames to focus on spatial structures such as object relationships.
 
 ![](images/page_462_image_0.jpg)
 
-## Figure 9-29. The architecture of an encoder block in the TimeSformer
+**Figure 9-29. The architecture of an encoder block in the TimeSformer**
 
 These attention mechanisms are called divided space-time attention and allow for better representations than if only space attention were used or ViT (Figure 9-30).
 
@@ -7435,7 +7435,7 @@ Note how all these techniques have very similar underlying principles of samplin
 
 Figure 9-30. Annotated figure in the [“Is Space-Time Attention All You Need for Video Understanding?” paper](https://arxiv.org/pdf/2102.05095)
 
-## “Just” CLIP
+#### “Just” CLIP
 
 In the previous examples, we saw different ways of adopting the ViT/CLIP embeddings to allow for additional processing and representing the temporal dimension. The underlying idea is that
 
@@ -7481,7 +7481,7 @@ Figure 9-35. Positional embeddings used in VideoMamba allow for adding spatial a
 
 For an overview of techniques that adopt video encoders, we recommend checking out the [“Video Understanding with Large Language Models: A Survey” paper](https://arxiv.org/pdf/2312.17432).
 
-## Many-Modality
+#### Many-Modality
 
 In previous examples, modalities are typically encoded in isolation or in pairs with other modalities. A disadvantage of this approach is that we need different models for different modalities. The generated embeddings by different models cannot be compared to one another
 
@@ -7527,7 +7527,7 @@ Figure 9-39. ImageBind demonstrates emergent alignment of modalities despite not
 
 This emergent alignment of unseen pairs of modalities showcases how strong this “binding” factor of images can be.
 
-## Connecting Modalities
+#### Connecting Modalities
 
 We explored how representations (embeddings) can be created for many different modalities. Before we can feed those to the LLM, making it multi-modal, there’s a big problem with the generated embeddings.
 
@@ -7535,19 +7535,19 @@ As we explored earlier in this chapter, the encoders for each modality generally
 
 ![](images/page_474_image_0.jpg)
 
-## Figure 9-40. The connector is needed to align different types of encoders to what the LLM expects
+**Figure 9-40. The connector is needed to align different types of encoders to what the LLM expects**
 
 There are roughly three types of connectors (Figure 9-41):<sup>12,13</sup>
 
-## Projection-based
+#### Projection-based
 
 A Multi-Layer Perceptron (MLP) to project multi-modal embeddings into an embedding size compatible with the LLM
 
-## Query-based
+#### Query-based
 
 Leveraging groups of learnable query tokens to extract information in a query-based manner
 
-## Fusion-based
+#### Fusion-based
 
 Adding additional (cross-attention) layers in the LLM that can process both text and other multi-modal embeddings
 
@@ -7557,7 +7557,7 @@ Figure 9-41. The three types of connectors: the projection, query, and fusion co
 
 Let’s explore these types, one by one, in more detail!
 
-## Projection-Based Connector
+#### Projection-Based Connector
 
 The most straightforward method of aligning the multi-modal embeddings with the text embeddings that an LLM expects is by simply projecting them. This is typically done with a single linear layer to convert these non-text embeddings to token embeddings (Figure 9-42).
 
@@ -7577,11 +7577,11 @@ LLaVA was created in two steps, using the same projection scheme we explored pre
 
 (Figure 9-44):
 
-## Step 1: Pre-training for feature alignment
+#### Step 1: Pre-training for feature alignment
 
 Only the projection layer is trained. The weights of both the ViT and LLM (Vicuna) are frozen.
 
-## Step 2: Fine-tuning end-to-end
+#### Step 2: Fine-tuning end-to-end
 
 Both the projection layer and the LLM are trained. Only the ViT weights are frozen.
 
@@ -7595,7 +7595,7 @@ This training procedure uses text/image pairs to train the MLP and LLM. The firs
 
 LLM to learn to reason about the text/image pairs. The resulting model demonstrated, at the time, state-of-the-art multi-modal chat capabilities for publicly available models. Likewise, this training procedure has made it relatively straightforward to create a multi-modal LLM. As such, the projection-based technique, albeit simple in nature, is still used for more recent architectures like Qwen2.5-VL,<sup>16</sup> Phi-4-multimodal,<sup>17</sup> and Janus.<sup>18</sup> Moreover, this projection can be used for any modality, not only images.
 
-## Query-Based Connector
+#### Query-Based Connector
 
 A more involved method of connecting modalities is through a query-based connector. This connector is meant to extract relevant features from all non-textual inputs before feeding them to the LLM (Figure 9-45). These relevant features are generally referred to as “queries” and are learnable by this connector, commonly referred to as the Q-Former.
 
@@ -7613,7 +7613,7 @@ This Transformer model has two modes, one with cross-attention for processing th
 
 ![](images/page_484_image_0.jpg)
 
-## Figure 9-46. The two modes of the Q-Former, one for processing the images (left) and one for processing the text (right)
+**Figure 9-46. The two modes of the Q-Former, one for processing the images (left) and one for processing the text (right)**
 
 Since this Transformer model has two modes, this model can then be trained using contrastive learning using image/text pairs.
 
@@ -7621,15 +7621,15 @@ The output embeddings of this model are the learned queries, which contain the i
 
 There are two stages in this training process. In stage 1, the Q-Former was trained on three tasks such that the queries can learn to extract the visual representation that is most informative of the text:
 
-## Image-text contrastive learning
+#### Image-text contrastive learning
 
 Aligns image and text representations by maximizing mutual information
 
-## Image-grounded text generation
+#### Image-grounded text generation
 
 Trains the Q-Former to generate text conditioned on images
 
-## Image-text matching
+#### Image-text matching
 
 Binary classification to predict if image-text pairs match
 
@@ -7637,11 +7637,11 @@ In stage 2, the trained Q-Former is connected to an LLM (OPT)20 <sub>to</sub> im
 
 ![](images/page_486_image_0.jpg)
 
-## Figure 9-47. The two-step process of training the Q-Former
+**Figure 9-47. The two-step process of training the Q-Former**
 
 This technique was used in Qwen’s first multi-modal LLM, namely Qwen-VL.<sup>21</sup> Like the projection-based connector, this connector can be used for any modality.
 
-## Fusion-Based Connector
+#### Fusion-Based Connector
 
 The previous connectors do not change the LLM’s architecture to enable multi-modal understanding. With a fusion-based connector, extra modules are added to the LLM’s architecture to enable a deep interaction and fusion between text and non-text features.
 
@@ -7649,7 +7649,7 @@ One of the first methods in doing so is called Flamingo.<sup>22</sup> This model
 
 ![](images/page_488_image_0.jpg)
 
-## Figure 9-48. The Flamingo fusion-based connector
+**Figure 9-48. The Flamingo fusion-based connector**
 
 Only the added cross-attention and perceiver resampler are trained; the pre-trained vision encoder and LLM are frozen (Figure 9-49).
 
@@ -7667,11 +7667,11 @@ They are referred to as “gated” cross-attention because they use a special g
 
 ![](images/page_492_image_0.jpg)
 
-## Figure 9-50. A decoder block of Flamingo
+**Figure 9-50. A decoder block of Flamingo**
 
 This fusion-based connector needs to adjust the architecture of the original LLM, which makes it a bit less flexible than any of the previous techniques. However, by integrating attention into its architecture, there is the potential for improved performance.
 
-## Advantages and Disadvantages
+#### Advantages and Disadvantages
 
 Before ending this chapter, it’s worthwhile to go into the advantages and disadvantages of the connectors we explored thus far (Table 9-1).
 
@@ -7688,7 +7688,7 @@ There are three main axes at which we can view the potential (dis)advantages of 
 
 image/video resolution. However, a query-based connector may skip over details as it does not have the fine-grained representation of projection-based connectors. Finally, fusion-based connectors tend to perform best because the processing of the multi-modal input is done throughout the entire model, rather than just as token embeddings. However, they’re the most complex connectors to implement (requiring changes to the LLM’s architecture) and are expensive to train.
 
-## TinyAgent
+#### TinyAgent
 
 Throughout this chapter, we covered how multi-modal models are created using methods like SFT and RL. The resulting models can process more than text and typically have either vision or audio understanding. The model that we’ve been using thus far, Gemma 4 E4B, has both. It can process both images and audio. To do so, it has two encoders to process those modalities, a vision encoder for processing images and an audio encoder for processing sound. You can find more about the vision and audio encoders of Gemma 4 E4B in [“A Visual Guide to Gemma 4”](https://oreil.ly/snqhu):
 
@@ -7700,7 +7700,7 @@ Throughout this chapter, we covered how multi-modal models are created using met
 
 The vision encoder in Gemma 4 E4B generates a set of embeddings (also called vision tokens or image tokens) that the LLM can use. In the raw chat template, that tends to look something like this:
 
-## <|image> <|image|><|image|><|image|><|image|><|image|> … <|image|> &lt;image|&gt;
+<|image> <|image|><|image|><|image|><|image|><|image|> … <|image|> &lt;image|&gt;
 
 Those are special image tokens used to indicate that a given embedding belongs to an image. The <|image> and &lt;image|&gt; tokens indicate the start and end, respectively, of a sequence of image tokens. The <|image|> is a vision token. In Gemma 4 E4B, there are generally either a maximum of 70, 140, 280, 560, or 1,120 vision tokens. A larger number of vision tokens means that the input image will be processed at a higher resolution. If you chose a different model, then it might use a different chat template and token structure. In practice, however, they all work similarly.
 
@@ -7716,9 +7716,9 @@ As we saw in Chapter 5, the processing of this chat template is almost always ha
 
 "type": "image\_url", "image\_url": {
 
-## "url": "https://raw.githubusercontent.com/HandsOnLLM/Hands-On-Large-Language-Models/main/images/book\_cover.png"},}, {"type": "text", "text": "What’s in this image?"},
+"url": "https://raw.githubusercontent.com/HandsOnLLM/Hands-On-Large-Language-Models/main/images/book\_cover.png"},}, {"type": "text", "text": "What’s in this image?"},
 
-## ],}]
+#### ],}]
 
 We now have two fields in the content, one for the image and one for the text itself. These will be processed in the chat template of the model. Note that in some cases, the URL needs to be the image itself (in base64) rather than a link to the image. This depends on the inference engine. Some will attempt to convert the image themselves, while others can only process the base64 image.
 
@@ -7754,17 +7754,17 @@ Note that we added the option to use either a URL or the base64-encoded image. T
 
 To give the newly created MultimodalMemory the image, we also need to update the run function of your TinyAgent. We highlighted the code that was updated:
 
-## from illustrated\_agents.chapters import ch6
+#### from illustrated\_agents.chapters import ch6
 
 **class TinyAgent**(ch6.TinyAgent):
 
 **def** run(self, task: str, image\_data: str = **None**) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.memory.add("user", task, image\_data=image\_data) self.trajectory.initialize(task)
 
-## # \*Autonomy\* loop
+#### # \*Autonomy\* loop
 
 **for** step **in** range(self.planner.max\_steps):
 
@@ -7772,7 +7772,7 @@ result = self.\_step() **if** result **is not None**:
 
 **return** result
 
-## return "Max steps reached without completion."
+`return "Max steps reached without completion."`
 
 The only changes we made are:
 
@@ -7782,9 +7782,9 @@ Add the image\_data parameter to self.memory.add.
 
 That is all that’s needed to use your model’s image-understanding capabilities! Let’s try it out with an example. We ask the agent to tell us which animal is on the cover of the Hands-On Large Language Model book, but we do not provide it with an image:
 
-## from illustrated\_agents.chapters.ch5 import NativeTools from illustrated\_agents.chapters.ch6 import NativeReAct
+#### from illustrated\_agents.chapters.ch5 import NativeTools from illustrated\_agents.chapters.ch6 import NativeReAct
 
-## # Multi-modal Agent
+#### # Multi-modal Agent
 
 agent = TinyAgent(
 
@@ -7792,7 +7792,7 @@ llm=llm, tools=NativeTools(), memory=MultimodalMemory(), planner=NativeReAct()
 
 )
 
-## # Run Agent
+#### # Run Agent
 
 agent.run("Which animal is on the cover of 'Hands-On Large Language Models'?")
 
@@ -7820,15 +7820,15 @@ agent.run(
 
 Which gives:
 
-## "The animal on the cover of 'Hands-On Large Language Models' is a \*\*kangaroo\*\*."
+#### "The animal on the cover of 'Hands-On Large Language Models' is a \*\*kangaroo\*\*."
 
 That is correct! All that was needed to use its multi-modal capabilities was to process the image in the chat template, which was handled by the inference engine for us.
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/** ├── agent.py ← **Updated (The Agent processes images)** ├── evaluator.py ├── llm.py ├── memory.py ← Updated (Track images in the messages) ├── planning.py ├── toolbox.py ├── tools.py └── trajectory.py
 
-## Summary
+#### Summary
 
 In this chapter, we explored how LLMs can develop multi-modal understanding. We first covered various techniques for encoding different modalities, with a focus on images (ViT/CLIP), audio (wav2vec 2.0, Whisper, CLAP), and videos (ViViT, TimeSformer, “just CLIP”). These techniques were typically Transformer models, further demonstrating the power of this fundamental technique. We also discovered ImageBind, an encoding technique for processing many different modalities (images, audio, videos, thermal, IMU, depth) at once.
 
@@ -7842,11 +7842,11 @@ In the next and final chapter, we cover how a specialized type of agent can be c
 
 2 Radford, Alec et al. 2021. “Learning Transferable Visual Models from Natural Language Supervision,” Proceedings of
 
-## the 38th International Conference on Machine Learning, 139.
+the 38th International Conference on Machine Learning, 139.
 
 3 Baevski, Alexei et al. 2020. “wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,”
 
-## Advances in Neural Information Processing Systems, 33: 12449-12460.
+Advances in Neural Information Processing Systems, 33: 12449-12460.
 
 4 Hsu, Wei-Ning et al. 2021. “HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units,” IEEE/ACM Transactions on Audio, Speech, and Language Processing, 29: 3451-3460.
 
@@ -7858,21 +7858,21 @@ In the next and final chapter, we cover how a specialized type of agent can be c
 
 8 Arnab, Anurag et al. 2021. “ViViT: A Video Vision Transformer,” Proceedings of the IEEE/CVF International
 
-## Conference on Computer Vision.
+#### Conference on Computer Vision.
 
 9 Bertasius, Gedas et al. 2021. “Is Space-Time Attention All You Need for Video Understanding?” ICML, 2:(3).
 
 10 Li, Kunchang et al. 2024. “VideoMamba: State Space Model for Efficient Video Understanding,” European Conference
 
-## on Computer Vision.
+#### on Computer Vision.
 
 11 Girdhar, Rohit et al. 2023. “Imagebind: One Embedding Space to Bind Them All,” Proceedings of the IEEE/CVF
 
-## Conference on Computer Vision and Pattern Recognition.
+Conference on Computer Vision and Pattern Recognition.
 
 12 Cui, Can et al. 2024. “A Survey on Multimodal Large Language Models for Autonomous Driving,” Proceedings of the
 
-## IEEE/CVF Winter Conference on Applications of Computer Vision.
+IEEE/CVF Winter Conference on Applications of Computer Vision.
 
 13 Caffagni, Davide et al. 2024. “The Revolution of Multimodal Large Language Models: a Survey,” arXiv, 2402.12451.
 
@@ -7880,7 +7880,7 @@ In the next and final chapter, we cover how a specialized type of agent can be c
 
 15 Chiang, Wei-Lin et al. 2023. “Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%\* Chat GPT Quality,” Blog
 
-## post, https://lmsys.org/blog/2023-03-30-vicuna.
+post, https://lmsys.org/blog/2023-03-30-vicuna.
 
 16 Bai, Shuai et al. 2025. “Qwen2.5-VL Technical Report,” arXiv, 2502.13923.
 
@@ -7890,7 +7890,7 @@ Models via Mixture-of-loras,” arXiv, 2503.01743.
 
 18 Wu, Chengyue et al. 2025. “Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation,”
 
-## Proceedings of the Computer Vision and Pattern Recognition Conference.
+Proceedings of the Computer Vision and Pattern Recognition Conference.
 
 19 Li, Junnan et al. 2023. “BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models,” International Conference on Machine Learning, PMLR.
 
@@ -7900,15 +7900,15 @@ Models via Mixture-of-loras,” arXiv, 2503.01743.
 
 22 Alayrac, Jean-Baptiste et al. 2022. “Flamingo: A Visual Language Model for Few-Shot Learning,” Advances in Neural Information Processing Systems, 35: 23716-23736.
 
-## Chapter 10. Code Agents and Code LLMs
+### Chapter 10. Code Agents and Code LLMs
 
 Coding agents are some of the most potent types of AI agent in terms of the size of their likely impact. Code generation became one of the earliest applications of LLMs once they hit the scale of GPT-3 in 2020. As we saw in Chapter 3, code generation was also a major component for reasoning problems that reasoning LLMs tackle. Code is a key investment area for LLMs for two reasons. First, an enormous range of knowledge work, from software engineering to research, data analysis, and visualization, can be expressed as code. Second, and more useful for training, code can often be verified automatically: you can run it, or test it, and get a clear signal of whether it worked. That verifiability is what makes coding more tractable than open-ended tasks where there is no objective check.
 
 This chapter walks through that world. We’ll meet the people who use and build code agents, see what makes software engineering agents distinct, build one ourselves, and finish with how the underlying code LLMs are trained.
 
-# Users and Builders of Code Agents and Large Language
+#### Users and Builders of Code Agents and Large Language
 
-## Models
+#### Models
 
 Before we get into how code agents are built, it helps to know who they’re for, because the people who use and build them have very different needs. Figure 10-1 lays out the cast.
 
@@ -7930,11 +7930,11 @@ software development process. Here the agent solves larger tasks that can includ
 
 In this chapter, we’ll start by looking at how coding agents are built and the tools they rely on. We’ll then go into more detail into the LLM that powers such an agent and what makes a model a better fit to power coding agents.
 
-## Building Code Agents
+#### Building Code Agents
 
 The first thing that comes to a lot of readers’ minds when they read “code agents” is Cursor-like software engineering agents. And while that’s one of the main categories, let’s actually start with a use case that can serve a much larger group of users, those who are not programmers.
 
-## Code Agents to Serve Non-Coders
+#### Code Agents to Serve Non-Coders
 
 Code agents open the door for non-coders to wield powerful code tools they did not have access to before. Data analysis is a great example of this. Let’s expand on a request to a code agent to make a certain plot, as we can see in Figure 10-3.
 
@@ -7942,21 +7942,21 @@ Code agents open the door for non-coders to wield powerful code tools they did n
 
 Figure 10-3. An agent generating a plot by writing code to retrieve data and using libraries to render the visual When we ask the agent to plot a figure, the main behaviors we expect from it are the following:
 
-## 1. Data retrieval
+#### 1. Data retrieval
 
 The agent will need to decide what tool to use to retrieve the data we need to plot. On the simpler side, this can be a web search tool. But this can also require the agent to generate code to retrieve that data:
 
-## A) You hand the agent the file (for example, a spreadsheet)
+#### A) You hand the agent the file (for example, a spreadsheet)
 
 A simple tool to use here is a Python sandbox environment that we pass the exact file to.
 
 Here, the agent will need to write code to read and manipulate the data in data manipulation libraries like pandas or polars.
 
-## B) The agent has to find the files itself
+#### B) The agent has to find the files itself
 
 A more advanced scenario is if the tool is a command line and the agent needs to write the code to find and retrieve the file (or files) first. Tools like this would operate on a virtual machine with access to a filesystem. The code generated here would use command-line tools to search and navigate the filesystem.
 
-## C) The data is in a database
+#### C) The data is in a database
 
 In a scenario like this, the agent can be connected to a SQL tool giving it access to one or multiple databases. The agent would need to write the SQL code and send it to the tool to execute to retrieve and transform the required data.
 
@@ -7966,17 +7966,17 @@ In a scenario like this, the agent can be connected to a SQL tool giving it acce
 
 Notice that in this example the user doesn’t necessarily see or interact with any of the code. This is one of the major levers of power for systems like this that dramatically increase the number of people it can be useful for.
 
-## Code Tools
+#### Code Tools
 
 Code tools are a pivotal component in how we tie an LLM to a software system. The model decides what it wants to do, and the tool carries that action out against a real environment: running code in a sandbox, executing a shell command, or querying a database. In Figure 10-4, we see another plotting request, but this time we see how specific code tools (a SQL tool and a Python execution tool) tie the LLM to the appropriate environments.
 
 ![](images/page_506_image_0.jpg)
 
-## Figure 10-4. A code agent resolving a request via a two-step trajectory, employing distinct tools at each step
+**Figure 10-4. A code agent resolving a request via a two-step trajectory, employing distinct tools at each step**
 
 Let’s look at a few more of the key examples of code tools as these help us understand the design space for possible code agents.
 
-## File manipulation tools
+#### File manipulation tools
 
 Some of the first tasks a code agent needs to handle are reading, searching, and editing files. These can be implemented as distinct tools, each with its own permissions and checks. This enables the agent to find relevant files, edit them, create new files, and navigate through filesystems. These tools are often, but not always, wrappers around command-line tools.
 
@@ -7992,7 +7992,7 @@ Pattern-match file names that follow a certain pattern (e.g., glob).
 
 Search the contents of files (e.g., grep).
 
-## Code interpreter sandbox environment
+#### Code interpreter sandbox environment
 
 A code interpreter or sandbox is a code execution environment that is a little more restricted than a full virtual machine. These restrictions are important from a security point of view because LLM-generated code is not guaranteed to be safe. An agent could delete important files, corrupt a system, or share private data with external third parties. This can happen either through intended malicious attacks (possibly utilizing prompt injection), or as well-meaning or naive agent actions.
 
@@ -8008,29 +8008,29 @@ Code sandboxes have become a part of commercial services from LLM providers and 
 
 You don’t need any hosted service to follow this chapter: the TinyAgent we build later runs on a local open model and executes code on your own machine:
 
-## ## install in the terminal with: ## pip install google-genai
+#### ## install in the terminal with: ## pip install google-genai
 
-## ## requires a Gemini API key from Google AI Studio (free tier, no credit card) ## note: free-tier prompts may be used to improve Google's products, ## so don't send anything sensitive ## set it in your environment, e.g.: ## export GEMINI\_API\_KEY="..."
+## requires a Gemini API key from Google AI Studio (free tier, no credit card) ## note: free-tier prompts may be used to improve Google's products, ## so don't send anything sensitive ## set it in your environment, e.g.: ## export GEMINI\_API\_KEY="..."
 
-## from google import genai from google.genai import types
+`from google import genai from google.genai import types`
 
-## # Alternatively, we can pass the API key here. genai.Client(api\_key="&lt;api_key&gt;")
+#### # Alternatively, we can pass the API key here. genai.Client(api\_key="&lt;api_key&gt;")
 
 client = genai.Client()
 
-## system\_message = """ You are a personal math tutor. When asked a math question,
+#### system\_message = """ You are a personal math tutor. When asked a math question,
 
 write and run code using the code execution tool to answer the question. """
 
-## prompt = "We sell 5,000 units a month at \$29 each, and each unit costs \$14 to make. If we cut the price 10% and that lifts volume 10%, what's the change
+#### prompt = "We sell 5,000 units a month at \$29 each, and each unit costs \$14 to make. If we cut the price 10% and that lifts volume 10%, what's the change
 
 **in** monthly profit?"
 
-## # See the latest available models at
+#### # See the latest available models at
 
 https://ai.google.dev/gemini-api/docs/models
 
-## resp = client.models.generate\_content(model="gemini-2.5-flash", contents=prompt, config=types.GenerateContentConfig(system\_instruction=system\_message, tools=[types.Tool(code\_execution=types.ToolCodeExecution())],
+resp = client.models.generate\_content(model="gemini-2.5-flash", contents=prompt, config=types.GenerateContentConfig(system\_instruction=system\_message, tools=[types.Tool(code\_execution=types.ToolCodeExecution())],
 
 )
 
@@ -8038,37 +8038,37 @@ https://ai.google.dev/gemini-api/docs/models
 
 Inspecting the response object shows the model has written the code:
 
-## # Original Scenario
+#### # Original Scenario
 
 original\_units = 5000 original\_price = 29 cost\_per\_unit = 14
 
-## original\_revenue = original\_units \* original\_price original\_cost\_of\_goods = original\_units \* cost\_per\_unit original\_profit = original\_revenue - original\_cost\_of\_goods
+original\_revenue = original\_units \* original\_price original\_cost\_of\_goods = original\_units \* cost\_per\_unit original\_profit = original\_revenue - original\_cost\_of\_goods
 
-## print(f'{original\_profit=}')
+#### print(f'{original\_profit=}')
 
 \# New Scenario price\_cut\_percentage = 0.10 # 10% volume\_lift\_percentage = 0.10 # 10%
 
-## new\_price = original\_price \* (1 - price\_cut\_percentage)
+#### new\_price = original\_price \* (1 - price\_cut\_percentage)
 
 ![](images/page_509_equation_2.jpg)
 
-## new\_revenue = new\_units \* new\_price new\_cost\_of\_goods = new\_units \* cost\_per\_unit new\_profit = new\_revenue - new\_cost\_of\_goods
+#### new\_revenue = new\_units \* new\_price new\_cost\_of\_goods = new\_units \* cost\_per\_unit new\_profit = new\_revenue - new\_cost\_of\_goods
 
-## print(f'{new\_profit=}')
+#### print(f'{new\_profit=}')
 
-## # Change in Profit
+#### # Change in Profit
 
 change\_in\_profit = new\_profit - original\_profit
 
-## print(f'{change\_in\_profit=}')
+#### print(f'{change\_in\_profit=}')
 
 This leads this execution result to be returned to the model:
 
-## original\_profit=75000 new\_profit=66550.0 change\_in\_profit=-8450.0
+#### original\_profit=75000 new\_profit=66550.0 change\_in\_profit=-8450.0
 
 This gives the model the information it needs, so it then produced the response:
 
-## [...] Cutting the price 10% and lifting volume 10% would result in a \*\*decrease of \$8,450\*\* in monthly profit.
+[...] Cutting the price 10% and lifting volume 10% would result in a \*\*decrease of \$8,450\*\* in monthly profit.
 
 We can see the two steps of executing such a command in Figure 10-5. It starts with the model writing the code that calculates the answer and sending it to the tool for execution. The results of that execution are returned to the model, which can now proceed to the following step: presenting the final output to the user.
 
@@ -8082,7 +8082,7 @@ There are other options for code execution even if we want to continue using the
 
 [It’s also possible to roll our own code interpreter: by using open source tools such as Open Interpreter or the](https://oreil.ly/De0U5) E2B repo[, we can configure Python sandboxes that execute the agent’s c](https://oreil.ly/De0U5)ode in an isolated container we control, which is the right level of effort when we have specific security or networking requirements that the hosted services don’t meet.
 
-## Command-line tools
+#### Command-line tools
 
 While code interpreters are restricted for security reasons, the next step up is giving the model more power to access the command line and utilize the powerful tools it has, granting it more control of a computer or dedicated virtual machine. Models need this level of access when they have to inspect or change the environment, for example, to install Python packages that aren’t part of the code interpreter image. Software engineering agents such as Cursor or Claude Code also tend to require some command-line access to do their work: configuring environments, running Python scripts and unit tests, and much more.
 
@@ -8098,7 +8098,7 @@ More recent work moves from the sandbox to the personal-agent systems became pop
 
 These threats are one reason software agents in IDEs ask the user to approve each command before running it. The developer is the ultimate decision-maker here, bearing the responsibility of permitting actions case by case. That model works when the person approving has the expertise to judge each command, as a developer in an IDE usually does, but it offers little real protection to the non-technical users we met earlier in the chapter, who can’t evaluate what a given command will do. Threats could come from a malicious user or from well-intentioned but naive model actions that cause data loss. The safeguard is therefore mostly the agent builder’s responsibility, applied at design time: follow the principle of least privilege by granting the agent only the permissions and data access its task requires, and scope the tasks and workflows you assign it so that a wrong action stays contained. This is a choice the builder makes up front, not something the agent decides for itself.
 
-## Computer use tools
+#### Computer use tools
 
 Computer use tools are analogous to command-line tools that operate on a virtual machine, but they can interact with the UI of the operating system and feed screenshots of the UI to the visionlanguage model operating the computer as a key source of information. This can be handy for cases when we want the agent to operate applications like Microsoft Excel, for example, or for cases when the agent is building UIs and needs to verify how they are actually rendered in a specific browser at a specific window size (Figure 10-6).
 
@@ -8106,13 +8106,13 @@ Computer use tools are analogous to command-line tools that operate on a virtual
 
 Figure 10-6. A computer use agent interacting directly with a virtual machine’s browser to complete tasks
 
-## Code search
+#### Code search
 
 Advanced software engineering agents can benefit from more powerful code retrieval capabilities. One example here is a tool like [ast-grep](https://oreil.ly/k8hY0), which can do more useful pattern matching on code than a tool like grep alone can. Because it operates on the code abstract syntax tree (AST), rather than raw text, it operates on code structure instead of surface representation, allowing it to find patterns while ignoring formatting, variable names, and whitespace.
 
 Code semantic search is another way to give a code agent more powerful retrieval capabilities. By searching using dense embeddings generated by a code-embedding model, a code agent can ask a query such as “Find me a code snippet that iterates over a list” and get back the most relevant candidates. One benchmark of note that measures code retrieval is CoIR (Code Information Retrieval Benchmark),<sup>1</sup> which also maintains a [leaderboard](https://oreil.ly/NvlmD) comparing the capabilities of various models.
 
-## SQL tool
+#### SQL tool
 
 An organization’s most important data is often stored within a database, and one of the most useful actions an agent can do is to retrieve the relevant data for a specific task or scenario. While generalist search or web-search tools can retrieve some types of information, databases are queried via SQL code that code LLMs can write. Whether the data resides in a single database or across multiple, a coding agent can leverage the context it has to write exceedingly complex SQL statements to retrieve data even if it requires more than a single query. These flows are crucial for tasks such as data analysis or report generation.
 
@@ -8120,7 +8120,7 @@ The simplest SQL tool is one that takes a query and executes it on a pre-configu
 
 ![](images/page_515_image_0.jpg)
 
-## Figure 10-7. A SQL agent executing a multi-step trajectory to inspect database schema and query tables sequentially
+**Figure 10-7. A SQL agent executing a multi-step trajectory to inspect database schema and query tables sequentially**
 
 Managing the context of a SQL tool is its own area of research that taps into established works of schema linking in database research. And while simpler SQL agents can work by providing a general database schema describing the tables and columns in the database, more advanced agents can be empowered by a more advanced semantic layer that identifies the relevant columns but might also be able to index some of the relevant data inside the tables and the actual language that users tend to use, which might be different from what’s actually stored inside the database.
 
@@ -8128,11 +8128,11 @@ An example of this is if a user asks of a SQL agent of a fashion ecommerce shop:
 
 Those are the main tools that connect a code agent to its environment. Putting them to work across a long task raises a different challenge: managing everything these tools and steps pour into the model’s context.
 
-## Context Management
+#### Context Management
 
 As with other agents, when environments grow, we need to get around the constraints of the LLM context window on the one hand, and the latency and cost of utilizing very long contexts even when they’re available.
 
-## Context optimization for the LLM cache
+#### Context optimization for the LLM cache
 
 Even though the user asks the agent for just one thing, as agent builders we add a great deal more to the context. Alongside the usual system and developer prompts, agent persona, and tool descriptions, a software engineering agent’s context often includes a section on desired security behaviors and a description of the repository it’s working in. Many early software engineering agents are invoked against a single project, as in an IDE operating on one repository, which is why the repository’s structure ends up in the prompt. Much of this context is static and repeats on every call as the agent works through a task over many steps.
 
@@ -8164,13 +8164,13 @@ Could you guess which parts we would now cache for the next LLM call? We see tha
 
 ![](images/page_521_image_0.jpg)
 
-## Figure 10-11. Serving the entire accumulated context from cache to optimize latency and cost
+**Figure 10-11. Serving the entire accumulated context from cache to optimize latency and cost**
 
 If you guessed the entire input of step 2, then you’re correct. By the third LLM call (step 5), the entire context accumulated over the earlier steps is served from cache as a single block, and only the new output is computed. Letting the cache grow to cover the whole prior trajectory is what maximizes the cache hit rate.
 
 This type of cache management is one of the key design constraints of agents in general, and code agents in particular.<sup>2</sup> Ideally, the cache continues to grow with the trajectory to maximize the cache hit rate and minimize cost and latency.
 
-## The repository map
+#### The repository map
 
 As we saw in “Context Management,” representing the structure of a repository is essential context for plenty of software engineering agents. Key components of a repository map are file and directory structure at some level of resolution and some additional information about all or a selection of relevant files.
 
@@ -8188,7 +8188,7 @@ One final repo description method that’s relevant to know, especially when we 
 
 Software Engineering.”<sup>3</sup> Their efficiency comes from amortization: because the system already samples many candidate solutions per issue, it can afford to have an LLM read every file in the repository to find the relevant ones, spreading that one-time cost across all the downstream samples so it accounts for only about 15% of the total budget. The identified files are then ranked and trimmed to fit the context used in later steps.
 
-## Context compaction
+#### Context compaction
 
 In Chapter 4, we saw how summarizing the context of a long conversation is one form of shortterm memory that allows us to shrink the context to continue a conversation. In different specialized agents, the information that is required in that summary often needs to be optimized for that domain. For code agents, that may include information on the environment, code style preferences, preferences for when and how to run tests and when to commit the repository to source control.
 
@@ -8200,7 +8200,7 @@ If we organize our work properly, after compaction we can find ourselves with a 
 
 Figure 10-13. Dividing a trajectory into static, slow-changing, and fast-changing sections to maximize caching efficiency
 
-## Code Agents for Software Engineering
+#### Code Agents for Software Engineering
 
 When the end user is a software engineer, code agents take on a completely different nature. For most developers now, their first encounter with a code agent is inside their IDE or code editor.
 
@@ -8214,15 +8214,15 @@ Figure 10-14 shows this evolution in the nature and scope of code problems from 
 
 ![](images/page_527_image_0.jpg)
 
-## Figure 10-14. The shift from writing isolated functions to full-scale software engineering tasks requiring plan-and-code cycles
+**Figure 10-14. The shift from writing isolated functions to full-scale software engineering tasks requiring plan-and-code cycles**
 
-## SWE-bench: code problems at the level of a GitHub issue
+#### SWE-bench: code problems at the level of a GitHub issue
 
 The SWE-bench benchmark was the first widely adopted code agent benchmark.<sup>4</sup> It is a collection of hundreds of software engineering issues collected from open source repositories and actual issues reported by users. In each example, a single GitHub issue is presented to the code agent alongside a snapshot of the repository at a specific point in time. The model then has to resolve that issue in a way that passes a set of test suites that verify the correctness of the fix.
 
 SWE-bench caught on because it measures something real: the issues come from actual open source projects, and each one ships with the repository’s own test suite, so a fix can be graded objectively by running the tests rather than judged subjectively. That verifiability, the same property that makes code a tractable target for LLMs in the first place, together with the fact that early systems solved only a small fraction of the issues and so left plenty of headroom, is what turned it into the number labs compete on.
 
-## Planning for software engineering agents
+#### Planning for software engineering agents
 
 Because agents tackle larger scale problems that often require multiple steps, the planning step emerged as a key component of these systems. A coding agent often has to not only write a detailed plan with concrete steps but also keep returning to the plan and updating its status or even the entire plan as it learns more about the task. The UIs for code agents started showing plans and to-do-list items as distinct elements so the user keeps track of them (Figure 10-15).
 
@@ -8234,11 +8234,11 @@ Writing a plan and then executing each part of it seems like two different tasks
 
 When designing a planning prompt or agent, we have to bear in mind that some tasks require a bit of investigation to know exactly how to solve the task. This is especially the case for software tasks, which often require exploration and research phases or asking the user for clarification or more information. So, it’s important to not assume that the approach to solving a problem is crystal clear at planning time. The plan likely needs to include exploration and investigation steps and have some flexibility based on the findings from these steps.
 
-## Task-Specific Workflows
+#### Task-Specific Workflows
 
 There are often scenarios in which a problem is simpler to tackle with a static workflow than with an agent. A static workflow runs through a fixed set of steps you lay out in advance, rather than letting the model decide what to do at each turn. Plenty of routine tasks are simple enough that reaching for an agent is overkill. A proficient agent developer keeps other tools within reach and picks the one that fits the problem, rather than shoehorning an agent into every job.
 
-## Agentless
+#### Agentless
 
 For software engineering tasks, the agentless approach stands out for its simplicity and ability to compete with agentic approaches via a simple three-phase process,<sup>5</sup> as shown in Figure 10-16.
 
@@ -8246,7 +8246,7 @@ For software engineering tasks, the agentless approach stands out for its simpli
 
 Figure 10-16. Agentless resolves an issue in three fixed phases: localize the relevant code, generate several candidate patches,
 
-## then pick the best using generated unit tests
+#### then pick the best using generated unit tests
 
 In a way, the agentless approach works much like a Retrieval-Augmented Generation (RAG) system. It starts with a search step, finding all the code snippets in the repository that are relevant to the issue we want to fix. This is localization. It then hands those snippets and the issue to a coding LLM that generates a candidate solution. This is repair.
 
@@ -8258,17 +8258,17 @@ These generated unit tests can then be used to rank and choose the best solution
 
 We do want to re-highlight these two ideas because they share an advanced concept around using LLMs: we can use the probabilistic nature of LLMs to our advantage. One way is by sampling multiple possible solutions (at temperature values that allow some reasonable variety), and the second is by using generated unit tests as a ranking signal and not a pass/fail signal. These are powerful ideas that belong to the agent builder’s toolkit.
 
-## TinyAgent with code tools
+#### TinyAgent with code tools
 
 We’ve now walked through the tools a code agent uses, how it manages context, and how software engineering agents approach real tasks. Let’s pull those threads together and build a coding agent ourselves.
 
 A core part of the coding agent is the tools it uses, and these are what tie an LLM to a software system. We covered several categories, but arguably the most common ones are:
 
-## File manipulation tools
+#### File manipulation tools
 
 This lets the agent read, list, and write files.
 
-## Code interpreter
+#### Code interpreter
 
 This lets the agent execute code it writes.
 
@@ -8282,7 +8282,7 @@ To give your TinyAgent coding capabilities, let’s create several tools that sp
 
 **def** read\_file(path: str) -> str:
 
-## """Read a file's contents."""
+`"""Read a file's contents."""`
 
 target = Path(path) **if not** target.exists():
 
@@ -8290,7 +8290,7 @@ target = Path(path) **if not** target.exists():
 
 **def** list\_files(directory: str = ".") -> str:
 
-## """List files in a directory."""
+`"""List files in a directory."""`
 
 target = Path(directory) **if not** target.is\_dir():
 
@@ -8298,15 +8298,15 @@ target = Path(directory) **if not** target.is\_dir():
 
 **def** write\_file(path: str, content: str) -> str:
 
-## """Write content to a file."""
+`"""Write content to a file."""`
 
 target = Path(path) target.parent.mkdir(parents=**True**, exist\_ok=**True**) target.write\_text(content, encoding="utf-8") **return** f"Written to '{path}'."
 
 **def** execute\_python(code: str) -> str:
 
-## """Execute Python code and return output."""
+`"""Execute Python code and return output."""`
 
-## try:
+`try:`
 
 result = subprocess.run(
 
@@ -8314,9 +8314,9 @@ result = subprocess.run(
 
 ) **except** subprocess.TimeoutExpired: **return** "Error: Code execution timed out (30s limit)."
 
-## if result.returncode != 0:
+`if result.returncode != 0:`
 
-## return (
+`return (`
 
 f"Exit code {result.returncode}**\n**" f"STDOUT:**\n**{result.stdout}**\n**" f"STDERR:**\n**{result.stderr}"
 
@@ -8330,7 +8330,7 @@ Before execution, you’ll be asked to reply with “Y” (yes) or “N” (no),
 
 **from illustrated\_agents.chapters.ch5 import** NativeTools
 
-## # Some tools require approval
+#### # Some tools require approval
 
 tools = NativeTools(requires\_approval=["write\_file", "execute\_python"]) tools.add\_tool("read\_file", read\_file) tools.add\_tool("list\_files", list\_files) tools.add\_tool("write\_file", write\_file) tools.add\_tool("execute\_python", execute\_python)
 
@@ -8340,25 +8340,25 @@ This, however, is not an ideal interface. As we discussed previously, more advan
 
 The first thing we’ll have to do is create a Display class. This class will be used in your TinyAgent to display what the agent is doing at any given moment. We separate the steps in the ReAct loop as we have done before (with the color coding you’re familiar with):
 
-## THOUGHT
+#### THOUGHT
 
 The reasoning of the agent
 
-## ACTION
+#### ACTION
 
 The tool the agent wants to use
 
-## OBSERVATION
+#### OBSERVATION
 
 The output of the tool use
 
-## ANSWER
+#### ANSWER
 
 The final answer of the agent
 
 The Display class uses ANSI escape codes (e.g., "\033[35m") to color the output. Assigning a distinct color to each phase of the ReAct loop makes the agent’s reasoning, tool executions, and final answers easily readable and scannable at a glance:
 
-## from illustrated\_agents.chapters.ch2 import Response
+#### from illustrated\_agents.chapters.ch2 import Response
 
 BOLD = "**\033**[1m"
 
@@ -8366,37 +8366,37 @@ BOLD = "**\033**[1m"
 
 PURPLE = "**\033**[35m" # ANSWER
 
-## class Display:
+`class Display:`
 
-## """Chat interface with styling."""
+`"""Chat interface with styling."""`
 
 **def** \_\_call\_\_(self, event: str, data: str | Response = **None**) -> **None**:
 
-## # "Thinking" line
+#### # "Thinking" line
 
 **if** event == "thinking":
 
 print(f" Thinking...**\n**{RESET}")
 
-## # THOUGHT
+#### # THOUGHT
 
 ![](images/page_535_equation_7.jpg)
 
 **elif** event == "response":
 
-## # ANSWER
+`# ANSWER`
 
 **if** data.content:
 
 ![](images/page_535_equation_11.jpg)
 
-## # ACTION
+#### # ACTION
 
 **elif** event == "tool\_call" **and** data:
 
 tool = data.tool\_call["tool"] kwargs = data.tool\_call["kwargs"] print(f"{BOLD}{RED}{'▒▒ ACTION ▒▒':<13}{RESET}") print(f"{tool}({kwargs}){RESET}**\n**")
 
-## # OBSERVATION
+#### # OBSERVATION
 
 **elif** event == "observation":
 
@@ -8404,7 +8404,7 @@ tool = data.tool\_call["tool"] kwargs = data.tool\_call["kwargs"] print(f"{BOLD}
 
 Let’s try out the display by using a Response object to mimic the output of the agent:
 
-## # Let's create a Response with a tool call and no final answer
+#### # Let's create a Response with a tool call and no final answer
 
 response = Response(
 
@@ -8416,7 +8416,7 @@ content="I executed Python.", reasoning="Let's execute some python!", tool\_call
 
 }
 
-## # Display the Response
+#### # Display the Response
 
 ![](images/page_535_equation_26.jpg)
 
@@ -8428,7 +8428,7 @@ Thinking...
 
 Let's execute some python!
 
-## ▒▒ ACTION ▒▒
+#### ▒▒ ACTION ▒▒
 
 execute\_python({'code': "print('Hello World!')"})
 
@@ -8442,7 +8442,7 @@ The Display now needs to be integrated into your TinyAgent. This is, fortunately
 
 **from illustrated\_agents.chapters.ch2 import** Response, Trajectory **from illustrated\_agents.chapters.ch4 import** Memory **from illustrated\_agents.chapters.ch5 import** Tools **from illustrated\_agents.chapters.ch6 import** ReAct
 
-## class TinyAgent:
+`class TinyAgent:`
 
 """A minimal, modular, and educational agent framework."""
 
@@ -8450,19 +8450,19 @@ The Display now needs to be integrated into your TinyAgent. This is, fortunately
 
 ): self.llm = llm self.memory = memory self.tools = tools self.planner = planner self.display = display
 
-## self.trajectory = Trajectory()
+`self.trajectory = Trajectory()`
 
-## # Build system prompt with all components
+#### # Build system prompt with all components
 
 system\_prompt = "You are a helpful assistant.**\n\n**" system\_prompt += self.planner.prompt system\_prompt += self.tools.prompt self.memory.add("system", system\_prompt)
 
 **def** run(self, task: str, image\_data: str = **None**) -> str:
 
-## """Run the agent on a task."""
+`"""Run the agent on a task."""`
 
 self.memory.add("user", task, image\_data=image\_data) self.trajectory.initialize(task)
 
-## # \*Autonomy\* loop
+#### # \*Autonomy\* loop
 
 **for** step **in** range(self.planner.max\_steps):
 
@@ -8470,11 +8470,11 @@ result = self.\_step() **if** result **is not None**:
 
 **return** result
 
-## return "Max steps reached without completion."
+`return "Max steps reached without completion."`
 
 **def** \_step(self) -> str | **None**:
 
-## """Perform a single step.""" # THOUGHT: Generate response and add to memory
+`"""Perform a single step.""" # THOUGHT: Generate response and add to memory`
 
 self.display("thinking") response = self.llm.generate(
 
@@ -8484,29 +8484,29 @@ self.memory.get\_messages(), tools=self.tools.schemas
 
 ) self.display("response", response)
 
-## # Tool parsing
+#### # Tool parsing
 
 response = self.planner.parse(response) response = self.tools.parse(response)
 
-## # ANSWER: Stopping mechanism
+`# ANSWER: Stopping mechanism`
 
 **if** self.tools.is\_done(response):
 
 self.trajectory.add(response) **return** response.content
 
-## return self.\_execute\_action(response)
+`return self.\_execute\_action(response)`
 
 **def** \_execute\_action(self, response: Response) -> **None**:
 
-## """Execute a tool action."""
+`"""Execute a tool action."""`
 
-## # ACTION: execute tools
+#### # ACTION: execute tools
 
 self.display("tool\_call", response) result = self.tools.execute(response)
 
 \# OBSERVATION: add tool results to memory and display role, observation = self.tools.observation(result) self.memory.add(role, observation) self.trajectory.add(response, observation) self.display("observation", observation)
 
-## return None
+`return None`
 
 To initialize the coding agent, we can add the display parameter like so:
 
@@ -8514,7 +8514,7 @@ To initialize the coding agent, we can add the display parameter like so:
 
 \# Gemma 4 E4B (with native thinking and tool calling) llm = LLM(model="gemma4:e4b", think=**True**)
 
-## # Coding Agent
+#### # Coding Agent
 
 agent = TinyAgent(
 
@@ -8566,13 +8566,13 @@ As you can see, when you give it a task, the separation between THOUGHT/ACTION/O
 
 Congratulations! You have created a coding agent in the CLI entirely from scratch and in pure Python!
 
-## WHAT WE BUILT
+#### WHAT WE BUILT
 
 **TinyAgent/** ├── agent.py ← Updated (Add the Display to your TinyAgent) ├── cli.py ← New (Use the new TinyAgent with Display in the CLI) ├── display.py ← New (Added a Display to visualize ReAct loops) ├── evaluator.py ├── llm.py ├── memory.py ├── planning.py ├── toolbox.py ← Updated (Added various coding tools) ├── tools.py └── trajectory.py
 
 As you experiment, you’ll find the biggest lever on your agent’s behavior is the model behind it. That’s where we turn next: what it takes to train an LLM capable of powering a coding agent.
 
-## Building Code LLMs
+#### Building Code LLMs
 
 The quality of a coding agent is limited, in large part, by the quality of the model powering it. Not only must the model exhibit high performance on writing code, but it should also be skilled at tool use and agentic software engineering tasks for it to be capable of powering a coding agent. In this section, we’ll provide an overview on how coding LLMs are created according to model training recipes up until the time of writing (Figure 10-18).
 
@@ -8582,29 +8582,29 @@ Figure 10-18. The training stages of a coding agent: language modeling, supervis
 
 The main areas to note when compared to a generalist LLM are:
 
-## The data
+#### The data
 
 Data composition: These models have to see a lot more code data in the various training [stages. Qwen3 Coder, for example, is pre-trained on 7.5 trillion tokens, 70% of which is code.](https://oreil.ly/bumfq)
 
 Coding task data: To better serve as engines that power coding agents, coding LLMs need to be trained on data that looks like what the model will see when it’s in use, which includes:
 
-## Tool-use data
+#### Tool-use data
 
 Trajectories where the model calls a tool and uses the result, like running grep to locate a function and then acting on what it finds
 
-## Multi-step data
+#### Multi-step data
 
 Tasks that play out over several turns, like reproducing a bug, editing a file, running the tests, reading the failure, and patching again
 
-## Unit-test data
+#### Unit-test data
 
 Code paired with the tests that verify it, like a function alongside the pytest cases that exercise it
 
-## Software engineering tasks
+#### Software engineering tasks
 
 Repository-level issues and the changes that resolve them, like a GitHub issue paired with the diff that closes it.
 
-## Reinforcement learning
+#### Reinforcement learning
 
 Now a major component of the training flow. Where in the past Reinforcement Learning from Human Feedback (RLHF) had been useful to polish the behavior of a model, coding LLMs are trained with large-scale Reinforcement Learning with Verifiable Rewards (RLVR) as we covered in Chapter 2.
 
@@ -8622,7 +8622,7 @@ For a sense of how much data each stage demands, open source model [GLM-5’s pi
 
 Figure 10-20. In GLM-5’s full training pipeline, the token counts and context lengths at each stage give a sense of how much 7 data building a competitive frontier model takes
 
-## BOOTSTRAPPING INTELLIGENCE: THE SYNTHETIC DATA FEEDBACK LOOP
+#### BOOTSTRAPPING INTELLIGENCE: THE SYNTHETIC DATA FEEDBACK LOOP
 
 A key inflection point that many outside the research industry may not know is that around
 
@@ -8634,7 +8634,7 @@ Figure 10-21. A synthetic data generation recipe uses those models to produce da
 
 If you want a closer look at synthetic data generation, several open source projects share code and details on these pipelines. This includes NVIDIA’s [Nemotron 3 Nano](https://oreil.ly/8a0ZJ) and Nemotron 2 Nano[, AI21 “Scaling Text-Rich Image Understanding via Code-Guided](https://oreil.ly/bq6G8) Synthetic Multimodal Data Generation” (GitHub), and “OmniSQL - Synthesizing H[ighquality Text-to-SQL Data at Scale” as some examples with scripts.](https://oreil.ly/NY5rz)
 
-## Summary
+#### Summary
 
 In this chapter, we examined how code agents are among the most impactful categories of AI agents. We saw how they extend basic LLM code generation into multi-step problem-solving by writing code, executing it, debugging failures, and iterating until a larger task is completed. We stressed how general users, not just software developers, stand to benefit, starting with a data analysis example in which a non-coder never has to see the code.
 
@@ -8658,7 +8658,7 @@ Finally, we went underneath the agent to the model that powers it. We outlined h
 
 7 Source: GLM-5 technical report (Zhipu AI et al. 2026).
 
-## Afterword
+#### Afterword
 
 You bought this book. That was the last transaction in it.
 
@@ -8672,7 +8672,7 @@ So we hope you build well. We hope what you make outlasts this book and our name
 
 And then, the way a gift does, it keeps going.
 
-## Index
+#### Index
 
 A
 
