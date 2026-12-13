@@ -31,7 +31,7 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 
 - October 2027: First Edition
 
-# Revision History for the Early Release
+## Revision History for the Early Release
 
 - 2026-06-22: First Release
 
@@ -48,9 +48,9 @@ The views expressed in this work are those of the author(s) and do not represent
 <!--
     <p class="printer">[LSI]</p> -->
 
-# Preface
+## Preface
 
-# Conventions Used in This Book
+## Conventions Used in This Book
 
 The following typographical conventions are used in this book:
 
@@ -66,19 +66,19 @@ Shows commands or other text that should be typed literally by the user
 *`Constant width italic`*  
 Shows text that should be replaced with user-supplied values or by values determined by context
 
-###### Tip
+### Tip
 
 This element signifies a tip or suggestion.
 
-###### Note
+### Note
 
 This element signifies a general note.
 
-###### Warning
+### Warning
 
 This element indicates a warning or caution.
 
-# Using Code Examples
+## Using Code Examples
 
 <!--PROD: Please reach out to author to find out if they will be uploading code examples to oreilly.com or their own site (e.g., GitHub). If there is no code download, delete this whole section. If there is, when you email digidist with the link, let them know what you filled in for title_title (should be as close to book title as possible, i.e., learning_python_2e). This info will determine where digidist loads the files.-->
 
@@ -92,15 +92,15 @@ We appreciate, but generally do not require, attribution. An attribution usually
 
 If you feel your use of code examples falls outside fair use or the permission given above, feel free to contact us at [*permissions@oreilly.com*](mailto:permissions@oreilly.com).
 
-# O’Reilly Online Learning
+## O’Reilly Online Learning
 
-###### Note
+### Note
 
 For more than 40 years, [O’Reilly Media](https://oreilly.com) has provided technology and business training, knowledge, and insight to help companies succeed.
 
 Our unique network of experts and innovators share their knowledge and expertise through books, articles, and our online learning platform. O’Reilly’s online learning platform gives you on-demand access to live training courses, in-depth learning paths, interactive coding environments, and a vast collection of text and video from O’Reilly and 200+ other publishers. For more information, visit [*https://oreilly.com*](https://oreilly.com).
 
-# How to Contact Us
+## How to Contact Us
 
 Please address comments and questions concerning this book to the publisher:
 
@@ -123,15 +123,15 @@ Find us on LinkedIn: [*https://linkedin.com/company/oreilly*](https://linkedin.c
 
 Watch us on YouTube: [*https://youtube.com/oreillymedia*](https://youtube.com/oreillymedia).
 
-# Acknowledgments
+## Acknowledgments
 
 <!--Fill in...-->
 
-# Chapter 1. The AI and Security Problem Spaces
+## Chapter 1. The AI and Security Problem Spaces
 
 <aside data-type="sidebar" epub:type="sidebar">
 
-# A Note for Early Release Readers
+### A Note for Early Release Readers
 
 With Early Release ebooks, you get books in their earliest form—the author’s raw and unedited content as they write—so you can take advantage of these technologies long before the official release of these titles.
 
@@ -145,7 +145,7 @@ In computer science, and especially in security, we rarely solve entirely new pr
 
 This perspective is especially important as new paradigms emerge. AI systems have brought about entirely new classes of vulnerabilities, and the nature of their nondeterminism also resurfaces dozens of traditional vulnerabilities. While the implementation details may change with the technologies, the underlying security challenges often remain consistent. If you are building large scale AI systems, you may be introducing vulnerabilities at the architecture level without even knowing it. The ability to map a new problem space to known categories is one of the most powerful tools in building secure systems. Technologies and capabilities may evolve, but the consequences or impact of a successful exploitation remains a consistent way to assess the security risk of a system. However, those technologies do play a critical role when it comes to implementing the appropriate fixes and controls in that system. In this chapter we are going to lay out some core security principles that will help the reader in any infosec situation. From there we will move to some fundamental principles of AI systems, as they will be helpful in how we understand common problems with these systems. Finally we will look at a unique mix of security and AI issues.
 
-# Traditional Security Theory
+### Traditional Security Theory
 
 Security is a very deep and old field full of traditional lessons we can draw from in this new environment. A lot of the following sections are a selection of traditional security and information security best practices. These security principles can often be leveraged to think about problems abstractly and reason about new design patterns and threats. Specifically these paradigms are often helpful with red teaming or threat modeling and trying to think about ways to attack an application. This isn’t a full review or understanding of information security, for example we won’t cover many basics such as the CIA triad (that’s confidentiality, integrity, and availability for our non-security-wonks) or fault tolerance. But we will cover core strategic principles that are particularly relevant to AI systems. These are problems and mental models the reader can use to help articulate and solve vulnerabilities as they surface in AI systems. Rick Howard boils down what a principle is in his book “Security First Principles”.
 
@@ -153,7 +153,7 @@ There he has a lot of good, guiding philosophy on how we can navigate understand
 
 He arrives at one fundamental principle in his book, which is “Reduce the probability of a material impact due to a cyber event over the next three years.”. That is great, but it doesn’t give us any mental models or tools to actually reduce negative cyber events. Therefore I think we can boil down a bunch more Infosec phenomenon down into principles. These fundamental rules can help us reason about infosec systems beyond “we need to reduce risk”, and give us tools to effectuate that. These fundamentals will start to give operators controls and logical frameworks to leverage that can be combined into an effective strategy to reduce risk.
 
-## Untrusted Input
+#### Untrusted Input
 
 *Untrusted input* is a fundamental issue in computer and web security. At its most basic, if we have users, they can submit maliciously crafted input to attack the system, and we will otherwise refer to this category of problems as *untrusted input*. Even if you completely trust your user base, user accounts can be hijacked (through techniques such as credential phishing), and operated in a malicious manner. We can see this as a core principle and best practice on sites like [securecoding.org](https://www.securecoding.org/secure-coding-principles-best-practices/), underscoring the importance of input validation in regards to untrusted input. This principle states that if we are going to have user input, we should treat it as untrusted, or simply “never trust user input”. Thus we should be able to produce a principle on untrusted input. That principle can be as simple as: *“Treat all external input as potentially malicious until validated within the intended context.”*
 
@@ -167,7 +167,7 @@ The essence of this problem is that we can’t always trust users (or agents). A
 
 Believe it or not, this is an aspect of the Behaviour of a system, especially when this input is passed to a model. In that regard we should actively test for these failure scenarios, but also build controls that generally constraint these failure cases.
 
-## Access controls and Security Boundaries
+#### Access controls and Security Boundaries
 
 This is a fundamental tenet of security, which is commonly gated by *authentication* and *authorization*. Authentication is essentially your ability to prove “who” you are, established through what you know (passwords), what you own (keys), or even biometrics. Whereas Authorization is what you have permissions to access with that identity. As a shorthand, and a good mnemonic for remembering them, people often call Authentication, AuthN, and they call Autherization, AuthZ. Both of these features together make up what we have come to call *Identity* within the context of Behaviour, Identity, and Control (BIC). At the core of BIC we need to establish what is the intended behaviour and what is the system’s core identity, then we can design access controls for systems such that we can limit permissions to the intended permissions.Thus, we can produce another principle of information security, rooted in zero trust architecture: “Access decisions should require verified identity and explicit authorization before actions are permitted.”
 
@@ -179,7 +179,7 @@ A trust boundary or security boundary is a location where assumptions about iden
 
 One of the reasons I like identifying security boundaries is because it creates an easy delineation marker for security practitioners where they can measure and control how a system gains new privileges, or moves across a security boundary. It’s important to identify any of these security boundaries and ensure we have proper access controls at each of those points. Whenever the application fetches sensitive data, or accesses a user’s profile information, there should be an explicit authority check (who is this user, do they have access to this data). This is most commonly then implemented in middleware. But having those clear boundaries highlighted in a plan or scoping document, then applying those controls ubiquitously through a common middleware is a great way to write a single set of functions and ensure you are securely accessing data or features.
 
-## Control Decay
+#### Control Decay
 
 One thing we need to talk about is the idea of ‘bit rot’ or that technologies become less effective over time. When we consider the speed at which innovation occurs now, it is fairly easy to exploit or bypass a given set of controls. At the time of writing this in the summer of 2026 the infosec community witnessed an explosion in exploit development due to AI assisted technologies. The idea is similar to ‘bit rot’ in the sense that technology becomes less effective over time as the technologies around it evolve; In information security we tend to call this security control decay. Our friend Chris Nickerson regularly preaches about the dangers of security control decay, or the idea that that security technology tends to lose its effectiveness over time unless it is actively updated. In this sense, controls will eventually fail over time, as engineers we want to reduce this risk of failed controls by staggering layered controls.
 
@@ -187,7 +187,7 @@ Consider the following example, a cloud environment where a VPC firewall rule wa
 
 As we transition this to information security, we can apply this as a principle of control decay: “Security controls lose effectiveness over time unless continuously tested, updated, and challenged.” In applying that to the above example, the right move would have been to deconstruct the ever-expanding network firewall rule, into specific service or host roles, making each one tight and explicit to the service it is controlling. One of the reasons we lay this principle out is a lot of automation work tends to be set-and-forget, but time has shown that all things decay, even technology. This principle tends to serve as a good basis for the next principle, which is layering controls to counter when an individual control may fail.
 
-## Defense in Depth
+#### Defense in Depth
 
 As we’ve previously seen, control decay is real and controls can and will fail spontaneously over time. Sometimes even security controls themselves can have vulnerabilities or bypasses in the underlying technologies. This persistent issue of control failure means we should be prepared for control failure, and one solution for such a scenario is to have overlapping controls. Thus we can produce an infosec principle on this phenomenon such as: “Security improves when independent controls overlap such that failure of one does not produce a total failure of the control set.” And that is really the crux of Defense in Depth.
 
@@ -203,7 +203,7 @@ And to quote Bruce Schneier one more [time](https://risk-engineering.org/concept
 
 Having multiple security controls either at different layers of the kill chain enables us to catch and respond to attackers throughout their attack lifecycle, not just at a static point in the attack. In Dan’s other book, *Adversarial Tradecraft in Cybersecurity: Offense vs Defense in Real Time* he goes into the game theory and reaction correspondence of an attacker penetrating through layered security technologies and how either party can react in regards to those [killchains](https://github.com/ahhh/Cybersecurity-Tradecraft/tree/main/Chapter4). This is where defense in depth is arguably most helpful. There is a saying in infosec that goes “attackers only have to be right once, defenders have to be right every time” however the corollary to that, especially with well engineered systems, is that “attackers only have to make one mistake that defenders catch”. In *Adverserail* *Tradecraft* Dan shows several techniques where defenders can the attackers pivoting through their environment by utilizing *defense in depth*.
 
-## Principle of Least Privilege
+#### Principle of Least Privilege
 
 This is another core principle we will leverage when designing systems. This is our infosec principle and fundamental idea of least privilege access when designing a system. Specifically, I’m thinking of the *Principle of Least Privilege* ***(**POLP**)*** which can aid us here. As defined via [CrowdStrike](https://www.crowdstrike.com/en-us/cybersecurity-101/identity-protection/principle-of-least-privilege-polp):
 
@@ -229,7 +229,7 @@ The industry has already felt the impact of this. Researchers have had agents [d
 
 In response, the industry has noticed this ratcheting increase in tool and agent permissions and has begun building frameworks to limit them. Research like [MiniScope](https://arxiv.org/pdf/2512.11147), along with frameworks such as [AgentScope](https://github.com/agentscope-ai/agentscope) and [NanoClaw](https://github.com/qwibitai/nanoclaw), are all steps in this direction.
 
-### Supply Chain Attacks
+##### Supply Chain Attacks
 
 In 2026 we’ve begun seeing attacks in increasing volume targeting dependency installations or the software supply chain. Many of the largest attacks in this area were targeted attacks against specific developers that maintained large software repositories. But something else novel emerged on the edge of AI generated code and supply chain attacks.
 
@@ -237,7 +237,7 @@ There has been such a rise in hallucinated dependency names by [model](https://s
 
 All this is to say that reviewing your software bill of materials, from the dependencies used to the API calls programs make is still a critical step. More now than ever we need to use automated scanners to update our packages, monitor for new vulnerabilities, and check our code bases for known weaknesses. As AI coding assistants become more deeply embedded in software development workflows, their errors become part of the attack surface. The software supply chain is a core component of application security and should be explicitly addressed for major projects. Now more than ever with AI generated supply chain artifacts.
 
-## Monitor What We Can’t Control
+#### Monitor What We Can’t Control
 
 I like to think of computer systems like wandering a series of dark rooms, or even a series of connected buildings. In these buildings there are tons of boxes of information, but you need access to the rooms and a light to look through all of the boxes. For whatever reason, I tend to think of network scanning and searching file systems like that, albeit at scale and using lots of automation. Likewise if we are defending these systems we will want to wire them up such that we know what is going on inside of them. We want to know if there is someone sneaking around, or if one of the buildings has caught fire. This is only possible if we are able to observe them remotely, and thus we reach the crux of this principle: observation. Our principle of observation will state: “You cannot secure behaviors you cannot observe. Systems require sufficient telemetry to distinguish intended behavior from anomalous behavior.”
 
@@ -273,7 +273,7 @@ Defines logging as a mandatory control family. Emphasizes:
 
 As such our AI systems should be well instrumented to not only log errors (for their own debugging), but log critical user interactions and security functions (for example, when it needs to make calls across security boundaries).
 
-## Fail Securely (Fail Closed)
+#### Fail Securely (Fail Closed)
 
 When a system fails, how does it fail? It should fail in a way that does not allow for more permissions or result in unexpected behaviour. In security we call this *failing closed* or *failing securely*. This is another classic control that we can blatantly steal from Bruce Schnier’s “The Process of Security”. This idea of failing securely is more important than ever in agentic or LLM systems, as these systems can easily chew through funds (tokens or energy) when they enter a looping failure state. If you’ve worked with agents in any capacity you’ve probably seen them rabbit hole on a problem, and spin their wheels endlessly trying to solve an impossible task.
 
@@ -299,7 +299,7 @@ Explicitly calls for:
 
 Again these are security mental models we will apply throughout the book in various ways. We will call back to this theory when we do.
 
-## Planning is a Security Control
+#### Planning is a Security Control
 
 As defined by National Institute of Standards and Technology in [NIST SP 800-53](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf), Planning is itself an entire security control family. That decision isn’t made lightly, I can’t tell you how many bad decisions or vulnerabilities my teams have removed in the planning stage. Planning before diving into any kind of prompting or agent tasks, will almost always yield greater results and a more high quality product. By planning we mean setting up a formal project structure, outline, and goals, at development milestones.
 
@@ -309,11 +309,11 @@ We will also see how effective this can be for both project development and agen
 
 I won’t belabor this point or bombard you with ancient planning quotes, but this is a strategic step that is as old as time. You would be remiss to not explicitly include this step when setting up a new project.
 
-# AI and Security Theory
+### AI and Security Theory
 
 Artificial intelligence systems are fundamentally probabilistic systems that produce outputs based on patterns rather than fixed logic. This distinction fundamentally changes how we reason about their behavior, correctness, and risk when performing certain activities. While these systems can appear coherent and intentional, their operation is governed by statistical inference and more susceptible to emergent behaviors when compared to traditional systems. When artificial intelligence systems are placed into real-world environments, traditional security assumptions intersect with probabilistic, non-deterministic systems in ways that create entirely new classes of risk. Systems that appear capable may not be reliable over time. Systems that follow instructions in tests may misinterpret intent in the field. And systems that operate correctly in isolation may exhibit emergent behavior when composed with other tools or agentic systems. The protection of AI systems represents an evolution beyond traditional security practices, requiring careful adaptation of established principles to systems characterized by non-determinism and adversarial manipulation. As security engineers, we should assume the system will deviate from intended behavior some of the time, and constrain its activities such that it does not present catastrophic risk. The following sections outline the core conceptual properties of AI systems that are most relevant to security engineers when designing, evaluating, or securing systems that leverage models in their core functionality.
 
-## Non-Determinism & Probabilistic Behavior
+#### Non-Determinism & Probabilistic Behavior
 
 One of the core principles of LLMs or AI systems in general, is that they have probabilistic outcomes; they are non-deterministic systems. This means that given the same exact input, LLMs will often produce two slightly different outputs, and this is a desirable feature of this technology. At their core, large language models (LLMs) don’t always return the same answer, and there are numerous mathematical reasons for this (see "[Defeating Nondeterminism in LLM Inference](https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/)“). From sampling the tokens, to floating point math, and concurrent associations, there are multiple places where non-determinism is consciously implemented in the design of the system.
 
@@ -323,7 +323,7 @@ Therefore our programs can very likely have unintended or non-predictable behavi
 
 So as programmers and security engineers, we need to build the determinism around the models and AI systems. This means adding controls to make sure the system can’t act outside of its expected behaviour or output. Occasionally we will discuss guardrails within the model context, but the focus of this book and our engineering efforts should be on the controls of the actual systems or programs that refine and act on the output of the models.
 
-## The Importance of Saving our Prompts
+#### The Importance of Saving our Prompts
 
 Prompts to LLMs function in a similar way that source code does to an executable program. It allows us to view the intents, intended constraints, and control flow in an easily interpretable way rather than trying to understand it through the output alone. Similar to infrastructure-as-code, storing and refining prompts provides us a semi-reproducible and inspectable way into system behavior, enabling refinement and the ability to save highly effective parts of our prompts over time. It’s hard to understate the ability to version, trace, and iterate on prompts is critical for debugging as we evolve our program over time. It will enable us to be more scientific with these systems over time and they also tend to function better when the prompts are full detailed instructions as opposed to one-line prompts.
 
@@ -337,7 +337,7 @@ Thus as re-usable prompt libraries evolve over time into reusable and sharable �
 
 The prompt is really just a guiding mechanism for the program execution, it shouldn’t be the security boundary or enforce permissions. I’ll repeat that for emphasis: *the* *prompt is not a security boundary and should not be treated as a decider for access controls*. While prompts and plans can describe the intended constraints and outcomes, they can’t guarantee adherence as we’ve already seen. In this sense, “security through prompt conditions” is analogous to “security through obscurity”, in that it provides a false sense of control without real enforcement. Another way to remember this slogan is “security through text, fails under stress” The prompts certainly guide the behaviour, but ultimately the system must be engineered to enforce and support the permissions of the program. Therefore the true security controls will be implemented outside the prompts, such as programmatic checks, filesystem permissions, network controls, and scoped API access, which will ultimately determine what the program is capable of doing beyond its intended prompt instructions.
 
-## Context Windows & Memory Architecture
+#### Context Windows & Memory Architecture
 
 Context windows define the working memory of LLM systems, but their effectiveness is determined less by sheer size than by structure and relevance. Modern models may support extremely large context windows, yet increasing context size does not automatically increase the quality of the output. Most daily use of frontier models doesn’t even come close to using the full context window anyway. In practice, very large contexts often become noisy and inefficient unless the information being fed to them is carefully organized. Research on long-context performance has repeatedly shown that models do not use every part of a large prompt equally well; relevant information can become harder to retrieve or apply when it is buried in the middle of long inputs or when it is surrounded by less relevant tokens.<sup>2</sup>
 
@@ -351,7 +351,7 @@ Many people argue that agents are the natural answer here, and in some settings 
 
 This approach also aligns well with what research has shown about intermediate computation. Models often perform better when they can externalize reasoning into scratchpads, intermediate outputs, or reusable scaffolds instead of trying to solve everything in a single pass. By combining curated context, iterative summarization, and reusable scaffolds, practitioners can move beyond ad-hoc prompting toward workflows that are more reliable, more stateful in practice, and better aligned with how these systems are designed to operate. This becomes especially important in large, multi-step processes that cannot be solved well in a single shot. This also becomes important when people talk about engineering reliable agentic systems. Our goal here with optimizing the context window is to ultimately make the application more usable, stable, and accurate over time as we develop on it.<sup>3</sup>
 
-## Verify Before Trust (Code Reviews / Human in the Loop)
+#### Verify Before Trust (Code Reviews / Human in the Loop)
 
 There’s an old quote that Ronald Regan once used that goes “Trust but verify”. While this was important at the time for diplomatic reasons, logically the phrase should be “Verify then Trust”. This is the core philosophy that ‘zero-trust’ espouses. Originally put forward by John Kindervag, the concept flips traditional network security on its head. Instead of assuming everything inside an organization’s network is safe, Zero Trust mandates continuous, explicit verification of every user, device, and connection, regardless of whether they are inside or outside the network perimeter.<sup>4</sup> This principle of *always verify at permission boundaries*, is going to be at the core of our engineering principles as we move forward throughout this book, although you will see we are going to apply it to far more locations than just network and API controls.
 
@@ -375,11 +375,11 @@ Another effective pattern is tiered autonomy, where agents are allowed to operat
 
 We will revisit these various human-in-the-loops designs later in the book.
 
-## Tool Use & Agency
+#### Tool Use & Agency
 
 One of the most common patterns I see when it comes to builders, from non-developers to the most hardcore computer scientists, is they just want to give the agents or models full access and let it do its thing. This is honestly the most common security pitfall I observe day-to-day when people are using AI systems. I think the dopamine rush of AI-assisted development short circuits some of our decision making or overtakes deep work patterns. It reminds me of the book Deep Work, by Karl Newport. Often, when we are using AI systems, we are caught in high-level, shallow work. We throw quick prompts into a chat interface and are rewarded with tons of output to sift through, some of it containing gold. But to engineer systems that have hard permissions, or counter real threats, we must work outside of the AI systems we are building, to put the right walls in place. Sometimes we can use AI to assist us in this, but often this is the deep work our brain wants to shortcut, or worse, we put false controls in place at the prompt and model layers.
 
-### Separation of Duties
+##### Separation of Duties
 
 When we begin to design agentic systems, it’s best practice in my opinion to keep the ‘agentic’ part as small, and focused as possible. This means we should make the agentic portion or tool as focused on a single thing as possible. Kind of like the linux philosophy KISS, or keep it super simple. The more focused on a single activity our model or tool is, the more performant it will be, and the easier it will be to apply a single identity, and the principle of least privilege on top of that.
 
@@ -395,7 +395,7 @@ In this way they were able to use agents to watchdog each other and create a sys
 
 There are also many lessons we can borrow directly from the microservice world. Alongside the Principle of Least Privilege, we have a guiding sister principle: Separation of Duties. This aligns well with the Linux philosophy of small, purpose-built tools. If a tool needs to perform another major duty, it may be better to separate those tools and explicitly manage permissions between them. This enforces compartmentalization and keeps the scope of failures or vulnerabilities smaller.
 
-### An easier approach for researchers
+##### An easier approach for researchers
 
 Start locked down then pivot. This leads to a practical approach: start locked down, then open up the controls you want individually.
 
@@ -491,7 +491,7 @@ Looking at the ALARA structure we can see a clear separation of duties. Our goal
 
 The tools and frameworks already exist to pull a lot of this apart and apply traditional automation, or layers where applicable. We also have strong guiding principles. The real challenge is avoiding the trap of the easy path and instead engineer systems that are resilient to model manipulation through out-of-band controls.
 
-## Threat Modeling and Red Teaming
+#### Threat Modeling and Red Teaming
 
 One of the most effective ways to improve the resilience of AI systems is to red team your own solutions. Instead of waiting for real attackers to discover weaknesses, proactively attempt to uncover failure cases before they occur. The goal here is to understand the various ways the application could fail or be abused though different attacks or use cases. By exploring these scenarios early, teams can design controls, guardrails, and monitoring strategies that reduce the likelihood of those events becoming real incidents.
 
@@ -525,7 +525,7 @@ Organizations can also implement threat modeling through tabletop exercises. In 
 
 Using techniques such as red teaming, threat modeling, and scenario exercises, can help you proactively think about security risks and new controls. Using these techniques can shift the security issues left by identifying risks and mitigating them before they become real-world incidents.
 
-## Lethal Trifecta
+#### Lethal Trifecta
 
 As a shortcut to normal red teaming, some people have started calling a certain mix of properties and access the *Lethal Trifecta* or a recipe for a security incident in the making. The Lethal Trifecta was first coined by [Simon Willson](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), where he proposes tools or agents with the following characteristics can be easily manipulated by external threats to access your private data. While not every system that exhibits these traits will inevitably lead to compromise, the framework provides a useful mental model for evaluating risk in agentic systems. The trifecta describes a situation in which an AI system simultaneously has access to private or sensitive data, is exposed to untrusted or attacker-controlled content, and possesses the ability to communicate externally in ways that could transmit that data outside the system. When these three conditions coexist, an attacker may be able to manipulate the model through crafted inputs and ultimately extract sensitive information.
 
@@ -540,7 +540,7 @@ This refers to any pathway through which attacker-controlled input, whether text
 The ability to communicate externally  
 If the system can send messages, call external APIs, write files, or otherwise transmit information outside its environment, a successful manipulation could cause it to leak sensitive data. In security terminology this is often referred to as data exfiltration, though the core risk is simply that private information could be transmitted beyond the intended trust boundary of the system. This could be as simple as a chat interface that the model responds to.
 
-# Summary
+### Summary
 
 If you’ve been in security long enough, you’ve watched the same fights play out in different arenas. The names change throughout technologies, for example SQL injection looks a lot like prompt injection under the current context. But the underlying dynamics stay remarkably consistent; untrusted input being used to subvert backend systems and control logic. Chapter 1 is about building up those older mental models in your brain, as we are going to rely on them in future sections.
 
@@ -562,7 +562,7 @@ Finally, we covered a few shortcut models. From the locked down user approach to
 
 <sup>4</sup> John Kindervang, et al. No More Chewy Centers: The Zero Trust Model Of Information Security [*https://www.forrester.com/report/No-More-Chewy-Centers-The-Zero-Trust-Model-Of-Information-Security/RES56682*](https://www.forrester.com/report/No-More-Chewy-Centers-The-Zero-Trust-Model-Of-Information-Security/RES56682)
 
-# About the Authors
+## About the Authors
 
 Dan Borges is a seasoned security leader and former Head of Security Engineering at Scale AI, where he helped design and implement secure, scalable solutions across the organization. With a career spanning security consulting, enterprise engineering, and community leadership, Dan has built a reputation for advancing practical security at scale. Before joining Scale AI, Dan held key roles at premier incident response and threat intelligence firms including Mandiant and CrowdStrike, where he worked on high-profile investigations and defensive strategy. He also contributed to security engineering and incident response efforts at Bay Area technology leaders such as Uber, helping mature security practices inside fast-moving, high-growth environments. Dan is the author of Adversarial Cybersecurity, a work that pushes the industry toward more realistic, offense-informed defense strategies. Today, he focuses on building security programs that balance technical depth with business reality. He partners with engineering and executive leadership to translate adversarial risk into clear, actionable strategy, ensuring that security is not a blocker to innovation, but a force multiplier for resilient growth.
 
