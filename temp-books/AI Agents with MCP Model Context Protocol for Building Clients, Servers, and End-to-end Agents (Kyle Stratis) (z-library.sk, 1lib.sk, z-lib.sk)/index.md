@@ -27,7 +27,6 @@ by Kyle Stratis
 
 Copyright © 2026 Stratis Data Labs, LLC. All rights reserved.
 
-
 Published by O’Reilly Media, Inc., 141 Stony Circle, Suite 195, Santa Rosa, CA 95401.
 
 O’Reilly books may be purchased for educational, business, or sales promotional use. Online editions are also available for most titles (<http://oreilly.com>). For more information, contact our corporate/institutional sales department: 800-998-9938 or *corporate@oreilly.com*.
@@ -46,7 +45,6 @@ O’Reilly books may be purchased for educational, business, or sales promotiona
 <!-- -->
 
 - September 2026: First Edition
-
 
 ## Revision History for the First Edition
 
@@ -108,8 +106,6 @@ This element indicates a warning or caution.
 
 ## Using Code Examples
 
-
-
 Supplemental material (code examples, exercises, etc.) is available for download at [*https://oreil.ly/ai_agents_mcp*](https://oreil.ly/ai_agents_mcp).
 
 If you have a technical question or a problem using the code examples, please send email to [*support@oreilly.com*](mailto:support@oreilly.com).
@@ -142,7 +138,6 @@ Please address comments and questions concerning this book to the publisher:
 - [*https://oreilly.com/about/contact.html*](https://oreilly.com/about/contact.html)
 
 We have a web page for this book, where we list errata and any additional information. You can access this page at *[*https://oreil.ly/ai-agents-mcp*](https://oreil.ly/ai-agents-mcp)*.
-
 
 For news and information about our books and courses, visit *[*https://oreilly.com*](https://oreilly.com)*.
 
@@ -640,7 +635,7 @@ In Example 3-1, you will see a bare-bones host application. All it does in its 
 
 Here we have the beginnings of an MCP host: a very simple script that takes some user input and sends it to an LLM (in this case, Anthropic’s Claude Sonnet 5) and prints a response. Let’s go through it line by line.
 
-#### Example 3-1. A simple host application that takes user input and passes it to an LLM
+**Example 3-1. A simple host application that takes user input and passes it to an LLM**
 
 ```
 import os
@@ -767,7 +762,7 @@ For the rest of this chapter, you will learn how to build each of these features
 
 Now, let’s build out the skeleton of the client that will be used by the host application to interact with MCP servers (Example 3-2). We will start with functions for connecting to and disconnecting from a server, as well as wrappers to help us get a list of tools that a given server makes available and to call those tools.
 
-#### Example 3-2. A code skeleton for an MCP client class
+**Example 3-2. A code skeleton for an MCP client class**
 
 ```
 ...
@@ -846,7 +841,7 @@ When you connect to an MCP server with stdio, the client will launch the server 
 
 First, let’s set up the MCPClient constructor in Example 3-3.
 
-##### Example 3-3. The constructor for the stdio client
+**Example 3-3. The constructor for the stdio client**
 
 ```
 # client.py
@@ -883,7 +878,7 @@ We also include some “private” connection management properties. For example
 
 The next step is to implement the `connect()` method. Here, you’ll use the Python MCP SDK’s built-in connection management objects to make and hold the server connection (Example 3-4).
 
-##### Example 3-4. Implementing the `connect()` and `disconnect()` methods for the stdio client
+**Example 3-4. Implementing the `connect()` and `disconnect()` methods for the stdio client**
 
 ```
 # client.py
@@ -943,7 +938,7 @@ In sum, when writing the connection code for an stdio server, you do the followi
 
 Next, let’s implement our disconnection logic (Example 3-5).
 
-##### Example 3-5. Implementing the disconnection logic, cleaning up resources
+**Example 3-5. Implementing the disconnection logic, cleaning up resources**
 
 ```
 # client.py
@@ -971,7 +966,7 @@ Likewise, disconnecting doesn’t sever a line of communication or even send any
 
 To support Streamable HTTP, we will again focus on building the `MCPClient`’s constructor, `connect()`, and `disconnect()` methods. Let’s start with the constructor in Example 3-6.
 
-##### Example 3-6. The constructor for a Streamable HTTP client
+**Example 3-6. The constructor for a Streamable HTTP client**
 
 ```
 # client.py
@@ -992,7 +987,7 @@ This is eerily similar to the constructor for the stdio client. Because we’re 
 
 Connecting and disconnecting from the server is also pretty similar to the process for the stdio client, as shown in Example 3-7.
 
-##### Example 3-7. Implementing the `connect()` and `disconnect()` methods for the Streamable HTTP client
+**Example 3-7. Implementing the `connect()` and `disconnect()` methods for the Streamable HTTP client**
 
 ```
 # client.py
@@ -1065,7 +1060,7 @@ If you don’t have incoming headers, you can skip building the `httpx2` client 
 
 Even though you can directly use `Client` as a context manager, you can also use `MCPClient` as an async context manager (Example 3-8). All you need to do is implement `__aenter__()` and `__aexit__()`. The `__aenter__()` function needs to call `connect()` and return `self`, and `__aexit__()` just needs to call disconnect. This gives you the best of both worlds: the automatic setup and teardown from entering and exiting the client’s context *and* the ability to intercept data between the host application and MCP server.
 
-##### Example 3-8. Making `MCPClient` usable as an async context manager
+**Example 3-8. Making `MCPClient` usable as an async context manager**
 
 ```
 # client.py
@@ -1083,7 +1078,7 @@ Here, you see how to implement the two async context manager dunder methods: cal
 
 While you are building out your client class, let’s take a look at one strategy for integrating it into a host chatbot application. We are going to use the stripped-down chatbot introduced at the beginning of this chapter to demonstrate how the MCP client fits in with a wider LLM-powered application. The only additions here will be to instantiate an stdio MCP client and open a connection to a made-up MCP server that provides calculator tools like `add_two_numbers`, `subtract_two_numbers`, `multiply_two_numbers`, and `divide_two_numbers`. See Example 3-9.
 
-##### Example 3-9. Instantiating an MCP client and connecting to an stdio server
+**Example 3-9. Instantiating an MCP client and connecting to an stdio server**
 
 ```
 # agent.py
@@ -1162,7 +1157,7 @@ With our wrapper class design, we can call functions like `list_tools()` and sto
 
 Calling `list_tools()` directly can be fine for basic use cases, but if you’re building a client that will be used for different servers with different capabilities and possibly in different applications, it can be advantageous to write your own function that has some guardrails, logging, and anything else your users might need abstracted away. For example, you could implement the function in Example 3-10.
 
-##### Example 3-10. Wrapping the `list_tools()` method to add guardrails and logging
+**Example 3-10. Wrapping the `list_tools()` method to add guardrails and logging**
 
 ```
 # client.py
@@ -1221,7 +1216,7 @@ One key point to keep in mind is that tool-use requests return lists of content,
 
 For some use cases, handling the response types in the client itself may not be desirable. When building a client, consider your user: will they want or need control over how to handle the various content types?
 
-##### Example 3-11. Implementing the `use_tool()` method and wrapping MCP’s `call_tool()` method
+**Example 3-11. Implementing the `use_tool()` method and wrapping MCP’s `call_tool()` method**
 
 ```
 # client.py
@@ -1276,7 +1271,7 @@ Here, we build a `use_tool()` wrapper method that, like the `list_tools()` metho
 
 The `Client` class’s `call_tool()` method takes two additional arguments: `progress_​callback` and `read_timeout_seconds`. The first allows you to provide a function that gets called anytime the client receives a progress notification for that specific tool call, as long as it is `async` and accepts a float `progress`, an optional float `total`, and an optional string `message` as parameters. This gives you the opportunity to do things like display a progress bar to the user for a long-running tool call. Since the handler logic is application code, you can update your `use_tool()` wrapper to accept the function as a parameter and pass it through to `call_tool()`, as in Example 3-12. The second allows you to set a timeout threshold, so that the client can terminate potentially hanging tool calls.
 
-##### Example 3-12. Passing a progress notification handler and how to pass it through to `call_tool()`
+**Example 3-12. Passing a progress notification handler and how to pass it through to `call_tool()`**
 
 ```
 # agent.py
@@ -1326,7 +1321,7 @@ Figure 3-2 shows the sequence of events that result in a tool-use call and resp
 
 Now that we’ve updated our MCP client, we need to make sure our agent uses it. In Example 3-13, we are extending the agent script that we began in Example 3-9 to now include a tool-use loop within the main chat loop. Using another loop like this ensures that the model can call multiple tools before presenting a response to the user, enabling complex multitool workflows with dependencies.
 
-##### Example 3-13. Updating the agent loop to provide the host’s model with the tools made available by the MCP server, and allowing it to call them
+**Example 3-13. Updating the agent loop to provide the host’s model with the tools made available by the MCP server, and allowing it to call them**
 
 ```
 # agent.py
@@ -1414,7 +1409,7 @@ After this, we inspect the result and initialize a potential tool-use message th
 
 In Example 3-14, we handle the case where we don’t have any tool-call responses in the tool use message (either no tools were necessary or we’ve come to the end of the tool-use phase). Either way, we extract the text blocks from the latest response and print them if available. Finally, the entire contents of `main()` is wrapped in a `try/finally` block to ensure that the connection is disconnected from the proper scope when the user quits the application.
 
-##### Example 3-14. Handling the case with no tool calls
+**Example 3-14. Handling the case with no tool calls**
 
 ```
 # agent.py
@@ -1457,7 +1452,7 @@ See the [tupac project](https://oreil.ly/Y_ALe) by Tim Kellogg for a minimalist 
 
 First, we will implement wrappers for the two list methods (Example 3-15). We will continue the pattern that we established in the preceding section for `get_​available_​tools()`: a light wrapper with a few basic guardrails and logging that can be used as a base for more complex workflows.
 
-##### Example 3-15. Implementing the wrappers for `list_resources()` and `list_resource_templates()`
+**Example 3-15. Implementing the wrappers for `list_resources()` and `list_resource_templates()`**
 
 ```
 # client.py
@@ -1492,7 +1487,7 @@ Resources and resource templates have almost the exact same set of properties: `
 
 Next, we’ll implement a wrapper of the `read_resource()` client method, and following the pattern the previous example established, we’ll call it `get_resource()`; see Example 3-16. This code will take a resource URI (or a filled-in URI from a resource template), read the resource, and return it to the caller either as a text string or a Base64-encoded data string.
 
-##### Example 3-16. Implementing the wrapper for `read_resource()`
+**Example 3-16. Implementing the wrapper for `read_resource()`**
 
 ```
 # client.py
@@ -1518,7 +1513,7 @@ So far, you learned how to get a list of available resources and resource templa
 
 If you’re following along with the code in the [GitHub repository](https://oreil.ly/ai_agents_mcp), you’ll notice that the code for this next example has been split into two files: *client.py* and *agent.py*. This is to help reduce the complexity of the code and to make it more readable. Example 3-17 begins with *agent.py*, which now contains the `Agent` class. This class will hold the previous `main()` function as `run()` and will also hold a few utility functions for handling resources. These are `_select_resource()`, which uses an LLM and the user prompt to get any pertinent resources; `_load_selected_resources()`, which loads the actual resource by its URI; and `refresh_resources()`, which refreshes the available resources and returns them as a dictionary.
 
-##### Example 3-17. Creating a new `Agent` class to hold client objects and interact with resources
+**Example 3-17. Creating a new `Agent` class to hold client objects and interact with resources**
 
 ```
 # agent.py
@@ -1603,7 +1598,7 @@ Our selection prompt includes two output examples so that we can properly detect
 
 Once a resource has been selected, the contents need to be loaded. Example 3-18 shows one way to do just that, with a new private method for the `Agent` class that takes a list of resource names, finds them in `available_resources`, and uses their URI as a parameter to the client’s `get_resource()` function. The agent itself parses the contents by checking the type of the `content` with `isinstance()` and the `mime_type` of the content if it exists, but this could also be done in the client within `get_resource()`. It really comes down to whether you want the flexibility of custom parsing wherever the client method is called or keeping your code DRY and abstracting the resource type parsing away from the consumer.
 
-##### Example 3-18. Implementing the `_load_selected_resources()` private function and `_refresh_resources()` helper
+**Example 3-18. Implementing the `_load_selected_resources()` private function and `_refresh_resources()` helper**
 
 ```
 # agent.py
@@ -1682,7 +1677,7 @@ Force a call to `get_available_resources()` and rebuild the `available_​resour
 
 Next, we put the main agent logic into its own function, `run()`, shown in Example 3-19. This holds the chat and agent loops, manages the client connection, everything that’s been in the `main()` function so far. What is new here is that we’re calling the resource functions we built in the last two examples in order to provide the appropriate resources to the model with a user query.
 
-##### Example 3-19. The `run()` function that constitutes the main engine of the `Agent` class
+**Example 3-19. The `run()` function that constitutes the main engine of the `Agent` class**
 
 ```
 # agent.py
@@ -1725,7 +1720,6 @@ class Agent:
                     ...
         finally:
             await self.mcp_client.disconnect()
-
 
 if __name__ == "__main__":
     ...
@@ -1779,7 +1773,7 @@ For example, let’s take a simple code-review prompt: “Review the following P
 
 Now you can pass the variables `language` and `code`, as shown in Example 3-20.
 
-##### Example 3-20. A prompt call with its dynamic sections filled in
+**Example 3-20. A prompt call with its dynamic sections filled in**
 
 ```
 # What the server advertises (a Prompt from list_prompts()):
@@ -1813,7 +1807,7 @@ Look back at Example 3-19, paying close attention to the structure of the messa
 
 Let’s continue the pattern from the previous two sections and wrap these two methods in our own client (Example 3-21).
 
-##### Example 3-21. Implementing `get_available_prompts()` and wrapping the MCP SDK’s `list_prompts()` call
+**Example 3-21. Implementing `get_available_prompts()` and wrapping the MCP SDK’s `list_prompts()` call**
 
 ```
 # client.py
@@ -1833,7 +1827,7 @@ class MCPClient:
 
 There isn’t too much to explain about this pattern that you haven’t seen before. We set up a connection check, get the list of prompts, and ensure that the result list isn’t empty before returning it to the user. The `get_prompt()` wrapper in Example 3-22 will be very familiar as well. We will get the prompt name and arguments from the user, load the prompt from the server with the provided arguments, and return the MCP `PromptMessage` object back to the application.
 
-##### Example 3-22. Implementing `load_prompt()` and wrapping the MCP SDK’s `get_prompt()` call
+**Example 3-22. Implementing `load_prompt()` and wrapping the MCP SDK’s `get_prompt()` call**
 
 ```
 # client.py
@@ -1864,7 +1858,7 @@ This is again similar to how we retrieved resources in the preceding section. We
 
 As with the other primitives, you can integrate prompts into your application in innumerable ways. To show off how you can use the available prompt functionality in your application, we’ll use the same base application as Examples 3-21 and 3-22 so that the usage of the server and prompt primitives is not obscured by too much application logic. We will also use a similar user interaction pattern to the one we used in “Resources”. In this pattern, the application gets a list of available primitives (in this case, prompts), displays them to the user, and allows the user to select which one to use within their input. That prompt will be sent as is by itself to the LLM, and the application will handle and display the response; see Example 3-23.
 
-##### Example 3-23. Building prompt support into our agent, starting with a prompt display helper, to help the user pick a prompt to use if they wish
+**Example 3-23. Building prompt support into our agent, starting with a prompt display helper, to help the user pick a prompt to use if they wish**
 
 ```
 # agent.py
@@ -1906,7 +1900,7 @@ This is our first utility function, and this one is public so that any caller ca
 
 The helper we’ve implemented in Example 3-24 is called to ensure that any parametrized prompts get filled in by the user.
 
-##### Example 3-24. The first helper function prompts the user for prompt arguments, while `_refresh` is updated to refresh prompts as well as resources
+**Example 3-24. The first helper function prompts the user for prompt arguments, while `_refresh` is updated to refresh prompts as well as resources**
 
 ```
 # agent.py
@@ -1955,7 +1949,7 @@ For each argument in the prompt, the user is asked to provide it, and if the par
 
 In Example 3-25, we get to see the prompt being used in action.
 
-##### Example 3-25. This helper function loads the prompt that the user selected and injects it into conversation message(s) to be used by the LLM
+**Example 3-25. This helper function loads the prompt that the user selected and injects it into conversation message(s) to be used by the LLM**
 
 ```
 # agent.py
@@ -2006,7 +2000,7 @@ If your prompt role is `"assistant"`, some models, such as Claude, won’t be ab
 
 Next, in Example 3-26, we connect our helper functions to the `Agent`’s main entrypoint: `run()`.
 
-##### Example 3-26. Wiring the helper functions to the main `run()` code.
+**Example 3-26. Wiring the helper functions to the main `run()` code.**
 
 ```
 # agent.py
@@ -2154,7 +2148,7 @@ In Example 4-1, we will follow the general workflow described previously by cre
 
 While these aren’t required by the protocol, following these guidelines when implementing this in the wild will help you safeguard your users and your LLM from abuse. As such, you will see more complex implementations of sampling callbacks in the later project-based chapters.
 
-##### Example 4-1. A sampling callback function in the client
+**Example 4-1. A sampling callback function in the client**
 
 ```
 # client.py
@@ -2295,7 +2289,7 @@ You can find the full and up-to-date list of security and implementation guideli
 
 In Example 4-2, a simple `_handle_roots()` callback function returns a list of `Root` objects for the server to use. This approach sets up an instance variable in the `MCPClient` class to store any roots that the host application provides, which the callback can then access. This also allows the list of roots to be updated by the host application at any time.
 
-##### Example 4-2. Implementing a callback to support roots
+**Example 4-2. Implementing a callback to support roots**
 
 ```
 # client.py
@@ -2382,7 +2376,7 @@ The `_handle_roots()` function preforms some minor checks like ensuring that eac
 
 In *agent.py*, the changes are minimal: we need only to pass the `file_roots` list to the `MCPClient` constructor, which will then be used by the client in the `_handle_roots()` function. If you’re following along in the [GitHub repository](https://oreil.ly/ai_agents_mcp), try out this version of our MCP-powered agent by asking it to tell you the number of files in a directory. Ask it things like “How many files are in */full/path/to/directory*?” for a directory that’s within your given root boundaries, and again for one outside those boundaries. Example 4-3 shows an actual conversation using the example code (including logging statements), where the server is restricted by the roots provided by the client.
 
-##### Example 4-3. Output from the roots example
+**Example 4-3. Output from the roots example**
 
 ```
 You: How many files are in /full/path/to/ai_agents_mcp_examples/ch3?
@@ -2429,7 +2423,7 @@ To support elicitations in your client, you will follow a similar pattern to sup
 
 In Example 4-4, you will see a `_handle_elicitations()` callback implementation. Be sure to notice how it makes very clear that the user is responding to a server-initiated request, and that the client is returning the user’s response to the server. What isn’t shown is the `_collect_form_data()` helper function that parses the elicitation’s request schema and displays it to the user to get structured information. You can find the full code in [the GitHub repo for this book](https://oreil.ly/ai_agents_mcp).
 
-##### Example 4-4. Implementing a callback to support elicitations
+**Example 4-4. Implementing a callback to support elicitations**
 
 ```
 # client.py
@@ -2567,7 +2561,7 @@ Even if your client supports CIMD, you should still build an `OAuthClientMetadat
 
 That’s it. The full registration and authorization flow is handled behind the scenes for you by the SDK. First, let’s look at a metadata object in Example 4-5.
 
-#### Example 4-5. Authenticating with the SDK’s OAuth provider
+**Example 4-5. Authenticating with the SDK’s OAuth provider**
 
 ```
 # agent.py
@@ -2610,7 +2604,7 @@ A URL to a hosted CIMD. This is the preferred registration method for new client
 
 In this example, you complete steps 1 and 2 of the preceding list: you create `OAuthClientMetadata` in case a server doesn’t support CIMD, then you create an `OAuthClientProvider` with the server URL, `client_metadata_url` for CIMD registration, and `client_metadata` for traditional DCR. In the last line, we call `mcp_client.​con⁠nect()` with a new parameter: `auth`. That means it’s as good a time as any to see what we actually do with the `auth` parameter, and Example 4-6 shows just how the client uses it in `connect()`. Enterprises can skip this with an `IdentityAssertio⁠n​OAuth​Provider` to use identity provider–managed identities.
 
-#### Example 4-6. Extending `connect()` to accept any `httpx2` authentication scheme
+**Example 4-6. Extending `connect()` to accept any `httpx2` authentication scheme**
 
 ```
 # client.py
@@ -2663,7 +2657,7 @@ You can improve on this basic design by creating a class for each primitive that
 
 This workflow, shown in Example 4-7, starts with a new file called *internal_tool.py* that implements the `InternalTool` class and adds as a member the `translate_to_openai()` method. This returns a dictionary with the keys `type`, `name`, `description`, and `parameters`. The `get_available_tools()` method in the client is updated to return a list of `InternalTool` objects instead of Anthropic API-formatted dictionaries. This now means that the host application can change the model that it is calling without any changes to the client itself, allowing further decoupling of the client and the host application.
 
-#### Example 4-7. Handling multiple LLMs by allowing the client to translate between them
+**Example 4-7. Handling multiple LLMs by allowing the client to translate between them**
 
 ```
 #internal_tool.py
@@ -2691,7 +2685,6 @@ class InternalTool:
             "description": self.description,
             "input_schema": self.input_schema,
         }
-
 
 example_tool = InternalTool(
     name=mcp_tool.name,
@@ -2756,7 +2749,7 @@ So where does that leave you, the client/host application developer? The biggest
 
 Example 4-8 introduces this concept, creating a `resolve_server()` function that uses the MCP Registry’s API schema to get a server’s information by its name. If it is a remote server, the function returns the server URL, while if it’s stdio server, the function checks its runtime and args, which map to `command` and `server_args` for `StdioServerParameters`.
 
-#### Example 4-8. Getting server connection settings from the MCP Registry, using only the server’s name
+**Example 4-8. Getting server connection settings from the MCP Registry, using only the server’s name**
 
 ```
 # agent.py
@@ -2837,7 +2830,7 @@ All the examples so far have shown your client connecting to a single server. An
 
 Sessions are also stored in the `ClientSessionGroup` object, along with a mapping of each tool to the appropriate session. Sessions themselves can be accessed via the `sessions` property, while the MCP primitives can be accessed via the `prompts`, `resources`, and `tools` properties. Tools in a `SessionGroup` can still be called with `call_tool()`, just as you would call them in a single `ClientSession`. You are able to disconnect from individual servers with `disconnect_from_server()`, which will also remove any loaded server components. In Example 4-9, we will create a simple client that connects to servers via a `ClientSessionGroup`.
 
-#### Example 4-9. A client that connects to multiple servers via `ClientSessionGroup`
+**Example 4-9. A client that connects to multiple servers via `ClientSessionGroup`**
 
 ```
 # client.py
@@ -2957,7 +2950,7 @@ Not necessarily, at least in the Python SDK. This is because the `Client` class 
 
 Example 4-10 demonstrates how this works on both sides. On the agent side, we refresh the tool list with `get_available_tools()` every time we send a message to the LLM. On the client side, we configure the `Client` object’s cache and set its TTL to 30 seconds, giving enough time for some of the repeated `get_available_tools()` calls to use the cache instead of refreshing the list from the server.
 
-##### Example 4-10. Rebuilding the tool list on every turn of the conversation
+**Example 4-10. Rebuilding the tool list on every turn of the conversation**
 
 ```
 # agent.py
@@ -3003,7 +2996,7 @@ This example shows us how to do just that. Within the loop, right before every `
 
 Unlike the tool assembler pattern, tool search does have the potential to make your queries more token efficient. With tool search, you give your model a tool that will search your tool list for a tool or tools, given a certain query, and inject only those tools that match the query into the LLM call, rather than the entire tool list. This can control your context window size to the point that the number of tools and resources you can feasibly connect to a host application is limited more by the quality of your search algorithm than by the size of your context window and budget. In our design, we keep the search tool in the same module as the `Agent` class rather than route it through an MCP server, as shown in Example 4-11.
 
-##### Example 4-11. The search tool definition and function
+**Example 4-11. The search tool definition and function**
 
 ```
 # agent.py
@@ -3048,7 +3041,7 @@ While the highest impact use for this technique is for tools, using a search too
 
 Next, we need to hand this to the agent to use, which we do in Example 4-12.
 
-##### Example 4-12. Using the tool-search tool within the tool-use loop
+**Example 4-12. Using the tool-search tool within the tool-use loop**
 
 ```
 # agent.py
@@ -3172,7 +3165,7 @@ What’s really powerful about retry-over-resume is that it’s naturally backwa
 
 In Example 4-13, we implement a `watch_server_changes()` function in our client, which uses the MCP SDK’s `listen()` function for logging purposes and catches both `ListenNotSupportedError` for servers that don’t support subscriptions and `Subscrip⁠tion​Lost` to allow resumption of a subscription connection.
 
-##### Example 4-13. Recovering a change subscription by relistening and refetching
+**Example 4-13. Recovering a change subscription by relistening and refetching**
 
 ```
 # client.py
@@ -3395,7 +3388,7 @@ If you autogenerated a server from an API that would support this action, you’
 
 `MCPServer` (formerly FastMCP), now the default way to build MCP servers with the Python SDK, provides much of the power of the SDK’s original design with a much simpler interface. It largely interacts with your server code via decorators, much like FastAPI, and natively supports features like server authentication. Most importantly, `MCPServer` supports all MCP primitives along with client-side abilities, like elicitations and sampling. It also allows you to manage the server’s lifecycle, so you can, for example, make a database connection when the `MCPServer` class is instantiated and close it when the server is stopped. Using the `MCPServer` functionality is much simpler than the original design; at the most basic level, you just need to instantiate the `MCPServer` object and pass it your server’s name (Example 5-1).
 
-##### Example 5-1. Instantiating an MCPServer
+**Example 5-1. Instantiating an MCPServer**
 
 ```
 from mcp.server.mcpserver import Context, MCPServer
@@ -3407,7 +3400,7 @@ This instantiates the `MCPServer` object, which represents your server and allow
 
 After that, you can start the server with `mcp.run()`, which will block until the server is stopped (Example 5-2). You can also pass in a transport method to the `run()` method, which will start the server and return a coroutine that you can await to start the server.
 
-##### Example 5-2. Running an `MCPServer` server
+**Example 5-2. Running an `MCPServer` server**
 
 ```
 if __name__ == "__main__":
@@ -3424,7 +3417,7 @@ To instantiate a server with the low-level API, you will need to import `Server`
 
 Each of these steps is implemented in Example 5-3.
 
-##### Example 5-3. Starting a low-level MCP server
+**Example 5-3. Starting a low-level MCP server**
 
 ```
 import asyncio
@@ -3455,7 +3448,6 @@ async def run():
             initialization_options=initialization_options,
         )
 
-
 if __name__ == "__main__":
     asyncio.run(run())
 ```
@@ -3476,7 +3468,7 @@ To ensure that the correct tool is being called, you can check the content of `p
 
 In Example 5-4, you will see the `list_tools()` function and a tool function `add()` implemented in a low-level server.
 
-##### Example 5-4. Listing tools and making them available via a low-level MCP server
+**Example 5-4. Listing tools and making them available via a low-level MCP server**
 
 ```
 import mcp.server.stdio
@@ -3544,7 +3536,7 @@ This is a simple example, but it illustrates the basic process of implementing a
 
 To handle multiple tool handlers in the low-level server API, you still pass only a single tool-call handler to the constructor, but this becomes a router rather than a specific tool itself. The handler can then check the `params` object and call the correct specific tool handler, as in Example 5-5.
 
-##### Example 5-5. A tool-call router that passes a tool call to the appropriate handler
+**Example 5-5. A tool-call router that passes a tool call to the appropriate handler**
 
 ```
 async def call_tool(
@@ -3573,7 +3565,7 @@ Instantiate the server and pass your `call_tool` function as a handler to `on_ca
 
 The output schema allows your tools to validate their output before sending them to the client. The schema also enables your tools to either return structured data only or a tuple of structured data and human-readable content blocks, as opposed to sending only content blocks as in Example 5-4. In the `MCPServer` implementation, this happens automatically and is generated from the tool’s return type annotation, which is why that form is generally preferred. Example 5-6 shows what changes would be necessary to return structured data from an existing tool via the low-level API.
 
-##### Example 5-6. Returning structured data from a tool with a structured output schema
+**Example 5-6. Returning structured data from a tool with a structured output schema**
 
 ```
 import json
@@ -3655,7 +3647,7 @@ To do this, you set up an async function that is decorated with the `@asyncontex
 
 You can also provide these resources to your server’s tools, prompts, and resources via a context object. Every handler in the low-level server API receives a `Server​Re⁠quest​Context` object as its first argument. This argument has a `lifespan_context` attribute to hold the dictionary that the `lifespan` context manager yields, which is shown in the `lifespan()` function in Example 5-7.
 
-##### Example 5-7. Using the low-level API to manage the server’s lifespan
+**Example 5-7. Using the low-level API to manage the server’s lifespan**
 
 ```
 import asyncio
@@ -3689,7 +3681,6 @@ async def list_tools(
 
     # Tool definitions unchanged from the previous example
     return ListToolsResult(tools=[...])
-
 
 async def add(
     ctx: ServerRequestContext, params: CallToolRequestParams
@@ -3738,7 +3729,7 @@ When you develop an MCP server, the majority of your focus will likely be on imp
 
 First things first, though: how do you create and start an MCP server? In Example 5-8, you will see a server that does nothing but run and allow connections to be made to it.
 
-#### Example 5-8. A minimal stdio MCP server
+**Example 5-8. A minimal stdio MCP server**
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -3841,7 +3832,7 @@ As mentioned, the `MCPServer` API automatically infers input and output schemas 
 
 While this covers nearly every kind of output you can return in Python, you can find the most up-to-date list in the [Python SDK’s *README*](https://oreil.ly/LcAzp). In addition to the structured output types, the `MCPServer` package provides `Image` and `Audio` types that you can use as tool outputs, which automatically construct and return native `ImageContent` and `AudioContent` response blocks to the client, without you or the client developer having to do any additional work. Example 5-9 shows tools that return a Pydantic model and an image.
 
-###### Example 5-9. Tools that return a Pydantic model and an image
+**Example 5-9. Tools that return a Pydantic model and an image**
 
 ```
 from io import BytesIO
@@ -3854,11 +3845,9 @@ from pydantic import BaseModel
 # Initialize MCP server
 mcp = MCPServer("structured-output-server")
 
-
 class ReportCard(BaseModel): 
     name: str
     grades: list[tuple[str, int]]  # class name and grade
-
 
 @mcp.tool()
 async def generate_report_card(
@@ -3872,7 +3861,6 @@ async def generate_report_card(
         grades: A list of tuples containing the class name and grade
     """
     return ReportCard(name=name, grades=grades)
-
 
 @mcp.tool()
 async def generate_report_card_image(report_card: ReportCard) -> Image:
@@ -3888,7 +3876,6 @@ async def generate_report_card_image(report_card: ReportCard) -> Image:
     buffer = BytesIO()
     image.save(buffer, format="PNG") 
     return Image(data=buffer.getvalue(), format="png") 
-
 
 if __name__ == "__main__":
     # Initialize and run the server
@@ -3948,7 +3935,7 @@ If a modern client is listening via `listen()`, the server’s `SubscriptionBus`
 
 To tie all this together, Example 5-10 implements a namespaced tool that returns structured output via a Pydantic model and sets a more human-readable name for the tool. The code also creates a simpler tool that returns unstructured output, forcing the server to always return unstructured output and adding a read-only hint to the tool’s annotations.
 
-###### Example 5-10. A full tool implementation using the features afforded by the `MCPServer` API, showing the models and helper function to support the tools only
+**Example 5-10. A full tool implementation using the features afforded by the `MCPServer` API, showing the models and helper function to support the tools only**
 
 ```
 from random import randint
@@ -3999,7 +3986,7 @@ This sets up two Pydantic models: `Course` and `ReportCard`. These will serve as
 
 Example 5-11 introduces two tools: one to generate a graded report card, and another to just calculate a GPA. This one takes advantage of some of the `mcp.tool()` decorator’s parameters: forcing a name different from the function name with `title`, using `annotations` to hint to clients that it’s read-only, and ensuring that we don’t return structured output by setting `structured_output` to `False`.
 
-###### Example 5-11. The rest of the server, showcasing the two tools we’ve built
+**Example 5-11. The rest of the server, showcasing the two tools we’ve built**
 
 ```
 ...
@@ -4070,7 +4057,7 @@ If the error is not something the model can recover from, like a completely inva
 
 Example 5-12 shows an unrecoverable error raised as an `MCPError` alongside a recoverable error raised as a `ValueError`. Both have descriptive messages to help the model respond appropriately.
 
-###### Example 5-12. A tool demonstrating both error paths: a protocol error and a model-visible tool error
+**Example 5-12. A tool demonstrating both error paths: a protocol error and a model-visible tool error**
 
 ```
 from mcp import MCPError
@@ -4196,7 +4183,7 @@ Since we are starting to look at actual prompts, it is time to start thinking ab
 
 Prompts are registered by decorating the prompt function with `@mcp.prompt()`. This decorator allows you to optionally specify the prompt’s name, title, and description, just as with the `@mcp.tool` decorator. In Example 5-13, you will see three prompt functions: one that returns a static string, one that returns an f-string with user input, and one that returns a `UserMessage` object with XML tags.
 
-###### Example 5-13. Three simple prompt functions depicting the different ways to return a prompt
+**Example 5-13. Three simple prompt functions depicting the different ways to return a prompt**
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -4244,7 +4231,7 @@ What if `simple_example_prompt()` returned a list of `UserMessage`s? This would 
 
 This is powerful because you can “preload” a conversation, which allows you to even more strongly guide the model’s response. The real power in this relies in leaving the assistant’s response partially filled in (a technique called *prefilling*), which allows you to exert more control over the model’s response to your prompt. On its own, prefilling the model’s response can be used to provide a structured output format or have the model maintain a role, depending on the user interaction model. In Example 5-14, the prompt function returns a multiturn prompt that prefills the assistant’s response with a list format.
 
-###### Example 5-14. A multiturn prompt that prefills the assistant’s response with a numbered list format
+**Example 5-14. A multiturn prompt that prefills the assistant’s response with a numbered list format**
 
 ```
 from mcp.server.mcpserver import MCPServer
@@ -4286,7 +4273,7 @@ You can also use prompts to control the model’s behavior in other ways. For ex
 
 In Example 5-15, the prompt function `request_tool_use()` takes the user’s request and appends an additional instruction to it, telling the model to use a specific tool and to add the result of that call to the end of its response to the user. The `force_tool_use()` prompt function forces tool use by directly calling the tool and prefilling the assistant’s response with the result.
 
-###### Example 5-15. A prompt function that requests tool use by appending an additional instruction to the user’s request
+**Example 5-15. A prompt function that requests tool use by appending an additional instruction to the user’s request**
 
 ```
 import random
@@ -4340,7 +4327,7 @@ Our tool, called `analyze_sentiment()`, returns a random sentiment rating to the
 
 This code is simple, but you can probably start to see how you can influence an application’s behavior with your prompts and combine them with tools. Resources, covered in the next section, can also be used within MCP prompts. Resources are data sources provided by your MCP server that have a URI specified by the server developer (you). You can use this URI in your prompts to ensure that the model uses the resource in some way, such as using it as a springboard for analysis or facts for a response. Example 5-16 shows how you can refer to resources in your prompts by using a resource URI.
 
-###### Example 5-16. A prompt function that uses a resource URI to refer to a resource in the prompt
+**Example 5-16. A prompt function that uses a resource URI to refer to a resource in the prompt**
 
 ```
 from pathlib import Path
@@ -4460,7 +4447,7 @@ While URIs just have to conform to RFC 3986, the MCP specification defines some 
 
 The body of the prompt function should access, read, and return the contents of the resource. It is called whenever the client requests the resource, so it should be kept light and efficient. It should return either a string for text resource content or `bytes` for binary blobs, and anything else (like a dictionary) will be converted by the SDK to JSON. Example 5-17 shows a simple resource function that reads a file and returns its contents as a string.
 
-###### Example 5-17. A simple resource function that reads a file and returns its contents as a string
+**Example 5-17. A simple resource function that reads a file and returns its contents as a string**
 
 ```
 from pathlib import Path
@@ -4494,7 +4481,7 @@ Figure 5-5 shows the resource loaded into MCP Inspector, which you’ll learn m
 
 You are not limited to hardcoded URIs for resources. You can create *resource templates*, which are parametrized URIs that allow you to create a dynamic resource URI based on other information you might have. This is pretty similar to a parametrized `GET` endpoint in the REST API world. You can create a resource template the same way you create a resource function, but the URI must have variables enclosed in curly braces. In Example 5-18, a server provides a resource template, giving the client the power to choose whether it wants one file or the other.
 
-###### Example 5-18. A resource template that allows the client to choose between two files
+**Example 5-18. A resource template that allows the client to choose between two files**
 
 ```
 from pathlib import Path
@@ -4536,7 +4523,7 @@ Instead, loading the resource via the resource function is deferred until the cl
 
 `MCPServer` provides `Resource`-derived classes that can be used to directly create resources without using a decorated function. This approach can provide additional flexibility in how you enrich resources that you expose to the client. Example 5-19 demonstrates two ways to do this. The first is with a resource template function (you can do the same with a resource function), where we return a `FileResource` with the file’s path for later reading. The second is by creating a `FileResource` object directly in the main body of the server code and then manually adding it to the resource manager with `mcp.add_resource()`.
 
-###### Example 5-19. Creating `Resource` objects in resource template classes and as standalone objects
+**Example 5-19. Creating `Resource` objects in resource template classes and as standalone objects**
 
 ```
 from pathlib import Path
@@ -4593,7 +4580,7 @@ A more general option works for URLs that are *unstable identifiers*: URLs that 
 
 Another strategy is *chunking via resource templates*. This is the protocol-native way to serve large files, and from v2 of the Python SDK, you can add query variables to a resource template using this form: `{scheme}://{filename}{?start,count}` where `start` and `count` have Python defaults if clients fail to provide them. You should also, as a default, return a `Resource` with the `size` parameter set so that clients can decide whether they really want to load the resource. URL indirection and resource template chunking are demonstrated in Example 5-20.
 
-###### Example 5-20. Serving large files by URL indirection and by chunking with a resource template
+**Example 5-20. Serving large files by URL indirection and by chunking with a resource template**
 
 ```
 from pathlib import Path
@@ -4603,12 +4590,10 @@ from mcp.server.mcpserver import MCPServer
 # Initialize MCP server
 mcp = MCPServer("large-resource-server")
 
-
 @mcp.resource("exports://orders/latest") 
 async def latest_export() -> str:
     """A small pointer to a large file; clients fetch the URL directly."""
     return "https://data.example.com/exports/orders-2026.parquet?expires=1785000000"
-
 
 @mcp.resource("logs://{filename}{?start,count}") 
 async def log_slice(filename: str, start: int = 0, count: int = 100) -> str: 
@@ -4616,7 +4601,6 @@ async def log_slice(filename: str, start: int = 0, count: int = 100) -> str:
     log_path = Path(__file__).parent / filename
     lines = log_path.read_text().splitlines()
     return "\n".join(lines[start : start + count]) 
-
 
 if __name__ == "__main__":
     mcp.run()
@@ -4709,7 +4693,7 @@ Optional. A Boolean that indicates whether more completions are available than a
 
 As a server developer, you have the power to define how you will complete the arguments sent to you if you choose to support completions. Let’s take a look at a simple example that returns a full `Completion` object for both prompts and resource templates (Example 6-1).
 
-##### Example 6-1. A completion handler that returns autocompletion suggestions for prompts and resource templates
+**Example 6-1. A completion handler that returns autocompletion suggestions for prompts and resource templates**
 
 ```
 from pathlib import Path
@@ -4826,7 +4810,7 @@ Next, we will take a look at the context object, a utility object provided by th
 
 The Python SDK allows you to provide icons for your server to the client application. If you provide icons, the client will be able to determine what to do with them, but you can expect them to be displayed in some way in the client application’s UI. To provide icons, you can build `Icon` objects in your server code and then pass a list of them to the `MCPServer` constructor via the `icons` parameter, which will make them available via the context object, covered in “The Context Object”. You can also bind icons to any MCP primitive that you serve by adding an `icons` parameter to the primitive’s decorator. In Example 6-2, the code creates multiple icons, adds them to the server instance, and binds them to a tool, a resource, and a prompt.
 
-##### Example 6-2. A server that provides icons for a tool, a resource, and a prompt
+**Example 6-2. A server that provides icons for a tool, a resource, and a prompt**
 
 ```
 from pathlib import Path
@@ -4882,7 +4866,7 @@ To access this object, you make a new argument for your tool or resource handler
 
 In Example 6-3, you will see code that includes server instructions, its URL, and its icons and then uses them to return information about the server to the client.
 
-##### Example 6-3. Using the context object to access server information
+**Example 6-3. Using the context object to access server information**
 
 ```
 from pathlib import Path
@@ -4947,7 +4931,7 @@ Throughout the rest of this chapter, you will see the `ServerSession` object acc
 
 Example 6-4 shows a use of the `client_params` property as a tool to return client information back to the client application. This example server also serves a resource that represents a knowledge base (for simplicity’s sake, this is modeled as a simple text file) and a tool that modifies the resource and notifies the client of the change. All this is done via the `ServerSession` object.
 
-##### Example 6-4. Using the context object to access session information
+**Example 6-4. Using the context object to access session information**
 
 ```
 from pathlib import Path
@@ -5009,7 +4993,7 @@ In the Python MCP SDK, logging is done via the `Context` object at the top level
 
 The 2026-07-28 version of the MCP specification deprecated the [protocol-level logging capability (SEP-2577)](https://oreil.ly/g_0qv). Everything in this section works on connections with clients running on earlier versions of the protocol, but on current versions will emit a warning (`MCPDeprecationWarning`) when you call these methods. New servers should not use in-protocol logging and instead log with Python’s `logging` module. `MCPServer` configures a `stderr` handler at whatever level you set `log_level` to in its constructor, so logged messages inside a tool will go to the right place without the need for MCP at all.
 
-##### Example 6-5. Using the context object to send logs to the client
+**Example 6-5. Using the context object to send logs to the client**
 
 ```
 from datetime import datetime
@@ -5055,7 +5039,7 @@ Progress notifications are sent via the `Context` object’s `report_progress()`
 
 Example 6-6 shows how to use the context object to send progress notifications to the client by creating a tool that iterates through a set of numbers, sleeping for a fraction of a second each time, and then reports the progress back to the client.
 
-##### Example 6-6. Using the context object to send progress notifications to the client via `MCPServer`
+**Example 6-6. Using the context object to send progress notifications to the client via `MCPServer`**
 
 ```
 from time import sleep
@@ -5118,7 +5102,7 @@ Instead of being sent down a stream, notifications from these functions are sent
 
 Whether you use `MCPServer` or the low-level server API, the SDK won’t automatically send these notifications. It strictly handles delivery of the `subscriptions/listen` streams, filtering them, and the wire format, but announcing the change is your code’s job. Example 6-7 shows how to do just that by creating a tool that removes a prompt from the server’s prompt list and then notifies the client of the change if successful.
 
-##### Example 6-7. Removing prompts via a tool, and using the context object to notify the client of the change
+**Example 6-7. Removing prompts via a tool, and using the context object to notify the client of the change**
 
 ```
 from mcp.server.mcpserver import Context, MCPServer
@@ -5189,7 +5173,7 @@ Pagination is purely optional to implement and in most cases is not necessary. T
 
 In Example 6-8, we will implement pagination for a `resources/list` operation in a low-level server, by creating a list of 1,000 resources and returning 100 of them at a time with a cursor indicating the index of the next item to return.
 
-##### Example 6-8. Implementing pagination for a `resources/list` operation in a low-level server
+**Example 6-8. Implementing pagination for a `resources/list` operation in a low-level server**
 
 ```
 import asyncio
@@ -5328,7 +5312,7 @@ Elicitation form schemas are a powerful way to validate user input, but the spec
 
 Example 6-9 shows a tool that requests a user’s name, email address, and age in order to sign them up for a mailing list. The question is asked by a resolver, so if the client doesn’t support elicitations, the SDK rejects the call with the `MISS⁠ING_​REQUIRED_​CLI⁠ENT_CAPABILITY` `MCPError`. The user’s response gets automatically validated against the schema, and the tool branches on the user’s consent response, returning a response tailored to each situation.
 
-##### Example 6-9. A tool that requests user information and validates it against a schema
+**Example 6-9. A tool that requests user information and validates it against a schema**
 
 ```
 from typing import Annotated
@@ -5480,7 +5464,7 @@ In the Python SDK, a `ModelPreferences` class encapsulates all these preferences
 
 Example 6-10 shows a tool that requests sampling through a resolver with a simple prompt, model hints, and capability priorities. Notice that there is no capability check or rejection handling: if the client can’t sample or the user refuses, the SDK fails the call before the tool body ever runs.
 
-##### Example 6-10. A tool that requests sampling with a simple prompt, a model hint, and capability priorities
+**Example 6-10. A tool that requests sampling with a simple prompt, a model hint, and capability priorities**
 
 ```
 from typing import Annotated
@@ -5587,7 +5571,7 @@ The message flow for roots is simpler than for the other capabilities we’ve co
 
 In Example 6-11, we will implement a tool that counts the number of files in a user-provided directory, but only if it’s present in the roots list.
 
-##### Example 6-11. A server that supports roots and counts the number of files in a user-provided directory
+**Example 6-11. A server that supports roots and counts the number of files in a user-provided directory**
 
 ```
 import os
@@ -5677,7 +5661,7 @@ You could also specifically catch the cancellation exception: `anyio.get_cancell
 
 Example 6-12 shows how to log cancellation notifications in a custom handler alongside a slow, cancel-worthy tool.
 
-##### Example 6-12. A server that logs cancellation notifications and performs cleanup before cancellation
+**Example 6-12. A server that logs cancellation notifications and performs cleanup before cancellation**
 
 ```
 import logging
@@ -5946,7 +5930,7 @@ This script is a partial example. For the full code, see the [book’s code repo
 
 This is a simple but powerful test script. With it, you can quickly run multiple prompts that you expect your users to use and ensure that your tools are performing as expected. This can allow you to identify and fix issues with their signatures or descriptions should they come up.
 
-##### Example 7-1. Simple evaluation script for tool calls
+**Example 7-1. Simple evaluation script for tool calls**
 
 ```
 client = Anthropic(api_key=api_key)
@@ -6089,7 +6073,7 @@ The first layer of security is really the foundation of your infrastructure. Fir
 
 You can sandbox your server in numerous ways if it’s to be run locally, including using container systems like Docker or full virtual machines like VirtualBox to run your server in an isolated environment. While your users can set up your server in a container or virtual machine themselves, you can also provide them with a Dockerfile and instructions to build and run the server that way. All you need to do is create a file in the project root called *Dockerfile* that defines the container’s environment and dependencies. Example 7-2 is a minimal example that works with the local MCP servers we built in the previous chapters.
 
-###### Example 7-2. Minimal Dockerfile for a local MCP server
+**Example 7-2. Minimal Dockerfile for a local MCP server**
 
 ```
 FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim 
@@ -6117,7 +6101,7 @@ docker run -i my-mcp-server
 
 There are also a number of ways to set environment variables in a container if you wish to do so. Either you can set them in the Dockerfile via the `ENV` command, or users can set them when running the container with the `-e` flag. More commonly, for user-set environment variables, your user will set them in the `StdioServer​Parame⁠ters` object in their own client code where they will connect to the server. Continuing with the `my-mcp-server` example, an `StdioServer​Parame⁠ters` object would look like Example 7-3 on the client side.
 
-###### Example 7-3. `StdioServerParameters` object for connecting to a containerized MCP server
+**Example 7-3. `StdioServerParameters` object for connecting to a containerized MCP server**
 
 ```
 from mcp.client.stdio import StdioServerParameters
@@ -6139,7 +6123,7 @@ This server parameters object looks a bit different from the ones we’ve seen p
 
 You can also use the Streamable HTTP transport in your server, and even if the server is running locally to the user in a container, they can still connect to it with that transport. To run the server, the user would need to run the container with `docker run -p 8000:8000 my-mcp-server` and then connect to it with the client code in Example 7-4.
 
-###### Example 7-4. Client code for connecting to a local containerized MCP server with Streamable HTTP
+**Example 7-4. Client code for connecting to a local containerized MCP server with Streamable HTTP**
 
 ```
 from mcp.client.session import ClientSession
@@ -6176,7 +6160,7 @@ Your server’s part of the bargain is checking those tokens, and in the MCP Pyt
 
 In Example 7-5, we will create a simple MCP RS with `TokenVerifier` and `AuthSet⁠tings` objects and then pass them into the instantiated MCP server.
 
-###### Example 7-5. An MCP RS implementation
+**Example 7-5. An MCP RS implementation**
 
 ```
 from mcp.server.auth.provider import AccessToken, TokenVerifier
@@ -6334,7 +6318,7 @@ The flipside is that you may not be able to support the older clients’ feature
 
 Example 7-6 shows how a remote-only MCP server sets up the Streamable HTTP transport to accept incoming requests from remote clients.
 
-#### Example 7-6. Initial setup for remote deployments
+**Example 7-6. Initial setup for remote deployments**
 
 ```
 """
@@ -6364,7 +6348,7 @@ You can also use Asynchronous Server Gateway Interface (ASGI) frameworks like St
 
 If you have a single server you’re mounting, you can mount it as `"/"`, but if you want to support multiple servers, you’ll need to set individual paths for each one. Example 7-7 shows how to mount a single server with Starlette.
 
-#### Example 7-7. Mounting an MCP server in Starlette
+**Example 7-7. Mounting an MCP server in Starlette**
 
 ```
 """
@@ -6418,7 +6402,7 @@ In this example, we set up a function called `lifespan()` that manages the MCP s
 
 From there, you can go on to host your MCP server on your favorite cloud platform or server. Before deploying it, you should review your service provider’s instructions on hosting ASGI applications. Often you will need to containerize the server and build an image for it, then upload that image to a container registry like Docker Hub or AWS Elastic Container Registry (ECR) for deployment. Example 7-8 provides a simple Dockerfile for a remote Python MCP server using Starlette.
 
-#### Example 7-8. Dockerfile for a remote Python MCP server using Starlette
+**Example 7-8. Dockerfile for a remote Python MCP server using Starlette**
 
 ```
 FROM python:3.13-slim
@@ -6493,7 +6477,7 @@ Finally, requests include an optional `params` field, which contains an object o
 
 Parameters in request messages are *not* for the tool function’s arguments. It’s easy to mix them up, but the top-level `params` field is for parameters for the operation itself, such as `tools/call`.
 
-##### Example 8-1. A request message for calling a tool
+**Example 8-1. A request message for calling a tool**
 
 ```
 {
@@ -6522,7 +6506,7 @@ In Figure 8-2, you can see the inheritance/extension pattern for `Request` obje
 
 Requests require responses, including the one in Example 8-1. Responses are sent by the receiver to the sender and contain the result of the operation or, alternatively, an error if the operation failed. Result responses contain the previously mentioned `jsonrpc` version field, a required `id` field used to match the response with the initiating request, and a `result` field containing an object representing the successful result of the operation. Example 8-2 shows a result response from the server to the client in Example 8-1.
 
-##### Example 8-2. A successful tool call result response from the server to the client
+**Example 8-2. A successful tool call result response from the server to the client**
 
 ```
 {
@@ -6551,7 +6535,7 @@ You can find the full listing of content block types in the [MCP specification](
 
 Tool call results can also return structured data, within an optional `structuredContent` field. This field is a JSON object that represents the structured result of the tool call, and a message with structured content will also include the same data as a content block in the required `result` field. Example 8-3 shows the result of a tool call that returns structured data.
 
-##### Example 8-3. A successful tool call result response from the server to the client that returns structured data
+**Example 8-3. A successful tool call result response from the server to the client that returns structured data**
 
 ```
 {
@@ -6607,7 +6591,7 @@ Table 8-1. Error codes defined in the JSON-RPC 2.0 specification, the protocol-l
 
 Now let’s take a look at what a real-world error response might look like. Example 8-4 shows an error response from the server to the client, again using an `id` of `3` to match the request message.
 
-##### Example 8-4. An error response from the server for a call with invalid parameters
+**Example 8-4. An error response from the server for a call with invalid parameters**
 
 ```
 {
@@ -6625,7 +6609,7 @@ These error messages occur for only protocol-level errors, such as when the clie
 
 Lastly, errors can occur at the application layer, such as when an MCP server’s tool function raises an exception. These are propagated back to the calling party (typically the client) as result response messages with the `isError` field set to `true`. The `result` field will contain a content block with any additional information about the error. These responses are a good opportunity for the application author to provide additional context to the LLM, allowing it to potentially correct its own behavior. In Example 8-5, we see a JSON-RPC result response message with `isError` set to `true` and the `text` field of the `content` object filled with an actionable error message.
 
-##### Example 8-5. A result response from the server to the client that contains an error
+**Example 8-5. A result response from the server to the client that contains an error**
 
 ```
 {
@@ -6662,7 +6646,7 @@ The next message type we will look at is the notification message. These allow c
 
 Not all communication between client and server requires a response. Sometimes one side of an MCP connection just needs to let the other side know something, without waiting for a response or acknowledgment. This is where *notification messages* come in. These are one-way messages that either the client or server can send, and the receiver must not send a response. Because they’re one-off messages, they cannot have an ID field. This also helps differentiate them structurally from request messages, which look the same but have an ID field.
 
-##### Example 8-6. A notification message from the server to the client, indicating that the server’s prompt list has changed
+**Example 8-6. A notification message from the server to the client, indicating that the server’s prompt list has changed**
 
 ```
 {
@@ -6681,7 +6665,7 @@ Like the other message types, there are a number of specific notification types 
 
 Progress notifications, which you encountered in “Progress Notifications”, are a special type of notification that allows a server or client to send its progress on a long-running task to the other party. These are typically expected to be sent in response to a request message that contains a `progressToken` in its metadata (itself in `params._meta` in the request). We can make a progress request simply by taking any request message, like the one from Example 8-1 and adding a `progressToken` key and value to the `_meta` object inside of the `params` object. Example 8-7 shows a tool-call request with a progress token.
 
-###### Example 8-7. A tool-call request with a progress token, and a responding progress notification
+**Example 8-7. A tool-call request with a progress token, and a responding progress notification**
 
 ```
 {
@@ -6707,7 +6691,7 @@ Progress notifications are completely optional. If you have a client or server t
 
 While there is no enforced range of values for the `progress` field at the protocol level, 0–100 is a common and reasonable range to use. The notification may also have values for `total` and `message`, optional fields that provide the top end of the progress range and a human-readable message about the current progress of the operation. Example 8-8 shows a progress notification message that includes all the optional fields as well as the required ones.
 
-###### Example 8-8. A progress notification message from the server to the client, indicating that the server’s progress on the tool call is at 50%
+**Example 8-8. A progress notification message from the server to the client, indicating that the server’s progress on the tool call is at 50%**
 
 ```
 {
@@ -6737,7 +6721,7 @@ When progress notifications are requested, the requester can expect one or more 
 
 Cancellation notification messages are sent when the requestor of an operation wants the receiver to cancel it. This message is of the form of other notifications, but the `method` value is `notifications/cancelled`, and the `params` includes a `requestId` and an optional `reason` field. When the client or server working on the operation to be cancelled receives this notification, it should immediately stop any processing of the operation and free up resources. Because practical uses of these notifications are covered in Example 6-12, we will not cover them in detail here, but instead we will take a look at the structure of the underlying notification message. Example 8-9 shows a cancellation notification message from the client to the server.
 
-###### Example 8-9. A cancellation notification message from the client to the server
+**Example 8-9. A cancellation notification message from the client to the server**
 
 ```
 {
@@ -6823,7 +6807,7 @@ All of this occurs at the session layer and is independent of the transport bein
 
 Receiving turns the sending flow on its head: the transport first reads bytes off the wire, deframes and validates them, and then places every message or exception on to the session’s read stream. Then, the dispatcher takes each item and routes it by message type. Let’s take a look at the dispatcher’s routing structure in Example 8-10 to see how it handles specific message types.
 
-##### Example 8-10. The dispatcher’s routing structure: a single match statement fans out by JSON-RPC message type
+**Example 8-10. The dispatcher’s routing structure: a single match statement fans out by JSON-RPC message type**
 
 ```
 async def _dispatch(
@@ -6863,7 +6847,7 @@ The dispatcher receives each item placed by the transport on the read stream. If
 
 Next, let’s take a look at how the receive loop handles a request in Example 8-11.
 
-##### Example 8-11. The segment of the receive loop that handles a request message
+**Example 8-11. The segment of the receive loop that handles a request message**
 
 ```
 async def _dispatch_request(
@@ -6945,7 +6929,7 @@ Notifications take a lighter path than requests. The dispatcher checks for a can
 
 When the receive loop is done, the `finally` block is executed. This does cleanup: erroring out any pending messages in the read stream, closing the stream, then clearing the `_pending` dictionary (Example 8-12).
 
-##### Example 8-12. Erroring out remaining messages to close the connection
+**Example 8-12. Erroring out remaining messages to close the connection**
 
 ```
 def _fan_out_closed(self) -> None:
@@ -7013,7 +6997,7 @@ Because connections are initiated by the client, it makes sense that the connect
 
 The first thing this function does is resolve the command and launch the subprocess; then it creates anyio memory streams for the read (`stdin`) and write (`stdout`) streams. The way this is done is a bit complex. The `anyio` function `cre⁠ate_​memory_​object_stream()` returns two objects. For the read stream, this is the `read_stream_writer` that the transport writes to and `read_stream`, which the `Cli⁠ent​Session` object reads from. For the write stream, these are `write_stream`, which is written to by the client’s session object, and `write_stream_reader`, which the transport can read from. Example 8-13 shows how these streams are set up in the `stdio_client()` context manager.
 
-###### Example 8-13. In the opening lines of the `stdio_client` context manager, we see the setup of the bidirectional read and write streams
+**Example 8-13. In the opening lines of the `stdio_client` context manager, we see the setup of the bidirectional read and write streams**
 
 ```
 @asynccontextmanager
@@ -7039,7 +7023,7 @@ async def stdio_client(
 
 The context manager function then spawns the server subprocess by calling `_get_​exe⁠cutable_​command()` to resolve the command that starts the server, such as `uv`, `python`, or `node`, as defined by the client in the `StdioServerParameters` object, and `_cre⁠ate_​platform_compatible_process()` creates the subprocess from it. Example 8-14 shows just how the launch command is loaded and the subprocess is started (opening the stdio connection) in `stdio_client()`.
 
-###### Example 8-14. Opening an stdio connection
+**Example 8-14. Opening an stdio connection**
 
 ```
 @asynccontextmanager
@@ -7072,7 +7056,7 @@ In Windows, launching the server subprocess is slightly more complicated because
 
 The final stage of opening the connection is just past the definition of the `stdout_reader()` and `stdin_writer()` functions, as shown in Example 8-15.
 
-###### Example 8-15. The final stage of the `stdio_client` context manager
+**Example 8-15. The final stage of the `stdio_client` context manager**
 
 ```
 ...
@@ -7092,7 +7076,7 @@ In the dispatcher object we learned about earlier, the `_write_stream` object is
 
 The server side of the equation has an analogous context manager that connects the same way. It can be used for running the low-level server, and the code is largely the same as what has been shown here. Two key differences exist, however. First, the server doesn’t start a subprocess. This may be intuitive, since the server *is* the subprocess to be started, but it is still a departure from the client side. Second, and related to the first, the transport claims the process’s `stdin` and `stdout` file descriptors and wraps the results with `anyio.wrap_file()` to turn them into `anyio` streams. Claiming the file descriptors prevents the connection from being corrupted by the server’s own handlers, or by subprocesses it spawns, writing to `stdout` or reading from `stdin`. These two differences are demonstrated in Example 8-16.
 
-###### Example 8-16. The stdio server context manager wraps the server’s file descriptors into `anyio` streams
+**Example 8-16. The stdio server context manager wraps the server’s file descriptors into `anyio` streams**
 
 ```
 @asynccontextmanager
@@ -7125,7 +7109,7 @@ Here, we see the process for wrapping the `stdin` and `stdout` buffers. Notice t
 
 Before a message can be sent, the sender must prepare it via their correct session object (see “The Session Objects”). Once the message is prepared by the appropriate `send_*` function, the session calls `send()` on the write stream. This is where the transport takes over. The `send()` function is called on the session’s `_write_stream` object with the message as a parameter. This blocks until the receive end of the stream is ready, thanks to the stream being instantiated with a capacity of 0. The receive end of the stream is found in the `stdin_writer()` nested function in the `stdio_client()` context manager. Let’s see what the receive end looks like (Example 8-17).
 
-###### Example 8-17. The `stdin_writer()` nested function in the `stdio_client()` context manager represents the receive end of the message-sending stream
+**Example 8-17. The `stdin_writer()` nested function in the `stdio_client()` context manager represents the receive end of the message-sending stream**
 
 ```
 async def stdin_writer():
@@ -7165,7 +7149,7 @@ On the server side (`stdio_server()`), sending messages is much simpler; see Exa
 
 The `stdio_server()` context manager is able to do this almost exactly like the `stdio_client()` one because it does not need to manage the connection to the server process (it *is* the server process). So once serialization and framing are complete, the message is sent by writing it to the server process’s `stdout` file descriptor and then flushing `stdout`. This must be done because of how Python’s I/O buffering works: without the explicit flush, the way Python does its I/O buffering can cause the stream to hold messages in memory, delaying delivery.
 
-###### Example 8-18. Sending messages from the server side
+**Example 8-18. Sending messages from the server side**
 
 ```
 @asynccontextmanager
@@ -7205,7 +7189,7 @@ When a server sends a message to a client, it simply writes the message to its `
 
 Example 8-19 shows the full code for the `stdout_reader()` nested function. The full client-side code for the stdio transport is available in the `client.stdio` module.
 
-###### Example 8-19. The `stdout_reader()` nested function in the `stdio_client()` context manager represents the receive end of the message-receiving stream from the server
+**Example 8-19. The `stdout_reader()` nested function in the `stdio_client()` context manager represents the receive end of the message-receiving stream from the server**
 
 ```
 async def stdout_reader():
@@ -7264,7 +7248,7 @@ This function uses `TextReceiveStream` to read from the server’s `stdout` file
 
 When the client sends a message to the server, the process is similar but simplified. The client sends a message via `ClientSession` as described in “Sending Messages”, after which the transport takes over: the `stdin_writer()` task reads the message from the `write_stream_reader` end of the write stream, serializes and frames it, and writes it to the server’s `stdin` file descriptor. In the `server.stdio` module, the `stdio_server()` context manager has a `stdin_reader()` nested function that runs as an async task, just like its `stdout_writer()` and the stdio client’s `stdin_writer()` and `stdout_reader()` functions. Example 8-20 shows the full code for the `stdin_reader()` nested function.
 
-###### Example 8-20. The `stdin_reader()` nested function in the `stdio_server()` context manager represents the receive end of the message-receiving stream from the client
+**Example 8-20. The `stdin_reader()` nested function in the `stdio_server()` context manager represents the receive end of the message-receiving stream from the client**
 
 ```
 async def stdin_reader():
@@ -7300,7 +7284,7 @@ This reads much like a simplified version of the client-side `stdout_reader()` f
 
 Thanks to the features of context managers, handling the disconnection of the stdio transport (and any transport) is done in a `finally` block that is always run when the context manager is exited. On the client side, this occurs in `stdio_client()` in the `anyio.create_task_group` context manager, as you can see in Example 8-21.
 
-###### Example 8-21. Handling disconnecting with the stdio client
+**Example 8-21. Handling disconnecting with the stdio client**
 
 ```
 async with anyio.create_task_group() as tg:
@@ -7368,7 +7352,7 @@ As in the stdio section, in this section we will go deep into the internals of h
 
 Opening a connection, as with all transports, begins on the client side. The majority of the code handling connections on the client side is located in the `stream​a⁠ble_​http_client()` context manager in the `mcp.client.streamable_http` module, as shown in Example 8-22. The opening lines of the context manager are similar to that of the stdio client context manager, which create the read and write stream pairs for the transport and instantiate the client object.
 
-###### Example 8-22. The opening lines of the `streamable_http_client()` context manager
+**Example 8-22. The opening lines of the `streamable_http_client()` context manager**
 
 ```
 @asynccontextmanager
@@ -7398,7 +7382,7 @@ The client signature is a necessary departure from the stdio client’s: it take
 
 Next, we see the familiar creation of the read stream and its writer, and the write stream and its reader. These are the memory object streams that will be yielded by this client to the `ClientSession` object. Then, if a preconfigured HTTP client is not provided, a default one is created with the recommended MCP timeouts via the `create_mcp_http_client()` function. The next part of the function sets up a `StreamableHTTPTransport` instance, which encapsulates mutable transport state like the session ID, as well as handlers for the processing requests and responses, reconnections, and more. We will visit the various functions in this class throughout this section. In Example 8-23, we see the instantiation of the transport class, then the familiar `create_task_group()` context manager used to start background tasks for the transport connection.
 
-###### Example 8-23. Instantiating the transport class, starting tasks and yielding the read and write streams
+**Example 8-23. Instantiating the transport class, starting tasks and yielding the read and write streams**
 
 ```
 transport = StreamableHTTPTransport(url) 
@@ -7488,7 +7472,7 @@ In the previous section, you learned about the client-side Streamable HTTP trans
 
 When a message is sent from the client to the server, frequently a request, the transport object’s `post_writer()` function is used. It’s the equivalent of the stdio client’s `stdin_writer()` function, in that it listens to the `write_stream_reader` for messages sent by the `ClientSession`, processes them, and sends them on their way to the server. Example 8-24 shows the full code for `post_writer()`, which can be found in `mcp.client.streamable_http​.Streama⁠ble​HTTPTransport`.
 
-###### Example 8-24. The `post_writer()` function in the `StreamableHTTPTransport` class, which listens to the write stream via the `write_stream_reader`
+**Example 8-24. The `post_writer()` function in the `StreamableHTTPTransport` class, which listens to the write stream via the `write_stream_reader`**
 
 ```
 async def post_writer(
@@ -7581,7 +7565,7 @@ The `post_writer()` function is a long-lived task that runs as a loop. This gene
 
 The `_handle_post_request()` function begins by setting up headers for the message, extracting the message from the `ctx` context object, and then opening a streaming HTTP response with a context manager. Doing this allows the underlying connection to remain open since a server may respond with either a complete JSON response or an SSE stream that stays open to send subsequent events. This allows the client to find out what kind of response it is getting from the server without blocking other connections, and then it can decide how to handle the response. Example 8-25 shows the beginning of the `_handle_post_request()` function, which sets up message headers and opens a `POST` stream.
 
-###### Example 8-25. Opening a streaming HTTP response for incoming request messages
+**Example 8-25. Opening a streaming HTTP response for incoming request messages**
 
 ```
 async def _handle_post_request(self, ctx: RequestContext) -> None:
@@ -7623,7 +7607,7 @@ This is where things get a bit hairy, since we’re preparing an HTTP request to
 
 On the server side, message sending begins when the server session writes a message to the write stream, which is then picked up by the server-side transport code. Specifically, the message is picked up by the `message_router()` function defined in `StreamableHTTPServerTransport.connect()` as a long-running background task. This task listens to the write stream and routes messages to the appropriate open request stream based on the message’s session ID. For the majority of server-sent messages, the destination is `_handle_post_request()`: not only are direct request responses handled here, but also progress notifications and log messages associated with a particular request. With Streamable HTTP, there are two modes: JSON and SSE. In JSON mode, the response is simply sent in a JSON body, as shown in Example 8-26.
 
-###### Example 8-26. Sending a JSON response from the server
+**Example 8-26. Sending a JSON response from the server**
 
 ```
 if self.is_json_response_enabled:
@@ -7677,7 +7661,7 @@ Streaming, or SSE, mode is more complex. A server operating in this mode sets up
 
 This code still exists in the SDK, but it’s now a legacy path for connections on older protocol versions, as there is no session-based resumability in the new stateless protocol.
 
-###### Example 8-27. The `_run_sse_writer()` method in the `StreamableHTTPServer​Tran⁠s​port` class, which sends messages to the SSE stream
+**Example 8-27. The `_run_sse_writer()` method in the `StreamableHTTPServer​Tran⁠s​port` class, which sends messages to the SSE stream**
 
 ```
 async def _run_sse_writer(
@@ -7735,7 +7719,7 @@ Next, let’s look at how messages are received via the Streamable HTTP transpor
 
 When a client sends a message to a server, it does so by opening a `POST` request to the server’s endpoint. The server then responds with its message in the body of its response to the client. This response is received by the already-open `POST` stream that you saw in Example 8-25 and is parsed by specific handlers based on the content type of the response. In JSON mode, the response is parsed as a JSON object and handled by the `_handle_json_response()` function, while in SSE mode, the response body is wrapped in an `EventSource` and handled by `_handle_sse_response()`, which iterates over the events as they arrive. Example 8-28 shows how `_handle_post_request()` handles both JSON and SSE modes.
 
-###### Example 8-28. Handling a `POST` response from the server
+**Example 8-28. Handling a `POST` response from the server**
 
 ```
 async def _handle_post_request(self, ctx: RequestContext) -> None:
