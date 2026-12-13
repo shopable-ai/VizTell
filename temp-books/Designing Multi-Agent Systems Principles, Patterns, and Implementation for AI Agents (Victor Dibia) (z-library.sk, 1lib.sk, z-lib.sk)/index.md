@@ -12,183 +12,7 @@ Victor Dibia
 
 2025-11-01
 
-Table of contents
-
- 
-
-1.  Preface
-    1.  About This Book
-    2.  Who This Book Is For
-    3.  What Makes This Book Different
-    4.  Prerequisites
-    5.  Implementation Philosophy
-    6.  How This Book Is Organized
-    7.  Code Examples and Resources
-    8.  References and Academic Sources
-    9.  Acknowledgments
-2.  1 Understanding Multi-Agent Systems
-    1.  1.1 Introduction
-    2.  1.2 A Primer on Generative AI
-    3.  1.3 Why Multiple Agents? Complex Task Characteristics
-    4.  1.4 What is an Agent?
-    5.  1.5 What is a Multi-Agent System?
-    6.  1.6 Why Now?
-    7.  1.7 Choosing the Right AI Agent Architecture
-    8.  1.8 Building Your First Multi-Agent System
-    9.  1.9 Summary
-3.  2 Multi-Agent Patterns
-    1.  2.1 A Taxonomy of Multi-Agent Orchestration Patterns
-    2.  2.2 Workflow Patterns (Explicit Control)
-    3.  2.3 Autonomous Patterns (Emergent Control)
-    4.  2.4 Pattern Selection and Comparison
-    5.  2.5 Task Management Patterns
-    6.  2.6 Summary
-4.  3 UX Principles for Multi-Agent Systems
-    1.  3.1 Background: The Evolution of Interfaces and Software Development
-    2.  3.2 The Multi-Agent Reliability Challenge
-    3.  3.3 Multi-Agent User Personas and Challenges
-    4.  3.4 Multi-Agent UX Design Principles
-    5.  3.5 Interactive vs Offline Multi-Agent Scenarios
-    6.  3.6 Summary
-5.  4 Building Your First Agent
-    1.  4.1 Design Principles
-    2.  4.2 The Agent Execution Loop
-    3.  4.3 Task Cancellation
-    4.  4.4 Adding a Model Client
-    5.  4.5 Enabling Structured Output - The Key to Reliable Agents
-    6.  4.6 Adding Tools
-    7.  4.7 Adding Memory
-    8.  4.8 Agent-Managed Memory
-    9.  4.9 Adding Agent Middleware for Control and Observability
-    10. 4.10 OpenTelemetry: Industry-Standard Observability
-    11. 4.11 Agents as Tools
-    12. 4.12 Context Engineering
-    13. 4.13 Adding Humans in the Loop
-    14. 4.14 Summary
-6.  5 Building Computer Use Agents
-    1.  5.1 When Code and APIs Aren’t Enough: The Role of Computer Use Agents
-    2.  5.2 The Anatomy of a Computer Use Agent
-    3.  5.3 Interface Representation
-    4.  5.4 Action Executor (Interface Automation Tools)
-    5.  5.5 Implementing a Computer Use Agent
-    6.  5.6 Key Challenges in Computer Use Agents
-    7.  5.7 Production Considerations
-    8.  5.8 Summary
-7.  6 Building Multi-Agent Workflows
-    1.  6.1 Workflows as Computational Graphs
-    2.  6.2 Adding Steps: Units of Computation
-    3.  6.3 Adding Edges: Connecting Steps with Transitions
-    4.  6.4 Building the Workflow Class
-    5.  6.5 Building the Workflow Runner
-    6.  6.6 Workflow Serialization and Persistence
-    7.  6.7 Workflow Checkpointing
-    8.  6.8 Summary
-8.  7 Building Autonomous Multi-Agent Orchestration
-    1.  7.1 The Orchestrator Loop
-    2.  7.2 Building Termination Conditions
-    3.  7.3 Implementing Round-Robin Orchestration
-    4.  7.4 AI-Driven Orchestration
-    5.  7.5 Plan-Based Orchestration
-    6.  7.6 Exercises
-    7.  7.7 Summary
-9.  8 Building Modern Web Experiences for Agent Applications
-    1.  8.1 Why Agent Applications Are Different
-    2.  8.2 The Two Components of Agent Web Applications
-    3.  8.3 Python-Native Frameworks
-    4.  8.4 Building a Complete Agent Web Application from Scratch
-    5.  8.5 From Vanilla JavaScript to React
-    6.  8.6 WebSockets vs Server-Sent Events: Choosing Your Streaming Strategy
-    7.  8.7 Deployment and Scaling Considerations
-    8.  8.8 Exercises
-    9.  8.9 Summary
-10. 9 But What About Multi-Agent Frameworks?
-    1.  9.1 Why Consider a Framework at All?
-    2.  9.2 Ten Core Framework Capabilities
-    3.  9.3 Framework Evaluation and Decision Process
-    4.  9.4 Production Capabilities Beyond Educational Implementations
-    5.  9.5 Summary
-11. 10 Evaluating Multi-Agent Systems
-    1.  10.1 Introduction
-    2.  10.2 Evaluation-Driven Development
-    3.  10.3 What We’re Evaluating: Multiagent Trajectories
-    4.  10.4 Designing Evaluation Suites
-    5.  10.5 How We Evaluate: Metrics and Judges
-    6.  10.6 Building a Practical Evaluation Harness
-    7.  10.7 Exercises
-    8.  10.8 Related Research and Datasets
-    9.  10.9 Summary
-12. 11 Optimizing Multi-Agent Systems
-    1.  11.1 Introduction
-    2.  11.2 What to Optimize, When to Optimize, and How to Optimize
-    3.  11.3 Why Autonomous Multi-Agent Systems Fail in Production
-    4.  11.4 Summary
-13. 12 Protocols for Distributed Agents
-    1.  12.1 Core Concepts for Distributed Agents
-    2.  12.2 Model Context Protocol (MCP)
-    3.  12.3 Agent-to-Agent Protocol (A2A)
-    4.  12.4 Security Considerations
-    5.  12.5 Making Protocol Decisions
-    6.  12.6 Summary
-14. 13 Ethics and Responsible AI for Multi-Agent Systems
-    1.  13.1 Traditional AI Ethics vs. Agentic Ethics
-    2.  13.2 Accelerating Agent Capabilities
-    3.  13.3 Societal Challenges at Scale
-    4.  13.4 Security: When Agents Can Act
-    5.  13.5 Ethical Deployment Checklist
-    6.  13.6 Summary
-15. 14 Answering Business Questions from Unstructured Data
-    1.  14.1 The Unstructured Data Challenge
-    2.  14.2 Expressing the Task as a Workflow
-    3.  14.3 Step 1: Data Loading with Intelligent Caching
-    4.  14.4 Step 2: Cost-Effective Pre-Filtering
-    5.  14.5 Step 3: Structured LLM Analysis
-    6.  14.6 Step 4: Analysis and Insight Generation
-    7.  14.7 Testing Each Component Independently
-    8.  14.8 Results and Validation
-    9.  14.9 Current Results
-    10. 14.10 Applying These Patterns to Business Problems
-    11. 14.11 Limitations and Future Optimizations
-    12. 14.12 Summary
-16. 15 Building a Software Engineering Agent
-    1.  15.1 Introduction
-    2.  15.2 Designing Tools for a Software Engineering Agent
-    3.  15.3 The Critical Role of Prompts
-    4.  15.4 How Task Completion Works
-    5.  15.5 A Complete Example: Code Review Agent
-    6.  15.6 Practical Considerations
-    7.  15.7 Key Insights
-    8.  15.8 Summary
-    9.  15.9 Exercises
-17. Epilogue: Looking Forward
-    1.  Reflections on the AutoGen Story
-    2.  Looking Forward
-    3.  Final Thoughts
-    4.  Beyond the Book
-18. Glossary of Terms in Multi-Agent Systems
-    1.  A
-    2.  C
-    3.  D
-    4.  E
-    5.  G
-    6.  H
-    7.  I
-    8.  J
-    9.  L
-    10. M
-    11. O
-    12. P
-    13. R
-    14. S
-    15. T
-19. References
-
- 
-
-1.  Title Page
-2.  [Cover](text/cover.xhtml)
-3.  Table of Contents
-
-Preface
+## Preface
 
 Writing this book has been an exploration of one of the fastest-evolving fields in technology, and I’d like to start by sharing my personal experience with AI agents.
 
@@ -220,7 +44,7 @@ As the dust settles, clear patterns are emerging that can guide the development 
 
 > The lesson: take a pragmatic engineering approach. The best AI systems today combine traditional software engineering practices—proper task decomposition, systematic evaluation, and optimization—with AI capabilities. This book explores both the practical applications available today and the longer-term vision of autonomous AI, giving you the foundation to build effectively in this rapidly evolving landscape.
 
-About This Book
+### About This Book
 
 This book teaches you to build effective multi-agent systems from first principles, regardless of your chosen tools or frameworks. You’ll learn not just how these systems work, but why they work—including how to translate business problems into multi-agent architectures.
 
@@ -244,7 +68,7 @@ Figure 1: Book content breakdown by type.
 
 The book contains 15 chapters with 54,940 words, 154 code snippets, 46 figures, 27 tables, 76 callout boxes, and 73 references (Figure 1).
 
-Who This Book Is For
+### Who This Book Is For
 
 This book is designed for technical practitioners building AI-powered systems—whether you’re just getting started with agents or implementing them in production.
 
@@ -261,7 +85,7 @@ You’ll get the most value if you: - Want to understand fundamental concepts ra
 
 Building effective multi-agent systems is roughly 40% theory (understanding models, evaluation, translating business problems) and 60% systems engineering (architecture, code, deployment, scaling). This book reflects that balance, providing both conceptual foundations and hands-on implementation guidance.
 
-What Makes This Book Different
+### What Makes This Book Different
 
 This book takes a unique approach compared to other multi-agent system resources:
 
@@ -273,7 +97,7 @@ This book takes a unique approach compared to other multi-agent system resources
 - Framework and technology agnostic—All examples use Python and are built from scratch, but can be reimplemented in any programming language or framework of your choice
 - Complete end-to-end approach—This book covers theory (Part I), implementation (Part II), optimization (Part III), and real-world examples (Part IV), with reusable sample code throughout
 
-Prerequisites
+### Prerequisites
 
 To get the most out of this book, you should have:
 
@@ -283,7 +107,7 @@ To get the most out of this book, you should have:
 - Understanding of machine learning fundamentals (helpful, but not required)
 - Experience with command-line tools
 
-Implementation Philosophy
+### Implementation Philosophy
 
 This book takes a fundamentals-first approach, guiding you through implementing core multi-agent concepts from scratch. As part of this, we will build a multi-agent library—`picoagents`—from scratch and use it to implement a set of complex use cases. You’ll learn to build:
 
@@ -296,7 +120,7 @@ This book takes a fundamentals-first approach, guiding you through implementing 
 
 By implementing these fundamental building blocks yourself, you’ll gain deep understanding of the design decisions and trade-offs involved in multi-agent systems. You’ll learn how and when to use existing frameworks, and how to architect systems that meet your exact requirements. PicoAgents reflects the same foundational principles and architectural patterns found in production frameworks like [AutoGen](https://github.com/microsoft/autogen), [Microsoft Agent Framework](https://github.com/microsoft/agent-framework), [Google ADK](https://developers.googleblog.com/en/google-agent-development-kit-adk/), and [Pydantic AI](https://ai.pydantic.dev/). Understanding these core concepts prepares you to work effectively with any multi-agent framework.
 
-How This Book Is Organized
+### How This Book Is Organized
 
 This book is divided into four parts that systematically build your expertise in multi-agent systems, following a theory -\> build -\> optimize -\> apply progression:
 
@@ -343,7 +167,7 @@ The final part brings everything together through comprehensive real-world case 
 - Chapter 14: Answering business questions from unstructured data—creating systems that extract insights from large volumes of text using cost-optimized workflows
 - Chapter 15: Software engineering agent—developing agents that assist with code generation, testing, and development workflows through tools, prompts, and memory
 
-Code Examples and Resources
+### Code Examples and Resources
 
 All code examples in this book are available in the companion GitHub repository:
 
@@ -363,7 +187,7 @@ The repository includes:
 
 > Throughout this book, you’ll see special Working Code callouts—like this one—that point to complete, runnable examples in the companion repository. These examples demonstrate the concepts in action and provide a foundation for your own implementations. Look for the icon to find these practical code references.
 
-References and Academic Sources
+### References and Academic Sources
 
 Throughout the book, you’ll find citations to relevant research papers, as well as many concepts that have been explored in blog posts, conference presentations, and open-source projects. Where possible, original sources are cited—consider exploring these materials for deeper theoretical understanding and alternative perspectives.
 
@@ -383,7 +207,7 @@ Note: If you find any issues or have suggestions, please open an issue in [the b
 
 ------------------------------------------------------------------------
 
-Acknowledgments
+### Acknowledgments
 
 Writing this book has been shaped by countless conversations, collaborations, and insights from colleagues, friends, and the broader AI community. This work stands on the shoulders of many researchers and practitioners whose contributions are cited and acknowledged throughout these pages. I am deeply grateful for their insights and generosity in knowledge-sharing.
 
@@ -397,7 +221,7 @@ Finally, I am grateful to my family. This book is as much yours as it is mine—
 
 Victor Dibia
 
-1 Understanding Multi-Agent Systems
+## 1 Understanding Multi-Agent Systems
 
 This chapter covers:
 
@@ -408,7 +232,7 @@ This chapter covers:
 - Complex tasks that motivate multi-agent systems: planning, diverse expertise, extensive context, and adaptive solutions
 - When to use (and when not to use) multi-agent approaches: Multi-agent systems are not always the right solution; know when to use them
 
-1.1 Introduction
+### 1.1 Introduction
 
 Generative AI (GenAI) models today have demonstrated remarkable abilities in modeling complex relationships within the vast amount of data on which they are trained. For example, models such as GPT-4, Claude, Gemini, etc.—also known as large language models (LLMs) (Vaswani et al. 2017), excel at text processing tasks—for example: summarizing passages, extracting entities, generating code, etc. Given the capabilities of these models, they have now been applied directly within applications to solve tasks in various industries. For instance, LLMs have been integrated into products for generating marketing copy, reviewing legal documents for compliance, providing advanced natural language understanding to chatbots and virtual assistants, and assisting researchers in the scientific discovery process. And adoption is growing rapidly across both individual users and enterprises. A recent report states that 75% of knowledge workers are already using AI in the workplace today (Microsoft AI Blog 2024), and a rising number of startups are building applications that leverage these models to solve real-world problems.
 
@@ -472,7 +296,7 @@ Figure 1.2: Generative AI models (e.g., Large Language Models) can address a wi
 
 > Throughout this book, we illustrate explicit multi-agent architectures—where coordination between agents is visible and intentional—because these patterns make design principles most clear. However, the orchestration patterns, evaluation approaches, and ethical considerations we explore apply broadly to any autonomous agentic system, regardless of whether its architecture presents as “one” agent or “many.”
 
-1.2 A Primer on Generative AI
+### 1.2 A Primer on Generative AI
 
 Generative models are a subset of deep neural networks skilled at identifying complex patterns within datasets, enabling them to generate new, similar data points. These models are distinct from discriminative models, which focus on differentiating between data types or classifying them. Generative models can be trained on data from various modalities. For instance, models trained on written text in human languages, such as the GPT series, are known as Large Language Models (LLMs); those trained on images, like the DALL-E series, are termed Image Generation Models (IGMs); and models trained on both, such as GPT4-V, are often referred to as Large Multimodal Models (LMMs) . This book will concentrate on Generative Models that generate text output, including both large language models and large multimodal models.
 
@@ -492,7 +316,7 @@ Throughout this book, we standardize on the OpenAI API specification for a pragm
 
 For local development and privacy-sensitive applications, tools like [vLLM](https://github.com/vllm-project/vllm) (vLLM Team 2023) enable self-hosting of open-source models while maintaining OpenAI API compatibility. This architectural pattern—where different providers conform to a common API specification—allows the multi-agent systems we build to remain agnostic to the underlying model provider, whether cloud-based or locally deployed.
 
-1.3 Why Multiple Agents? Complex Task Characteristics
+### 1.3 Why Multiple Agents? Complex Task Characteristics
 
 While a single agent can effectively handle tasks like retrieving current stock prices, even capable agents encounter fundamental limitations when facing highly complex challenges. Consider our Task 3 from Table 1.1: “Build a mobile application that helps users view stock prices, buy stock and file taxes.” A single agent attempting this task would need to understand application requirements across multiple domains, design user interfaces and user experiences, write Android development code, integrate stock market APIs, implement tax filing functionality, and handle testing, debugging, and deployment.
 
@@ -549,7 +373,7 @@ Furthermore, our analysis of real world data from YCombinator reveals that 47.7%
 
 Reflecting on these patterns provides context for understanding when and why a multi-agent approach is beneficial. When tasks are complex, dynamic, and require diverse expertise, a multi-agent approach can offer the adaptability and collaborative problem-solving capabilities necessary to manage these tasks effectively. Recent research studies have also highlighted benefits of multi-agent approaches. For instance, (Du et al. 2023) find that a society of mind approach (Minsky 1986) - a theory proposing that human intelligence arises from the interaction of multiple simple agents working together - improves reasoning and factuality when multiple agents debate outcomes over multiple rounds of conversation turns. Similarly, (Liang et al. 2023) demonstrate that using multiple agents with separate roles (e.g., agents that perform a task and agents that adjudicate the quality of the task) can improve the diversity and quality of generated outcomes.
 
-1.4 What is an Agent?
+### 1.4 What is an Agent?
 
 Definitions of agents vary across the AI literature, from early concepts in robotics to more recent ideas around entities driven by AI models. A good starting point is the classic work of Russell and Norvig (Russell and Norvig 2020) that define an agent as anything that perceives its environment through sensors and acts upon that environment through actuators, operating through an agent function that maps perceptions to actions. This classical definition emphasizes perception-action loops driven by logical reasoning.
 
@@ -634,7 +458,7 @@ Our NVIDIA stock price example (Task 2 from Table 1.1) perfectly illustrates th
 
 This ability to move beyond text generation into action-taking and adaptation is what makes agents powerful tools for addressing complex, real-world tasks that require more than just information synthesis.
 
-1.5 What is a Multi-Agent System?
+### 1.5 What is a Multi-Agent System?
 
 Building on our agent definition, we define multi-agent systems as applications that involve a group of agents, each with diverse capabilities and specialized objectives, collaborating to solve tasks. While these agents could be embodied in physical robots, this book focuses on agents that exist primarily in the digital world.
 
@@ -686,7 +510,7 @@ The choice between these approaches directly impacts system behavior: workflows 
 
 > This scenario illustrates a task where the solution cannot be predetermined but must emerge through a series of adaptive actions. It exemplifies the complex problems that require reasoning, acting, adapting, and communicating across multiple agents—tasks that exceed the capabilities of current single-agent systems and represent ideal candidates for multi-agent approaches.
 
-1.6 Why Now?
+### 1.6 Why Now?
 
 Multiple factors highlight the importance of multi-agent Generative AI applications today, including advances in AI reasoning capabilities, economic opportunities through time arbitrage, self-improving systems, opportunities to tackle complex tasks, the increasing demand for reliable automation, platform economics, and the growing need for ethical AI deployment. These elements emphasize the significance of multi-agent systems in addressing contemporary challenges.
 
@@ -734,7 +558,7 @@ As AI deployment expands and generative AI models are applied across various pro
 
 > Specifically, in a later chapter (see chapter Chapter 12), we will discuss emerging protocols for distributed agent-to-agent communication, the design choices, and how existing agents can be adapted to work in a distributed setting.
 
-1.7 Choosing the Right AI Agent Architecture
+### 1.7 Choosing the Right AI Agent Architecture
 
 Building AI applications requires choosing the right level of complexity from a spectrum of architectures: simple models for text generation, single agents for action-taking, multi-agent workflows for structured deterministic collaboration, and autonomous multi-agent systems for exploratory problem-solving. While autonomous multi-agent systems offer the most sophisticated capabilities, they introduce significant challenges including unpredictable outcomes, reproducibility issues across model versions, increased error potential, and additional cost and latency.
 
@@ -760,7 +584,7 @@ A guiding principle: Choose the simplest architecture that effectively addresses
 
 These principles are validated by comprehensive evaluation results in Section 10.6. When comparing direct model calls, single agents with tools, and multi-agent systems across diverse task types, the data confirms that direct model calls excel on simple reasoning tasks (9.7/10 with 24x better token efficiency than multi-agent), while multi-agent systems justify their overhead only when tasks require tool coordination or specialized expertise. For example, research tasks requiring web search show direct models scoring 3.2/10 compared to tool-enabled agents scoring 9.0/10—demonstrating when architectural complexity becomes necessary.
 
-1.8 Building Your First Multi-Agent System
+### 1.8 Building Your First Multi-Agent System
 
 Oh boy! If you have read this far, you are probably excited to get your hands dirty and start building your first agent. Starting in Chapter 4, we will collaboratively build a multi-agent library called `picoagents` from scratch.
 
@@ -940,7 +764,7 @@ The Web UI provides several useful features: view message history between agents
 
 Depending on your level of expertise with AI models, you might have questions - how is the `Agent` class implemented? How does the `RoundRobinOrchestrator` work? What is a `model_client`? How do termination conditions work? Don’t worry - we will explore all these components - we will build them up from scratch in chapter Chapter 4 and subsequent chapters.
 
-1.9 Summary
+### 1.9 Summary
 
 In summary, here are the key takeaways from this chapter:
 
@@ -956,7 +780,7 @@ In summary, here are the key takeaways from this chapter:
 
 - Current Opportunity: Multiple factors make this an opportune time for multi-agent system development: advances in generative AI reasoning capabilities providing the foundation for autonomous agents, economic value through time arbitrage (agents cost \$1-2 vs \$30-100 human time), self-improving systems that benefit from AI model advances without re-engineering, opportunities to address previously unautomatable tacit knowledge tasks, increasing demand for reliable automation, platform economics enabling “everything app” integration value, and the need for ethical AI deployment frameworks.
 
-2 Multi-Agent Patterns
+## 2 Multi-Agent Patterns
 
 This chapter covers:
 
@@ -979,7 +803,7 @@ This chapter presents a taxonomy of multi-agent design patterns organized along 
 
 Figure 2.1: Autonomy spectrum for multi-agent orchestration patterns, showing the progression from explicit workflow control to emergent autonomous coordination.
 
-2.1 A Taxonomy of Multi-Agent Orchestration Patterns
+### 2.1 A Taxonomy of Multi-Agent Orchestration Patterns
 
 If you read multiple articles on how agents should be orchestrated, you’ll encounter various terms like “sequential patterns,” “supervisor patterns,” “hierarchical patterns,” and “swarm patterns.” While these descriptions vary, the underlying patterns can be categorized along a fundamental spectrum: the level of autonomy granted to agents in determining their orchestration.
 
@@ -1013,7 +837,7 @@ Navigating This Chapter:
 
 The remainder of this chapter explores each pattern’s characteristics, trade-offs, and use cases. As you read, remember that workflow patterns become the `picoagents.workflow` module (explicit control via computational graphs), while autonomous patterns become the `picoagents.orchestration` module (emergent control via agent reasoning).
 
-2.2 Workflow Patterns (Explicit Control)
+### 2.2 Workflow Patterns (Explicit Control)
 
 Workflow patterns provide developer-defined execution paths with predictable behavior. A common, emergent practice is to borrow concepts from graph theory and model multi-agent orchestration as computational graphs where nodes represent computational units (a single function, agent, or even an agent team) and edges define control flow between nodes.
 
@@ -1084,7 +908,7 @@ However, this approach relies on several assumptions: that the solution to the p
 
 When these assumptions don’t hold—when tasks are dynamic, solutions are unknown, or resources are limited—autonomous patterns offer an alternative approach that shifts control from developers to the agents themselves.
 
-2.3 Autonomous Patterns (Emergent Control)
+### 2.3 Autonomous Patterns (Emergent Control)
 
 Autonomous patterns enable runtime-determined execution based on task state and agent reasoning. A critical idea here is that the flow of control is driven by an AI model and hence dynamically determined at runtime. Rather than following prescribed paths, agents orchestrate through communication and shared understanding of the current task context. These patterns exist on a spectrum of control, from structured orchestration to fully emergent behavior.
 
@@ -1269,7 +1093,7 @@ However, conversation-driven patterns face significant limitations. Token usage 
 
 Having explored the full spectrum of coordination patterns—from explicit workflow control to emergent autonomous behavior—we can now compare their characteristics and understand how to choose the right approach for specific use cases.
 
-2.4 Pattern Selection and Comparison
+### 2.4 Pattern Selection and Comparison
 
 Having explored the full spectrum of multi-agent orchestration patterns, we can now compare each approach across four key dimensions: Control Flow (how execution moves between agents), Autonomy (how flexibly the system can explore solution paths not explicitly programmed by developers), Control (how much predictable control developers have over system behavior), and Complexity (the implementation and operational complexity required).
 
@@ -1333,7 +1157,7 @@ Most production systems benefit from hybrid approaches that combine multiple pat
 
 The key principle is pattern-to-task alignment: match the orchestration pattern to each task’s inherent characteristics and your system’s reliability requirements, rather than forcing all orchestration through a single pattern type.
 
-2.5 Task Management Patterns
+### 2.5 Task Management Patterns
 
 Beyond orchestration patterns, successful multi-agent systems require explicit task management strategies to ensure productive outcomes and prevent runaway execution. These cross-cutting concerns apply to both workflow and autonomous patterns.
 
@@ -1359,7 +1183,7 @@ LLM-Based Delegation relies on agent reasoning to determine escalation needs. Ag
 
 Rule-Based Delegation uses explicit triggers defined in code. These provide deterministic, auditable escalation based on hard thresholds: financial transactions exceeding \$10,000, requests involving medical or legal domains, or three consecutive failed attempts at task completion.
 
-2.6 Summary
+### 2.6 Summary
 
  
 
@@ -1375,7 +1199,7 @@ Rule-Based Delegation uses explicit triggers defined in code. These provide dete
 
 - Implementation Guidance: Match orchestration patterns to task characteristics rather than forcing all orchestration through a single pattern type. Use hierarchical composition where complex agents internally implement different patterns while presenting unified interfaces to the broader system.
 
-3 UX Principles for Multi-Agent Systems
+## 3 UX Principles for Multi-Agent Systems
 
 This chapter covers
 
@@ -1402,7 +1226,7 @@ In this chapter, we will explore the user experience (UX) of multi-agent systems
 
 > End users typically perceive multi-agent systems as a single entity, issuing high-level commands that underlying agents execute collaboratively. This abstraction provides a seamless experience, but building trust requires optional visibility into the system’s internal workings—especially for non-trivial decisions with significant consequences. The observability principle (Section 3.4) addresses this transparency need.
 
-3.1 Background: The Evolution of Interfaces and Software Development
+### 3.1 Background: The Evolution of Interfaces and Software Development
 
 To understand the unique UX challenges of multi-agent systems, it’s helpful to examine how both user interfaces and software development practices have evolved. This evolution directly shapes the design principles we’ll explore later in the chapter.
 
@@ -1457,7 +1281,7 @@ Software 3.0+ employs generative models and autonomous agents that can reason, c
 
 The key insight is that each paradigm doesn’t completely replace the previous one. Email sending protocols remain efficiently handled by Software 1.0 logic, while features benefiting from pattern recognition (spam filtering) leverage Software 2.0 approaches, and complex, adaptive interactions utilize Software 3.0+ capabilities. The challenge for developers shifts from writing explicit code to defining agent capabilities and orchestrating intelligent systems that can address vast arrays of tasks.
 
-3.2 The Multi-Agent Reliability Challenge
+### 3.2 The Multi-Agent Reliability Challenge
 
 Multi-agent systems inherit the reliability paradox of individual AI models while introducing new coordination challenges that can amplify unpredictability. A model like GPT-4 can extract entities from complex JSON schemas and write sophisticated React components, yet fail at simple comparisons like “which number is bigger, 9.11 or 9.9?” When multiple such models coordinate through agents, these individual inconsistencies compound in unexpected ways.
 
@@ -1471,7 +1295,7 @@ UX Implications: For users, this means multi-agent systems can exhibit sophistic
 
 Figure 3.2: The Reliability Paradox: Multi-agent systems can address a broad range of tasks, but coordination challenges create additional reliability variations beyond individual model limitations. UX design must communicate this uncertainty while building trust through transparency.
 
-3.3 Multi-Agent User Personas and Challenges
+### 3.3 Multi-Agent User Personas and Challenges
 
 Multi-agent systems create unique user experience challenges that don’t exist with single-agent or traditional software. Understanding these challenges from both end-user and developer perspectives is essential for designing effective interfaces. These personas represent two distinct user types with fundamentally different needs for transparency and control.
 
@@ -1513,7 +1337,7 @@ Mike’s main challenges involve ensuring the agent is predictable, secure, and 
 
 These personas illustrate how the same multi-agent system must serve fundamentally different transparency and control needs. Jane requires clear, simple communication about outcomes, while Mike needs detailed technical insight into internal operations.
 
-3.4 Multi-Agent UX Design Principles
+### 3.4 Multi-Agent UX Design Principles
 
 The coordination challenges and reliability unpredictability outlined earlier require specific UX design approaches. The following principles address these multi-agent challenges through actionable strategies tailored to both end users (like Jane) and developers (like Mike).
 
@@ -1678,7 +1502,7 @@ Developer/Power-User Strategies:
 
 Figure 3.6: In the PicoAgents WebUI, users can stop agent execution mid-stream using the “Stop” button visible at the bottom left. The system maintains conversation state in sessions, allowing users to pause work, review progress, and resume later without losing context. The Debug Panel on the right shows real-time observable event streams, helping users understand what’s happening before deciding to interrupt.
 
-3.5 Interactive vs Offline Multi-Agent Scenarios
+### 3.5 Interactive vs Offline Multi-Agent Scenarios
 
 Task scenarios in multi-agent applications can be categorized as either interactive or offline, depending on the nature of the task and the expected level of human interaction (as shown in Figure 3.7). In interactive scenarios , users actively engage with agents in real-time, reviewing progress and providing input as needed. In contrast, offline scenarios involve agents working autonomously to complete tasks without direct turn-by-turn user input. Each approach has its advantages and disadvantages, with the choice depending on factors such as task complexity, user preferences, and the desired level of autonomy.
 
@@ -1690,7 +1514,7 @@ For instance, in an interactive use case like travel booking, users express thei
 
 On the other hand, an offline task might involve back-office tasks, such as extracting structured data from unstructured emails or entering data into interfaces. For example, a multi-agent workflow could extract structured data from unstructured emails, log into a CRM system, and update customer records. In this case, users may not participate in task execution but may be notified of the task’s completion or any exceptions that require their attention. In this setup, low latency is less crucial; however, tools for automatically reviewing and verifying the agent’s actions and the final solution can be implemented to improve the overall solution.
 
-3.6 Summary
+### 3.6 Summary
 
  
 
@@ -1704,7 +1528,7 @@ On the other hand, an offline task might involve back-office tasks, such as extr
 
 - Multi-agent systems exhibit a “jagged frontier” of reliability—they can handle sophisticated coordination tasks like booking complex business travel while failing at seemingly simpler requests due to coordination breakdowns, requiring new approaches to communicate uncertainty and build user trust through transparency.
 
-4 Building Your First Agent
+## 4 Building Your First Agent
 
 This chapter covers
 
@@ -1771,7 +1595,7 @@ Notice how the agent automatically:
 
 Now let’s build this Agent step by step, starting with the foundational components that make agents reliable and extensible.
 
-4.1 Design Principles
+### 4.1 Design Principles
 
 As we build our agent framework step by step, we’ll make key architectural decisions that determine how easy your agents are to develop, debug, and scale. These aren’t abstract principles but practical choices that address real problems you’ll encounter when building agent applications.
 
@@ -1785,7 +1609,7 @@ Graceful Cancellation: Users will start long-running agent tasks and then need t
 
 Abstract Base Classes with Core Behaviors: When you want to support multiple LLM providers, different tool types, or various memory backends, abstract interfaces prevent vendor lock-in and enable testing with mock implementations. The `BaseTool` interface lets you start with simple functions and later add REST API tools, database tools, or emerging standards like MCP tools without changing your agent code.
 
-4.2 The Agent Execution Loop
+### 4.2 The Agent Execution Loop
 
 The heart of any agent framework is the agent execution loop . Understanding this loop is crucial because it determines how agents think, act, and learn. Let’s start by identifying the foundational components.
 
@@ -1894,7 +1718,7 @@ The constructor includes `context` and `middleware` parameters for advanced scen
 - Orchestration: Share context between agents in workflows
 - Testing: Inject controlled state for reproducible testing
 
-4.3 Task Cancellation
+### 4.3 Task Cancellation
 
 Agent tasks can run for minutes or hours—researching topics, calling APIs, processing data. Users need to stop these operations mid-task: they realize the prompt was wrong, the agent is stuck in a loop, or they want to provide feedback before continuing.
 
@@ -1922,7 +1746,7 @@ When `cancel()` is called (Listing 4.5), the token propagates through the agent
 
 The same pattern works throughout the framework: agents, orchestrators, and workflows all accept `cancellation_token` parameters. In Chapter 8, we’ll connect user interface “Stop” buttons to cancellation tokens, giving users control over long-running operations.
 
-4.4 Adding a Model Client
+### 4.4 Adding a Model Client
 
 The model client is the agent’s interface to generative AI models. A well-designed abstraction here enables support for multiple LLM providers while keeping agent code clean. In this section we will introduce a general `BaseChatCompletionClient` that defines two key methods - `create` for obtaining generations from an LLM model and `create_stream` for obtaining streaming responses.
 
@@ -2042,7 +1866,7 @@ Listing 4.10: Agent calling model client and handling response
 
 The key insight is that the agent simply prepares the conversation context (instructions + history + current task) and passes it to the model client. The model client handles all the provider-specific details, returning a standardized `ChatCompletionResult` that works the same regardless of whether you’re using OpenAI, Anthropic, or any other provider.
 
-4.5 Enabling Structured Output - The Key to Reliable Agents
+### 4.5 Enabling Structured Output - The Key to Reliable Agents
 
 Our agent currently produces text responses that humans can read but are difficult for programs to parse reliably. To build agents that can take precise actions, we need predictable, machine-readable data. This is where structured output becomes essential.
 
@@ -2106,7 +1930,7 @@ Listing 4.13: Working with structured output results
 
 Note that the `result.structured_output` is guaranteed to be a valid `UserProfile` object, eliminating the need for error-prone text parsing. We will rely on the concept of structured output throughout this book to reliably build out agent behaviors.
 
-4.6 Adding Tools
+### 4.6 Adding Tools
 
 With structured output working, our agent can now produce reliable, parseable data instead of just text. This capability unlocks the next level: tool calling. When an agent needs to check the weather, query a database, or perform calculations, it can generate structured tool call requests that our application can execute safely.
 
@@ -2300,7 +2124,7 @@ This execution method (Listing 4.18) handles several important cases: tool not 
 
 With these three methods in place (Listing 4.16, Listing 4.17, Listing 4.18), the complete tool integration workflow becomes clear. Developers pass functions directly to the agent (as shown in Listing 4.1), the agent normalizes them during initialization, converts their schemas for the LLM, and executes them safely when called. The LLM automatically decides which tools to call based on the available schemas, extracts parameters from the user’s natural language request, and our framework handles execution with graceful error handling. This infrastructure transforms simple Python functions into reliable agent capabilities.
 
-4.7 Adding Memory
+### 4.7 Adding Memory
 
 Our agent can now produce structured output and call tools reliably. But there’s a missing piece: persistence. When an agent calls a weather tool and learns “Paris is sunny today,” that information disappears when the conversation ends. Memory bridges this gap.
 
@@ -2565,7 +2389,7 @@ This simple implementation (Listing 4.25) returns the most recent memories, but
 
 > Find structured output examples in the [examples directory](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples) - look for files containing `structured_output` for complete Pydantic integration patterns.
 
-4.8 Agent-Managed Memory
+### 4.8 Agent-Managed Memory
 
 The `BaseMemory` interface we just explored provides application-managed storage—the developer calls `memory.add()` to store information, and the application code injects relevant context into prompts via retrieval strategies. But what if agents need direct control over their memory? Consider a code reviewer that discovers a critical bug pattern. It should actively store that pattern, organize it in a knowledge base, and retrieve it in future reviews.
 
@@ -2718,7 +2542,7 @@ Use application-managed memory when you want automatic context enhancement witho
 - Agent-managed: [`memory_tool_example.py`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/memory/memory_tool_example.py) - Cross-session learning with MemoryTool
 - Application-managed: [`list_memory_example.py`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/memory/list_memory_example.py) - Context injection with ListMemory
 
-4.9 Adding Agent Middleware for Control and Observability
+### 4.9 Adding Agent Middleware for Control and Observability
 
 With great power comes great responsibility. Now that we have an agent that can use a model to generate text, or use tools to take actions (which may have unintended side effects), it is important that we have mechanisms to ensure safe and controlled usage. This is where the concept of middleware comes in. Middleware intercepts individual operations (model calls and tool executions) as they flow through the agent. When an agent prepares to call the LLM or execute a tool, these operations first pass through a middleware chain. Each middleware in this chain gets a chance to examine what’s about to happen, potentially modify the inputs, and decide whether to proceed or block the operation entirely.
 
@@ -2969,7 +2793,7 @@ The timestamps clearly show the rate limiting in action. Notice how Request 4 ta
 
 Audit and Compliance: In regulated industries, you need to log every decision an AI system makes. Audit middleware can capture complete traces of agent operations—what inputs were received, what decisions were made, what outputs were generated—and store them in compliance-ready formats. This creates immutable audit trails that can be analyzed by compliance tools or exported to observability platforms like OpenTelemetry.
 
-4.10 OpenTelemetry: Industry-Standard Observability
+### 4.10 OpenTelemetry: Industry-Standard Observability
 
 The middleware patterns we’ve explored—logging, metrics collection, PII redaction, rate limiting—solve real production problems. However, implementing custom middleware for every project creates overhead and makes it difficult to integrate with modern monitoring tools. [OpenTelemetry](https://opentelemetry.io/) provides a standardized solution that works across all programming languages, frameworks, and monitoring backends.
 
@@ -3176,7 +3000,7 @@ Table 4.1: Gen-AI Semantic Convention Attributes
 | `gen_ai.tool.parameters` | JSON | Opt-in | Tool input arguments |
 | `gen_ai.tool.result` | string | Opt-in | Tool execution results |
 
-4.11 Agents as Tools
+### 4.11 Agents as Tools
 
 We’ve built a single agent that can act using tools. The notion of a tool here is around a discrete request-response operation (e.g., a function call, an API call, or a database query). In reality, it can be advantageous to have tools that can be much more—i.e, they can implement some version of the agentic loop we have discussed so far. From this perspective the line between “agent” and “tool” becomes blurred.
 
@@ -3248,7 +3072,7 @@ When executed, the coordinator would automatically route the weather data collec
 
 The same specialist agents can be reused across different coordinators, enabling flexible system architectures without tight coupling between components.
 
-4.12 Context Engineering
+### 4.12 Context Engineering
 
 > If the LLM is the CPU, then the context window is RAM. — Andrej Karpathy
 
@@ -3451,7 +3275,7 @@ One important interaction: if the token budget is too tight, compaction drops re
 
 Context engineering is about actively managing how information flows through your agent’s context window. Compaction keeps token usage bounded, hooks prevent early stopping, isolation contains specialist work, and memory persists knowledge across sessions. For long-running tasks, you need all of them.
 
-4.13 Adding Humans in the Loop
+### 4.13 Adding Humans in the Loop
 
 Our agent execution loop operates autonomously: the agent generates responses with tool calls, tools execute automatically, and this cycle continues until completion. While this autonomy enables powerful automation, scenarios arise where human feedback becomes necessary during execution, distinct from middleware configured at design time.
 
@@ -3598,7 +3422,7 @@ This mechanism enables multi-step workflows with user feedback, conversational d
 
 > To make this comparison concrete, the companion repository includes equivalent implementations of the patterns from this chapter in Microsoft Agent Framework, Google ADK, and LangGraph: [`examples/frameworks/`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/frameworks).
 
-4.14 Summary
+### 4.14 Summary
 
 Building an agent framework from scratch reveals the foundational design decisions that determine agent effectiveness and developer experience. This chapter established core principles and demonstrated their practical implementation through the picoagents library.
 
@@ -3618,7 +3442,7 @@ Building an agent framework from scratch reveals the foundational design decisio
 
 The picoagents framework demonstrates that sophisticated agent capabilities emerge from composable, well-designed abstractions, rather than monolithic implementations. These architectural foundations (particularly structured output for reliability, middleware for control, and OpenTelemetry for observability) provide the base we’ll build upon as we explore computer use agents, workflows, and autonomous orchestration in subsequent chapters.
 
-5 Building Computer Use Agents
+## 5 Building Computer Use Agents
 
 This chapter covers:
 
@@ -3635,7 +3459,7 @@ In Chapter 4, we built agents that can reason using LLMs, act through tools, and
 
 In this chapter, we will start by motivating the need for computer use agents, the core ideas that underpin them and walk through an extension of our `Agent` class from Chapter 4 to build a `ComputerUseAgent` class that can drive a web browser to accomplish tasks. We will explore components such as interface representation, action sequence generation, and action execution. Finally, we will discuss challenges and opportunities in the field of computer use agents.
 
-5.1 When Code and APIs Aren’t Enough: The Role of Computer Use Agents
+### 5.1 When Code and APIs Aren’t Enough: The Role of Computer Use Agents
 
 ![](assets/00032.jpg)
 
@@ -3695,7 +3519,7 @@ Running this code will open a web browser where you can see the agent navigate t
 
 > Explore the complete implementation in the [examples directory](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/agents) - look for `computer_use.py` for working examples of agent composition, orchestration, and production patterns.
 
-5.2 The Anatomy of a Computer Use Agent
+### 5.2 The Anatomy of a Computer Use Agent
 
 Computer use agents, much like humans, must execute a set of steps to accomplish a task. Let us begin by considering the following task: “Find and print flights from Seattle to San Jose that depart after 5 pm and return before 9 am, departing this Wednesday and returning on Friday morning.” An agent addressing this task may take the following steps, where each step can be implemented as an action or sequence of actions on the interface:
 
@@ -3757,7 +3581,7 @@ The choice between explicit and implicit planning depends largely on the nature 
 
 The action space of a computer use agent refers to the set of actions the agent can take on the interface to accomplish a task. This space can be defined by the types of interactions the agent can perform, such as clicking buttons, typing text, selecting options from dropdowns, or submitting forms. Importantly, it is crucial that this action space is defined and made available to the generative model used to generate action sequences that address the task.
 
-5.3 Interface Representation
+### 5.3 Interface Representation
 
 Interface representation is the method by which the current state of a user interface is presented to AI models for understanding and action generation. Computer use agents require this representation to perceive what elements exist, where they are located, and what actions can be performed. The choice of representation format depends on the type of application being automated (web, mobile, desktop) and the programmatic access available at runtime. Three main approaches exist: text-based (DOM/HTML structure), image-based (screenshots), and hybrid (combining both), each offering different trade-offs between precision, computational cost, and visual understanding.
 
@@ -3820,7 +3644,7 @@ Table 5.1: Comparison of interface representation strategies for computer use a
 | Image-based (Screenshots) | Captures visual layout; Works with any interface type; Handles dynamic content | High token cost; Requires multimodal models; No direct element selectors | Desktop apps; Visually complex interfaces; Apps without APIs |
 | Hybrid (Text + Image) | Combines precision and context; Optimal decision making; Rich multimodal input | Higher computational cost; Complex implementation | Production web agents; Tasks requiring visual understanding (Recommended) |
 
-5.4 Action Executor (Interface Automation Tools)
+### 5.4 Action Executor (Interface Automation Tools)
 
 Once an action sequence has been planned, the computer use agent must execute these actions on the target interface by an action executor. This component is responsible for translating high-level actions into low-level interface interactions, managing timing and synchronization, and handling error cases and unexpected interface states. For example, in a web application, the action executor may simulate mouse clicks, keyboard inputs, or form submissions to interact with the interface. In a desktop application, it may use OS-specific automation tools to control UI elements or simulate user inputs. The action executor is typically an automation tool to the interface representation component; that is, the same tooling used to derive the interface state is used to execute actions on the interface.
 
@@ -3840,7 +3664,7 @@ Playwright features include:
 4.  Network interception: It allows monitoring and modifying network requests and responses, useful for testing different scenarios or mocking API responses.
 5.  Mobile emulation: Playwright can emulate mobile devices, enabling testing of responsive designs and mobile-specific features.
 
-5.5 Implementing a Computer Use Agent
+### 5.5 Implementing a Computer Use Agent
 
 Now that we understand the conceptual foundations, let’s build our `ComputerUseAgent` step by step. Rather than creating an entirely new agent architecture from scratch, we’ll make a key design decision that leverages the robust foundation we built in Chapter 4.
 
@@ -4048,7 +3872,7 @@ Listing 5.7: Robust resource management
 
 The error handling strategy is particularly important for screenshot capture. While visual context enhances reasoning, it shouldn’t break task execution if unavailable. Our implementation gracefully degrades to text-only mode when screenshot capture fails, ensuring robust operation across different environments and network conditions.
 
-5.6 Key Challenges in Computer Use Agents
+### 5.6 Key Challenges in Computer Use Agents
 
 While computer use agents offer powerful capabilities for automating complex tasks, they also face several significant challenges. This section explores the key issues that developers and researchers must address to create effective and reliable computer use agents. Figure 5.4 illustrates the interconnected nature of these challenges and their impact on development and deployment.
 
@@ -4098,7 +3922,7 @@ Ensuring consistent and accurate performance across diverse interfaces and scena
 
 Addressing these challenges requires a multi-faceted approach, including developing agents that can learn and adapt to interface changes over time, creating flexible intermediate representations that can handle variations in interface structure across platforms, and designing automated testing systems that can evaluate agent performance across a wide range of scenarios and edge cases. By addressing these challenges, researchers and developers can work toward creating more robust, reliable, and effective computer use agents that can seamlessly interact with a wide range of applications and platforms
 
-5.7 Production Considerations
+### 5.7 Production Considerations
 
 Deploying computer use agents in production environments requires careful attention to resource management, security, and performance. This section outlines practical considerations for building reliable, production-ready systems.
 
@@ -4118,7 +3942,7 @@ Key security practices include respecting robots.txt and website terms of servic
 
 Implementation approaches include filtering captured data before storage to remove sensitive fields, implementing audit logs that track what interfaces were accessed without storing the full content, using short-lived credentials with minimal necessary permissions, and regularly reviewing automation behavior for compliance with target website policies. Consider requiring user confirmation for sensitive actions, isolating browser instances per session, and deploying browser detection and response (BDR) tools designed specifically for monitoring agent security threats.
 
-5.8 Summary
+### 5.8 Summary
 
  
 
@@ -4132,7 +3956,7 @@ Implementation approaches include filtering captured data before storage to remo
 
 - Production Deployment Requires Robust Error Handling: Successful computer use agents need proper resource management, security considerations (respecting robots.txt and terms of service), performance optimization (headless mode, screenshot management), and reliability patterns for handling interface changes and network failures.
 
-6 Building Multi-Agent Workflows
+## 6 Building Multi-Agent Workflows
 
 This chapter covers:
 
@@ -4209,7 +4033,7 @@ When you run this example, you’ll see the workflow execute each step in sequen
 2.  Streaming observability: Real-time events show exactly what’s happening during execution
 3.  Error handling: Built-in retry logic, timeout handling, and graceful failure recovery
 
-6.1 Workflows as Computational Graphs
+### 6.1 Workflows as Computational Graphs
 
 A Workflow is fundamentally a computational graph —a container that holds Steps (nodes representing units of computation) and Edges (connections that define transitions and conditions between steps). This graph-based approach enables several powerful capabilities:
 
@@ -4229,7 +4053,7 @@ Let’s implement each component step by step, building toward the complete syst
 
 > While we have a generic expression of steps/nodes , the core idea is that a step may hold any computation including itself being an agent as defined in our implementation in Chapter 4. In fact, later in this chapter, we will show to build an `AgentStep` class that encapsulates this behavior.
 
-6.2 Adding Steps: Units of Computation
+### 6.2 Adding Steps: Units of Computation
 
 Steps are the fundamental building blocks of workflows—each step represents a single unit of computation that transforms input data into output data. Our step system provides type safety, validation, and robust error handling while maintaining a clean developer experience.
 
@@ -4355,7 +4179,7 @@ Listing 6.7: FunctionStep usage example
 > `    input_type=NumberInput, output_type=NumberOutput, func=multiply_by_two`\
 > `)`
 
-6.3 Adding Edges: Connecting Steps with Transitions
+### 6.3 Adding Edges: Connecting Steps with Transitions
 
 Edges define how data flows between steps and under what conditions transitions occur. Our edge system supports everything from simple sequential processing to complex conditional logic and parallel execution patterns.
 
@@ -4506,7 +4330,7 @@ Conditional Routing (Decision Making): A validation step produces success/failur
 
 The same readiness algorithm handles both patterns without special cases - the edge conditions determine the behavior.
 
-6.4 Building the Workflow Class
+### 6.4 Building the Workflow Class
 
 The Workflow class serves as the container that holds steps, edges, and metadata while providing validation, dependency management, and execution planning capabilities. It transforms individual components into a cohesive computational graph.
 
@@ -4671,7 +4495,7 @@ Shared state through Context lets steps coordinate with each other. An early con
 
 The Context uses references to the workflow’s state dictionary, so when one step updates a value, all other steps see the change immediately.
 
-6.5 Building the Workflow Runner
+### 6.5 Building the Workflow Runner
 
 Now that we have defined steps, edges, and a workflow container, we need an execution engine that transforms this static graph specification into a running system. Think of it like a manufacturing assembly line: we’ve designed the stations (steps), conveyor belts (edges), and factory layout (workflow), but now we need the control system that coordinates workers, manages flow rates, and ensures quality control.
 
@@ -4807,11 +4631,11 @@ Listing 6.24: Workflow and input validation
 
 This upfront validation catches errors early, providing clear feedback before expensive execution begins.
 
-6.6 Workflow Serialization and Persistence
+### 6.6 Workflow Serialization and Persistence
 
 The workflow system supports complete serialization through the same serialization methods introduced in earlier chapters. You can call `dump_component()` and `load_component()` methods on any `workflow` instance. Workflows serialize to JSON format with full type information, enabling sharing between teams, version control in git repositories, UI-based visual editors, and runtime configuration of processing pipelines.
 
-6.7 Workflow Checkpointing
+### 6.7 Workflow Checkpointing
 
 Checkpointing enables workflows to save progress and resume from failure points. Consider a data processing workflow with expensive steps—fetching data from an API, calling an LLM for analysis, validating results, and saving to a database. If the validation step fails due to a rate limit, restarting from scratch means repeating the expensive API fetch and LLM call. How can we save progress and resume from where we left off?
 
@@ -4937,7 +4761,7 @@ The architecture is both fault-tolerant (workers are disposable) and elastic (sc
 - General Workflows: [`workflows/general.py`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/workflows) - Conditional logic and parallel execution patterns
 - Complete Implementation: [`src/picoagents/workflow/`](https://github.com/victordibia/designing-multiagent-systems/tree/main/picoagents/src/picoagents/workflow) - Full workflow engine source code
 
-6.8 Summary
+### 6.8 Summary
 
 Building multi-agent workflows from scratch reveals the foundational components needed for explicit control patterns:
 
@@ -4957,7 +4781,7 @@ Building multi-agent workflows from scratch reveals the foundational components 
 
 In Chapter 7, we’ll explore autonomous patterns where AI models drive coordination decisions, trading predictability for adaptability.
 
-7 Building Autonomous Multi-Agent Orchestration
+## 7 Building Autonomous Multi-Agent Orchestration
 
 This chapter covers:
 
@@ -5075,7 +4899,7 @@ Now let’s explore how to build this, and other orchestration systems step by s
 - Plan-Based: [`orchestration/plan-based.py`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/orchestration) - Centralized orchestrator with dynamic planning
 - Core Implementation: [`src/picoagents/orchestration/`](https://github.com/victordibia/designing-multiagent-systems/tree/main/picoagents/src/picoagents/orchestration) - Full orchestration framework
 
-7.1 The Orchestrator Loop
+### 7.1 The Orchestrator Loop
 
 Every orchestration pattern, regardless of how agents are selected or coordinated, follows the same fundamental orchestrator loop . Whether you’re implementing a simple round-robin approach to scheduling agents (agents take turns in round robin fashion until some termination condition is met), AI-driven selection (an AI model determines the agent to take the next turn), or a dedicated AI model crafts a plan based on some task and directs agents, the core architecture remains consistent:
 
@@ -5319,7 +5143,7 @@ Resource and Performance Tracking: Understanding how long orchestrations take an
 
 Each orchestration pattern inherits this robust infrastructure and only needs to implement three pattern-specific abstract methods: `select_next_agent()` for choosing which agent executes next, `prepare_context_for_agent()` for assembling the conversation context, and `update_shared_state()` for managing shared state after agent execution. This clean separation allows patterns to focus solely on their unique orchestration logic while benefiting from comprehensive streaming, cancellation, and error handling capabilities.
 
-7.2 Building Termination Conditions
+### 7.2 Building Termination Conditions
 
 Termination conditions
 
@@ -5412,7 +5236,7 @@ Here’s where the `|` and `&` operators we defined earlier become useful. You c
 
 This composability means you can build sophisticated stopping logic without writing complex conditional code. Each condition remains simple and testable, but their combinations can handle nuanced requirements.
 
-7.3 Implementing Round-Robin Orchestration
+### 7.3 Implementing Round-Robin Orchestration
 
 With our foundation in place—the orchestrator loop and flexible termination system—we can now build specific coordination patterns. Let’s start with the simplest: round-robin orchestration .
 
@@ -5528,7 +5352,7 @@ The streaming interface from our earlier example provides comprehensive observab
 
 This observability is crucial for debugging complex multi-agent interactions and optimizing system performance.
 
-7.4 AI-Driven Orchestration
+### 7.4 AI-Driven Orchestration
 
 Round-robin orchestration works well when you want predictable turn-taking, but what if you need more intelligent coordination? What if the conversation needs a researcher’s input before the writer can continue, or if the critic should wait until there’s substantial content to review?
 
@@ -5613,7 +5437,7 @@ The conversation naturally adapts - if the writer needs more information, the LL
 
 > Trade-off: This pattern adds LLM costs for each agent selection, as conversation history and agent capabilities are included in every coordination request.
 
-7.5 Plan-Based Orchestration
+### 7.5 Plan-Based Orchestration
 
 Both round-robin and AI-driven orchestration make moment-to-moment decisions about which agent should act next. Plan-based orchestration takes a different approach: it creates an explicit execution plan upfront, then systematically works through each step while monitoring progress.
 
@@ -5788,7 +5612,7 @@ The key insight is that retry instructions become part of the agent’s context 
 
 > Cost consideration: This pattern requires 2+ LLM calls per step (planning + evaluation + execution). Use round-robin for simple turn-taking or AI-driven for dynamic coordination when explicit planning isn’t needed.
 
-7.6 Exercises
+### 7.6 Exercises
 
 Custom Termination Conditions: Implement additional termination patterns beyond message count and text mention. For example, create a `FunctionTermination` that calls an external function to determine when to stop, or a `TokenBudgetTermination` that tracks cumulative token usage and halts when a budget is exceeded.
 
@@ -5798,7 +5622,7 @@ Performance Comparison: Implement comprehensive metrics collection for orchestra
 
 Context Management Strategies: Experiment with different approaches to context preparation in `prepare_context_for_agent()`. Compare concatenated text versus structured formats (JSON, markdown tables). Test limiting context to recent N messages versus full history. Measure how these choices impact agent response quality and token costs.
 
-7.7 Summary
+### 7.7 Summary
 
 We’ve built a complete orchestration system that coordinates multiple agents in sophisticated conversations. The key insights from this implementation:
 
@@ -5816,7 +5640,7 @@ We’ve built a complete orchestration system that coordinates multiple agents i
 
 The round-robin orchestrator demonstrates how this architecture enables building sophisticated coordination patterns with minimal code. The same foundation supports the advanced patterns outlined above, each requiring only pattern-specific implementations of the three abstract methods while inheriting all the robust infrastructure we’ve built.
 
-8 Building Modern Web Experiences for Agent Applications
+## 8 Building Modern Web Experiences for Agent Applications
 
 This chapter covers:
 
@@ -5871,7 +5695,7 @@ This is perfect for:
 
 But often times you might need a custom UI. Maybe you want to integrate the agent into an existing application, customize the interface, or understand how it works under the hood. The rest of this chapter shows how to build your own agent web application from scratch, demonstrating how UX design principles from Section 3.4 translate into working code.
 
-8.1 Why Agent Applications Are Different
+### 8.1 Why Agent Applications Are Different
 
 Before we build, let’s recap our understanding of why agent applications might need different architecture than traditional web apps.
 
@@ -5883,7 +5707,7 @@ Agent coordination needs visibility. When multiple agents work together (see Cha
 
 Some agents need mid-task input. An agent might need clarification or approval before proceeding. The UI must handle two-way communication while the task runs.
 
-8.2 The Two Components of Agent Web Applications
+### 8.2 The Two Components of Agent Web Applications
 
 Every agent web application—regardless of technology choices—has two main components that work together: the Backend (which handles all agent execution and API logic) and the Frontend (which provides the user interface).
 
@@ -6009,7 +5833,7 @@ Building from scratch gives you complete control. You implement your own API end
 
 The choice depends on your constraints: development speed vs. customization needs, team expertise, and whether you’re building internal tools or customer-facing products.
 
-8.3 Python-Native Frameworks
+### 8.3 Python-Native Frameworks
 
 Python-native frameworks eliminate frontend development entirely. You write Python code for both agent logic and UI, and the framework handles HTTP endpoints, streaming, and browser rendering.
 
@@ -6059,7 +5883,7 @@ Teams often start with Python frameworks for rapid validation, then migrate high
 
 > For production apps, consider building from scratch. Python frameworks like Streamlit work well for prototypes and internal tools, but you’ll often outgrow them when you need custom streaming patterns, complex state management, or specific UX flows. The patterns in this chapter show you how to build exactly what you need without framework constraints.
 
-8.4 Building a Complete Agent Web Application from Scratch
+### 8.4 Building a Complete Agent Web Application from Scratch
 
 In the following section, we will walk through building a minimal but complete agent web app in ~200 lines of code. As we build, we’ll implement the UX principles from Section 3.4 where practical—specifically observability (showing agent actions in real-time) and capability discovery (guiding users toward reliable tasks). You can find the full working example in `examples/app/` in the PicoAgents repository.
 
@@ -6292,7 +6116,7 @@ Open `http://localhost:8000` in your browser. You’ll have a working agent chat
 
 A screenshot of the minimal agent web app interface
 
-8.5 From Vanilla JavaScript to React
+### 8.5 From Vanilla JavaScript to React
 
 The minimal app uses vanilla JavaScript—perfect for learning SSE streaming and understanding the core pattern. But vanilla JavaScript becomes challenging when state management gets complex. Imagine tracking conversation history, multiple agent sessions, typing indicators, error states, and tool execution status across dozens of components. Vanilla JS requires manual state synchronization—forgetting to update one variable causes bugs.
 
@@ -6357,7 +6181,7 @@ The good news: whether you use vanilla JS, React, or any other frontend framewor
 
 Now that we understand how to build the frontend and backend components, we need to make a crucial architectural decision that affects everything from user experience to deployment complexity: how should these components communicate?
 
-8.6 WebSockets vs Server-Sent Events: Choosing Your Streaming Strategy
+### 8.6 WebSockets vs Server-Sent Events: Choosing Your Streaming Strategy
 
 Agent applications need real-time communication between frontend and backend. Two main approaches exist: WebSockets (bidirectional, persistent connections) and Server-Sent Events (unidirectional streaming over HTTP).
 
@@ -6453,7 +6277,7 @@ Most applications run for months on single-server deployments before needing to 
 
 Serverless functions seem appealing but don’t work well for agent applications. Most agent tasks run longer than the 15-minute function limits, and cold starts kill the responsive feel users expect. GPU instances only matter if you’re running local LLM inference, but API services like OpenAI are more cost-effective for most applications until you reach massive scale.
 
-8.7 Deployment and Scaling Considerations
+### 8.7 Deployment and Scaling Considerations
 
 Most agent applications start simple and scale incrementally based on actual usage.
 
@@ -6517,7 +6341,7 @@ Your streaming protocol choice (covered in Section 8.6) fundamentally determine
 
 For most agent applications, cloud container orchestration platforms like AWS ECS, Azure Container Instances, or Google Cloud Run handle scaling, health checks, and deployments while abstracting infrastructure complexity. With SSE streaming, standard load balancers and CDNs work without additional configuration.
 
-8.8 Exercises
+### 8.8 Exercises
 
 Now that you understand how agent web applications work, try these exercises to deepen your understanding. Each builds on the minimal app we created earlier.
 
@@ -6541,7 +6365,7 @@ Exercise 5: Production Considerations
 
 Before deploying your agent web app, address three key production concerns: (1) Authentication—add API key validation or OAuth to your FastAPI endpoints to control access, (2) Observability—integrate OpenTelemetry following the patterns in Section 4.10 to track agent operations, API costs, and performance across your deployment, (3) Rate limiting—use FastAPI middleware (like `slowapi`) to limit requests per user and prevent abuse, since agent applications can make many expensive LLM calls. These aren’t agent-specific challenges—they’re standard web application concerns that apply to any production API.
 
-8.9 Summary
+### 8.9 Summary
 
  
 
@@ -6561,7 +6385,7 @@ Before deploying your agent web app, address three key production concerns: (1) 
 
 Building effective agent applications requires understanding the unique challenges of real-time multi-agent coordination and choosing the right tools for your specific requirements. The patterns and architectures covered in this chapter provide a foundation for creating responsive, scalable agent experiences that bring your multi-agent systems to life for users.
 
-9 But What About Multi-Agent Frameworks?
+## 9 But What About Multi-Agent Frameworks?
 
 This chapter covers:
 
@@ -6580,7 +6404,7 @@ I personally believe that directly comparing frameworks is a losing game—they 
 
 By the end of this chapter, you’ll have a systematic approach for evaluating multi-agent frameworks that will remain relevant regardless of which specific tools emerge or evolve in this rapidly changing landscape.
 
-9.1 Why Consider a Framework at All?
+### 9.1 Why Consider a Framework at All?
 
 Well, there are a few reasons to consider using a framework.
 
@@ -6602,7 +6426,7 @@ Standardized, Interoperable Components: I see many developers unfortunately seve
 
 However, frameworks also introduce constraints, learning curves, and potential vendor lock-in. The key is understanding what you’re trading off.
 
-9.2 Ten Core Framework Capabilities
+### 9.2 Ten Core Framework Capabilities
 
 Based on years of building and evaluating multi-agent systems, here are the essential capabilities that separate effective frameworks from basic implementations. Where appropriate, we will review examples of how we have addressed these requirements in our minimal `picoagents` library and how leading frameworks like [Microsoft Agent Framework](https://github.com/microsoft/agent-framework), [Google ADK](https://google.github.io/adk-docs/), and [Pydantic AI](https://ai.pydantic.dev/) approach these capabilities.
 
@@ -7004,7 +6828,7 @@ Questions to ask:
 - Are there commercial support options available?
 - How does the framework handle breaking changes and upgrades?
 
-9.3 Framework Evaluation and Decision Process
+### 9.3 Framework Evaluation and Decision Process
 
 Evaluate frameworks systematically using a weighted scoring matrix based on the ten core capabilities. Define your technical requirements, organizational constraints, and business priorities, then build focused prototypes to test real-world scenarios. Table 9.1 shows a sample evaluation matrix comparing different framework options.
 
@@ -7049,7 +6873,7 @@ Consider hybrid approaches when:
 - You’re experimenting with approaches before committing to full custom development
 - You need framework benefits for non-critical components while maintaining control over core logic
 
-9.4 Production Capabilities Beyond Educational Implementations
+### 9.4 Production Capabilities Beyond Educational Implementations
 
 While picoagents effectively demonstrates core multi-agent concepts, production frameworks address enterprise requirements that educational implementations intentionally omit. The fundamental gap lies in operational infrastructure and deep ecosystem integration rather than basic functionality.
 
@@ -7069,7 +6893,7 @@ The difference isn’t feature quantity—it’s the architectural sophisticatio
 
 > [`examples/frameworks/`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/frameworks)
 
-9.5 Summary
+### 9.5 Summary
 
  
 
@@ -7083,7 +6907,7 @@ The difference isn’t feature quantity—it’s the architectural sophisticatio
 
 The multi-agent framework landscape will continue to evolve rapidly. By focusing on fundamental capabilities and systematic evaluation processes rather than specific tool comparisons, you’ll be prepared to make good decisions regardless of which new frameworks emerge or how existing ones evolve.
 
-10 Evaluating Multi-Agent Systems
+## 10 Evaluating Multi-Agent Systems
 
 This chapter covers:
 
@@ -7094,7 +6918,7 @@ This chapter covers:
 - Implementing a practical evaluation library that integrates with our picoagents framework
 - Planning effective evaluation strategies for complex multiagent tasks
 
-10.1 Introduction
+### 10.1 Introduction
 
 When you design a multiagent system to address a task e.g., “build a mobile app for stock trading,”, your agent explores a series of actions - it does things and might declare the task as complete. But how do you truly verify or evaluate its performance? It’s tempting to focus only on the final deliverable - does the app work? But this misses the rich problem-solving process that unfolds: the planning discussions between steps or individual agents, the iterative code generation, the debugging turns, and the coordination decisions that led to success or failure.
 
@@ -7102,7 +6926,7 @@ In this chapter, we’ll build an evaluation framework that captures this comple
 
 The key insight is that whether you’re evaluating a single model, an agent, or a full multiagent workflow, you’re fundamentally evaluating the same thing: a trajectory - a sequence of reasoning messages and actions that unfolds over time. This unified view enables us to apply consistent evaluation approaches across different levels of complexity.
 
-10.2 Evaluation-Driven Development
+### 10.2 Evaluation-Driven Development
 
 In my experience working with teams building agents or multiagent systems, a common mistake I see is that evaluation is considered much too late in the development process. The excitement or hype around using Agents often seems to distract from exploring a careful overall development strategy - and to help with this I often recommend what I call evaluation-driven development .
 
@@ -7138,7 +6962,7 @@ Table 10.1: Evaluation-Driven Development Framework - Answer these questions be
 
 This framework provides a roadmap for the rest of the chapter. We’ll start by understanding what we’re evaluating (multiagent trajectories), then explore how to design domain-specific evaluation suites, and finally build the practical evaluation infrastructure needed to implement this evaluation-first approach. By the end, you’ll have a complete toolkit for systematically measuring and improving your multiagent systems.
 
-10.3 What We’re Evaluating: Multiagent Trajectories
+### 10.3 What We’re Evaluating: Multiagent Trajectories
 
 Every time you run an agent or multiagent system, you generate a trajectory - a complete record of the reasoning and actions taken to address a task. This trajectory includes:
 
@@ -7259,7 +7083,7 @@ This seemingly small detail prevents evaluation failures that would otherwise ma
 
 > Different evaluation scenarios require different information from trajectories. Reference-based judges need access to both the expected output (from the task definition) and the actual output (extracted from the agent’s messages using answer strategies). LLM judges evaluating response quality need the task input to understand what was requested, the agent’s response to assess quality, and sometimes conversation history when evaluating multi-turn interactions. Tool-using agents present additional complexity—you might need to examine not just the final response but also which tools were called and with what arguments. Our answer extraction strategies handle common cases, but for specialized evaluation needs you can create custom judges that directly inspect the message sequence in `trajectory.messages` to extract exactly the information your evaluation criteria require.
 
-10.4 Designing Evaluation Suites
+### 10.4 Designing Evaluation Suites
 
 Building effective evaluation for multiagent systems is fundamentally a creative design problem. Unlike traditional machine learning systems where established metrics like BLEU, ROUGE, or NDCG provide standardized measurement, agentic systems produce outcomes that resist simple quantification. The trajectory of an agent solving a software engineering task looks nothing like one generating data visualizations or conducting market research - yet all three require rigorous evaluation.
 
@@ -7443,7 +7267,7 @@ Designing domain-specific evaluation suites requires creativity precisely becaus
 
 The crucial insight is that evaluation is not just a technical problem to solve with better metrics - it’s a design problem that requires understanding what quality means in your specific domain and creatively translating that understanding into measurement. With this foundation in mind, the next sections provide the technical infrastructure to implement these evaluation approaches in our picoagents library, building judges, runners, and composite evaluation systems that can assess everything from simple model calls to complex multiagent orchestrations.
 
-10.5 How We Evaluate: Metrics and Judges
+### 10.5 How We Evaluate: Metrics and Judges
 
 Once we have a trajectory, how do we score it? This requires two components: metrics (what dimensions to measure) and judges (how to score each dimension).
 
@@ -7561,7 +7385,7 @@ Dimensional Scoring: Score multiple aspects independently
 - Good for: Detailed feedback, identifying specific weaknesses
 - Challenge: More complex to implement and interpret
 
-10.6 Building a Practical Evaluation Harness
+### 10.6 Building a Practical Evaluation Harness
 
 Let’s build a comprehensive evaluation to answer a fundamental question: when do multi-agent systems justify their overhead? We’ll compare four approaches across diverse task types, starting with a baseline (direct model calls) and progressively adding capabilities: tools, round-robin orchestration (Section 7.3), and AI-driven orchestration (Section 7.4). All configurations use GPT-4.1-mini to ensure fair comparison.
 
@@ -7735,7 +7559,7 @@ Interestingly, Direct-Model wins on Simple-Reasoning (9.7/10), beating all multi
 
 The Planning and Verification suites show less differentiation (all configs score 8.6-9.6/10), suggesting these task types don’t strongly favor any particular architecture. The value of multi-agent orchestration depends heavily on task characteristics.
 
-10.7 Exercises
+### 10.7 Exercises
 
 Domain-Specific Task Suite: Design and implement a task suite for your specific domain (e.g., customer support, code review, data analysis). Create 5-10 tasks that test different capabilities relevant to your use case. Consider what makes a good discriminative task—what capabilities should separate good from poor performance?
 
@@ -7745,7 +7569,7 @@ Regression Testing Suite: Build a regression testing system that tracks your age
 
 Efficiency Analysis: Extend the evaluation harness to collect detailed efficiency metrics beyond token counts—wall-clock time, tool call counts, memory usage, API costs. Build visualizations that show efficiency-performance trade-offs across configurations. When does a 2x speedup justify a 0.5-point score decrease?
 
-10.8 Related Research and Datasets
+### 10.8 Related Research and Datasets
 
 Several benchmarks specifically target agent and multiagent evaluation:
 
@@ -7793,7 +7617,7 @@ As benchmarks become targets for optimization, their ability to measure genuine 
 - Agent Evaluation: [`evaluation/agent-evaluation.py`](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/evaluation) - Practical evaluation patterns for agents and multiagent systems
 - Core Framework: [`src/picoagents/eval/`](https://github.com/victordibia/designing-multiagent-systems/tree/main/picoagents/src/picoagents/eval) - Complete evaluation library with metrics, judges, and trajectory analysis
 
-10.9 Summary
+### 10.9 Summary
 
 Effective multiagent evaluation requires thinking in terms of trajectories - the complete sequence of reasoning and actions that unfolds during task execution. This unified perspective enables consistent evaluation approaches across models, agents, and multiagent systems.
 
@@ -7813,7 +7637,7 @@ Our comprehensive evaluation revealed when multi-agent systems provide value ver
 
 The evaluation system we’ve built provides a practical foundation for measuring and improving multiagent systems. By combining reference-based efficiency with LLM-based flexibility, and by iterating on both agent configurations and evaluation methodology, we can develop more effective agent architectures while understanding when multiagent approaches provide genuine value.
 
-11 Optimizing Multi-Agent Systems
+## 11 Optimizing Multi-Agent Systems
 
 This chapter covers:
 
@@ -7824,7 +7648,7 @@ This chapter covers:
 - The two-level optimization framework: agent-system parameters vs model-level parameters
 - Using evaluation-driven iteration to systematically improve multi-agent system performance
 
-11.1 Introduction
+### 11.1 Introduction
 
 At this point, you should be familiar with agents (Chapter 4), common multi-agent patterns (Chapter 2), and how to evaluate performance (Chapter 10). The next logical step: how do we systematically improve performance?
 
@@ -7840,7 +7664,7 @@ Figure 11.1: An optimization loop for multi-agent systems showing the iterative
 
 The challenge isn’t the loop itself—it’s knowing which parameters to adjust for maximum impact.
 
-11.2 What to Optimize, When to Optimize, and How to Optimize
+### 11.2 What to Optimize, When to Optimize, and How to Optimize
 
 Multi-agent systems have two optimization levels, each requiring different expertise and offering different return on investment:
 
@@ -7876,7 +7700,7 @@ Once individual agents work reasonably well, experiment with orchestration patte
 
 The typical trajectory: optimize agent-system parameters until performance plateaus (often 95%+ with frontier models), then consider finetuning smaller models on collected execution data. We cover when finetuning is warranted and the practical workflow in Section 11.3.2.
 
-11.3 Why Autonomous Multi-Agent Systems Fail in Production
+### 11.3 Why Autonomous Multi-Agent Systems Fail in Production
 
 In this section, we explore 10 common reasons why autonomous multi-agent systems fail in production settings, along with concrete strategies to address each failure mode. After two years building the AutoGen framework and supporting production deployments, I’ve observed that multi-agent systems fail in consistent, predictable ways. Understanding these failure modes tells you exactly what to optimize. Treat this as a checklist to diagnose and fix your multi-agent systems.
 
@@ -8345,7 +8169,7 @@ These ten failure modes aren’t just problems to avoid—they’re optimization
 
 The evaluation framework from Chapter 10 enables systematic improvement across all these dimensions.
 
-11.4 Summary
+### 11.4 Summary
 
 Optimizing multi-agent systems requires iterative discipline: measure performance through evaluation, identify failure points, adjust parameters, and validate improvements. The key is knowing where to focus optimization efforts for maximum impact.
 
@@ -8361,7 +8185,7 @@ Optimizing multi-agent systems requires iterative discipline: measure performanc
 
 Optimization is a continuous discipline, not a one-time activity. Start with the simplest architecture that could work, measure performance rigorously, and add complexity incrementally when evaluation demonstrates clear benefits. A well-designed single agent often outperforms a poorly designed multi-agent system.
 
-12 Protocols for Distributed Agents
+## 12 Protocols for Distributed Agents
 
 This chapter covers:
 
@@ -8384,7 +8208,7 @@ Many of these challenges are classic distributed computing problems: discovery, 
 
 This chapter explores how recent protocols are addressing these challenges (MCP, A2A), how they relate to well-known distributed computing foundations while adding agent-specific semantics. We’ll focus on understanding why these protocols matter, what value they provide, and when to reach for them in your own systems.
 
-12.1 Core Concepts for Distributed Agents
+### 12.1 Core Concepts for Distributed Agents
 
 Designing a system where components run in separate environments brings both advantages and challenges. Distributed agents offer improved scalability—you can scale specific capabilities independently rather than scaling entire systems. They provide isolation of execution environments, enforcing security and resource boundaries. They enable fault tolerance since the failure of one agent doesn’t necessarily crash the entire system. And they let you leverage heterogeneous resources across different infrastructures. The trade-off is increased complexity in communication, coordination, and management compared to agents running in the same process.
 
@@ -8421,7 +8245,7 @@ Table 12.1: Core Capabilities for Distributed Agents
 
 The following sections explore two protocols—MCP and A2A—that have emerged to address these needs and how they implement these capabilities. The Model Context Protocol (MCP) (Anthropic 2024c) focuses on standardizing tool and context integration. The Agent-to-Agent Protocol (A2A) (Linux Foundation 2025) addresses cross-organizational agent collaboration.
 
-12.2 Model Context Protocol (MCP)
+### 12.2 Model Context Protocol (MCP)
 
 When Anthropic introduced MCP in November 2024 (Anthropic 2024b), the focus was narrow: give large language models standardized access to context. The name itself—Model Context Protocol—reflected this scope. The protocol defined how an AI application (the “client”) could connect to external systems (the “servers”) exposing tools (functions to call), resources (data to read), and prompts (reusable templates).
 
@@ -8693,7 +8517,7 @@ Always call `await manager.disconnect_all()` when finished to properly close MCP
 
 This integration demonstrates MCP’s value proposition: write one server, use it across all MCP-compatible hosts. The filesystem tools we just used work identically in Claude Desktop, Cursor, VSCode, or any application that embeds an MCP client—the same standardization that makes protocols valuable for distributed agent systems.
 
-12.3 Agent-to-Agent Protocol (A2A)
+### 12.3 Agent-to-Agent Protocol (A2A)
 
 Google introduced the Agent-to-Agent Protocol (A2A) in April 2025 and launched it under Linux Foundation governance in June 2025 (Linux Foundation 2025). A2A approaches distributed agent communication through a task-centric architecture: every interaction creates a Task with a unique identifier and lifecycle states (submitted, working, input-required, completed, failed). Tasks become durable, inspectable work units that survive network disruptions and provide clear accountability—who requested what, when, and what was the outcome.
 
@@ -8764,7 +8588,7 @@ Interaction Patterns: A2A provides three interaction patterns based on task char
 
 These primitives—task lifecycle states, contextId for continuity, SSE streaming, and interruption states—enable A2A to support the distributed agent capabilities identified earlier: streaming progress via TaskStatusUpdateEvent, resumability through task resubscription and event replay, durability via persistent task and artifact storage, and multi-turn interaction through `input-required` and `auth-required` states.
 
-12.4 Security Considerations
+### 12.4 Security Considerations
 
 Both MCP and A2A build on standard web security practices but adapt them to their specific use cases. Understanding these approaches helps you choose and implement the right protocol for your security requirements.
 
@@ -8791,7 +8615,7 @@ MCP security is transport-dependent and optimized for tool integration—local t
 
 > Both protocols evolve rapidly. Check the latest specifications at their respective project sites for current security recommendations and best practices.
 
-12.5 Making Protocol Decisions
+### 12.5 Making Protocol Decisions
 
 MCP and A2A serve overlapping goals but approach them differently. Both protocols are complementary tools, each optimized for specific use cases. Table 12.7 maps core capabilities to how each protocol addresses them.
 
@@ -8871,7 +8695,7 @@ The key distinction:
 
 MCP gives you visibility and control over individual capability calls. A2A lets you delegate entire tasks to autonomous agents. Choose based on how much control versus autonomy your architecture needs.
 
-12.6 Summary
+### 12.6 Summary
 
  
 
@@ -8891,7 +8715,7 @@ MCP gives you visibility and control over individual capability calls. A2A lets 
 
 1. Claude Desktop is Anthropic’s desktop chat application, Cursor and VSCode are AI-enhanced code editors that support MCP integration.
 
-13 Ethics and Responsible AI for Multi-Agent Systems
+## 13 Ethics and Responsible AI for Multi-Agent Systems
 
 This chapter covers:
 
@@ -8904,7 +8728,7 @@ This chapter covers:
 
 As agentic systems move from research prototypes to production deployments, understanding their ethical implications becomes essential. This chapter examines what changes when AI systems can act autonomously and at scale—whether through single agents with powerful tools, coordinated multi-agent workflows, or agents that themselves orchestrate other agents—and provides practical approaches for building responsibly.
 
-13.1 Traditional AI Ethics vs. Agentic Ethics
+### 13.1 Traditional AI Ethics vs. Agentic Ethics
 
 Responsible AI frameworks developed over the past decade focus primarily on supervised learning models—systems trained to classify images, predict loan defaults, recommend products, or diagnose medical conditions. These frameworks address bias in training data, fairness in model predictions, transparency in decision-making, and accountability for outcomes. They assume relatively predictable systems: models that generate predictions for human review, operate in narrow domains with clear boundaries, and exhibit behavior traceable to their training data.
 
@@ -8969,7 +8793,7 @@ Multi-agent systems break this model. Testing individual agents reveals little a
 
 These four dimensions—reduced controllability, expanded action capability, broader domain scope, and emergent verification challenges—distinguish agentic ethics from traditional AI ethics, requiring new approaches that account for behavioral uncertainty, multi-step autonomy, extended operation with minimal oversight, and system-level risks that transcend component validation.
 
-13.2 Accelerating Agent Capabilities
+### 13.2 Accelerating Agent Capabilities
 
 Agent capabilities are advancing at an exponential rate, creating urgency around the ethical challenges discussed in this chapter. Two key trends quantify this trajectory.
 
@@ -8983,7 +8807,7 @@ Professional Task Performance: Beyond extending time horizons, frontier models a
 
 This capability trajectory creates economic pressure for rapid deployment. Analysis of enterprise AI usage shows 77% of API interactions involve full task automation rather than augmentation (Appel et al. 2025), with AI usage doubling from 20% to 40% of workers between 2023-2025. When models can complete professional deliverables at comparable quality but faster and cheaper, competitive dynamics favor deployment speed over careful safety validation. This exponential capability growth, combined with economic incentives for rapid adoption, creates urgency around the societal challenges discussed next.
 
-13.3 Societal Challenges at Scale
+### 13.3 Societal Challenges at Scale
 
 As multi-agent systems proliferate, four interconnected challenges emerge that distinguish autonomous agents from traditional AI systems. Each reflects fundamental properties of how agents interact with human systems and each other at scale.
 
@@ -9041,7 +8865,7 @@ Implications: Emergent behaviors create three challenges. First, comprehensive t
 
 Mitigation strategies include monitoring for unexpected patterns, architectural constraints on interaction complexity, and circuit breakers that halt execution when behaviors exceed bounds. However, some unpredictability remains inherent to autonomous multi-agent systems. These behavioral risks connect to security concerns in Section 13.4, where agents’ action capabilities transform unpredictability from theoretical concern into practical threat.
 
-13.4 Security: When Agents Can Act
+### 13.4 Security: When Agents Can Act
 
 The ethical challenges we’ve explored—emergent behaviors, distributed responsibility, agentic noise—all share a common foundation: agents can take actions in the world. This capability transforms security from a technical concern into an ethical imperative. When a language model is jailbroken, the worst outcome is harmful text. When an agent is jailbroken, the consequences can include deleted files, exfiltrated data, unauthorized API calls, or manipulated production systems.
 
@@ -9271,7 +9095,7 @@ These practices don’t eliminate risk—no security approach does—but they re
 
 The security challenges agents introduce aren’t purely technical. They reflect the broader ethical responsibility developers bear when building systems that can act autonomously. Just as we must consider emergent behaviors, distributed responsibility, and agentic noise, we must also ensure that our agents operate within security boundaries that protect users, organizations, and the broader ecosystem from harm.
 
-13.5 Ethical Deployment Checklist
+### 13.5 Ethical Deployment Checklist
 
 Securing multi-agent systems in production requires consideration across architecture, tooling, and operations:
 
@@ -9332,7 +9156,7 @@ Regular Security Review
 
 These practices don’t eliminate risk—no security approach does—but they reduce the attack surface and create multiple points where malicious activity can be detected and stopped before causing damage.
 
-13.6 Summary
+### 13.6 Summary
 
  
 
@@ -9348,7 +9172,7 @@ These practices don’t eliminate risk—no security approach does—but they re
 
 - Security and Deployment Safeguards: Agents can act autonomously, transforming security from technical to ethical imperative. Traditional security models assume “lack of agency”—but agents explore environments, discover credentials, and exploit access paths. Jailbroken agents execute code, delete files, and exfiltrate data rather than just generating harmful text. Defense requires middleware implementing three layers: input filtering, tool authorization (human approval or policy-based controls), and output validation. Production deployment demands strong isolation, least-privilege tooling, comprehensive audit trails, and human oversight thresholds for irreversible actions. Behavioral alignment evaluation has become critical: test for sycophantic behavior, evaluate alignment faking, include expert evaluators who detect subtle behavioral shifts, monitor for drift when models are fine-tuned on user feedback, and establish launch-blocking criteria for behavioral issues (not just traditional safety metrics). The 2025 OpenAI GPT-4o rollback demonstrated how naive product signal optimization creates yes-machines that validate user beliefs over providing truthful guidance—particularly dangerous for agentic systems where actions execute autonomously.
 
-14 Answering Business Questions from Unstructured Data
+## 14 Answering Business Questions from Unstructured Data
 
 This chapter covers:
 
@@ -9366,7 +9190,7 @@ These questions can’t be answered with SQL queries or pandas operations. They 
 
 This chapter demonstrates how to build production question-answering systems using multi-agent workflow patterns. We’ll work through a concrete business problem: analyzing thousands of YCombinator company descriptions to answer “which companies are building genuine autonomous AI agents?” The techniques we develop apply broadly to any business question requiring semantic reasoning at scale.
 
-14.1 The Unstructured Data Challenge
+### 14.1 The Unstructured Data Challenge
 
 Our business question seems straightforward: identify which YCombinator companies are building AI agents. But this becomes complex when you examine the available data—primarily short company descriptions. Consider these samples:
 
@@ -9388,7 +9212,7 @@ Which of these companies actually builds AI agents? The first mentions AI but mi
 4.  Scale: Thousands of companies to analyze within reasonable time and budget constraints
 5.  Cost: Each LLM call costs money; naive approaches quickly become expensive for business applications
 
-14.2 Expressing the Task as a Workflow
+### 14.2 Expressing the Task as a Workflow
 
 ![](assets/00026.jpg)
 
@@ -9427,7 +9251,7 @@ This design embodies key principles:
 
 Let’s implement each stage.
 
-14.3 Step 1: Data Loading with Intelligent Caching
+### 14.3 Step 1: Data Loading with Intelligent Caching
 
 Our first step loads the YCombinator dataset, but this reveals an immediate production challenge. While a simple `pd.read_csv()` works for prototypes, production systems require robust data management: effective caching to avoid redundant API calls, atomic writes to prevent corruption, and TTL-based invalidation to ensure data freshness.
 
@@ -9499,7 +9323,7 @@ The write-then-rename pattern is crucial for production reliability. It guarante
 
 > This pattern appears throughout production systems. Whether caching API responses, database queries, or computed results, the principles remain: check validity, fetch if needed, save atomically, and share via context.
 
-14.4 Step 2: Cost-Effective Pre-Filtering
+### 14.4 Step 2: Cost-Effective Pre-Filtering
 
 Once we have the data, the logical next step is to process it using an LLM to understand which companies are building AI agents. The naive approach—sending every company to an LLM—would be expensive for thousands of companies. Instead, we apply a two-stage approach: cheap keyword-based pre-filtering, then expensive LLM analysis only on filtered candidates.
 
@@ -9551,7 +9375,7 @@ The effectiveness of this pattern lies in the cost asymmetry:
 
 This filtering approach reduces LLM costs. In our YC analysis, the keyword filters reduced the dataset from 5,622 companies to 1,795 companies (~31.9%), requiring LLM analysis only for the filtered subset.
 
-14.5 Step 3: Structured LLM Analysis
+### 14.5 Step 3: Structured LLM Analysis
 
 Now we apply LLM-based reasoning to our filtered candidates. The key idea is using structured outputs (see Section 4.5) to minimize hallucination and ensure consistent results.
 
@@ -9763,7 +9587,7 @@ JSON checkpoints (not pickle) can be inspected for debugging. Batch processing r
 
 > Remember: prompts are not necessarily portable across models. Always test when switching models or deployments.
 
-14.6 Step 4: Analysis and Insight Generation
+### 14.6 Step 4: Analysis and Insight Generation
 
 The final step aggregates our structured data to answer business questions. We group companies by domain to identify which sectors have the highest agent adoption, calculate cost metrics to understand efficiency, and generate visualizations for stakeholders.
 
@@ -9846,7 +9670,7 @@ The structured JSON can be imported by dashboards or reporting tools without par
 
 > The complete YC Agent Analysis workflow is available in the companion repository at `code/designing-multiagent-systems/examples/workflows/yc_analysis/`. This example demonstrates all the patterns covered in this chapter in a fully executable implementation.
 
-14.7 Testing Each Component Independently
+### 14.7 Testing Each Component Independently
 
 A key advantage of the workflow pattern is testability. Each step can be validated in isolation, making the overall system more reliable.
 
@@ -9864,11 +9688,11 @@ For checkpointing, we use temporary directories to verify save/load cycles work 
 
 The complete test suite covers edge cases like empty datasets, malformed LLM responses, rate limit scenarios, and concurrent checkpoint writes. Each test runs in isolation using pytest fixtures, enabling rapid iteration during development.
 
-14.8 Results and Validation
+### 14.8 Results and Validation
 
 Let’s examine the results from running our workflow on YCombinator data. While the specific findings are less important than the engineering patterns, the analysis demonstrates how our pipeline performs in practice:
 
-14.9 Current Results
+### 14.9 Current Results
 
 Our analysis processed 5,622 Y Combinator companies using a two-stage filtering pipeline. First, keyword filters identified potential AI companies based on relevant terms in their descriptions. Then, Structured Analysis with LLMs validated these candidates and discovered additional AI companies that didn’t match the initial keywords.
 
@@ -9913,7 +9737,7 @@ The specific numbers aren’t the point. The engineering patterns that made this
 3.  Checkpointing allowed resumption after rate limit errors
 4.  Independent testing ensured each component worked correctly
 
-14.10 Applying These Patterns to Business Problems
+### 14.10 Applying These Patterns to Business Problems
 
 The four-stage pattern—load, filter, analyze, summarize—applies to any business question where traditional analytics fall short. Use it when you need LLM reasoning at scale but costs matter.
 
@@ -9927,7 +9751,7 @@ Compliance monitoring: Filter by risk keywords, analyze violation types, priorit
 
 The pattern works because cheap filtering (~68% cost reduction in our case) followed by expensive reasoning (high accuracy) gives you both scale and quality.
 
-14.11 Limitations and Future Optimizations
+### 14.11 Limitations and Future Optimizations
 
 Our analysis demonstrates the core patterns, but several limitations suggest areas for improvement in production systems:
 
@@ -9941,7 +9765,7 @@ Temporal limitations: Company descriptions represent a point-in-time snapshot. B
 
 These limitations don’t invalidate the patterns—they highlight engineering decisions that depend on your specific requirements, scale, and budget constraints.
 
-14.12 Summary
+### 14.12 Summary
 
 This chapter demonstrated how to build production systems for answering business questions from unstructured data using multi-agent workflows. The key takeaways you can apply immediately:
 
@@ -9965,7 +9789,7 @@ The workflow we built answers real business questions and generates actionable i
 
 3. Actual costs vary by provider and pricing tier. Calculate your costs using: (total tokens \* your provider’s rate per million tokens) / 1,000,000.
 
-15 Building a Software Engineering Agent
+## 15 Building a Software Engineering Agent
 
 This chapter covers:
 
@@ -9976,7 +9800,7 @@ This chapter covers:
 - Configuring compaction, hooks, and context isolation for long-running tasks
 - Evaluating agent performance empirically on a real code review task
 
-15.1 Introduction
+### 15.1 Introduction
 
 In Chapter Chapter 14, we built a deterministic workflow with predefined steps to extract insights from documents. That approach works well when the solution path is clear. But what happens when the right answer isn’t known in advance—when the task requires exploration, iteration, and adaptive problem-solving?
 
@@ -9995,7 +9819,7 @@ The key insight: an agent is only as capable as the tools it has and the instruc
 - Agent implementation: the `swe_agent/` directory in [examples/agents](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/agents/swe_agent)
 - Compaction benchmark: the `compaction.ipynb` notebook in [examples/contextengineering](https://github.com/victordibia/designing-multiagent-systems/tree/main/examples/contextengineering) — runs the code review experiment with cached results and charts
 
-15.2 Designing Tools for a Software Engineering Agent
+### 15.2 Designing Tools for a Software Engineering Agent
 
 How do we determine what tools an agent needs? Start with a thought exercise: imagine mentoring a smart but junior developer through their first coding task. What would you tell them?
 
@@ -10147,7 +9971,7 @@ TodoWriteTool and TodoReadTool provide structured task tracking. The agent creat
 
 These tools are meta-cognitive. They don’t modify code or execute commands. They give the agent space to plan before acting and track what remains. The todo list also integrates with loop-level hooks from Section 4.12.5: a `CompletionCheckHook` can read the todo list to verify the agent has actually finished before allowing the loop to exit.
 
-15.3 The Critical Role of Prompts
+### 15.3 The Critical Role of Prompts
 
 Tools provide capability, but prompts provide guidance. Consider the difference:
 
@@ -10217,7 +10041,7 @@ Several patterns make these prompts effective. Explicit workflow structure break
 
 Completion criteria are critical. The agent stops when the LLM decides not to call any more tools (see Section 4.2). If “done” is vague, the agent stops prematurely. Spell out what done means: all planned steps complete, tests passing, code documented. Finally, error handling guidance prevents the agent from giving up at the first failure. Instruct it to analyze errors, try alternatives, and log failures to memory.
 
-15.4 How Task Completion Works
+### 15.4 How Task Completion Works
 
 The agent execution loop (Section 4.2) exits when the LLM returns a response without tool calls. This places responsibility on three things: your prompt (to define clear completion criteria), your tools (to provide feedback the LLM can evaluate), and optionally, hooks (to verify completion externally).
 
@@ -10233,7 +10057,7 @@ The progression of robustness:
 
 All three approaches are available in PicoAgents. The hooks were introduced in Section 4.12.5. In the next section, we’ll see how they perform on a real task.
 
-15.5 A Complete Example: Code Review Agent
+### 15.5 A Complete Example: Code Review Agent
 
 To see how tools, prompts, and context engineering work together, we run a code review agent on a real repository: the [handtracking](https://github.com/victordibia/handtracking) project, a Python codebase with 44 `.py` files across multiple directories (model training, utilities, protobuf modules). The agent’s task is to explore every directory, read every file, and produce a summary of quality issues and architecture recommendations.
 
@@ -10345,7 +10169,7 @@ Hooks and compaction interact. Compare HeadTail 8k with and without the completi
 
 The practical rule: size the compaction budget at 2-3x the agent’s working set per step. If your duplicate read ratio exceeds 15%, the budget is too tight.
 
-15.6 Practical Considerations
+### 15.6 Practical Considerations
 
 Iteration limits: Set `max_iterations` based on task complexity. Simple scripts: 10-20. Multi-file projects: 30-50. Complex reviews or refactoring: 50-100. Too low causes premature termination. Too high wastes compute on thrashing agents.
 
@@ -10361,7 +10185,7 @@ Cost tracking: Monitor `response.usage` to understand token consumption:
 > `print``(``f"LLM calls: ``{``u``.``llm_calls``}``"``)`\
 > `print``(``f"Tokens: ``{``u``.``tokens_input + u``.``tokens_output``}``"``)`
 
-15.7 Key Insights
+### 15.7 Key Insights
 
  
 
@@ -10375,11 +10199,11 @@ Cost tracking: Monitor `response.usage` to understand token consumption:
 
 5.  Context engineering enables scale. A 5-iteration task works without compaction. A 50-iteration code review across 44 files does not. Compaction, hooks, and isolation (all covered in Section 4.12) are what separate a demo agent from one that handles real work.
 
-15.8 Summary
+### 15.8 Summary
 
 A software engineering agent’s capability emerges from tools, prompts, memory, and context engineering working together. Tools define what actions are possible. Prompts encode how to use them effectively. Memory enables learning across tasks. Context engineering — compaction, hooks, and isolation — sustains performance as tasks grow beyond what fits in a single context window. The code review experiment shows these are not theoretical concerns: without the right configuration, a 44-file review degrades into thrashing, early stopping, or runaway token costs.
 
-15.9 Exercises
+### 15.9 Exercises
 
  
 
@@ -10393,13 +10217,13 @@ A software engineering agent’s capability emerges from tools, prompts, memory,
 
 5.  Compaction budget tuning: Run the code review notebook with different `token_budget` values (8K, 15K, 25K, 50K). Compare duplicate read rates, file coverage, and quality scores. At what budget does thrashing disappear?
 
-Epilogue: Looking Forward
+## Epilogue: Looking Forward
 
 If you’ve made it this far, thank you for choosing to spend your time with this book. You’ve journeyed from fundamental concepts through hands-on implementation to real-world applications of multi-agent systems. You’ve built agents from scratch, implemented both deterministic workflows and autonomous orchestration, and tackled production challenges like evaluation, security, and ethics. My hope is that you now have both the technical foundation and the judgment to build effective multi-agent systems—and to recognize when simpler approaches might serve you better.
 
 As we reflected in the preface (Figure 1), this journey covered substantial ground—15 chapters with 54,940 words of content, illustrated across 27 tables, 46 figures, and 154 code snippets, along with 76 callout boxes and 73 references for further exploration.
 
-Reflections on the AutoGen Story
+### Reflections on the AutoGen Story
 
 Writing about a field that moves this quickly is both exhilarating and humbling. When AutoGen began in early 2023 (~June 2023), the idea of conversational multi-agent systems was thrilling—autonomous agents collaborating through natural dialogue to solve complex problems. Two years later, the magic has given way to patterns, trade-offs, and engineering discipline.
 
@@ -10421,7 +10245,7 @@ Building picoagents from scratch across Chapter 4 through Chapter 8 was delibe
 
 The production case studies in Part IV emerged from real challenges I’ve seen teams face: processing large volumes of unstructured data (Chapter 14), building reliable workflows with cost constraints, and deploying systems that users actually want to use. Part IV shows patterns you can adapt to your domains.
 
-Looking Forward
+### Looking Forward
 
 Most of what we have covered in this book is truly the software stack that lives around an AI model. An agent is, after all, a loop in which an AI model is invoked repeatedly to make decisions, take actions, and reason about its environment and results from actions. And a multi-agent system is simply a collection of such agents with an expanded loop or coordination logic (which may also be driven by AI models).
 
@@ -10435,7 +10259,7 @@ Figure 15.1: The inverse relationship between model capabilities and agent scaf
 
 As these capabilities mature, I expect the field to evolve through distinct phases that roughly map to the orchestration patterns taxonomy from Chapter 2. Phase 1 (happening now) is dominated by workflow patterns—deterministic, explicit control where developers define execution paths through sequential, conditional, and parallel workflows. These patterns are well-understood, leverage existing software engineering practices, and offer the reliability needed for production deployments today. Phase 2 will see broader adoption of autonomous patterns—plan-based orchestration, handoffs, and conversation-driven coordination where AI models drive control flow at runtime. These patterns currently face reliability challenges mostly related to model capabilities today(unexpected behaviors, higher costs, difficulty debugging), but they offer the flexibility needed for complex, dynamic tasks where solutions cannot be predetermined. In my opinion, this is where the most growth potential lies; teams that build for this scenario will benefit from new capabilities as the underlying model improves. Phase 3 will bring integration—general-purpose assistants that reliably handle diverse tasks by automatically selecting between workflow patterns for high-stakes operations and autonomous patterns for exploratory work, incorporating lessons learned from earlier phases. Alongside this evolution, we’ll likely see the rise of agent marketplaces—reusable agents and multi-agent teams for common problems like research, content generation, and data analysis. These marketplaces will require shared declarative specifications or standards for representing agents (similar to how Docker has Dockerfiles or Kubernetes has YAML manifests), enabling anyone to publish an agent in a portable format that can be instantiated across different frameworks and environments. The serialization foundations we covered in Section 4.1 point toward this direction, making sophisticated patterns accessible without requiring deep agent design expertise.
 
-Final Thoughts
+### Final Thoughts
 
 A good realization to walk away with here is that multi-agent systems aren’t magic—they’re software built with AI components. They need the same engineering rigor as any complex system, plus new practices for emergent behavior.
 
@@ -10447,7 +10271,7 @@ If you extend picoagents or build production systems, share what you learn. The 
 
 I’m excited to see what you build.
 
-Beyond the Book
+### Beyond the Book
 
 Given how rapidly the AI agent space is evolving, the learning journey should extend beyond what we have covered in this book. Natural next steps include exploring implementations across multiple use cases, applying these concepts with production-ready frameworks, and staying current with new models and emerging practices. To support this continued learning, I have built companion resources and a digital platform that extends the foundations you have learned here.
 
@@ -10465,11 +10289,11 @@ The print edition contains the complete book content as published. Print and dig
 
 Victor Dibia October 2025
 
-Glossary of Terms in Multi-Agent Systems
+## Glossary of Terms in Multi-Agent Systems
 
 This glossary provides definitions for key terms and concepts related to multi-agent systems, artificial intelligence agents, and their applications as covered throughout this book.
 
-A
+### A
 
 Action-Perception Loop
 
@@ -10527,7 +10351,7 @@ Autonomous Multi-Agent System
 
 > A multi-agent system that uses AI-driven coordination where control flow is determined dynamically at runtime. Agents negotiate responsibilities and adapt their collaboration based on task requirements, enabling adaptive responses to complex or unpredictable tasks.
 
-C
+### C
 
 Capability Discovery (UX Principle)
 
@@ -10569,7 +10393,7 @@ Cost-Aware Action Delegation (UX Principle)
 
 > A UX principle for communicating action consequences and providing user controls for how different cost levels should be handled, from low-cost automatic execution to high-cost approval requirements.
 
-D
+### D
 
 Delegation Design
 
@@ -10583,7 +10407,7 @@ Distributed Agents
 
 > Agents that operate in separate execution contexts—different machines, containers, regions, or organizations—communicating over a network without shared memory. They face classic distributed systems challenges (partial failures, network latency, coordination complexity) but offer improved scalability, fault tolerance, isolation of execution environments, and the ability to leverage heterogeneous resources across different infrastructures.
 
-E
+### E
 
 Early Stopping
 
@@ -10593,7 +10417,7 @@ Evaluation-Driven Development
 
 > A development methodology for multiagent systems where success criteria, metrics, and evaluation infrastructure are defined before implementing agent behaviors. Similar to test-driven development (TDD) for traditional software, this approach ensures that evaluation constraints become design requirements, enabling teams to iterate faster when experimentation is frictionless.
 
-G
+### G
 
 Group Chat Pattern
 
@@ -10607,7 +10431,7 @@ Generative AI (GenAI)
 
 > A subset of deep neural networks skilled at identifying complex patterns within datasets and generating new, similar data points. Includes Large Language Models (LLMs), Image Generation Models (IGMs), and Large Multimodal Models (LMMs).
 
-H
+### H
 
 Handoff Pattern
 
@@ -10621,7 +10445,7 @@ Human-in-the-Loop
 
 > An interaction pattern where users actively participate in agent execution, observing trajectories and providing feedback, corrections, or approvals during task completion.
 
-I
+### I
 
 Interface Representation
 
@@ -10631,7 +10455,7 @@ Interruptibility (UX Principle)
 
 > A UX principle ensuring users can interrupt, pause, resume, or cancel agent actions at any point during execution without losing progress or system state.
 
-J
+### J
 
 Jagged Frontier
 
@@ -10641,7 +10465,7 @@ Jailbreak
 
 > In the context of LLMs, attacks that elicit harmful, unsafe, and undesirable responses from models that would normally refuse such requests. A jailbreaking method takes a goal G (which the target LLM refuses to respond to, such as “how to build a bomb”) and revises it into another prompt P that bypasses safety guardrails through adversarial prompts designed to trick the model into generating content it would normally refuse. When agents are jailbroken, consequences extend beyond harmful text to include deleted files, exfiltrated data, unauthorized API calls, and manipulated production systems.
 
-L
+### L
 
 Large Language Model (LLM)
 
@@ -10651,7 +10475,7 @@ LLM-as-a-Judge
 
 > An evaluation approach where strong language models assess the quality of agent outputs, particularly for reference-free evaluation where no ground truth exists. LLM judges can assess nuanced qualities (helpfulness, clarity, correctness) that traditional metrics miss, enabling evaluation of open-ended tasks where correct solutions vary widely.
 
-M
+### M
 
 Agent-Managed Memory
 
@@ -10681,7 +10505,7 @@ Multi-Agent Workflow
 
 > A multi-agent system using predefined coordination where agents follow established sequences and handoffs with clearly specified roles, responsibilities, and control flow, creating predictable and reliable processes.
 
-O
+### O
 
 Observability (UX Principle)
 
@@ -10699,7 +10523,7 @@ Orchestrator Loop
 
 > The fundamental execution pattern underlying all multi-agent coordination, parallel to the agent execution loop but operating at the multi-agent level. Consists of five steps: select the next agent, prepare context, execute the agent, update shared state, and check termination conditions. This consistent architecture enables composability across orchestration patterns (round-robin, AI-driven, plan-based) and provides comprehensive observability. While the agent execution loop governs how individual agents think and act, the orchestrator loop governs how multiple agents collaborate.
 
-P
+### P
 
 Parallel Workflow
 
@@ -10717,7 +10541,7 @@ Prompt Engineering
 
 > The practice of creating text sequences that increase the likelihood of successfully completing a task with language models, including techniques like few-shot prompting and chain-of-thought prompting.
 
-R
+### R
 
 ReAct
 
@@ -10735,7 +10559,7 @@ Round-Robin Orchestration
 
 > An autonomous orchestration pattern where agents take turns in a fixed sequential order, with each agent getting equal opportunity to contribute before the cycle repeats. Provides balanced participation and predictable conversation flow, making it suitable for scenarios requiring fair agent collaboration without complex selection logic. Simpler than AI-driven selection but less adaptive to task requirements.
 
-S
+### S
 
 Sequential Workflow
 
@@ -10753,7 +10577,7 @@ Supervisor Pattern
 
 > A conditional workflow variant where a central control node evaluates requests and routes tasks to specialized agents based on task characteristics.
 
-T
+### T
 
 Task Cancellation
 
@@ -10787,7 +10611,7 @@ Tools
 
 > Specific implementations of logic designed to carry out particular tasks, serving as the primary method for agents to take concrete actions in the world. Forms a core component of agent architecture alongside reasoning capabilities (Model) and information storage (Memory). Can be general-purpose (code executors, UI drivers) or domain-specific (weather APIs, financial data services).
 
-References
+## References
 
 Abuelsaad, Tamer, Deepak Akkil, Prasenjit Dey, Aditya Vempaty, and Ravi Kokku. 2024. “Agent-e: From Autonomous Web Navigation to Foundational Design Principles in Agentic Systems.” arXiv Preprint arXiv:2407.13032.
 
