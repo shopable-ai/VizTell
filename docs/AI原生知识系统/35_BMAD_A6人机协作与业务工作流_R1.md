@@ -135,18 +135,11 @@ Agent 不是默认出口。只有稳定 Workflow 无法覆盖的开放动态决�
 - 权限状态；
 - 变更影响和下游依赖。
 
-审核动作：
-- accept；
-- reject；
-- split；
-- defer；
-- needs_review；
-- equivalent_to；
-- alias_of；
-- same_mechanism；
-- refines / adds_condition / adds_boundary；
-- supports / weakens / refutes / conflicts_with；
-- insufficient_evidence。
+审核状态/动作：accept、reject、split、defer、needs_review；Unknown 字段状态按 14 号第 16 节区分 unknown、not_evaluated、not_applicable。
+
+候选关系分类按 17 号 G5：exact_duplicate、textual_variant、paraphrase_equivalent、alias_of、same_mechanism、contains、is_contained_by、refines、supplements、adds_condition、adds_boundary、adds_scope、adds_mechanism、adds_method_step、adds_evidence、adds_independent_evidence、adds_case、adds_counterexample、supports、weakens、refutes、updates、supersedes、replaces、obsolete_because_of、conflicts_with、depends_on、unrelated、uncertain_pending_review。
+
+正式 RelationAssertion 的关系类型必须遵循 14 号第 15 节：Concept（alias_of、broader_than、narrower_than、related_to、overlaps_with）、Proposition/Mechanism（equivalent_to、paraphrase_of、contains、refines、adds_condition、adds_boundary、adds_scope、adds_mechanism、supports、weakens、conflicts_with、counterexample_to）、Provenance/Version（derived_from、quoted_from、revision_of、alternate_representation_of、has_primary_source、supersedes）、Capability（prerequisite_of、depends_on、complements、substitutes_for、implemented_by）。same_mechanism 只表达机制关联，不授权 Canonical 身份合并。
 
 动作名称必须与对象关系 Schema 对齐；本清单是 UX 候选，不替代 14/16/17 的正式枚举。
 
