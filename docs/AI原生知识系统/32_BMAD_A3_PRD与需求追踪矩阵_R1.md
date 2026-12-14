@@ -33,7 +33,7 @@ R3.1 完成不等于知识语义处理完成；知识候选不等于 Canonical�
 | FR-06 | 知识类型候选提取 | 需要形成可比较知识 | 分离 Concept、Fact、Claim、Principle、Mechanism、Method、Case、Counterexample、AI inference | Typed candidates | VizTell | 作者原话、AI 推断、外部核验不混淆；Case 不作为 knowledge_type 的简单替代 | P0 |
 | FR-07 | Case / Evidence 分离 | 需要判断论证支持 | Case 保存场景和结果；Evidence 对特定 Claim 记录 supports/weakens/refutes/uncertain | Case / Evidence refs | VizTell | 案例不自动算证据；证据指向具体 Claim 和来源 | P0 |
 | FR-08 | 多阶段候选召回 | 新候选进入库 | 先文件/版本/文本，再关键词/结构，必要时语义召回；输出候选对/候选簇 | Candidate set | VizTell | 召回分数只作为排序信号；不执行自动合并/删除 | P0 |
-| FR-09 | 关系人工裁决 | 候选进入审核队列 | 展示命题、条件、范围、来源、反例和冲突；允许 equivalent、alias、same_mechanism、refines、adds_condition、supports、conflicts、unknown 等裁决 | Versioned RelationAssertion / ReviewDecision | VizTell | 每条确认关系有证据、裁决者/方式、规则版本和状态；拒判保持候选 | P0 |
+| FR-09 | 关系人工裁决 | 候选进入审核队列 | 展示命题、条件、范围、来源、反例和冲突；候选阶段按 17 号 G5 关系宇宙分类，正式 RelationAssertion 按 14 号第 15 节区分 Concept、Proposition/Mechanism、Provenance/Version、Capability 四类关系。unknown、not_evaluated、not_applicable 属于状态/字段语义，不是关系类型 | Versioned RelationAssertion / ReviewDecision | VizTell | 每条确认关系有证据、裁决者/方式、规则版本和状态；拒判保持候选 | P0 |
 | FR-10 | SourceFamily / EvidenceIndependenceGroup | 多来源支持同一 Claim | 分别判断共同起源谱系与对目标 Claim 的证据独立性 | 两种独立分组引用 | VizTell | 转载数不等于独立证据数；翻译不自动增加独立性 | P0 |
 | FR-11 | Canonical 生命周期 | 关系裁决达到发布条件 | 管理创建、修订、合并、拆分、撤回、恢复、过时状态和历史 ID | Canonical revision / ChangeSet | VizTell | 不复用 ID；错误合并可恢复；来源变化不静默删除 Canonical | P1 |
 | FR-12 | KnowledgeDelta | 新资料带来变化 | 分别记录新措辞、案例、条件、边界、机制、方法、独立证据、反例、冲突和决策变化 | Delta record | VizTell | 案例增量、命题增量、证据增量分开统计 | P1 |
