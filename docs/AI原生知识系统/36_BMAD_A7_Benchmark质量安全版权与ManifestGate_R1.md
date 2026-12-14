@@ -36,9 +36,11 @@
 
 建议分层：
 
-1. 200 组关系判断覆盖 exact duplicate、paraphrase equivalent、alias、same mechanism、adds condition、adds boundary、partial overlap、supports/refutes、conflict、insufficient evidence；
-2. 12 个多成员簇覆盖传递性陷阱、cannot-link、条件变化、共同来源转载和真正独立证据；
-3. 20 个真实任务覆盖问题澄清、来源选择、证据回查、跨来源综合、上下文组装、任务反馈和停止判断。
+1. 200 组候选判断覆盖 17 号 G5：exact_duplicate、textual_variant、paraphrase_equivalent、alias_of、same_mechanism、contains、is_contained_by、refines、supplements、adds_condition、adds_boundary、adds_scope、adds_mechanism、adds_method_step、adds_evidence、adds_independent_evidence、adds_case、adds_counterexample、supports、weakens、refutes、updates、supersedes、replaces、obsolete_because_of、conflicts_with、depends_on、unrelated、uncertain_pending_review；
+2. 正式 RelationAssertion 的关系枚举以 14 号第 15 节为准，按 Concept、Proposition/Mechanism、Provenance/Version、Capability 四类校验；候选分类标签不得直接写成正式关系枚举；
+3. insufficient_evidence、unknown、not_evaluated 等属于裁决状态/字段语义，不是关系类型；
+4. 12 个多成员簇覆盖传递性陷阱、cannot-link、条件变化、共同来源转载和真正独立证据；
+5. 20 个真实任务覆盖问题澄清、来源选择、证据回查、跨来源综合、上下文组装、任务反馈和停止判断。
 
 200/12/20 是 Benchmark 规模设计，不代表当前已经有对应金标或执行结果。
 
