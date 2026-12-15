@@ -381,3 +381,12 @@ R1-B.1 历史读取基线：VizTell `87b4dbc2e68eea33b54a88b7a448b8466203e939`�
 
 
 
+
+
+---
+
+## ChatGPT 网页端 BMAD + Spec Kit 方法适配
+
+本专题将 BMAD 需求发现与项目规划、Spec Kit 规格驱动流程适配到 ChatGPT 网页端，解决零散输入持续推理、上下文衔接、方法触发和质量门禁问题。它不替代本目录的通用研发框架、需求推理专题或正式工程执行协议。
+
+入口：[ChatGPT 网页端 BMAD + Spec Kit 方法适配](研发方法适配/ChatGPT网页端-BMAD与SpecKit/README.md)。
